@@ -339,19 +339,19 @@ def gerar_csv(itens):
 
 
 def gerar_html(itens, r, perfil, hoje, limite):
-    def bloco(titulo, lista):
+    def bloco(titulo, lista, cor, borda):
         if not lista:
             return ""
         linhas = []
         for i in lista:
             local = " · ".join(x for x in [i["municipio"], i["uf"]] if x)
             linhas.append(
-                f'<tr><td style="padding:10px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top">'
+                f'<tr style="background:{cor}"><td style="padding:10px 12px;border-bottom:6px solid #fff;border-left:4px solid {borda};vertical-align:top">'
                 f'<a href="{escape(i["link"])}" style="color:#1d2bd8;font-weight:600;text-decoration:none">{escape(i["orgao"] or "Órgão não informado")}</a>'
                 f'<div style="color:#555;font-size:13px">{escape(local)} · {escape(i["modalidade"])} {escape(i["numero"])} · {escape(i["fonte"])}</div>'
                 f'<div style="margin-top:4px">{escape(i["objeto"][:400])}</div>'
                 f'<div style="color:#555;font-size:13px;margin-top:4px">{escape(", ".join(i["grupos"]))} · {"Serviço" if i["tipo"] == "servico" else "Material"}</div></td>'
-                f'<td style="padding:10px 8px;border-bottom:1px solid #e5e7eb;vertical-align:top;text-align:right;white-space:nowrap">'
+                f'<td style="padding:10px 12px;border-bottom:6px solid #fff;vertical-align:top;text-align:right;white-space:nowrap">'
                 f'<strong>{brl(i["valor"])}</strong><div style="color:#555;font-size:13px">encerra {data_br(i["encerramento"] or i["abertura"])}</div></td></tr>'
             )
         return f'<h3 style="font-family:Georgia,serif;margin:24px 0 8px">{escape(titulo)} ({len(lista)})</h3><table style="width:100%;border-collapse:collapse;font-size:14px">{"".join(linhas)}</table>'
@@ -366,13 +366,13 @@ def gerar_html(itens, r, perfil, hoje, limite):
 <h2 style="font-family:Georgia,serif;margin:0 0 4px">{escape(perfil.get("nome_perfil", "Radar de licitações"))}: {len(itens)} editais novos</h2>
 <p style="color:#555;margin:0 0 16px">{hoje.strftime("%d/%m/%Y")} · {fontes}</p>
 <table style="border-collapse:collapse;font-size:14px;margin-bottom:8px"><tr>
-<td style="padding:8px 16px 8px 0"><div style="font-size:26px;font-weight:700">{r["direta"]}</div>compatíveis diretos</td>
-<td style="padding:8px 16px"><div style="font-size:26px;font-weight:700">{r["analisar"]}</div>para analisar</td>
-<td style="padding:8px 16px"><div style="font-size:26px;font-weight:700">{r["material"]}/{r["servico"]}</div>material/serviço</td>
-<td style="padding:8px 16px"><div style="font-size:26px;font-weight:700">{brl(r["valor"])}</div>valor estimado</td></tr></table>
-<p style="color:#555;font-size:13px">{escape(faixas)}</p>
-{bloco("Compatíveis diretos", diretos)}
-{bloco("Para analisar (outros CNAEs)", analisar)}
+<td style="padding:12px 16px;background:#eaf8ef;border-radius:10px"><div style="font-size:26px;font-weight:700">{r["direta"]}</div>compatíveis diretos</td><td style="width:8px"></td>
+<td style="padding:12px 16px;background:#fff4e5;border-radius:10px"><div style="font-size:26px;font-weight:700">{r["analisar"]}</div>para analisar</td><td style="width:8px"></td>
+<td style="padding:12px 16px;background:#f6ecff;border-radius:10px"><div style="font-size:26px;font-weight:700">{r["material"]}/{r["servico"]}</div>material/serviço</td><td style="width:8px"></td>
+<td style="padding:12px 16px;background:#eaf1ff;border-radius:10px"><div style="font-size:26px;font-weight:700">{brl(r["valor"])}</div>valor estimado</td></tr></table>
+<p style="color:#555;font-size:13px;background:#e8f7f8;padding:8px 12px;border-radius:8px">{escape(faixas)}</p>
+{bloco("Compatíveis diretos", diretos, "#eaf8ef", "#62c4a0")}
+{bloco("Para analisar (outros CNAEs)", analisar, "#fff4e5", "#f2bd6e")}
 {extra}
 <p style="color:#888;font-size:12px;margin-top:24px">Gerado automaticamente. Para mudar palavras, UFs, valores ou exclusões, edite config/perfil.json no repositório.</p></div>"""
 
