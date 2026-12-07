@@ -1,0 +1,43 @@
+name: Radar diário de licitações
+
+on:
+  schedule:
+    - cron: "0 10 * * *" # 07:00 em Brasília, todos os dias
+  workflow_dispatch:
+    inputs:
+      sem_envio:
+        description: "Só testar, sem mandar e-mail"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar editais (PNCP + TCE-RS) e avisar
+        env:
+          EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
+          GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
+          GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 radar.py ${{ inputs.sem_envio && '--sem-envio' || '' }}
+      - name: Guardar histórico
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add estado resultados
+          git diff --cached --quiet || git commit -m "Radar $(date +%Y-%m-%d)"
+          git push

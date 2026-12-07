@@ -1,0 +1,8 @@
+CD_ORGAO;NM_ORGAO;NR_LICITACAO;ANO_LICITACAO;CD_TIPO_MODALIDADE;CD_TIPO_FASE_ATUAL;BL_LICITACAO_SIGILOSA;DT_ABERTURA;DS_OBJETO;VL_LICITACAO;LINK_LICITACON_CIDADAO
+1;PM DE EXEMPLO A;10;2099;PRE;EPU;N;2099-12-20;Registro de preços para aquisição de uniformes escolares e camisetas;120000.50;
+2;PM DE EXEMPLO B;11;2099;PRE;EPU;N;2099-12-21;Aquisição de gêneros alimentícios para merenda escolar;300000;
+3;PM DE EXEMPLO B;12;2099;PRE;EPU;N;2099-12-21;Contratação de empresa para pavimentação e calçamento;900000;
+4;PM DE EXEMPLO C;13;2099;PRE;EPU;N;2099-12-21;Serviço de locação de veículos;10000;
+5;PM DE EXEMPLO D;14;2099;PDE;EPU;N;2099-12-22;Contratação de serviços de confecção e bordado de jalecos;45000;
+6;PM DE EXEMPLO E;15;2099;PRE;ENC;N;2099-12-22;uniformes;1;
+7;PM DE EXEMPLO F;16;2099;PRE;EPU;N;2099-12-22;Recuperação da malha viária urbana;1;
