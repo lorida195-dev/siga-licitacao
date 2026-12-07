@@ -1,6 +1,6 @@
 # Radar de licitações
 
-Robô que roda todo dia às 7h (Brasília) no GitHub Actions, procura editais novos e manda um resumo por e-mail.
+Robô que roda todo dia às 7h (Brasília) no GitHub Actions, procura editais novos e manda um resumo por e-mail. A execução leva uns 25 minutos, porque o arquivo do TCE-RS é grande (cerca de 290 MB).
 
 **Fontes**
 - PNCP: API oficial de consulta (`/contratacoes/publicacao`), editais publicados nos últimos dias, nas modalidades escolhidas.

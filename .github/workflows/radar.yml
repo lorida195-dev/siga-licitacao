@@ -21,23 +21,32 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Baixar dados abertos do TCE-RS (arquivo grande, ~20 min)
+        continue-on-error: true
+        run: |
+          mkdir -p dados
+          curl -fsSL --retry 3 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
+          unzip -o -j -C tce.zip 'licitacao.csv' -d dados
+          ls -la dados
       - name: Buscar editais (PNCP + TCE-RS) e avisar
         env:
           EMAIL_DESTINO: ${{ secrets.EMAIL_DESTINO }}
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 -u radar.py ${{ inputs.sem_envio && '--sem-envio' || '' }}
+        run: |
+          if [ -f dados/licitacao.csv ]; then TCE="--tce-csv dados/licitacao.csv"; else TCE="--sem-tce"; echo "TCE-RS não baixou hoje"; fi
+          python3 -u radar.py $TCE ${{ inputs.sem_envio && '--sem-envio' || '' }}
       - name: Guardar histórico
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git add estado resultados
           git diff --cached --quiet || git commit -m "Radar $(date +%Y-%m-%d)"
-          git push
+          git pull --rebase -q && git push
