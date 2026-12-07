@@ -33,7 +33,7 @@ jobs:
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 radar.py ${{ inputs.sem_envio && '--sem-envio' || '' }}
+        run: python3 -u radar.py ${{ inputs.sem_envio && '--sem-envio' || '' }}
       - name: Guardar histórico
         run: |
           git config user.name "radar-bot"

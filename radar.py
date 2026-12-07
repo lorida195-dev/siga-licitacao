@@ -24,6 +24,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import zipfile
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from email.mime.application import MIMEApplication
 from email.mime.multipart import MIMEMultipart
@@ -118,7 +119,7 @@ def faixa_valor(v):
 # Fontes
 # ---------------------------------------------------------------------------
 
-def http_json(url, tentativas=4, timeout=40):
+def http_json(url, tentativas=3, timeout=30):
     for t in range(1, tentativas + 1):
         try:
             req = urllib.request.Request(url, headers=UA)
@@ -149,9 +150,8 @@ def buscar_pncp(perfil, hoje):
     base = "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao"
     ini = (hoje - timedelta(days=max(1, perfil.get("dias_janela", 2)) - 1)).strftime("%Y%m%d")
     fim = hoje.strftime("%Y%m%d")
-    saida = []
-    for mod in perfil.get("modalidades_pncp", [6, 8]):
-        pagina, total_pag, n = 1, 1, 0
+    def uma_modalidade(mod):
+        saida, pagina, total_pag, n, t0 = [], 1, 1, 0, time.time()
         while pagina <= total_pag and pagina <= 400:
             qs = urllib.parse.urlencode({
                 "dataInicial": ini, "dataFinal": fim, "codigoModalidadeContratacao": mod,
@@ -161,6 +161,8 @@ def buscar_pncp(perfil, hoje):
             if not js:
                 break
             total_pag = js.get("totalPaginas") or 1
+            if pagina == 1:
+                print(f"  PNCP modalidade {mod}: {js.get('totalRegistros')} registros em {total_pag} páginas", flush=True)
             for it in js.get("data") or []:
                 n += 1
                 org = it.get("orgaoEntidade") or {}
@@ -184,8 +186,11 @@ def buscar_pncp(perfil, hoje):
                     "sistema": it.get("linkSistemaOrigem") or "",
                 })
             pagina += 1
-            time.sleep(0.4)
-        print(f"  PNCP modalidade {mod} ({MODALIDADES_PNCP.get(mod, mod)}): {n} publicações")
+        print(f"  PNCP modalidade {mod} ({MODALIDADES_PNCP.get(mod, mod)}): {n} publicações em {time.time() - t0:.0f}s", flush=True)
+        return saida
+
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        saida = [i for lote in ex.map(uma_modalidade, perfil.get("modalidades_pncp", [6, 8])) for i in lote]
     return saida
 
 
@@ -196,7 +201,7 @@ def abrir_csv_tce(origem):
     else:
         ano = date.today().year
         url = f"https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/{ano}.csv.zip"
-        print(f"  baixando {url}")
+        print(f"  baixando {url}", flush=True)
         req = urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"]})
         for t in range(1, 4):
             try:
