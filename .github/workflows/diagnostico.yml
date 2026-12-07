@@ -1,0 +1,20 @@
+name: Diagnóstico das fontes
+
+on:
+  workflow_dispatch:
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Tempo de resposta do PNCP e do TCE-RS
+        run: |
+          D=$(TZ=America/Sao_Paulo date +%Y%m%d)
+          for M in 6 8; do
+            curl -s -o /tmp/p.json -m 60 -w "PNCP mod $M: HTTP %{http_code} em %{time_total}s, %{size_download} bytes\n" "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao?dataInicial=$D&dataFinal=$D&codigoModalidadeContratacao=$M&pagina=1&tamanhoPagina=50" || echo "PNCP mod $M falhou"
+            python3 -c "import json;d=json.load(open('/tmp/p.json'));print('  totalRegistros',d.get('totalRegistros'),'totalPaginas',d.get('totalPaginas'))" || head -c 300 /tmp/p.json
+          done
+          curl -s -o /dev/null -m 60 -I -w "TCE-RS zip: HTTP %{http_code} em %{time_total}s\n" "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip" || echo "TCE HEAD falhou"
+          curl -sI -m 60 "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip" | grep -i -E "content-length|last-modified" || true
+          curl -s -o /tmp/t.zip -m 400 -w "TCE-RS download: %{size_download} bytes em %{time_total}s (%{speed_download} B/s)\n" "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip" || echo "TCE download falhou/expirou"
