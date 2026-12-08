@@ -472,6 +472,24 @@ def main(argv):
     elif not novos:
         print("Nenhum edital novo no perfil hoje.")
 
+    # Lista acumulada de editais abertos no perfil (o app Radar lê esta lista)
+    abertos_p = RESULTADOS / "abertos.json"
+    try:
+        anteriores = json.loads(abertos_p.read_text(encoding="utf-8")).get("itens", [])
+    except Exception:
+        anteriores = []
+    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa"]
+    junt = {a["id"]: a for a in anteriores}
+    for i in filtrados:
+        junt[i["id"]] = {c: (i.get(c)[:600] if c == "objeto" else i.get(c)) for c in campos}
+        junt[i["id"]].setdefault("visto", hoje.isoformat())
+        if i["id"] in {a["id"] for a in anteriores}:
+            junt[i["id"]]["visto"] = next(a.get("visto") for a in anteriores if a["id"] == i["id"]) or hoje.isoformat()
+    vivos = [a for a in junt.values() if ((a.get("encerramento") or a.get("abertura") or "9999")[:10] >= hoje.isoformat())]
+    vivos.sort(key=lambda a: (0 if a.get("compat") == "direta" else 1, a.get("encerramento") or "9999"))
+    abertos_p.write_text(json.dumps({"atualizado": datetime.now(FUSO).isoformat(timespec="minutes"), "itens": vivos}, ensure_ascii=False), encoding="utf-8")
+    print(f"Editais abertos no perfil (lista do app): {len(vivos)}")
+
     agora = hoje.isoformat()
     for i in filtrados:
         vistos.setdefault(i["id"], agora)

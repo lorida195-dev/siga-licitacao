@@ -31,7 +31,7 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p dados
-          curl -fsSL --retry 3 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
+          curl -fsSL -A "Mozilla/5.0 (radar-licitacoes)" --retry 5 --retry-all-errors --retry-delay 60 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
           unzip -o -j -C tce.zip 'licitacao.csv' -d dados
           ls -la dados
       - name: Buscar editais (PNCP + TCE-RS) e avisar
