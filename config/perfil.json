@@ -1,24 +1,30 @@
 {
   "_ajuda": "Perfil de busca do robô. Edite este arquivo no GitHub para mudar o que é procurado. Termos são comparados sem acento e por palavra inteira (aceita plural com s).",
-
   "nome_perfil": "Radar de licitações",
-
-  "fontes": { "pncp": true, "tce_rs": true },
-
+  "fontes": {
+    "pncp": true,
+    "tce_rs": true
+  },
   "ufs": [],
-  "ufs_prioritarias": ["SC", "PR", "RS"],
-
-  "modalidades_pncp": [4, 5, 6, 7, 8, 12],
-
+  "ufs_prioritarias": [
+    "SC",
+    "PR",
+    "RS"
+  ],
+  "modalidades_pncp": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    12
+  ],
   "valor_minimo": 0,
   "valor_maximo": null,
   "incluir_sem_valor": true,
-
   "tipo_objeto": "todos",
-
   "dias_janela": 2,
   "maximo_no_email": 150,
-
   "palavras_excluir": [
     "locacao de veiculo",
     "locacao de veiculos",
@@ -30,77 +36,294 @@
     "alienacao de bens",
     "malha viaria",
     "faixa de pedestre",
-    "faixa de dominio"
+    "faixa de dominio",
+    "papel toalha",
+    "papel-toalha",
+    "toalha de papel",
+    "toalhas de papel",
+    "reforma e ampliacao",
+    "execucao da reforma",
+    "execucao de obra",
+    "construcao de"
   ],
-
   "grupos": [
     {
       "nome": "Confecção e vestuário",
       "compatibilidade": "direta",
       "termos": [
-        "uniforme", "uniformes", "fardamento", "farda", "vestuario", "vestimenta", "roupa profissional", "roupas profissionais",
-        "camiseta", "camisa", "camisa polo", "blusa", "bata", "baby look", "regata", "agasalho", "abrigo esportivo",
-        "calca", "bermuda", "short", "shorts", "saia", "legging", "calcao", "jaqueta", "blusao", "moletom", "casaco",
-        "jaleco", "pijama cirurgico", "conjunto cirurgico", "avental", "scrub", "gandola", "macacao", "guarda-po", "dolma",
-        "colete", "bone", "touca", "gorro", "chapeu", "gravata", "lenco", "bandana", "mangote", "capa de chuva",
-        "confeccao", "costura", "faccao", "bordado", "serigrafia", "sublimacao", "estamparia", "silk", "indumentaria",
-        "kit escolar", "campo cirurgico", "campo operatorio", "artigos texteis", "material textil", "materiais texteis"
+        "uniforme",
+        "uniformes",
+        "fardamento",
+        "farda",
+        "vestuario",
+        "vestimenta",
+        "roupa profissional",
+        "roupas profissionais",
+        "camiseta",
+        "camisa",
+        "camisa polo",
+        "blusa",
+        "bata",
+        "baby look",
+        "regata",
+        "agasalho",
+        "abrigo esportivo",
+        "calca",
+        "bermuda",
+        "short",
+        "shorts",
+        "saia",
+        "legging",
+        "calcao",
+        "jaqueta",
+        "blusao",
+        "moletom",
+        "casaco",
+        "jaleco",
+        "pijama cirurgico",
+        "conjunto cirurgico",
+        "avental",
+        "scrub",
+        "gandola",
+        "macacao",
+        "guarda-po",
+        "dolma",
+        "colete",
+        "bone",
+        "touca",
+        "gorro",
+        "chapeu",
+        "gravata",
+        "lenco",
+        "bandana",
+        "mangote",
+        "capa de chuva",
+        "confeccao",
+        "costura",
+        "faccao",
+        "bordado",
+        "serigrafia",
+        "sublimacao",
+        "estamparia",
+        "silk",
+        "indumentaria",
+        "campo cirurgico",
+        "campo operatorio",
+        "artigos texteis",
+        "material textil",
+        "materiais texteis",
+        "kit uniforme",
+        "kit de uniforme",
+        "kits de uniforme"
       ]
     },
     {
       "nome": "Tecidos, aviamentos, cama/mesa/banho",
       "compatibilidade": "direta",
       "termos": [
-        "tecido", "tecidos", "brim", "sarja", "malha pv", "malha pa", "malha fria", "malha penteada", "malha piquet",
-        "ribana", "helanca", "tactel", "oxford", "microfibra", "jeans", "aviamento", "aviamentos", "armarinho",
-        "linha de costura", "ziper", "botoes", "elastico", "enxoval", "lencol", "lencois", "fronha", "cobertor",
-        "edredom", "travesseiro", "toalha", "roupa de cama", "cama mesa e banho", "cortina", "colchonete", "meia", "meias"
+        "tecido",
+        "tecidos",
+        "brim",
+        "sarja",
+        "malha pv",
+        "malha pa",
+        "malha fria",
+        "malha penteada",
+        "malha piquet",
+        "ribana",
+        "helanca",
+        "tactel",
+        "oxford",
+        "microfibra",
+        "jeans",
+        "aviamento",
+        "aviamentos",
+        "armarinho",
+        "linha de costura",
+        "ziper",
+        "botoes",
+        "elastico",
+        "enxoval",
+        "lencol",
+        "lencois",
+        "fronha",
+        "cobertor",
+        "edredom",
+        "travesseiro",
+        "toalha",
+        "roupa de cama",
+        "cama mesa e banho",
+        "cortina",
+        "colchonete",
+        "meia",
+        "meias"
       ]
     },
     {
       "nome": "Calçados",
       "compatibilidade": "direta",
-      "termos": ["calcado", "calcados", "tenis", "sapato", "botina", "bota", "sandalia", "chinelo"]
+      "termos": [
+        "calcado",
+        "calcados",
+        "tenis",
+        "sapato",
+        "botina",
+        "bota",
+        "sandalia",
+        "chinelo"
+      ]
     },
     {
       "nome": "Impressão e material publicitário",
       "compatibilidade": "analisar",
-      "termos": ["banner", "faixa impressa", "faixas impressas", "adesivo", "adesivos", "material grafico", "impressao grafica", "folder", "panfleto", "cartaz", "material publicitario", "plotagem", "lona impressa"]
+      "termos": [
+        "banner",
+        "faixa impressa",
+        "faixas impressas",
+        "adesivo",
+        "adesivos",
+        "material grafico",
+        "impressao grafica",
+        "folder",
+        "panfleto",
+        "cartaz",
+        "material publicitario",
+        "plotagem",
+        "lona impressa"
+      ]
     },
     {
       "nome": "Alimentos e bufê",
       "compatibilidade": "analisar",
-      "termos": ["genero alimenticio", "generos alimenticios", "alimentacao escolar", "merenda", "coffee break", "buffet", "bufe", "kit lanche", "lanche", "lanches", "racao", "cesta basica", "cestas basicas", "refeicao", "refeicoes", "hortifrutigranjeiros", "panificacao"]
+      "termos": [
+        "genero alimenticio",
+        "generos alimenticios",
+        "alimentacao escolar",
+        "merenda",
+        "coffee break",
+        "buffet",
+        "bufe",
+        "kit lanche",
+        "lanche",
+        "lanches",
+        "racao",
+        "cesta basica",
+        "cestas basicas",
+        "refeicao",
+        "refeicoes",
+        "hortifrutigranjeiros",
+        "panificacao"
+      ]
     },
     {
       "nome": "Construção e material elétrico",
       "compatibilidade": "analisar",
-      "termos": ["material de construcao", "materiais de construcao", "material eletrico", "materiais eletricos", "material hidraulico", "ferragens", "ferramenta", "ferramentas", "cimento", "tinta", "tintas", "lampada", "lampadas", "fios e cabos"]
+      "termos": [
+        "material de construcao",
+        "materiais de construcao",
+        "material eletrico",
+        "materiais eletricos",
+        "material hidraulico",
+        "ferragens",
+        "ferramenta",
+        "ferramentas",
+        "cimento",
+        "tinta",
+        "tintas",
+        "lampada",
+        "lampadas",
+        "fios e cabos"
+      ]
     },
     {
       "nome": "Veículos e autopeças",
       "compatibilidade": "analisar",
-      "termos": ["pecas automotivas", "autopecas", "pecas para veiculos", "pecas e acessorios", "manutencao de veiculos", "manutencao preventiva e corretiva de veiculos", "manutencao mecanica", "motocicleta", "motocicletas", "aquisicao de veiculo", "aquisicao de veiculos", "baterias automotivas", "pneus"]
+      "termos": [
+        "pecas automotivas",
+        "autopecas",
+        "pecas para veiculos",
+        "pecas e acessorios",
+        "manutencao de veiculos",
+        "manutencao preventiva e corretiva de veiculos",
+        "manutencao mecanica",
+        "motocicleta",
+        "motocicletas",
+        "aquisicao de veiculo",
+        "aquisicao de veiculos",
+        "baterias automotivas",
+        "pneus"
+      ]
     },
     {
       "nome": "Eletrônicos e eletrodomésticos",
       "compatibilidade": "analisar",
-      "termos": ["eletrodomestico", "eletrodomesticos", "eletroeletronico", "eletroeletronicos", "aparelho celular", "aparelhos celulares", "aparelho telefonico", "audio e video", "televisor", "televisores", "refrigerador", "geladeira", "fogao", "micro-ondas", "ventilador", "ventiladores", "bebedouro", "bebedouros"]
+      "termos": [
+        "eletrodomestico",
+        "eletrodomesticos",
+        "eletroeletronico",
+        "eletroeletronicos",
+        "aparelho celular",
+        "aparelhos celulares",
+        "aparelho telefonico",
+        "audio e video",
+        "televisor",
+        "televisores",
+        "refrigerador",
+        "geladeira",
+        "fogao",
+        "micro-ondas",
+        "ventilador",
+        "ventiladores",
+        "bebedouro",
+        "bebedouros"
+      ]
     },
     {
       "nome": "Limpeza, uso pessoal e outros",
       "compatibilidade": "analisar",
-      "termos": ["saneante", "saneantes", "material de limpeza", "produtos de limpeza", "domissanitario", "domissanitarios", "material de higiene", "utensilios domesticos", "copa e cozinha", "camping", "barraca", "oculos", "relogio", "relogios"]
+      "termos": [
+        "saneante",
+        "saneantes",
+        "material de limpeza",
+        "produtos de limpeza",
+        "domissanitario",
+        "domissanitarios",
+        "material de higiene",
+        "utensilios domesticos",
+        "copa e cozinha",
+        "camping",
+        "barraca",
+        "oculos",
+        "relogio",
+        "relogios"
+      ]
     },
     {
       "nome": "Software",
       "compatibilidade": "analisar",
-      "termos": ["desenvolvimento de software", "desenvolvimento de sistema", "desenvolvimento de sistemas", "programa de computador", "aplicativo movel", "sistema web"]
+      "termos": [
+        "desenvolvimento de software",
+        "desenvolvimento de sistema",
+        "desenvolvimento de sistemas",
+        "programa de computador",
+        "aplicativo movel",
+        "sistema web"
+      ]
     },
     {
       "nome": "EPI",
       "compatibilidade": "analisar",
-      "termos": ["epi", "epis", "equipamento de protecao individual", "equipamentos de protecao individual", "luva", "luvas", "vestimenta antichama", "roupa de alta visibilidade", "colete refletivo"]
+      "termos": [
+        "epi",
+        "epis",
+        "equipamento de protecao individual",
+        "equipamentos de protecao individual",
+        "luva",
+        "luvas",
+        "vestimenta antichama",
+        "roupa de alta visibilidade",
+        "colete refletivo"
+      ]
     }
   ]
 }
