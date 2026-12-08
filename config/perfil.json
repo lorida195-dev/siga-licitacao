@@ -44,7 +44,23 @@
     "reforma e ampliacao",
     "execucao da reforma",
     "execucao de obra",
-    "construcao de"
+    "construcao de",
+    "protese",
+    "proteses",
+    "protese dentaria",
+    "proteses dentarias",
+    "letreiro",
+    "moveis planejados",
+    "placa alusiva",
+    "colete balistico",
+    "coletes balisticos",
+    "papel de parede",
+    "jornal informativo",
+    "lona para empena",
+    "toalha umedecida",
+    "toalhas umedecidas",
+    "tubo de aco",
+    "com costura classe"
   ],
   "grupos": [
     {
@@ -98,8 +114,6 @@
         "bandana",
         "mangote",
         "capa de chuva",
-        "confeccao",
-        "costura",
         "faccao",
         "bordado",
         "serigrafia",
@@ -114,7 +128,20 @@
         "materiais texteis",
         "kit uniforme",
         "kit de uniforme",
-        "kits de uniforme"
+        "kits de uniforme",
+        "confeccao de uniformes",
+        "confeccao de uniforme",
+        "confeccao de roupas",
+        "confeccao de vestuario",
+        "confeccao de pecas",
+        "confeccao de camisetas",
+        "confeccao de jalecos",
+        "confeccao de fardamento",
+        "servicos de confeccao",
+        "servico de confeccao",
+        "servico de costura",
+        "servicos de costura",
+        "costura industrial"
       ]
     },
     {
@@ -140,23 +167,29 @@
         "aviamentos",
         "armarinho",
         "linha de costura",
-        "ziper",
-        "botoes",
-        "elastico",
         "enxoval",
         "lencol",
-        "lencois",
         "fronha",
         "cobertor",
         "edredom",
         "travesseiro",
-        "toalha",
         "roupa de cama",
         "cama mesa e banho",
         "cortina",
         "colchonete",
-        "meia",
-        "meias"
+        "toalha de banho",
+        "toalhas de banho",
+        "toalha de rosto",
+        "toalhas de rosto",
+        "toalha de mesa",
+        "meias esportivas",
+        "meia esportiva",
+        "meia escolar",
+        "meias escolares",
+        "lencois de",
+        "lencois hospitalares",
+        "jogo de lencol",
+        "jogos de lencol"
       ]
     },
     {
@@ -168,9 +201,12 @@
         "tenis",
         "sapato",
         "botina",
-        "bota",
         "sandalia",
-        "chinelo"
+        "chinelo",
+        "bota de seguranca",
+        "botas de seguranca",
+        "botas",
+        "calcado de seguranca"
       ]
     },
     {
