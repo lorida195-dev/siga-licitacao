@@ -479,7 +479,12 @@ def main(argv):
     except Exception:
         anteriores = []
     campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa"]
-    junt = {a["id"]: a for a in anteriores}
+    junt = {}
+    for a in anteriores:  # reclassifica com o perfil atual (palavras e exclusões podem ter mudado)
+        c = cls.classificar(a.get("objeto", ""))
+        if c:
+            a.update(compat=c["compat"], grupos=c["grupos"])
+            junt[a["id"]] = a
     for i in filtrados:
         junt[i["id"]] = {c: (i.get(c)[:600] if c == "objeto" else i.get(c)) for c in campos}
         junt[i["id"]].setdefault("visto", hoje.isoformat())
