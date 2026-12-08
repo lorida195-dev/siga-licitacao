@@ -8,7 +8,7 @@ Variáveis de ambiente (segredos do GitHub):
   GMAIL_SENHA_APP      senha de app do Gmail (não é a senha normal)
 Sem os dados do Gmail, o resumo vira uma issue no repositório (o GitHub avisa por e-mail).
 
-Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho]
+Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho] [--sem-itens]
 """
 import csv
 import io
@@ -192,6 +192,49 @@ def buscar_pncp(perfil, hoje):
     with ThreadPoolExecutor(max_workers=3) as ex:
         saida = [i for lote in ex.map(uma_modalidade, perfil.get("modalidades_pncp", [6, 8])) for i in lote]
     return saida
+
+
+def buscar_itens_pncp(abertos, caminho):
+    """Itens de cada edital PNCP da lista do app (API /pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/itens).
+    Guarda em resultados/itens.json; editais já baixados não são buscados de novo."""
+    try:
+        cache = json.loads(caminho.read_text(encoding="utf-8"))
+    except Exception:
+        cache = {}
+    ids = {a["id"] for a in abertos}
+    cache = {k: v for k, v in cache.items() if k in ids and v}
+    faltam = []
+    for a in abertos:
+        m = re.search(r"/editais/(\d{14})/(\d{4})/(\d+)", a.get("link") or "")
+        if a.get("fonte") == "PNCP" and m and a["id"] not in cache:
+            faltam.append((a["id"], m.groups()))
+    def um(par):
+        ident, (cnpj, ano, seq) = par
+        lista, pagina = [], 1
+        while pagina <= 10:
+            js = http_json(f"https://pncp.gov.br/api/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/itens?pagina={pagina}&tamanhoPagina=500", tentativas=2)
+            if not js or not isinstance(js, list):
+                break
+            for it in js:
+                lista.append({
+                    "n": it.get("numeroItem"),
+                    "d": (it.get("descricao") or "").strip()[:700],
+                    "q": it.get("quantidade"),
+                    "u": it.get("unidadeMedida") or "",
+                    "v": it.get("valorUnitarioEstimado"),
+                    "t": it.get("valorTotal"),
+                })
+            if len(js) < 500:
+                break
+            pagina += 1
+        return ident, lista
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for ident, lista in ex.map(um, faltam):
+            if lista:
+                cache[ident] = lista
+    caminho.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Itens do PNCP: {len(faltam)} editais consultados em {time.time() - t0:.0f}s, {len(cache)} com itens", flush=True)
 
 
 def abrir_csv_tce(origem):
@@ -494,6 +537,8 @@ def main(argv):
     vivos.sort(key=lambda a: (0 if a.get("compat") == "direta" else 1, a.get("encerramento") or "9999"))
     abertos_p.write_text(json.dumps({"atualizado": datetime.now(FUSO).isoformat(timespec="minutes"), "itens": vivos}, ensure_ascii=False), encoding="utf-8")
     print(f"Editais abertos no perfil (lista do app): {len(vivos)}")
+    if "--sem-itens" not in argv:
+        buscar_itens_pncp(vivos, RESULTADOS / "itens.json")
 
     agora = hoje.isoformat()
     for i in filtrados:
