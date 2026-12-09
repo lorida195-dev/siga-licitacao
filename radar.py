@@ -237,6 +237,38 @@ def buscar_itens_pncp(abertos, caminho):
     print(f"Itens do PNCP: {len(faltam)} editais consultados em {time.time() - t0:.0f}s, {len(cache)} com itens", flush=True)
 
 
+def buscar_docs_pncp(abertos, caminho):
+    """Lista de documentos (edital, anexos, termo de referência) de cada edital PNCP da lista do app.
+    API /pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos. Grava resultados/docs.json."""
+    alvos = []
+    for a in abertos:
+        m = re.search(r"/editais/(\d{14})/(\d{4})/(\d+)", a.get("link") or "")
+        if a.get("fonte") == "PNCP" and m:
+            alvos.append((a["id"], m.groups()))
+    def um(par):
+        ident, (cnpj, ano, seq) = par
+        js = http_json(f"https://pncp.gov.br/api/pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos", tentativas=2)
+        lista = []
+        for d in js if isinstance(js, list) else []:
+            if d.get("statusAtivo") is False:
+                continue
+            url = d.get("url") or d.get("uri") or ""
+            if not url.startswith("https://"):
+                n = d.get("sequencialDocumento")
+                url = f"https://pncp.gov.br/pncp-api/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos/{n}" if n else ""
+            if url:
+                lista.append({"t": (d.get("titulo") or "").strip()[:200], "tipo": d.get("tipoDocumentoNome") or d.get("tipoDocumentoDescricao") or "", "url": url})
+        return ident, lista
+    t0 = time.time()
+    docs = {}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for ident, lista in ex.map(um, alvos):
+            if lista:
+                docs[ident] = lista
+    caminho.write_text(json.dumps(docs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Documentos do PNCP: {len(alvos)} editais consultados em {time.time() - t0:.0f}s, {len(docs)} com documentos", flush=True)
+
+
 def abrir_csv_tce(origem):
     """Aceita o caminho de um .csv ou baixa o .zip do ano no portal de dados abertos do TCE-RS."""
     if origem:
@@ -539,6 +571,7 @@ def main(argv):
     print(f"Editais abertos no perfil (lista do app): {len(vivos)}")
     if "--sem-itens" not in argv:
         buscar_itens_pncp(vivos, RESULTADOS / "itens.json")
+        buscar_docs_pncp(vivos, RESULTADOS / "docs.json")
 
     agora = hoje.isoformat()
     for i in filtrados:
