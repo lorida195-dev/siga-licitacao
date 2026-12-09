@@ -260,7 +260,7 @@ def buscar_docs_pncp(abertos, caminho):
                 lista.append({"t": (d.get("titulo") or "").strip()[:200], "tipo": d.get("tipoDocumentoNome") or d.get("tipoDocumentoDescricao") or "", "url": url})
         return ident, lista
     t0 = time.time()
-    docs = {a["id"]: [{"t": "Publicação no DOM/SC", "tipo": "Aviso", "url": a["pdf"]}] for a in abertos if a.get("pdf", "").startswith("https://")}
+    docs = {a["id"]: [{"t": "Publicação no DOM/SC", "tipo": "Aviso", "url": a["pdf"]}] for a in abertos if (a.get("pdf") or "").startswith("https://")}
     with ThreadPoolExecutor(max_workers=4) as ex:
         for ident, lista in ex.map(um, alvos):
             if lista:
