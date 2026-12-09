@@ -27,16 +27,14 @@ for n in z.namelist()[:10]:
 n = z.namelist()[0]
 txt = z.read(n).decode("utf-8", "replace")
 print("INICIO\n" + txt[:3000])
-try:
-    js = json.loads(txt)
-    item = js[0] if isinstance(js, list) else js
-    print("CHAVES", list(item.keys()) if isinstance(item, dict) else type(item))
-    if isinstance(js, list):
-        print("TOTAL", len(js))
-        for it in js[:200]:
-            s = json.dumps(it, ensure_ascii=False)
-            if "licita" in s.lower() or "pregão" in s.lower():
-                print("EXEMPLO_LICITACAO", s[:2500])
-                break
-except Exception as e:
-    print("nao e json", e)
+import collections, re
+js = json.loads(txt)["autopublicacoes"]
+print("TOTAL", len(js))
+print("CATEGORIAS", collections.Counter(x.get("categoria") for x in js).most_common(40))
+for x in js:
+    if "licita" in (x.get("categoria") or "").lower():
+        t = re.sub(r"<[^>]+>", " ", x.get("texto") or "")
+        t = re.sub(r"\s+", " ", t)
+        print("EXEMPLO", {k: v for k, v in x.items() if k != "texto"})
+        print("TEXTO", t[:1500])
+        break
