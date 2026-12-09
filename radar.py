@@ -325,7 +325,7 @@ def buscar_domsc(perfil, hoje):
                     if x.get("categoria") not in DOMSC_CATEGORIAS:
                         continue
                     tit = (x.get("titulo") or "").strip()
-                    if re.search(r"\b(homologa|adjudica|resultado|revoga|anula|deserta|fracassad|ratifica|extrato|contrato)", tit, flags=re.I):
+                    if re.search(r"\b(homologa|adjudica|resultado|revoga|anula|deserta|fracassad|ratifica|extrato|contrato|recurso|impugna|esclarecimento|julgamento|suspens)", tit, flags=re.I):
                         continue
                     txt = _texto_html(x.get("texto"))
                     mo = re.search(r"objeto[^:]{0,40}:?\s*(.{20,400}?)(?:\.\s|;|$)", txt, flags=re.I)
