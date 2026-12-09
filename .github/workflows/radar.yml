@@ -2,7 +2,7 @@ name: Radar diário de licitações
 
 on:
   schedule:
-    - cron: "0 10 * * *" # 07:00 em Brasília, todos os dias
+    - cron: "23 8 * * *" # 05:23 em Brasília (minuto quebrado: o GitHub atrasa menos)
   workflow_dispatch:
     inputs:
       sem_envio:
