@@ -8,7 +8,7 @@ Variáveis de ambiente (segredos do GitHub):
   GMAIL_SENHA_APP      senha de app do Gmail (não é a senha normal)
 Sem os dados do Gmail, o resumo vira uma issue no repositório (o GitHub avisa por e-mail).
 
-Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho] [--sem-itens]
+Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho] [--sem-itens] [--sem-domsc]
 """
 import csv
 import io
@@ -260,13 +260,105 @@ def buscar_docs_pncp(abertos, caminho):
                 lista.append({"t": (d.get("titulo") or "").strip()[:200], "tipo": d.get("tipoDocumentoNome") or d.get("tipoDocumentoDescricao") or "", "url": url})
         return ident, lista
     t0 = time.time()
-    docs = {}
+    docs = {a["id"]: [{"t": "Publicação no DOM/SC", "tipo": "Aviso", "url": a["pdf"]}] for a in abertos if a.get("pdf", "").startswith("https://")}
     with ThreadPoolExecutor(max_workers=4) as ex:
         for ident, lista in ex.map(um, alvos):
             if lista:
                 docs[ident] = lista
     caminho.write_text(json.dumps(docs, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Documentos do PNCP: {len(alvos)} editais consultados em {time.time() - t0:.0f}s, {len(docs)} com documentos", flush=True)
+
+
+DOMSC_API = "https://dados.ciga.sc.gov.br/api/3/action/"
+DOMSC_CATEGORIAS = {"Licitações", "Edital", "Chamadas Públicas"}
+MESES_RE = r"(\d{1,2})[/.](\d{1,2})[/.](\d{4})"
+
+
+def _texto_html(h):
+    import html as _html
+    t = re.sub(r"<(script|style|head)[^>]*>.*?</\1>", " ", h or "", flags=re.S | re.I)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = _html.unescape(t).replace("\x00", " ")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _data_sessao(t):
+    """Procura a data da sessão/abertura/recebimento das propostas no texto do aviso."""
+    for m in re.finditer(r"(abertura|sess[aã]o|recebimento|propostas?|disputa|credenciamento)[^.]{0,120}?" + MESES_RE, t, flags=re.I):
+        d, mth, a = int(m.group(2)), int(m.group(3)), int(m.group(4))
+        try:
+            return date(a, mth, d).isoformat()
+        except ValueError:
+            continue
+    return ""
+
+
+def buscar_domsc(perfil, hoje):
+    """Avisos de licitação das prefeituras de SC no DOM/SC (dados abertos do consórcio CIGA)."""
+    dias = max(1, perfil.get("dias_janela", 2))
+    datas = {(hoje - timedelta(days=i)).strftime("%Y_%m_%d") for i in range(dias)}
+    pacotes = {f"domsc-publicacoes-de-{(hoje - timedelta(days=i)).strftime('%m-%Y')}" for i in range(dias)}
+    saida, t0 = [], time.time()
+    for pac in sorted(pacotes):
+        js = http_json(DOMSC_API + "package_show?id=" + pac, timeout=60)
+        if not js or not js.get("success"):
+            print(f"  DOM/SC: pacote {pac} indisponível")
+            continue
+        for res in js["result"].get("resources", []):
+            url = res.get("url") or ""
+            m = re.search(r"publicacoes_(\d{4}_\d{2}_\d{2})_", url)
+            if not m or m.group(1) not in datas:
+                continue
+            try:
+                req = urllib.request.Request(url, headers=UA)
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    z = zipfile.ZipFile(io.BytesIO(r.read()))
+            except Exception as e:
+                print(f"  DOM/SC: falhou {url}: {e}")
+                continue
+            for nome in z.namelist():
+                try:
+                    pubs = json.loads(z.read(nome).decode("utf-8", "replace")).get("autopublicacoes", [])
+                except Exception:
+                    continue
+                for x in pubs:
+                    if x.get("categoria") not in DOMSC_CATEGORIAS:
+                        continue
+                    tit = (x.get("titulo") or "").strip()
+                    if re.search(r"\b(homologa|adjudica|resultado|revoga|anula|deserta|fracassad|ratifica|extrato|contrato)", tit, flags=re.I):
+                        continue
+                    txt = _texto_html(x.get("texto"))
+                    mo = re.search(r"objeto[^:]{0,40}:?\s*(.{20,400}?)(?:\.\s|;|$)", txt, flags=re.I)
+                    objeto = (mo.group(1) if mo else txt[:400]).strip()
+                    mod = ""
+                    for k in ("Pregão Eletrônico", "Pregão Presencial", "Concorrência", "Dispensa", "Inexigibilidade", "Chamamento", "Tomada de Preços", "Credenciamento", "Leilão"):
+                        if normalizar(k) in normalizar(tit):
+                            mod = k
+                            break
+                    num = re.search(r"n[º°o.]*\s*(\d+\s*/\s*\d{4})", tit, flags=re.I)
+                    val = re.search(r"R\$\s*([\d.]+,\d{2})", txt)
+                    valor = float(val.group(1).replace(".", "").replace(",", ".")) if val else 0.0
+                    sessao = _data_sessao(txt)
+                    saida.append({
+                        "id": f"DOMSC-{x.get('codigo')}",
+                        "fonte": "DOM/SC",
+                        "objeto": f"{tit} — {objeto}"[:600],
+                        "orgao": x.get("entidade") or "",
+                        "uf": "SC",
+                        "municipio": x.get("municipio") or "",
+                        "modalidade": mod or (x.get("categoria") or ""),
+                        "numero": num.group(1).replace(" ", "") if num else "",
+                        "valor": valor,
+                        "abertura": sessao,
+                        "encerramento": sessao,
+                        "publicado": (x.get("data") or "")[:10],
+                        "situacao": "",
+                        "link": x.get("link") or "https://diariomunicipal.sc.gov.br/",
+                        "pdf": x.get("url") or "",
+                        "sistema": "",
+                    })
+    print(f"  DOM/SC: {len(saida)} avisos de licitação em {time.time() - t0:.0f}s", flush=True)
+    return saida
 
 
 def abrir_csv_tce(origem):
@@ -522,6 +614,13 @@ def main(argv):
         except Exception as e:
             print(f"  TCE-RS indisponível hoje: {e}")
 
+    if perfil["fontes"].get("dom_sc", True) and "--sem-domsc" not in argv:
+        print("Consultando DOM/SC…")
+        try:
+            brutos += buscar_domsc(perfil, hoje)
+        except Exception as e:
+            print(f"  DOM/SC indisponível hoje: {e}")
+
     unicos = {i["id"]: i for i in brutos}
     filtrados = filtrar(list(unicos.values()), perfil, cls, hoje)
     novos = [i for i in filtrados if i["id"] not in vistos]
@@ -553,7 +652,7 @@ def main(argv):
         anteriores = json.loads(abertos_p.read_text(encoding="utf-8")).get("itens", [])
     except Exception:
         anteriores = []
-    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa"]
+    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa", "publicado", "pdf"]
     junt = {}
     for a in anteriores:  # reclassifica com o perfil atual (palavras e exclusões podem ter mudado)
         c = cls.classificar(a.get("objeto", ""))
@@ -565,7 +664,13 @@ def main(argv):
         junt[i["id"]].setdefault("visto", hoje.isoformat())
         if i["id"] in {a["id"] for a in anteriores}:
             junt[i["id"]]["visto"] = next(a.get("visto") for a in anteriores if a["id"] == i["id"]) or hoje.isoformat()
-    vivos = [a for a in junt.values() if ((a.get("encerramento") or a.get("abertura") or "9999")[:10] >= hoje.isoformat())]
+    limite_sem_data = (hoje - timedelta(days=30)).isoformat()
+    def vivo(a):
+        d = (a.get("encerramento") or a.get("abertura") or "")[:10]
+        if d:
+            return d >= hoje.isoformat()
+        return (a.get("publicado") or a.get("visto") or "9999") >= limite_sem_data
+    vivos = [a for a in junt.values() if vivo(a)]
     vivos.sort(key=lambda a: (0 if a.get("compat") == "direta" else 1, a.get("encerramento") or "9999"))
     abertos_p.write_text(json.dumps({"atualizado": datetime.now(FUSO).isoformat(timespec="minutes"), "itens": vivos}, ensure_ascii=False), encoding="utf-8")
     print(f"Editais abertos no perfil (lista do app): {len(vivos)}")

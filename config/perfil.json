@@ -3,7 +3,8 @@
   "nome_perfil": "Radar de licitações",
   "fontes": {
     "pncp": true,
-    "tce_rs": true
+    "tce_rs": true,
+    "dom_sc": true
   },
   "ufs": [],
   "ufs_prioritarias": [
