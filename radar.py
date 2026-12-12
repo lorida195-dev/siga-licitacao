@@ -146,29 +146,27 @@ def http_json(url, tentativas=3, timeout=30):
 
 
 def buscar_pncp(perfil, hoje):
-    """Contratações publicadas no PNCP na janela de dias, por modalidade (API oficial de consulta)."""
-    base = "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao"
+    """PNCP, API oficial de consulta, de dois jeitos:
+    1) contratações publicadas na janela de dias (todas as UFs do perfil);
+    2) contratações com propostas ainda abertas nas UFs prioritárias (pega editais publicados antes da janela)."""
     ini = (hoje - timedelta(days=max(1, perfil.get("dias_janela", 2)) - 1)).strftime("%Y%m%d")
     fim = hoje.strftime("%Y%m%d")
-    def uma_modalidade(mod):
+    ate = (hoje + timedelta(days=90)).strftime("%Y%m%d")
+    def varrer(rotulo, base, params):
         saida, pagina, total_pag, n, t0 = [], 1, 1, 0, time.time()
         while pagina <= total_pag and pagina <= 400:
-            qs = urllib.parse.urlencode({
-                "dataInicial": ini, "dataFinal": fim, "codigoModalidadeContratacao": mod,
-                "pagina": pagina, "tamanhoPagina": 50,
-            })
+            qs = urllib.parse.urlencode({**params, "pagina": pagina, "tamanhoPagina": 50})
             js = http_json(f"{base}?{qs}")
             if not js:
                 break
             total_pag = js.get("totalPaginas") or 1
-            if pagina == 1:
-                print(f"  PNCP modalidade {mod}: {js.get('totalRegistros')} registros em {total_pag} páginas", flush=True)
             for it in js.get("data") or []:
                 n += 1
                 org = it.get("orgaoEntidade") or {}
                 uni = it.get("unidadeOrgao") or {}
                 cnpj, ano, seq = org.get("cnpj"), it.get("anoCompra"), it.get("sequencialCompra")
                 link = f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{seq}" if cnpj and ano and seq else (it.get("linkSistemaOrigem") or "https://pncp.gov.br/app/editais")
+                mod = params.get("codigoModalidadeContratacao")
                 saida.append({
                     "id": "PNCP-" + (it.get("numeroControlePNCP") or f"{cnpj}-{ano}-{seq}"),
                     "fonte": "PNCP",
@@ -186,11 +184,17 @@ def buscar_pncp(perfil, hoje):
                     "sistema": it.get("linkSistemaOrigem") or "",
                 })
             pagina += 1
-        print(f"  PNCP modalidade {mod} ({MODALIDADES_PNCP.get(mod, mod)}): {n} publicações em {time.time() - t0:.0f}s", flush=True)
+        print(f"  PNCP {rotulo}: {n} registros em {time.time() - t0:.0f}s", flush=True)
         return saida
-
+    tarefas = []
+    for mod in perfil.get("modalidades_pncp", [6, 8]):
+        tarefas.append((f"publicadas mod {mod}", "https://pncp.gov.br/api/consulta/v1/contratacoes/publicacao",
+                        {"dataInicial": ini, "dataFinal": fim, "codigoModalidadeContratacao": mod}))
+        for uf in perfil.get("ufs_prioritarias") or []:
+            tarefas.append((f"abertas {uf} mod {mod}", "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta",
+                            {"dataFinal": ate, "codigoModalidadeContratacao": mod, "uf": uf}))
     with ThreadPoolExecutor(max_workers=3) as ex:
-        saida = [i for lote in ex.map(uma_modalidade, perfil.get("modalidades_pncp", [6, 8])) for i in lote]
+        saida = [i for lote in ex.map(lambda t: varrer(*t), tarefas) for i in lote]
     return saida
 
 
