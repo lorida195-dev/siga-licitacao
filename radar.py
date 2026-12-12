@@ -8,7 +8,7 @@ Variáveis de ambiente (segredos do GitHub):
   GMAIL_SENHA_APP      senha de app do Gmail (não é a senha normal)
 Sem os dados do Gmail, o resumo vira uma issue no repositório (o GitHub avisa por e-mail).
 
-Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho] [--sem-itens] [--sem-domsc]
+Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho] [--tce-itens caminho] [--sem-itens] [--sem-domsc]
 """
 import csv
 import io
@@ -193,6 +193,66 @@ def buscar_pncp(perfil, hoje):
         saida = [i for lote in ex.map(uma_modalidade, perfil.get("modalidades_pncp", [6, 8])) for i in lote]
     return saida
 
+
+
+def buscar_itens_tce(abertos, caminho, csv_itens):
+    """Itens dos editais do TCE-RS a partir do item.csv do mesmo zip do LicitaCon. Junta em resultados/itens.json."""
+    p = Path(csv_itens)
+    if not p.exists():
+        print("Itens do TCE-RS: item.csv não veio hoje", flush=True)
+        return
+    try:
+        cache = json.loads(caminho.read_text(encoding="utf-8"))
+    except Exception:
+        cache = {}
+    alvo = {a["id"] for a in abertos if a.get("fonte") == "TCE-RS"}
+    if not alvo:
+        return
+    csv.field_size_limit(10_000_000)
+    bruto = p.read_bytes()
+    texto = None
+    for enc in ("utf-8-sig", "latin-1"):
+        try:
+            texto = bruto.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    del bruto
+    sep = ";" if texto[:5000].count(";") > texto[:5000].count(",") else ","
+    leitor = csv.DictReader(io.StringIO(texto), delimiter=sep)
+    cols = leitor.fieldnames or []
+    print(f"Itens do TCE-RS: colunas {cols[:30]}", flush=True)
+    def pega(l, *nomes):
+        for n in nomes:
+            v = l.get(n)
+            if v not in (None, ""):
+                return v.strip()
+        return ""
+    def num(v):
+        try:
+            return float(v.replace(",", "."))
+        except Exception:
+            return None
+    novos, lidas = {}, 0
+    for l in leitor:
+        lidas += 1
+        ident = f'TCERS-{l.get("CD_ORGAO")}-{l.get("NR_LICITACAO")}-{l.get("ANO_LICITACAO")}-{l.get("CD_TIPO_MODALIDADE")}'
+        if ident not in alvo:
+            continue
+        lote = pega(l, "NR_LOTE")
+        n = pega(l, "NR_ITEM", "NR_ITEM_ORIGINAL")
+        novos.setdefault(ident, []).append({
+            "n": (f"{lote}.{n}" if lote and lote not in ("0", "1") else n) or len(novos.get(ident, [])) + 1,
+            "d": pega(l, "DS_ITEM", "DS_ITEM_LOTE", "DS_OBJETO")[:700],
+            "q": num(pega(l, "QT_ITENS", "QT_ITEM", "QT_ESTIMADA")),
+            "u": pega(l, "SG_UNIDADE_MEDIDA", "DS_UNIDADE_MEDIDA", "NM_UNIDADE_MEDIDA"),
+            "v": num(pega(l, "VL_UNITARIO_ESTIMADO", "VL_ITEM_UNITARIO_ESTIMADO", "VL_UNITARIO")),
+            "t": num(pega(l, "VL_TOTAL_ESTIMADO", "VL_ITEM_TOTAL_ESTIMADO", "VL_TOTAL")),
+        })
+    for k, v in novos.items():
+        cache[k] = v[:1500]
+    caminho.write_text(json.dumps(cache, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Itens do TCE-RS: {lidas} linhas lidas, {len(novos)} de {len(alvo)} editais com itens", flush=True)
 
 def buscar_itens_pncp(abertos, caminho):
     """Itens de cada edital PNCP da lista do app (API /pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/itens).
@@ -391,6 +451,13 @@ def abrir_csv_tce(origem):
     return dados.decode("latin-1", "replace")
 
 
+def municipio_do_orgao(nome):
+    m = re.match(r"^(?:PM|CM|PREFEITURA MUNICIPAL|C[AÂ]MARA MUNICIPAL(?: DE VEREADORES)?)\s+DE\s+(.+)$", nome.strip(), re.I)
+    if not m:
+        return ""
+    return " ".join(w if w in ("de", "da", "do", "das", "dos", "e") else w.capitalize() for w in m.group(1).lower().split())
+
+
 def buscar_tce(hoje, origem=None):
     csv.field_size_limit(10_000_000)
     texto = abrir_csv_tce(origem)
@@ -420,7 +487,7 @@ def buscar_tce(hoje, origem=None):
             "objeto": (l.get("DS_OBJETO") or "").strip(),
             "orgao": (l.get("NM_ORGAO") or "").strip(),
             "uf": "RS",
-            "municipio": "",
+            "municipio": municipio_do_orgao(l.get("NM_ORGAO") or ""),
             "modalidade": MODALIDADES_TCE.get(mod, mod),
             "numero": f'{l.get("NR_LICITACAO")}/{l.get("ANO_LICITACAO")}',
             "valor": valor,
@@ -676,6 +743,11 @@ def main(argv):
     print(f"Editais abertos no perfil (lista do app): {len(vivos)}")
     if "--sem-itens" not in argv:
         buscar_itens_pncp(vivos, RESULTADOS / "itens.json")
+        if "--tce-itens" in argv:
+            try:
+                buscar_itens_tce(vivos, RESULTADOS / "itens.json", argv[argv.index("--tce-itens") + 1])
+            except Exception as e:
+                print(f"  itens do TCE-RS falharam: {e}")
         buscar_docs_pncp(vivos, RESULTADOS / "docs.json")
 
     agora = hoje.isoformat()

@@ -32,7 +32,9 @@ jobs:
         run: |
           mkdir -p dados
           curl -fsSL --retry 6 --retry-all-errors --retry-delay 120 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
+          unzip -l tce.zip
           unzip -o -j -C tce.zip 'licitacao.csv' -d dados
+          unzip -o -j -C tce.zip 'item.csv' -d dados || echo "sem item.csv no zip"
           ls -la dados
       - name: Buscar editais (PNCP + TCE-RS) e avisar
         env:
@@ -42,6 +44,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -f dados/licitacao.csv ]; then TCE="--tce-csv dados/licitacao.csv"; else TCE="--sem-tce"; echo "TCE-RS não baixou hoje"; fi
+          if [ -f dados/item.csv ]; then TCE="$TCE --tce-itens dados/item.csv"; fi
           python3 -u radar.py $TCE ${{ inputs.sem_envio && '--sem-envio' || '' }}
       - name: Guardar histórico
         run: |
