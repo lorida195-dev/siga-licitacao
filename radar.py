@@ -338,8 +338,9 @@ def sid_texto(ident):
 
 
 def extrair_textos(abertos, docs_p, pasta, perfil):
-    """Baixa o PDF principal de cada edital (PNCP/DOM-SC) e guarda o texto em resultados/textos/<id>.txt.gz,
-    para o app abrir a "Leitura do edital" sem o usuário baixar nada. Usa pdftotext (poppler-utils)."""
+    """Baixa o PDF principal de cada edital (PNCP/DOM-SC) e guarda o texto em resultados/textos/<id>.txt,
+    para o app abrir a "Leitura do edital" sem o usuário baixar nada. Usa pdftotext (poppler-utils).
+    (O app só serve arquivos .txt, por isso o texto fica sem compressão.)"""
     import gzip, shutil, subprocess, tempfile
     if not shutil.which("pdftotext"):
         print("Textos dos editais: pdftotext não instalado", flush=True)
@@ -363,10 +364,12 @@ def extrair_textos(abertos, docs_p, pasta, perfil):
         if peso(lista[0]) < 9:
             alvo[sid_texto(a["id"])] = lista[0]["url"]
     pasta.mkdir(parents=True, exist_ok=True)
-    for f in pasta.glob("*.txt.gz"):
-        if f.name[:-7] not in alvo:
+    for f in pasta.glob("*.txt.gz"):  # formato antigo
+        f.unlink()
+    for f in pasta.glob("*.txt"):
+        if f.name[:-4] not in alvo:
             f.unlink()
-    faltam = [(k, u) for k, u in alvo.items() if not (pasta / f"{k}.txt.gz").exists()]
+    faltam = [(k, u) for k, u in alvo.items() if not (pasta / f"{k}.txt").exists()]
     def um(par):
         k, url = par
         try:
@@ -384,7 +387,7 @@ def extrair_textos(abertos, docs_p, pasta, perfil):
             txt = re.sub(r"\n{3,}", "\n\n", txt).strip()
             if len(txt) < 200:
                 return k, False
-            (pasta / f"{k}.txt.gz").write_bytes(gzip.compress(txt[:400_000].encode("utf-8"), 9))
+            (pasta / f"{k}.txt").write_text(txt[:400_000], encoding="utf-8")
             return k, True
         except Exception:
             return k, False
@@ -393,7 +396,7 @@ def extrair_textos(abertos, docs_p, pasta, perfil):
     with ThreadPoolExecutor(max_workers=4) as ex:
         for _, feito in ex.map(um, faltam[:250]):
             ok += feito
-    total = len(list(pasta.glob("*.txt.gz")))
+    total = len(list(pasta.glob("*.txt")))
     print(f"Textos dos editais: {len(faltam)} novos tentados, {ok} extraídos em {time.time() - t0:.0f}s; {total} disponíveis", flush=True)
 
 

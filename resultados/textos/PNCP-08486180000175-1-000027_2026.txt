@@ -1,0 +1,926 @@
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+EDITAL DE PREGÃO ELETRÔNICO Nº 21/2026
+
+PROCESSO LICITATÓRIO Nº 45/2026 — PREGÃO ELETRÔNICO Nº 21/2026
+Informação
+
+Definição
+
+Órgão
+
+CISAM-SUL — CNPJ 08.486.180/0001-75
+
+Processo / Pregão
+
+45/2026 / 21/2026
+
+Julgamento / disputa
+
+Menor preço do item único / aberto
+
+Plataforma
+
+Portal de Compras Públicas
+
+Propostas
+
+30/11/2026 (após divulgação) a 14/12/2026
+08h00
+
+Sessão
+
+14/12/2026 08h01 — Brasília
+
+Impugnação
+
+Até 09/12/2026, 23h59, observado expediente
+
+Valor global / vigência
+
+R$ 1.003.200,00 / 60 meses
+
+Taxa de administração
+
+0,00%
+
+Contatos
+
+licitacao@cisam-sul.sc.gov.br | (48) 3466-4261
+
+PREÂMBULO
+O CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL, associação pública, CNPJ
+08.486.180/0001-75, Rua Agenor Loli, nº 189, Bairro Corridas, Orleans/SC, representado por seu
+Presidente Fernando Cruzetta, torna público o pregão eletrônico, regido pela Lei nº 14.133/2021, LC nº
+123/2006, Lei nº 11.107/2005, CLT, Lei nº 6.321/1976, Lei nº 14.442/2022, Decretos nº 10.854/2021 e
+12.712/2025, Portaria MTP nº 672/2021, LGPD e regulamentação interna aplicável. Pregoeiro indicado:
+Marcio José Bagio de Oliveira; equipe de apoio indicada: Edson Spricigo e Agamenon de Oliveira Leandro,
+conforme designação formal.
+1. OBJETO
+1.1 – Contratação de empresa especializada na prestação de serviços continuados de administração,
+gerenciamento, emissão, fornecimento e disponibilização de créditos de vale-alimentação, mediante
+cartão físico e instrumento digital de pagamento, destinados aos empregados públicos do CISAM-SUL,
+exclusivamente para aquisição de gêneros alimentícios, conforme condições do Termo de Referência e
+legislação aplicável ao PAT.
+2. ÓRGÃO CONTRATANTE
+2.1 – O CISAM-SUL é o único contratante.
+2.2 – Serviço comum continuado, sem dedicação exclusiva de mão de obra, não sujeito a registro de
+preços.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 1
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+2.3 – Vigência inicial de 60 (sessenta) meses, contados do início definido no contrato, após divulgação no
+PNCP, com avaliação anual da disponibilidade orçamentária e da vantajosidade, nos termos do art. 106
+da Lei nº 14.133/2021.
+2.4 – Eventual prorrogação observará o art. 107, o limite total decenal, a regularidade do PAT e a
+formalização de termo aditivo.
+2.5 – Não há prorrogação automática.
+2.6 – A estimativa considera 19 beneficiários × 22 dias/mês × R$ 40,00/dia = R$ 16.720,00/mês; R$
+200.640,00 em 12 meses e R$ 1.003.200,00 em 60 meses.
+2.7 – A taxa de administração é de 0,00%, sem custos adicionais pelos serviços obrigatórios.
+2.8 – Os valores efetivos dependem dos créditos autorizados, sem garantia de consumo mínimo.
+3. PUBLICIDADE, ESCLARECIMENTOS E IMPUGNAÇÕES
+3.1 – Edital e anexos serão divulgados no PNCP, sítio oficial e plataforma, com extrato nos meios
+legalmente exigidos pelo art. 54.
+3.2 – Qualquer pessoa poderá impugnar ou solicitar esclarecimento até 3 dias úteis antes da sessão, via
+plataforma, admitido e-mail institucional em caso de falha comprovada.
+3.3 – Resposta em até 3 dias úteis, limitada ao último dia útil anterior à abertura.
+3.4 – Alterações que afetem propostas exigem republicação e reabertura do prazo, art. 55, § 1º.
+3.5 – Observar o prazo mínimo de 10 dias úteis para propostas de serviços comuns, conforme art. 55, II, a;
+adequar a data da sessão se necessário.
+3.6 – Publicação pretendida em 30/11/2026, sessão em 14/12/2026 às 8h01.
+3.7 – Confirmar expediente nos dez dias úteis, inclusive 08/12, e suficiência do prazo até a sessão nos
+termos dos arts. 55 e 183; adiar se necessário.
+3.8 – Divulgar extrato no diário oficial e jornal diário de grande circulação, nos termos do art. 54, § 1º.
+4. PARTICIPAÇÃO E IMPEDIMENTOS
+4.1 – Pessoas jurídicas com atividade compatível e credenciamento eletrônico.
+4.2 – Aplicam-se impedimentos dos arts. 9º e 14 da Lei nº 14.133/2021, inclusive sanção eficaz, conflito
+de interesses, empresas coligadas concorrendo entre si e condenações legais.
+4.3 – Consultar CEIS, CNEP e demais bases oficiais, considerando alcance, duração e efeitos.
+4.4 – Recuperação judicial não impede automaticamente a participação, desde que demonstrada
+capacidade.
+4.5 – Consórcios empresariais admitidos conforme art. 15: compromisso de constituição, líder,
+responsabilidade solidária, somatório técnico e econômico, vedada participação múltipla ou isolada;
+acréscimo de 10% nas exigências econômico-financeiras mensuráveis, se adotadas, ressalvada hipótese
+legal de consórcio integralmente ME/EPP.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 2
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+4.6 – Cooperativas admitidas quando cumprido art. 16 e compatibilidade com objeto.
+5. ME/EPP
+5.1 – Aplicam-se arts. 42 a 49 da LC nº 123/2006 e art. 4º da Lei nº 14.133/2021.
+5.2 – Ampla concorrência, item único superior a R$ 80 mil, sem cotas de bens divisíveis.
+5.3 – Declaração de enquadramento e limite de contratos do ano-calendário.
+5.4 – Regularização fiscal e trabalhista em 5 dias úteis após declaração de vencedor, prorrogáveis por igual
+período.
+5.5 – A preferência dos arts. 44 e 45 exige possibilidade de oferta inferior; em empate real no piso
+admissível não há preferência automática, aplicando-se art. 60.
+6. CREDENCIAMENTO E SISTEMA
+6.1 – A licitante deve manter cadastro atualizado, proteger credenciais, acompanhar mensagens, assumir
+atos de representantes e comunicar incidentes.
+6.2 – Desconexão do pregoeiro não impede recepção de lances se sistema acessível; persistindo por mais
+de 10 minutos na disputa, suspender e retomar após comunicação com antecedência mínima de 24 horas,
+conforme regra adotada e configuração validada.
+6.3 – Falhas generalizadas exigem decisão motivada e preservação de atos válidos.
+6.4 – Horário de Brasília.
+7. PROPOSTAS
+7.1 – A estimativa considera 19 beneficiários × 22 dias/mês × R$ 40,00/dia = R$ 16.720,00/mês; R$
+200.640,00 em 12 meses e R$ 1.003.200,00 em 60 meses.
+7.2 – A taxa de administração é de 0,00%, sem custos adicionais pelos serviços obrigatórios.
+7.3 – Os valores efetivos dependem dos créditos autorizados, sem garantia de consumo mínimo.
+7.4 – A proposta será cadastrada em reais, pelo valor global do item, com validade mínima de 90 dias, sem
+identificação indevida.
+7.5 – Inclui todos os custos de emissão, reposição, logística, suporte, tecnologia, rede, segurança, tributos
+e obrigações trabalhistas.
+7.6 – Vedados deságio, descontos sobre valores contratados e vantagens estranhas à finalidade alimentar.
+7.7 – Declarações do Anexo IV integram a proposta.
+7.8 – Não exigir rede previamente constituída.
+7.9 – Retirada ou substituição permitida até a abertura.
+8. SESSÃO E DISPUTA
+8.1 – Modo aberto, conforme art. 56, I.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 3
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+8.2 – A etapa competitiva seguirá parâmetros da plataforma, inicialmente 10 minutos, prorrogáveis por 2
+minutos quando houver lance no intervalo final, se compatível com o sistema.
+8.3 – O valor admissível é R$ 1.003.200,00; não se admite oferta inferior ao valor integral dos créditos ou
+acréscimo administrativo.
+8.4 – A ausência de lances mantém a proposta válida.
+8.5 – A classificação temporal não substitui o desempate legal.
+8.6 – A plataforma deverá ser testada antes da publicação; se incapaz de operacionalizar o empate, a
+Administração deverá adequar o procedimento e divulgar previamente as regras.
+8.7 – A sessão poderá ser suspensa para diligências, análise técnica, falha do sistema ou decisão
+motivada do pregoeiro. A retomada será comunicada pelo portal, com data e hora e antecedência mínima
+de 24 horas; os atos válidos serão preservados e a ocorrência registrada em ata.
+8.8 – A exclusão de lance manifestamente equivocado poderá ser solicitada imediatamente pelo licitante
+ou realizada pelo próprio licitante, quando a funcionalidade do portal permitir, observados os prazos do
+sistema. O pregoeiro registrará a motivação de eventual exclusão, sem admitir manipulação da disputa.
+8.9 – Não serão aceitos lances abaixo do valor facial estimado dos créditos nem vantagens vedadas. A fase
+de lances não poderá ser utilizada para afastar propostas empatadas no valor admissível. A classificação
+automática será conferida pelo pregoeiro conforme o capítulo 10.
+8.10 – A sessão poderá ser reaberta quando houver anulação de ato, provimento de recurso, recusa de
+assinatura ou necessidade de examinar proposta remanescente. Os interessados serão convocados pelo
+sistema, respeitada a ordem legal de classificação e preservados os atos não atingidos pela decisão.
+9. JULGAMENTO E ACEITABILIDADE
+9.1 – Aplicam-se arts. 59 e 61.
+9.2 – Verificar conformidade, preço e exequibilidade.
+9.3 – Taxa de 0,00% não implica inexequibilidade automática; mediante indício objetivo, solicitar
+demonstração do modelo de receita lícita, custos, contratos comparáveis ou outros meios idôneos,
+respeitados limites do PAT.
+9.4 – Negociação não poderá reduzir créditos nem criar vantagem vedada.
+9.5 – Proposta final em prazo mínimo de 2 horas, prorrogável motivadamente.
+9.6 – Sanear erros formais sem alterar substância ou isonomia; desclassificar vícios insanáveis mediante
+decisão registrada.
+9.7 – A qualidade será aferida por requisitos mínimos objetivos, sem notas técnicas ou preferência por
+marca, quantidade de rede ou funcionalidades adicionais.
+9.8 – Aplicar a ordem de desempate do art. 60 e o Anexo VII do edital, publicado integralmente com as
+demais peças.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 4
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+9.9 – A primeira classificada provisória será submetida à avaliação de conformidade (art. 17, § 3º), com
+demonstração documental e, quando necessário, demonstração remota em ambiente de teste, conforme
+roteiro do Anexo VII.
+9.10 – O resultado será atende/não atende, motivado; vício insanável implica desclassificação e
+convocação da próxima classificada, observadas diligências legais.
+9.11 – A proposta será desclassificada nas hipóteses do art. 59 da Lei nº 14.133/2021, mediante
+fundamentação individualizada. Erros formais sanáveis não motivarão exclusão automática.
+9.12 – O pregoeiro poderá solicitar esclarecimentos, documentos complementares e manifestação
+técnica do setor requisitante, com prazo razoável informado no sistema e possibilidade de prorrogação
+motivada. A diligência não poderá alterar a substância da proposta, criar requisito novo ou favorecer
+licitante.
+9.13 – O relatório de conformidade identificará os requisitos examinados, evidências apresentadas,
+resultado individual e motivação de eventual não atendimento. A avaliação não exigirá rede comercial já
+constituída nem dados pessoais reais.
+9.14 – Não aceita a proposta, o pregoeiro convocará a subsequente segundo a classificação legal,
+repetindo a análise de aceitabilidade e, quando aplicável, o procedimento de desempate entre propostas
+remanescentes.
+10. DESEMPATE
+10.1 – Aplicar sucessivamente os critérios do art. 60 da Lei nº 14.133/2021 e as preferências legais,
+conforme metodologia integral do Anexo VII, integrante deste edital desde sua publicação.
+10.2 – A taxa zero inviabiliza oferta inferior lícita.
+10.3 – Persistindo empate após todos os critérios aplicáveis, realizar sorteio público auditável.
+10.4 – Não haverá complementação posterior de regras, pontuação técnica, preferência por NFC, marca,
+ordem de envio ou quantidade de estabelecimentos.
+11. HABILITAÇÃO
+11.1 – Exigir do primeiro classificado, em prazo mínimo de 2 horas prorrogável: ato constitutivo vigente e
+representação; CNPJ, cadastro de contribuintes pertinente quando aplicável, regularidade
+federal/Seguridade Social, estadual, municipal, FGTS, CNDT, declaração art. 7º XXXIII da CF, reserva de
+cargos e demais declarações do Anexo IV.
+11.2 – Aceitar certidões positivas com efeitos de negativas.
+11.3 – Qualificação econômico-financeira: certidão de falência e demonstrações contábeis dos dois
+últimos exercícios conforme art. 69, observadas exceções legais para empresas recentes; critérios
+adicionais de índices ou patrimônio somente se previamente motivados e publicados, não exigidos nesta
+minuta.
+11.4 – Recuperação judicial: documentos judiciais pertinentes e demonstração de aptidão, sem exclusão
+automática.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 5
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+11.5 – Para comprovação da capacidade técnico-operacional, a licitante deverá apresentar um ou mais
+atestados emitidos por pessoas jurídicas de direito público ou privado, demonstrando execução
+satisfatória de serviços de administração, gerenciamento e operacionalização de benefícios alimentares
+mediante instrumentos eletrônicos de pagamento, de características compatíveis com o objeto.
+11.6 – Será admitido o somatório de atestados e documentos eletrônicos verificáveis, sem exigência de
+prazo mínimo de experiência, identidade de bandeira, tecnologia ou localização.
+11.7 – Registro ativo no PAT da facilitadora e demais autorizações legalmente exigíveis dos agentes
+pertinentes, sem duplicidade de registros ou autorização do Banco Central quando dispensada.
+11.8 – Consultas oficiais e diligências nos termos dos arts. 63 e 64; documentos supervenientes apenas
+nas hipóteses legais.
+11.9 – Não exigir contratos de rede nesta fase.
+11.10 – A documentação jurídica observará a natureza do licitante:
+11.10.1 – Empresário individual: inscrição no Registro Público de Empresas Mercantis; MEI, quando
+legalmente apto ao objeto: certificado de condição de microempreendedor individual.
+11.10.2 – Sociedade empresária: contrato ou estatuto social vigente, registrado, acompanhado dos atos
+de eleição ou designação dos administradores, quando cabíveis.
+11.10.3 – Sociedade simples: registro do ato constitutivo no Registro Civil de Pessoas Jurídicas e
+identificação dos administradores; sociedade estrangeira autorizada a funcionar no País: ato de
+autorização pertinente.
+11.10.4 – Consórcio empresarial: compromisso de constituição e documentos das consorciadas
+conforme art. 15; cooperativa: atos constitutivos e comprovação dos requisitos do art. 16, quando
+aplicáveis.
+11.11 – Aceitam-se registros cadastrais oficiais para documentos abrangidos, inclusive SICAF, e consultas
+aos sítios emissores. Documentos de matriz e filial deverão corresponder ao estabelecimento
+participante, ressalvados os emitidos centralizadamente por sua natureza.
+11.12 – A diligência de habilitação observará o art. 64: complementação de informações para apurar fatos
+existentes à época da abertura do certame e atualização de documento cuja validade expirou após o
+recebimento das propostas. Erros sem alteração de substância ou validade jurídica poderão ser saneados
+mediante decisão motivada.
+11.13 – Identificada ocorrência impeditiva indireta, serão examinados seu alcance e indícios de fraude,
+assegurada manifestação prévia do interessado, sem exclusão automática por mero vínculo societário.
+11.14 – A inabilitação será motivada no sistema, com convocação do próximo classificado e observância
+do tratamento legal às ME/EPP quando aplicável.
+12. CONFORMIDADE COM O PAT
+12.1 – A CONTRATADA deverá observar, durante toda a execução contratual, as disposições da Lei Federal
+nº 6.321/1976, da Lei Federal nº 14.442/2022, do Decreto Federal nº 10.854/2021, com as alterações
+introduzidas pelo Decreto Federal nº 12.712/2025, da Portaria MTP nº 672/2021 e das demais normas
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 6
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+legais e regulamentares aplicáveis ao Programa de Alimentação do Trabalhador – PAT, consideradas as
+alterações normativas supervenientes e as decisões judiciais eficazes e especificamente aplicáveis à
+CONTRATADA ou aos agentes integrantes do arranjo de pagamento utilizado.
+12.2 – A CONTRATADA deverá comprovar e manter sua regularidade perante o Ministério do Trabalho e
+Emprego, quando legalmente exigível, comunicando imediatamente ao CISAM-SUL qualquer alteração,
+suspensão, cancelamento ou restrição que possa comprometer a regularidade ou a continuidade da
+prestação dos serviços.
+12.3 – Aplicam-se integralmente os requisitos do TR, inclusive finalidade exclusiva alimentar, arranjos
+legalmente permitidos, interoperabilidade, taxas e liquidação regulamentares, vedação de deságio e de
+vantagens indevidas.
+13. RECURSOS
+13.1 – A intenção de recorrer dos atos de julgamento e habilitação será manifestada imediatamente, em
+campo próprio, com prazo mínimo de 10 minutos quando aberta a oportunidade, sob pena de preclusão.
+13.2 – Razões em 3 dias úteis da intimação ou lavratura da ata pertinente; contrarrazões em igual prazo da
+intimação ou divulgação da interposição.
+13.3 – Vista dos elementos indispensáveis.
+13.4 – Autoridade recorrida poderá reconsiderar em 3 dias úteis; caso contrário encaminhar à superior,
+que decidirá em 10 dias úteis do recebimento.
+13.5 – Efeito suspensivo até decisão final, arts. 165 a 168.
+14. ADJUDICAÇÃO E HOMOLOGAÇÃO
+14.1 – Encerradas fases e recursos, encaminhar à autoridade competente para providências do art. 71,
+incluindo saneamento, revogação ou anulação motivadas, adjudicação e homologação.
+15. FORMALIZAÇÃO
+15.1 – Convocar adjudicatária em 5 dias úteis para assinatura, prorrogável uma vez por igual período
+mediante justificativa aceita, art. 90.
+15.2 – Verificar habilitação, sanções e regularidade.
+15.3 – Publicar contrato no PNCP em até 20 dias úteis da assinatura, condição de eficácia, art. 94;
+divulgação adicional no DOM/SC. Ordem de serviço após eficácia.
+15.4 – Recusa injustificada sujeita a sanções e convocação de remanescentes conforme lei.
+16. VIGÊNCIA E ALTERAÇÕES
+16.1 – Vigência inicial de 60 (sessenta) meses, contados do início definido no contrato, após divulgação no
+PNCP, com avaliação anual da disponibilidade orçamentária e da vantajosidade, nos termos do art. 106
+da Lei nº 14.133/2021.
+16.2 – Eventual prorrogação observará o art. 107, o limite total decenal, a regularidade do PAT e a
+formalização de termo aditivo.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 7
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+16.3 – Não há prorrogação automática.
+16.4 – Alterações conforme arts. 124 a 136; respeitar limites de acréscimos e supressões e formalização
+cabível.
+17. REQUISITOS TÉCNICOS E REDE
+17.1 – Cartão físico com chip criptográfico ou tecnologia equivalente, autenticação individual segura e
+instrumento digital apto a realizar compras, sem exigência de NFC, impressão de logotipo, tarja de
+assinatura ou entrega física de senha.
+17.2 – Ativação exclusiva pelo titular; consulta de saldo, extrato, bloqueio e localização da rede por
+aplicativo ou solução digital equivalente.
+17.3 – A plataforma gerencial deve permitir perfis individualizados, importação em ao menos um formato
+interoperável (CSV ou XLSX ou equivalente), cargas individuais e em lote, protocolos, relatórios e trilha de
+auditoria.
+17.4 – Exigem-se criptografia em trânsito e repouso, controle de acesso, prevenção a fraudes,
+disponibilidade e conformidade com as normas de segurança legalmente aplicáveis, sem certificação
+PCI-DSS como requisito autônomo.
+17.5 – A CONTRATADA deverá comprovar, no prazo estabelecido para implantação dos serviços e
+previamente à primeira disponibilização dos créditos, a existência de rede de estabelecimentos
+comerciais efetivamente aptos à aceitação do instrumento de pagamento ofertado, observados os
+quantitativos mínimos e as localidades definidos no Termo de Referência.
+17.6 – A comprovação ocorrerá exclusivamente após assinatura e ordem de serviço, em até 20 dias úteis,
+antes da primeira recarga.
+17.7 – A fiscalização verificará relatórios, CNPJ, endereço e aceitação efetiva, admitidos meios
+equivalentes e testes amostrais.
+17.8 – Não se exigem contratos individuais, cartas de intenção ou rede constituída na habilitação.
+17.9 – Havendo insuficiência, notificar para correção em até 5 dias úteis, sem comprometer a primeira
+recarga.
+17.10 – A aprovação da implantação é condição para iniciar as cargas; descumprimento injustificado
+enseja sanções ou extinção, com contraditório.
+17.11 – A comprovação poderá ocorrer mediante relação de estabelecimentos credenciados, informações
+verificáveis do arranjo de pagamento, demonstração de aceitação efetiva ou outros meios idôneos
+equivalentes, vedada a exigência de contratos individuais de credenciamento quando incompatíveis com
+o modelo operacional legalmente adotado.
+17.12 – A rede de aceitação deverá assegurar a utilização dos créditos exclusivamente para aquisição de
+gêneros alimentícios, observadas as disposições legais e regulamentares aplicáveis ao PAT.
+17.13 – Cobertura mínima: Orleans, 4 estabelecimentos; Criciúma, Laguna, São Ludgero e Urussanga, 2
+em cada município; pelo menos um mercado ou supermercado em cada localidade.
+17.14 – Total de 12 unidades comerciais distintas, identificadas por CNPJ de estabelecimento e endereço.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 8
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+17.15 – Os quantitativos originais deverão ser comprovados pelo levantamento regional juntado aos autos
+antes da publicação.
+17.16 – Durante a execução, o gestor poderá solicitar inclusão de estabelecimentos de interesse dos
+beneficiários. A contratada deverá protocolar o pedido, avaliar a viabilidade e responder
+fundamentadamente em até 15 dias úteis, indicando providências e prazo estimado, sem obrigação de
+contratar estabelecimento que recuse adesão. A obrigação de manutenção dos quantitativos mínimos
+permanece integral.
+18. EXECUÇÃO, FISCALIZAÇÃO E PAGAMENTO
+18.1 – O CISAM-SUL encaminhará mensalmente a relação dos beneficiários e respectivos valores
+individuais com antecedência mínima de 3 (três) dias úteis em relação ao primeiro dia do mês de
+competência, mediante autorização do gestor e prévio empenho.
+18.2 – A CONTRATADA deverá programar as recargas de modo que os créditos estejam integralmente
+disponíveis para utilização desde o início do primeiro dia de cada mês (00h00, horário de Brasília), inclusive
+sábados, domingos, feriados e dias sem expediente, desde que a solicitação tenha sido encaminhada
+tempestivamente.
+18.3 – Simples agendamento ou lançamento indisponível não caracteriza cumprimento da obrigação.
+18.4 – Após a recarga, em até 1 (um) dia útil, a CONTRATADA encaminhará documento fiscal legalmente
+adequado, boleto bancário ou documento equivalente de cobrança, relatório individualizado dos créditos
+e comprovante da data e horário da disponibilização, com o total da competência.
+18.5 – O pagamento será efetuado em até 15 (quinze) dias corridos contados da efetiva recarga, mediante
+apresentação tempestiva da documentação, conferência, ateste e regular liquidação da despesa,
+observada a ordem cronológica legal.
+18.6 – Atrasos ou divergências imputáveis à CONTRATADA deverão ser corrigidos em até 24 (vinte e quatro)
+horas da ciência, sem prejuízo das sanções cabíveis.
+18.7 – Eventual atraso do CISAM-SUL no envio do pedido será registrado e tratado em conjunto, com
+disponibilização no menor prazo possível, sem penalização da CONTRATADA por fato exclusivamente
+imputável à Administração.
+18.8 – Alterações normativas ou decisões judiciais eficazes aplicáveis ao repasse financeiro serão objeto
+de adequação contratual na forma da Lei nº 14.133/2021.
+18.9 – Não haverá transferência de custos aos beneficiários.
+18.10 – A operacionalização deverá observar o art. 3º da Lei nº 14.442/2022 e as normas aplicáveis aos
+agentes de pagamento.
+18.11 – A Administração deverá validar juridicamente essa sistemática antes da publicação; não se admite
+execução em desconformidade com norma cogente ou decisão judicial eficaz.
+18.12 – O pagamento observará a sequência contratação, empenho prévio, ordem de recarga, efetiva
+disponibilização dos créditos, documento fiscal hábil e demonstrativo individualizado, ateste, liquidação
+e pagamento.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 9
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+18.13 – O documento de cobrança isolado não comprova execução; é vedado atestar serviço não
+prestado.
+18.14 – A contabilidade verificará origem, objeto, valor e credor, nos termos do art. 63 da Lei nº 4.320/1964.
+18.15 – A ordem cronológica de pagamentos observará o art. 141 da Lei nº 14.133/2021.
+18.16 – Não haverá pagamento de créditos não disponibilizados, sem prejuízo do pagamento da parcela
+incontroversa (art. 143).
+18.17 – A manutenção do pagamento posterior constitui proposta administrativa submetida a reexame: o
+parecer de 26/11/2026 rejeitou expressamente esse fluxo (itens 2.2 e 4 e alíneas a e b).
+18.18 – A observância dos arts. 58 a 64 da Lei nº 4.320/1964 não afasta, por si, o art. 3º, II, da Lei nº
+14.442/2022.
+18.19 – Antes da publicação, obter manifestação jurídica complementar favorável e decisão motivada,
+considerando os Acórdãos TCU 2.278/2024 e 1.008/2025 e a distinção dos casos estaduais.
+18.20 – Se não admitido, revisar integralmente as peças para aporte prévio, com justificativa do art. 145, §
+1º, garantia adequada e controles contábeis, antes da divulgação.
+18.21 – Não cabe escolha do fluxo pela contratada.
+18.22 – Aplicam-se integralmente os prazos, indicadores, recebimento, conciliação e obrigações do TR.
+18.23 – Gestor e fiscal serão formalmente designados.
+18.24 – Os créditos legítimos acumulam-se sem expiração mensal.
+18.25 – Após desligamento ou extinção contratual, preservar acesso aos saldos até seu esgotamento, sem
+tarifa residual, inclusive mediante reposição de instrumento vencido ou perdido.
+18.26 – Se houver impossibilidade técnica ou regulatória, apresentar plano de continuidade ou
+transferência legalmente admissível, preservando a finalidade alimentar.
+18.27 – Aportes duplicados, não creditados ou indevidos serão conciliados e restituídos mediante
+comprovação, sem apropriação de créditos legítimos.
+18.28 – Até 30 dias antes do encerramento programado (ou em 5 dias úteis da ciência de extinção
+imprevista), apresentar plano de transição, inventário individualizado dos saldos, canais de atendimento
+e cronograma de conciliação.
+18.29 – Manter acesso sem tarifa até esgotamento dos créditos legítimos; não impor expiração arbitrária.
+18.30 – Transferência para outra operadora apenas se legal e tecnicamente viável, sem perda de saldo.
+18.31 – Restituir valores indevidos comprovados em até 5 dias úteis da notificação, sem atingir créditos
+legítimos.
+18.32 – A dispensa de garantia ordinária é proposta para o modelo de pagamento posterior, considerando
+a exposição mensal e a conciliação, condicionada à aprovação formal da análise de riscos antes da
+publicação.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 10
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+18.33 – Caso o fluxo seja alterado para antecipação, reavaliar a garantia adicional do art. 145, § 2º,
+tomando como referência o maior aporte mensal autorizado, e a garantia ordinária dos arts. 96 a 102 (base
+anual, art. 98, parágrafo único), sem cumulação automática.
+18.34 – Recebimento provisório: o fiscal conferirá as cargas em até 2 dias úteis, verificando valores,
+beneficiários, data e disponibilidade efetiva dos créditos, com registro de divergências.
+18.35 – Recebimento definitivo: o gestor ou agente designado emitirá termo ou relatório de aceitação em
+até 3 dias úteis da conferência provisória, sem prejuízo da responsabilidade da contratada por falhas
+posteriores.
+18.36 – O documento fiscal ou instrumento de cobrança legalmente hábil deverá identificar contratante,
+contratada e CNPJ, contrato, empenho, competência, data de emissão, valores efetivamente creditados,
+valor devido e retenções tributárias cabíveis. Deverá ser acompanhado de relatório individualizado de
+recargas, em canal seguro.
+18.37 – A liquidação verificará a documentação, o ateste, a titularidade do credor e a correspondência
+entre valores autorizados, creditados e faturados. O setor financeiro organizará a tramitação para
+respeitar o prazo do item 18.5, sem pagamento de serviço não executado.
+18.38 – Erros fiscais ou divergências impeditivas da liquidação serão comunicados à contratada para
+saneamento. O prazo de pagamento ficará suspenso quanto à parcela afetada durante o impedimento
+imputável à contratada, retomando-se após regularização, sem prejuízo da parcela incontroversa, nos
+termos do art. 143.
+18.39 – A regularidade fiscal e trabalhista será verificada durante a execução. Havendo irregularidade
+superveniente, notificar para regularização ou defesa em 5 dias úteis, prorrogáveis motivadamente por
+igual período. A persistência ensejará medidas administrativas cabíveis, com contraditório, sem retenção
+automática de valores correspondentes à prestação efetivamente executada.
+18.40 – O recebimento, a liquidação e o pagamento não afastam a responsabilidade da contratada pela
+qualidade, segurança e integridade dos créditos.
+19. INFRAÇÕES E SANÇÕES
+19.1 – Aplicam-se arts. 155 a 163 e 166 a 168 da Lei nº 14.133/2021.
+19.2 – As multas observarão a natureza da infração, o dano, a gravidade, as circunstâncias e os limites
+legais, sem duplicidade sancionatória pelo mesmo fato. Aplicam-se os parâmetros dos subitens
+seguintes, sujeitos à validação jurídica antes da publicação.
+19.2.1 – Atraso injustificado na recarga, implantação, reposição de cartão ou correção de falha: multa
+moratória de 0,5% por dia sobre o valor da obrigação mensal afetada, limitada a 15% dessa base,
+observados os limites legais aplicáveis.
+19.2.2 – Inexecução parcial, inclusive descumprimento persistente da rede mínima, dos controles de
+segurança ou da obrigação de atendimento: multa compensatória de 5% do valor da obrigação afetada,
+elevada a 10% em caso de gravidade comprovada, observado o art. 156, § 3º.
+19.2.3 – Inexecução total: multa compensatória de 15% do valor contratual, observada a
+proporcionalidade e o art. 156, § 3º.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 11
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+19.2.4 – A base de cálculo, o enquadramento e a dosimetria deverão ser expressamente motivados,
+assegurada defesa. As multas não serão descontadas dos créditos alimentares legítimos. A aplicação dos
+limites do art. 156, § 3º, será validada previamente pela assessoria jurídica, inclusive quanto à base de
+cálculo das multas parciais.
+19.3 – Impedimento até 3 anos e inidoneidade de 3 a 6 anos nas hipóteses legais.
+19.4 – Defesa em 15 dias úteis e processo de responsabilização quando exigido.
+19.5 – Competência conforme regulamento interno; registrar sanções nos cadastros legais.
+19.6 – Créditos alimentares não serão utilizados para satisfação de multas.
+20. PROTEÇÃO DE DADOS E DISPOSIÇÕES FINAIS
+20.1 – As partes observarão a Lei nº 13.709/2018.
+20.2 – O CISAM-SUL será controlador dos dados de gestão do benefício; a contratada atuará como
+operadora quando tratar dados sob instruções e como controladora autônoma nas atividades em que
+determinar finalidades legalmente próprias.
+20.3 – O compartilhamento necessário com agentes do arranjo e suboperadores deverá ser documentado,
+limitado e protegido.
+20.4 – É vedado uso publicitário ou comercial estranho ao objeto.
+20.5 – Incidentes com potencial impacto deverão ser comunicados ao CISAM-SUL em até 24 horas da
+ciência, com descrição, dados atingidos, medidas de contenção e atualizações, sem prejuízo dos prazos
+legais perante a ANPD.
+20.6 – Ao término, devolver ou eliminar dados conforme finalidade e prazos legais de guarda; restringir
+relatórios administrativos ao mínimo necessário.
+20.7 – Manter registro atualizado dos compartilhamentos, identificando agentes, suboperadores,
+categorias de dados, finalidade, base legal, responsabilidades, segurança e retenção; disponibilizá-lo à
+fiscalização mediante solicitação.
+20.7.1 – Os registros de acesso administrativo deverão identificar usuário, data, horário e ação realizada,
+com controle de perfis, proteção contra alterações indevidas e retenção pelo período necessário às
+finalidades legais e contratuais. Não se exigirá acesso indiscriminado ao histórico individual de compras.
+20.8 – Aplicar formalismo moderado, publicidade e vinculação ao edital.
+20.9 – Divergências materiais devem ser saneadas antes da disputa, com republicação quando cabível.
+20.10 – Foro da Comarca de Orleans/SC.
+21. ANEXOS
+21.1 – I – Estimativa de preços; II – Termo de Referência (arquivo integrante); III – Estudo Técnico Preliminar
+(arquivo integrante); IV – Proposta comercial e declarações; V – Cadastro do representante; VI – Minuta de
+contrato.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 12
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+21.2 – Os anexos II e III são fornecidos em documentos Word separados, com a mesma identificação
+processual.
+21.3 – VII – Instruções de julgamento, desempate e avaliação de conformidade técnica (arquivo integrante,
+publicado simultaneamente).
+
+Orleans/SC, 27 de novembro de 2026.
+
+_______________________________________
+Fernando Cruzetta — Presidente do CISAM-SUL
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 13
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+ANEXO I — ESTIMATIVA DE PREÇOS
+Item
+
+Beneficiários
+
+Meses
+
+Mensal
+
+Anual
+
+Global
+
+01
+
+19
+
+60
+
+R$ 16.720,00
+
+R$ 200.640,00
+
+R$ 1.003.200,00
+
+A estimativa considera 19 beneficiários × 22 dias/mês × R$ 40,00/dia = R$ 16.720,00/mês; R$ 200.640,00
+em 12 meses e R$ 1.003.200,00 em 60 meses. A taxa de administração é de 0,00%, sem custos adicionais
+pelos serviços obrigatórios. Os valores efetivos dependem dos créditos autorizados, sem garantia de
+consumo mínimo.
+
+ANEXO IV — MODELO DE PROPOSTA E DECLARAÇÕES
+Razão social: ____________________ CNPJ: ____________________
+Endereço: ____________________ E-mail: ____________________
+Representante: ____________________
+Objeto: Contratação de empresa especializada na prestação de serviços continuados de administração,
+gerenciamento, emissão, fornecimento e disponibilização de créditos de vale-alimentação, mediante
+cartão físico e instrumento digital de pagamento, destinados aos empregados públicos do CISAM-SUL,
+exclusivamente para aquisição de gêneros alimentícios, conforme condições do Termo de Referência e
+legislação aplicável ao PAT.
+Taxa de administração: 0,00%. Valor global: R$ 1.003.200,00. Validade: 90 dias.
+Declaramos atendimento à habilitação e ao edital; integralidade dos custos trabalhistas; inexistência de
+impedimentos; cumprimento do art. 7º, XXXIII, da Constituição; cumprimento da reserva legal de cargos
+quando aplicável; conformidade com PAT; inexistência de trabalho forçado; enquadramento ME/EPP e
+limite de contratos, quando aplicável; e compromisso de implantação da rede no prazo do TR.
+Local, data e assinatura: ____________________
+
+ANEXO V — CADASTRO DO REPRESENTANTE
+Campo
+
+Preenchimento
+
+Empresa / CNPJ
+Representante / cargo
+CPF (acesso restrito quando cabível)
+Endereço comercial / telefone / e-mail
+Dados bancários
+Assinatura eletrônica válida
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 14
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+ANEXO VI — MINUTA DE CONTRATO ADMINISTRATIVO Nº ___/2026
+O Consórcio Intermunicipal de Saneamento Ambiental – CISAM-SUL, consórcio público com
+personalidade jurídica de direito público e natureza autárquica intermunicipal, inscrito no CNPJ nº
+08.486.180/0001-75, com sede na Rua Agenor Loli, nº 189, Bairro Corridas, CEP 88.870-000, Orleans/SC,
+neste ato representado por seu Presidente, Sr. Fernando Cruzetta, doravante denominado
+CONTRATANTE, e a empresa ____________________, pessoa jurídica de direito privado, CNPJ nº
+____________________, com sede em ____________________, representada por ____________________,
+doravante denominada CONTRATADA, celebram o presente contrato de prestação de serviços
+continuados, vinculado ao Processo Licitatório nº 45/2026 e Pregão Eletrônico nº 21/2026, regido pela Lei
+nº 14.133/2021 e demais normas aplicáveis indicadas no edital.
+CLÁUSULA PRIMEIRA – DO OBJETO
+1.1 – Contratação de empresa especializada na prestação de serviços continuados de administração,
+gerenciamento, emissão, fornecimento e disponibilização de créditos de vale-alimentação, mediante
+cartão físico e instrumento digital de pagamento, destinados aos empregados públicos do CISAM-SUL,
+exclusivamente para aquisição de gêneros alimentícios, conforme condições do Termo de Referência e
+legislação aplicável ao PAT.
+1.2 – Integram o ajuste edital, TR, proposta adjudicada e anexos, independentemente de transcrição.
+1.3 – Legislação aplicável conforme preâmbulo.
+CLÁUSULA SEGUNDA – DA ESTIMATIVA DE CONSUMO
+2.1 – A estimativa considera 19 beneficiários × 22 dias/mês × R$ 40,00/dia = R$ 16.720,00/mês; R$
+200.640,00 em 12 meses e R$ 1.003.200,00 em 60 meses.
+2.2 – A taxa de administração é de 0,00%, sem custos adicionais pelos serviços obrigatórios.
+2.3 – Os valores efetivos dependem dos créditos autorizados, sem garantia de consumo mínimo.
+2.4 – Valor estimado contratual: R$ 1.003.200,00.
+2.5 – Aportes não constituem remuneração da contratada e serão conciliados individualmente.
+CLÁUSULA TERCEIRA – DA EXECUÇÃO DOS SERVIÇOS E FISCALIZAÇÃO
+3.1 – Prestação mensal continuada por demanda autorizada.
+3.2 – Aplicam-se os prazos, indicadores, recebimento provisório e definitivo, critérios de medição e
+fiscalização do TR.
+3.3 – Gestor e fiscal designados formalmente; a contratada indicará preposto com contato remoto
+disponível.
+3.4 – Vedada transferência integral do objeto.
+3.5 – Admitidos agentes do arranjo, processamento, logística, tecnologia e credenciamento necessários,
+sem afastar responsabilidade integral da contratada.
+3.6 – Subcontratação de parcelas sujeita à autorização e condições do art. 122, inclusive impedimentos
+legais.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 15
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+CLÁUSULA QUARTA – DOS PAGAMENTOS
+4.1 – O CISAM-SUL encaminhará mensalmente a relação dos beneficiários e respectivos valores
+individuais com antecedência mínima de 3 (três) dias úteis em relação ao primeiro dia do mês de
+competência, mediante autorização do gestor e prévio empenho.
+4.2 – A CONTRATADA deverá programar as recargas de modo que os créditos estejam integralmente
+disponíveis para utilização desde o início do primeiro dia de cada mês (00h00, horário de Brasília), inclusive
+sábados, domingos, feriados e dias sem expediente, desde que a solicitação tenha sido encaminhada
+tempestivamente.
+4.3 – Simples agendamento ou lançamento indisponível não caracteriza cumprimento da obrigação.
+4.4 – Após a recarga, em até 1 (um) dia útil, a CONTRATADA encaminhará documento fiscal legalmente
+adequado, boleto bancário ou documento equivalente de cobrança, relatório individualizado dos créditos
+e comprovante da data e horário da disponibilização, com o total da competência.
+4.5 – O pagamento será efetuado em até 15 (quinze) dias corridos contados da efetiva recarga, mediante
+apresentação tempestiva da documentação, conferência, ateste e regular liquidação da despesa,
+observada a ordem cronológica legal.
+4.6 – Atrasos ou divergências imputáveis à CONTRATADA deverão ser corrigidos em até 24 (vinte e quatro)
+horas da ciência, sem prejuízo das sanções cabíveis.
+4.7 – Eventual atraso do CISAM-SUL no envio do pedido será registrado e tratado em conjunto, com
+disponibilização no menor prazo possível, sem penalização da CONTRATADA por fato exclusivamente
+imputável à Administração.
+4.8 – Alterações normativas ou decisões judiciais eficazes aplicáveis ao repasse financeiro serão objeto
+de adequação contratual na forma da Lei nº 14.133/2021.
+4.9 – Não haverá transferência de custos aos beneficiários.
+4.10 – A operacionalização deverá observar o art. 3º da Lei nº 14.442/2022 e as normas aplicáveis aos
+agentes de pagamento.
+4.11 – A Administração deverá validar juridicamente essa sistemática antes da publicação; não se admite
+execução em desconformidade com norma cogente ou decisão judicial eficaz.
+4.12 – Aplicam-se recebimento e liquidação do TR, retenções tributárias legalmente exigíveis e pagamento
+da parcela incontroversa.
+4.13 – Em mora imputável ao contratante, atualização monetária pelo IPCA desde o vencimento até o
+efetivo pagamento, sem afetar créditos dos empregados.
+4.14 – O pagamento observará a sequência contratação, empenho prévio, ordem de recarga, efetiva
+disponibilização dos créditos, documento fiscal hábil e demonstrativo individualizado, ateste, liquidação
+e pagamento.
+4.15 – O documento de cobrança isolado não comprova execução; é vedado atestar serviço não prestado.
+4.16 – A contabilidade verificará origem, objeto, valor e credor, nos termos do art. 63 da Lei nº 4.320/1964.
+4.17 – A ordem cronológica de pagamentos observará o art. 141 da Lei nº 14.133/2021.
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 16
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+4.18 – Não haverá pagamento de créditos não disponibilizados, sem prejuízo do pagamento da parcela
+incontroversa (art. 143).
+4.19 – A manutenção do pagamento posterior constitui proposta administrativa submetida a reexame: o
+parecer de 26/11/2026 rejeitou expressamente esse fluxo (itens 2.2 e 4 e alíneas a e b).
+4.20 – A observância dos arts. 58 a 64 da Lei nº 4.320/1964 não afasta, por si, o art. 3º, II, da Lei nº
+14.442/2022.
+4.21 – Antes da publicação, obter manifestação jurídica complementar favorável e decisão motivada,
+considerando os Acórdãos TCU 2.278/2024 e 1.008/2025 e a distinção dos casos estaduais.
+4.22 – Se não admitido, revisar integralmente as peças para aporte prévio, com justificativa do art. 145, §
+1º, garantia adequada e controles contábeis, antes da divulgação.
+4.23 – Não cabe escolha do fluxo pela contratada.
+4.24 – O pagamento será efetuado por transferência bancária, PIX ou boleto em favor da CONTRATADA,
+em conta de titularidade compatível com o CNPJ contratual, ressalvadas as hipóteses legalmente
+admitidas.
+4.25 – O documento fiscal deverá identificar a competência e os valores efetivamente disponibilizados.
+4.26 – Aplicam-se os procedimentos dos itens 18.34 a 18.40 do edital: recebimento provisório em até 2
+dias úteis e definitivo em até 3 dias úteis da conferência; conferência fiscal, saneamento, liquidação e
+pagamento da parcela incontroversa, sem alteração do prazo do item 4.5.
+4.27 – Irregularidade fiscal superveniente será objeto de notificação e providências administrativas, sem
+retenção automática do pagamento da prestação comprovadamente executada.
+CLÁUSULA QUINTA – DAS OBRIGAÇÕES DAS PARTES
+5.1 – Executar integralmente o TR; manter habilitação e reserva legal de cargos; cumprir obrigações fiscais,
+trabalhistas e comerciais; manter rede, suporte, segurança e relatórios; corrigir falhas às suas expensas;
+responder por parceiros e danos; permitir auditoria proporcional; observar art. 48, parágrafo único, e
+demais deveres legais.
+5.2 – A CONTRATADA deverá comprovar, no prazo estabelecido para implantação dos serviços e
+previamente à primeira disponibilização dos créditos, a existência de rede de estabelecimentos
+comerciais efetivamente aptos à aceitação do instrumento de pagamento ofertado, observados os
+quantitativos mínimos e as localidades definidos no Termo de Referência.
+5.3 – A comprovação ocorrerá exclusivamente após assinatura e ordem de serviço, em até 20 dias úteis,
+antes da primeira recarga.
+5.4 – A fiscalização verificará relatórios, CNPJ, endereço e aceitação efetiva, admitidos meios equivalentes
+e testes amostrais.
+5.5 – Não se exigem contratos individuais, cartas de intenção ou rede constituída na habilitação.
+5.6 – Havendo insuficiência, notificar para correção em até 5 dias úteis, sem comprometer a primeira
+recarga.
+5.7 – A aprovação da implantação é condição para iniciar as cargas; descumprimento injustificado enseja
+sanções ou extinção, com contraditório.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 17
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+5.8 – A comprovação poderá ocorrer mediante relação de estabelecimentos credenciados, informações
+verificáveis do arranjo de pagamento, demonstração de aceitação efetiva ou outros meios idôneos
+equivalentes, vedada a exigência de contratos individuais de credenciamento quando incompatíveis com
+o modelo operacional legalmente adotado.
+5.9 – A rede de aceitação deverá assegurar a utilização dos créditos exclusivamente para aquisição de
+gêneros alimentícios, observadas as disposições legais e regulamentares aplicáveis ao PAT.
+5.10 – Fornecer dados necessários, autorizar créditos, designar agentes, fiscalizar, orientar empregados
+quanto ao uso alimentar, atestar e pagar regularmente, notificar falhas e decidir requerimentos conforme
+art. 123.
+5.11 – Não responder por obrigações próprias da contratada perante terceiros, ressalvadas
+responsabilidades legais.
+5.12 – A CONTRATADA deverá avaliar e responder fundamentadamente, em até 15 dias úteis, às
+solicitações de inclusão de estabelecimentos, conforme item 17.16 do edital.
+CLÁUSULA SEXTA – DAS SANÇÕES ADMINISTRATIVAS
+6.1 – Aplicam-se integralmente as infrações, multas e procedimentos do capítulo 19 do edital, arts. 155 a
+163 e 166 a 168.
+6.2 – A multa não exclui reparação integral do dano; cobrança ou compensação apenas sobre créditos
+próprios da contratada, nunca sobre benefício legítimo dos empregados.
+6.3 – Defesa e recursos nos prazos legais.
+CLÁUSULA SÉTIMA – DA EXTINÇÃO CONTRATUAL E TRANSIÇÃO
+7.1 – Extinção ao termo final ou nas hipóteses dos arts. 137 a 139, com motivação, contraditório quando
+cabível e balanço de obrigações, pagamentos, saldos e indenizações.
+7.2 – Os créditos legítimos acumulam-se sem expiração mensal.
+7.3 – Após desligamento ou extinção contratual, preservar acesso aos saldos até seu esgotamento, sem
+tarifa residual, inclusive mediante reposição de instrumento vencido ou perdido.
+7.4 – Se houver impossibilidade técnica ou regulatória, apresentar plano de continuidade ou transferência
+legalmente admissível, preservando a finalidade alimentar.
+7.5 – Aportes duplicados, não creditados ou indevidos serão conciliados e restituídos mediante
+comprovação, sem apropriação de créditos legítimos.
+7.6 – Não há prorrogação automática por pendências.
+7.7 – Até 30 dias antes do encerramento programado (ou em 5 dias úteis da ciência de extinção imprevista),
+apresentar plano de transição, inventário individualizado dos saldos, canais de atendimento e cronograma
+de conciliação.
+7.8 – Manter acesso sem tarifa até esgotamento dos créditos legítimos; não impor expiração arbitrária.
+7.9 – Transferência para outra operadora apenas se legal e tecnicamente viável, sem perda de saldo.
+7.10 – Restituir valores indevidos comprovados em até 5 dias úteis da notificação, sem atingir créditos
+legítimos.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 18
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+CLÁUSULA OITAVA – DAS ALTERAÇÕES, REAJUSTE E REEQUILÍBRIO
+8.1 – Arts. 124 a 136, limites do art. 125, termo aditivo ou apostila conforme hipótese.
+8.2 – Não se admite alteração que transfigure o objeto.
+8.3 – O valor facial do benefício decorre do ato interno vigente; sua alteração exige formalização conforme
+natureza e limites legais.
+8.4 – Taxa administrativa de 0,00% não produz reajuste monetário ordinário; data-base do orçamento
+estimado: [preencher após pesquisa].
+8.5 – Eventual revisão por evento superveniente será analisada nos termos do art. 124, II, d, mediante prova
+e decisão motivada; não há alteração automática.
+8.6 – A Administração decidirá requerimentos de reequilíbrio em até 30 dias após instrução completa,
+prorrogável motivadamente por igual período.
+8.7 – Índice de reajuste: IPCA/IBGE, interregno mínimo anual contado da data-base do orçamento
+estimado, a preencher antes da divulgação.
+8.8 – Incide apenas sobre componente remuneratório reajustável, sem transformar taxa zero em taxa
+positiva.
+CLÁUSULA NONA – DA GARANTIA CONTRATUAL
+9.1 – Propõe-se dispensar garantia ordinária em razão do pagamento após execução comprovada,
+exposição mensal limitada e controles de conciliação, sem prejuízo da avaliação formal de riscos e
+aprovação antes da publicação.
+9.2 – Caso o fluxo seja alterado para antecipação, reavaliar a garantia adicional do art. 145, § 2º, tomando
+como referência o maior aporte mensal autorizado, e a garantia ordinária dos arts. 96 a 102 (base anual,
+art. 98, parágrafo único), sem cumulação automática.
+CLÁUSULA DÉCIMA – DA DOTAÇÃO ORÇAMENTÁRIA
+10.1 – Dotação: [preencher classificação funcional, fonte e elemento após validação contábil].
+10.2 – Atestar disponibilidade de créditos no início de cada exercício, observadas regras do art. 106.
+10.3 – Preencher antes da assinatura, mediante manifestação contábil, inclusive categoria econômica e
+crédito aplicável; demonstrar compatibilidade orçamentária antes da publicação.
+CLÁUSULA DÉCIMA PRIMEIRA – DA VINCULAÇÃO AO PROCESSO LICITATÓRIO
+11.1 – O presente contrato vincula-se ao Processo Licitatório nº 45/2026, Pregão Eletrônico nº 21/2026, ao
+edital, seus anexos e à proposta adjudicada, independentemente de transcrição.
+CLÁUSULA DÉCIMA SEGUNDA – DA VALIDADE E DA VIGÊNCIA
+12.1 – Vigência inicial de 60 (sessenta) meses, contados do início definido no contrato, após divulgação no
+PNCP, com avaliação anual da disponibilidade orçamentária e da vantajosidade, nos termos do art. 106
+da Lei nº 14.133/2021.
+12.2 – Eventual prorrogação observará o art. 107, o limite total decenal, a regularidade do PAT e a
+formalização de termo aditivo.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 19
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+12.3 – Não há prorrogação automática.
+12.4 – Início previsto dos créditos: março de 2027, mediante ordem de serviço e cronograma aprovado.
+CLÁUSULA DÉCIMA TERCEIRA – DAS DISPOSIÇÕES GERAIS E PUBLICIDADE
+13.1 – Divulgação no PNCP conforme art. 94, em até 20 dias úteis da assinatura, e nos meios oficiais
+pertinentes.
+13.2 – A execução dependerá da eficácia contratual.
+13.3 – A CONTRATADA permanece responsável pela execução integral do objeto e pelo cumprimento das
+condições do Termo de Referência.
+CLÁUSULA DÉCIMA QUARTA – DA PROTEÇÃO DE DADOS
+14.1 – As partes observarão a Lei nº 13.709/2018.
+14.2 – O CISAM-SUL será controlador dos dados de gestão do benefício; a contratada atuará como
+operadora quando tratar dados sob instruções e como controladora autônoma nas atividades em que
+determinar finalidades legalmente próprias.
+14.3 – O compartilhamento necessário com agentes do arranjo e suboperadores deverá ser documentado,
+limitado e protegido.
+14.4 – É vedado uso publicitário ou comercial estranho ao objeto.
+14.5 – Incidentes com potencial impacto deverão ser comunicados ao CISAM-SUL em até 24 horas da
+ciência, com descrição, dados atingidos, medidas de contenção e atualizações, sem prejuízo dos prazos
+legais perante a ANPD.
+14.6 – Ao término, devolver ou eliminar dados conforme finalidade e prazos legais de guarda; restringir
+relatórios administrativos ao mínimo necessário.
+14.7 – Manter registro atualizado dos compartilhamentos, identificando agentes, suboperadores,
+categorias de dados, finalidade, base legal, responsabilidades, segurança e retenção; disponibilizá-lo à
+fiscalização mediante solicitação.
+14.8 – As partes cooperarão no atendimento aos direitos dos titulares, na investigação e mitigação de
+incidentes e no cumprimento de requisições de autoridades competentes, observadas suas respectivas
+atribuições e bases legais.
+14.9 – O dever de confidencialidade subsistirá após o término contratual, respeitadas as hipóteses legais
+de divulgação.
+14.10 – Manter registros auditáveis dos acessos administrativos, conforme item 20.7.1 do edital, limitando
+a coleta e exposição de dados ao necessário à gestão do benefício.
+CLÁUSULA DÉCIMA QUINTA – DA ANTICORRUPÇÃO
+15.1 – As partes declaram conhecer e observar a Lei nº 8.429/1992 e a Lei nº 12.846/2013 e seus
+regulamentos, vedada a oferta, promessa, aceitação ou concessão de vantagens indevidas, direta ou
+indiretamente, bem como a fraude ou manipulação do equilíbrio econômico-financeiro.
+15.2 – As partes deverão orientar seus prepostos, administradores e colaboradores quanto ao
+cumprimento dessas obrigações.
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 20
+
+CONSÓRCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL – CISAM-SUL
+CNPJ: 08.486.180/0001-75 | Processo Licitatório nº 45/2026 | Pregão Eletrônico nº 21/2026
+
+CLÁUSULA DÉCIMA SEXTA – DA TABELA DE SERVIÇOS E VALORES
+16.1 – O item único compreende os serviços de administração e gerenciamento do vale-alimentação,
+conforme quadro abaixo.
+Item
+
+Descrição
+
+Taxa administrativa
+
+01
+
+Gestão continuada de vale- 0,00%
+alimentação – 60 meses
+
+Valor global estimado
+R$ 1.003.200,00
+
+CLÁUSULA DÉCIMA SÉTIMA – DA CONFORMIDADE COM O PAT
+17.1 – A CONTRATADA deverá observar, durante toda a execução contratual, as disposições da Lei Federal
+nº 6.321/1976, da Lei Federal nº 14.442/2022, do Decreto Federal nº 10.854/2021, com as alterações
+introduzidas pelo Decreto Federal nº 12.712/2025, da Portaria MTP nº 672/2021 e das demais normas
+legais e regulamentares aplicáveis ao Programa de Alimentação do Trabalhador – PAT, consideradas as
+alterações normativas supervenientes e as decisões judiciais eficazes e especificamente aplicáveis à
+CONTRATADA ou aos agentes integrantes do arranjo de pagamento utilizado.
+17.2 – A CONTRATADA deverá comprovar e manter sua regularidade perante o Ministério do Trabalho e
+Emprego, quando legalmente exigível, comunicando imediatamente ao CISAM-SUL qualquer alteração,
+suspensão, cancelamento ou restrição que possa comprometer a regularidade ou a continuidade da
+prestação dos serviços.
+17.3 – Observar integralmente o capítulo 3 do TR, inclusive finalidade alimentar, interoperabilidade e
+limites regulamentares.
+17.4 – Vedada prorrogação em desconformidade com a legislação.
+CLÁUSULA DÉCIMA OITAVA – DO FORO
+18.1 – Foro da Comarca de Orleans/SC, sem prejuízo dos mecanismos consensuais legalmente admitidos.
+CLÁUSULA DÉCIMA NONA – DAS NORMAS E PRECEITOS COMPLEMENTARES
+19.1 – Aplicar legislação de contratações públicas, legislação trabalhista e do PAT e subsidiariamente
+princípios gerais dos contratos, conforme art. 89.
+Orleans/SC, ___ de _______ ______ de 2026. FERNANDO
+Assinado de forma digital por
+CRUZETTA:02036577 FERNANDO
+CRUZETTA:02036577997
+________________________________________
+Dados: 2026.11.27 14:29:52 -03'00'
+997
+
+Fernando Cruzetta — Presidente do CISAM-SUL
+
+________________________________________
+Representante legal da CONTRATADA
+
+Rua Agenor Loli, nº 189, Bairro Corridas, CEP: 88.870-000 – Orleans/SC | Fone: (48) 3466-4261 |
+licitacao@cisam-sul.sc.gov.br | Pág. 21
