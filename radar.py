@@ -535,8 +535,7 @@ def buscar_tce(hoje, origem=None):
             continue
         if (l.get("CD_TIPO_FASE_ATUAL") or "") != "EPU":  # edital publicado, antes da abertura
             continue
-        if (l.get("BL_LICITACAO_SIGILOSA") or "N") == "S":
-            continue
+        sigiloso = (l.get("BL_LICITACAO_SIGILOSA") or "N") == "S"  # em geral é orçamento sigiloso; o edital é público
         abertura = (l.get("DT_ABERTURA") or "")[:10]
         if not abertura or abertura < hoje.isoformat():
             continue
