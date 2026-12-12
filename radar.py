@@ -329,6 +329,70 @@ def buscar_docs_pncp(abertos, caminho):
     print(f"Documentos do PNCP: {len(alvos)} editais consultados em {time.time() - t0:.0f}s, {len(docs)} com documentos", flush=True)
 
 
+def sid_texto(ident):
+    return re.sub(r"[^A-Za-z0-9_-]", "_", ident)
+
+
+def extrair_textos(abertos, docs_p, pasta, perfil):
+    """Baixa o PDF principal de cada edital (PNCP/DOM-SC) e guarda o texto em resultados/textos/<id>.txt.gz,
+    para o app abrir a "Leitura do edital" sem o usuário baixar nada. Usa pdftotext (poppler-utils)."""
+    import gzip, shutil, subprocess, tempfile
+    if not shutil.which("pdftotext"):
+        print("Textos dos editais: pdftotext não instalado", flush=True)
+        return
+    try:
+        docs = json.loads(docs_p.read_text(encoding="utf-8"))
+    except Exception:
+        return
+    pri = set(perfil.get("ufs_prioritarias") or ["SC", "PR", "RS"])
+    alvo = {}
+    for a in abertos:
+        lista = docs.get(a["id"]) or []
+        if not lista or not (a.get("uf") in pri or a.get("compat") == "direta"):
+            continue
+        def peso(d):
+            t = (d.get("tipo", "") + " " + d.get("t", "")).lower()
+            if re.search(r"\.(zip|rar|7z)$", d.get("url", "").lower()) or re.search(r"\.(zip|rar|7z)\b", t):
+                return 9
+            return 0 if "edital" in t else 1 if "termo de refer" in t else 2
+        lista = sorted(lista, key=peso)
+        if peso(lista[0]) < 9:
+            alvo[sid_texto(a["id"])] = lista[0]["url"]
+    pasta.mkdir(parents=True, exist_ok=True)
+    for f in pasta.glob("*.txt.gz"):
+        if f.name[:-7] not in alvo:
+            f.unlink()
+    faltam = [(k, u) for k, u in alvo.items() if not (pasta / f"{k}.txt.gz").exists()]
+    def um(par):
+        k, url = par
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA["User-Agent"]})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                bruto = r.read(40_000_000)
+            if not bruto.startswith(b"%PDF"):
+                return k, False
+            with tempfile.TemporaryDirectory() as d:
+                pdf = Path(d) / "e.pdf"
+                pdf.write_bytes(bruto)
+                out = subprocess.run(["pdftotext", "-enc", "UTF-8", str(pdf), "-"], capture_output=True, timeout=120)
+            txt = out.stdout.decode("utf-8", "replace")
+            txt = re.sub(r"[ \t]+\n", "\n", txt)
+            txt = re.sub(r"\n{3,}", "\n\n", txt).strip()
+            if len(txt) < 200:
+                return k, False
+            (pasta / f"{k}.txt.gz").write_bytes(gzip.compress(txt[:400_000].encode("utf-8"), 9))
+            return k, True
+        except Exception:
+            return k, False
+    t0 = time.time()
+    ok = 0
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for _, feito in ex.map(um, faltam[:250]):
+            ok += feito
+    total = len(list(pasta.glob("*.txt.gz")))
+    print(f"Textos dos editais: {len(faltam)} novos tentados, {ok} extraídos em {time.time() - t0:.0f}s; {total} disponíveis", flush=True)
+
+
 DOMSC_API = "https://dados.ciga.sc.gov.br/api/3/action/"
 DOMSC_CATEGORIAS = {"Licitações", "Edital", "Chamadas Públicas"}
 MESES_RE = r"(\d{1,2})[/.](\d{1,2})[/.](\d{4})"
@@ -749,6 +813,11 @@ def main(argv):
             except Exception as e:
                 print(f"  itens do TCE-RS falharam: {e}")
         buscar_docs_pncp(vivos, RESULTADOS / "docs.json")
+        if "--sem-textos" not in argv:
+            try:
+                extrair_textos(vivos, RESULTADOS / "docs.json", RESULTADOS / "textos", perfil)
+            except Exception as e:
+                print(f"  textos dos editais falharam: {e}")
 
     agora = hoje.isoformat()
     for i in filtrados:
