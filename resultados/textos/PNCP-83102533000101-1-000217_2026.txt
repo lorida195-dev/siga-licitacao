@@ -1,0 +1,593 @@
+CONCORRÊNCIA PÚBLICA Nº 131/2026
+Torna-se público, para conhecimento dos interessados, que o Município de Papanduva, realizará licitação, na
+modalidade CONCORRÊNCIA, na forma ELETRÔNICA, com critério de julgamento MENOR PREÇO GLOBAL,
+nos termos da Lei nº 14.133/21, Decreto Municipal nº 3.401/2024 e Decreto nº 3.483/2024, Lei
+Complementar nº 123, de 14 de dezembro de 2006 e alterações posteriores e demais normas legais federais,
+estaduais e municipais vigentes bem como as exigências estabelecidas neste Edital.
+MODO DE DISPUTA:
+“Aberto”.
+RECEBIMENTO DAS PROPOSTAS:
+07 de Dezembro de 2026 às 08h00min;
+FIM DO RECEBIMENTO DAS PROPOSTAS:
+11 de Janeiro de 2027 às 10h00min;
+INÍCIO DA SESSÃO DE DISPUTA DE PREÇOS:
+11 de Janeiro de 2027 às 10h05min;
+REFERÊNCIA DE TEMPO:
+Horário de Brasília (DF).
+LOCAL: Portal de Compras Publicas – www.portaldecompraspublicas.com.br
+1. DO OBJETO DA LICITAÇÃO
+1.1 O objeto consiste na contratação de empresa especializada em engenharia civil para a execução
+das obras e serviços de reforma completa da Capela Mortuária Municipal de Papanduva/SC,
+localizada na Rua Francisco Frederico, Centro (ao lado do cemitério municipal), com área total de
+222,74 m², abrangendo o fornecimento integral de materiais, equipamentos, ferramentas e mão
+de obra, sob o regime de execução indireta (empreitada por preço unitário).
+2. DOS RECURSOS FINANCEIROS
+2.1 Os valores para a presente contratação estão em conformidade com a previsão orçamentária e
+seguirão através da dotação orçamentária:
+ Orgão/Unidade - 02.009;
+ Funcional – 0015.0452.0011;
+ Ação – 2.020;
+ Elemento – 3.4.4.90.00.00.....51.99;
+ Vinculo – 150070000500;
+ Cód. Reduzido – 231.
+3. DAS CONDIÇÕES DE PARTICIPAÇÃO
+3.1 Não será admitida a participação de proponente:
+3.1.1 Em falência;
+3.1.2 Punido com impedimento de licitar ou contratar com a Administração, durante o prazo
+estabelecido para a penalidade;
+
+3.1.3 Que tenha sido declarado inidôneo por qualquer órgão da Administração direta ou
+indireta, com qualquer órgão PÚBLICO FEDERAL, ESTADUAL, MUNICIPAL ou do DISTRITO
+FEDERAL;
+3.1.4 Que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista
+ou civil com dirigente do órgão ou entidade contratante ou com agente público que
+desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que
+deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o
+terceiro grau;
+3.1.5 Cujo objeto social não seja pertinente e compatível ao objeto licitado;
+3.1.6 Conforme disposto no artigo 14 da Lei nº 14.133/2021.
+3.2 O licitante deverá estar credenciado, de forma direta ou através de empresas associadas a Portal
+de Compras Públicas, até no mínimo uma hora antes do horário fixado no edital para o
+recebimento das propostas;
+3.3 A microempresa ou empresa de pequeno porte, além da apresentação da declaração constante
+nos Anexos para fins de habilitação, deverá, quando do cadastramento da proposta inicial de
+preço a ser digitado no sistema, verificar nos dados cadastrais se assinalou o regime ME/EPP no
+sistema conforme o seu regime de tributação para fazer valer o direito de prioridade do
+desempate. Art. 44 e 45 da LC 123/2006.
+3.4 Não será permitida a participação de empresas em consórcio. A vedação justifica-se pelo fato de
+o objeto consistir em obra de engenharia de pequeno/médio porte e baixa complexidade
+técnica, com orçamento estimado em R$ 260.621,97, havendo ampla disponibilidade de
+empresas no mercado regional plenamente capazes de executar a totalidade dos serviços
+individualmente. A admissão de consórcios aumentaria injustificadamente a complexidade
+administrativa da licitação e da fiscalização contratual sem gerar ganho de competitividade
+4. DA APRESENTAÇÃO DE PROPOSTAS NO SISTEMA ELETRÔNICO
+4.1 Os proponentes cadastrarão, exclusivamente por meio do sistema eletrônico, proposta com a
+descrição do objeto ofertado e o preço, até a data e o horário estabelecidos para abertura da
+sessão pública.
+4.2 Ao cadastrar sua proposta pelo sistema eletrônico o proponente deverá postar apenas o VALOR
+Global.
+4.3 O cadastro da proposta pressupõe o pleno conhecimento e atendimento às exigências de
+habilitação previstas no Edital e seus Anexos.
+4.4 O proponente será responsável por todas as transações que forem efetuadas em seu nome no
+sistema eletrônico, assumindo como firmes e verdadeiras suas propostas e lances.
+4.5 Quanto ao valor da proposta cadastrada eletronicamente, todas entrarão na disputa de lance,
+porém somente será classificado o valor da proposta que estiver dentro do valor
+estimado/máximo.
+
+4.6 Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na
+execução da obra.
+4.7 Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do proponente, não lhe assistindo o direito de pleitear qualquer alteração, sob
+alegação de erro, omissão ou qualquer outro pretexto.
+4.8 O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data de sua
+apresentação.
+4.9 Incumbirá ao proponente acompanhar as operações no sistema eletrônico durante a sessão
+pública da Concorrência, ficando responsável pelo ônus decorrente da perda de negócios, diante
+da inobservância de quaisquer mensagens emitidas pelo sistema ou de sua desconexão.
+4.10 Até a abertura da sessão pública, os proponentes poderão excluir ou alterar a
+proposta anteriormente cadastrada no sistema.
+4.11 No cadastramento da proposta inicial, o licitante declarará, em campo próprio do sistema,
+que:
+4.11.1 Não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz,
+nos termos do artigo 7°, XXXIII, da Constituição;
+4.11.2 Não possui empregado executando trabalho degradante ou forçado, observando o
+disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal;
+4.11.3 Cumpre as exigências de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social, previstas em lei e em outras normas específicas;
+4.11.4 O fornecedor enquadrado como microempresa, empresa de pequeno porte ou
+sociedade cooperativa deverá declarar, ainda, em campo próprio do sistema eletrônico,
+que cumpre os requisitos estabelecidos no artigo 3° da Lei Complementar nº 123, de
+2006, estando apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a
+49, observado o disposto nos §§ 1º ao 3º do art. 4º, da Lei n.º 14.133, de 2021.
+5. DA ABERTURA DA SESSÃO ELETRÔNICA E DA FORMULAÇÃO DE LANCES
+5.1 O modo de disputa será aberto.
+5.2 A partir do horário previsto no sistema, terá início a sessão pública da Concorrência, com a
+divulgação das propostas de preços recebidas.
+5.3 Aberta a etapa competitiva, os representantes dos proponentes deverão estar conectados ao
+sistema para participar da sessão de lances, que ocorrerá exclusivamente por meio do sistema
+eletrônico. A cada lance ofertado o participante será imediatamente informado de seu
+recebimento e respectivo horário de registro e valor.
+5.3.1 O intervalo mínimo de diferença de valores entre os lances é de R$ 100,00 (cem reais).
+
+5.4 Durante o transcurso da sessão pública, os participantes serão informados, em tempo real, do
+valor do menor lance registrado. O sistema não divulgará o autor dos lances aos demais
+participantes.
+5.5 Após o encerramento da etapa de lances, o sistema identificará a existência da situação de
+empate prevista no art. 44 da Lei Complementar nº 123/06. Nesse caso, o Agente de
+Contratação convocará a Microempresa ou Empresa de Pequeno Porte que se encontra em
+situação de empate informando que a mesma deverá, em 5 minutos, ofertar novo lance, inferior
+ao menor lance registrado. Durante o período, apenas a empresa convocada poderá registrar o
+novo lance como arrematante.
+5.5.1 Não passando para a condição de arrematante a Microempresa ou Empresa de Pequeno
+Porte mais bem classificada, na forma do item anterior, serão convocadas as
+remanescentes que porventura se enquadrem nessas categorias e cujas propostas estejam
+dentro do limite estabelecido no art. 44 da Lei Complementar nº 123/06, na ordem
+classificatória, para o exercício do mesmo direito;
+5.5.2 Entende-se por empate aquelas situações em que as propostas apresentadas pelas
+Microempresas e Empresas de Pequeno Porte sejam iguais ou até 10% (dez por cento)
+superiores à proposta mais bem classificada;
+5.5.3 O disposto no subitem 5.5 somente se aplicará quando a melhor oferta inicial não tiver sido
+apresentada por Microempresa ou Empresa de Pequeno Porte.
+5.6 O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de quinze
+segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+5.7 No caso de desconexão com o Agente de Contratação, no decorrer da etapa competitiva da
+Concorrência, o sistema eletrônico poderá permanecer acessível aos licitantes para a recepção
+dos lances.
+5.8 Quando a desconexão do sistema eletrônico para o Agente de Contratação persistir por tempo
+superior a dez minutos, a sessão pública será suspensa e reiniciada após reconexão pelo Agente
+de Contratação com subsequente comunicado no chat da sessão.
+6. DA FORMA DE ENVIO DA PROPOSTA DE PREÇOS ATUALIZADA
+6.1 A proposta de preços deverá ser enviada exclusivamente via sistema, redigida em idioma
+nacional, sem cotações alternativas, emendas, rasuras ou entrelinhas, devendo ser datada e
+assinada pelo representante legal e pelo responsável técnico do proponente devidamente
+identificado, contendo identificação do proponente, endereço, telefone e e-mail e dados
+bancários (banco, agência e conta bancária).
+6.2 Após a fase de lances, a proposta atualizada deverá ser enviada em até 24 (vinte e quatro) horas
+após a abertura do prazo pelo Agente de Contratação, não cabendo dilatação.
+6.3 Não serão aceitas propostas sem a assinatura do representante legal e do responsável técnico
+do proponente devidamente identificado.
+
+6.4 Deverá constar na proposta:
+6.4.1 Cronograma físico-financeiro;
+6.4.2 Planilha Orçamentária contendo:
+6.4.2.1 Orçamento detalhado: com indicação do respectivo custo unitário, percentual de
+BDI para o item, preço unitário (custo unitário acrescido do BDI) e o preço total do
+item, em PDF e XML;
+6.4.2.2 Composição de custos: devendo constar a composição de todos os custos unitários
+indicados no orçamento detalhado, calculados levando-se em conta todos os
+materiais, mão de obra e encargos necessários à sua execução, em PDF e XML;
+6.5 Serão desconsideradas as propostas que apresentarem alternativas de preços ou qualquer outra
+condição não prevista neste Edital.
+6.6 Se a adjudicação não puder ocorrer dentro do período de validade da proposta, ou seja, 60
+(sessenta) dias, e caso persista o interesse do Município, este poderá solicitar a prorrogação da
+validade da proposta por igual prazo.
+6.7 Declaração de que tem pleno conhecimento das condições e características do local onde será
+executado o projeto, responsabilizando-se por eventuais omissões ou divergências decorrentes
+do não comparecimento ao local. A declaração deverá ser assinada pelo representante legal da
+empresa.
+7. DOS DOCUMENTOS DE HABILITAÇÃO E DO PRAZO DE ENVIO
+7.1 Os documentos de habilitação deverão ser enviados exclusivamente via sistema eletrônico, em
+campo próprio disponibilizado, de forma legível, no sentido de que ofereçam condições de
+análise. Estes documentos deverão ser anexados/encaminhados no prazo máximo de 02 (duas)
+horas, após convocação do Agente de Contratação, prazo este que não cabe dilatação.
+7.2 Serão aceitos comprovantes obtidos na rede internet, desde que os mesmos tenham sua
+validade confirmada pelo Agente de Contratação, na fase de habilitação.
+7.3 Para fins de aplicação dos procedimentos definidos na Lei Complementar nº 123/06, o
+proponente deverá comprovar a condição de Microempresa ou Empresa de Pequeno Porte,
+através de declaração em campo próprio do sistema, no momento do cadastro da proposta.
+7.4 A documentação para fins de habilitação é constituída de:
+7.4.1 Atos constitutivos estatuto ou contrato social em vigor, devidamente registrados, ou o
+registro público de empresário individual e, no caso de sociedades por ações,
+acompanhado de documento de eleição de seus administradores, com a comprovação
+de publicação na imprensa da ata arquivada, bem como das alterações, caso existam, e,
+no caso de sociedades simples, acompanhados de prova de diretoria em exercício;
+7.4.2 Prova de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ);
+
+7.4.3
+7.4.4
+7.4.5
+7.4.6
+7.4.7
+7.4.8
+
+Certidão Negativa de Débitos relativos aos Tributos Federais, à Dívida Ativa da União e às
+contribuições previdenciárias e de terceiros;
+Certidão Negativa de Débitos Estaduais, da sede do proponente;
+Certidão Negativa de Débitos Municipais, da sede do proponente;
+Certificado de Regularidade do FGTS;
+Certidão Negativa de Débitos Trabalhistas, conforme Lei nº 12.440, de 07 de julho de
+2011;
+Certidão negativa de efeitos sobre falência expedida pelo distribuidor da sede do
+licitante.
+
+7.4.9 Visita técnica e Conhecimento do local:
+7.4.9.1 Ainda como condição para habilitação, a proponente declarada vencedora deverá
+apresentar em conjunto com os demais documentos, Atestado de Visita Técnica
+realizado no local da obra, devidamente assinado pelo representante da empresa,
+assim como pelo seu responsável técnico e Assinado conjuntamente por um dos
+Engenheiros do Município de Papanduva/SC, confirmando a veracidade desta visita.
+Ou ainda, caso dispensem a visita, deverão apresentar Declaração de Declínio da
+Visita Técnica e Conhecimento do Local, assinados pelo seu representante e
+responsável técnico.
+7.4.10 Qualificação Técnica Operacional (Empresa):
+7.4.10.1
+Comprovação de aptidão para desempenho de atividade pertinente e
+compatível em características, quantidades e prazos com o objeto da licitação,
+mediante a apresentação de Atestado(s) de Capacidade Técnica (Acervo Técnico),
+fornecido(s) por pessoa jurídica de direito público ou privado, que comprove(m) a
+execução de obra ou serviço de características semelhantes, contendo as seguintes
+parcelas de maior relevância:
+7.4.10.1.1 Para fins de comprovação, os atestados deverão demonstrar a execução
+prévia de serviços de engenharia compatíveis em características e
+complexidade com o objeto licitado (tais como reforma predial, substituição
+de estruturas de cobertura, instalações hidrossanitárias/tratamento de
+esgoto, pavimentação externa e instalações elétricas/PPCI.
+7.4.10.1.2 Será admitida, para fins de comprovação do quantitativo mínimo exigido, a
+apresentação e o somatório de diferentes atestados, desde que executados
+de forma concomitante e compatíveis com o objeto.
+7.4.10.1.3 O licitante deverá disponibilizar todas as informações necessárias à
+comprovação da legitimidade dos atestados apresentados, podendo a
+Administração solicitar, a qualquer tempo, cópia do contrato que deu
+
+suporte à contratação, endereço atual da contratante, local de execução do
+objeto, entre outros documentos pertinentes.
+7.4.10.2
+Indicação de profissional, devidamente registrado no conselho profissional
+competente, detentor de atestado de responsabilidade técnica por execução de obra
+ou serviço de características semelhantes com a respectiva documentação
+comprobatória.
+7.4.10.3
+Registro
+ou
+Inscrição da
+Pessoa Jurídica na entidade
+profissional competente, bem como comprovação de vinculo e regularidade do
+profissional responsável técnico.
+7.5 Balanço Patrimonial, demonstração de resultado de exercício e demais demonstrações
+contábeis;
+7.5.1 As empresas que adotam o Livro Diário, na forma física, deverão apresentar os Balanços
+Patrimoniais e demonstrações contábeis dos últimos 2 (dois) exercícios extraídos dos
+próprios Livros Diários, acompanhados dos respectivos termos de abertura e
+encerramento do mesmo, contendo a assinatura do contador e do titular ou
+representante legal da empresa e ainda, registrado ou o requerimento de autenticação
+na Junta Comercial ou registrado no Cartório de Registro;
+7.5.2 As empresas que adotam o SPED (Sistema Público Escrituração Digital) deverão
+apresentar Balanço Patrimonial e demonstrações contábeis dos últimos 2 (dois)
+exercícios sociais, extraídos do próprio sistema digital (SPED), acompanhados dos
+respectivos termos de abertura e encerramento do mesmo e termo de autenticação ou
+recibos de entrega de escrituração contábil digital (conforme Decreto Federal n°
+8.683/16), preferencialmente vistados em todas as páginas pelo representante legal da
+empresa;
+7.5.3 Os Balanços Patrimoniais referentes aos últimos exercícios sociais serão aceitos somente
+até 30 de abril do ano subsequente
+7.6 Comprovação de índices contábeis de liquidez (Liquidez Geral, Solvência Geral e Liquidez
+Corrente) superiores a 1,00, além de Capital Social ou Patrimônio Líquido mínimo equivalente a
+10% (dez por cento) do valor estimado da contratação, visando garantir a higidez financeira para
+suportar os custos iniciais de mobilização da obra.
+7.7 A Microempresa e Empresa de Pequeno Porte, deverão apresentar toda a documentação exigida
+para efeito de comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente
+alguma restrição e, uma vez sendo declarada vencedora do certame, terá prazo de 05 (cinco)
+dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado
+vencedor do certame, prorrogável por igual período, a critério da Administração Pública, para a
+
+regularização da documentação, pagamento ou parcelamento do débito, e emissão de eventuais
+certidões negativas ou positivas com efeito de certidão negativa
+7.8 A não regularização da documentação, no prazo fixado, implicará decadência do direito à
+contratação, sem prejuízo das sanções previstas na Lei nº 14.133/21, sendo facultado à
+Administração convocar os proponentes remanescentes, na ordem de classificação, para a
+assinatura do contrato, ou revogar a licitação.
+8. DO JULGAMENTO DAS PROPOSTAS E HABILITAÇÃO
+8.1 O Agente de Contratação efetuará o julgamento das propostas pelo critério de MENOR PREÇO
+GLOBAL.
+8.2 Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do proponente, não lhe assistindo o direito de pleitear qualquer alteração, sob
+alegação de erro, omissão ou qualquer outro pretexto.
+8.3 O Agente de Contratação irá decidir sobre a aceitação da proposta, observados prazos para
+execução, especificações técnicas e demais condições definidas neste Edital, e verificará a
+habilitação do proponente.
+8.4 Após encerrada a etapa competitiva, e verificada a ausência da proposta de preços e dos
+documentos de habilitação será considerado como desistência do lance ofertado, sujeitando-se
+o proponente desistente às penalidades previstas neste Edital.
+8.5 Se a proposta não atender às especificações técnicas, e às condições mínimas de habilitação, o
+Agente de Contratação convocará a proposta e os documentos de habilitação das
+empresas subsequentes, verificando a sua aceitabilidade e procedendo à sua habilitação, na
+ordem de classificação, e assim sucessivamente, até a apuração de uma proposta que atenda ao
+Edital, sendo o respectivo proponente declarado vencedor.
+8.6 Nenhuma pessoa, ainda que munida de procuração, poderá representar mais de uma empresa
+no(s) mesmo(s) item(ns)/lote(s) deste processo, sob pena de exclusão sumária de ambos os
+proponentes representados.
+8.7 Se o proponente vencedor, convocado dentro do prazo de validade da sua proposta, não
+apresentar situação regular, estará sujeito às penalidades previstas neste Edital. Neste caso, o
+Agente de Contratação convocará as propostas e documentos de habilitação dos proponentes
+subsequentes, observada a ordem de classificação, até a apuração de uma que atenda ao Edital,
+sendo o respectivo proponente convocado para negociar redução do preço ofertado.
+8.8 Decorrido o prazo de validade das propostas, sem convocação para a contratação, ficam os
+proponentes liberados dos compromissos assumidos.
+8.9 No julgamento das propostas e na fase de habilitação o Agente de Contratação poderá sanar
+erros ou falhas que não alterem a substância das propostas e dos documentos e a sua validade
+jurídica, mediante despacho fundamentado, registrado em ata e acessível a todos, atribuindolhes validade e eficácia para fins de classificação e habilitação.
+
+8.10 No caso, serão consideradas inexequíveis as propostas cujos valores forem inferiores a 75%
+(setenta e cinco por cento) do valor orçado pela Administração, independentemente do regime
+de execução e a exequibilidade deverá ser demonstrada por meio de diligência.
+9. DAS IMPUGNAÇÕES E DOS RECURSOS ADMINISTRATIVOS
+9.1 Qualquer pessoa poderá, até 03 (três) dias úteis anteriores à data fixada para abertura da sessão
+pública, impugnar os termos do Edital.
+9.1.1 As impugnações deverão ser protocolizadas diretamente através da plataforma
+eletrônica www.portaldecompraspublicas.com.br , seja por acesso privado ou público
+devidamente identificado, enviada em documento digitalizado (PDF) devidamente
+assinado, até o vencimento do prazo, acompanhado da respectiva representatividade e,
+quando for o caso, de procuração.
+9.1.2 As impugnações não serão recebidas via e-mail, promovendo a lisura e transparência do
+processo, pois, quando devidamente cadastradas na plataforma deixam a conhecimento
+de todas aquelas interessadas, compartilhando muitas vezes sua duvida e evitando o
+recebimento de impugnações e esclarecimentos com o mesmo objetivo, visando desta
+forma a eficiência e eficácia do procedimento.
+9.2 Não serão conhecidas as impugnações e os recursos apresentados fora do prazo legal e/ou
+subscritos por representante não habilitado legalmente ou não identificado no processo para
+responder pelo proponente.
+9.3 Caberá ao pregoeiro o recebimento e o cadastro da resposta aos esclarecimentos e
+impugnações, sendo realizado posteriormente o encaminhamento aos demais interessados a fim
+de sanar as duvidas e se for o caso, encaminhado a autoridade superior para decidir sobre as
+eventuais impugnações.
+9.4 Acolhida a impugnação contra o presente Edital, será designada nova data para a realização do
+certame, exceto quando a alteração não afetar a formulação das propostas.
+9.5 As respostas às impugnações serão disponibilizadas no prazo de 03 (três) dias úteis, limitado ao
+último dia útil anterior à data da abertura do certame, contados do data de recebimento da
+impugnação e ficarão disponíveis para todos os interessados.
+9.6 Do Recurso:
+9.6.1 A manifestação da intenção de recorrer, se dará no prazo de 10 minutos, de forma
+imediata após o ato de habilitação ou inabilitação, em campo próprio do sistema, sob
+pena de preclusão, ficando a autoridade superior autorizada a adjudicar o objeto ao
+licitante declarado vencedor.
+9.6.2 As razões do recurso deverão ser apresentadas em momento único, em campo próprio
+no sistema, no prazo de três dias úteis, contados a partir da data de intimação.
+Os demais licitantes ficarão intimados para, se desejarem, apresentar suas contrarrazões,
+no prazo de três dias úteis, contado da data de divulgação da interposição do recurso.
+
+10. DA ADJUDICAÇÃO E DA HOMOLOGAÇÃO
+10.1 A adjudicação e a homologação será realizada pela autoridade competente.
+11. DA CONTRATAÇÃO
+11.1 A contratação do(s) proponente(s) vencedor(es) da presente Concorrência será representada
+pela expedição do Termo de Contrato.
+11.2 Se o vencedor não apresentar situação de habilitação regular ou, dentro do prazo de validade
+de sua proposta, se recusar a assinar o contrato, poderá ser convocado outro proponente.
+Neste caso, será observada a ordem de classificação, averiguada a aceitabilidade de sua oferta,
+procedendo à sua habilitação e, sucessivamente, até a apuração de um que atenda ao Edital
+que será declarado o vencedor do certame, podendo o Agente de Contratação negociar
+diretamente com o proponente para que seja obtido melhor preço.
+11.2.1 Se o vencedor se recusar a assinar o contrato no prazo máximo de 05 (cinco) dias úteis,
+apresentar justificativa por escrito não aceita pela Administração ou deixar de fazê-lo,
+além de decair do direito, sujeitar-se-á das sanções previstas neste Edital.
+11.3 Para assinatura do contrato o vencedor deverá apresentar:
+11.3.1 Certidões atualizadas de regularidade fiscal junto aos seguintes órgãos: Fazenda Federal
+(conjunta com a contribuição previdenciária), Fazenda Estadual, Fazenda Municipal, do
+domicílio ou sede da licitante e Fundo de Garantia por Tempo de Serviço – FGTS, em
+atendimento ao art. 92, inciso XVI, da Lei nº 14.133/21 e a Certidão de Negativas Débitos
+Trabalhistas, conforme Lei nº 12.440, de 07 de julho de 2011.
+11.3.2 Procuração pública ou particular, com poderes específicos para representar o
+interessado, caso a assinatura do termo contratual seja realizada por um procurador
+designado pelo proponente.
+11.3.3 Composição de BDI, detalhando todos os seus componentes, inclusive o percentual, que
+deverá representar o mesmo percentual total indicado na proposta comercial.
+11.3.3.1 Os custos relativos a administração local, mobilização e desmobilização e instalação
+de canteiro e acampamento, bem como quaisquer outros itens que possam ser
+apropriados como custo direto da obra, não poderão ser incluídos na composição
+do BDI, devendo ser cotados na planilha orçamentária.
+11.3.3.2 Os tributos considerados de natureza direta e personalística, como o Imposto de
+Renda de Pessoa Jurídica - IRPJ e a Contribuição Sobre o Lucro Líquido - CSLL, não
+deverão ser incluídos no BDI, nos termos do art. 9º, II do Decreto nº 7.983, de 2013
+(TCU, Súmula 254).
+11.3.3.3 As alíquotas de tributos apresentadas pelo proponente na composição do BDI
+devem observar a legislação tributária vigente (Acórdão 2.622/2013, TCU).
+11.3.4 Certidão de Registro de Pessoa Jurídica vigente e, no caso da empresa vencedora não ser
+sediada no Estado de Santa Catarina, Certidão atualizada de registro de Pessoa Jurídica
+
+expedida pelo Conselho competente, vistado pelo CREA/SC ou outro conselho
+competente correspondente à região de Papanduva, com indicação dos responsáveis
+técnicos, se for o caso.
+11.3.5 Em caso de consórcio, o licitante vencedor é obrigado a promover, no prazo de até 30
+(trinta) dias corridos, prorrogável por igual período, a critério da Administração, a
+constituição e o registro do consórcio, nos termos do compromisso referido no inciso I
+do artigo 15 da Lei nº 14.133/2021.
+12. DOS PRAZOS E DA FORMA DE EXECUÇÃO DO OBJETO
+12.1 O prazo de vigência contratual será de 12 (doze) meses contado a partir da assinatura do
+Contrato, podendo ser prorrogado nos termos do artigo 111, da Lei nº 14.133/21.
+12.2 Os preços inicialmente contratados somente poderão ser reajustados após o prazo de um ano,
+contado da data base do orçamento estimado.
+12.3 Após o interregno de um ano, os preços iniciais poderão ser reajustados, mediante a aplicação
+do CUB, exclusivamente para as obrigações iniciadas e concluídas após a ocorrência da
+anualidade.
+12.4 Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a partir
+dos efeitos financeiros do último reajuste.
+12.5 Para fins de contagem dos prazos previstos será considerado como data de assinatura do
+contrato a data da publicação do ato no PNCP.
+13. DA GESTÃO DO CONTRATO
+13.1 A gestão do contrato será realizada pela Unidade de Contratos, sendo que a fiscalização será
+realizada por servidor devidamente designado em momento oportuno, devendo ser observado
+o disposto no art. 117 da Lei nº 14.133/21.
+14. DO PAGAMENTO DOS SERVIÇOS CONTRATADOS
+14.1 O pagamento será efetivado de acordo com a(s) proposta(s) de preços apresentada(s) pelo(s)
+vencedor(s) da licitação, observado o que consta neste Edital e seus Anexos, inclusive quanto à
+forma e condições de pagamento.
+14.2 As retenções tributárias serão aplicadas de acordo com as legislações federais, estaduais e
+municipais vigentes.
+14.3 Em caso de atraso dos pagamentos por culpa exclusiva da Administração, será aplicado como
+índice de atualização monetária o INPC.
+14.4 Na emissão da última Nota Fiscal/Fatura de serviços, a CONTRATADA deverá comprovar a
+efetiva quitação de todos os encargos trabalhistas, previdenciários, securitários e sociais,
+inclusive verbas rescisórias. Ou, na hipótese de realocação de pessoal, apresentar declaração
+com firma reconhecida de que não houve demissão de pessoal empregado durante o período
+de execução deste contrato.
+
+14.4.1 O não cumprimento do disposto no subitem anterior implicará sustação do pagamento,
+a retenção da garantia prestada, quando houver, e a concessão de prazo de até 15
+(quinze) dias úteis para que a CONTRATADA comprove a regularidade dos encargos
+trabalhistas, previdenciários, securitários e sociais, inclusive verbas rescisórias. Caso a
+regularização não ocorra dentro do prazo assinado, a CONTRATANTE poderá utilizar a
+garantia contratual e, na insuficiência desta, a parcela de remuneração pendente para o
+pagamento dos encargos e verbas trabalhistas, previdenciários, securitários e sociais.
+Após a integral quitação dos encargos, havendo saldo positivo da parcela de
+remuneração, este será pago à CONTRATADA.
+15. DO RECEBIMENTO DA OBRA
+15.1 O objeto do contrato será recebido nos termos dispostos no Termo de Referência.
+15.2 O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela
+segurança da obra ou serviço nem a responsabilidade ético-profissional pela perfeita execução
+do contrato, nos limites estabelecidos pela lei.
+15.3 O recebimento definitivo pela Administração não eximirá o contratado, pelo prazo mínimo de 5
+(cinco) anos, admitida a previsão de prazo de garantia superior no edital e no contrato, da
+responsabilidade objetiva pela solidez e pela segurança dos materiais e dos serviços executados
+e pela funcionalidade da construção, da reforma, da recuperação ou da ampliação do bem
+imóvel, e, em caso de vício, defeito ou incorreção identificados, o contratado ficará responsável
+pela reparação, pela correção, pela reconstrução ou pela substituição necessárias.
+16. DAS SANÇÕES
+16.1 As sanções que poderão ser aplicadas ao PROPONENTE são as previstas na Lei Federal nº
+14.133, de 1º de abril de 2021, neste Edital de Licitação e no respectivo Contrato, sem prejuízo
+do disposto na Lei Federal nº 12.846, de 1º de agosto de 2013.
+16.2 Sanções que poderão ser cominadas ao PROPONENTE, garantidos os direitos ao contraditório e
+à ampla defesa:
+16.2.1 Multa, que será deduzida dos respectivos créditos, ou cobrados administrativamente ou
+judicialmente:
+16.2.1.1 De até 5% sobre o valor total da proposta do item e/ou lote ofertado, diante do
+cometimento das condutas previstas nos itens 16.3.1 e 16.3.2 do Edital.
+16.2.1.2 De até 10% sobre o valor total da proposta do item e/ou lote ofertado, diante do
+cometimento da conduta prevista no item 16.3.3 do Edital.
+16.2.1.3 De até 30% (trinta por cento) sobre o valor total da proposta do item e/ou lote
+ofertado, diante do cometimento das demais condutas previstas nas alíneas no
+item 16.3 do Edital.
+16.2.2 Impedimento de licitar e contratar, com o Município de Papanduva, Administração
+Direta e Indireta, e o descredenciamento do Cadastro de Fornecedores do Município de
+
+Papanduva, pelo prazo de até 3 (três) anos, sem prejuízo das demais cominações legais e
+contratuais
+16.2.3 Declaração de inidoneidade para licitar ou contratar, pelo prazo mínimo de 3 (três) anos
+e máximo de 6 (seis) anos.
+16.3 O PROPONENTE será responsabilizado administrativamente, pelo cometimento das seguintes
+infrações.
+16.3.1 Deixar de entregar a documentação exigida para o certame;
+16.3.2 Não manter a proposta, quando devidamente convocado, salvo em decorrência de fato
+superveniente devidamente justificado e comprovado;
+16.3.3 Não celebrar contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+16.3.4 Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação;
+16.3.5 Fraudar a licitação;
+16.3.6 Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+16.3.7 Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+16.3.8 Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+16.4 Constituem comportamentos que serão enquadrados no item 16.3.1, sem prejuízo de outros
+que venham a ser verificados no decorrer da licitação:
+16.4.1 Deixar de entregar documentação exigida no instrumento convocatório;
+16.4.2 Entregar documentação em manifesta desconformidade com as exigências do
+instrumento convocatório;
+16.4.3 Fazer entrega parcial de documentação exigida no instrumento convocatório;
+16.4.4 Deixar de entregar documentação complementar exigida pelo Agente de Contratação,
+necessária para a comprovação de veracidade e/ou autenticidade de documentação
+exigida no edital de licitação.
+16.5
+
+Nas sanções previstas neste edital, a Administração considerará, motivadamente, a natureza
+e a gravidade da infração cometida; as circunstâncias agravantes ou atenuantes; as
+peculiaridades do caso concreto; os danos que dela provierem para a Administração Pública; e a
+implantação ou o aperfeiçoamento de programa de integridade, conforme normas e
+orientações dos órgãos de controle, graduando-as e podendo deixar de aplicá-las, se admitidas
+as justificativas do PROPONENTE, nos termos do que dispõe o art. 156 da Lei Federal nº 14.133,
+de 1º de abril de 2021.
+16.6 As sanções aplicadas serão registradas no cadastro do PROPONENTE e, para fins de
+publicidade, no Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) e no Cadastro
+Nacional de Empresas Punidas (CNEP), instituídos no âmbito do Poder Executivo federal
+
+16.7
+
+Nenhum pagamento será realizado ao PROPONENTE enquanto pendente de liquidação
+qualquer obrigação financeira que lhe for imposta em virtude de penalidade
+16.8 O montante de multas aplicadas ao PROPONENTE não poderá ultrapassar a 30% (trinta por
+cento) do valor global da proposta.
+16.9 GARANTIA CONTRATUAL - A contratada deverá apresentar garantia de execução do
+contrato, nos moldes do art. 96 da Lei nº 14.133/2021, no valor correspondente à 5% (cinco por
+cento) do valor total do contrato, com validade durante a vigência do contrato, devendo ser
+renovada a cada prorrogação.
+16.10 A garantia de contrato deverá ser apresentada no prazo máximo de 10 (dez) dias úteis,
+prorrogáveis por igual período, a critério do Município, contados da assinatura do contrato.
+16.11 A garantia prestada pelo contratado será liberada ou restituída após a emissão do termo de
+recebimento definitivo dos serviços.
+17. DAS DISPOSIÇÕES GERAIS
+17.1 Os pedidos de esclarecimentos referentes ao processo licitatório deverão ser enviados ao
+Agente de Contratação, exclusivamente por meio eletrônico, até 03 (três) dias úteis anteriores à data
+fixada para abertura da sessão pública.
+17.2 É facultado ao Agente de Contratação ou à autoridade superior, em qualquer fase desta
+licitação, promover diligência destinada a esclarecer ou complementar a instrução do processo, nos
+termos do art. 64, da Lei n º 14.133/21.
+17.3 As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da
+disputa entre os participantes, desde que não comprometam o interesse da Administração, a
+finalidade e a segurança da contratação.
+17.4 O proponente que vier a ser contratado ficará obrigado a aceitar, nas mesmas condições
+contratuais, os acréscimos ou supressões sobre o valor inicial do contrato que se fizerem
+necessários, por conveniência do Contratante, dentro do limite permitido pelo art 125 da Lei nº
+14.133/21.
+17.5 A Secretaria de Administração poderá revogar a presente Concorrência por razões de
+interesse público decorrente de fato superveniente devidamente comprovado, pertinente e
+suficiente para justificar o ato, ou anulá-lo por ilegalidade, de ofício ou por provocação de terceiros,
+mediante parecer escrito e devidamente fundamentado.
+
+17.6 O presente Edital e seus Anexos poderão ser alterados pela Administração antes de aberta a
+licitação, no interesse público, por sua iniciativa ou decorrente de provocação de terceiros, atendido
+o que estabelece o art. 55, § 1º, da Lei 14.133/21, bem como adiar ou prorrogar o prazo para
+cadastro e/ou a abertura das Propostas.
+17.7 Nenhuma indenização será devida aos proponentes pela elaboração ou pela apresentação
+de documentação referente ao presente Edital.
+
+Papanduva/SC, 04 de Dezembro de 2026.
+
+Tafarel Schons
+Prefeito Municipal
+
+ANEXO I
+DOS VALORES MÁXIMOS
+Item
+
+1
+
+Quant.
+
+1,00
+
+Unid.
+
+Objeto
+
+Valor Unit.
+
+Total
+
+UND
+
+Execução de obras e serviços de reforma
+completa da Capela Mortuária Municipal de
+Papanduva/SC (222,74 m²), incluindo serviços
+preliminares e canteiro; reforma de banheiros
+com acessibilidade PNE e kit de tratamento
+sanitário (fossa, filtro e caixa cloradora);
+tubulações de gás e esgoto; calçadas externas e
+pavimentação em paver (212,65 m²); substituição
+de estrutura e telhamento termoacústico em EPS
+(30mm) com calhas e forros; revisão de
+esquadrias e gradis; tratamento de fissuras e
+pintura geral; adequação de instalações elétricas,
+iluminação LED e climatização (2x Split Inverter
+24.000 BTU/h); implantação de PPCI; transporte
+de entulhos e limpeza geral final, com
+fornecimento integral de materiais e mão de
+obra, conforme projetos e memoriais descritivos.
+
+R$ 260.621,97
+
+R$ 260.621,97
+
+TOTAL GERAL
+
+R$
+
+260.621,97
