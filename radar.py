@@ -13,6 +13,7 @@ Uso: python3 radar.py [--sem-envio] [--sem-pncp] [--sem-tce] [--tce-csv caminho]
 import csv
 import io
 import json
+import zlib
 import os
 import re
 import smtplib
@@ -402,6 +403,25 @@ def extrair_textos(abertos, docs_p, pasta, perfil):
             ok += feito
     total = len(list(pasta.glob("*.txt")))
     print(f"Textos dos editais: {len(faltam)} novos tentados, {ok} extraídos em {time.time() - t0:.0f}s; {total} disponíveis", flush=True)
+
+
+N_PACOTES = 64
+
+
+def pacote_de(sid):
+    """Em qual pacote fica o texto (o app calcula igual: crc32 do id % 64)."""
+    return f"{zlib.crc32(sid.encode('utf-8')) % N_PACOTES:02d}"
+
+
+def empacotar_textos(pasta, destino):
+    """Junta os .txt em 64 arquivos JSON {id: texto}: o artifact aceita no máximo 512 arquivos."""
+    destino.mkdir(parents=True, exist_ok=True)
+    pacotes = {f"{i:02d}": {} for i in range(N_PACOTES)}
+    for f in sorted(pasta.glob("*.txt")):
+        pacotes[pacote_de(f.stem)][f.stem] = f.read_text(encoding="utf-8", errors="replace")
+    for nome, conteudo in pacotes.items():
+        (destino / f"{nome}.json").write_text(json.dumps(conteudo, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Textos empacotados em {N_PACOTES} arquivos", flush=True)
 
 
 DOMSC_API = "https://dados.ciga.sc.gov.br/api/3/action/"
