@@ -137,6 +137,9 @@ def http_json(url, tentativas=3, timeout=30):
                 print(f"  aviso: HTTP {e.code} em {url}")
                 return None
             erro = f"HTTP {e.code}"
+            if e.code == 429 and t < tentativas:  # PNCP limitando: espera mais
+                time.sleep(20 * t)
+                continue
         except Exception as e:  # rede, timeout, JSON
             erro = str(e)
         if t == tentativas:
@@ -156,7 +159,8 @@ def buscar_pncp(perfil, hoje):
         saida, pagina, total_pag, n, t0 = [], 1, 1, 0, time.time()
         while pagina <= total_pag and pagina <= 400:
             qs = urllib.parse.urlencode({**params, "pagina": pagina, "tamanhoPagina": 50})
-            js = http_json(f"{base}?{qs}")
+            js = http_json(f"{base}?{qs}", tentativas=5)
+            time.sleep(0.4)
             if not js:
                 break
             total_pag = js.get("totalPaginas") or 1
@@ -193,8 +197,8 @@ def buscar_pncp(perfil, hoje):
         for uf in perfil.get("ufs_prioritarias") or []:
             tarefas.append((f"abertas {uf} mod {mod}", "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta",
                             {"dataFinal": ate, "codigoModalidadeContratacao": mod, "uf": uf}))
-    with ThreadPoolExecutor(max_workers=3) as ex:
-        saida = [i for lote in ex.map(lambda t: varrer(*t), tarefas) for i in lote]
+    # uma consulta por vez: em paralelo o PNCP devolve 429 (muitas requisições)
+    saida = [i for t in tarefas for i in varrer(*t)]
     return saida
 
 

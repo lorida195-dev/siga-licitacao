@@ -21,7 +21,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,7 +33,7 @@ jobs:
         continue-on-error: true
         run: |
           mkdir -p dados
-          curl -fsSL --retry 6 --retry-all-errors --retry-delay 120 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
+          curl -fsSL --retry 10 --retry-all-errors --retry-delay 300 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
           unzip -l tce.zip
           unzip -o -j -C tce.zip 'licitacao.csv' -d dados
           unzip -o -j -C tce.zip 'item.csv' -d dados || echo "sem item.csv no zip"
