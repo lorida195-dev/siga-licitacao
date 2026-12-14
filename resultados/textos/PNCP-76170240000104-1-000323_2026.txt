@@ -1,0 +1,3634 @@
+EDITAL PREGÃO ELETRÔNICO
+Nº 100/2026
+Data: 16/12/2026
+Às 09h00
+https://www.gov.br/compras/pt-br
+UASG:987915 – N.º Comprasnet 987915 – 69/2026
+
+OBJETO: REGISTRO DE PREÇO PARA AQUISIÇÃO DE ÁGUA
+MINERAL NATURAL ENVASADA
+EM COPOS E GARRAFAS
+PLÁSTICAS DESCARTÁVEIS E SERVIÇOS DE ASSEPSIA E
+HIGIENIZAÇÃO DE BEBEDOUROS.
+
+pregaoeletronico@telemacoborba.pr.gov.br
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+MINUTA DE EDITAL DE PREGÃO ELETRÔNICO Nº 100/2026
+PROCESSO LICITATÓRIO Nº 32042/2026
+PREÂMBULO
+A Prefeitura de Telêmaco Borba, por intermédio da Secretaria Municipal de Administração,
+e sob a responsabilidade das Pregoeiras Matilde Maria Bittencourt, Gleise Cristiane Kwas
+Lucio e do Pregoeiro Gabriel Marcondes Pukanski designados pelo Decreto Municipal nº
+29.909/23, torna público, para conhecimento dos interessados, que em atendimento ao
+Processo de Despesa nº 226 de 19 de novembro de 2026, e com a respectiva autorização
+da Exma. Prefeita Municipal, realizará a licitação na modalidade PREGÃO ELETRÔNICO, do
+tipo MENOR PREÇO POR ITEM, pelo Sistema de REGISTRO DE PREÇOS a ser realizado
+por meio da utilização de recursos de tecnologia da informação – Internet, de acordo com a
+Lei Federal nº. 14.133/21, a Lei Complementar nº 123/06 e Decreto Municipal nº. 29214/23,
+aplicando-se subsidiariamente as demais normas regulamentares, a realizar-se no local e
+horário a seguir:
+INFORMAÇÕES GERAIS
+INÍCIO DA SESSÃO DE DISPUTA DE PREÇOS:
+HORÁRIO: 09h00min
+
+DATA: 16/12/2026
+
+UNIDADE COMPRADORA / NUMERO DA COMPRA: 987915 – 69/2026
+MODO DE DISPUTA: ABERTO
+SISTEMA ELETRÔNICO UTILIZADO: SISTEMA DE COMPRAS DO GOVERNO FEDERAL
+– COMPRAS.GOV.BR
+ENDEREÇO ELETRÔNICO: https://www.gov.br/compras/pt-br
+Referência de Tempo: Para todas as referências de tempo será obrigatoriamente o horário
+de Brasília – DF.
+OBSERVAÇÃO: Na hipótese de não haver expediente na data fixada, ficará a sessão
+adiada para o primeiro dia útil subsequente, no mesmo site e hora, salvo as disposições em
+contrário.
+1. DO OBJETO
+1.1.
+A presente licitação tem como objeto a aquisição de ÁGUA MINERAL NATURAL
+ENVASADA EM COPOS E GARRAFAS PLÁSTICAS DESCARTÁVEIS E SERVIÇOS DE
+ASSEPSIA E HIGIENIZAÇÃO DE BEBEDOUROS, conforme especificações e quantitativos
+previstos no Termo de Referência (Anexo I), visando atender às demandas da Procuradoria
+Geral do Município, Secretaria Municipal de Governo, Secretaria Municipal de Administração,
+Secretaria Municipal de Assistência Social, Secretaria Municipal de Cultura e Turismo,
+Secretaria Municipal de Esporte e Recreação, Secretaria Municipal de Desenvolvimento
+Econômico, Agrícola e Abastecimento, Secretaria Municipal de Planejamento Urbano,
+Habitação e Meio Ambiente, Secretaria Municipal de Obras e Serviços Públicos, Secretaria
+Municipal de Ordem Pública, Secretaria Municipal de Educação e Fundo Municipal de Saúde.
+
+1
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+1.2.
+O objeto desta licitação será dividido em ITEM, conforme tabela constante do Termo
+de Referência (Anexo I), facultando-se à licitante a participação em quantos lotes forem de
+seu interesse.
+1.3. ITEM 1 - COTA PRINCIPAL – correspondente a no mínimo 75% (setenta e cinco por
+cento) das quantidades dos itens do objeto, destinado à participação dos interessados que
+atendam aos requisitos deste Edital, inclusive MEI, ME ou EPP.
+1.4. ITEM 2 - COTA RESERVADA – correspondente a até 25% (vinte e cinco por cento) da
+quantidade dos itens do objeto, destinado à participação exclusiva de MEI, ME ou EPP, com
+prioridade de contratação para MEI, ME ou EPP local ou regional.
+ITEM 3 e 4 – EXCLUSIVO - destinado à participação exclusiva de MEI, ME ou EPP, com
+prioridade de contratação para MEI, ME ou EPP local ou regional.
+2. DA DESPESA E DOS RECURSOS ORÇAMENTÁRIOS
+2.1.
+A despesa total com a execução do objeto desta licitação é estimada em R$
+258.809,90 (Duzentos e cinquenta e oito mil, oitocentos e nove reais e noventa
+centavos), na forma indicada no Termo de Referência.
+2.2.
+As despesas decorrentes desta licitação estão incluídas no orçamento da Prefeitura
+de Telêmaco Borba, para o presente exercício, na classificação abaixo:
+ANO
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+2026
+
+CÓDIGO
+38
+42
+69
+72
+90
+156
+177
+196
+206
+290
+293
+337
+382
+574
+757
+760
+810
+812
+915
+922
+1031
+1036
+1061
+1072
+
+DOTAÇÃO
+02.001.04.122.0401.2003.3390.30.00.00
+02.001.04.122.0401.2003.3390.39.00.00
+04.001.04.122.0401.2011.3390.30.00.00
+04.001.04.122.0401.2011.3390.39.00.00
+06.001.04.122.0401.2013.3390.30.00.00
+06.005.04.122.0401.2022.3390.39.00.00
+07.002.04.123.0401.2024.3390.39.00.00
+07.003.04129.0401.2025.3390.39.00.00
+08.001.15.122.1502.2133.3390.30.00.00
+09.001.04.122.0401.2150.3390.30.00.00
+09.001.04.122.0401.2150.3390.39.00.00
+10.001.27.812.2701.2159.3390.30.00.00
+11.001.12.122.1201.2092.3390.30.00.00
+12.001.10.301.1001.2072.3390.30.00.00
+13.002.08.244.0802.2053.3390.30.00.00
+13.002.08.244.0802.2053.3390.39.00.00
+13.002.08.244.0803.2067.3390.30.00.00
+13.002.08.244.0803.2067.3390.39.00.00
+14.001.15.121.1501.2130.3390.39.00.00
+14.002.15.121.1501.2131.3390.30.00.00
+15.005.15.452.1503.2137.3390.30.00.00
+15.005.15.452.1503.2137.3390.39.00.00
+16.001.13.392.1301.2117.3390.30.00.00
+16.002.13.392.1301.2119+3390.30.00.00
+
+RECURSO
+00000
+00000
+00000
+00000
+00000
+00000
+00000
+00510
+00000
+00000
+00000
+00000
+00000
+00303
+00000
+00000
+00000
+00000
+00000
+00000
+00000
+00000
+00000
+00000
+
+VERBA
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+PRÓPRIO
+
+3. DA PARTICIPAÇÃO NA LICITAÇÃO
+3.1.
+Poderão participar desta licitação os interessados que estiverem previamente
+credenciados no Sistema de Cadastramento Unificado de Fornecedores - SICAF e no Sistema
+2
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+de Compras do Governo Federal (www.gov.br/compras), por meio de Certificado Digital
+conferido pela Infraestrutura de Chaves Públicas Brasileira – ICP – Brasil.
+3.2.
+Os interessados em participar da licitação deverão atender às condições seguintes:
+3.2.1. Credenciar-se previamente no SICAF até o terceiro dia útil anterior à data prevista
+para recebimento das propostas;
+3.2.2. Remeter, exclusivamente via sistema, a proposta com o preço ou o desconto e, na
+hipótese de inversão de fases, os documentos de habilitação, até a data e hora marcadas
+para abertura da sessão;
+3.2.3. Responsabilizar-se formalmente pelas transações efetuadas em seu nome, assumir
+como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados
+diretamente ou por seu representante, excluída a responsabilidade do provedor do sistema ou
+do órgão promotor da licitação por eventuais danos decorrentes de uso indevido da senha,
+ainda que por terceiros;
+3.2.4. Acompanhar as operações no sistema eletrônico durante o processo licitatório e
+responsabilizar-se pelo ônus decorrente da perda de negócios diante da inobservância de
+mensagens emitidas pelo Pregoeiro de sua desconexão; e
+3.2.5. Comunicar imediatamente ao provedor do sistema qualquer acontecimento que possa
+comprometer o sigilo ou a segurança, para imediato bloqueio de acesso.
+3.3.
+É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais
+nos Sistemas relacionados no item anterior e mantê-los atualizados junto aos órgãos
+responsáveis pela informação, devendo proceder, imediatamente, à correção ou à alteração
+dos registros tão logo identifique incorreção ou aqueles se tornem desatualizados.
+3.4.
+A não observância do disposto no item anterior poderá ensejar a exclusão do licitante
+do certame.
+3.5.
+Será concedido tratamento favorecido para as microempresas e empresas de
+pequeno porte, para as sociedades cooperativas mencionadas no artigo 16 da Lei nº. 14.133,
+de 2021, para o agricultor familiar, o produtor rural pessoa física e para o microempreendedor
+individual - MEI, nos limites previstos da Lei Complementar nº 123.
+3.6. Não poderão participar desta licitação:
+3.6.1. Empresa cujo estatuto ou contrato social não seja pertinente e compatível com o
+objeto deste Pregão;
+3.6.2. Aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+3.6.3. A pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta;
+3.6.4. Aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com dirigente do órgão contratante ou com agente público que desempenhe
+função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja
+cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau,
+devendo essa proibição constar expressamente do edital de licitação;
+3.6.5. Empresas controladoras, controladas ou coligadas, nos termos da Lei Federal nº.
+6.404, de 15 de dezembro de 1976, concorrendo entre si; e
+3.6.6. Pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do Edital,
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho
+infantil, por submissão de trabalhadores a condições análogas às de escravo ou por
+contratação de adolescentes nos casos vedados pela legislação trabalhista.
+3
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+3.6.7. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa
+condição;
+3.6.8. Não poderá participar, direta ou indiretamente, da licitação ou da execução do contrato
+agente público do órgão contratante, devendo ser observadas as situações que possam
+configurar conflito de interesses no exercício ou após o exercício do cargo ou emprego, nos
+termos da legislação que disciplina a matéria, conforme § 1º do art. 9º da Lei nº. 14.133, de
+2021.
+3.6.9. O impedimento de que trata o item 3.6.8 será também aplicado ao licitante que atue
+em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da
+sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que
+devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do
+licitante.
+3.6.10. Em licitações e contratações realizadas no âmbito de projetos e programas
+parcialmente financiados por agência oficial de cooperação estrangeira ou por organismo
+financeiro internacional com recursos do financiamento ou da contrapartida nacional, não
+poderá participar pessoa física ou jurídica que integre o rol de pessoas sancionadas por essas
+entidades ou que seja declarada inidônea nos termos da Lei nº 14.133/2021.
+3.6.11. A vedação de que trata o item 3.6.10. estende-se a terceiro que auxilie a condução da
+contratação na qualidade de integrante de equipe de apoio, profissional especializado ou
+funcionário ou representante de empresa que preste assessoria técnica.
+4. DA REFERÊNCIA DE TEMPO
+4.1.
+Todas as referências de tempo previstas neste Edital, no Aviso e durante a sessão
+pública observarão obrigatoriamente o horário de Brasília – DF.
+4.2.
+As sessões serão processadas em dias úteis, no período das 09h às 11h15min e das
+13h15min às 17h00min.
+4.2.1. Serão considerados como dias não úteis os sábados, domingos, feriados nacionais,
+municipais e demais feriados e pontos facultativos publicados em Boletim Oficial do Município
+que interfiram no horário de funcionamento do órgão licitante.
+4.2.2. Sessões já iniciadas poderão ser suspensas, cabendo ao pregoeiro informar, através
+do Sistema, a data e horário para retomada do pregão.
+4.2.3. Os prazos para encaminhamento da proposta e dos documentos de habilitação
+digitalizados serão computados em horas corridas.
+4.2.4. Em caso de suspensão, quando da retomada da sessão, os prazos concedidos serão
+restituídos por tempo igual ao que faltava para sua complementação.
+4.3.
+Havendo calamidade pública, fato relevante devidamente justificado ou necessidade
+de adequação de horário por motivos de administração interna, os horários previstos no item
+4.2 poderão ser alterados, cabendo ao agente de contratação informar previamente às
+licitantes a alteração e a nova data e horário para retomada do pregão ou concorrência,
+através do Sistema.
+4.4.
+Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia
+do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de
+expediente na Administração Municipal.
+5. DOS ESCLARECIMENTOS E DA IMPUGNAÇÃO AO EDITAL
+4
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+5.1.
+Qualquer pessoa é parte legítima para apresentar pedido de esclarecimento ou
+impugnar este Edital, devendo protocolar o pedido, por meio eletrônico, através do endereço
+eletrônico: pregaoeletronico@telemacoborba.pr.gov.br, em até 03 (três) dias úteis antes da
+data fixada para a abertura da sessão pública.
+5.2.
+As respostas aos pedidos de esclarecimento ou às impugnações vincularão os
+participantes e a Administração e serão divulgadas no Sistema pelo Pregoeiro no prazo de até
+03 (três) dias úteis, limitado ao último dia útil anterior à data de abertura do certame.
+5.3.
+A impugnação não possui efeito suspensivo, exceto em situações excepcionais
+devidamente motivadas pelo Pregoeiro.
+5.4.
+Acolhida a impugnação, será definida e publicada nova data para a realização do
+certame.
+5.5.
+Não serão conhecidas impugnações apresentadas intempestivamente ou em
+desacordo com as regras estabelecidas neste Edital.
+5.6.
+No caso de recebimento via e-mail, em horário estranho ao funcionamento oficial da
+unidade responsável pelo acompanhamento da licitação, os prazos estabelecidos neste
+subitem começarão a correr no primeiro dia e hora úteis subsequentes ao registrado
+na correspondência eletrônica.
+6. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+6.1.
+Na presente licitação, a fase de habilitação sucederá as fases de apresentação de
+propostas e lances e de julgamento.
+6.2.
+Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a
+proposta com o preço ou o percentual de desconto, até a data e o horário estabelecidos para
+abertura da sessão pública.
+6.3.
+No cadastramento da proposta inicial, o licitante declarará, em campo próprio do
+sistema, que:
+6.3.1. Está ciente e concorda com as condições contidas no edital e seus anexos, bem como
+de que a proposta apresentada compreende a integralidade dos custos para atendimento dos
+direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de sua entrega em definitivo e que cumpre plenamente os requisitos de
+habilitação definidos no instrumento convocatório;
+6.3.2. Não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz, nos
+termos do artigo 7°, XXXIII, da Constituição;
+6.3.3. Não possui empregados executando trabalho degradante ou forçado, observando o
+disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal;
+6.3.4. Cumpre as exigências de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+6.4.
+O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio do
+sistema eletrônico, que cumpre os requisitos estabelecidos no artigo 16 da Lei nº 14.133, de
+2021.
+6.5.
+O fornecedor enquadrado como microempresa, empresa de pequeno porte ou
+sociedade cooperativa deverá declarar, ainda, em campo próprio do sistema eletrônico, que
+cumpre os requisitos estabelecidos no artigo 3° da Lei Complementar nº 123, de 2006, estando
+5
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49, observado o
+disposto nos §§ 1º ao 3º do art. 4º, da Lei n.º 14.133, de 2021.
+6.6.
+No item exclusivo para participação de microempresas e empresas de pequeno porte,
+a assinalação do campo “não” impedirá o prosseguimento no certame, para aquele item;
+6.7.
+Nos itens em que a participação não for exclusiva para microempresas e empresas
+de pequeno porte, a assinalação do campo “não” apenas produzirá o efeito de o licitante não
+ter direito ao tratamento favorecido previsto na Lei Complementar nº 123, de 2006, mesmo
+que microempresa, empresa de pequeno porte ou sociedade cooperativa.
+6.8.
+A falsidade da declaração de que trata os itens 6.3., 6.4. ou 6.5. sujeitará o licitante às
+sanções previstas na Lei nº. 14.133, de 2021, e neste Edital.
+6.9.
+Os licitantes poderão retirar ou substituir a proposta anteriormente inseridos no
+sistema, até a abertura da sessão pública.
+6.10. Não haverá ordem de classificação na etapa de apresentação da proposta e dos
+documentos de habilitação pelo licitante, o que ocorrerá somente após os procedimentos de
+abertura da sessão pública e da fase de envio de lances.
+6.11. Serão disponibilizados para acesso público os documentos que compõem a proposta
+dos licitantes convocados para apresentação de propostas, após a fase de envio de lances.
+6.12. Desde que disponibilizada a funcionalidade no sistema, o licitante poderá parametrizar
+o seu valor final mínimo ou o seu percentual de desconto máximo quando do cadastramento
+da proposta e obedecerá às seguintes regras:
+6.12.1. A aplicação do intervalo mínimo de diferença de valores ou de percentuais entre os
+lances, que incidirá tanto em relação aos lances intermediários quanto em relação ao lance
+que cobrir a melhor oferta; e
+6.12.2.
+Os lances serão de envio automático pelo sistema, respeitado o valor final
+mínimo, caso estabelecido, e o intervalo de que trata o subitem acima.
+6.13. O valor final mínimo ou o percentual de desconto final máximo parametrizado no
+sistema poderá ser alterado pelo fornecedor durante a fase de disputa, sendo vedado:
+6.13.1. Valor superior a lance já registrado pelo fornecedor no sistema, quando adotado o
+critério de julgamento por menor preço, ou percentual de desconto inferior a lance já registrado
+pelo fornecedor no sistema, quando adotado o critério de julgamento por maior desconto.
+6.14. Caberá ao licitante interessado em participar da licitação acompanhar as operações
+no sistema eletrônico durante o processo licitatório e se responsabilizar pelo ônus decorrente
+da perda de negócios diante da inobservância de mensagens emitidas pela Administração ou
+de sua desconexão.
+7. DO PREENCHIMENTO DA PROPOSTA
+7.1.
+O licitante deverá enviar sua proposta mediante o preenchimento, no sistema
+eletrônico, dos seguintes campos:
+a) Valor ou desconto (mensal, unitário, etc, conforme o caso) e valor total do item;
+b) Marca;
+c)
+Fabricante;
+d) Descrição do objeto, contendo as informações similares à especificação do
+Termo de Referência;
+7.2.
+Todas as especificações do objeto contidas na proposta vinculam o licitante.
+6
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+7.3.
+Nos valores propostos deverão estar inclusos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou
+indiretamente na execução do objeto.
+7.4.
+Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto
+7.5.
+Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais
+variáveis, a cotação adequada será a que corresponde à média dos efetivos recolhimentos da
+empresa nos últimos doze meses.
+7.6.
+Independentemente do percentual de tributo inserido na planilha, no pagamento serão
+retidos na fonte os percentuais estabelecidos na legislação vigente.
+7.7.
+A apresentação das propostas implica obrigatoriedade do cumprimento das
+disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência,
+assumindo o proponente o compromisso de executar o objeto licitado nos seus termos, bem
+como de fornecer os materiais, equipamentos, ferramentas e utensílios necessários, em
+quantidades e qualidades adequadas à perfeita execução contratual, promovendo, quando
+requerido, sua substituição.
+7.8.
+O prazo de validade da proposta não será inferior a 90 (noventa) dias, a contar da
+data de sua apresentação.
+7.9.
+Os licitantes devem respeitar os preços máximos estabelecidos nas normas de
+regência de contratações públicas, quando participarem de licitações públicas;
+7.10. Caso o critério de julgamento seja o de maior desconto, o preço já decorrente da
+aplicação do desconto ofertado deverá respeitar os preços máximos previstos nesse Edital.
+8. CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES
+8.1.
+A abertura da presente licitação dar-se-á automaticamente em sessão pública, por
+meio de sistema eletrônico, na data, horário e local indicados neste Edital.
+8.2.
+Os licitantes poderão retirar ou substituir a proposta anteriormente inseridos no
+sistema, até a abertura da sessão pública.
+8.3.
+Será desclassificada a proposta que identifique o licitante.
+8.3.1. A desclassificação será sempre fundamentada e registrada no sistema, com
+acompanhamento em tempo real por todos os participantes.
+8.3.2. A classificação inicial da proposta não impede o seu julgamento definitivo em sentido
+contrário, levado a efeito na fase de aceitação.
+8.4.
+O sistema ordenará automaticamente as propostas classificadas, sendo que somente
+estas participarão da fase de lances.
+8.5.
+O sistema disponibilizará campo próprio para troca de mensagens entre o agente de
+contratação OU pregoeiro e os licitantes.
+8.6.
+Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente
+por meio de sistema eletrônico, sendo imediatamente informados do seu recebimento e do
+valor consignado no registro.
+8.7.
+O lance deverá ser ofertado pelo valor UNITÁRIO POR ITEM, conforme definido neste
+Edital.
+8.8.
+Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+abertura da sessão e as regras estabelecidas neste Edital.
+7
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+8.9.
+O licitante somente poderá oferecer lance de valor inferior ou percentual de desconto
+superior ao último por ele ofertado e registrado pelo sistema.
+8.10. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá
+tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor
+oferta deverá ser de R$ 0,01 (um centavo).
+8.11. O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de
+quinze segundos após o registro no sistema, na hipótese de lance inconsistente ou
+inexequível.
+8.12. MODO DE DISPUTA ABERTO
+8.12.1. A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois
+minutos do período de duração da sessão pública.
+8.12.2. A prorrogação automática da etapa de lances, de que trata o subitem anterior, será
+de dois minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse
+período de prorrogação, inclusive no caso de lances intermediários.
+8.13. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os lances conforme
+a ordem final de classificação.
+8.14. Definida a melhor proposta, se a diferença em relação à proposta classificada em
+segundo lugar for de pelo menos 5% (cinco por cento), o Pregoeiro, auxiliado pela Equipe de
+Apoio, poderá admitir o reinício da disputa aberta, para a definição das demais colocações.
+8.15. Após o reinício previsto no item supra, os licitantes serão convocados para apresentar
+lances intermediários.
+8.16. Encerrada a etapa anterior o sistema ordenará e divulgará os lances em ordem
+crescente; ou em ordem decrescente (no caso de pregão por maior desconto).
+8.17. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+recebido e registrado em primeiro lugar.
+8.18. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo
+real, do valor do menor lance registrado, vedada a identificação do licitante.
+8.19. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do Pregão,
+o sistema eletrônico poderá permanecer acessível aos licitantes para a recepção dos lances.
+8.20. Quando a desconexão do sistema eletrônico para o agente de contratação ou
+pregoeiro persistir por tempo superior a 10 (dez) minutos, a sessão pública será suspensa e
+reiniciada somente após decorridas vinte e quatro horas da comunicação do fato pelo
+Pregoeiro aos participantes, no sítio eletrônico utilizado para divulgação.
+8.21. Caso o licitante não apresente lances, concorrerá com o valor original de sua proposta.
+8.22. Em relação a itens para participação de microempresas e empresas de pequeno
+porte, uma vez encerrada a etapa de lances, será efetivada a verificação automática, junto à
+Receita Federal, do porte da entidade empresarial. O sistema identificará em coluna própria
+as microempresas e empresas de pequeno porte participantes, procedendo à comparação
+com os valores da primeira colocada, se esta for empresa de maior porte, assim como das
+demais classificadas, para o fim de aplicar-se o disposto nos arts. 44 e 45 da Lei
+Complementar nº 123, de 2006.
+8
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+8.23. Nas condições acima, as propostas de microempresas e empresas de pequeno porte
+que se encontrarem na faixa de até 5% (cinco por cento) acima da melhor proposta ou melhor
+lance serão consideradas empatadas com a primeira colocada.
+8.24. A melhor classificada nos termos do subitem anterior poderá encaminhar uma última
+oferta para desempate, obrigatoriamente em valor inferior ao da primeira colocada, no prazo
+de 5 (cinco) minutos controlados pelo sistema, contados após a comunicação automática.
+8.25. Caso a microempresa ou a empresa de pequeno porte melhor classificada desista ou
+não se manifeste no prazo estabelecido, serão convocadas as demais licitantes microempresa
+e empresa de pequeno porte que se encontrem naquele intervalo de 5% (cinco por cento), na
+ordem de classificação, para o exercício do mesmo direito, no prazo estabelecido no subitem
+anterior.
+8.26. No caso de equivalência dos valores apresentados pelas microempresas e empresas
+de pequeno porte que se encontrem nos intervalos estabelecidos nos subitens anteriores, o
+sistema realizará automaticamente um sorteio para definir qual fornecedor será convocado na
+sequência para que se identifique aquele que primeiro poderá apresentar melhor oferta.
+8.27. Havendo eventual empate entre propostas ou lances, o critério de desempate será
+aquele previsto no art. 60 da Lei nº. 14.133, de 2021, nesta ordem:
+8.27.1. Disputa final, hipótese em que os licitantes empatados poderão apresentar nova
+proposta em ato contínuo à classificação;
+8.27.2. Desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no
+ambiente de trabalho, conforme previsto no Decreto Municipal nº. 29210, de 2023;
+8.27.3. Desenvolvimento pelo licitante de programa de integridade, nos termos do Decreto
+Municipal nº. 29211, de 2023.
+8.27.4. Persistindo o empate, será assegurada preferência, sucessivamente, nos termos do
+Decreto Municipal nº. 29.214 de 2023, aos bens e serviços produzidos ou prestados por:
+a) empresas estabelecidas no Estado do Paraná;
+b) empresas brasileiras;
+c) empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+d) empresas que comprovem a prática de mitigação, nos termos da Lei nº. 12.187, de 29
+de dezembro de 2009.
+8.27.5. Caso a regra prevista na cláusula 8.27.4 deste Edital não solucione o empate, será
+realizado sorteio, nos termos da regulamentação municipal.
+8.28. Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do
+primeiro colocado permanecer acima do preço máximo ou inferior ao desconto definido para
+a contratação, o Pregoeiro poderá negociar condições mais vantajosas, após definido o
+resultado da classificação.
+8.29. A negociação poderá ser feita com os demais licitantes, segundo a ordem de
+classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após a
+negociação, for desclassificado em razão de sua proposta permanecer acima do preço
+máximo definido pela Administração.
+8.30. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos
+demais licitantes.
+8.31. O resultado da negociação será divulgado a todos os licitantes e anexado aos autos do
+processo licitatório.
+9
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+9.
+DAS PREFERÊNCIAS E CRITÉRIOS DE DESEMPATE PARA EMPRESAS COM
+SEDE LOCAL E/OU REGIONAL
+9.1.
+Apenas para os itens exclusivos para participação de MEI, ME ou EPP, como garantia
+ao exercício do direito de preferência, nos termos do art. 28 e seguintes da Lei Municipal nº
+2126/15, o(a) Pregoeiro(a) assegurará, após a fase de lances de todos os itens, como critério
+de desempate e preferência para contratação, a oportunidade aos licitantes que se enquadrem
+no art. 31 e seguintes da Lei Municipal n° 2126/15, da seguinte forma:
+9.1.1. Para os licitantes sediados em Telêmaco Borba será oportunizada preferência de
+adjudicação, cuja oferta seja até 10% (dez por cento) superior ao do melhor preço válido.
+9.1.2. Não existindo MEI, ME ou EPP local, será oportunizada preferência de adjudicação
+aos licitantes sediados na região de influência (MEI, ME ou EPP com sede nos municípios de
+Imbaú, Ortigueira, Reserva, Tibagi, Ventania, Curiúva e Sapopema), cuja oferta seja até 10%
+(dez por cento) superior ao do melhor preço válido.
+9.2.
+Não existindo MEI, ME ou EPP local e/ou regional, o objeto poderá ser adjudicado ao
+melhor preço válido apresentado por MEI, ME ou EPP não enquadradas nos itens anteriores.
+9.3.
+A verificação dos requisitos se dará após os lances de todos os itens e as decisões
+tomadas pelo(a) Pregoeiro(a) deverão ser efetuadas através do sistema, onde poderão ser
+acompanhadas por todos os licitantes
+10. DA FASE DE JULGAMENTO
+10.1. O Pregoeiro solicitará ao licitante mais bem classificado que, no prazo de 2 (duas)
+horas, envie a proposta adequada ao último lance ofertado após a negociação realizada,
+acompanhada, se for o caso, dos documentos complementares, quando necessários à
+confirmação daqueles exigidos neste Edital e já apresentados.
+10.2. É facultado ao Pregoeiro prorrogar o prazo estabelecido, por igual período, a partir de
+solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo.
+10.3. Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento da
+proposta.
+10.4. Encerrada a etapa de negociação, o Pregoeiro verificará se o licitante provisoriamente
+classificado em primeiro lugar atende às condições de participação no certame, conforme
+previsto no art. 14, da Lei nº. 14.133/2021, e na cláusula terceira deste Edital, especialmente
+quanto à existência de sanção que impeça a participação no certame ou a futura contratação.
+10.5. A consulta aos cadastros será realizada em nome da empresa licitante e, também, de
+seu sócio majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de 1992.
+10.6. Constatada a existência de sanção, o licitante será excluído, por ausência de condição
+de participação.
+10.7. Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de
+algum tratamento favorecido às ME/EPPs, o Pregoeiro verificará se faz jus ao benefício.
+10.8. Verificadas as condições de participação e de utilização do tratamento favorecido, o
+Pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto
+e à compatibilidade do preço em relação ao máximo estipulado para contratação neste Edital
+e em seus anexos.
+10.9. Será desclassificada a proposta vencedora que:
+a) Contiver vícios insanáveis;
+b) Não obedecer às especificações técnicas contidas no Termo de Referência;
+10
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+c) Apresentar preços inexequíveis ou permanecerem acima do preço máximo definido
+para a contratação;
+d) Não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+e) Apresentar desconformidade com quaisquer outras exigências deste Edital ou seus
+anexos, desde que insanável.
+10.10. A proposta de preços do licitante classificado provisoriamente em primeiro lugar
+deverá conter:
+10.10.1. Proposta de preços, contendo as informações do modelo do Anexo II deste Edital,
+vedado o preenchimento desta com dados aleatórios, sob pena de desclassificação;
+10.10.2. Preços unitários e totais, em real, em algarismo, com no máximo duas casas após a
+vírgula;
+10.10.3. Constar quantidade de unidades para cada item; descrição detalhada do objeto conforme o Edital: indicando, prazo de validade ou de garantia, número do registro ou inscrição
+do bem no órgão competente (quando for o caso); e descrição do objeto deve atender o
+disposto no ANEXO I do Edital, vinculando-se à licitante;
+10.10.4. Indicação de que nos preços ofertados já estão inclusos os tributos, fretes, taxas,
+seguros, encargos sociais, trabalhistas e todas as demais despesas necessárias à execução
+do objeto.
+10.11. As propostas readequadas, devem ser enviadas com os valores unitários com
+2 (duas) casas decimais, sendo que o valor TOTAL do item não pode ser superior ao
+ofertado na etapa de lances, ou seja, só serão aceitas propostas que o valor unitário do
+item multiplicado pela quantidade, resulte em um valor TOTAL igual ou inferior ao
+ofertado na fase de lances.
+10.11.1.
+Caso os valores estejam em desacordo com o item acima, o Pregoeiro
+enviará via chat, os valores unitário e totais que serão considerados para o item.
+10.12. No caso de aquisição de bens, é indício de inexequibilidade das propostas valores
+inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+10.12.1.
+A inexequibilidade, na hipótese de que trata a cláusula 9.12, só será
+considerada após diligência do Pregoeiro, que comprove:
+a) Que o custo do licitante ultrapassa o valor da proposta; e
+b) Inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+10.12.2.
+Se houver indícios de inexequibilidade da proposta de preço, ou em caso da
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências, para
+que a empresa comprove a exequibilidade da proposta.
+10.13. Caso o custo global estimado do objeto licitado tenha sido decomposto em seus
+respectivos custos unitários por meio de Planilha de Custos e Formação de Preços elaborada
+pela Administração, o licitante classificado em primeiro lugar será convocado para apresentar
+Planilha por ele elaborada, com os respectivos valores adequados ao valor final da sua
+proposta, sob pena de não aceitação da proposta.
+10.14. Erros no preenchimento da proposta ou da planilha não constituem motivo para a
+desclassificação da proposta. A proposta e/ou a planilha poderá ser ajustada pelo fornecedor,
+no prazo indicado pelo sistema, desde que não haja majoração do preço e que se comprove
+que este é o bastante para arcar com todos os custos da contratação;
+10.15. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem
+a substância das propostas;
+11
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+10.16. Considera-se erro no preenchimento da planilha passível de correção a indicação de
+recolhimento de impostos e contribuições na forma do Simples Nacional, quando não cabível
+esse regime.
+10.17. Para fins de análise da proposta quanto ao cumprimento das especificações do objeto,
+poderá ser colhida a manifestação escrita do setor requisitante do serviço ou da área
+especializada no objeto.
+10.18. Caso o Termo de Referência exija a apresentação de amostra ou o envio de
+prospecto, o licitante classificado em primeiro lugar deverá apresentar, conforme disciplinado
+no Termo de Referência, sob pena de não aceitação da proposta.
+10.19. Por meio de mensagem no sistema, será divulgado o local e horário de realização do
+procedimento para a avaliação da amostra, cuja presença será facultada a todos os
+interessados, incluindo os demais licitantes (somente no caso de amostras).
+10.20. Os resultados das avaliações das amostras ou prospectos serão divulgados por meio
+de mensagem no sistema.
+10.21. No caso de não haver entrega da amostra, ou ocorrer atraso na entrega, sem
+justificativa aceita pelo Pregoeiro ou havendo entrega de amostra fora das especificações
+previstas neste Edital, a proposta do licitante será recusada (somente no caso de amostras).
+10.22. Se a amostra apresentada ou o prospecto enviado pelo primeiro classificado não for
+aceito, o Pregoeiro analisará a aceitabilidade da proposta ou lance ofertado pelo segundo
+classificado. Seguir-se-á com a verificação da amostra ou prospecto e, assim,
+sucessivamente, até a verificação de um que atenda às especificações constantes no Termo
+de Referência.
+10.23. A apresentação de amostra ou envio de prospecto poderá ser dispensada a
+critério da Secretaria requisitante, neste caso, o Pregoeiro comunicará os participantes
+via chat e/ou e-mail.
+11. DA FASE DE HABILITAÇÃO
+11.1. Os documentos previstos abaixo e no Termo de Referência, necessários e suficientes
+para demonstrar a capacidade do licitante de realizar o objeto da licitação, serão exigidos para
+fins de habilitação, nos termos dos arts. 62 a 70, da Lei nº. 14.133, de 2021.
+11.2. A habilitação será verificada por meio do SICAF, nos documentos por ele abrangidos.
+11.3. Os documentos exigidos para habilitação que não estejam contemplados no SICAF
+serão enviados por meio do sistema, em formato digital, no prazo de 2 (duas) horas,
+prorrogável por igual período, contado da solicitação do Pregoeiro.
+11.4. HABILITAÇÃO JURÍDICA
+a) Pessoa física: cédula de identidade (RG) ou documento equivalente que, por força
+de lei, tenha validade para fins de identificação em todo o território nacional;
+b) Empresário individual: inscrição no Registro Público de Empresas Mercantis, a
+cargo da Junta Comercial da respectiva sede; Microempreendedor Individual - MEI: Certificado
+da Condição de Microempreendedor Individual - CCMEI, cuja aceitação ficará condicionada à
+verificação da autenticidade no sítio https://www.gov.br/empresas-e-negocios/ptbr/empreendedor;
+c) Sociedade empresária, sociedade limitada unipessoal – SLU ou sociedade
+identificada como empresa individual de responsabilidade limitada - EIRELI: inscrição
+12
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+do ato constitutivo, estatuto ou contrato social no Registro Público de Empresas Mercantis, a
+cargo da Junta Comercial da respectiva sede, acompanhada de documento comprobatório de
+seus administradores;
+d) Sociedade empresária estrangeira: portaria de autorização de funcionamento no
+Brasil, publicada no Diário Oficial da União e arquivada na Junta Comercial da unidade
+federativa onde se localizar a filial, agência, sucursal ou estabelecimento, a qual será
+considerada como sua sede, conforme Instrução Normativa DREI/ME n.º 77, de 18 de março
+de 2020.
+e) Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas
+Jurídicas do local de sua sede, acompanhada de documento comprobatório de seus
+administradores;
+f) Filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato
+constitutivo da filial, sucursal ou agência da sociedade simples ou empresária,
+respectivamente, no Registro Civil das Pessoas Jurídicas ou no Registro Público de Empresas
+Mercantis onde opera, com averbação no Registro onde tem sede a matriz
+g) Sociedade cooperativa: ata de fundação e estatuto social, com a ata da assembleia
+que o aprovou, devidamente arquivado na Junta Comercial ou inscrito no Registro Civil das
+Pessoas Jurídicas da respectiva sede, além do registro de que trata o art. 107 da Lei nº 5.764,
+de 16 de dezembro 1971.
+11.4.1. Os documentos constitutivos apresentados deverão estar acompanhados de todas
+as alterações ou da consolidação respectiva.
+11.5. HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA
+a) Prova de regularidade fiscal perante a inscrição no Cadastro Nacional da Pessoa
+Jurídica (CNPJ) mediante a apresentação do comprovante de inscrição e de situação
+cadastral emitido pela Secretaria da Receita Federal;
+b) Prova de regularidade fiscal perante a Fazenda Federal, mediante apresentação de
+Certidão Conjunta Negativa de Débitos relativos a Tributos Federais e à Dívida Ativa da União
+ou Certidão Conjunta Positiva com Efeitos de Negativa de Débitos relativos a Tributos
+Federais e à Dívida Ativa da União expedida pela Secretaria da Receita Federal (SRF) e
+Procuradoria Geral da Fazenda Nacional (PGFN);
+c) Prova de regularidade fiscal perante o Fundo de Garantia por Tempo de Serviço FGTS, fornecida pela Caixa Econômica Federal – CEF, mediante apresentação do Certificado
+de Regularidade do FGTS/CRF;
+d) Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante
+a apresentação de certidão negativa ou positiva com efeito de negativa, nos termos do Título
+VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de
+maio de 1943;
+e) Prova de inscrição no cadastro de contribuintes Estadual relativo ao domicílio ou sede
+do fornecedor, pertinente ao seu ramo de atividade e compatível com o objeto contratual;
+f) Prova de regularidade com a Fazenda Estadual do domicílio ou sede do fornecedor,
+relativa à atividade em cujo exercício contrata ou concorre;
+g) Caso o fornecedor seja considerado isento dos tributos Estadual relacionados ao
+objeto contratual, deverá comprovar tal condição mediante a apresentação de declaração da
+Fazenda respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+13
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+h) O fornecedor enquadrado como microempreendedor individual que pretenda auferir
+os benefícios do tratamento diferenciado previstos na Lei Complementar n. 123, de 2006,
+estará dispensado da prova de inscrição nos cadastros de contribuintes estadual e municipal.
+11.6. QUALIFICAÇÃO ECONÔMICO-FINANCEIRA
+11.6.1. Balanço Patrimonial e Demonstrações Contábeis:
+a) Apresentação do Balanço Patrimonial (BP), Demonstração do Resultado do Exercício
+(DRE) e demonstrações contábeis referentes aos 2 (dois) últimos exercícios sociais (art. 69,
+I, da Lei nº 14.133/2021), já exigíveis e apresentados na forma da lei observadas as formas
+de comprovação previstas na alínea “e”, vedada a sua substituição por balancetes ou balanços
+provisórios.
+b) As empresas constituídas hão menos de 2 (dois) anos deverão apresentar o Balanço
+Patrimonial, a Demonstração do Resultado do Exercício e as demais demonstrações
+contábeis referentes ao último exercício social (art. 69, § 6º, da Lei nº 14.133/2021).
+c) As empresas recém-constituídas, que ainda não tenham encerrado o primeiro exercício
+social, deverão apresentar o Balanço de abertura, devidamente registrado no órgão
+competente, ou, alternativamente, o Balanço Patrimonial e a Demonstração do Resultado do
+Exercício relativos ao período de existência da sociedade, na forma da alínea “e” (art. 65, §
+1º, da Lei nº 14.133/2021).
+d) A apresentação do Balanço Patrimonial e das Demonstrações Contábeis é obrigatória,
+independentemente do porte, classificação ou enquadramento tributário da licitante,
+ressalvadas as hipóteses em que a administração, mediante previsão expressa no
+instrumento convocatório, tenha optado pela dispensa total ou parcial da documentação de
+habilitação econômico-financeira, nos termos do art. 70, inciso III, da Lei nº 14.133/2021.
+e) Consideram-se apresentados na forma da lei:
+e.1) Sociedades Anônimas e Sociedades em Comandita por Ações: Balanço Patrimonial
+publicado na forma do art. 289 da Lei nº 6.404/1976, ou cópia da escrituração contábil em
+formato digital ou não digital;
+e.2) Sociedades Limitadas, Sociedades Limitadas Unipessoais, sociedades de grande
+porte (art. 3º da Lei nº 11.638/2007), demais tipos societários e organizações não sujeitas a
+registro em Junta Comercial: cópia da escrituração contábil em formato digital ou não digital;
+e.3) escrituração em formato digital (ECD/SPED): cópia do Recibo de Entrega da
+Escrituração Contábil Digital (Termo de Autenticação), dos Termos de Abertura e de
+Encerramento, do Balanço Patrimonial e da Demonstração do Resultado do Exercício;
+e.4) escrituração em formato não digital: cópias do Balanço Patrimonial e da
+Demonstração do Resultado do Exercício extraídas do Livro Diário, autenticadas pelo órgão
+de registro competente da sede ou domicílio da licitante (Junta Comercial ou órgão
+equivalente), acompanhadas dos Termos de Abertura e de Encerramento, evidenciando a
+ordem sequencial de extração do Livro Diário.
+f) Para fins de identificação do último exercício social exigível, considera-se 1º de julho o
+marco temporal para apresentação das demonstrações contábeis do exercício social anterior,
+em razão do prazo de entrega da ECD fixado pela Instrução Normativa RFB nº 2.003/2021
+(TCU, Acórdãos nº 116/2016, 2.145/2017 e 2.293/2018 – Plenário). Esse marco está sujeito a
+eventuais alterações na referida Instrução Normativa ou em legislação superveniente.
+
+14
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+g) O Balanço Patrimonial e as demonstrações contábeis deverão estar assinados pelo
+representante legal da licitante e por profissional da contabilidade com registro ativo no
+Conselho Regional de Contabilidade (CRC).
+I) Índices Contábeis:
+a)
+A comprovação da boa situação financeira da licitante será verificada mediante
+análise dos índices, calculados com base nas demonstrações contábeis do último
+exercício social exigível (ou do período de existência da sociedade, no caso da
+alínea “c”.
+• Liquidez Corrente (LC)
+Ativo circulante LC = ____________________
+Passivo circulante
+• Liquidez Geral (LG)
+Ativo circulante + Realizável a longo prazo
+LG = __________________________________
+Passivo circulante + Passivo não circulante (antigo Exigível a Longo Prazo – ELP)
+• Solvência Geral (SG)
+Ativo total
+SG = __________________________________
+Passivo circulante + Passivo não circulante
+Resultado igual ou superior a 1,00 (um inteiro) para os 3 itens relacionados acima.
+b) A licitante deverá apresentar a memória de cálculo dos índices contábeis solicitados
+devidamente assinada por profissional da contabilidade com registro ativo no CRC e pelo
+representante legal da empresa, conforme modelo do Anexo IV (art. 69, § 1º, da Lei nº
+14.133/2021).
+c) Os índices apresentados serão formalmente validados pela Administração com base
+no Balanço Patrimonial e nas demonstrações contábeis apresentadas, considerando-se
+habilitada a empresa que obtiver resultado satisfatório em todos os indicadores calculados.
+Em caso de divergência entre os índices declarados e os apurados a partir das demonstrações
+contábeis, prevalecerão estes últimos.
+d) Caso a licitante apresente resultado inferior a 1,0 (um) em qualquer um dos índices
+de liquidez ou solvência, ela ainda poderá ser habilitada, desde que comprove possuir capital
+social ou Patrimônio Líquido mínimo correspondente a 10% do valor estimado da contratação
+(ou do lote correspondente), verificado no balanço do último exercício social exigível, nos
+termos do art. 69, § 4º da Lei Federal nº 14.133/2021. Sendo a licitante vencedora de mais de
+um lote, o valor mínimo será calculado sobre a soma dos respectivos valores estimados.
+e) Para fins de validação do Patrimônio Líquido exigido na cláusula de salvaguarda, a
+licitante deverá apresentar Declaração de Compromissos Assumidos (art. 69, § 3º, da Lei nº
+14.133/2021), acompanhada de demonstrativo detalhado que comprove que 1/12 (um doze
+avos) do valor total de seus contratos vigentes (públicos ou privados), deduzidas as parcelas
+já executadas, não é superior ao seu Patrimônio Líquido.
+f) O Pregoeiro poderá promover diligências, nos termos do art. 64 da Lei nº 14.133/2021,
+para esclarecer ou complementar a interpretação das informações contábeis, podendo
+solicitar:
+15
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+f.1) parecer de auditoria independente e demais demonstrações contábeis, inclusive
+notas explicativas, que sejam obrigatórios e já exigíveis na forma da lei;
+f.2) Livro Diário ou livros auxiliares;
+f.3) cópia de segurança do arquivo transmitido ao SPED que identifique a escrituração
+contábil no sítio da Receita Federal do Brasil;
+f.4) outras informações relevantes prestadas pela licitante à Receita Federal, à Comissão
+de Valores Mobiliários ou a outros órgãos públicos de fiscalização e registro.
+g) Erros ou falhas na memória de cálculo ou na declaração de índices que não alterem
+a substância das demonstrações contábeis não ensejarão a inabilitação, podendo ser
+saneados mediante diligência.
+h) Toda documentação contábil apresentada poderá ser submetida à análise do Setor
+Contábil competente, para emissão de parecer quanto à regularidade e à situação econômicofinanceira da licitante.
+11.6.2. Certidão Negativa de Falência ou Recuperação Judicial, expedida pelo distribuidor da
+sede da pessoa jurídica, ou de Execução Patrimonial dos Sócios no domicílio da pessoa física,
+conforme artigo 69, inciso II, da Lei nº 14.133/2021.
+a) Somente serão aceitas certidões emitidas pelo TJDFT para as empresas sediadas
+no Distrito Federal, pois sua abrangência não inclui os demais processos de âmbito nacional.
+11.7. Para fins de QUALIFICAÇÃO TÉCNICA:
+11.7.1. Para os itens 1, 2 e 4 - Água Mineral Natural:
+a) Alvará de Localização ou Alvará de Funcionamento da empresa proponente;
+b) Licença Sanitária da proponente;
+c) Laudo de Análise Microbiológico Água Mineral, emitido por laboratório (cumprindo
+integralmente a Resolução RDC nº 331/2019 – ANVISA);
+d) Resultado da Análise completa da Água Mineral, realizada nos moldes da RDC Nº
+717/2022 da Agência Nacional de Vigilância Sanitária – ANVISA.
+11.7.2. Para o item 3 - Serviço de Limpeza e Assepsia de Bebedouros:
+a) Alvará de Localização ou Alvará de Funcionamento da empresa proponente;
+b) Licença Sanitária da proponente;
+c) Apresentação do POP (Procedimento Operacional Padrão) exclusivo para limpeza e
+assepsia de bebedouros, que estabelece diretrizes desta higienização e desinfecção.
+11.8. A documentação exigida para fins de habilitação jurídica, fiscal, social e trabalhista e
+econômico-ﬁnanceira, poderá ser substituída pelo registro cadastral no SICAF.
+11.9. Quando permitida a participação de empresas estrangeiras que não funcionem no
+País, as exigências de habilitação serão atendidas mediante documentos equivalentes,
+inicialmente apresentados em tradução livre.
+11.10. Na hipótese de o licitante vencedor ser empresa estrangeira que não funcione no País,
+para ﬁns de assinatura do contrato ou da ata de registro de preços, os documentos exigidos
+para a habilitação serão traduzidos por tradutor juramentado no País e apostilados nos termos
+do disposto no Decreto nº 8.660, de 29 de janeiro de 2016, ou de outro que venha a substituílo, ou consularizados pelos respectivos consulados ou embaixadas.
+16
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+11.11. Será verificado se o licitante apresentou no sistema declaração de que atende aos
+requisitos de habilitação, e o declarante responderá pela veracidade das informações
+prestadas, na forma da lei (art. 63, I, da Lei nº 14.133/2021).
+11.12. Será verificado se o licitante apresentou no sistema, sob pena de inabilitação, a
+declaração de que cumpre as exigências de reserva de cargos para pessoa com deficiência
+e para reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+11.13. A documentação poderá ser apresentada em original ou por cópia simples, por meio
+do sistema. Somente haverá a necessidade de comprovação do preenchimento de requisitos
+mediante apresentação dos documentos originais não digitais quando houver dúvida em
+relação à integridade do documento digital ou quando a lei expressamente o exigir.
+11.14. É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais no
+SICAF e mantê-los atualizados junto aos órgãos responsáveis pela informação, devendo
+proceder, imediatamente, à correção ou à alteração dos registros tão logo identifique
+incorreção ou aqueles se tornem desatualizados.
+11.15. A não observância do disposto no item anterior poderá ensejar desclassificação no
+momento da habilitação.
+11.16. A verificação pelo Pregoeiro, em sítios eletrônicos oficiais de órgãos e entidades
+emissores de certidões constitui meio legal de prova, para fins de habilitação.
+11.17. A verificação no SICAF ou a exigência dos documentos nele não contidos somente
+será feita em relação ao licitante vencedor.
+11.18. Os documentos relativos à regularidade fiscal somente serão exigidos, em qualquer
+caso, em momento posterior ao julgamento das propostas, e apenas do licitante mais bem
+classificado.
+11.19. Após a entrega dos documentos para habilitação, não será permitida a substituição
+ou a apresentação de novos documentos, salvo em sede de diligência, quando:
+a) Necessários para complementar informações acerca dos documentos já
+apresentados pelo licitante;
+b) Para apuração de fato já existente à época da abertura do certame; ou
+c) Destinados à atualização de documentos vencidos após a data de recebimento das
+propostas.
+11.19.1. Os documentos complementares, em fase de diligências, terão o prazo de envio
+estabelecido pelo Pregoeiro, via “chat”, estipulando preferencialmente, o prazo máximo de 30
+(trinta) minutos.
+11.20. Na análise dos documentos de habilitação, o Pregoeiro poderá sanar erros ou falhas,
+que não alterem a substância dos documentos e sua validade jurídica, mediante decisão
+fundamentada, registrada em ata e acessível a todos, atribuindo-lhes eﬁcácia para fins de
+habilitação e classificação.
+11.21. Na hipótese de o licitante não atender às exigências para habilitação, o Pregoeiro
+examinará a proposta subsequente e assim sucessivamente, na ordem de classificação, até
+a apuração de uma proposta que atenda ao presente edital.
+11.22. Somente serão disponibilizados para acesso público os documentos de habilitação do
+licitante cuja proposta atenda ao edital de licitação, após concluídos os procedimentos de que
+trata o subitem anterior.
+11.23. Inexistindo preceito legal ou prazo de validade fixado no próprio instrumento, os
+documentos/certidões serão considerados válidos por um período de 90 (noventa) dias
+17
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+contados da sua emissão, exceto quando se tratar de Certidão Negativa de Falência, que terá
+validade de 180 (cento e oitenta) dias da sua expedição.
+11.24. Caso haja previsão de prazo diverso em lei ou em norma infralegal municipal, de
+outros estados da federação ou internacional, a licitante ficará responsável por juntar a
+respectiva comprovação.
+11.25. Não será aceito qualquer protocolo de entrega ou de solicitação de documentos em
+substituição aos documentos relacionados neste Edital.
+12. DA DECLARAÇÃO DA LICITANTE VENCEDORA
+12.1. Aceita a proposta, a(s) licitante(s) será(ão) declarada(s) vencedora(s) em sessão
+pública e o resultado do julgamento será divulgado no sistema.
+12.2. Caso a mesma licitante apresente o melhor lance para cota reservada e para cota
+principal com propostas diferentes, será registrado para ambas as cotas apenas o menor
+preço, ou seja, é expressamente vedado que o mesmo fornecedor pratique preços distintos
+para o mesmo item.
+13. DOS RECURSOS ADMINISTRATIVOS
+13.1. A interposição de recurso referente ao julgamento das propostas, à habilitação ou
+inabilitação de licitantes, à anulação ou revogação da licitação, observará o disposto no art.
+165, da Lei nº 14.133, de 2021 e no Decreto Municipal nº. 29.214, de 2023.
+13.2. Quando o recurso apresentado for relativo ao julgamento das propostas, à habilitação
+ou inabilitação, a intenção de recorrer deverá ser registrada em campo próprio no sistema em
+até 10 (dez) minutos, sob pena de preclusão, sendo-lhes então concedido o prazo de 03 (três)
+dias úteis para anexar no sistema eletrônico memoriais contendo as razões recursais.
+13.3. O prazo recursal será contado a partir da divulgação do resultado da etapa de
+habilitação ou, na hipótese de adoção da inversão de fases prevista no § 1º do art. 17, da Lei
+nº 14.133, de 2021, do julgamento das propostas.
+13.4. Os recursos interpostos fora do prazo não serão conhecidos.
+13.5. O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será
+de 3 (três) dias úteis, contados da divulgação da interposição do recurso, assegurada a vista
+imediata dos elementos indispensáveis à defesa de seus interesses.
+13.6. Os recursos terão efeito suspensivo do ato ou da decisão recorrida até que
+sobrevenha decisão final da autoridade competente.
+13.7. O recurso será dirigido à autoridade que tiver proferida a decisão recorrida, a qual
+poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse mesmo prazo,
+encaminhar recurso para a autoridade superior, a qual deverá proferir sua decisão no prazo
+de 10 (dez) dias úteis, contado do recebimento dos autos.
+13.8. O acolhimento do recurso invalida tão somente os atos insuscetíveis de
+aproveitamento.
+13.9. Os autos do processo permanecerão com vista franqueada aos interessados no sítio
+eletrônico https://telemacoborba.atende.net/transparencia/item/licitacoes-gerais.
+14. DO REGISTRO DE PREÇO E DA HOMOLOGAÇÃO. DO CADASTR
+14.1. O registro do objeto desta licitação será feito à licitante cuja proposta seja considerada
+vencedora, e, se houver licitantes remanescentes classificados, será registrado o Cadastro de
+18
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+Reserva para os licitantes que aceitarem registrar o preço nas mesmas condições do primeiro
+colocado, inclusive marca e modelo.
+14.2. O registro do preço será realizado pelo(a) Pregoeiro(a), ao final da sessão do pregão,
+sempre que não houver manifestação dos participantes no sentido de apresentar recurso.
+14.3. Ocorrendo a interposição de recursos, o registro será realizado após análise e decisão
+dos mesmos.
+14.4. A homologação da licitação é de responsabilidade da autoridade competente, só
+podendo ser efetuada após o registro dos preços ou depois de decididos os recursos,
+confirmada a regularidade de todos os procedimentos adotados.
+15. DA FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇO/CONTRATO
+15.1. Homologado o resultado da licitação pela autoridade competente, será incluído, na
+respectiva Ata de Registro de Preços na forma de anexo e denominado Cadastro de Reserva,
+o registro das licitantes que aceitaram fornecer bens e materiais nas mesmas condições do 1º
+lugar do(s) respectivo(s) item(ns)/lote(s), seguindo a ordem de classificação do certame,
+sendo excluído o percentual referente à margem de preferência.
+15.2. A Prefeitura Municipal de Telêmaco Borba convocará a(s) licitante(s) classificada(s)
+em 1º lugar, para no prazo de 05 (cinco) dias úteis, a contar da data do recebimento do
+documento por e-mail, a assinar(em) a Ata de Registro de Preços.
+15.2.1. A convocação para assinatura da Ata de Registro de Preços, e contrato quando
+cabível formalizar-se-á mediante notificação por e-mail ou qualquer outro meio a critério da
+Contratante.
+15.2.2. O prazo para assinar a Ata de Registro de Preços, poderá ser prorrogado uma vez,
+por igual período, quando solicitado pelo licitante vencedor durante o seu transcurso e desde
+que ocorra motivo justificado, aceito pelo município.
+15.3. Em caso de recusa injustificada do licitante em assinar a Ata de Registro de Preços
+ou aceitar o instrumento equivalente dentro do prazo anteriormente estabelecido, sujeitá-lo-á
+as sanções previstas no presente Edital.
+15.4. Se o licitante convocado dentro do prazo de validade de sua proposta, não assinar a
+Ata de Registro de Preços, é facultada à Prefeitura Municipal de Telêmaco Borba, examinando
+o Cadastro de Reserva, na ordem de classificação, proceder à convocação para assinatura,
+sem prejuízo da aplicação das sanções previstas nesta lei e legislação pertinente.
+15.5. A existência de preços registrados não obriga o município a firmar as contratações
+que deles possam advir, facultada a realização de licitação específica para a aquisição ou
+contratação pretendida.
+15.6. O prazo de vigência da Ata de Registro de Preços, contado a partir da divulgação no
+Portal Nacional de Contratações Públicas - PNCP e no Boletim Oficial do Município, será de
+1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado que as
+condições e o preço permanecem vantajosos.
+15.7. Ao assinar a Ata de Registro de Preços, o licitante obriga-se ao fornecimento pelos
+preços nela registrados.
+15.8. As condições de habilitação consignadas no Edital deverão ser mantidas pela licitante
+durante a vigência da Ata de Registro de Preços, sob pena de aplicação das sanções definidas
+presente instrumento.
+15.9. A assinatura da Ata de Registro de Preços estará condicionada a apresentação do
+19
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+documento de procuração devidamente reconhecido em Cartório, que habilite o seu
+representante. No caso de instrumento particular, deverá ser comprovada a capacidade de o
+signatário nomear procurador, mediante apresentação de cópia do estatuto social ou contrato
+social em vigor e, quando se tratar de sociedade anônima, da ata de nomeação do signatário.
+No caso de o representante da empresa ser o sócio/proprietário, deverá apresentar
+documento de constituição da empresa, acompanhado de documento oficial com foto.
+15.10. A(s) licitante (s) que apresentaram a documentação acima em alguma das fases da
+licitação fica(m) dispensada(s) de reapresentá-los para a assinatura da Ata.
+15.11. Farão parte integrante da Ata de Registro de Preços, todos os elementos que tenham
+servido de base para o julgamento da licitação, bem como as condições estabelecidas neste
+Edital e seus Anexos, independentemente de transcrição, apresentados pela licitante
+vencedora e as demais empresas que aceitarem registrar preços.
+15.12. O registro de preços poderá ser cancelado por suspenção temporária, inidoneidade
+superveniente ou descumprimento das condições previstas neste processo licitatório por parte
+do licitante beneficiário da Ata de Registro de Preços, ou, ainda, no caso de substancial
+alteração das condições do mercado.
+15.13. As licitantes beneficiárias da Ata de Registro de Preços não poderão transferir os
+direitos e obrigações dela decorrentes a outrem.
+15.14. De acordo com o Art. 4º da Instrução Normativa Conjunta Municipal nº 02/2014 a
+execução da despesa pelo Sistema de Registro de Preços será precedida de Termo de
+Contrato e Nota de Empenho.
+15.15. É facultada a dispensa do Termo de Contrato nos casos em que possam ser
+substituídos por outros instrumentos hábeis, conforme disposição legal.
+15.16. A Nota de Empenho substituirá o Termo de Contrato quando este referir-se a entrega
+imediata e integral de bens ou materiais, ficando vedada a emissão de Nota de Empenho
+Estimativo.
+15.17. O registro de preços poderá ser cancelado por inidoneidade superveniente ou
+comportamento irregular do licitante beneficiário da Ata de Registro de Preços, ou, ainda, no
+caso de substancial alteração das condições do mercado.
+16.
+DA
+REVISÃO
+DOS
+PREÇOS
+E
+DO
+EQUILIBRIO
+ECONÔMICO
+FINANCEIROREGISTRO
+16.1. Caso no decorrer da vigência da contratação haja supressão ou aumento de preços
+será permitido o reequilíbrio econômico financeiro, da seguinte forma:
+16.1.1. O preço poderá ser revisto em decorrência de eventual redução daqueles praticados
+no mercado, ou de fato que eleve o custo dos mesmos, cabendo ao órgão gerenciador
+promover as necessárias negociações junto aos fornecedores.
+16.1.2. Quando o preço inicialmente registrado, por motivo superveniente, tornar-se superior
+ao preço praticado no mercado, o órgão gerenciador convocará o fornecedor visando à
+negociação para redução de preços e sua adequação ao praticado pelo mercado;
+16.1.3. Frustrada a negociação com o primeiro colocado, a Prefeitura Municipal de Telêmaco
+Borba convocará os demais fornecedores classificados, respeitado as condições de execução
+dos serviços ou as aquisições, os preços e os prazos do primeiro classificado, para redução
+do preço; hipótese em que poderá ocorrer alterações na ordem de classificação das empresas
+com preço registrado;
+20
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+16.1.4. Quando o preço de mercado se tornar superior aos preços registrados e o fornecedor,
+mediante requerimento devidamente comprovado, não puder honrar o compromisso, o órgão
+gerenciador poderá, frustradas as negociações:
+a) Liberar o fornecedor do compromisso assumido, sem aplicação da penalidade,
+confirmando a veracidade dos motivos e comprovantes apresentados, e se a comunicação
+ocorrer antes do pedido de fornecimento; e
+b) Convocar os demais fornecedores visando igual oportunidade de negociação.
+16.1.5. Não havendo êxito nas negociações, o órgão gerenciador procederá à revogação
+do(s) item(s) em questão, adotando as medidas cabíveis para obtenção da contratação mais
+vantajosa para a Administração.
+16.1.6. Em função de imprevistos que altere significativamente a correspondência entre os
+encargos do contratado e a remuneração por parte deste Município, poderá solicitar a
+atualização dos preços vigentes através de solicitação formal à Secretaria interessada,
+instruída com documentos que comprovem a procedência do pedido. Até a decisão final da
+Administração, a qual deverá ser prolatada em até 30 (trinta) dias a contar da entrega completa
+da documentação comprobatória, o fornecimento do produto, quando solicitado pela
+Administração, deverá ocorrer normalmente e pelo preço registrado em vigor.
+16.1.7. Para solicitação do reequilíbrio econômico financeiro, o licitante deverá adotar o
+seguinte procedimento:
+a) Apresentar requerimento de reequilíbrio endereçado a Divisão de Licitações contendo
+as seguintes informações:
+b) Número do Processo Administrativo a que se refere;
+c) Número do Contrato ou da Ata de Registro de Preços a que se refere;
+d) Item(s) da licitação para o(s) qual(is) é solicitado reequilíbrio de preço;
+e) Vigência do Contrato ou da Ata de Registro de Preços;
+f) Preço(s) cotado(s) pela empresa no processo licitatório;
+g) Índice (%) solicitado no reequilíbrio do preço por item;
+h) Justificativa do desequilíbrio contratual.
+16.1.8. A comprovação do desequilíbrio contratual deverá ser realizada através da
+apresentação dos seguintes documentos:
+a) Cópia de notas fiscais de compra do produto, sendo uma com data próxima a data de
+elaboração da proposta (no máximo dois meses), e outra com data próxima a data de
+solicitação de reequilíbrio. As notas deverão ser referentes ao mesmo produto, ambas com
+quantidades semelhantes e preferencialmente do mesmo fornecedor.
+b) Planilha detalhada contendo todos os custos envolvidos no fornecimento do item.
+c) No caso de produtos de fabricação própria, ou de prestação serviços, deverá ainda
+ser apresentada planilha de composição de custos, demonstrando as alterações ocorridas.
+d) Com a finalidade de complementar os documentos citados acima, podem ser
+encaminhados, pesquisas oficiais, nas quais estejam demonstradas variações no valor do
+item, e/ou índices oficiais de variação do preço do item.
+e) Não serão aceitos orçamentos como documento de comprovação de variação no
+preço.
+a) A atualização não poderá ultrapassar o preço praticado no mercado e deverá manter
+a diferença percentual apurada entre o preço originalmente constante da proposta e o preço
+de mercado à época vigente.
+21
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+17. DO CADASTRO DE RESERVA
+17.1. Será incluído na ata, na forma de anexo, o registro dos licitantes ou dos fornecedores
+que demonstrarem interesse durante sessão (em chat), em participar do Cadastro de Reserva
+nas seguintes condições:
+17.1.1. Aceitarem cotar os bens, as obras ou os serviços com preços iguais aos do
+adjudicatário, observada a classificação da licitação; e
+17.1.2. Mantiverem sua proposta original.
+17.2. Será respeitada, nas contratações, a ordem de classificação dos licitantes ou dos
+fornecedores registrados na ata.
+17.3. O registro a que se refere o item 14.1 tem por objetivo a formação de cadastro de
+reserva para o caso de impossibilidade de atendimento pelo signatário da ata.
+17.4. Para fins da ordem de classificação, os licitantes ou fornecedores que aceitarem
+reduzir suas propostas para o preço do adjudicatário antecederão aqueles que mantiverem
+sua proposta original.
+17.5. A habilitação dos licitantes que comporão o cadastro de reserva somente será
+efetuada quando houver necessidade de contratação dos licitantes remanescentes, nas
+seguintes hipóteses:
+17.5.1. Quando o licitante vencedor não assinar a ata de registro de preços, no prazo e nas
+condições estabelecidos no edital ou no aviso de contratação direta; e
+17.5.2. Quando houver o cancelamento do registro do licitante ou do registro de preços nas
+hipóteses previstas no item 16.13.
+17.6. O preço registrado com indicação dos licitantes e fornecedores será divulgado no
+PNCP e ficará disponibilizado durante a vigência da ata de registro de preços.
+17.7. Após a convocação na licitação ou da contratação direta, o licitante do cadastro de
+reserva mais bem classificado, será convocado para assinar a ata de registro de preços, no
+prazo e nas condições estabelecidos no edital de licitação ou no aviso de contratação direta,
+sob pena de decair o direito, sem prejuízo das sanções previstas na Lei nº 14.133/21.
+17.8. O prazo de convocação pode ser prorrogado 1 (uma) vez, por igual período, mediante
+solicitação por escrito (e-mail) do licitante convocado, desde que apresentada justificativa
+dentro do prazo, e que a justificativa seja aceita pela Administração.
+17.9. A ata de registro de preços será assinada e disponibilizada no Sistema de Registro de
+Preços.
+17.10. Quando o convocado não assinar a ata de registro de preços conforme o disposto no
+item 16.5. e subitens, fica facultado à Administração convocar os licitantes remanescentes do
+cadastro de reserva, na ordem de classificação, para fazê-lo em igual prazo e nas condições
+propostas para primeiro classificado.
+17.11. Na hipótese de nenhum dos licitantes que trata o item 16.1.1., aceitar a contratação
+nos termos do item anterior, a Administração, observados o valor estimado e sua eventual
+atualização nos termos do edital ou do aviso de contratação direta, poderá:
+17.11.1.
+Convocar para negociação os demais licitantes remanescentes cujos preços
+foram registrados sem redução, observada a ordem de classificação, com vistas à obtenção
+de preço melhor, mesmo que acima do preço do adjudicatário; ou
+17.11.2.
+Adjudicar e firmar o contrato nas condições ofertadas pelos licitantes ou
+fornecedores remanescentes, atendida a ordem classificatória, quando frustrada a negociação
+de melhor condição.
+22
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+17.12. A existência de preços registrados implicará compromisso de fornecimento nas
+condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização
+de licitação específica para a aquisição pretendida, desde que devidamente justificada.
+17.13. Cancelamento do Registro do Licitante Vencedor e dos Preços Registrados:
+17.13.1.
+O registro do licitante vencedor será cancelado pelo órgão gerenciador
+quando:
+a)
+Descumprir as condições da ata de registro de preços, sem motivo justificado;
+b)
+Não retirar a nota de empenho ou instrumento equivalente no prazo
+estabelecido pela Administração municipal, sem justificativa aceitável; ou
+c)
+Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº
+14.133, de 2021, no termo do artigo 28, I, II, e IV, do Decreto nº 29.218, de 2023 - Registro de
+Preços - PMTB.
+17.13.2.
+Na hipótese de aplicação de sanção prevista nos incisos III ou IV do caput do
+art. 156 da Lei nº 14.133/21, caso a penalidade aplicada ao fornecedor não ultrapasse o prazo
+de vigência da ata de registro de preços, poderá o órgão ou a entidade gerenciadora, mediante
+decisão fundamentada, decidir pela manutenção do registro de preços, vedadas contratações
+derivadas da ata enquanto perdurarem os efeitos da sanção.
+17.13.3.
+O cancelamento de registros nas hipóteses previstas no item 16.13.1. será
+formalizado por despacho do órgão ou da entidade gerenciadora, garantidos os princípios do
+contraditório e da ampla defesa.
+17.13.4.
+Na hipótese de cancelamento do registro do fornecedor, o órgão ou a entidade
+gerenciadora poderá convocar os licitantes que compõem o cadastro de reserva, observada
+a ordem de classificação.
+17.13.5.
+O cancelamento dos preços registrados poderá ocorrer, total ou parcialmente,
+pelo órgão gerenciador, desde que devidamente comprovados e justificados:
+a)
+Por razão de interesse público;
+b)
+Não aceitar reduzir o seu preço registrado, na hipótese deste se tornar
+superior àqueles praticados no mercado;
+c)
+Pelo cancelamento de todos os preços registrados; ou
+d)
+A pedido do fornecedor, decorrente de caso fortuito ou força maior, de acordo
+com os termos dos Art. 28, III e Art. 29, I, II e III, do Decreto nº 29.218, de 2023 - Registro de
+Preços - PMTB.
+18. DA FORMA DE PAGAMENTO
+18.1. O pagamento será efetuado mediante solicitação do contratado e apresentação de
+nota fiscal referente ao(s) serviço(s) prestado(s) no período devidamente atestados pelo
+fiscal/gestor de contrato.
+18.2. A emissão da nota fiscal e os pagamentos serão efetuados em conformidade com o
+estabelecido no Anexo I – Termo de Referência.
+18.3. A CONTRATADA deverá emitir nota fiscal eletrônica idêntica às informações contidas
+na nota de Empenho.
+18.4. Deverá discriminar todos os tributos obrigatórios no corpo da nota fiscal.
+18.5. Para o recebimento do pagamento a CONTRATADA deverá possuir conta corrente
+jurídica em nome da empresa, com os mesmos dados do contrato/empenho.
+23
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+18.6. Os pagamentos serão realizados no prazo máximo de 15 (quinze) dias contados da
+apresentação da Nota Fiscal, através de ordem bancária, para crédito em banco, agência e
+conta corrente indicados pela CONTRATADA, desde que devidamente executados e
+recebidos pela fiscalização conforme previsto em contrato.
+18.7. Os pagamentos a CONTRATADA serão efetuados após observado todas as normas
+legais vigentes, obrigando-se a mesma, a manter os requisitos exigidos de habilitação no
+procedimento licitatório que precedeu a celebração do presente contrato/empenho.
+18.8. É vedada expressamente a realização de cobrança de forma diversa da estipulada no
+Anexo I - Termo de Referência, em especial a cobrança bancária, mediante boleto ou mesmo
+o protesto de título, sob pena de aplicação das sanções previstas no Edital e indenização
+pelos danos decorrentes.
+18.9. Havendo erro na apresentação da Nota Fiscal ou dos documentos pertinentes à
+contratação, ou ainda, circunstância que impeça a liquidação da despesa, o pagamento ficará
+pendente até que a CONTRATADA providencie as medidas saneadoras. Nesta hipótese, o
+prazo para pagamento iniciar-se-á após a regularização da situação, não acarretando
+qualquer ônus para a CONTRATANTE.
+18.10. A fiscalização reserva-se o direito de não atestar a Nota Fiscal para o pagamento se
+os bens entregues não estiverem em conformidade com as exigências apresentadas neste
+Edital.
+18.11. Nenhum pagamento será efetuado à contratada enquanto pendente de liquidação
+qualquer obrigação financeira, sem que isso gere direito a alteração de valor ou a
+compensação financeira.
+18.12. A Prefeitura de Telêmaco Borba poderá deduzir do montante a pagar os valores
+correspondentes a multas ou indenizações devidas pela contratada, nos termos deste Edital.
+18.13. A Prefeitura de Telêmaco Borba fará as retenções de acordo com a legislação vigente
+e/ou exigirá a comprovação dos recolhimentos exigidos em lei.
+18.14. Para efeito da emissão da Nota Fiscal, o número de inscrição no CNPJ da Prefeitura
+do Município de Telêmaco Borba é 76.170.240/0001-04 e o endereço é Praça Dr. Horácio
+Klabin, 37, Centro, Telêmaco Borba, Estado do Paraná.
+18.14.1.
+Em se tratando de contrato/empenho gerado pelo Fundo Municipal de Saúde,
+para efeito da emissão da Nota Fiscal o número de inscrição no CNPJ é 10.505.434/0001-05
+e o endereço é Praça Dr. Horácio Klabin, 37, Centro, Telêmaco Borba, Estado do Paraná.
+18.15. Em caso de atraso de pagamento motivado exclusivamente pela Prefeitura Municipal
+de Telêmaco Borba, o valor devido será atualizado monetariamente através do Índice Nacional
+de Preços ao Consumidor Amplo Especial (IPCA-E), e acrescido de juros moratórios. A
+remuneração dos juros moratórios serão os mesmos aplicados a caderneta de poupança.
+Para apuração destes será considerado o período entre a data de seu vencimento, até a data
+do efetivo pagamento.
+19. DAS INFRAÇÕES ADMINISTRATIVAS
+19.1. Comete infração administrativa, nos termos da lei, o licitante ou contratado que, com
+dolo ou culpa:
+19.1.1. Der causa à inexecução parcial do contrato;
+19.1.2. Der causa à inexecução parcial do contrato que cause grave dano à Administração,
+ao funcionamento dos serviços públicos ou ao interesse coletivo;
+24
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+19.1.3. Der causa à inexecução total do contrato;
+19.1.4. Deixar de entregar qualquer documento que tenha sido solicitado pelo agente de
+contratação durante o processo e/ou execução do contrato;
+19.1.5. Salvo em decorrência de fato superveniente devidamente justificado, não mantiver a
+proposta em especial quando:
+a) Não enviar a proposta adequada ao último lance ofertado ou após a negociação;
+b) Recusar-se a enviar o detalhamento da proposta quando exigível;
+c) Pedir para ser desclassificado quando encerrada a etapa competitiva;
+d) Deixar de apresentar amostra; ou
+e) Apresentar proposta ou amostra em desacordo com as especificações do Edital.
+19.1.6. Não celebrar o contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+19.1.7. Apresentar declaração ou documentação falsa;
+19.1.8. Fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+19.1.9. Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em especial
+quando:
+a)
+Agir em conluio ou em desconformidade com a lei;
+b)
+Induzir deliberadamente a erro no julgamento;
+c)
+Apresentar amostra falsificada ou deteriorada;
+19.1.10. Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+19.1.11. Praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 2013.
+19.2. Considera-se inexecução parcial, desde que o objeto ainda seja útil ao contratante:
+a) o descumprimento de obrigação acessória;
+b) a entrega em atraso do objeto contratado ou o retardamento da execução;
+c) o descumprimento de cronograma; ou
+d) a entrega parcial do objeto contratado em relação à quantidade ou às
+especificações e condições pré-determinadas.
+19.3. Considera-se inexecução total:
+a) o descumprimento da obrigação principal;
+b) o cumprimento em atraso ou parcial da obrigação principal que a torne
+inconveniente ou desnecessária para a Administração;
+c) a recusa injustificada do adjudicatário em assinar contrato ou em aceitar ou retirar
+o instrumento equivalente no prazo estabelecido em Edital.
+20. DAS SANÇÕES ADMINISTRATIVAS
+20.1. Com fulcro na Lei nº 14.133/21, a Administração poderá, garantida a prévia defesa,
+aplicar aos licitantes, adjudicatários e/ou contratados as seguintes sanções, sem prejuízo das
+responsabilidades civil e criminal:
+20.1.1. Advertência;
+20.1.2. Multa;
+20.1.3. Impedimento de licitar e contratar no âmbito da Administração Pública direta e
+indireta do Município de Telêmaco Borba; e
+20.1.4. Declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os
+motivos determinantes da punição ou até que seja promovida sua reabilitação perante a
+própria autoridade que aplicou a penalidade.
+25
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+20.2. Serão aplicáveis as sanções abaixo dispostas para as infrações administrativas
+cometidas pelos licitantes durante o processo licitatório:
+20.2.1. Multa, de acordo com os seguintes percentuais:
+20.2.1.1.
+De 0,5% do valor estimado da contratação, para aquele que:
+a) deixar de entregar a documentação exigida;
+b) não mantiver a proposta, salvo em decorrência de fato superveniente
+devidamente justificado;
+20.2.1.2. De 10% sobre o valor estimado, em caso de recusa em assinar o contrato ou retirar
+o instrumento equivalente;
+20.2.1.3. De 20% sobre o valor estimado, em caso de:
+a) apresentação de declaração ou documentação falsa;
+b) fraude à licitação;
+c) comportamento inidôneo ou fraude de qualquer natureza;
+d) prática de atos ilícitos com vistas a frustrar os objetivos da licitação;
+e) prática de ato lesivo previsto no art. 5º, da Lei nº 12.846/13.
+20.2.2. Impedimento de licitar e contratar, que será aplicada ao responsável em decorrência
+da prática das infrações dispostas nos itens 19.1.4 a 19.1.6, quando não se justificar a
+imposição de penalidade mais grave, de acordo com a seguinte dosimetria:
+a) deixar de entregar a documentação exigida: Pena – impedimento pelo período
+de até 6 meses.
+b) não mantiver a proposta, salvo em decorrência de fato superveniente
+devidamente justificado: Pena – impedimento pelo período de até 6 meses.
+c) não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta: Pena –
+impedimento pelo período de até um ano.
+d) recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de preço,
+ou a aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração:
+Pena – impedimento pelo período de até um ano.
+20.2.3. Declaração de inidoneidade para licitar ou contratar, aplicável em decorrência da
+prática das infrações dispostas nos itens 19.1.7 a 19.1.11, bem como pelas infrações
+administrativas previstas nos itens 19.1.4 a 19.1.6 que justifiquem a imposição de penalidade
+mais grave que a sanção de impedimento de licitar e contratar, de acordo com a seguinte
+dosimetria:
+a) apresentar declaração ou documentação falsa: Pena – declaração de
+inidoneidade pelo período de até quatro anos.
+b) fraudar a licitação: Pena – declaração de inidoneidade pelo período de até seis
+anos.
+c) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza: Pena
+– declaração de inidoneidade pelo período de até cinco anos.
+d) praticar atos ilícitos com vistas a frustrar os objetivos da dispensa: Pena –
+declaração de inidoneidade pelo período de até seis anos.
+e) praticar ato lesivo previsto no art. 5º da Lei Federal nº 12.846/13: Pena –
+declaração de inidoneidade pelo período de até seis anos.
+f) para os itens 19.1.4 a 19.1.6 que justifiquem imposição de penalidade mais grave:
+Pena – declaração de inidoneidade pelo período de até três anos.
+26
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+20.2.3.1.
+Serão aplicáveis as sanções abaixo dispostas para as infrações
+administrativas cometidas pelo contratado:
+20.2.4. Advertência, quando o contratado der causa à inexecução parcial do contrato,
+prevista no item 20.1.1, sempre que não se justificar a imposição de penalidade mais grave;
+20.2.5. Multa, de acordo com os seguintes percentuais:
+20.2.5.1. Moratória de 0,5% (cinco décimos por cento) por dia de atraso injustificado sobre o
+valor da parcela inadimplida, até o limite de 10 (dez) dias corridos, contados do dia
+subsequente ao vencimento do prazo previsto neste contrato para o cumprimento da
+obrigação, termo em que poderá ser considerado descumprimento total da obrigação;
+20.2.5.2. Moratória de 3% (três por cento) por dia de atraso injustificado sobre o valor do
+contrato:
+a) ante ao descumprimento de obrigação acessória definida nesse instrumento
+contratual, até o limite de 07 (sete) dias corridos, contados do dia subsequente ao vencimento
+do prazo previsto neste contrato para o cumprimento da obrigação, termo em que poderá ser
+considerado descumprimento total da obrigação;
+b) ante ao descumprimento de obrigação trabalhista, previdenciária ou ambiental,
+até o limite de 05 (cinco) dias, contados do dia subsequente ao vencimento do prazo previsto
+no contrato para a apresentação da documentação comprobatória, termo em que poderá ser
+considerado descumprimento total da obrigação.
+20.2.5.3.
+A multa prevista no item 20.2.5.2, “a” incidirá sobre o valor da parcela, caso o
+contrato estabeleça o montante relativo à obrigação acessória.
+20.2.5.4.
+A aplicação de multa de mora não impedirá que a Administração a converta
+em compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de
+outras sanções previstas neste contrato.
+20.2.5.4.1.
+Compensatória, nos seguintes percentuais:
+20.2.5.4.1.1.
+20% sobre o valor da parcela do objeto não executada, em caso de
+inexecução parcial do contrato;
+20.2.5.4.1.2.
+20% sobre o valor contratado, em caso de:
+a) apresentação de declaração ou documentação falsa durante a execução do
+contrato;
+b) prática de ato fraudulento na execução do contrato;
+c) comportamento inidôneo ou fraude de qualquer natureza;
+d) prática de atos ilícitos com vistas a frustrar os objetivos da licitação;
+e) prática de ato lesivo previsto no 5º da Lei nº 12.846, de 1º de agosto de 2013.
+f) entrega de objeto com vícios ou defeitos ocultos que o torne impróprio ao uso a
+que é destinado, ou diminuam-lhe o valor ou, ainda, fora das especificações contratadas;
+g) dar causa à inexecução parcial do contrato que cause grave dano à
+Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo;
+h) dar causa à inexecução total do objeto do contrato.
+20.2.6. Impedimento de licitar e contratar, quando praticadas as condutas descritas nas
+cláusulas 20.1.2, 20.1.3 e 20.1.4, deste Contrato, sempre que não se justificar a imposição de
+penalidade mais grave, de acordo com a seguinte dosimetria:
+a) der causa à inexecução parcial do contrato que cause grave dano à Administração,
+ao funcionamento dos serviços públicos ou ao interesse coletivo: Pena – impedimento pelo
+período de até dois anos.
+27
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+b) der causa à inexecução total do contrato: Pena – impedimento pelo período de até
+três anos.
+c) deixar de entregar a documentação exigida pela Administração contratante: Pena
+– impedimento pelo período de até 6 meses.
+f) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo
+justificado: Pena – impedimento pelo período de até um ano.
+20.2.7. Declaração de inidoneidade para licitar e contratar, quando praticadas as condutas
+descritas nas cláusulas 19.1.7 a 19.1.11, deste Contrato, bem como as cláusulas 19.1.2,
+19.1.3 e 19.1.4, que justifiquem a imposição de penalidade mais grave, respeitada a seguinte
+dosimetria:
+a) apresentar declaração ou documentação falsa durante a execução do contrato:
+Pena – declaração de inidoneidade pelo período de até quatro anos.
+b) praticar ato fraudulento na execução do contrato: Pena – declaração de
+inidoneidade pelo período de até seis anos.
+c) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza: Pena –
+declaração de inidoneidade pelo período de até cinco anos.
+d) praticar atos ilícitos com vistas a frustrar os objetivos da contratação: Pena –
+declaração de inidoneidade pelo período de até seis anos.
+e) praticar ato lesivo previsto no art. 5º da Lei Federal nº 12.846/13: Pena – declaração
+de inidoneidade pelo período de até seis anos.
+f) der causa à inexecução parcial do contrato que cause grave dano à Administração
+ou ao funcionamento dos serviços públicos ou ao interesse coletivo, que justifique penalidade
+mais grave do que o impedimento de licitar: Pena – declaração de inidoneidade pelo período
+de 3 a 4 anos.
+g) der causa à inexecução total do contrato, que justifique penalidade mais grave do
+que o impedimento de licitar: Pena – declaração de inidoneidade pelo período de 4 a 5 anos.
+20.3. A aplicação das sanções realizar-se-á em processo administrativo que assegure o
+contraditório e a ampla defesa ao contratado, observando-se o procedimento previsto na Lei
+nº. 14.133/21 e no Decreto Municipal nº. 29216/23.
+20.4. Quando da aplicação de advertência, o contratado deve ser notificado formalmente
+que a reiteração de conduta punida ensejará a aplicação de penalidade mais severa.
+20.5. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do
+pagamento eventualmente devido pelo Contratante ao Contratado, além da perda desse valor,
+a diferença será descontada da garantia prestada ou será cobrada judicialmente.
+20.6. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida
+administrativamente no prazo máximo de 30 (trinta) dias, a contar da data do recebimento da
+comunicação enviada pela autoridade competente.
+20.7. As sanções de advertência, impedimento de licitar e contratar e declaração de
+inidoneidade para licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à
+penalidade de multa.
+20.8. Na aplicação da sanção de advertência e multa será facultada a defesa do interessado
+no prazo de 15 (quinze) dias úteis, contado da data de sua intimação.
+20.9. A apuração de responsabilidade relacionada às sanções de impedimento de licitar e
+contratar e de declaração de inidoneidade para licitar ou contratar demandará a instauração
+de processo de responsabilização a ser conduzido por comissão composta por 2 (dois) ou
+28
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+mais servidores ocupantes de cargo de provimento efetivo, que avaliará fatos e circunstâncias
+conhecidos e intimará o licitante ou o contratado para, no prazo de 15 (quinze) dias úteis,
+contado da data de sua intimação, apresentar defesa escrita e especificar as provas que
+pretenda produzir. Finda a instrução, o acusado poderá apresentar alegações finais em 15
+(quinze) dias úteis, contados de sua intimação.
+20.10. A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a
+obrigação de reparação integral dos danos causados ao Município.
+20.11. Na aplicação das sanções serão considerados:
+a)
+a natureza e a gravidade da infração cometida;
+b)
+as peculiaridades do caso concreto;
+c)
+as circunstâncias agravantes ou atenuantes;
+d)
+os danos que dela provierem para o contratante;
+e)
+a implantação ou o aperfeiçoamento de programa de integridade, conforme
+normas e orientações dos órgãos de controle.
+20.12. São circunstâncias agravantes:
+a) a prática da infração com violação de dever inerente a cargo, ofício ou profissão;
+b) o conluio entre licitantes ou contratados para a prática da infração;
+c) a apresentação de documento falso no curso do processo administrativo de apuração
+de responsabilidade; e
+d)
+a reincidência.
+20.13. Verifica-se a reincidência quando o acusado comete nova infração, depois de
+condenado definitivamente por idêntica infração anterior.
+20.14. Não prevalece a condenação anterior, para fins de reincidência:
+a) se entre a data da publicação da decisão definitiva dessa e a do cometimento da
+nova infração tiver decorrido prazo superior a 5 (cinco) anos;
+b) se tiver ocorrido a reabilitação em relação a infração anterior.
+20.15. São circunstâncias atenuantes:
+a) a primariedade;
+b) a conduta do contratado para evitar ou minorar as consequências da infração antes
+do julgamento;
+c) a reparação do dano antes do julgamento; e
+d) confessar a autoria da infração.
+20.15.1. Considera-se primário aquele que não tenha sido condenado definitivamente por
+infração administrativa prevista em lei ou já tenha sido reabilitado.
+20.16. Os atos previstos como infrações administrativas na Lei nº. 14.133/21, ou em outras
+leis de licitações e contratos da Administração Pública que também sejam tipificados como
+atos lesivos na Lei nº 12.846/13, serão apurados e julgados conjuntamente, nos mesmos
+autos, observados o rito procedimental e autoridade competente definidos na referida Lei.
+20.17. A personalidade jurídica do licitante poderá ser desconsiderada sempre que utilizada
+com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos
+neste Edital ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das
+sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com
+poderes de administração, à pessoa jurídica sucessora ou à empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com o licitante, observados, em todos
+os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia.
+29
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+20.18. Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de
+advertência, multa e impedimento de licitar e contratar, contado da data da intimação, o qual
+será dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a reconsiderar
+no prazo de 5 (cinco) dias úteis, encaminhará o recurso com sua motivação à autoridade
+superior, que deverá proferir sua decisão no prazo máximo de 20 (vinte) dias úteis, contado
+do recebimento dos autos.
+20.19. Caberá a apresentação de pedido de reconsideração da aplicação da sanção de
+declaração de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis, contado
+da data da intimação, e decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu
+recebimento.
+20.1.
+O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+recorrida até que sobrevenha decisão final da autoridade competente.
+21. DAS DISPOSIÇÕES FINAIS
+21.1. Será divulgada ata da sessão pública no sistema eletrônico.
+21.2. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a
+realização do certame na data marcada, a sessão será automaticamente transferida para o
+primeiro dia útil subsequente, no mesmo horário anteriormente estabelecido, desde que não
+haja comunicação em contrário, pelo Pregoeiro.
+21.3. A homologação do resultado desta licitação não implicará direito à contratação.
+21.4. As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o interesse da
+Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+21.5. Os licitantes assumem todos os custos de preparação e apresentação de suas
+propostas e a Administração não será, em nenhum caso, responsável por esses custos,
+independentemente da condução ou do resultado do processo licitatório.
+21.6. O desatendimento de exigências formais não essenciais não importará o afastamento
+do licitante, desde que seja possível o aproveitamento do ato, observados os princípios da
+isonomia e do interesse público.
+21.7. Em caso de divergência entre disposições deste Edital e de seus anexos ou demais
+peças que compõem o processo, prevalecerá as deste Edital.
+21.8. O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de
+Contratações
+Públicas
+(PNCP)
+e
+endereço
+eletrônico
+https://telemacoborba.atende.net/transparencia/item/licitacoes-gerais.
+21.9. Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+ANEXO I - Termo de Referência
+Apêndice do Anexo I – Estudo Técnico Preliminar
+ANEXO II – Modelo de Proposta de Preços
+ANEXO III – Minuta da Ata de Registro de Preços
+ANEXO IV – Modelo de Demonstração dos Índices Contábeis
+Telêmaco Borba, 03 de dezembro de 2026.
+Matilde Maria Bittencourt - Pregoeira
+30
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+ANEXO I
+TERMO DE REFERÊNCIA
+1. OBJETO
+1.1. Aquisição de Água Mineral Natural Envasada em Copos e Garrafas Plásticas
+Descartáveis e Serviços de Assepsia e Higienização de Bebedouros conforme
+especificações, quantidades e valores, nos termos da tabela abaixo, conforme condições e
+exigências estabelecidas neste instrumento.
+COTA PRINCIPAL
+Item
+
+Produto - Descrição
+
+Unidade
+
+Quantidade
+
+Valor Máximo
+Unitário
+20,05
+
+Valor Máximo
+Total
+104.159,75
+
+1
+
+Água mineral natural, nas
+seguintes
+especificações
+mínimas: Acondicionada em
+garrafa pet descartável de 500
+ml; Não gaseificada. Pack com
+12 unidades. Em condições de
+consumo de acordo com as
+Resoluções da ANVISA.
+
+PACK
+
+5.195
+
+Unidade
+
+Quantidade
+
+Valor Máximo
+Unitário
+20,05
+
+Valor Máximo
+Total
+34.706,55
+
+PACK
+
+1.731
+
+Unidade
+
+Quantidade
+540
+
+Valor Máximo
+Unitário
+106,30
+
+Valor Máximo
+Total
+57.402,00
+
+UNIDADE
+
+CAIXA
+
+1.518
+
+41,20
+
+62.541,60
+
+COTA RESERVADA
+Item Produto - Descrição
+2
+
+Água mineral natural, nas
+seguintes
+especificações
+mínimas: Acondicionada em
+garrafa pet descartável de 500
+ml; Não gaseificada. Pack com
+12 unidades. Em condições de
+consumo de acordo com as
+Resoluções da ANVISA.
+
+EXCLUSIVO MEI/ME/EPP
+Item Produto - Descrição
+3
+
+4
+
+Serviço de Limpeza e Assepsia
+de Bebedouros. Conforme
+Termo de Referência.
+Água mineral natural, nas
+seguintes
+especificações
+mínimas: Acondicionada em
+copo plástico descartável de
+200ml; Não gaseificada; Caixa
+com 48 unidades.
+
+1.2. VALOR MÁXIMO ESTIMADO: R$ 258.809,90 (Duzentos e cinquenta e oito mil,
+oitocentos e nove reais e noventa centavos)
+31
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+1.3. O objeto desta contratação não se enquadra como bem de luxo, de acordo com as
+diretrizes fixadas no Decreto Municipal nº. 29202, de 2023.
+1.4. Os bens objeto desta contratação são caracterizados como comuns, conforme justificativa
+constante do Estudo Técnico Preliminar.
+1.5. O contrato ou instrumento equivalente, oferece maior detalhamento das regras que serão
+aplicadas em relação à vigência da contratação.
+1.6. Este processo tem por objeto o registro de preços para futura e eventual contratação,
+podendo a Ata de Registro de Preços ser utilizada por outros órgãos ou entidades da
+Administração Pública que não tenham participado do certame, conforme dispõe o art. 86, §
+5º, da Lei Federal nº 14.133/2021.
+1.7. A adesão estará condicionada à anuência do Órgão Gerenciador, desde que compatível
+com o objeto e vantajoso para a Administração, observados os quantitativos e demais
+condições estabelecidas no edital e na ata.
+1.8. Caberá ao órgão ou entidade não participante, interessado na adesão, a condução do
+respectivo procedimento de contratação e a formalização do instrumento contratual,
+respondendo integralmente pelas obrigações assumidas.
+2. FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2.1. A Fundamentação da Contratação encontra-se pormenorizada em tópico específico dos
+Estudos Técnicos Preliminares, anexo deste Termo de Referência.
+2.2. O objeto da contratação está previsto no Plano de Contratações Anual 2026, conforme
+detalhamento a seguir:
+I.
+ID PCA no PNCP: 76170240000104-0-000006 à 76170240000104-0-000029/2026;
+II. Data de publicação no PNCP: 24/04/2025;
+III. Id do item no PCA: 835, 838 e 836.
+IV. Classe/Grupo: 1.
+3. DESCRIÇÃO DA SOLUÇÃO
+3.1. A descrição da solução como um todo encontra-se pormenorizada em tópico específico
+dos Estudos Técnicos Preliminares, anexo deste Termo de Referência.
+4. REQUISITOS DA CONTRATAÇÃO
+4.1. Cadastro de Reserva:
+4.1.1. Será incluído na ata, na forma de anexo, o registro dos licitantes ou dos fornecedores
+que demonstrarem interesse durante sessão (em chat), em participar do Cadastro de Reserva
+nas seguintes condições:
+4.1.1.1. Aceitarem cotar os bens, as obras ou os serviços com preços iguais aos do
+adjudicatário, observada a classificação da licitação; e
+4.1.1.2. Mantiverem sua proposta original.
+4.1.2. Será respeitada, nas contratações, a ordem de classificação dos licitantes ou dos
+fornecedores registrados na ata.
+4.1.3. O registro a que se refere o item 4.1.1 tem por objetivo a formação de cadastro de
+reserva para o caso de impossibilidade de atendimento pelo signatário da ata.
+
+32
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+4.1.4. Para fins da ordem de classificação, os licitantes ou fornecedores que aceitarem reduzir
+suas propostas para o preço do adjudicatário antecederão aqueles que mantiverem sua
+proposta original.
+4.1.5. A habilitação dos licitantes que comporão o cadastro de reserva a que se refere o item
+4.1.1 somente será efetuada quando houver necessidade de contratação dos licitantes
+remanescentes, nas seguintes hipóteses:
+4.1.5.1. Quando o licitante vencedor não assinar a ata de registro de preços, no prazo e nas
+condições estabelecidos no edital ou no aviso de contratação direta; e
+4.1.5.2. Quando houver o cancelamento do registro do licitante ou do registro de preços nas
+hipóteses previstas no item 4.2.
+4.1.6. O preço registrado com indicação dos licitantes e fornecedores será divulgado no PNCP
+e ficará disponibilizado durante a vigência da ata de registro de preços.
+4.1.7. Após a convocação na licitação ou da contratação direta, o licitante do cadastro de
+reserva mais bem classificado, será convocado para assinar a ata de registro de preços, no
+prazo e nas condições estabelecidos no edital de licitação ou no aviso de contratação direta,
+sob pena de decair o direito, sem prejuízo das sanções previstas na Lei nº 14.133, de 2021.
+4.1.8. O prazo de convocação pode ser prorrogado 1 (uma) vez, por igual período, mediante
+solicitação por escrito (e-mail) do licitante convocado, desde que apresentada justificativa
+dentro do prazo, e que a justificativa seja aceita pela Administração.
+4.1.9. A ata de registro de preços será assinada e disponibilizada no Sistema de Registro de
+Preços.
+4.1.10. Quando o convocado não assinar a ata de registro de preços conforme o disposto no
+item 4.1.5 e subitens, fica facultado à Administração convocar os licitantes remanescentes do
+cadastro de reserva, na ordem de classificação, para fazê-lo em igual prazo e nas condições
+propostas para primeiro classificado.
+4.1.11. Na hipótese de nenhum dos licitantes que trata o item 4.1.1.1, aceitar a contratação
+nos termos do item anterior, a Administração, observados o valor estimado e sua eventual
+atualização nos termos do edital ou do aviso de contratação direta, poderá:
+4.1.11.1. Convocar para negociação os demais licitantes remanescentes cujos preços foram
+registrados sem redução, observada a ordem de classificação, com vistas à obtenção de preço
+melhor, mesmo que acima do preço do adjudicatário; ou
+4.1.11.2. Adjudicar e firmar o contrato nas condições ofertadas pelos licitantes ou
+fornecedores remanescentes, atendida a ordem classificatória, quando frustrada a negociação
+de melhor condição.
+4.1.12. A existência de preços registrados implicará compromisso de fornecimento nas
+condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização
+de licitação específica para a aquisição pretendida, desde que devidamente justificada.
+4.2. Cancelamento do Registro do Licitante Vencedor e dos Preços Registrados:
+4.2.1. O registro do licitante vencedor será cancelado pelo órgão gerenciador quando:
+4.2.1.1. Descumprir as condições da ata de registro de preços, sem motivo justificado;
+4.2.1.2. Não retirar a nota de empenho ou instrumento equivalente no prazo estabelecido pela
+Administração municipal, sem justificativa aceitável; ou
+
+33
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+4.2.1.3. Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº 14.133, de
+2021, no termo do artigo 28, I, II, e IV, do Decreto nº 29.218, de 2023 - Registro de Preços PMTB.
+4.2.2. Na hipótese de aplicação de sanção prevista nos incisos III ou IV do caput do art. 156
+da Lei nº 14.133, de 2021, caso a penalidade aplicada ao fornecedor não ultrapasse o prazo
+de vigência da ata de registro de preços, poderá o órgão ou a entidade gerenciadora, mediante
+decisão fundamentada, decidir pela manutenção do registro de preços, vedadas contratações
+derivadas da ata enquanto perdurarem os efeitos da sanção.
+4.2.3. O cancelamento de registros nas hipóteses previstas no item 4.5.1 será formalizado por
+despacho do órgão ou da entidade gerenciadora, garantidos os princípios do contraditório e
+da ampla defesa.
+4.2.4. Na hipótese de cancelamento do registro do fornecedor, o órgão ou a entidade
+gerenciadora poderá convocar os licitantes que compõem o cadastro de reserva, observada
+a ordem de classificação.
+4.2.5. O cancelamento dos preços registrados poderá ocorrer, total ou parcialmente, pelo
+órgão gerenciador, desde que devidamente comprovados e justificados:
+4.2.5.1. Por razão de interesse público;
+4.2.5.2. Não aceitar reduzir o seu preço registrado, na hipótese deste se tornar superior
+àqueles praticados no mercado;
+4.2.5.3. Pelo cancelamento de todos os preços registrados; ou
+A pedido do fornecedor, decorrente de caso fortuito ou força maior, de acordo com os termos
+dos Art. 28, III e Art. 29, I, II e III, do Decreto nº 29.218, de 2023 - Registro de Preços - PMTB.
+4.3. Particularidades dos Objetos:
+4.3.1. Todas as embalagens devem conter rótulo com identificação da empresa exploradora
+da mina, data de envasamento e prazo de validade.
+4.4. Água mineral natural 200 ml:
+4.4.1. Acondicionada em copo plástico descartável transparente com tampa hermética
+aluminizada. Caixa com 48 unidades.
+4.5. Água mineral natural 500ml:
+4.5.1. Acondicionada em garrafa pet descartável de 500 ml com tampa rosqueável e lacre de
+segurança. Pack com 12 unidades.
+4.6. Limpeza e Assepsia de Bebedouros
+4.6.1. A realização da Limpeza e Assepsia inicial dos Bebedouros deve ocorrer
+periodicamente, de acordo com o estabelecido na legislação local, nos equipamentos
+presentes em cada local que possui entrega de Água Mineral em Galão de 20 Litros, conforme
+a recomendação da NR 24 - CONDIÇÕES SANITÁRIAS E DE CONFORTO NOS LOCAIS DE
+TRABALHO:
+“24.9.2 Os locais de armazenamento de água potável devem passar
+periodicamente por limpeza, higienização e manutenção, em conformidade
+com a legislação local.”
+34
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+4.6.2. Essa limpeza visa preservar a qualidade da distribuição de água potável para os
+funcionários e munícipes que frequentam os diversos locais públicos de atendimento e
+trabalho e se usufrui dos bebedouros de água mineral dos departamentos públicos.
+4.6.3. Após feita a Limpeza e Assepsia, a contratada devera identificar os bebedouros que
+passaram por esse procedimento, com no mínimo essas informações:
+• Número de Patrimônio do Bebedouro;
+• Data realização da Limpeza e Assepsia;
+• Identificação Profissional que executou o serviço.
+4.6.4. Após feita a Limpeza e Assepsia, caso a contratante identifique corpos estranho no
+interior do bebedouro, torneira ou na saída de água após execução do procedimento, o gestor
+representante desta secretaria deverá comunicar a contratada para que seja feita nova
+avaliação do bebedouro que apresentou inconformidades, e se necessário, execução de novo
+procedimento de Limpeza e Assepsia, sem custo ao município.
+4.6.5. Caso o licitante identifique qualquer aspecto técnico, mecânico, elétrico ou defeito no
+equipamento (peças e estrutura) que possa prejudicar a plena execução da atividade de
+Limpeza e Assepsia de Bebedouros, deve ser devolvido o equipamento (bebedouro) nas
+mesmas condições que foi retirado, sem custos ao município, para o setor requisitante e
+enviado ao gestor da secretaria por escrito (e-mail), com a seguintes informações mínimas:
+• Data da Avaliação;
+• Número patrimônio do bebedouro;
+• Descrição do problema impediu execução serviço.
+4.6.6. As referências de marcas e modelos dos equipamentos (bebedouros/purificadores)
+adquiridos nos últimos 5 (cinco) anos pelo município, seguem no ANEXO II - A deste termo
+de Referência.
+4.7. Sustentabilidade:
+4.7.1. Além dos critérios de sustentabilidade eventualmente inseridos na descrição do objeto,
+devem ser atendidos os seguintes requisitos, que se baseiam no Decreto Municipal nº. 29209,
+de 2023:
+4.7.2. O objeto a ser fornecido deverá atender à descrição e especificações técnicas contidas
+no respectivo item/ou nas respectivas Normas emitida(s) pela Associação Brasileira de
+Normas Técnicas - ABNT, Manual do Fabricante, Instruções Normativas, ou outros
+documentos, informado(s) pelo Contratante, conforme o caso.
+4.8. Da exigência de amostra/prospecto
+4.8.1. Mediante solicitação do(a) Pregoeiro(a), deverá ser enviado prospecto / ficha técnica do
+fabricante para os itens Água Mineral Natural 200 ml e Água Mineral Natural 500 ml, por
+meio de funcionalidade disponível no sistema, estabelecendo no “chat” no prazo máximo de
+02 (duas) horas, sob pena de não aceitação da proposta.
+4.8.2. Somente mediante autorização do(a) Pregoeiro(a) e em caso de indisponibilidade do
+sistema, será aceito o envio da documentação por meio do e-mail:
+pregaoeletronico@telemacoborba.pr.gov.br sem prejuízo do seu posterior envio pelo sistema
+eletrônico, sob pena de não aceitação da proposta.
+
+35
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+4.8.3. O prazo estabelecido pelo(a) Pregoeiro(a) poderá ser prorrogado por solicitação escrita
+e justificada do licitante, formulada antes de findo o prazo estabelecido, e formalmente aceita
+pelo(a) Pregoeiro(a).
+4.8.4. Deverá ser apresentado um documento para cada item.
+4.8.5. Todos os prospectos/fichas técnicas deverão ser do fabricante do material, devendo
+constar marca, modelo e as características técnicas, escrito em língua portuguesa ou em
+língua estrangeira, desde que traduzido por tradutor juramentado, nos termos do edital.
+4.8.6. Não serão aceitos prospectos montados, exceto para os itens onde há fabricação
+própria da empresa participante.
+4.8.7. Será designado um responsável técnico para juntamente com o (a) Pregoeiro (a)
+realizar a verificação das especificações constantes no prospecto do item.
+4.8.8. A não apresentação de prospectos ou a não aprovação ensejará a desconsideração da
+proposta do licitante em relação ao referido item.
+4.8.9. Se a proposta ou lance vencedor for desclassificado, o(a) Pregoeiro(a) examinará a
+proposta ou lance subsequente, e, assim sucessivamente, na ordem de classificação.
+4.9. Subcontratação:
+4.9.1. Não é admitida a subcontratação do objeto contratual.
+4.10. Qualificação Técnica:
+21.10. Para os itens Água Mineral Natural:
+21.10.1.
+Alvará de Localização ou Alvará de Funcionamento da empresa proponente;
+21.10.2.
+Licença Sanitária da proponente;
+21.10.3.
+Laudo de Análise Microbiológico Água Mineral, emitido por laboratório
+(cumprindo integralmente a Resolução RDC nº 331/2019 – ANVISA);
+21.10.4.
+Resultado da Análise completa da Água Mineral, realizada nos moldes da
+RDC Nº 717/2022 da Agência Nacional de Vigilância Sanitária – ANVISA.
+21.11. Para o Serviço de Limpeza e Assepsia de Bebedouros:
+d) Alvará de Localização ou Alvará de Funcionamento da empresa proponente;
+e) Licença Sanitária da proponente;
+f) Apresentação do POP (Procedimento Operacional Padrão) exclusivo para limpeza e
+assepsia de bebedouros, que estabelece diretrizes desta higienização e desinfecção.
+5. MODELO DE EXECUÇÃO DO OBJETO
+5.1. Entrega:
+5.1.1. A entrega dos Itens do referente à Água Mineral Natural em Copos e Garrafas Plásticas
+Descartáveis será em até 10 (dez) dias corridos após o recebimento da nota de empenho (via
+e-mail).
+5.2. Execução:
+5.2.1. Para a Limpeza e Assepsia de Bebedouros, serão solicitados conforme a demanda das
+secretarias, deverá ser agendada por escrito via e-mail e contactado por Telefone e/ou
+WhatsApp, executada pela contratada junto as secretarias/departamentos/setores após envio
+da nota de empenho, a execução poderá ocorrer no local (dependências onde encontram-se
+36
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+os equipamentos) ou nas dependências da empresa licitante, ficando a critério da licitante
+comunicar ao gestor da secretaria qual opção apresentará a melhor execução do serviço.
+5.2.2. Caso a execução ocorrer nas dependências da licitante deverá ser apresentado a Nota
+de Empenho do serviço para a retirada dos equipamentos das dependências do setor e
+autorizado pelo responsável do local, onde a empresa deverá apresentar um comprovante
+com no mínimo as seguintes informações dos equipamentos que estão sendo retirados:
+a) Data da retirada;
+b) Marca dos equipamentos;
+c) Numeração do patrimônio;
+d) Identificação do funcionário que retirou o equipamento.
+5.2.3. Serviços de Limpeza e Assepsia de Bebedouros que forem agendados de Segunda a
+Quinta 8h30min as 17h00min, deveram ser executados no prazo máximo de 3 horas a contar
+da retirada, podendo ser prorrogado por igual período, caso necessário com a apresentação
+de motivo para tal por escrito (via E-Mail) e aceito pelo gestor da secretaria.
+5.2.4. Caso Serviço de Limpeza e Assepsia de Bebedouros sejam agendados na Sexta, os
+equipamentos deveram ser retirados dos locais, a partir das 16h30min às 17h00min, devendo
+ser devolvidos, instalados e abastecidos, na segunda feira subsequente de sua retirada no
+prazo máximo, das 8h00min às 8h30min deste mesmo dia.
+5.3. Condições de Execução/Vigência
+5.3.1. Prazo de execução: 12 meses;
+5.3.2. O prazo de vigência da contratação é de 12 meses contados a partir da assinatura do
+Contrato ou instrumento equivalente, prorrogável conforme o artigo 84 da Lei n° 14.133, de
+2021, desde que comprovado o preço vantajoso.
+5.3.3. Tratando-se de Registro de Preço poderá ser realizado reajuste de preços conforme
+índice econômico IPCA, mediante razões justificáveis, depois de decorrido doze meses da
+data apresentada no MAPA COMPARATIVO DE PREÇOS;
+5.3.4. O Contrato ou instrumento equivalente oferece maior detalhamento das regras que
+serão aplicadas em relação à vigência da contratação.
+5.4. Garantia, manutenção e assistência técnica
+5.4.1. O prazo de Garantia Legal dos serviços é aquele estabelecido na Lei n°8.078, de 11 de
+setembro de 1990 (Código de Defesa do Consumidor).
+5.5. Obrigações da contratada:
+5.5.1. Obedecer às especificações dos produtos, observando a qualidade e prazos exigidos
+no edital e na proposta apresentada;
+5.5.2. Responsabilizar-se pelo transporte dos produtos até os locais indicados pela
+contratante (preferencialmente em veículo fechado e protegido de incidência solar), como
+também pelos custos a ele inerentes;
+5.5.3. Entregar os produtos acondicionados em embalagens originais do fabricante que
+deverão conter na parte externa, dados do produto, envase e prazo de validade;
+5.5.4. Realizar o fornecimento do objeto dentro dos padrões e quantidade requisitados,
+garantindo a qualidade dos produtos fornecidos, segundo as exigências legais;
+5.5.5. Entregar o objeto no prazo estabelecido no termo de referência;
+37
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+5.5.6. Responsabilizar-se pelos danos causados diretamente à administração ou a terceiros,
+por sua culpa ou dolo, não eximindo sua responsabilidade com a fiscalização ou o
+acompanhamento porventura efetuado pela contratante.
+5.5.7. Responsabilizar-se pelos vícios e danos decorrentes do produto, de acordo com os
+artigos 12, 13, 18 e 26, do Código de Defesa do Consumidor (Lei nº 8.078, de 1990).
+5.5.8. O dever previsto no subitem anterior implica na obrigação de, a critério da
+Administração, substituir, reparar, corrigir, remover, ou reconstruir, às suas expensas, nos
+prazos máximos estabelecidos no Item 7.1, o produto em desconformidade com a
+especificação.
+5.5.9. Atender prontamente a quaisquer exigências da Administração, inerentes ao objeto da
+presente licitação.
+5.5.10. Manter, durante toda a execução do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições de habilitação e qualificação exigidas na licitação.
+5.5.11. Não transferir a terceiros, por qualquer forma, nem mesmo parcialmente, as
+obrigações assumidas, nem subcontratar qualquer das prestações a que está obrigada.
+5.5.12. Não permitir a utilização de qualquer trabalho do menor de dezesseis anos, exceto na
+condição de aprendiz para os maiores de quatorze anos; nem permitir a utilização do trabalho
+do menor de dezoito anos em trabalho noturno, perigoso ou insalubre.
+5.5.13. Responsabilizar-se pelas despesas das embalagens, tributos, encargos trabalhistas,
+previdenciários, fiscais, comerciais, taxas, fretes, seguros, deslocamento de pessoal e
+quaisquer outras que incidam ou venham a incidir na execução do contrato.
+5.5.14. Serviços de Limpeza e Assepsia de Bebedouros que forem agendados de Segunda a
+Quinta 8h30min as 17h00min, deveram ser executados no prazo máximo de 4 horas a contar
+da solicitação do serviço, podendo ser prorrogado por igual período, caso necessário com a
+apresentação de motivo para tal por escrito (via E-Mail) e aceito pelo gestor da secretaria.
+5.5.15. Caso Serviço de Limpeza e Assepsia de Bebedouros sejam agendados na Sexta, os
+equipamentos deveram ser retirados dos locais, a partir das 16h30min às 17h00min, devendo
+ser devolvidos, instalados e abastecidos, na segunda feira subsequente de sua retirada no
+prazo máximo, das 8h00min às 8h30min deste mesmo dia.
+5.6. Obrigações da contratante:
+5.6.1. Receber provisoriamente os produtos, disponibilizando local, data e horário e dar o
+aceite caso os bens estejam de acordo com todas as especificações do Edital e da Proposta;
+5.6.2. Verificar minuciosamente, no prazo fixado, a conformidade dos bens recebidos
+provisoriamente com as especificações constantes do Edital e da proposta, para fins de
+aceitação e recebimento definitivos;
+5.6.3. Acompanhar e fiscalizar o cumprimento das obrigações da Contratada, através de
+servidor especialmente designado e comunicá-la por escrito (e-mail) sobre irregularidades
+verificadas no objeto fornecido;
+5.6.4. Efetuar o pagamento no prazo previsto.
+6. MODELO DE GESTÃO DO CONTRATO
+6.1. O contrato ou instrumento equivalente deverá ser executado fielmente pelas partes, de
+acordo com as cláusulas avençadas e as normas da Lei nº. 14.133, de 2021, e cada parte
+responderá pelas consequências de sua inexecução total ou parcial.
+38
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+6.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato ou instrumento
+equivalente, o cronograma de execução será prorrogado automaticamente pelo tempo
+correspondente, anotadas tais circunstâncias mediante simples apostila.
+6.3. As comunicações entre o contratante e a contratada devem ser realizadas por escrito
+sempre que o ato exigir tal formalidade, admitindo-se o uso de mensagem eletrônica para
+esse fim (E-mail e WhatsApp).
+6.4. O fiscal de contrato ou instrumento equivalente poderá convocar representante da
+empresa para adoção de providências que devam ser cumpridas de imediato.
+6.5. Após a assinatura do Contrato ou instrumento equivalente o gestor do contrato ou
+instrumento equivalente poderá convocar o representante da empresa contratada para
+reunião inicial para apresentação do plano de fiscalização, que conterá informações acerca
+das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para execução
+do objeto, do plano complementar de execução da contratada, quando houver, do método de
+aferição dos resultados e das sanções aplicáveis, dentre outros.
+6.6. A execução do contrato ou instrumento equivalente deverá ser acompanhada e
+fiscalizada pelo fiscal do contrato ou instrumento equivalente, ou pelos respectivos substitutos
+(Lei nº 14.133, de 2021, art. 117, caput e Decretos Municipais nº. 29203 e 29216, ambos de
+2023).
+6.7. Cada secretaria nomeará um servidor para realizar a gestão e um servidor para realizar
+a fiscalização do contrato ou instrumento equivalente, nomeados GESTOR e FISCAL, em
+conformidade com o previsto no Decreto Regulamentar nº 29.216/2023 e documentos
+complementares.
+6.8. A indicação dos servidores que trata o item anterior está indicada nos formulários dos
+requisitantes anexos junto as suas requisições ao compras
+6.9. O fiscal do contrato ou instrumento equivalente acompanhará a execução do objeto, para
+que sejam cumpridas todas as condições estabelecidas no contrato ou instrumento
+equivalente e neste termo de referência, de modo a assegurar os melhores resultados para a
+Administração municipal.
+6.10. O fiscal do contrato ou instrumento equivalente anotará no histórico de gerenciamento
+do contrato ou instrumento equivalente todas as ocorrências relacionadas à execução do
+objeto, com a descrição do que for necessário para a regularização das faltas ou dos defeitos
+observados, conforme previsto no § 1º, do art. 117, da Lei nº. 14.133, de 2021.
+6.11. Identificada qualquer inexatidão ou irregularidade, o fiscal do contrato ou instrumento
+equivalente emitirá notificações para a correção da execução do objeto, determinando prazo
+para a correção.
+6.12. O fiscal do contrato ou instrumento equivalente informará ao gestor do contato ou
+instrumento equivalente, em tempo hábil, a situação que demandar decisão ou adoção de
+medidas que ultrapassem sua competência, para que adote as medidas necessárias e
+saneadoras, se for o caso.
+6.13. No caso de ocorrências que possam inviabilizar a execução do objeto nas datas
+aprazadas, o fiscal do contrato ou instrumento equivalente comunicará o fato imediatamente
+ao gestor do contrato ou instrumento equivalente.
+6.14. O gestor do contrato ou instrumento equivalente coordenará a atualização do processo
+de acompanhamento e fiscalização do contrato ou instrumento equivalente contendo todos os
+registros formais da execução no histórico de gerenciamento do contrato ou instrumento
+39
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+equivalente, a exemplo da autorização de fornecimento, nota de empenho ou contrato ou
+instrumento equivalente, conforme o caso, do registro de ocorrências, das alterações e das
+prorrogações contratuais, elaborando relatório com vistas à verificação da necessidade de
+adequações do contrato ou instrumento equivalente para fins de atendimento da finalidade da
+Administração municipal.
+6.15. O gestor do contrato ou instrumento equivalente acompanhará os registros realizados
+pelos fiscais do contrato ou instrumento equivalente, de todas as ocorrências relacionadas à
+execução do contrato ou instrumento equivalente e as medidas adotadas, informando, se for
+o caso, à autoridade superior àquelas que ultrapassarem a sua competência.
+6.16. O gestor do contrato ou instrumento equivalente emitirá documento comprobatório da
+avaliação realizada pelo fiscal, quanto ao cumprimento de obrigações assumidas pelo
+contratado, com menção ao seu desempenho na execução contratual, baseado nos
+indicadores objetivamente definidos e aferidos, e a eventuais penalidades aplicadas, devendo
+constar do cadastro de atesto de cumprimento de obrigações.
+6.17. O gestor do contrato ou instrumento equivalente tomará providências para solicitar
+autorização para a instauração de processo administrativo de responsabilização para fins de
+aplicação de sanções, nos termos do Decreto Municipal nº. 29216, de 2023.
+6.18. O gestor do contrato ou instrumento equivalente deverá elaborará relatório final com
+informações sobre a consecução dos objetivos que tenham justificado a contratação e
+eventuais condutas a serem adotadas para o aprimoramento das atividades da Administração.
+7. CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+7.1. Recebimento do Objeto
+7.1.1. Os bens serão recebidos provisoriamente em até 5 (Cinco) dias úteis após a entrega
+dos objetos, para efeito de posterior verificação se os objetos estão em conformidade com as
+especificações do Contratante, juntamente com a nota fiscal ou instrumento de cobrança
+equivalente, pelo(a) responsável pelo acompanhamento e fiscalização do contrato ou
+instrumento equivalente, para efeito de posterior verificação de sua conformidade com as
+especificações constantes neste Termo de Referência e na proposta.
+7.1.2. Os objetos poderão ser rejeitados, no todo ou em parte, quando em desacordo com as
+especificações constantes neste Termo de Referência e na proposta, devendo ser
+substituídos no prazo máximo de 05 (cinco) dias corridos para a Água Mineral Natural
+Envasada em Copos e Garrafas Plásticas Descartáveis e reexecutado para o Serviços
+de Limpeza e Assepsia de Bebedouros, a contar da notificação da contratada, às suas
+custas, sem prejuízo da aplicação das penalidades.
+7.1.3. O recebimento definitivo ocorrerá após o prazo acima mencionado, desde que os
+objetos tenham sido entregues em conformidade as especificações do Contratante ou tenha
+sido devidamente substituído e adequado, sendo consequentemente aceito mediante termo
+detalhado.
+7.1.4. O prazo para recebimento provisório poderá ser excepcionalmente prorrogado, de
+forma justificada, por igual período, quando houver necessidade de diligências para a aferição
+do atendimento das exigências contratuais.
+7.1.5. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e
+quantidade, deverá ser observado o teor do art. 143, da Lei nº. 14.133, de 2021, comunicando40
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+se à empresa para emissão de Nota Fiscal quanto à parcela incontroversa da execução do
+objeto, para efeito de liquidação e pagamento.
+7.1.6. O prazo para a solução, pelo contratado, de inconsistências na entrega do objeto ou de
+saneamento da nota fiscal ou de instrumento de cobrança equivalente, verificadas pela
+Administração durante a análise prévia à liquidação de despesa, não será computado para os
+fins do recebimento definitivo.
+7.1.7. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez
+e pela segurança do objeto nem a responsabilidade ético-profissional pela perfeita execução
+do contrato ou instrumento equivalente.
+7.2. Liquidação
+7.2.1. Recebida a Nota Fiscal ou documento de cobrança equivalente, correrá o prazo de 07
+(sete) dias úteis para fins de liquidação.
+7.2.2. Para fins de liquidação, o setor competente deverá verificar se a nota fiscal ou
+instrumento de cobrança equivalente apresentado expressa os elementos necessários e
+essenciais do documento, tais como:
+a) O prazo de validade;
+b) A data da emissão;
+c) Os dados do contrato ou instrumento equivalente e do órgão contratante;
+d) O período respectivo de execução do contrato ou instrumento equivalente;
+e) O valor a pagar;
+f) Eventual destaque do valor de retenções tributárias cabíveis.
+7.2.3. Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente,
+ou circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que o
+contratado providencie as medidas saneadoras, reiniciando-se o prazo após a comprovação
+da regularização da situação, sem ônus ao contratante;
+7.2.4. A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente
+acompanhado da comprovação da regularidade fiscal, constatada por meio de consultas aos
+sítios eletrônicos oficiais ou à documentação mencionada no art. 68, da Lei nº. 14.133, de
+2021.
+7.3. Prazo de Pagamento
+7.3.1. O pagamento será efetuado no prazo de até 05 (cinco) dias úteis contados da
+finalização da liquidação da despesa.
+7.4. Forma de Pagamento
+7.4.1. O pagamento será realizado por meio de ordem bancária, para crédito em banco,
+agência e conta corrente indicados pelo contratado.
+7.4.2. Será considerada data do pagamento o dia em que constar como emitida a ordem
+bancária para pagamento.
+7.4.3. Quando do pagamento, será efetuada a retenção tributária prevista na legislação
+aplicável.
+7.4.4. Independentemente do percentual de tributo inserido na planilha, quando houver, serão
+retidos na fonte, quando da realização do pagamento, os percentuais estabelecidos na
+legislação vigente.
+41
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+7.4.5. O contratado regularmente optante pelo Simples Nacional, nos termos da Lei
+Complementar nº. 123, de 2006, não sofrerá a retenção tributária quanto aos impostos e
+contribuições abrangidos por aquele regime. No entanto, o pagamento ficará condicionado à
+apresentação de comprovação, por meio de documento oficial, de que faz jus ao tratamento
+tributário favorecido previsto na referida Lei Complementar.
+8. ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+8.1. O custo estimado total da contratação é de R$ 258.809,90 (Duzentos e cinquenta e oito
+mil oitocentos e nove reais e noventa centavos) conforme custos unitários apostos na tabela
+acima.
+9. ADEQUAÇÃO ORÇAMENTÁRIA
+9.1. As despesas decorrentes da presente contratação correrão à conta de recursos
+específicos consignados no orçamento desta Administração.
+9.2. As dotações orçamentárias de cada secretaria estão indicadas nos formulários dos
+requisitantes anexos junto as suas requisições ao compras.
+9.3. A dotação relativa aos exercícios financeiros subsequentes será indicada após aprovação
+da Lei Orçamentária respectiva e liberação dos créditos correspondentes, mediante
+apostilamento.
+Telêmaco Borba, 30 de outubro de 2026
+
+Responsável pela elaboração do Termo de Referência:
+Nome Servidor: Gilberto dos Santos Aparecido
+Matrícula nº: 11.070
+Cargo/função: Agente Administrativo
+
+10. ANUÊNCIA DA AUTORIDADE COMPETENTE
+De acordo com o Termo de Referência elaborado:
+Nome da autoridade: Izomar de Oliveira Pucci
+Cargo/função: Secretário Municipal de Administração
+
+42
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+ANEXO I - A
+ESTIMATIVA DOS LOCAIS DE EXECUÇÂO DA HIGIENIZAÇÂO E ASSEPCIA
+SMS
+R. Washington Luiz, 200 - Alto das Oliveiras
+Unidade de Pronto Atendimento Av. Mal. Floriano Peixoto, 2071 - Alto das Oliveiras
+UPA
+Centro de Especialidades
+Rua Afonso Pena, 201 – Alto das Oliveiras
+Clínica da Mulher
+Rua Afonso Pena, 201 – Alto das Oliveiras
+Centro de Reabilitação
+Rua Afonso Pena, 201 – Alto das Oliveiras
+Almoxarifado SMS
+Rua Afonso Pena, 201 – Alto das Oliveiras
+Clínica da Criança
+Rua Afonso Pena, 201 – Alto das Oliveiras
+Rua Rodrigues Alves ao lado nº 95 – Alto das
+Academia da Saúde
+Oliveiras CEP: 84266-000
+CAPS - Centro Apoio Psicossocial,
+Centro de odontológico
+Vigilância Sanitária /
+Epidemiológica
+Farmácia Central
+
+SECRETARIA
+MUNICIPAL DE
+SAÚDE
+
+Alto Das Oliveiras
+Area II
+Farmácia Area II
+UBS Area III
+Area VI.
+Bela Vista
+Caic São Francisco
+Cem Casas
+Centro
+Jardim Alegre
+Jardim Bandeirantes
+Marinha
+Nossa Senhora de Fátima
+Nossa Senhora Perpetuo Socorro
+(BNH)
+Santa Rita
+São Silvestre
+Socomim
+
+Rua Osório de Almeida Taques 126 - centro,
+Avenida Desembargador Edmundo Mercer Junior
+(ao lado agencia dos correios) 84261-010
+Avenida Desembargador Edmundo Mercer Junior
+(em frente ao nº 392) 84261-010
+Avenida Desembargador Edmundo Mercer Junior
+(em frente ao nº 392) fundos
+Rua Rodrigues Alves, 95 – CEP: 84266-000
+Rua Andirá (em frente ao nº 97) – 84267-210
+Rua Andirá (em frente ao nº 97) – 84267-211
+Rua Rio Iguaçu (em frente n° 349) - Area III
+Av. São João Del Rei (em frente ao nº 77) – 84271460
+Rua Cambara, 47 – 84262-210
+Rua João Martins Oliveira,169 – 84264-510
+Rua Independência (fundos do Conjunto Tibagi) 84261-670
+Avenida Desembargador Edmundo Mercer Junior
+(em frente ao nº 392) 84261-010
+Rua Das Rosas (em frente ao nº 15) – 84268-450
+Rua Francisco Espinosa,374 – 84269-120.
+Estrada Dos Guararapes (em frente ao nº 112) 84263-090
+Rua: Independência – Nossa Senhora de Fatima
+Praça Esperanto (em frente ao nº 35) – 84265-220
+Rua Cuiaba (ao lado 26) – 84263-500
+Rua Rio Paranapanema (em frente ao 90) – 84270140
+Trav. Joaquim Gonçalves (em frente ao nº 101) 84266-115
+43
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+Triângulo
+Vila Esperança
+Vila Izabel
+
+SECRETARIA
+MUNICIPAL DE
+EDUCAÇÃO
+
+SME
+UAB
+
+SECRETARIA GERAL
+Secretaria Geral
+DO GABINETE
+
+Rodovia Do Papel KM 10 (ao lado da Igreja
+Assembleia).
+Rua Ilhéus,22 – 84272-000
+Rua Rio Grande (ao lado 109) – 84270-040
+Alameda Washington Luis nº50 Bairro Alto das
+Oliveiras
+Rua Guarani, nº 555 Bairro Nossa Senhora do
+Perpétuo Socorro
+
+Praça Horácio Klabin, 37 - Centro
+
+SECRETARIA
+MUNICIPAL DE
+FINANÇAS
+
+Praça Dr. Horácio Klabin, 37 - Centro
+
+CONTROLADORIA
+GERAL DO
+MUNICÍPIO
+
+Praça Horácio Klabin, 37 - Centro
+
+PROCURADORIA
+GERAL DO
+MUNICÍPIO
+
+Praça Horácio Klabin, 37 - Centro
+
+SECRETARIA
+MUNICIPAL DE
+ORDEM PÚBLICA
+
+Rodovia Pr 160- Marginal Pista Oeste nº 1005
+Distrito Industrial
+Divisão de segurança Pública e
+Trânsito
+
+Pista Oeste - PR-160, n° 1005 - Jardim Bandeirantes
+
+SECRETARIA
+MUNICIPAL DE
+ESPORTES E
+RECREAÇÃO
+
+Rua XV de novembro, s.n. - Praça da Familia Centro
+
+SECRETARIA
+MUNICIPAL DE
+CULTURA E
+TURISMO
+
+Av Chanceler Horácio Laffer 1200 - Centro
+
+Secretaria
+SECRETARIA
+MUNICIPAL DE
+ADMINISTRAÇÃO
+
+Seção de Expedição, Protocolo e
+Arquivo
+Seção de Tecnologia da
+Informação
+
+Rua Tiradentes, 500 Centro
+Alameda Oscar Hey, Centro Escadaria.
+Alameda Oscar Hey, sala TI
+44
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+Cozinha Sede
+
+Praça Doutor Horácio Klabin, 34
+
+Arquivo Público Municipal
+
+Av. Euclides Bonifácio Londre, 161
+
+Orgão Gestor SMAS
+Almoxarifado SMAS
+Central de Alimentos
+CRAS Monte Alegre
+Serviço de Acolhimento
+
+Avenida Samuel Klabin n° 725, Centro
+Avenida Samuel Klabin n° 725, Centro
+Avenida Samuel Klabin n° 725, Centro
+Avenida Samuel Klabin n° 725, Centro
+Avenida Samuel Klabin n° 725, Centro
+Rua Irlanda s/n°, Rio Alegre (aproximo ao
+Residencial Atlântico)
+Rua Rio Branco n° 1090 - São João
+Rua Projetada s/n°, Centro (fundos Ginásio
+Furtadão)
+
+CRAS Rio Alegre
+CRAS Cidade Nova
+SECRETARIA
+MUNICIPAL DE
+ASSISTÊNCIA
+SOCIAL
+
+Centro de Convivência do Idoso
+
+Centro de Convivência da Criança Rua Independência s/n°, (próximo à CIRETRAN)
+Casa Lar (Centro)
+Casa Lar (Jardim Alegre)
+Albergue
+CREAS
+Conselho Tutelar
+CEMEP (Bandeirantes)
+Loja Cidadã
+
+Tudo Aqui Empresarial
+SECRETARIA
+MUNICIPAL DE
+DESENVOLVIMENT
+O ECONÔMICO,
+AGRÍCOLA E
+ABASTECIMENTO
+
+Procon
+Aceleradora de Startups Cidade
+Inova
+Agencia do Trabalhador
+Novo Terminal Rodoviário
+Feira do Produtor
+
+SECRETARIA
+MUNICIPAL DE
+PLANEJAMENTO
+URBANO
+HABITAÇÃO E
+MEIO AMBIENTE
+
+Secretaria
+
+Av. Eliomar Meira Xavier, n° 453, Centro
+Rua Jasmim, n° 323, Jardim Alegre
+Rua O Brasil para Cristo n° 152, Centro
+Av. Presidente Kennedy n° 923, Centro
+Rua Quinze de Novembro s/n°, Centro (fundos Casa
+da Cultura)
+Rua Bandeira s/n°, Jardim Bandeirantes
+Avenida Samuel Klabin n° 725, Centro
+Av. Pref. Cacildo Batista de Arpelau, nº 93, Sala
+Tudo Aqui Empresarial, saguão da Rodoviária Centro (Rodoviária Municipal)
+Av. Pref. Cacildo Batista de Arpelau, nº 93, Procon,
+(acesso pela avenida) - Centro (Rodoviária
+Municipal)
+Rua Charqueada, s/n, Parque Limeira Area 07 - CEP
+84269-070
+Av. Paraná, 200 - Centro
+Próximo ao Aeroporto (previsão após inauguração)
+R. Prudente de Morães, 292 - Alto das Oliveiras,
+Telêmaco Borba - PR, 84265-350
+Rua Gov. Bento Munhoz da Rocha Neto nº 341
+
+DIVISÃO DE HABITAÇÃO
+Avenida Prefeito Cacildo Batista de Arpelau nº 93
+
+45
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+SECRETARIA
+MUNICIPAL DE
+OBRAS E SERVIÇOS
+PÚBLICOS
+
+Rua Gov. Bento Munhoz da Rocha Neto, 341 Macopa
+
+46
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+ANEXO II - A
+Modelos de Referencia dos Equipamentos para execução de Limpeza e Assepsia.
+
+Sendo alguns modelos e marcas de referencia: MARCA: LIBELL / MODELO: MASTER CGA;
+MARCA: TOP LIFE / MODELO: BEBEDOURO TOP 40 INDIVIDUAL; MARCA: TOP LIFE /
+MODELO: BEBEDOURO TOP 40 CONJUGADO; MARCA: KARINA / MODELO:K200;
+MARCA: KARINA / MODELO: K21 NACIONAL; MARCA: LIBELL / MODELO: STILO
+HERMÉTICO; MARCA: NARDIN / MODELO: BIXBP50; MARCA: RV FERREIRA - METAL
+ROCHA / MODELO: MR 200; MARCA: KTN / MODELO: KS 200; MARCA: MARCA: EOS
+MINERALLE; MARCA: LIBELL / MODELO: MASTER CGA; MARCA: HIZA / MODELO:
+HNX25; MARCA: ECOBLU / MODELO: E25; MARCA: ECOBLU / MODELO: E200.
+
+47
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+APÊNDICE DO ANEXO I
+ESTUDO TÉCNICO PRELIMINAR
+1. INTRODUÇÃO
+1.1. Este documento consiste em Estudo Técnico Preliminar – ETP, da etapa de planejamento
+da contratação, que servirá para avaliar a viabilidade de contratação de serviços e embasar o
+termo de referência, conforme disposto na Lei nº. 14.133, de 2021 e no Decreto Municipal nº.
+29201, de 2023.
+1.2. Este Estudo Técnico Preliminar tem como objetivos:
+a) Identificar a necessidade da área demandante;
+b) Comparar soluções disponíveis no mercado (vantagens e desvantagens);
+c) Atestar a viabilidade e exequibilidade técnica, econômica, financeira e ambiental da
+pretensão contratual;
+d) Preparar informações para a elaboração do termo de referência
+1.3. A seguir o cumprimento dos requisitos mínimos necessários para este ETP, nos termos
+do Decreto Municipal nº. 29201, de 2023.
+2. DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+2.1. Este Estudo Técnico Preliminar visa demonstrar a melhor solução para atender à
+demanda de abastecimento de Água Mineral Envasada para os servidores públicos na
+execução de suas atividades, munícipes que se utilizam dos departamentos públicos para
+atendimento e figuras públicas, artistas convidados, equipes de apoio, população participante
+dos diversos eventos público e atividades desenvolvidas pelo município.
+2.2. Visto que o acesso a Água Potável e um direito primordial ao ser humano, água de
+qualidade, livre de sujidade e de substancia e micro-organismos que possam prejudicar a
+saúde e o bem-estar dos servidores públicos que são a base da instituição pública e essenciais
+para que haja o atendimento para as diversas necessidade que a população.
+2.3. Esse item de necessidade primaria também é necessário para disponibilização nos
+diversos eventos e atividades que são desenvolvidas para a orientação, conscientização,
+programas culturais e desenvolvimento de atividades socio educativas desenvolvidas pelas
+diversas secretarias.
+2.4. A contratação do serviço de limpeza, higienização e assepsia dos bebedouros justifica-se
+pela necessidade de manter os equipamentos utilizados para disponibilização de água em
+condições adequadas de higiene e funcionamento. A execução periódica desses serviços visa
+reduzir os riscos de contaminação decorrentes do uso contínuo dos equipamentos e do
+manuseio durante sua utilização, contribuindo para a preservação da qualidade da água
+disponibilizada aos servidores e usuários dos serviços públicos.
+2.5. Considerando a necessidade de procedimentos adequados para higienização dos
+equipamentos, bem como a disponibilidade de produtos, ferramentas e pessoal capacitado
+para sua execução, pretende-se avaliar a contratação de prestador especializado, conforme
+a periodicidade e as condições estabelecidas no Termo de Referência.
+3. PREVISÃO NO PLANO DE CONTRATAÇÕES ANUAL
+48
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+3.1 A necessidade descrita na cláusula primeira deste ETP está prevista no ID PCA no PNCP:
+76170240000104-0-000006 à 76170240000104-0-000029/2026 do Plano de Contratações
+Anual do exercício de 2026.
+4. LEVANTAMENTO DE MERCADO
+4.1. Reforma dos Locais e Adaptação do Sistema Hidráulico Predial:
+4.1.1. Primeira opção seria a utilização do sistema de abastecimento predial do local
+(encanamento de água potável local), visto todos os prédios possuem um sistema de
+abastecimento de água potável e esgoto oferecido pela empresa de saneamento básico local.
+4.1.2. Considerando que uma grande porcentagem dos departamentos se encontra em locais
+alugados ou infraestrutura já prontas, ambos teriam de ser reformados (alvenaria e hidráulica)
+o que demandaria alto custo com material, mão-de-obra, demolição e reparações, sendo
+necessário também a realocação de departamento que possivelmente seriam afetados por
+essas modificações, demandando tempo e prejudicando parcialmente ou totalmente as
+atividades do setor.
+4.1.3. Posteriormente a modificações necessárias na parte estrutural, seriam necessários
+aquisição de novos equipamentos como filtros de purificação de agua para rede de distribuição
+de agua, substituição de todos os bebedouros de agua mineral por galão para a versão de
+bebedouros com ligação direta em rede hidráulica com porte suficiente para supri a demanda
+local, bebedouros com torneira ou torre para atendimento ao público, contratação de
+manutenções frequentes visto que mesmo com componentes filtrante o sistema de
+distribuição de agua potável das concessionárias utilizam-se de produtos purificadores que
+agridem os componentes mecânicos internos dos bebedouros.
+4.2. Aquisição através de Fornecedores do Setor Privado:
+4.2.1. Considerando não foram encontradas outras inovações ou metodologias no mercado,
+justamente por ser uma metodologia de produção bem conceituada e formalizada, somente
+visualizou-se que a opção disponível no mercado, é a Aquisição de Água Mineral Envasada
+no setor privado podendo ser esta diretamente da fonte envasadora e de seus distribuidores,
+existindo diversas empresas que atendem às especificações mínimas exigidas para esse
+certame.
+4.2.2. Considerando a necessidade de manutenção nos equipamentos para garantir a
+qualidade e o bem estar de todos que se consomem a Água Mineral, os equipamentos com
+seu uso cotidiano tendem a sofre contaminações seja pelo ambiente ou pelo manuseio
+humano (Troca de Galões), considerando que Água Mineral e um bem essencial para a
+sobrevivência humana e influencia na saúde humana, considera-se necessário salientar que
+os equipamentos (bebedouros) onde são armazenado a água também necessita de algumas
+manutenções básica o qual se enquadraria a Limpeza e Assepsia dos mesmo, considerando
+que apesar de um funcionamento teoricamente simples esse equipamentos possuem
+componentes eletrônico e mecânico que necessitam de um nível considerado de expertise
+para serem desmontados, limpos e remontados, sem prejudicar componentes essenciais para
+seu pleno funcionamento e considerando que o município não possui pessoal com tal
+conhecimento, ferramentas e produtos próprios para a plena execução de tal atividade, é
+viável declara que empresas do setor privado que já atuam nesse ramos de atividade é mais
+preparada para executar tal atividade.
+49
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+4.2.3. A pesquisa de preços realizada neste Estudo Técnico Preliminar utilizou como
+parâmetro dados de pesquisas publicadas em banco de preços, mídia especializada e sítios
+eletrônicos especializados.
+4.2.4. Analisando o histórico de contratações anteriores para atendimento da demanda
+descrita na cláusula segunda deste Estudo Técnico Preliminar – ETP, infere-se que a solução
+usualmente contratada e pretendida é a seguinte:
+•
+Registro de Preço para Aquisição de Água Mineral Envasada através de
+Fornecedores do Setor Privado;
+•
+Serviço de Limpeza e Assepsia de Bebedouros de Fornecedores do Setor Privado.
+5. DESCRIÇÃO DO OBJETO/SOLUÇÃO COMO UM TODO
+5.1. Conforme apresentado a cima, a opção mais viável é a Aquisição de Água Mineral
+Envasada e Contratação dos Serviços de Assepsia e Higienização de Bebedouros
+através de Fornecedores do Setor Privado. A solução visa atender às necessidades de
+abastecimento de água das Secretarias, dos departamentos e dos eventos promovidos pelo
+Município, bem como assegurar condições adequadas de higiene dos equipamentos
+utilizados. A escolha fundamenta-se na análise das alternativas disponíveis, nas condições de
+infraestrutura dos prédios municipais e na necessidade de atendimento conforme a demanda
+administrativa.
+6. ESTIMATIVAS DAS QUANTIDADES PARA A CONTRATAÇÃO
+6.1. Conforme levantamento de utilização dos itens nos anos anteriores feita por cada
+Secretaria/Departamento e encaminhado ao setor de compras conforme Cronograma De
+Desembolso
+apresentado a seguir:
+OBJETO
+5575 - Água mineral natural, nas seguintes especificações mínimas:
+Acondicionada em copo plástico descartável de 200ml;
+Não gaseificada;
+Caixa com 48 unidades.
+Referência: CRISTAL / MINALBA / INGÁ / SAFIRA / SFERRIE
+338 - Água mineral natural, nas seguintes especificações mínimas:
+Acondicionada em garrafa pet descartável de 500 ml;
+Não gaseificada.
+Pack com 12 unidades.
+Em condições de consumo de acordo com as Resoluções da ANVISA.
+Referência: CRYSTAL / NESTLÉ / D’ FONTE / MINALBA
+43467 - Serviço de Limpeza e Assepsia de Bebedouros. Conforme Termo
+de Referência.
+
+UNIDADE
+
+QUANTIDADE
+
+Caixa
+
+1518
+
+Pack
+
+6926
+
+Unid.
+
+540
+
+7. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+7.1. Segue cálculo estimado conforme quantidade apresentada no Cronograma de Despesas
+2026:
+
+50
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+Objeto
+5575 - Água mineral natural, nas seguintes
+especificações mínimas: Acondicionada em copo
+plástico descartável de 200ml; Não gaseificada;
+Caixa com 48 unidades. Referência: CRISTAL /
+MINALBA / INGÁ / SAFIRA / SFERRIE
+338 - Água mineral natural, nas seguintes
+especificações mínimas: Acondicionada em
+garrafa pet descartável de 500 ml; não
+gaseificada. Pack com 12 unidades. Em
+condições de consumo de acordo com as
+Resoluções da ANVISA. Referência: CRYSTAL /
+NESTLÉ / D’ FONTE / MINALBA
+
+Alphaparnaiba
+
+Banco
+Preço
+
+R$ 54,00
+
+R$ 54,29
+
+R$ 54,15
+
+R$ 26,00
+
+R$ 23,88
+
+R$ 24,94
+
+43467 - Serviço de Limpeza e Assepsia de
+Bebedouros. Conforme Termo de Referência.
+
+R$ 99,66
+
+OBJETO
+5575 - Água mineral natural, nas seguintes especificações mínimas:
+Acondicionada em copo plástico descartável de 200ml;
+Não gaseificada;
+Caixa com 48 unidades.
+Referência: CRISTAL / MINALBA / INGÁ / SAFIRA / SFERRIE
+338 - Água mineral natural, nas seguintes especificações mínimas:
+Acondicionada em garrafa pet descartável de 500 ml;
+Não gaseificada.
+Pack com 12 unidades.
+Em condições de consumo de acordo com as Resoluções da ANVISA.
+Referência: CRYSTAL / NESTLÉ / D’ FONTE / MINALBA
+43467 - Serviço de Limpeza e Assepsia de Bebedouros. Conforme Termo de
+Referência.
+Valor Total Estimado:
+
+Município de Terra
+Boa
+
+R$ 100,00
+
+Média
+
+R$ 99,83
+
+UNIDADE
+
+VALOR TOTAL
+
+Caixa
+
+R$ 82.199,70
+
+Pack
+
+R$ 172.734,44
+
+Unid.
+
+R$ 53.908,20
+R$: 308.842,34
+
+7.2. Os Objetos a serem contratados seguirão as especificações apresentadas no Termo de
+Referência. O preço aplicado nessa planilha foi estipulado de acordo com os valores do
+mercado, garantindo a transparência e a conformidade com os padrões estabelecidos para a
+aquisição acima citados.
+7.3. A despesa total estimada da contratação é de R$ 308.842,34 (Trezentos e oito mil,
+oitocentos e quarenta e dois reais e trinta e quatro centavos), conforme pesquisa de mercado
+apresentada em anexo no processo.
+8. JUSTIFICATIVAS PARA O PARCELAMENTO OU NÃO DA CONTRATAÇÃO
+8.1. A contratação será estruturada por itens, considerando que o fornecimento de água
+mineral envasada e a prestação de serviços de limpeza, higienização e assepsia de
+bebedouros constituem objetos distintos, com características de mercado e requisitos
+operacionais próprios.
+8.2. O parcelamento busca ampliar a competitividade, possibilitar a participação de
+fornecedores especializados e permitir que cada objeto seja adjudicado ao licitante que
+51
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+apresentar a proposta mais vantajosa para a Administração, observadas a viabilidade técnica
+e a economicidade.
+8.3. A contratação por itens deverá ser compatibilizada com as condições de execução,
+fiscalização, medição e pagamento previstas no Termo de Referência.
+9. REQUISITOS DA CONTRATAÇÃO
+9.1. Laudo de Análise Microbiológico Água Mineral, emitido por laboratório (cumprindo
+integralmente a Resolução RDC nº 331/2019 – ANVISA);
+9.2. Resultado da Análise completa da Água Mineral, realizada nos moldes da RDC Nº
+717/2022 da Agência Nacional de Vigilância Sanitária – ANVISA;
+9.3. Alvará de Localização ou Alvará de Funcionamento da empresa proponente;
+9.4. Licença Sanitária da proponente;
+9.5. Apresentação do POP (Procedimento Operacional Padrão) exclusivo para limpeza e
+assepsia de bebedouros, que estabelece diretrizes desta higienização e desinfecção, esse
+documento deve ser apresentado na assinatura do contrato, sempre que solicitado pelos
+fiscais e gestores do processo.
+9.6. Atestado ou Certidão de Capacidade Técnica, que comprove a prestação de serviços, e
+desempenho de atividade correlata, exclusivo para limpeza e assepsia de bebedouros.
+10. CONTRATAÇÕES INTERDEPENDENTES E/OU CORRELATAS
+10.1. Existe aquisições correlatas dos objetos sendo:
+• 30828 - Bebedouro de coluna, com as seguintes especificações mínimas: Para galão
+de água de 10 a 20 litros;
+10.2. Sendo o certame mais recentes nº: 66/2025 - Aquisição de eletrodomésticos e
+eletroeletrônicos;
+11. RESULTADOS PRETENDIDOS
+11.1. Este processo visa atender a uma demanda primordial de manter o abastecimento de
+água potável para as Secretarias/Departamentos, garantindo uma água de qualidade
+preservando a saúde e bem estar dos servidores públicos, população que utiliza dos serviços
+dos departamentos e para eventos e atividade desenvolvidas para os munícipes.
+11.2. Conforme estabelece NR 24 - INSTALAÇÕES SANITÁRIAS E DE CONFORTO NOS
+LOCAIS DE TRABALHO, que estabelece em um de seus parágrafos:
+“24.9 Disposições gerais
+24.9.1 Em todos os locais de trabalho deverá ser fornecida aos trabalhadores
+água potável, sendo proibido o uso de copos coletivos.
+24.9.1.1 O fornecimento de água deve ser feito por meio de bebedouros na
+proporção de, no mínimo, 1 (um) para cada grupo de 50 (cinquenta)
+trabalhadores ou fração, ou outro sistema que ofereça as mesmas condições.”
+(Redação dada pela Portaria SEPRT n.º 1.066, de 23/09/19)
+11.3. Pretende-se assegurar a disponibilização de água mineral envasada conforme a
+demanda das unidades municipais, com condições adequadas de qualidade e fornecimento,
+bem como manter os bebedouros abrangidos pela contratação em condições satisfatórias de
+higiene e funcionamento.
+52
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+11.4. Busca-se, ainda, garantir maior previsibilidade do atendimento às Secretarias e aos
+departamentos municipais, possibilitando o controle das quantidades fornecidas, dos serviços
+executados e dos respectivos custos, mediante fiscalização e registros de execução.
+12. PROVIDÊNCIAS A SEREM ADOTADAS PELO MUNICÍPIO
+12.1. Para a adequada execução da contratação, caberá ao Município designar os
+responsáveis pela gestão e fiscalização, consolidar e encaminhar as demandas das unidades,
+viabilizar o acesso dos prestadores aos locais de execução e estabelecer os procedimentos
+para acompanhamento e ateste dos fornecimentos e serviços.
+12.2. Antes do início da execução, deverão ser identificados os bebedouros abrangidos pelo
+serviço, os respectivos locais de instalação e a periodicidade de atendimento, de modo a
+permitir o planejamento das atividades e a conferência dos serviços prestados.
+13. POSSÍVEIS IMPACTOS AMBIENTAIS
+13.1. Serão tomadas medidas para minimizar os impactos do descarte de copos e garrafas
+plásticas adquiridas durante a vigência da ATA, tomando todas as medidas e ações cabíveis
+para descarte consciente e reciclagem dos itens utilizados principalmente em evento e
+atividade desenvolvidas para atender os munícipes.
+13.2. A Licitante se responsabilizara por todo tratamento dos resíduos resultante da execução
+das atividades de Limpeza e Assepsia de Bebedouros, dentre eles os materiais sanitizantes,
+panos, água utilizada para a limpeza dos bebedouros entre outros itens necessários para a
+plena execução da atividade de acordo com o POP (Procedimento Operacional Padrão)
+disponibilizados pela Licitante.
+14. POSICIONAMENTO CONCLUSIVO
+14.1. Com base na análise da necessidade administrativa, das alternativas disponíveis no
+mercado e dos requisitos técnicos envolvidos, conclui-se, preliminarmente, pela viabilidade da
+contratação de água mineral natural envasada em copos descartáveis de 200 ml e garrafas
+PET de 500 ml, bem como de serviços de limpeza, higienização e assepsia de bebedouros.
+14.2. A continuidade do planejamento fica condicionada à validação das quantidades
+estimadas, à atualização da pesquisa de preços, à compatibilização das especificações e
+condições de execução com o Termo de Referência e à definição fundamentada do modelo
+de contratação e do critério de parcelamento.
+14.3. A contratação deverá observar os requisitos de qualidade, as condições de fornecimento
+e execução, os mecanismos de fiscalização e as medidas de sustentabilidade definidos nos
+documentos do planejamento.
+15. RESPONSÁVEIS PELA ELABORAÇÃO DO DOCUMENTO
+Considerando a natureza do objeto, conclui-se que área requisitante obtém conhecimento
+suficiente para pleitear a contratação do referido objeto sem o envolvimento de profissional
+técnico.
+Telêmaco Borba, 20 de outubro de 2026
+Responsável pela elaboração do Termo de Referência:
+Nome Servidor: Gilberto dos Santos Aparecido
+53
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+Matrícula nº: 11.070
+Cargo/função: Agente Administrativo
+16. ANUÊNCIA DA AUTORIDADE COMPETENTE
+De acordo com o ETP elaborado pela área requisitante;
+Determino a continuidade dos procedimentos para a contratação pretendida.
+Nome da autoridade: Izomar de Oliveira Pucci
+Cargo/função: Secretário Municipal de Administração
+
+54
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+ANEXO II
+MODELO DE PROPOSTA
+Pregão Eletrônico nº____/________
+Empresa:
+Denominação social:
+Inscrição estadual ou municipal:
+CNPJ:
+Endereço:
+E-mail:
+Telefone:
+Nº do Banco:
+Banco:
+Validade da proposta: 90 dias
+
+Agência:
+
+Conta Corrente (com dígito):
+
+COTA PRINCIPAL
+Item
+
+Produto - Descrição
+
+Unidade
+
+Quantidade
+
+1
+
+Água mineral natural, nas
+seguintes
+especificações
+mínimas: Acondicionada em
+garrafa pet descartável de 500
+ml; Não gaseificada. Pack com
+12 unidades. Em condições de
+consumo de acordo com as
+Resoluções da ANVISA.
+
+PACK
+
+5.195
+
+Unidade
+
+Quantidade
+
+PACK
+
+1.731
+
+Unidade
+
+Quantidade
+
+UNIDADE
+
+540
+
+CAIXA
+
+1.518
+
+Valor Máximo
+Unitário
+
+Valor Máximo
+Total
+
+Valor Máximo
+Unitário
+
+Valor Máximo
+Total
+
+Valor Máximo
+Unitário
+
+Valor Máximo
+Total
+
+COTA RESERVADA
+Item Produto - Descrição
+2
+
+Água mineral natural, nas
+seguintes
+especificações
+mínimas: Acondicionada em
+garrafa pet descartável de 500
+ml; Não gaseificada. Pack com
+12 unidades. Em condições de
+consumo de acordo com as
+Resoluções da ANVISA.
+
+EXCLUSIVO MEI/ME/EPP
+Item Produto - Descrição
+3
+
+4
+
+Serviço de Limpeza e Assepsia
+de Bebedouros. Conforme
+Termo de Referência.
+Água mineral natural, nas
+seguintes
+especificações
+mínimas: Acondicionada em
+
+55
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+copo plástico descartável de
+200ml; Não gaseificada; Caixa
+com 48 unidades.
+
+Observação: A marca e modelo são obrigatórios quando aplicáveis. Em caso de fabricação,
+o modelo não é obrigatório. Para produtos dos quais não seja possível definir modelo, este
+requisito fica dispensado.
+
+Local e data
+_________________________________________________
+Representante Legal ou Procurador do Licitante
+(nome e assinatura)
+
+56
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+ANEXO III
+MINUTA DA ATA DE REGISTRO DE PREÇOS Nº _____/_______
+PROCESSO ADMINISTRATIVO Nº _______/________
+PREGÃO Nº _____/________
+OBJETO: _________
+CONTRATANTE: PREFEITURA DE TELÊMACO BORBA - PARANÁ
+CONTRATADA: _______________________________________
+A Prefeitura de Telêmaco Borba, por intermédio da Secretaria de Administração, doravante
+denominada GERENCIADOR, com sede na Praça Dr. Horácio Klabin, 37, Centro, Telêmaco
+Borba – PR, inscrita no CNPJ sob n° 76.170.240/0001-04, neste ato representado pela
+Prefeita Municipal, em pleno exercício de seu mandato e funções, RITA MARA DE PAULA
+ARAÚJO, nos termos do que dispõem a Lei nº. 14.133/21, e o Decreto Municipal nº. 29218/23,
+face ao resultado obtido no Pregão Eletrônico ou Concorrência Eletrônica nº XXXXX,
+homologado através do Ato XXXX, resolve formalizar a presente ATA DE REGISTRO DE
+PREÇOS, com a(s) empresa(s) XXX, doravante denominada(s) DETENTORA(S) DA ATA,
+CNPJ nº XXX, com sede em XXX, neste ato, representada por XXX, consoante as seguintes
+cláusulas e condições:
+1.
+DO OBJETO
+1.1. A presente Ata de Registro de Preços tem como objeto a aquisição eventual de
+XXXXXXXX, conforme as especificações técnicas constantes do Termo de Referência (Anexo
+I do Edital) e da proposta da DETENTORA DA ATA, para atender às demandas do(s) órgão(s)
+indicado(s) na cláusula 2 desta Ata de Registro de Preços.
+1.2. A existência de preços registrados não obriga o(s) órgão(s) a firmar contratações com a
+DETENTORA DA ATA ou a contratar a totalidade dos bens registrados, sendo-lhe(s)
+facultada a realização de licitação específica para a contratação pretendida.
+2. DO GERENCIADOR, DOS PARTICIPANTES E DAS QUANTIDADES REGISTRADAS
+2.1. Figura como GERENCIADOR da presente Ata de Registro de Preços a Secretaria de
+Administração, conforme previsto no Decreto Municipal nº. 29218/23.
+2.1. Figura como PARTICIPANTE da presente Ata de Registro de Preços a Secretaria de XX,
+com os quantitativos estimados abaixo definidos:
+2.2. É vedado efetuar acréscimos nos quantitativos ou no valor máximo da despesa
+estabelecidos nesta Ata.
+2.3. Os quantitativos previstos poderão ser remanejados pelo GERENCIADOR entre os
+PARTICIPANTES, desde que haja prévia anuência do PARTICIPANTE que vier a sofrer
+redução de seu saldo.
+2.4. A DETENTORA DA ATA poderá aceitar ou não o remanejamento proposto no caso de
+envolver órgãos ou entidades localizados em regiões distintas com impacto sobre o
+fornecimento dos bens.
+57
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+3. DO PREÇO
+3.1. A DETENTORA DA ATA se compromete a fornecer o(s) item(ns) registrados, de acordo
+com os seguintes preços:
+Item
+
+Produto - Descrição
+
+Marca/
+Modelo
+
+Unidade
+
+Quantidade
+
+Valor Máximo
+Unitário
+
+Valor Máximo
+Total
+
+3.2. Os preços registrados abrangerão os custos diretos e indiretos decorrentes do
+fornecimento do objeto, incluindo tributos, encargos trabalhistas e comerciais, seguros,
+despesas de administração, lucro, custos com transporte, frete e demais despesas correlatas.
+4. DO PRAZO DE VIGÊNCIA DA ATA E DA PRORROGAÇÃO
+4.1. O prazo de vigência da Ata de Registro de Preços, contado a partir da divulgação no
+Portal Nacional de Contratações Públicas - PNCP e no Boletim Oficial do Município, será de
+1 (um) ano e poderá ser prorrogado, por igual período, desde que comprovado que as
+condições e o preço permanecem vantajosos.
+4.2. Na prorrogação da Ata, os quantitativos iniciais poderão ser restabelecidos, respeitado o
+limite máximo inicial.
+4.3. A prorrogação da vigência da Ata de Registro de Preços deve ser precedida de ampla
+pesquisa de mercado, a fim de verificar a adequação dos preços registrados ao mercado no
+momento da prorrogação, aferida por meio dos parâmetros previstos no art. 23, da Lei Federal
+nº. 14.133/21 e no Decreto Municipal nº. 29213/23.
+5. DO REAJUSTE
+5.1. O preço registrado nesta Ata apenas poderá ser reajustado após decorrido 1 (um) ano da
+data de elaboração do orçamento estimado da licitação, mediante aplicação do Índice
+Nacional de Preços ao Consumidor Amplo – IPCA, fornecido pelo IBGE.
+5.2. A DETENTORA DA ATA deverá apresentar o pedido formal de reajuste ao
+GERENCIADOR durante a vigência da Ata e antes da data de eventual formalização da
+prorrogação do seu prazo de vigência, sob pena de preclusão do direito ao reajustamento.
+5.3. Aplicado o reajuste na Ata, os contratos formalizados posteriormente à sua concessão já
+serão firmados com o preço reajustado.
+6. DA REVISÃO DOS PREÇOS REGISTRADOS
+6.1. Quando o preço registrado se tornar superior ao preço praticado no mercado por motivo
+superveniente decorrente de força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis
+ou previsíveis de efeitos incalculáveis, e for inviável a manutenção da Ata nas condições
+originalmente pactuadas, o GERENCIADOR convocará a DETENTORA DA ATA para
+negociar a redução do preço registrado.
+6.2. Quando o preço registrado se tornar superior em virtude da criação, alteração ou extinção
+de quaisquer tributos ou encargos legais, com comprovada repercussão sobre a Ata, o
+GERENCIADOR convocará a DETENTORA para proceder à redução dos preços de acordo
+com os novos encargos.
+58
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+6.3. A recusa da DETENTORA DA ATA em reduzir seus preços na forma prevista nas
+cláusulas 6.1 e 6.2 implicará o cancelamento parcial ou integral do registro de preços e a
+liberação da DETENTORA DA ATA, sem aplicação de penalidades administrativas.
+6.4. Havendo a liberação da DETENTORA DA ATA, nos termos da cláusula 6.3, o
+GERENCIADOR deverá convocar os integrantes do cadastro de reserva, se existente,
+respeitada a ordem de classificação, para verificar se aceitam reduzir seus preços aos valores
+de mercado.
+6.5. Não havendo êxito nas negociações, a Ata de Registro de Preços será cancelada, nos
+termos do art. 28, do Decreto Municipal nº. 29218/23.
+6.6. Quando o preço de mercado se tornar superior ao preço registrado, é facultado à
+DETENTORA DA ATA requerer a revisão dos valores, devendo o pedido ser acompanhado,
+além de outros documentos necessários face ao objeto e à realidade mercadológica, da
+seguinte documentação comprobatória:
+a) ocorrência de fato imprevisível ou, se previsível, de consequências incalculáveis, posterior
+à data da apresentação da proposta e da formalização da Ata de Registro de Preços;
+b) demonstração dos impactos diretos e indiretos da alteração no objeto da contratação;
+c) comparativo das características da proposta apresentada pelo fornecedor na licitação em
+relação à prática de mercado da época, inclusive eventuais percentuais de descontos
+ofertados à Administração, a fim de se verificar o equilíbrio inicial da avença, com a atual
+situação caracterizadora do desequilíbrio, através de planilha de formação dos preços e o seu
+comparativo com o praticado no mercado;
+d) demonstração de que, no cálculo do reequilíbrio, estão sendo consideradas as vantagens
+oferecidas à Administração ao tempo da formalização da Ata, como descontos de preços ou
+outros ajustes;
+e) cotações, tabelas e/ou notas fiscais que demonstrem a majoração dos insumos.
+6.7. Caso não seja demonstrada a existência de fato superveniente, que torne insubsistente o
+preço registrado, o pedido será indeferido pelo GERENCIADOR, ficando a DETENTORA DA
+ATA obrigada a cumprir as obrigações contidas nesta Ata, sob pena de cancelamento do seu
+registro, nos termos do art. 28, do Decreto Municipal nº. 29218/23, sem prejuízo das sanções
+previstas na Lei nº. 14.133/21, e no edital.
+6.8. O GERENCIADOR decidirá sobre o pedido de revisão no prazo máximo de 30 (trinta)
+dias, a contar da data de conclusão da instrução do requerimento, não podendo a
+DETENTORA DA ATA, durante esse período, interromper a execução do objeto, salvo
+mediante expressa autorização do GERENCIADOR, sob pena de aplicação das sanções
+previstas na Lei nº. 14.133/21, e no edital.
+6.9. Havendo cancelamento do registro da DETENTORA DA ATA, nos termos da cláusula
+6.7, o GERENCIADOR deverá convocar os fornecedores do cadastro de reserva, se existente,
+na ordem de classificação, para verificar se aceitam manter seus preços registrados,
+observado o disposto no § 3º, do art. 15, do Decreto Municipal nº. 29218/23.
+6.10. Qualquer revisão nos preços registrados deve ser formalizada mediante termo aditivo e
+requer a apresentação de nova proposta de preço e/ou nova planilha de custos e formação
+de preço, conforme o caso.
+7. DA ORDEM DE PREFERÊNCIA NO CONSUMO DA ATA
+59
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+7.1. Se para o mesmo item/lote houver registro de preços distintos, em virtude de cota
+reservada às microempresas e empresas de pequeno porte, o consumo da Ata deve ocorrer
+primeiro no item/lote mais vantajoso, devendo ser contratados os demais itens/lotes em
+sequência apenas após o exaurimento dos quantitativos registrados mais vantajosos.
+7.2. Se empresas distintas vencerem cotas ampla e reservada com preços iguais, a cota
+reservada terá prioridade de contratação.
+8. DAS CONTRATAÇÕES DECORRENTES DA ATA DE REGISTRO DE PREÇO
+8.1. A DETENTORA DA ATA está obrigada a celebrar as contratações que dela poderão
+advir, observadas as condições estabelecidas no Edital, em seus anexos e nesta Ata.
+8.2. As contratações decorrentes desta Ata de Registro de Preços serão formalizadas
+mediante a assinatura de termo de contrato ou retirada da ordem de fornecimento, conforme
+modelo constante do Anexo X do Edital, respeitado o prazo de vigência desta Ata.
+8.3. A DETENTORA DA ATA será convocada para assinatura do termo de contrato ou retirada
+da ordem de fornecimento no prazo de XX dias úteis a contar da convocação, sob pena de
+decair o direito à contratação.
+8.4. O prazo para assinatura do termo de contrato ou para a retirada da ordem de fornecimento
+poderá ser prorrogado uma única vez, por igual período, mediante solicitação da
+DETENTORA DA ATA antes do decurso do prazo assinalado e desde que ocorra motivo justo,
+aceito pela Administração.
+8.5. O não comparecimento ou a recusa injustificada da DETENTORA DA ATA em assinar o
+contrato ou retirar a ordem de fornecimento no prazo assinalado enseja o cancelamento da
+Ata e a aplicação das penalidades previstas no Edital.
+8.5.1. A competência para instauração do processo de apuração e de aplicação de
+penalidades deve respeitar o disposto nos arts. 7º, incisos XIV e XV e 8º, inciso IX, do Decreto
+Municipal nº. 29218/23.
+8.6. Por ocasião da convocação para assinatura do contrato ou para retirada da ordem de
+fornecimento, o órgão interessado na contratação deverá consultar a regularidade da
+DETENTORA DA ATA perante o Cadastro Nacional de Empresas Inidôneas e Suspensas
+(Ceis), o Cadastro Nacional de Empresas Punidas (Cnep), o Cadastro do Município e, ainda,
+o Cadastro de empresas punidas pelo TCE/PR, bem como verificar a validade dos
+documentos de habitação fiscal, social e trabalhista apresentados na licitação, por meio de
+consulta aos sítios eletrônicos oficiais, certificando nos autos a regularidade e anexando os
+documentos obtidos.
+8.6.1. Se não for possível atualizar os documentos por meio eletrônico, a DETENTORA DA
+ATA será notificada para, no prazo de 02 (dois) dias úteis, comprovar a sua situação de
+regularidade, mediante a apresentação das respectivas certidões vigentes, sob pena de decair
+do direito à contratação e haver o cancelamento da Ata.
+8.7. Nas hipóteses das cláusulas 8.5 e 8.6, o GERENCIADOR poderá convocar os integrantes
+do cadastro de reserva, se houver observado o disposto no art. 15, do Decreto Municipal nº.
+29218/23.
+8.8. A contratação individual de itens registrados em lotes de forma aglutinada somente será
+admitida se comprovada a vantajosidade da aquisição mediante prévia pesquisa de mercado.
+
+60
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+8.8.1. A pesquisa de que trata a cláusula 8.8 deverá ser realizada sempre que o intervalo entre
+a demanda e a data de assinatura da Ata de Registro de Preços, ou entre a demanda e a
+pesquisa de preços anterior, ultrapassar 180 (cento e oitenta) dias.
+8.9. O prazo de vigência dos contratos decorrentes desta Ata está definido na minuta
+contratual, que consta no Anexo X.
+9. DAS OBRIGAÇÕES DO ÓRGÃO GERENCIADOR DA ATA
+9.1. O ÓRGÃO GERENCIADOR deverá:
+9.1.1. Assinar, gerenciar e fiscalizar a Ata de Registro de Preços;
+9.1.2. Divulgar a Ata e suas eventuais alterações, durante toda a sua vigência;
+9.1.3. Autorizar e gerenciar pedidos de consumo dos órgãos participantes e pedidos de
+adesão dos não participantes;
+9.1.4. Observar os quantitativos e limites estabelecidos para os órgãos participantes e não
+participantes;
+9.1.5. Remanejar os quantitativos da Ata, quando cabível;
+9.1.6. Conduzir as alterações ou as atualizações dos preços registrados;
+9.1.7. Aplicar, garantida a ampla defesa e o contraditório, as penalidades decorrentes do
+descumprimento do pactuado na ata de registro de preços, em relação à sua demanda
+registrada, ou do descumprimento das obrigações contratuais, em relação às suas próprias
+contratações, bem como registrar as ocorrências no Portal Nacional de Contratações Públicas
+– PNCP;
+9.1.8. Formalizar a prorrogação do prazo de vigência da Ata, quando cabível;
+9.1.9. Convocar os integrantes do Cadastro de Reserva, se houver, em caso de cancelamento
+parcial ou integral da Ata de Registro de Preços.
+10. DAS OBRIGAÇÕES DA DETENTORA DA ATA
+10.1. A DETENTORA DA ATA obriga-se a:
+10.1.1. Manter o preço registrado e demais condições previstas durante todo o prazo de
+vigência da Ata de Registro de Preços, salvo nas hipóteses previstas neste instrumento;
+10.1.2. Manter, durante toda a vigência da Ata de Registro de Preços e de eventuais
+contratações decorrentes, as condições de habilitação exigidas para participação na licitação;
+10.1.3. Assinar os contratos ou retirar as ordens de fornecimento decorrentes desta Ata da
+Registro de Preços no prazo assinalado.
+10.1.4. Prestar as informações solicitadas pelo GERENCIADOR, durante o prazo de vigência
+da Ata de Registro de Preços, no prazo máximo assinalado na solicitação.
+10.1.5. Designar preposto para representá-la perante o GERENCIADOR, sempre que for
+necessário.
+10.1.6. Executar o objeto nos prazos e condições previstos no termo de referência;
+10.1.7. Pleitear eventuais reajustes, respeitada a periodicidade e as condições previstas na
+cláusula 5 desta Ata.
+10.1.7. Cumprir com as demais obrigações previstas na minuta de contrato, Anexo X, desta
+Ata de Registro de Preços.
+11. DA ADESÃO À ATA DE REGISTRO DE PREÇOS POR ÓRGÃOS NÃO
+PARTICIPANTES
+61
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+11.1. A presente Ata de Registro de Preços poderá ser utilizada por qualquer órgão ou
+entidade da Administração Pública que não tenha participado dos procedimentos iniciais da
+licitação para o registro de preços, doravante denominado NÃO PARTICIPANTE, mediante
+anuência do GERENCIADOR, atendidas as condições previstas no art. 86, § 2º, da Lei nº
+14.133/21 e no art. 31, do Decreto Municipal nº. 29218/23.
+11.2. Cada órgão ou entidade NÃO PARTICIPANTE poderá aderir a até 50% (cinquenta por
+cento) do quantitativo dos itens registrados nesta Ata de Registro de Preços.
+11.3. A soma de todas as adesões por NÃO PARTICIPANTES não poderá exceder ao dobro
+do quantitativo de cada item registrado, independentemente do número de órgãos não
+participantes que aderirem.
+11.4. A adesão do NÃO PARTICIPANTE requer anuência do GERENCIADOR e da
+DETENTORA DA ATA e será autorizada desde que não haja prejuízo para as obrigações
+decorrentes desta Ata.
+11.5. O órgão ou entidade NÃO PARTICIPANTE fica vinculado a todas as condições previstas
+nesta Ata e na minuta contratual.
+11.6. A formalização da contratação, pelo órgão ou entidade NÃO PARTICIPANTE, deverá
+ocorrer dentro do prazo de vigência da Ata de Registro de Preços.
+11.7. Cabe ao órgão ou entidade NÃO PARTICIPANTE comunicar à GERENCIADORA
+eventual inexecução contratual que caracterize, também, descumprimento das obrigações
+previstas nesta Ata de Registro de Preços.
+12. DO CANCELAMENTO DA ATA DE REGISTRO DE PREÇOS
+12.1. O registro de preços da DETENTORA DA ATA será cancelado quando esta:
+12.1.1. Descumprir as condições nela previstas;
+12.1.2. Não mantiver as condições de habilitação exigidas na licitação;
+12.1.3. Recusar-se injustificadamente a assinar os contratos ou instrumentos equivalentes
+decorrentes desta Ata;
+12.1.4. Recusar-se a reduzir o preço registrado, na hipótese de este tornar-se superior àqueles
+praticados no mercado;
+12.1.5. Tiver sua falência decretada ou for dissolvida;
+12.1.6. Sofrer penalidade administrativa que impeça sua contratação no âmbito do Município
+de Telêmaco Borba.
+12.2. A Ata de Registro de Preços poderá ser cancelada por razões de interesse público ou
+em decorrência de caso fortuito ou força maior, que prejudique o cumprimento das obrigações
+nela definidas, devidamente comprovados e justificados.
+12.3. Será assegurado o contraditório e a ampla defesa antes do cancelamento da Ata,
+ressalvadas as hipóteses de que tratam os itens 12.1.4 e 12.2, este último quando o pedido
+de cancelamento for feito pela própria DENTENTORA DA ATA.
+13. DAS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+13.1. Comete infração administrativa a DETENTORA DA ATA que:
+13.1.1. não retirar a ordem de fornecimento ou não assinar o contrato decorrentes desta Ata,
+dentro do prazo estipulado;
+13.1.2. recusar-se a manter os preços registrados após indeferimento do seu pedido de
+revisão;
+62
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+13.1.3. deixar de entregar qualquer documento que tenha sido solicitado durante a vigência
+da Ata, inclusive os relativos à regularidade fiscal;
+13.1.4. apresentar declaração ou documentação falsa;
+13.1.5. praticar ato fraudulento;
+13.1.6. praticar ato lesivo previsto no art. 5º, da Lei n.º 12.846/13.
+13.2. Em virtude das infrações acima poderão ser aplicadas as seguintes penalidades:
+13.2.1. Multa, de acordo com os seguintes percentuais:
+13.2.1.1.
+De 0,5% a 1% do valor registrado em Ata, para aquele que deixar de entregar
+a documentação exigida;
+13.2.1.2.
+De 10% sobre o valor registrado em Ata, em caso de recusa em assinar o
+contrato ou retirar o instrumento equivalente ou recusar-se a manter os preços registrados
+após indeferimento do pedido de revisão;
+13.2.1.3.
+De 20% sobre o valor registrado em Ata, em caso de:
+a) apresentação de declaração ou documentação falsa;
+b) prática de ato fraudulento;
+c) prática de ato lesivo previsto no art. 5º, da Lei nº 12.846/13.
+13.2.2. Impedimento de licitar e contratar no âmbito da Administração Pública direta e
+indireta do Município de Telêmaco Borba, respeitada a seguinte dosimetria:
+a) deixar de entregar a documentação exigida:
+Pena – impedimento pelo período de até 6 meses.
+b) recusar-se, sem justificativa, a assinar o contrato ou a aceitar ou retirar o instrumento
+equivalente no prazo estabelecido pela Administração:
+Pena – impedimento pelo período de até um ano.
+c) recusar-se a manter os preços registrados após indeferimento do pedido de revisão:
+Pena – impedimento pelo período de até dois anos.
+13.2.3. Declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os
+motivos determinantes da punição ou até que seja promovida sua reabilitação perante a
+própria autoridade que aplicou a penalidade, respeitada a seguinte dosimetria:
+a)
+apresentar declaração ou documentação falsa:
+Pena – declaração de inidoneidade pelo período de até quatro anos.
+b) prática de ato fraudulento:
+Pena – declaração de inidoneidade pelo período de até seis anos.
+c) praticar ato lesivo previsto no art. 5º da Lei Federal nº 12.846/13:
+Pena – declaração de inidoneidade pelo período de até seis anos.
+f) para as hipóteses previstas na cláusula 13.2.2 que justifiquem imposição de
+penalidade mais grave:
+Pena – declaração de inidoneidade pelo período de três anos.
+13.5. As penalidades aplicáveis em virtude da inexecução total ou parcial do contrato estão
+previstas no Edital e na minuta do contrato.
+13.6. A aplicação das sanções deverá ser precedida de processo administrativo, garantidos
+os princípios da ampla defesa e contraditório, conforme procedimento definido no edital.
+14. DA PUBLICAÇÃO
+
+63
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+14.1. Esta Ata de Registro de Preço será publicada no Portal Nacional de Contratações
+Públicas (PNCP), e no sítio eletrônico oficial do Município de Telêmaco Borba e ficará
+disponível durante toda a vigência.
+15. DAS CONDIÇÕES DE ENTREGA
+15.1. Os prazos, locais e condições de entrega estão previstos no termo de referência, Anexo
+I, do edital.
+16. DO FORO
+16.1. Fica eleito o Foro da Comarca de Telêmaco Borba para dirimir os litígios que decorrerem
+da execução deste Termo de Contrato que não puderem ser compostos pela conciliação,
+conforme art. 92, §1 º, da Lei nº 14.133/21.
+
+Telêmaco Borba, XX de XXXXXXXXX de XXXX.
+
+PREFEITURA DE TELÊMACO BORBA
+CNPJ: 76.170.240/0001-04
+Rita Mara de Paula Araújo
+Prefeita
+RAZÃO SOCIAL DA EMPRESA
+CNPJ:
+Nome do Representante
+CPF:
+Função do Representante
+
+64
+
+Rua Wenceslau Braz, 101 - Centro
+84261-120 - Telêmaco Borba/PR
+Tel.: (42) 3127-8001
+www.telemacoboba.pr.gov.br
+
+ANEXO IV
+DEMONSTRAÇÃO DOS ÍNDICES CONTÁBEIS
+(Entregar em papel timbrado da Empresa assinado por responsável legal e contador habilitado)
+Ao
+Pregoeiro
+REF.: Pregão Eletrônico n.º /.../2026.
+A empresa ________________, inscrita no CNPJ/MF sob n.º ________________, por intermédio de
+seu representante legal o(a) Sr.(a) ________________, portador da Carteira de Identidade
+Nº_______ e do CPF nº ___________ e do seu Contador(a) Sr.(a) _____________, portador da
+Carteira de Identidade nº_______, do CPF nº ___________ e do CRC nº__________, abaixo
+assinados, DECLARA sob as penas da Lei que as demonstrações abaixo correspondem à real
+situação desta empresa. Declaramos, ainda, que a qualquer tempo, desde que solicitado pela
+Comissão de Licitação, nos comprometemos a apresentar as demonstrações financeiras que
+comprovarão as informações.
+Tipo de índice
+
+Valor em reais
+2024
+
+Índice - 2024
+
+Valor em reais 2025
+
+Índice - 2025
+
+Índice de Liquidez Corrente: ILC
+ILC = AC / PC
+Índice de Liquidez Geral: ILG
+ILG = (AC + RLP) / (PC + PNC)
+Solvência Geral: SG
+SG = (AT) / (PC + PNC)
+
+(*) Os índices deverão ser apresentados com 02 (duas) casas decimais, desprezando-se as
+demais.
+Sem mais, subscrevemo-nos,
+Atenciosamente,
+Local e Data
+RESPONSÁVEL LEGAL
+[Nome, RG n.°, CRC nº e Assinatura]
+CONTADOR
+[Nome, RG n.° e Assinatura] [Nome, RG n.°, CRC nº e Assinatura]
+65

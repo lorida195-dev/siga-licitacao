@@ -1,0 +1,6349 @@
+PREGÃO ELETRÔNICO Nº 49/2026
+PROCESSO ADMINISTRATIVO
+Nº 33.691/2026
+Registro de Preços
+
+CONTRATANTE (UASG)
+000987769
+OBJETO
+Aquisição de lanches e bebidas
+VALOR MÁXIMO ESTIMADO
+R$ 1.033.179,25 (Um milhão, trinta e três mil, cento e setenta e nove reais e vinte e cinco
+centavos)
+DATA DA SESSÃO PÚBLICA
+Dia 17/12/2026 às 09 h (horário de Brasília)
+CRITÉRIO DE JULGAMENTO
+Menor preço
+MODO DE DISPUTA:
+Aberto
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+MUNICÍPIO DE PIRAQUARA
+PREGÃO ELETRÔNICO Nº 49/2026
+Processo Administrativo n° 33.691/2026
+Torna-se público, para conhecimento dos interessados, que o MUNICÍPIO DE PIRAQUARA, por
+meio da Secretaria Municipal de Administração, sediado na Avenida Getúlio Vargas, nº 1990,
+Centro, Piraquara, Paraná, 83301-010, realizará licitação, para registro de preços, na
+modalidade PREGÃO, na forma ELETRÔNICA, nos termos da Lei nº 14.133, de 1º de abril de
+2021, do Decreto Municipal nº 11.001/2023, e demais legislações aplicáveis, e, ainda, de acordo
+com as condições estabelecidas neste Edital.
+1. DO OBJETO
+1.1. O objeto da presente licitação é a Aquisição de lanches e bebidas conforme condições,
+quantidades e exigências estabelecidas neste Edital e seus anexos.
+1.2. A licitação será dividida em grupos, formados por um ou mais itens, conforme tabela
+constante do Termo de Referência, facultando-se ao licitante a participação em quantos
+grupos forem de seu interesse, devendo oferecer proposta para todos os itens que os
+compõem.
+2. DA PARTICIPAÇÃO NA LICITAÇÃO
+2.1. Poderão participar deste Pregão os interessados que estiverem previamente
+credenciados no Sistema de Cadastramento Unificado de Fornecedores - SICAF e no
+Sistema de Compras do Governo Federal (www.gov.br/compras).
+2.1.1. Os interessados deverão atender às condições exigidas no cadastramento no
+Sicaf até o terceiro dia útil anterior à data prevista para recebimento das propostas.
+2.2. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em
+seu nome, assume como firmes e verdadeiras suas propostas e seus lances, inclusive
+os atos praticados diretamente ou por seu representante, excluída a responsabilidade
+do provedor do sistema ou do órgão ou entidade promotora da licitação por eventuais
+danos decorrentes de uso indevido das credenciais de acesso, ainda que por terceiros.
+2.3. É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais nos
+Sistemas relacionados no item anterior e mantê-los atualizados junto aos órgãos
+responsáveis pela informação, devendo proceder, imediatamente, à correção ou à
+alteração dos registros tão logo identifique incorreção ou aqueles se tornem
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+desatualizados.
+2.4. A não observância do disposto no item anterior poderá ensejar desclassificação no
+momento da habilitação.
+2.5. Não poderão disputar esta licitação:
+2.5.1. aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+2.5.2. autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou
+jurídica, quando a licitação versar sobre serviços ou fornecimento de bens a ele
+relacionados;
+2.5.2.1. Equiparam-se aos autores do projeto as empresas integrantes do mesmo
+grupo econômico.
+2.5.3. empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto
+básico ou do projeto executivo, ou empresa da qual o autor do projeto seja
+dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por
+cento) do capital com direito a voto, responsável técnico ou subcontratado, quando
+a licitação versar sobre serviços ou fornecimento de bens a ela necessários;
+2.5.4. pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar em decorrência de sanção que lhe foi imposta;
+2.5.4.1. O impedimento de que trata o item anterior será também aplicado ao
+licitante que atue em substituição a outra pessoa, física ou jurídica, com o
+intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua
+controladora, controlada ou coligada, desde que devidamente comprovado o
+ilícito ou a utilização fraudulenta da personalidade jurídica do licitante.
+2.5.5. aquele que mantenha vínculo de natureza técnica, comercial, econômica,
+financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou
+com agente público que desempenhe função na licitação ou atue na fiscalização
+ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em
+linha reta, colateral ou por afinidade, até o terceiro grau;
+2.5.6. empresas controladoras, controladas ou coligadas, nos termos da Lei nº
+6.404/1976, concorrendo entre si;
+2.5.7. pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital,
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de
+trabalho infantil, por submissão de trabalhadores a condições análogas às de
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+escravo ou por contratação de adolescentes nos casos vedados pela legislação
+trabalhista;
+2.5.8. agente público do órgão ou entidade licitante;
+2.5.8.1. A vedação de que trata o item 2.5.8 estende-se a terceiro que auxilie a
+condução da contratação na qualidade de integrante de equipe de apoio,
+profissional especializado ou funcionário ou representante de empresa que
+preste assessoria técnica.
+2.5.9. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa
+condição;
+2.5.10. Não poderá participar, direta ou indiretamente, da licitação ou da execução do
+contrato agente público do órgão ou entidade contratante, devendo ser observadas
+as situações que possam configurar conflito de interesses no exercício ou após o
+exercício do cargo ou emprego, nos termos da legislação que disciplina a matéria,
+conforme § 1º do art. 9º da Lei nº 14.133/2021.
+2.6. Será concedido tratamento favorecido para as microempresas e empresas de pequeno
+porte, para as sociedades cooperativas mencionadas no artigo 16 da Lei nº
+14.133/2021, para o agricultor familiar, o produtor rural pessoa física e para o
+microempreendedor individual - MEI, nos termos da Lei Complementar nº 123/2006.
+3. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+3.1. Na presente licitação, a fase de habilitação sucederá as fases de apresentação de
+propostas e lances e de julgamento.
+3.2. Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a proposta
+com o preço ou o percentual de desconto, conforme o critério de julgamento adotado
+neste Edital, até a data e o horário estabelecidos para abertura da sessão pública.
+3.3. Caso a fase de habilitação anteceda as fases de apresentação de propostas e lances, os
+licitantes encaminharão, na forma e no prazo estabelecidos no item anterior,
+simultaneamente os documentos de habilitação e a proposta com o preço ou o
+percentual de desconto, observado ao disposto no art. 70, §1º e 163 do Decreto
+Municipal nº 11.001/2023.
+3.4. No cadastramento da proposta inicial, o licitante declarará, em campo próprio do
+sistema, que:
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+3.4.1. está ciente e concorda com as condições contidas no edital e seus anexos, bem
+como de que a proposta apresentada compreende a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas
+leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e
+nos termos de ajustamento de conduta vigentes na data de sua entrega em
+definitivo e que cumpre plenamente os requisitos de habilitação definidos no
+instrumento convocatório;
+3.4.2. não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de
+aprendiz, nos termos do artigo 7°, XXXIII, da Constituição;
+3.4.3. não possui empregados executando trabalho degradante ou forçado, observando o
+disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição
+Federal;
+3.4.4. cumpre as exigências de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+3.5. O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio do
+sistema eletrônico, que cumpre os requisitos estabelecidos no artigo 16 da Lei nº
+14.133/2021.
+3.6. O fornecedor enquadrado como microempresa, empresa de pequeno porte ou
+sociedade cooperativa deverá declarar, ainda, em campo próprio do sistema eletrônico,
+que cumpre os requisitos estabelecidos no artigo 3° da Lei Complementar nº 123/2006,
+estando apto a usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49,
+observado o disposto nos §§ 1º ao 3º do art. 4º, da Lei n.º 14.133/2021.
+3.6.1. o item exclusivo para participação de microempresas e empresas de pequeno
+porte, a assinalação do campo “não” impedirá o prosseguimento no certame, para
+aquele item;
+3.6.2. nos itens em que a participação não for exclusiva para microempresas e empresas
+de pequeno porte, a assinalação do campo “não” apenas produzirá o efeito de o
+licitante não ter direito ao tratamento favorecido previsto na Lei Complementar nº
+123/2006, mesmo que microempresa, empresa de pequeno porte ou sociedade
+cooperativa.
+3.7. A falsidade da declaração de que tratam os itens anteriores sujeitará o licitante às
+sanções previstas na Lei nº 14.133/2021, e neste Edital.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+3.8. Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de
+habilitação anteceder as fases de apresentação de propostas e lances e de julgamento,
+os documentos de habilitação anteriormente inseridos no sistema, até a abertura da
+sessão pública.
+3.9. Não haverá ordem de classificação na etapa de apresentação da proposta e dos
+documentos de habilitação pelo licitante, o que ocorrerá somente após os
+procedimentos de abertura da sessão pública e da fase de envio de lances.
+3.10. Serão disponibilizados para acesso público os documentos que compõem a proposta
+dos licitantes convocados para apresentação de propostas, após a fase de envio de
+lances.
+3.11. Desde que disponibilizada a funcionalidade no sistema, o licitante poderá parametrizar
+o seu valor final mínimo ou o seu percentual de desconto máximo quando do
+cadastramento da proposta e obedecerá às seguintes regras:
+3.11.1. a aplicação do intervalo mínimo de diferença de valores ou de percentuais entre
+os lances, que incidirá tanto em relação aos lances intermediários quanto em
+relação ao lance que cobrir a melhor oferta; e
+3.11.2. lances serão de envio automático pelo sistema, respeitado o valor final mínimo,
+caso estabelecido, e o intervalo de que trata o item anterior.
+3.12. O valor final mínimo ou o percentual de desconto final máximo parametrizado no
+sistema poderá ser alterado pelo fornecedor durante a fase de disputa, sendo vedado:
+3.12.1. valor superior a lance já registrado pelo fornecedor no sistema, quando adotado
+o critério de julgamento por menor preço; e
+3.12.2. percentual de desconto inferior a lance já registrado pelo fornecedor no sistema,
+quando adotado o critério de julgamento por maior desconto.
+3.13. O valor final mínimo ou o percentual de desconto final máximo parametrizado possuirá
+caráter sigiloso para os demais fornecedores e para o órgão ou entidade promotora da
+licitação, podendo ser disponibilizado estrita e permanentemente aos órgãos de
+controle externo e interno.
+3.14. Caberá ao licitante interessado em participar da licitação acompanhar as operações no
+sistema eletrônico durante o processo licitatório e se responsabilizar pelo ônus
+decorrente da perda de negócios diante da inobservância de mensagens emitidas pela
+Administração ou de sua desconexão.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+3.15. O licitante deverá comunicar imediatamente ao provedor do sistema qualquer
+acontecimento que possa comprometer o sigilo ou a segurança, para imediato bloqueio
+de acesso.
+4. DO PREENCHIMENTO DA PROPOSTA
+4.1. O licitante deverá enviar sua proposta mediante o preenchimento, no sistema
+eletrônico, dos seguintes campos:
+4.1.1. Valor unitário e total do grupo;
+4.1.2. Descrição detalhada do objeto, contendo as informações e as características
+indicadas no descritivo inserto no Termo de Referência, indicando no que for
+aplicável: prazo de validade e marca.
+4.2. Todas as especificações do objeto contidas na proposta vinculam o licitante.
+4.2.1. O licitante NÃO poderá oferecer proposta em quantitativo inferior ao máximo
+previsto para contratação.
+4.3. Nos valores propostos estarão inclusos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam
+direta ou indiretamente na execução do objeto.
+4.4. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+4.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais
+variáveis, a cotação adequada será a que corresponde à média dos efetivos
+recolhimentos da empresa nos últimos doze meses.
+4.6. Independentemente do percentual de tributo inserido na planilha, no pagamento serão
+retidos na fonte os percentuais estabelecidos na legislação vigente.
+4.7. Na presente licitação, a Microempresa e a Empresa de Pequeno Porte não poderá se
+beneficiar do regime de tributação pelo Simples Nacional, visto que os serviços serão
+prestados com disponibilização de trabalhadores em dedicação exclusiva de mão de
+obra, o que configura cessão de mão de obra para fins tributários, conforme art. 17,
+inciso XII, da Lei Complementar no 123/2006.
+4.8. A apresentação das propostas implica obrigatoriedade do cumprimento das
+disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência,
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+assumindo o proponente o compromisso de executar o objeto licitado nos seus termos,
+bem como de fornecer os materiais, equipamentos, ferramentas e utensílios
+necessários, em quantidades e qualidades adequadas à perfeita execução contratual,
+promovendo, quando requerido, sua substituição.
+4.8.1. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da
+data de sua apresentação.
+4.8.2. Os licitantes devem respeitar os preços máximos estipulados.
+4.8.3. Caso o critério de julgamento seja o de maior desconto, o preço já decorrente da
+aplicação do desconto ofertado deverá respeitar os preços máximos estipulados.
+4.9. O descumprimento das regras supramencionadas pela Administração e/ou por parte
+dos contratados pode ensejar a responsabilização pelo Órgão de Controle Externo, e
+após o devido processo legal, gerar as seguintes consequências: assinatura de prazo
+para a adoção das medidas necessárias ao exato cumprimento da lei, nos termos do
+art. 71, inciso IX, da Constituição; ou condenação dos agentes públicos responsáveis e
+da empresa contratada ao pagamento dos prejuízos ao erário, caso verificada a
+ocorrência de superfaturamento por sobrepreço na execução do contrato.
+4.10. Em se tratando de serviços com fornecimento de mão de obra em regime de dedicação
+exclusiva, o licitante deverá indicar os sindicatos, acordos coletivos, convenções
+coletivas ou sentenças normativas que regem as categorias profissionais que
+executarão o serviço e as respectivas datas bases e vigências, com base na
+Classificação Brasileira de Ocupações – CBO.
+4.11. Em todo caso, deverá ser garantido o pagamento do salário normativo previsto no
+instrumento coletivo aplicável ou do salário-mínimo vigente, o que for maior.
+5. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE
+LANCES
+5.1. A abertura da presente licitação dar-se-á automaticamente em sessão pública, por
+meio de sistema eletrônico, na data, horário e local indicados neste Edital.
+5.2. Os licitantes poderão retirar ou substituir a proposta ou os documentos de habilitação,
+quando for o caso, anteriormente inseridos no sistema, até a abertura da sessão
+pública.
+5.3. O sistema disponibilizará campo próprio para troca de mensagens entre o Pregoeiro e
+os licitantes.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+5.4. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente
+por meio de sistema eletrônico, sendo imediatamente informados do seu recebimento e
+do valor consignado no registro.
+5.5. O lance deverá ser ofertado pelo valor unitário do grupo.
+5.6. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+abertura da sessão e as regras estabelecidas no Edital.
+5.7. O licitante somente poderá oferecer lance de valor inferior ao último por ele ofertado e
+registrado pelo sistema.
+5.8. O intervalo mínimo de diferença de valores entre os lances, que incidirá tanto em
+relação aos lances intermediários quanto em relação à proposta que cobrir a melhor
+oferta deverá ser de R$ 0,01 (um centavo).
+5.9. O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de
+quinze segundos após o registro no sistema, na hipótese de lance inconsistente ou
+inexequível.
+5.10. O procedimento seguirá de acordo com o modo de disputa adotado.
+5.11. Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa
+“aberto”, os licitantes apresentarão lances públicos e sucessivos, com prorrogações.
+5.11.1. A etapa de lances da sessão pública terá duração de dez minutos e, após isso,
+será prorrogada automaticamente pelo sistema quando houver lance ofertado nos
+últimos dois minutos do período de duração da sessão pública.
+5.11.2. A prorrogação automática da etapa de lances, de que trata o subitem anterior,
+será de dois minutos e ocorrerá sucessivamente sempre que houver lances
+enviados nesse período de prorrogação, inclusive no caso de lances
+intermediários.
+5.11.3. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os
+lances conforme a ordem final de classificação.
+5.11.4. Definida a melhor proposta, se a diferença em relação à proposta classificada
+em segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado
+pela equipe de apoio, poderá admitir o reinício da disputa aberta, para a definição
+das demais colocações.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+5.11.5. Após o reinício previsto no item supra, os licitantes serão convocados para
+apresentar lances intermediários.
+5.12. Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa
+“aberto e fechado”, os licitantes apresentarão lances públicos e sucessivos, com lance
+final e fechado.
+5.12.1. A etapa de lances da sessão pública terá duração inicial de quinze minutos.
+Após esse prazo, o sistema encaminhará aviso de fechamento iminente dos
+lances, após o que transcorrerá o período de até dez minutos, aleatoriamente
+determinado, findo o qual será automaticamente encerrada a recepção de lances.
+5.12.2. Encerrado o prazo previsto no subitem anterior, o sistema abrirá oportunidade
+para que o autor da oferta de valor mais baixo e os das ofertas com preços até
+10% (dez por cento) superiores àquela possam ofertar um lance final e fechado em
+até cinco minutos, o qual será sigiloso até o encerramento deste prazo.
+5.12.3. No procedimento de que trata o subitem supra, o licitante poderá optar por
+manter o seu último lance da etapa aberta, ou por ofertar melhor lance.
+5.12.4. Não havendo pelo menos três ofertas nas condições definidas neste item,
+poderão os autores dos melhores lances subsequentes, na ordem de classificação,
+até o máximo de três, oferecer um lance final e fechado em até cinco minutos, o
+qual será sigiloso até o encerramento deste prazo.
+5.12.5. Após o término dos prazos estabelecidos nos itens anteriores, o sistema
+ordenará e divulgará os lances segundo a ordem crescente de valores.
+5.13. Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa
+“fechado e aberto”, poderão participar da etapa aberta somente os licitantes que
+apresentarem a proposta de menor preço/maior percentual de desconto e os das
+propostas até 10% (dez por cento) superiores/inferiores àquela, em que os licitantes
+apresentarão lances públicos e sucessivos, até o encerramento da sessão e eventuais
+prorrogações.
+5.13.1. Não havendo pelo menos 3 (três) propostas nas condições definidas no item
+anterior, poderão os licitantes que apresentaram as três melhores propostas,
+consideradas as empatadas, oferecer novos lances sucessivos.
+5.13.2. A etapa de lances da sessão pública terá duração de dez minutos e, após isso,
+será prorrogada automaticamente pelo sistema quando houver lance ofertado nos
+últimos dois minutos do período de duração da sessão pública.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+5.13.3. A prorrogação automática da etapa de lances, de que trata o subitem anterior,
+será de dois minutos e ocorrerá sucessivamente sempre que houver lances
+enviados nesse período de prorrogação, inclusive no caso de lances
+intermediários.
+5.13.4. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os
+lances conforme a ordem final de classificação.
+5.13.5. Definida a melhor proposta, se a diferença em relação à proposta classificada
+em segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado
+pela equipe de apoio, poderá admitir o reinício da disputa aberta, para a definição
+das demais colocações.
+5.13.6. Após o reinício previsto no subitem supra, os licitantes serão convocados para
+apresentar lances intermediários.
+5.14. Após o término dos prazos estabelecidos nos subitens anteriores, o sistema ordenará e
+divulgará os lances segundo a ordem crescente de valores.
+5.15. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+recebido e registrado em primeiro lugar.
+5.16. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo
+real, do valor do menor lance registrado, vedada a identificação do licitante.
+5.17. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do Pregão,
+o sistema eletrônico poderá permanecer acessível aos licitantes para a recepção dos
+lances.
+5.18. Quando a desconexão do sistema eletrônico para o pregoeiro persistir por tempo
+superior a dez minutos, a sessão pública será suspensa e reiniciada somente após
+decorridas vinte e quatro horas da comunicação do fato pelo Pregoeiro aos
+participantes, no sítio eletrônico utilizado para divulgação.
+5.19. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+5.20. Em relação a itens não exclusivos para participação de microempresas e empresas de
+pequeno porte, uma vez encerrada a etapa de lances, será efetivada a verificação
+automática, junto à Receita Federal, do porte da entidade empresarial. O sistema
+identificará em coluna própria as microempresas e empresas de pequeno porte
+participantes, procedendo à comparação com os valores da primeira colocada, se esta
+for empresa de maior porte, assim como das demais classificadas, para o fim de
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+aplicar-se o disposto nos arts. 44 e 45 da Lei Complementar nº 123/2006.
+5.20.1. Nessas condições, as propostas de microempresas e empresas de pequeno
+porte que se encontrarem na faixa de até 5% (cinco por cento) acima da melhor
+proposta ou melhor lance serão consideradas empatadas com a primeira colocada.
+5.20.2. A melhor classificada nos termos do subitem anterior terá o direito de
+encaminhar uma última oferta para desempate, obrigatoriamente em valor inferior
+ao da primeira colocada, no prazo de 5 (cinco) minutos controlados pelo sistema,
+contados após a comunicação automática para tanto.
+5.20.3. Caso a microempresa ou a empresa de pequeno porte melhor classificada
+desista ou não se manifeste no prazo estabelecido, serão convocadas as demais
+licitantes microempresa e empresa de pequeno porte que se encontrem naquele
+intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício do
+mesmo direito, no prazo estabelecido no subitem anterior.
+5.20.4. No caso de equivalência dos valores apresentados pelas microempresas e
+empresas de pequeno porte que se encontrem nos intervalos estabelecidos nos
+subitens anteriores, será realizado sorteio entre elas para que se identifique aquela
+que primeiro poderá apresentar melhor oferta.
+5.21. A hipótese do item anterior não será aplicada quando enquadrada a licitação, o(s)
+lote(s) ou o(s) item(ns) no disposto no art. 4º, §1º da Lei 14.133/2021.
+5.22. Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre
+lances finais da fase fechada do modo de disputa aberto e fechado.
+5.22.1. Havendo eventual empate entre propostas ou lances, o critério de desempate
+será aquele previsto no art. 60 da Lei nº 14.133/2021, nesta ordem:
+5.22.1.1. disputa final, hipótese em que os licitantes empatados poderão apresentar
+nova proposta em ato contínuo à classificação;
+5.22.1.2. avaliação do desempenho contratual prévio dos licitantes, para a qual
+deverão preferencialmente ser utilizados registros cadastrais para efeito de
+atesto de cumprimento de obrigações previstos nesta Lei;
+5.22.1.3. desenvolvimento pelo licitante de ações de equidade entre homens e
+mulheres no ambiente de trabalho, conforme Decreto Municipal nº
+11.029/2023;
+5.22.1.4. desenvolvimento pelo licitante de programa de integridade, conforme
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+orientações dos órgãos de controle.
+5.22.2. Persistindo o empate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+5.22.2.1. empresas estabelecidas no território do Estado ou do Distrito Federal do
+órgão ou entidade da Administração Pública estadual ou distrital licitante ou,
+no caso de licitação realizada por órgão ou entidade de Município, no
+território do Estado em que este se localize;
+5.22.2.2. empresas brasileiras;
+5.22.2.3. empresas que invistam em pesquisa e no desenvolvimento de tecnologia
+no País;
+5.22.2.4. empresas que comprovem a prática de mitigação, nos termos da Lei nº
+12.187/2009.
+5.23. Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do
+primeiro colocado permanecer acima do preço máximo ou inferior ao desconto definido
+para a contratação, o pregoeiro poderá negociar condições mais vantajosas, após
+definido o resultado do julgamento.
+5.23.1. A negociação poderá ser feita com os demais licitantes, segundo a ordem de
+classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após
+a negociação, for desclassificado em razão de sua proposta permanecer acima do
+preço máximo definido pela Administração.
+5.23.2. A negociação será realizada por meio do sistema, podendo ser acompanhada
+pelos demais licitantes.
+5.23.3. O resultado da negociação será divulgado a todos os licitantes e anexado aos
+autos do processo licitatório.
+5.23.4. O pregoeiro solicitará ao licitante mais bem classificado que, no prazo de 2
+(duas) horas, envie a proposta adequada ao último lance ofertado após a
+negociação realizada, acompanhada, se for o caso, dos documentos
+complementares, quando necessários à confirmação daqueles exigidos neste
+Edital e já apresentados.
+5.23.4.1. A planilha de custos deverá ser preenchida conforme modelo de
+planilha de custos anexo I – A do Termo de Referência e deverá
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+apresentar:
+5.23.4.1.1. Dados suficientes para a verificação de sua autenticidade
+identificação da entidade expedidora e do responsável que o
+assinar, razão social, endereço, telefone, e-mail, RG, etc.
+5.23.4.1.2. Obrigatoriamente, as quantidades, marca (marca para os
+produtos: sachês de açúcar e adoçante, néctar de fruta e
+refrigerantes) e a descrição completa de todos os itens na forma
+constante na planilha de custos. Qualquer divergência da
+transcrição de itens e quantidades existentes na planilha
+prevalece a quantidade existente em edital.
+5.23.4.1.3. Valor unitário por item e total para a aquisição do objeto da
+licitação, de acordo com a planilha de custos fornecida pelo
+Município.
+5.23.4.1.4. Ser redigida em numeral e por extenso, com até 02 (duas) casas
+decimais;
+5.23.5. É facultado ao pregoeiro prorrogar o prazo estabelecido, a partir de solicitação
+fundamentada feita no chat pelo licitante, antes de findo o prazo.
+5.24. Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento da
+proposta.
+6.
+
+DA FASE DE JULGAMENTO
+6.1. Encerrada a etapa de negociação, o pregoeiro verificará se o licitante provisoriamente
+classificado em primeiro lugar atende às condições de participação no certame,
+conforme previsto no art. 14 da Lei nº 14.133/2021 e correlatas disposições deste edital,
+e verificará eventual existência de sanção que impeça a participação no certame ou a
+futura contratação, mediante a consulta aos seguintes cadastros:
+6.1.1. SICAF;
+6.1.2. Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+Controladoria-Geral da União (www.portaldatransparencia.gov.br/ceis);
+6.1.3. Cadastro Nacional de Empresas Punidas – CNEP, mantido pela ControladoriaGeral da União (https://www.portaltransparencia.gov.br/sancoes/cnep );
+6.1.4. Cadastro de fornecedores impedidos de licitar e contratar com a Administração
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+Pública do Município de Piraquara - CAFILPI, nos termos do Decreto Municipal
+5326/2016;
+6.1.5. Cadastro de impedidos de licitar do TCE/PR;
+6.2. A consulta aos cadastros será realizada em nome da empresa e também de seu sócio
+majoritário, por força do artigo 12 da Lei n° 14.230/2021, que prevê, dentre as sanções
+impostas ao responsável pela prática de ato de improbidade administrativa, a proibição
+de contratar com o Poder Público, inclusive por intermédio de pessoa jurídica da qual
+seja sócio majoritário.
+6.3. Caso conste na Consulta de Situação do licitante a existência de Ocorrências
+Impeditivas Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por parte
+das empresas apontadas no Relatório de Ocorrências Impeditivas Indiretas. (IN nº
+3/2018, art. 29, caput).
+6.3.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas de
+fornecimento similares, dentre outros. (IN nº 3/2018, art. 29, §1º).
+6.3.2. O licitante será convocado para manifestação previamente a uma eventual
+desclassificação. (IN nº 3/2018, art. 29, §2º).
+6.3.3. Constatada a existência de sanção, o licitante será reputado inabilitado, por falta
+de condição de participação.
+6.4. Na hipótese de inversão das fases de habilitação e julgamento, caso atendidas as
+condições de participação, será iniciado o procedimento de habilitação.
+6.5. Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de
+algum tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao benefício.
+6.6. Verificadas as condições de participação e de utilização do tratamento favorecido, o
+pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao
+objeto e à compatibilidade do preço em relação ao máximo estipulado para contratação
+neste Edital e em seus anexos, observado o disposto no artigo 151 a 159 da Lei
+14.133/2021.
+6.7. Será desclassificada a proposta vencedora que:
+6.7.1. contiver vícios insanáveis;
+6.7.2. não obedecer às especificações técnicas contidas no Termo de Referência;
+6.7.3. apresentar preços inexequíveis ou permanecerem acima do preço máximo definido
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+para a contratação;
+6.7.4. não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+6.7.5. apresentar desconformidade com quaisquer outras exigências deste Edital ou seus
+anexos, desde que insanável.
+6.8. No caso de bens e serviços em geral, é indício de inexequibilidade das propostas
+valores inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+6.8.1. A inexequibilidade, na hipótese tratada no item anterior, só será considerada após
+diligência do pregoeiro, que comprove:
+6.8.1.1. que o custo do licitante ultrapassa o valor da proposta; e
+6.8.1.2. inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+6.9. Em contratação de serviços de engenharia, além das disposições acima, a análise de
+exequibilidade e sobrepreço considerará o seguinte:
+6.9.1. Nos regimes de execução por tarefa, empreitada por preço global ou empreitada
+integral, semi-integrada ou integrada, a caracterização do sobrepreço se dará pela
+superação do valor global estimado;
+6.9.2. No regime de empreitada por preço unitário, a caracterização do sobrepreço se
+dará pela superação do valor global estimado e pela superação de custo unitário
+tido como relevante, conforme planilha anexa ao edital;
+6.9.3. No caso de serviços de engenharia, serão consideradas inexequíveis as propostas
+cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado
+pela Administração, independentemente do regime de execução.
+6.9.4. Será exigida garantia adicional do licitante vencedor cuja proposta for inferior a
+85% (oitenta e cinco por cento) do valor orçado pela Administração, equivalente à
+diferença entre este último e o valor da proposta, sem prejuízo das demais
+garantias exigíveis de acordo com a Lei.
+6.10. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências,
+para que a empresa comprove a exequibilidade da proposta.
+6.11. Caso o custo global estimado do objeto licitado tenha sido decomposto em seus
+respectivos custos unitários por meio de Planilha de Custos e Formação de Preços
+elaborada pela Administração, o licitante classificado em primeiro lugar será convocado
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+para apresentar Planilha por ele elaborada, com os respectivos valores adequados ao
+valor final da sua proposta, sob pena de não aceitação da proposta.
+6.11.1. Em se tratando de serviços de engenharia, o licitante vencedor será convocado
+a apresentar à Administração, por meio eletrônico, as planilhas com indicação dos
+quantitativos e dos custos unitários, seguindo o modelo elaborado pela
+Administração, bem como com detalhamento das Bonificações e Despesas
+Indiretas (BDI) e dos Encargos Sociais (ES), com os respectivos valores
+adequados ao valor final da proposta vencedora, admitida a utilização dos preços
+unitários, no caso de empreitada por preço global, empreitada integral, contratação
+semi-integrada e contratação integrada, exclusivamente para eventuais
+adequações indispensáveis no cronograma físico-financeiro e para balizar
+excepcional aditamento posterior do contrato.
+6.12. Erros no preenchimento da planilha não constituem motivo para a desclassificação da
+proposta. A planilha poderá́ ser ajustada pelo fornecedor, no prazo indicado pelo
+sistema, desde que não haja majoração do preço e que se comprove que este é o
+bastante para arcar com todos os custos da contratação;
+6.12.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não
+alterem a substância das propostas;
+6.12.2. Considera-se erro no preenchimento da planilha passível de correção a
+indicação de recolhimento de impostos e contribuições na forma do Simples
+Nacional, quando não cabível esse regime.
+6.13. Para fins de análise da proposta quanto ao cumprimento das especificações do objeto,
+poderá ser colhida a manifestação escrita do setor requisitante do serviço ou da área
+especializada no objeto.
+6.14. Caso o Termo de Referência exija a apresentação de amostra, o licitante classificado
+em primeiro lugar deverá apresentá-la, conforme disciplinado no Termo de Referência,
+sob pena de não aceitação da proposta.
+6.14.1. Por meio de mensagem no sistema, será divulgado o local e horário de
+realização do procedimento para a avaliação das amostras, cuja presença será
+facultada a todos os interessados, incluindo os demais licitantes.
+6.14.2. Os resultados das avaliações serão divulgados por meio de mensagem no
+sistema.
+6.14.3. No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+justificativa aceita pelo Pregoeiro, ou havendo entrega de amostra fora das
+especificações previstas neste Edital, a proposta do licitante será recusada.
+6.14.4. Se a(s) amostra(s) apresentada(s) pelo primeiro classificado não for(em)
+aceita(s), o Pregoeiro analisará a aceitabilidade da proposta ou lance ofertado pelo
+segundo classificado. Seguir-se-á com a verificação da(s) amostra(s) e, assim,
+sucessivamente, até a verificação de uma que atenda às especificações
+constantes no Termo de Referência.
+7. DA FASE DE HABILITAÇÃO
+7.1. Os documentos previstos no Termo de Referência, necessários e suficientes para
+demonstrar a capacidade do licitante de realizar o objeto da licitação, serão exigidos
+para fins de habilitação, nos termos dos arts. 62 a 70 da Lei nº 14.133/2021.
+7.1.1. A documentação exigida para fins de habilitação jurídica, fiscal, social e trabalhista
+e econômico-ﬁnanceira, poderá ser substituída pelo registro cadastral no SICAF.
+7.2. Quando permitida a participação de empresas estrangeiras que não funcionem no
+País, as exigências de habilitação serão atendidas mediante documentos equivalentes,
+inicialmente apresentados em tradução livre.
+7.3. Na hipótese de o licitante vencedor ser empresa estrangeira que não funcione no País,
+para ﬁns de assinatura do contrato ou da ata de registro de preços, os documentos
+exigidos para a habilitação serão traduzidos por tradutor juramentado no País e
+apostilados nos termos do disposto no Decreto nº 8.660/2016, ou de outro que venha a
+substituí-lo, ou consularizados pelos respectivos consulados ou embaixadas.
+7.4. Quando permitida a participação de consórcio de empresas, a habilitação técnica,
+quando exigida, será feita por meio do somatório dos quantitativos de cada consorciado
+e, para efeito de habilitação econômico-financeira, quando exigida, será observado o
+somatório dos valores de cada consorciado.
+7.4.1. Se o consórcio não for formado integralmente por microempresas ou empresas de
+pequeno porte e o termo de referência exigir requisitos de habilitação econômicofinanceira, haverá um acréscimo de 10% para o consórcio em relação ao valor
+exigido para os licitantes individuais.
+7.5. Os documentos exigidos para fins de habilitação poderão ser apresentados em original
+ou por cópia.
+7.6. Os documentos exigidos para fins de habilitação poderão ser substituídos por registro
+cadastral emitido por órgão ou entidade pública, desde que o registro tenha sido feito
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+em obediência ao disposto na Lei nº 14.133/2021.
+7.7. Será verificado se o licitante apresentou declaração de que atende aos requisitos de
+habilitação, e o declarante responderá pela veracidade das informações prestadas, na
+forma da lei (art. 63, I, da Lei nº 14.133/2021).
+7.8. Será verificado se o licitante apresentou no sistema, sob pena de inabilitação, a
+declaração de que cumpre as exigências de reserva de cargos para pessoa com
+deficiência e para reabilitado da Previdência Social, previstas em lei e em outras
+normas específicas.
+7.9. O licitante deverá apresentar, sob pena de desclassificação, declaração de que suas
+propostas econômicas compreendem a integralidade dos custos para atendimento dos
+direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas
+normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento
+de conduta vigentes na data de entrega das propostas.
+7.10. A habilitação será verificada por meio do Sicaf, nos documentos por ele abrangidos.
+7.10.1. Somente haverá a necessidade de comprovação do preenchimento de requisitos
+mediante apresentação dos documentos originais não-digitais quando houver
+dúvida em relação à integridade do documento digital ou quando a lei
+expressamente o exigir. (IN nº 3/2018, art. 4º, §1º, e art. 6º, §4º).
+7.10.2. Quando necessária a averiguação de autenticidade de documento que tenha
+sido apresentado por cópia, o agente da Administração deverá facultar ao
+interessado, em prazo hábil, a apresentação do documento original ou de
+declaração de autenticidade de autenticidade, subscrita por advogado e sob sua
+responsabilidade pessoal, nos termos do disposto no artigo 12, inciso IV da Lei nº
+14.133/2021;
+7.11. É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais no
+Sicaf e mantê-los atualizados junto aos órgãos responsáveis pela informação, devendo
+proceder, imediatamente, à correção ou à alteração dos registros tão logo identifique
+incorreção ou aqueles se tornem desatualizados. (IN nº 3/2018, art. 7º, caput).
+7.11.1. A não observância do disposto no item anterior poderá ensejar desclassificação
+no momento da habilitação. (IN nº 3/2018, art. 7º, parágrafo único).
+7.12. A verificação pelo pregoeiro, em sítios eletrônicos oficiais de órgãos e entidades
+emissores de certidões constitui meio legal de prova, para fins de habilitação.
+7.12.1. Os documentos exigidos para habilitação que não estejam contemplados no
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+Sicaf serão enviados por meio do sistema, em formato digital, no prazo de 2 (duas)
+horas prorrogável por igual período, contado da solicitação do pregoeiro.
+7.12.2. Na hipótese de a fase de habilitação anteceder a fase de apresentação de
+propostas e lances, os licitantes encaminharão, por meio do sistema,
+simultaneamente os documentos de habilitação e a proposta com o preço ou o
+percentual de desconto, observado ao disposto no art. 70, §1º e 163 do Decreto
+Municipal nº 11.001/2023.
+7.13. A verificação no Sicaf ou a exigência dos documentos nele não contidos somente será
+feita em relação ao licitante vencedor.
+7.13.1. Os documentos relativos à regularidade fiscal que constem do Termo de
+Referência somente serão exigidos, em qualquer caso, em momento posterior ao
+julgamento das propostas, e apenas do licitante mais bem classificado.
+7.13.2. Respeitada a exceção do item anterior, relativa à regularidade fiscal, quando a
+fase de habilitação anteceder as fases de apresentação de propostas e lances e
+de julgamento, a verificação ou exigência do presente subitem ocorrerá em relação
+a todos os licitantes.
+7.14. Após a entrega dos documentos para habilitação, não será permitida a substituição ou
+a apresentação de novos documentos, salvo em sede de diligência, para (Lei
+14.133/21, art. 64, e art. 163, §4º do Decreto Municipal nº 11.001/2023):
+7.14.1. complementação de informações acerca dos documentos já apresentados pelos
+licitantes e desde que necessária para apurar fatos existentes à época da abertura
+do certame; e
+7.14.2. atualização de documentos cuja validade tenha expirado após a data de
+recebimento das propostas;
+7.15. Na análise dos documentos de habilitação, a comissão de contratação poderá sanar
+erros ou falhas, que não alterem a substância dos documentos e sua validade jurídica,
+mediante decisão fundamentada, registrada em ata e acessível a todos, atribuindo-lhes
+eﬁcácia para fins de habilitação e classificação.
+7.16. Na hipótese de o licitante não atender às exigências para habilitação, o pregoeiro
+examinará a proposta subsequente e assim sucessivamente, na ordem de
+classificação, até a apuração de uma proposta que atenda ao presente edital.
+7.17. Somente serão disponibilizados para acesso público os documentos de habilitação do
+licitante cuja proposta atenda ao edital de licitação, após concluídos os procedimentos
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+de que trata o subitem anterior.
+7.18. A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas
+de pequeno porte somente será exigida para efeito de contratação.
+7.19. Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não
+caberá exclusão de licitante por motivo relacionado à habilitação, salvo em razão de
+fatos supervenientes ou só conhecidos após o julgamento.
+7.20. Os documentos que trata este edital devem ser apresentados dentro do prazo de
+validade na data designada para a sessão. Os documentos que não tiverem menção
+expressa sobre o prazo de validade, somente serão aceitos se emitidos com data não
+superior a 90 (noventa) dias corridos anteriores à data assinalada para a data de
+abertura do Pregão, exceto para os documentos que por sua natureza, não estejam
+sujeitos ao prazo de validade.
+8. DOS RECURSOS
+8.1. A interposição de recurso referente ao julgamento das propostas, à habilitação ou
+inabilitação de licitantes, à anulação ou revogação da licitação, observará o disposto no
+art. 165 da Lei nº 14.133/2021.
+8.2. O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de lavratura
+da ata.
+8.3. Quando o recurso apresentado impugnar o julgamento das propostas ou o ato de
+habilitação ou inabilitação do licitante:
+8.3.1. a intenção de recorrer deverá ser manifestada imediatamente, sob pena de
+preclusão;
+8.3.2. o prazo para a manifestação da intenção de recorrer não será inferior a 10 (dez)
+minutos.
+8.3.3. o prazo para apresentação das razões recursais será iniciado na data de
+intimação ou de lavratura da ata de habilitação ou inabilitação;
+8.3.4. na hipótese de adoção da inversão de fases prevista no §1º do art. 17 da Lei nº
+14.133/2021, o prazo para apresentação das razões recursais será iniciado na
+data de intimação da ata de julgamento.
+8.4. Os recursos deverão ser encaminhados em campo próprio do sistema.
+8.5. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+recorrida, a qual poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou,
+nesse mesmo prazo, encaminhar recurso para a autoridade superior, a qual deverá
+proferir sua decisão no prazo de 10 (dez) dias úteis, contado do recebimento dos autos.
+8.6. Os recursos interpostos fora do prazo não serão conhecidos.
+8.7. O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será
+de 3 (três) dias úteis, contados da data da intimação pessoal ou da divulgação da
+interposição do recurso, assegurada a vista imediata dos elementos indispensáveis à
+defesa de seus interesses.
+8.8. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+recorrida até que sobrevenha decisão final da autoridade competente.
+8.9. O acolhimento do recurso invalida tão somente os atos insuscetíveis de
+aproveitamento.
+8.10. Os autos do processo permanecerão com vista franqueada aos interessados no sítio
+eletrônico www.piraquara.pr.gov.br , no link licitações.
+8.11. Após a homologação da licitação, será incluído na ata, na forma de anexo, o registro:
+8.11.1. dos licitantes que aceitarem cotar o objeto com preço igual ao do adjudicatário,
+observada a classificação na licitação; e
+8.11.2. dos licitantes que mantiverem sua proposta original.
+8.12. Será respeitada, nas contratações, a ordem de classificação dos licitantes ou
+fornecedores registrados na ata.
+8.12.1. A apresentação de novas propostas na forma deste item não prejudicará o
+resultado do certame em relação ao licitante mais bem classificado.
+8.12.2. Para fins da ordem de classificação, os licitantes ou fornecedores que aceitarem
+cotar o objeto com preço igual ao do adjudicatário serão ordenados conforme a
+sequência de classificação da licitação.
+8.12.3. Para fins da ordem de classificação, os licitantes ou fornecedores que aceitarem
+cotar o objeto com preço igual ao do adjudicatário antecederão aqueles que
+mantiverem sua proposta original.
+8.13. A habilitação dos licitantes que comporão o cadastro de reserva será efetuada quando
+houver necessidade de contratação dos licitantes remanescentes, nas seguintes
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+hipóteses:
+8.13.1. quando o licitante vencedor não assinar a ata de registro de preços no prazo e
+nas condições estabelecidos no edital; ou
+8.13.2. quando houver o cancelamento do registro do fornecedor.
+9. DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+9.1. Comete infração administrativa, nos termos do art. 155 da Lei nº 14.133/2021, o
+licitante/contratado que:
+9.1.1. Dar causa à inexecução parcial do contrato (art. 155, inciso I):
+9.1.1.1. Descumprimento parcial das obrigações contratuais sem causar grave dano
+à Administração, ao funcionamento dos serviços públicos ou ao interesse
+coletivo;
+9.1.2. Dar causa à inexecução parcial do contrato com grave dano (art. 155, inciso II):
+9.1.2.1. Descumprimento parcial que cause grave dano à Administração, ao
+funcionamento dos serviços públicos ou ao interesse coletivo;
+9.1.3. Dar causa à inexecução total do contrato (art. 155, inciso III);
+9.1.4. Deixar de entregar a documentação exigida para o certame (art. 155, inciso IV):
+9.1.4.1. Não entregar qualquer documento que tenha sido solicitado pelo/a
+pregoeiro/a durante o certame;
+9.1.5. Não mantiver a proposta, salvo em decorrência de fato superveniente devidamente
+justificado (art. 155, inciso V):
+9.1.5.1. Não enviar a proposta adequada ao último lance ofertado ou após a
+negociação;
+9.1.5.2. Recusar-se a enviar o detalhamento da proposta quando exigível;
+9.1.5.3. Pedir para ser desclassificado quando encerrada a etapa competitiva;
+9.1.5.4. Deixar de apresentar amostra;
+9.1.5.5. Apresentar proposta ou amostra em desacordo com as especificações do
+edital;
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+9.1.6. Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta (art.
+155, inciso VI);
+9.1.7. Ensejar o retardamento da execução ou da entrega do objeto da licitação sem
+motivo justificado (art. 155, inciso VII):
+9.1.7.1. Recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de
+preço, ou a aceitar ou retirar o instrumento equivalente no prazo estabelecido
+pela Administração;
+9.1.8. Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução do contrato (art. 155, inciso
+VIII);
+9.1.9. Fraudar a licitação ou praticar ato fraudulento na execução do contrato (art. 155,
+inciso IX);
+9.1.10. Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza (art.
+155, inciso X):
+9.1.10.1. Agir em conluio ou em desconformidade com a lei;
+9.1.10.2. Induzir deliberadamente a erro no julgamento;
+9.1.10.3. Apresentar amostra falsificada ou deteriorada;
+9.1.11. Praticar atos ilícitos com vistas a frustrar os objetivos da licitação (art. 155, inciso
+XI);
+9.1.12. Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013
+(art. 155, inciso XII).
+9.2. Com fulcro no art. 156 da Lei nº 14.133/2021, a Administração poderá, garantida a
+prévia defesa, aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem
+prejuízo das responsabilidades civil e criminal:
+9.2.1. Advertência;
+9.2.2. Multa;
+9.2.3. Impedimento de licitar e contratar;
+9.2.4. Declaração de inidoneidade para licitar ou contratar.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+9.3. Na aplicação das sanções serão considerados os critérios estabelecidos no art. 156,
+§1º, da Lei nº 14.133/2021:
+9.3.1. A natureza e a gravidade da infração cometida;
+9.3.2. As peculiaridades do caso concreto;
+9.3.3. As circunstâncias agravantes ou atenuantes;
+9.3.4. Os danos que dela provierem para a Administração Pública;
+9.3.5. A implantação ou o aperfeiçoamento de programa de integridade, conforme
+normas e orientações dos órgãos de controle.
+9.4. A multa será aplicada conforme a classificação de gravidade da infração, com
+percentuais fixos incidentes sobre o valor do contrato licitado, devendo ser recolhida no
+prazo máximo de 10 (dez) dias úteis, a contar da comunicação oficial:
+9.4.1. INFRAÇÕES LEVES - Multa de 10% (dez por cento):
+•
+
+Item 9.1.1: Inexecução parcial do contrato sem grave dano (art. 155, I);
+
+9.4.2. INFRAÇÕES MÉDIAS - Multa de 15% (quinze por cento):
+•
+
+Item 9.1.4: Deixar de entregar a documentação exigida (art. 155, IV);
+
+•
+
+Item 9.1.5: Não manutenção da proposta (art. 155, V);
+
+•
+
+Item 9.1.6: Não celebração do contrato ou não entrega de documentação para
+contratação (art. 155, VI);
+
+•
+
+Item 9.1.7: Retardamento injustificado (art. 155, VII).
+
+9.4.3. INFRAÇÕES GRAVES - Multa de 20% (vinte por cento):
+•
+
+Item 9.1.2: Inexecução parcial do contrato com grave dano (art. 155, II);
+
+•
+
+Item 9.1.3: Inexecução total do contrato (art. 155, III).
+
+9.4.4. INFRAÇÕES GRAVÍSSIMAS - Multa de 30% (trinta por cento):
+• Item 9.1.8: Documentação ou declaração falsa (art. 155, VIII);
+• Item 9.1.9: Fraude na licitação (art. 155, IX);
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+• Item 9.1.10: Comportamento inidôneo ou fraude (art. 155, X);
+• Item 9.1.11: Atos ilícitos para frustrar objetivos da licitação (art. 155, XI);
+• Item 9.1.12: Atos lesivos da Lei Anticorrupção (art. 155, XII).
+9.5. As sanções de advertência, impedimento de licitar e contratar e declaração de
+inidoneidade para licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à
+penalidade de multa.
+9.6. Para infrações gravíssimas (itens 9.1.8 a 9.1.12), a reabilitação do sancionado poderá
+ser condicionada à implantação ou aperfeiçoamento de programa de integridade pelo
+responsável.
+9.7. As infrações relacionadas à execução contratual (itens 9.1.1 a 9.1.3) serão apuradas
+durante a vigência do contrato, enquanto as demais infrações (itens 9.1.4 a 9.1.12)
+podem ser identificadas durante o processo licitatório ou execução contratual, conforme
+o caso.
+9.8. Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para
+licitar ou contratar, cuja duração observará o prazo previsto no art. 156, §5º, da Lei n.º
+14.133/2021:
+9.8.1. Em decorrência da prática das infrações gravíssimas dispostas nos itens 9.1.8
+(documentação/declaração falsa), 9.1.9 (fraude na licitação), 9.1.10
+(comportamento inidôneo), 9.1.11 (atos ilícitos para frustrar a licitação) e 9.1.12
+(atos lesivos da Lei Anticorrupção);
+9.8.2. Em decorrência das infrações graves dispostas nos itens 9.1.2 (inexecução parcial
+com grave dano) e 9.1.3 (inexecução total), que justifiquem a imposição de
+penalidade mais grave que a sanção de impedimento de licitar e contratar;
+9.8.3. Em decorrência das infrações leves e médias dispostas nos itens 9.1.1
+(inexecução parcial sem grave dano), 9.1.4 (não entrega de documentação), 9.1.5
+(não manutenção da proposta), 9.1.6 (não celebração do contrato) e 9.1.7
+(retardamento injustificado), quando as circunstâncias do caso concreto, a
+natureza e a gravidade da infração, as circunstâncias agravantes e os danos
+causados à Administração justifiquem a imposição de penalidade mais grave que a
+sanção de impedimento de licitar e contratar.
+9.9. A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de
+preço, ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+Administração, caracterizará o descumprimento total da obrigação assumida e o
+sujeitará às penalidades e à imediata perda da garantia de proposta em favor do
+Município, nos termos do art. 168, §4º do Decreto Municipal nº 11.001/2023.
+9.10. A apuração de responsabilidade relacionada às sanções de impedimento de licitar e
+contratar e de declaração de inidoneidade para licitar ou contratar demandará a
+instauração de processo de responsabilização a ser conduzido por comissão composta
+por 2 (dois) ou mais servidores estáveis, que avaliará fatos e circunstâncias conhecidos
+e intimará o licitante ou o adjudicatário para, no prazo de 15 (quinze) dias úteis, contado
+da data de sua intimação, apresentar defesa escrita e especificar as provas que
+pretenda produzir.
+9.11. Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de
+advertência, multa e impedimento de licitar e contratar, contado da data da intimação, o
+qual será dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a
+reconsiderar no prazo de 5 (cinco) dias úteis, encaminhará o recurso com sua
+motivação à autoridade superior, que deverá proferir sua decisão no prazo máximo de
+20 (vinte) dias úteis, contado do recebimento dos autos.
+9.12. Caberá a apresentação de pedido de reconsideração da aplicação da sanção de
+declaração de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis,
+contado da data da intimação, e decidido no prazo máximo de 20 (vinte) dias úteis,
+contado do seu recebimento.
+9.13. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+recorrida até que sobrevenha decisão final da autoridade competente.
+9.14. A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a
+obrigação de reparação integral dos danos causados.
+10. DA ATA DE REGISTRO DE PREÇOS
+10.1. Homologado o resultado da licitação, o licitante mais bem classificado terá o prazo de 5
+(cinco) dias úteis, contados a partir da data de sua convocação, para assinar a Ata de
+Registro de Preços, sob pena de decadência do direito à contratação, sem prejuízo das
+sanções previstas na Lei nº 14.133/2021.
+10.1.1. O prazo de convocação poderá ser prorrogado uma vez, por igual período,
+mediante solicitação do licitante mais bem classificado ou do fornecedor
+convocado, desde que:
+I – a solicitação seja devidamente justificada e apresentada dentro do prazo; e
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+II – a justificativa apresentada seja aceita pela Administração.
+10.2. A ata de registro de preços será assinada por meio de assinatura digital e
+disponibilizada no sistema de registro de preços.
+10.3. Serão formalizadas tantas Atas de Registro de Preços quantas forem necessárias para
+o registro de todos os itens constantes no Termo de Referência, com a indicação do
+licitante vencedor, a descrição do(s) item(ns), as respectivas quantidades, preços
+registrados e demais condições.
+10.4. O preço registrado, com a indicação dos fornecedores, será divulgado no PNCP e no
+sítio eletrônico oficial do Município e disponibilizado durante a vigência da ata de
+registro de preços.
+10.5. A existência de preços registrados implicará compromisso de fornecimento nas
+condições estabelecidas, mas não obrigará a Administração a contratar, facultada a
+realização de licitação específica para a aquisição pretendida, desde que devidamente
+justificada.
+10.6. Na hipótese de o convocado não assinar a ata de registro de preços no prazo e nas
+condições estabelecidas, fica facultado à Administração convocar os licitantes
+remanescentes do cadastro de reserva, na ordem de classificação, para fazê-lo em
+igual prazo e nas condições propostas pelo primeiro classificado.
+10.7. Após a assinatura da ata de registro de preços as contratações futuras serão
+formalizadas por meio da emissão de respectivas notas de empenho, as quais
+substituirão o instrumento de contrato, sendo o adjudicatário convocado para, no prazo
+de 5 (cinco) dias úteis, atestar o recebimento ou retirar o referido documento.
+11. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+11.1. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na
+aplicação da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis
+antes da data da abertura do certame.
+11.2. A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio
+eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à
+data da abertura do certame.
+11.3. A impugnação e o pedido de esclarecimento poderão ser realizados por forma
+eletrônica, através de protocolo eletrônico oficial utilizado no âmbito da Administração
+Municipal, conforme disposto no art. 174 do Decreto Municipal nº 11.00.1/2021.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+11.3.1. O protocolo eletrônico pode ser acessado no sítio eletrônico do Município,
+www.piraquara.pr.gov.br, no link “SERVIÇOS ON-LINE” – “Carta de Serviços” o
+qual deve ser pesquisado como “impugnação” ou “esclarecimento”, ou por meio
+do link: https://rb.gy/7mqvs1, ou código QR:
+
+11.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no
+certame.
+11.5. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser
+motivada pelo agente de contratação, nos autos do processo de licitação.
+11.6. Acolhida a impugnação, será definida e publicada nova data para a realização do
+certame.
+12. DAS DISPOSIÇÕES GERAIS
+12.1. Será divulgada ata da sessão pública no sistema eletrônico.
+12.2. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a
+realização do certame na data marcada, a sessão será automaticamente transferida
+para o primeiro dia útil subsequente, no mesmo horário anteriormente estabelecido,
+desde que não haja comunicação em contrário, pelo Pregoeiro.
+12.3. Todas as referências de tempo no Edital, no aviso e durante a sessão pública
+observarão o horário de Brasília - DF.
+12.4. A homologação do resultado desta licitação não implicará direito à contratação.
+12.5. As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o interesse
+da Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+12.6. Os licitantes assumem todos os custos de preparação e apresentação de suas
+propostas e a Administração não será, em nenhum caso, responsável por esses custos,
+independentemente da condução ou do resultado do processo licitatório.
+12.7. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia
+do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de
+expediente na Administração.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+12.8. O desatendimento de exigências formais não essenciais não importará o afastamento
+do licitante, desde que seja possível o aproveitamento do ato, observados os princípios
+da isonomia e do interesse público.
+12.9. Em caso de divergência entre disposições deste Edital e de seus anexos ou demais
+peças que compõem o processo, prevalecerá as deste Edital.
+12.10. O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de
+Contratações Públicas (PNCP) e endereço eletrônico www.piraquara.pr.go.br, no link
+“licitações”.
+12.11. Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+12.11.1. ANEXO I – Termo de Referência
+12.11.1.1. ANEXO I do Termo de Referência – Planilha de custos
+12.11.2. ANEXO II – Minuta da Ata de Registro de Preços
+
+Piraquara, 01 de dezembro de 2026.
+
+Daisy Cristine Batista Brudeck Artigas
+Secretária Municipal de Administração
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+UASG 987769
+
+PREFEITURA MUNICIPAL DE PIRAQUARA - PR
+
+Termo de Referência 58/2026
+Informações Básicas
+Número do
+artefato
+
+UASG
+
+58/2026
+
+987769-PREFEITURA MUNICIPAL DE PIRAQUARA - MAIARA DE ALMEIDA REIS
+PR
+SCARANTE
+
+Editado por
+
+Atualizado em
+01/12/2026 13:13 (v
+0.14)
+
+Status
+CONCLUIDO
+
+Outras informações
+Categoria
+
+Número da Contratação
+
+II - compra, inclusive por encomenda/Bens de consumo
+
+Processo Administrativo
+33.691/2026
+
+1. TERMO DE REFERÊNCIA
+MUNICÍPIO DE PIRAQUARA
+Processo Administrativo nº 33.691 /2026
+1. CONDIÇÕES GERAIS DA AQUISIÇÃO
+1.1. Aquisição de lanches e bebidas, nos termos da tabela abaixo, conforme condições,
+quantidades e exigências estabelecidas neste instrumento.
+Grupos destinados à ampla concorrência correspondente a COTA PRINCIPAL de 75% (setenta e cinco por cento).
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+KIT LANCHE 01
+
+CAT MAT
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO DO
+KIT
+
+VALOR TOTAL
+DO KIT
+
+Alimento Semipronto Ou Pronto.
+Tipo: Kit Lanche. Ingredientes
+Principais: Chá Preto, Leite
+Integral, Café, Bolo Doce.
+Ingredientes Adicionais: Torta,
+Mini Sanduiche. Sachê De Açúcar.
+Ingrediente Opcional: Sachê De
+Adoçante Em Pó.
+Complemento: Kit composto por:
+CHÁ PRETO – 200 ml de bebida
+coada com água, pronta para
+consumo. Tipo preparo: pode ser
+
+1 de 33
+
+quente ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite integral
+quente, pronto para o consumo.
+CAFÉ – 200 ml de bebida quente
+coada com água, pronta para o
+consumo.
+
+1
+
+02 fatias de BOLO DOCE Sabores opcionais: toalha felpuda,
+chocolate, laranja e cenoura. Peso:
+50 gramas por unidade (Variação
+5% para mais ou menos). Os
+sabores
+serão
+definidos
+no
+momento do pedido.
+
+640806
+
+Unidade
+
+20.940
+
+R$ 18,13
+
+R$ 379.642,20
+
+02 fatias de TORTA SALGADA em
+pedaços - Sabores opcionais:
+sardinha, frango, milho, palmito,
+queijo e presunto. Peso: 50 gramas
+por unidade (Variação 5% para mais
+ou menos). Os sabores serão
+definidos no momento do pedido.
+02 un. de MINI SANDUICHE Composição: 01 un. de pão de leite
+de 15 gr, 01 fatia de queijo tipo
+mussarela e 01 fatia de presunto.
+02 un. sachê de AÇÚCAR - Tipo
+refinado, granulado, origem vegetal,
+sacarose
+de
+cana-de-açúcar.
+Embalado em sache com 05 ou 06
+gramas.
+02 un sachê de ADOÇANTE EM
+PÓ
+composição:
+Lactose,
+edulcorantes,
+sucralose
+e
+acesulfame
+de
+potássio
+e
+antiumectante dióxido de silício.
+Embalado em sache com 05 ou 06
+gramas.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+KIT LANCHE 03
+
+CAT MAT
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+DO KIT
+
+VALOR TOTAL DO
+KIT
+
+Alimento
+Semipronto
+Ou
+Pronto.
+Tipo: Kit Lanche.
+Ingredientes Principais: Chá
+Preto, Leite Integral, Café.
+Ingredientes
+Adicionais:
+Biscoito Amanteigado, Pão De
+Queijo, Carolina, Emp.
+
+2 de 33
+
+Ingrediente Opcional: Sachê De
+Açúcar, Sachê De Adoçante Em
+Pó.
+Apresentação: Embalado E
+Acompanhado De Guardanapo.
+Complemento: Kit composto por:
+CHÁ PRETO – 200 ml de bebida
+coada com água, pronta para
+consumo. Tipo preparo: pode ser
+quente ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite integral
+quente, pronto para o consumo.
+CAFÉ – 200 ml de bebida quente
+coada com água, pronta para o
+consumo.
+02
+un.
+BISCOITO
+AMANTEIGADO
+–
+Tipo
+fabricação
+caseira.
+Sabores
+opcionais: chocolate, banana e
+canela ou baunilha com 15
+gramas por unidade, podendo
+variar 5% para mais ou menos. Os
+sabores serão definidos no
+momento do pedido.
+2
+
+02 un. de PÃO DE QUEIJO –
+gramatura de 25 gramas cada
+unidade (podendo variar 5% para
+mais ou menos).
+
+641622
+
+Unidade
+
+8.813
+
+R$ 29,35
+
+R$ 258.661,55
+
+02 un. de DOCE CAROLINA peso unitário: 70 gr (podendo
+variar 5% para mais ou para
+menos). Sabores de Recheio:
+brigadeiro ou doce de leite. Os
+sabores serão definidos no
+momento do pedido.
+01 un. EMPADA – Opções de
+Recheio: frango desfiado e
+temperado ou palmito. Peso
+unitário 100 gr. (podendo variar
+5% para mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+TORTA QUICHE – Recheio:
+frango desfiado e temperado ou
+palmito e queijo. Peso: 100 gr.
+(podendo variar 5% para mais ou
+menos). Os sabores serão
+definidos no momento do pedido.
+2 un. sachê de AÇÚCAR - Tipo
+refinado,
+granulado,
+origem
+vegetal, sacarose de cana-deaçúcar. Embalado em sachê com
+05 ou 06 gramas.
+02 un. sachê de ADOÇANTE EM
+PÓ - composição: lactose,
+
+3 de 33
+
+edulcorantes,
+sucralose
+e
+acesulfame de potássio e
+antiumectante dióxido de silício.
+Embalado em sachê com 05 ou
+06 gramas.
+
+Grupos destinados à participação EXCLUSIVA de ME, EPP e MEI correspondente a cota reservada
+correspondente a 25% ( vinte e cinco por cento ) , sem prejuízo da sua participação na cota principal.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+KIT LANCHE 01
+
+CAT MAT
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO DO
+KIT
+
+VALOR TOTAL
+DO KIT
+
+Unidade
+
+6.980
+
+R$ 18,13
+
+R$ 126.547,40
+
+Alimento Semipronto Ou Pronto.
+Tipo: Kit Lanche. Ingredientes
+Principais: Chá Preto, Leite
+Integral, Café, Bolo Doce.
+Ingredientes Adicionais: Torta,
+Mini Sanduiche. Sachê De Açúcar.
+Ingrediente Opcional: Sachê De
+Adoçante Em Pó.
+Complemento: Kit composto por:
+CHÁ PRETO – 200 ml de bebida
+coada com água, pronta para
+consumo. Tipo preparo: pode ser
+quente ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite integral
+quente, pronto para o consumo.
+CAFÉ – 200 ml de bebida quente
+coada com água, pronta para o
+consumo.
+
+3
+
+02 fatias de BOLO DOCE Sabores opcionais: toalha felpuda,
+chocolate, laranja e cenoura. Peso:
+50 gramas por unidade (Variação
+5% para mais ou menos). Os
+sabores
+serão
+definidos
+no
+momento do pedido.
+
+640806
+
+02 fatias de TORTA SALGADA em
+pedaços - Sabores opcionais:
+sardinha, frango, milho, palmito,
+queijo e presunto. Peso: 50 gramas
+por unidade (Variação 5% para mais
+ou menos). Os sabores serão
+definidos no momento do pedido.
+02 un. de MINI SANDUICHE Composição: 01 un. de pão de leite
+de 15 gr, 01 fatia de queijo tipo
+mussarela e 01 fatia de presunto.
+02 un. sachê de AÇÚCAR - Tipo
+refinado, granulado, origem vegetal,
+
+4 de 33
+
+sacarose
+de
+cana-de-açúcar.
+Embalado em sache com 05 ou 06
+gramas.
+02 un sachê de ADOÇANTE EM
+PÓ
+composição:
+Lactose,
+edulcorantes,
+sucralose
+e
+acesulfame
+de
+potássio
+e
+antiumectante dióxido de silício.
+Embalado em sache com 05 ou 06
+gramas.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+KIT LANCHE 03
+
+CAT MAT
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+DO KIT
+
+VALOR TOTAL DO
+KIT
+
+Unidade
+
+2.937
+
+R$ 29,35
+
+R$ 86.200,95
+
+Alimento
+Semipronto
+Ou
+Pronto.
+Tipo: Kit Lanche.
+Ingredientes Principais: Chá
+Preto, Leite Integral, Café.
+Ingredientes
+Adicionais:
+Biscoito Amanteigado, Pão De
+Queijo, Carolina, Emp.
+Ingrediente Opcional: Sachê De
+Açúcar, Sachê De Adoçante Em
+Pó.
+Apresentação: Embalado E
+Acompanhado De Guardanapo.
+Complemento: Kit composto por:
+CHÁ PRETO – 200 ml de bebida
+coada com água, pronta para
+consumo. Tipo preparo: pode ser
+quente ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite integral
+quente, pronto para o consumo.
+CAFÉ – 200 ml de bebida quente
+coada com água, pronta para o
+consumo.
+02
+un.
+BISCOITO
+AMANTEIGADO
+–
+Tipo
+fabricação
+caseira.
+Sabores
+opcionais: chocolate, banana e
+canela ou baunilha com 15
+gramas por unidade, podendo
+variar 5% para mais ou menos. Os
+sabores serão definidos no
+momento do pedido.
+
+4
+
+02 un. de PÃO DE QUEIJO –
+gramatura de 25 gramas cada
+unidade (podendo variar 5% para
+mais ou menos).
+641622
+
+5 de 33
+
+02 un. de DOCE CAROLINA peso unitário: 70 gr (podendo
+variar 5% para mais ou para
+menos). Sabores de Recheio:
+brigadeiro ou doce de leite. Os
+sabores serão definidos no
+momento do pedido.
+01 un. EMPADA – Opções de
+Recheio: frango desfiado e
+temperado ou palmito. Peso
+unitário 100 gr. (podendo variar
+5% para mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+TORTA QUICHE – Recheio:
+frango desfiado e temperado ou
+palmito e queijo. Peso: 100 gr.
+(podendo variar 5% para mais ou
+menos). Os sabores serão
+definidos no momento do pedido.
+2 un. sachê de AÇÚCAR - Tipo
+refinado,
+granulado,
+origem
+vegetal, sacarose de cana-deaçúcar. Embalado em sachê com
+05 ou 06 gramas.
+02 un. sachê de ADOÇANTE EM
+PÓ - composição: lactose,
+edulcorantes,
+sucralose
+e
+acesulfame de potássio e
+antiumectante dióxido de silício.
+Embalado em sachê com 05 ou
+06 gramas.
+
+Grupos destinados à participação exclusiva à ME e EPP em razão do valor não ultrapassar R$ 80.000,00, exclusiva para as
+empresas enquadradas como Microempresa – ME e Empresa de Pequeno Porte – EPP, inclusive Microempreendedores
+Individuais – MEI, nos termos da Lei Complementar n.º 123/2006.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+KIT LANCHE 02
+
+CAT MAT
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO DO
+KIT
+
+VALOR TOTAL
+DO KIT
+
+Unidade
+
+4.160
+
+R$ 10,44
+
+R$ 43.430,40
+
+Alimento Semipronto Ou Pronto.
+Tipo: Kit Lanche. Ingredientes
+Principais: Fruta, Néctar De Fruta,
+Sanduiche.
+Complemento: Kit composto por: 01
+FRUTA – Opções: Banana, maçã
+ou laranja. Definida no momento do
+pedido.
+
+5
+
+01 NECTAR DE FRUTA 200 ml –
+Composição: Água, polpa da fruta,
+açúcar, acidulante: ácido cítrico INS
+330, antioxidante: ácido ascórbico
+INS 300, vitamina C
+e
+conservadores, em
+embalagem
+cartonada asséptica (com canudo)
+
+640805
+
+6 de 33
+
+de 200 ml. Sabores: abacaxi,
+laranja, morango, uva ou maracujá.
+O sabor será definido no momento
+do pedido.
+01
+SANDUICHE
+Composição:
+Pão Frances com
+peso aproximado de 50 gr, podendo
+variar com 5% para mais ou menos,
+01 fatia de queijo tipo mussarela e
+01 fatia de presunto, com margarina.
+
+GRUPO
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+641621
+
+Kg
+
+250
+
+R$ 52,21
+
+R$ 13.052,50
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Código
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+Bolo Alimentício. Sabor: Variado.
+Tipo: Com Recheio. Prazo
+Validade: 48 Horas.
+6
+
+GRUPO
+
+Complemento: BOLO DE FRUTAS com massa de pão de ló branco.
+Recheio: Creme de confeiteiro,
+abacaxi, pêssego, morango. (as
+frutas podem ser em compota ou
+frescas). Cobertura de chantilly.
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+Bolo Alimentício. Sabor: Variado.
+Tipo: Com Recheio. Prazo
+Validade: 48 Horas.
+7
+
+GRUPO
+
+Complemento:
+BOLO
+DOIS
+AMORES - com massa de pão de ló
+branco e preto. Recheio: Brigadeiro
+branco e brigadeiro preto. Cobertura
+de chantilly.
+
+641621
+
+Kg
+
+250
+
+R$ 59,35
+
+R$ 14.837,50
+
+ESPECIFICAÇÃO
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+CAT SER
+
+Fornecimento de Refeições
+Lanches / Salgados / Doces
+
+/
+
+7 de 33
+
+8
+
+GRUPO
+
+Complemento:
+CACHORRO
+QUENTE - pão de leite (50 gr.), com
+salsicha picada ao molho de tomate
+refogado
+e
+batata
+palha.
+Embalagem
+individual
+plástica
+própria para cachorro quente. O
+cachorro quente deverá ter completo
+150 gr. por unidade, podendo variar
+com 5% para mais ou menos.
+
+ESPECIFICAÇÃO
+
+3697
+
+Unidade
+
+1.500
+
+R$ 6,50
+
+R$ 9.750,00
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+610522
+
+Centena
+
+75
+
+R$ 81,15
+
+R$ 6.086,25
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+258319
+
+Centena
+
+75
+
+R$ 83,51
+
+R$ 6.263,25
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+CAT MAT
+
+Salgados
+Diversos.
+Tipo:
+Coxinha. Apresentação: Frito.
+Aplicação: Alimentação. Sabor:
+Frango.
+Peso:
+20
+G.
+Características Adicionais: Pronto
+Para Consumo.
+9
+
+Complemento: Feito com massa de
+farinha de trigo e caldo de galinha,
+recheado com carne de frango,
+empanada em farinha de rosca e
+frito. O peso pode variar em 5%
+para mais ou menos.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+Salgados
+Diversos.
+Tipo:
+Coquetel. Tamanho: Pequeno.
+Aplicação: Alimentação. Sabor:
+Queijo.
+
+10
+
+GRUPO
+
+Complemento:
+BOLINHA
+DE
+QUEIJO - Feito com massa de
+farinha de trigo, recheado com
+queijo, empanada em farinha de
+rosca e frito, com 20 gramas a
+unidade podendo variar com 5%
+para mais ou menos.
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+8 de 33
+
+Salgados Diversos. Tipo: Rissole.
+Apresentação: Frito. Aplicação:
+Alimentação. Sabor: Carne. Peso:
+20 G. Características Adicionais:
+Pronto Para Consumo.
+11
+
+Complemento: Feito com massa de
+farinha de trigo e caldo de galinha,
+recheado com carne bovina moída,
+em forma de envelope, empanado
+em farinha de rosca e frito. O peso
+pode variar em 5% para mais ou
+menos.
+
+461970
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+Centena
+
+75
+
+R$ 81,15
+
+R$ 6.086,25
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Unidade
+
+75
+
+R$ 83,44
+
+R$ 6.258,00
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Unidade
+
+75
+
+R$ 84,20
+
+R$ 6.315,00
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+CAT MAT
+
+12
+
+Doce
+confeitado.
+Tipo:
+Casadinho.
+Peso: 15 G.
+Ingredientes: Leite Condensado,
+Margarina, Chocolate Em Pó.
+Características
+Adicionais:
+Recoberto Com Açúcar Refinado.
+
+641607
+
+Complemento: O peso pode variar
+em 5% para mais ou menos.
+Unidade de fornecimento: centena.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+CAT MAT
+
+Doce confeitado. Tipo: Brigadeiro.
+Peso: 15 G. Características
+Adicionais:
+Cobertura
+De
+Chocolate Granulado.
+
+13
+
+Complemento: Produzido com leite
+condensado, chocolate em pó e
+margarina, envolto em granulado
+sabor chocolate. O peso pode variar
+em 5% para mais ou menos.
+Unidade de fornecimento: centena.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+641604
+
+Código
+
+9 de 33
+
+CAT MAT
+
+14
+
+Doce confeitado. Tipo: Beijinho.
+Peso: 15 G. Ingredientes: leite
+condensado, margarina, coco
+ralado.
+Características
+Adicionais: Recoberto com coco
+ralado e cravo da índia.
+
+641602
+
+Unidade
+
+75
+
+R$ 84,20
+
+R$ 6.315,00
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+641601
+
+Kg
+
+200
+
+R$ 67,00
+
+R$ 13.400,00
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Kg
+
+200
+
+R$ 56,00
+
+R$ 11.200,00
+
+Complemento: O peso pode variar
+em 5% para mais ou menos.
+Unidade de fornecimento: centena.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+15
+
+Doce confeitado. Tipo: Mousse de
+chocolate. Ingredientes: Leite
+Condensado, Creme De Leite sem
+soro, chocolate. Características
+Adicionais:
+Embalagem
+Descartável
+Pronta
+Para
+Consumo.
+Complemento:
+sobremesa
+produzida com chocolate em pó,
+leite condensado, creme de leite
+sem soro e gelatina sem sabor.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+16
+
+Doce confeitado. Tipo: Mousse de
+maracujá.
+Ingredientes: Leite
+Condensado, Creme De Leite sem
+soro, Suco de. Características
+Adicionais:
+Embalagem
+Descartável.
+Pronta
+Para
+Consumo.
+
+641600
+
+Complemento: sobremesa produzida
+com suco de maracujá, leite
+condensado, creme de leite sem
+soro e gelatina de maracujá.
+
+10 de 33
+
+GRUPO
+
+17
+
+ESPECIFICAÇÃO
+
+Alimento Semipronto Ou Pronto.
+Tipo:
+Salada
+De
+Frutas.
+Ingredientes Principais: Banana,
+Maçã,
+Laranja,
+Mamão.
+Característica
+Adicional:
+Embalagem Descartável, Porção
+Individual,
+Com
+Tampa.
+Apresentação:
+Pronto
+Para
+Consumo.
+
+Código
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+CAT MAT
+
+UNIDADE
+DE MEDIDA
+
+641869
+
+Unidade
+
+1.500
+
+R$ 6,36
+
+R$ 9.540,00
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Kg
+
+200
+
+R$ 48,00
+
+R$ 9.600,00
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Caixa
+
+500
+
+R$ 8,58
+
+R$ 4.290,00
+
+Complemento: sobremesa individual
+acondicionada em pote plástico com
+tampa. Peso: 150gr.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+18
+
+Doce confeitado. Tipo: Pudim.
+Ingredientes: Leite Condensado,
+Leite,
+Ovos,
+Açúcar.
+Características
+Adicionais:
+Embalagem Descartável Pronta
+Para Consumo.
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+641599
+
+Código
+CAT MAT
+
+Suco. Apresentação: Líquido.
+Sabor: Variado. Tipo: Natural.
+Características Adicionais: Pronto
+Para Consumo E Embalagem Tipo
+Longa Vida.
+19
+
+Complemento: NÉCTAR SUCO DE
+FRUTA, composto por água, suco
+concentrado, açúcar, aroma natural,
+acidulante ácido cítrico. Opções de
+sabores: abacaxi, laranja, morango,
+uva e maracujá. O(s) sabor(es) será
+(ão) definido(s) no momento do
+pedido.
+
+314238
+
+1L
+
+11 de 33
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Garrafa 2
+litros
+
+500
+
+R$ 9,21
+
+R$ 4.605,00
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+217784
+
+Garrafa 2
+litros
+
+500
+
+R$ 9,98
+
+R$ 4.990,00
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+Garrafa 2
+litros
+
+300
+
+R$ 10,82
+
+R$ 3.246,00
+
+GRUPO
+ESPECIFICAÇÃO
+
+Código
+CAT MAT
+
+Refrigerante.
+Material:
+Água
+Gasosa/Xarope. Sabor: Guaraná.
+
+20
+
+GRUPO
+
+Complemento: composto de água
+gaseificada, açúcar, extrato de
+guaraná, acidulante ácido cítrico,
+conservadores: benzoato de sódio e
+sorbato de potássio, aromatizante e
+corante caramelo IV. Não conter
+glúten.
+
+ESPECIFICAÇÃO
+
+217785
+
+Código
+CAT MAT
+
+Refrigerante.
+Material:
+Água
+Gasosa/Xarope. Sabor: Cola.
+21
+
+GRUPO
+
+Complemento: composto por água
+gaseificada, açúcar, extrato de noz
+de cola, cafeína, corante caramelo
+IV, acidulante INS 338 e aroma
+natural. Não conter glúten.
+
+ESPECIFICAÇÃO
+
+CAT MAT
+
+Refrigerante.
+Material: Água
+Gasosa/Xarope. Sabor: Cola.
+Características Adicionais: Sem
+Açúcar.
+22
+
+Complemento: ZERO AÇÚCAR,
+composto por água gaseificada,
+edulcorantes artificiais, extrato de
+noz de cola, cafeína, corante
+caramelo IV, acidulante INS 338 e
+aroma natural. Não conter glúten.
+
+347150
+
+12 de 33
+
+GRUPO
+
+ESPECIFICAÇÃO
+
+Código
+
+UNIDADE
+DE MEDIDA
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR TOTAL
+
+300
+
+R$ 9,54
+
+R$ 2.862,00
+
+CAT MAT
+
+Refrigerante.
+Material:
+Água
+Gasosa/Xarope. Sabor: Guaraná.
+Características Adicionais: Sem
+Açúcar.
+
+23
+
+Complemento: ZERO AÇÚCAR,
+composto por água gaseificada,
+edulcorantes artificiais, extrato de
+guaraná, acidulante ácido cítrico,
+conservadores: benzoato de sódio e
+sorbato de potássio, aromatizante e
+corante caramelo IV. Não conter
+glúten.
+
+TOTAL GERAL GLOBAL
+
+641598
+
+Garrafa 2
+litros
+
+R$ 1.033.179,25
+
+1.1.1. Os valores que compõem o total máximo dos grupos encontram-se previstos no
+ANEXO I – A do TERMO DE REFERÊNCIA – Planilha de Custos.
+1.1.2. A planilha contendo os valores unitários deve ser apresentada pelo vencedor,
+juntamente com a proposta escrita e readequada, obedecendo-se aos valores máximos
+individuais previstos no ANEXO I – A do TERMO DE REFERÊNCIA – Planilha de Custos.
+1.1.3. A participação nos grupos 5 a 23 é destinada exclusivamente às Microempresas e
+Empresas de Pequeno Porte, em razão do valor não ultrapassar R$ 80.000,000, nos termos
+do que determina o art. 48, inciso I, da Lei Complementar nº 123/2006.
+1.1.4. A participação nos grupos 3 e 4 é destinada exclusivamente às Microempresas e
+Empresas de Pequeno Porte, correspondendo a cota 25 % do quantitativo dos bens a
+serem adquiridos, conforme determina o art. 48, inciso III, da Lei Complementar nº 123
+/2006.
+1.1.4.1. Na hipótese de não haver vencedor para a cota reservada, esta poderá ser
+adjudicada ao vencedor da cota principal ou, diante de sua recusa, aos participantes
+remanescentes, desde que pratiquem o preço do primeiro colocado da cota principal.
+1.1.4.2. Se a mesma empresa vencer a cota reservada e a cota principal, a
+adjudicação das cotas deverá ocorrer pelo menor preço.
+1.1.4.3. Será dada a prioridade de aquisição aos produtos das cotas reservadas
+quando forem adjudicados para microempresas ou empresas de pequeno porte.
+1.2. A obtenção do benefício a que se refere os subitens anteriores fica limitada às
+microempresas e às empresas de pequeno porte que, no ano-calendário de realização da
+licitação, ainda não tenham celebrado contratos com a Administração Pública cujos valores
+somados extrapolem a receita bruta máxima admitida para fins de enquadramento como
+empresa de pequeno porte.
+1.3. Os bens objeto desta aquisição são caracterizados como comuns, conforme justificativa
+constante do Estudo Técnico Preliminar.
+1.4. Os itens desta aquisição não se enquadram como sendo bem de luxo, nos termos do que
+dispõe o Decreto Municipal nº 10.730/2023.
+
+13 de 33
+
+1.5. O prazo de vigência da ata de registro de preços será de 1 (um) ano, contado a partir do
+primeiro dia útil após a data da última assinatura inserta no documento, e poderá ser prorrogado,
+por igual período e mediante a anuência do adjudicatário, desde que comprovado que as
+condições e o preço permanecem vantajosos.
+1.5.1. No ato de prorrogação da vigência da ata de registro de preços poderá haver a
+renovação dos quantitativos registrados, até o limite do quantitativo original.
+1.5.2. O ato de prorrogação de vigência da ata deverá indicar expressamente o prazo de
+prorrogação e o quantitativo renovado.
+2. FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA AQUISIÇÃO
+2.1. A fundamentação da aquisição e de seus quantitativos encontra-se pormenorizada em tópico
+específico dos Estudos Técnicos Preliminares.
+2.2. A aquisição está prevista no Plano de Contratações Anual 2026 conforme detalhamento a
+seguir:
+I) ID PCA no PNCP: 76105675000167-0-000001/2026
+II) Data de publicação no PNCP: 12/05/2025
+III)
+Classe/Grupo: 8960 - BEBIDAS NÃO ALCOÓLICAS; 632 - SERVIÇOS DE
+FORNECIMENTO DE COMIDA.
+IV) Identificador da futura aquisição: 987769-127/2026
+V) DFD nº: 284/2025
+3. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA DO OBJETO
+E ESPECIFICAÇÃO DO PRODUTO
+3.1. A descrição da solução como um todo encontra-se pormenorizada em tópico específico dos
+Estudos Técnicos Preliminares.
+4. REQUISITOS DA CONTRATAÇÃO
+4.1. A contratação deverá observar os seguintes requisitos:
+4.2. Não será admitida a subcontratação do objeto contratual.
+4.3. Não haverá exigência da garantia da contratação dos artigos 96 e seguintes da Lei nº 14.133
+/2021, pelas razões constantes do Estudo Técnico Preliminar.
+5. ESPECIFICAÇÕES TÉCNICAS E EXECUÇÃO DO OBJETO
+5.1. Assegurar que o armazenamento, transporte e entrega dos alimentos ocorram em
+condições adequadas de tempo e temperatura, de modo a não comprometer sua qualidade
+higiênico-sanitária, preservando as características da embalagem e a qualidade físico-química,
+microbiológica e microscópica dos produtos;
+5.2. Fornecer os alimentos dentro do prazo de validade e em conformidade com a legislação
+sanitária vigente, regulamentos técnicos de identidade e qualidade expedidos pelos órgãos
+competentes e com a RDC nº 727, de 01 de julho de 2022;
+
+14 de 33
+
+5.3. Entregar os produtos em embalagens apropriadas e de forma que possam ser servidos
+diretamente aos consumidores, sem qualquer intervenção, com temperatura própria para o
+consumo imediato.
+5.4. Garantir que as bebidas sejam entregues na temperatura adequada ao consumo, sendo
+sucos e refrigerantes gelados. Chá, café e leite, deverão ser entregues quentes (caso contrário
+será especificado no momento da solicitação) e prontos para o consumo, acondicionados em
+garrafas térmicas devidamente identificadas, que mantenham a temperatura, com sistema de
+bomba de pressão.
+5.5. Disponibilizar, em sistema de empréstimo e sem custo adicional, as garrafas térmicas
+necessárias ao acondicionamento das bebidas quentes dos Kits Lanches 01 e 03, promovendo
+sua posterior retirada no local e data ajustados;
+5.6. O Kit Lanche 2 poderá ser solicitado de forma individual ou em embalagens coletivas,
+conforme critério da Administração. Quando solicitados de forma individual, deverão seguir os
+seguintes padrões de acondicionamento:
+Kit Completo: Os itens deverão ser reunidos em embalagem externa de plástico atóxico,
+resistente e lacrada.
+Sanduíche: Embalado individualmente em plástico transparente e atóxico.
+Fruta: Higienizada, de primeira qualidade (sem lesões ou manchas), embalada individualmente
+em plástico transparente e vedado.
+Néctar de Fruta (200ml): Em sua embalagem cartonada asséptica original, acompanhado de
+canudo.
+Guardanapo de papel medindo aproximadamente 21x22 cm, com 04 dobras: 3 (três)
+unidades.
+5.7. Os kits lanches 1 e 3 deverão ser fornecidos em formato de embalagens coletivas (em
+formato para consumo coletivo), devendo os produtos ser entregues devidamente
+acondicionados em bandejas ou caixas organizadoras apropriadas.
+5.8. Fornecer os materiais descartáveis de acordo com o tipo de kit lanche solicitado, tais como:
+5.8.1. Copo – Plástico descartável, 180 ml, tipo estriado, confeccionado em polipropileno ou
+poliestireno atóxico (no mínimo 01 unidade por pessoa para os kits 1 e 3).
+5.8.2. Guardanapo – em papel, medindo aproximadamente 21x22 cm, com 04 dobras, de
+alta qualidade, 100% fibras naturais, absorvente e macio. Para os kits lanches, o
+fornecimento deverá seguir proporção mínima de 3 (três) unidades por pessoa,
+considerando que cada kit lanche corresponde ao atendimento de 1 (uma) pessoa.
+5.8.3. Mexedor plástico - Mexedor de plástico apropriado para bebidas, tais como café, chá
+etc. Produzido em poliestireno convencional (cristal transparente), atóxico e apropriado para
+contato com alimentos, tamanho 09 cm, podendo variar em 5% para mais ou menos. (no
+mínimo 01 unidade por pessoa para os kits lanches que pedem açúcar e adoçante).
+5.9. Entregar açúcar e adoçante conforme solicitado nos kits, devendo informar na proposta a
+marca dos sachês de açúcar e adoçante, bem como do néctar de fruta e refrigerantes;
+5.10. Fornecer saladas de frutas embaladas individualmente em pote descartável com tampa,
+acompanhadas de colher pequena descartável;
+5.11. Preparar no dia do fornecimento os lanches fritos, não sendo aceitos produtos com excesso
+de gordura;
+
+15 de 33
+
+5.12. Entregar os produtos em conformidade com a descrição, quantidade, qualidade e valores
+licitados.
+5.13. Fornecer os sucos, bolos, biscoitos, doce (tipo carolina), frutas, tortas e empadas nos
+sabores definidos pela Contratante no momento da solicitação do pedido, dentre as opções
+descritas nos itens.
+6. ENTREGA
+6.1. As entregas serão realizadas de forma parcelada e sob demanda, na data, local e horário
+estabelecido pelo município, de acordo com a necessidade, sendo a entrega dentro dos limites
+do Município de Piraquara.
+6.2. A solicitação dos itens ocorrerá com no mínimo 05 (cinco) dias úteis de antecedência da data
+estipulada para entrega, através do envio de Nota de Empenho via ofício eletrônico ou e-mail.
+6.3. Os produtos deverão ser entregues de segunda a sexta-feira, podendo ser eventualmente
+solicitados aos finais de semana em caso de eventos pontuais, no entanto, também será
+informado à contratada com no mínimo 05 (cinco) dias úteis de antecedência da data estipulada
+para entrega.
+6.4. O fornecimento poderá ser solicitado em vários períodos no mesmo dia (manhã, tarde e
+eventualmente à noite).
+6.5. Caso não seja possível a entrega na data assinalada, a empresa deverá comunicar as
+razões respectivas com pelo menos 02 (dois) dias úteis de antecedência para que qualquer pleito
+de prorrogação de prazo seja analisado, ressalvadas situações de caso fortuito e força maior.
+6.6. Os refrigerantes e néctares de frutas, deverão ser entregues com prazo de validade
+remanescente não inferior a 60 (sessenta) dias, contados da data da entrega. Os demais
+alimentos deverão ser entregues frescos, de modo a não comprometer sua qualidade, sabor e
+condições higiênico-sanitárias.
+6.7. PERIODICIDADE ESTIMADA DAS RETIRADAS
+6.7.1. Para a Secretaria Municipal Assistência Social - SMAS onde a demanda é maior e
+mais frequente, as entregas deverão ser realizadas de forma parcelada, diariamente e
+mensalmente, conforme previsão abaixo, podendo ser variável conforme consumo.
+
+PERIODICIDADE DE RETIRADA
+SECRETARIA DE ASSISTÊNCIA SOCIAL
+
+GRUPO
+
+DESCRITIVO
+
+TOTAL – SMAS
+
+RETIRADA
+MÍNIMA
+
+RETIRADA
+MÁXIMA
+
+1e3
+
+Lanche Tipo 1
+
+23.000 und.
+
+10 und.
+
+250 und.
+
+DIÁRIA
+
+2e4
+
+Lanche Tipo 3
+
+2.000 und.
+
+10 und.
+
+250 und.
+
+MENSAL
+
+6
+
+Bolo de Frutas
+
+250 kg
+
+2 kg
+
+10 kg
+
+16 de 33
+
+7
+
+Bolo Dois Amores
+
+250 kg
+
+2 kg
+
+10 kg
+
+8
+
+Cachorro Quente
+
+1.500 und.
+
+25 und.
+
+500 und.
+
+9
+
+Coxinha
+
+75 centos
+
+4 centos
+
+16 centos
+
+10
+
+Bolinha de Queijo
+
+75 centos
+
+4 centos
+
+16 centos
+
+11
+
+Rissoles
+
+75 centos
+
+4 centos
+
+16 centos
+
+12
+
+Dois Amores
+
+75 centos
+
+4 centos
+
+16 centos
+
+13
+
+Brigadeiro
+
+75 centos
+
+4 centos
+
+16 centos
+
+14
+
+Beijinho
+
+75 centos
+
+4 centos
+
+16 centos
+
+15
+
+Mousse de Chocolate
+
+200 kg
+
+2 kg
+
+25 kg
+
+16
+
+Mousse de Maracujá
+
+200 kg
+
+2 kg
+
+25 kg
+
+17
+
+Salada de Frutas
+
+1.500 und.
+
+10 und.
+
+500 und.
+
+18
+
+Pudim de Leite
+
+200 kg
+
+2 kg
+
+25 kg
+
+19
+
+Néctar Suco de Fruta (1L)
+
+500 und.
+
+5 und.
+
+50 und.
+
+20
+
+Refrigerante (guaraná) 2L
+
+500 und.
+
+5 und.
+
+50 und.
+
+21
+
+Refrigerante (cola) 2L
+
+500 und.
+
+5 und.
+
+50 und.
+
+300 und.
+
+5 und.
+
+50 und.
+
+300 und.
+
+5 und.
+
+50 und.
+
+22
+
+23
+
+Refrigerante
+(cola – zero açúcar) 2L
+
+Refrigerante
+(guaraná – zero açúcar) 2L
+
+MENSAL
+
+6.7.2. Para as demais secretarias as entregas poderão ser realizadas de forma parcelada,
+com periodicidade mínima quinzenal e máxima bimestral, conforme abaixo, podendo ser
+variável conforme consumo.
+
+PERIODICIDADE DE RETIRADA - DEMAIS SECRETARIAS
+
+GRUPO
+
+DESCRITIVO
+
+TOTAL
+
+MÍNIMA QUINZENAL
+
+MÁXIMA BIMESTRAL
+
+17 de 33
+
+1e3
+
+Lanche Tipo 1
+
+4.920
+
+50
+
+700
+
+2e4
+
+Lanche Tipo 3
+
+9.750
+
+100
+
+1.000
+
+5
+
+Lanche Tipo 2
+
+4.160
+
+50
+
+700
+
+7. GARANTIA
+7.1. O prazo de garantia é aquele estabelecido na Lei nº 8.078/1990 (Código de Defesa do
+Consumidor).
+7.2. A garantia legal ou contratual do objeto tem prazo de vigência próprio e desvinculado do
+contrato, permitindo eventual aplicação de penalidades em caso de descumprimento de alguma
+de suas condições, mesmo depois de expirada a vigência contratual.
+8. OBRIGAÇÕES DO CONTRATANTE
+8.1. Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com o
+contrato e seus anexos;
+8.2. Receber o objeto no prazo e condições estabelecidas no Termo de Referência;
+8.3. Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas no objeto
+fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou em parte, às suas
+expensas;
+8.4. Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pelo
+Contratado;
+8.5. Efetuar o pagamento ao Contratado do valor correspondente ao fornecimento do objeto, no
+prazo, forma e condições estabelecidas no Termo de Referência.
+8.6. Aplicar ao Contratado as sanções previstas na lei;
+8.7. Cientificar a Procuradoria Geral do Município para adoção das medidas cabíveis quando do
+descumprimento de obrigações pelo Contratado;
+8.8. Explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à
+execução do presente Contrato, ressalvados os requerimentos manifestamente impertinentes,
+meramente protelatórios ou de nenhum interesse para a boa execução do ajuste.
+8.9. A Administração terá o prazo de 01 (um) mês, a contar da data do protocolo do requerimento
+para decidir, admitida a prorrogação motivada, por igual período.
+8.10. Responder eventuais pedidos de reestabelecimento do equilíbrio econômico-financeiro
+feitos pelo contratado no prazo máximo de 01 (um) mês.
+8.11. A Administração não responderá por quaisquer compromissos assumidos pelo Contratado
+com terceiros, ainda que vinculados à execução do contrato, bem como por qualquer dano
+causado a terceiros em decorrência de ato do Contratado, de seus empregados, prepostos ou
+subordinados.
+9. OBRIGAÇÕES DO CONTRATADO
+
+18 de 33
+
+9.1. O Contratado deve cumprir todas as obrigações constantes no Termo de Referência e em
+seus anexos, assumindo como exclusivamente seus os riscos e as despesas decorrentes da boa
+e perfeita execução do objeto, observando, ainda, as obrigações a seguir dispostas;
+9.2. Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com o Código de
+Defesa do Consumidor (Lei nº 8.078, de 1990);
+9.3. Atender às determinações regulares emitidas pelo fiscal ou gestor do contrato ou autoridade
+superior (art. 137, II, da Lei n.º 14.133, de 2021) e prestar todo esclarecimento ou informação por
+eles solicitados;
+9.4. Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em parte,
+no prazo fixado pelo fiscal do contrato, os bens nos quais se verificarem vícios, defeitos ou
+incorreções resultantes da execução ou dos materiais empregados;
+9.5. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem como por
+todo e qualquer dano causado à Administração ou terceiros, não reduzindo essa
+responsabilidade a fiscalização ou o acompanhamento da execução contratual pelo contratante,
+que ficará autorizado a descontar dos pagamentos devidos ou da garantia, caso exigida, o valor
+correspondente aos danos sofridos;
+9.6. Quando não for possível a verificação da regularidade no Sistema de Cadastro de
+Fornecedores – SICAF, o contratado deverá entregar ao setor responsável pela fiscalização da
+contratação, junto com a Nota Fiscal para fins de pagamento, os seguintes documentos: 1) prova
+de regularidade relativa à Seguridade Social; 2) certidão conjunta relativa aos tributos federais e
+à Dívida Ativa da União; 3) certidões que comprovem a regularidade perante a Fazenda Estadual
+e Municipal do domicílio ou sede do contratado; 4) Certidão de Regularidade do FGTS – CRF; e
+5) Certidão Negativa de Débitos Trabalhistas – CNDT;
+9.7. Responsabilizar-se pelo cumprimento de todas as obrigações trabalhistas, previdenciárias,
+fiscais, comerciais e as demais previstas em legislação específica, cuja inadimplência não
+transfere a responsabilidade ao contratante e não poderá onerar o objeto do contrato;
+9.8. Comunicar ao Fiscal do Contrato, no prazo de 24 (vinte e quatro) horas, qualquer ocorrência
+anormal ou acidente que se verifique no local da execução do objeto contratual.
+9.9. Paralisar, por determinação do Contratante, qualquer atividade que não esteja sendo
+executada de acordo com a boa técnica ou que ponha em risco a segurança de pessoas ou bens
+de terceiros;
+9.10. Manter, durante toda a vigência do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições exigidas para habilitação na licitação;
+9.11. Cumprir, durante todo o período de execução do contrato, a reserva de cargos prevista em
+lei para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz, bem
+como as reservas de cargos previstas na legislação (art. 116, da Lei nº 14.133/2021).
+9.12. Comprovar a reserva de cargos a que se refere a cláusula acima, no prazo fixado pelo fiscal
+do contrato, com a indicação dos empregados que preencheram as referidas vagas (art. 116,
+parágrafo único, da Lei nº 14.133 de 2021);
+9.13. Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento do
+contrato;
+9.14. Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos
+de sua proposta, inclusive quanto aos custos variáveis decorrentes de fatores futuros e incertos,
+devendo complementá-los, caso o previsto inicialmente em sua proposta não seja satisfatório
+19 de 33
+
+para o atendimento do objeto da contratação, exceto quando ocorrer algum dos eventos
+arrolados no art. 124, II, d, da Lei nº 14.133/2021.
+9.15. Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou municipal, as
+normas de segurança do contratante;
+9.16. Arcar com todos os custos relacionados ao fornecimento dos produtos;
+9.17. Proceder à substituição, troca ou reposição de itens em desacordo com as
+especificações solicitadas;
+9.18. O recebimento provisório ou definitivo do objeto pela área responsável não exclui a
+responsabilidade da detentora da Ata de Registro de Preços pelos prejuízos decorrentes
+do fornecimento incorreto ou por vícios no produtos fornecidos;
+9.19. Apresentar, no momento da assinatura da Ata de Registro de Preços, Licença
+Sanitária vigente do estabelecimento, expedida pelo órgão sanitário competente
+(municipal ou estadual ou federal), ou documentação comprobatória da dispensa legal do
+licenciamento sanitário, quando aplicável à atividade econômica exercida e às condições
+do estabelecimento, conforme a legislação vigente.
+9.19.1. No caso do Microempreendedor Individual – MEI, poderá ser apresentada, em
+substituição à Licença Sanitária, o Certificado da Condição de Microempreendedor
+Individual – CCMEI, acompanhada do Termo de Ciência e Responsabilidade com
+Efeito de Dispensa de Alvará e Licença de Funcionamento, desde que a atividade
+econômica e as condições do estabelecimento estejam efetivamente enquadradas
+nas hipóteses legais de dispensa do licenciamento sanitário.
+9.19.2. ​​​​​​​Independentemente da apresentação da Licença Sanitária ou da comprovação
+de sua dispensa, permanece obrigatório o cumprimento integral das normas
+sanitárias aplicáveis à manipulação, preparo, produção, armazenamento, transporte e
+fornecimento dos alimentos, ficando o fornecedor sujeito à fiscalização dos órgãos
+competentes.
+10. GESTÃO E FISCALIZAÇÃO DO CONTRATO
+10.1. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas
+avençadas e as normas da Lei nº 14.133/2021, do Decreto Municipal nº 11.001/2023, e demais
+regulamentos aplicáveis, e cada parte responderá pelas consequências de sua inexecução total
+ou parcial.
+10.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma
+de execução será prorrogado automaticamente pelo tempo correspondente, anotadas tais
+circunstâncias mediante simples apostila.
+10.3. As comunicações entre o órgão ou entidade e a contratada devem ser realizadas por
+escrito sempre que o ato exigir tal formalidade, admitindo-se o protocolo eletrônico para esse fim,
+conforme previsto no art. 174 do Decreto Municipal nº 11.001/2023.
+10.4. O órgão ou entidade poderá convocar representante da empresa para adoção de
+providências que devam ser cumpridas de imediato.
+10.5. Após a assinatura do contrato ou instrumento equivalente, o órgão ou entidade poderá
+convocar o representante da empresa contratada para reunião inicial para apresentação do plano
+de fiscalização, que conterá informações acerca das obrigações contratuais, dos mecanismos de
+
+20 de 33
+
+fiscalização, das estratégias para execução do objeto, do plano complementar de execução da
+contratada, quando houver, do método de aferição dos resultados e das sanções aplicáveis,
+dentre outros.
+10.6. A execução do contrato deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do contrato,
+ou pelos respectivos substitutos.
+10.6.1. O fiscal técnico do contrato acompanhará a execução do contrato, para que sejam
+cumpridas todas as condições estabelecidas no contrato, de modo a assegurar os melhores
+resultados para a Administração.
+10.6.2. O fiscal técnico do contrato anotará no histórico de gerenciamento do contrato todas
+as ocorrências relacionadas à execução do contrato, com a descrição do que for necessário
+para a regularização das faltas ou dos defeitos observados.
+10.6.3. Identificada qualquer inexatidão ou irregularidade, o fiscal técnico do contrato emitirá
+notificações para a correção da execução do contrato, determinando prazo para a correção.
+10.6.4. O fiscal técnico do contrato informará ao gestor do contato, em tempo hábil, a
+situação que demandar decisão ou adoção de medidas que ultrapassem sua competência,
+para que adote as medidas necessárias e saneadoras, se for o caso.
+10.6.5. No caso de ocorrências que possam inviabilizar a execução do contrato nas datas
+aprazadas, o fiscal técnico do contrato comunicará o fato imediatamente ao gestor do
+contrato.
+10.6.6. O fiscal técnico do contrato comunicará ao gestor do contrato, em tempo hábil, o
+término do contrato sob sua responsabilidade, com vistas à renovação tempestiva ou à
+prorrogação contratual.
+10.6.7. O fiscal administrativo do contrato verificará a manutenção das condições de
+habilitação da contratada, acompanhará o empenho, o pagamento, as garantias, as glosas
+e a formalização de apostilamento e termos aditivos, solicitando quaisquer documentos
+comprobatórios pertinentes, caso necessário.
+10.6.8. Caso ocorra descumprimento das obrigações contratuais, o fiscal administrativo do
+contrato atuará tempestivamente na solução do problema, reportando ao gestor do contrato
+para que tome as providências cabíveis, quando ultrapassar a sua competência.
+10.7. O gestor do contrato coordenará a atualização do processo de acompanhamento e
+fiscalização do contrato contendo todos os registros formais da execução no histórico de
+gerenciamento do contrato, a exemplo da ordem de serviço, do registro de ocorrências, das
+alterações e das prorrogações contratuais, elaborando relatório com vistas à verificação da
+necessidade de adequações do contrato para fins de atendimento da finalidade da administração.
+10.7.1. O gestor do contrato acompanhará os registros realizados pelos fiscais do contrato,
+de todas as ocorrências relacionadas à execução do contrato e as medidas adotadas,
+informando, se for o caso, à autoridade superior àquelas que ultrapassarem a sua
+competência.
+10.7.2. O gestor do contrato acompanhará a manutenção das condições de habilitação da
+contratada, para fins de empenho de despesa e pagamento, e anotará os problemas que
+obstem o fluxo normal da liquidação e do pagamento da despesa no relatório de riscos
+eventuais.
+10.7.3. O gestor do contrato emitirá documento comprobatório da avaliação realizada pelos
+fiscais técnico, administrativo e setorial quanto ao cumprimento de obrigações assumidas
+
+21 de 33
+
+pelo contratado, com menção ao seu desempenho na execução contratual, baseado nos
+indicadores objetivamente definidos e aferidos, e a eventuais penalidades aplicadas,
+devendo constar do cadastro de atesto de cumprimento de obrigações.
+10.7.4. O gestor do contrato tomará providências para a formalização de processo
+administrativo de responsabilização para fins de aplicação de sanções, a ser conduzido
+pela comissão de que trata o art. 158 da Lei nº 14.133/2021, ou pelo agente ou pelo setor
+com competência para tal, conforme o caso.
+10.7.5. O gestor do contrato deverá elaborar relatório final com informações sobre a
+consecução dos objetivos que tenham justificado a contratação e eventuais condutas a
+serem adotadas para o aprimoramento das atividades da Administração.
+10.7.6. O gestor do contrato deverá enviar a documentação pertinente ao setor de contratos
+para a formalização dos procedimentos de liquidação e pagamento, no valor dimensionado
+pela fiscalização e gestão nos termos do contrato.
+11. CRITÉRIOS DE MEDIÇÃO E PAGAMENTO
+11.1. Os bens serão recebidos provisoriamente, de forma sumária, no ato da entrega, juntamente
+com a nota fiscal, pelo(a) responsável pelo acompanhamento e fiscalização do contrato, para
+efeito de posterior verificação de sua conformidade com as especificações constantes no Termo
+de Referência e na proposta.
+11.2. Os bens poderão ser rejeitados, no todo ou em parte, inclusive antes do recebimento
+provisório, quando em desacordo com as especificações constantes no Termo de Referência e
+na proposta, devendo ser substituídos imediatamente, a contar da notificação da contratada, às
+suas custas, sem prejuízo da aplicação das penalidades.
+11.3. O recebimento definitivo dos bens ocorrerá imediatamente, a contar do recebimento da
+nota fiscal pela Administração, após a verificação da qualidade e quantidade do material e
+consequente aceitação mediante termo detalhado.
+11.4. Para as contratações decorrentes de despesas cujos valores não ultrapassem o limite de
+que trata o inciso II do art. 75 da Lei nº 14.133, de 2021, o prazo máximo para o recebimento
+definitivo será imediato.
+11.5. O prazo para recebimento definitivo poderá ser excepcionalmente prorrogado, de forma
+justificada, por igual período, quando houver necessidade de diligências para a aferição do
+atendimento das exigências contratuais.
+11.6. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e
+quantidade, deverá ser observado o teor do art. 143 da Lei nº 14.133/2021, comunicando-se à
+empresa para emissão de Nota Fiscal no que pertine à parcela incontroversa da execução do
+objeto, para efeito de liquidação e pagamento.
+11.7. O prazo para a solução, pelo contratado, de inconsistências na execução do objeto ou de
+saneamento da nota fiscal ou de instrumento de cobrança equivalente, verificadas pela
+Administração durante a análise prévia à liquidação de despesa, não será computado para os
+fins do recebimento definitivo.
+11.8. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e
+pela segurança dos bens nem a responsabilidade ético-profissional pela perfeita execução do
+contrato.
+
+22 de 33
+
+11.9. Recebida a Nota Fiscal ou documento de cobrança equivalente, correrá o prazo de 10(dez)
+dias úteis para fins de liquidação, na forma desta seção, prorrogáveis por igual período, nos
+termos do art. 5º do Decreto Municipal nº 11.985/2024.
+11.9.1. O prazo de que trata o item anterior será reduzido à metade, mantendo-se a
+possibilidade de prorrogação, no caso de contratações decorrentes de despesas cujos
+valores não ultrapassem o limite de que trata o inciso II do art. 75 da Lei nº 14.133/2021.
+11.10. Para fins de liquidação, o setor competente deverá verificar se a nota fiscal ou instrumento
+de cobrança equivalente apresentado expressa os elementos necessários e essenciais do
+documento, tais como:
+11.10.1. o prazo de validade;
+11.10.2. a data da emissão;
+11.10.3. os dados do contrato e do órgão contratante;
+11.10.4. o período respectivo de execução do contrato;
+1.10.5. o valor a pagar;
+11.10.6. eventual destaque do valor de retenções tributárias cabíveis.
+11.11. Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente, ou
+circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que o contratado
+providencie as medidas saneadoras, reiniciando-se o prazo após a comprovação da
+regularização da situação, sem ônus ao contratante;
+11.12. A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente
+acompanhado da comprovação da regularidade fiscal, constatada por meio de consulta on-line
+ao SICAF ou, na impossibilidade de acesso ao referido Sistema, mediante consulta aos sítios
+eletrônicos oficiais ou à documentação mencionada no art. 68 da Lei nº 14.133/2021.
+11.13. A Administração deverá realizar consulta:
+11.13.1. Ao SICAF para verificar a manutenção das condições de habilitação exigidas no
+edital;
+11.13.2. Aos cadastros abaixo elencados, para identificar possível razão que impeça a
+contratação no âmbito do órgão ou entidade, tais como a proibição de contratar com a
+Administração ou com o Poder Público.
+a) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+Controladoria-Geral da União (www.portaldatransparencia.gov.br/ceis);
+b) Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral da
+União (https://www.portaltransparencia.gov.br/sancoes/cnep );
+c) Cadastro de fornecedores impedidos de licitar e contratar com a Administração Pública
+do Município de Piraquara - CAFILPI, nos termos do Decreto Municipal nº 5.326/2016.
+d) Cadastro de impedidos de licitar do TCE/PR.
+11.13.3. A consulta aos cadastros será realizada em nome da empresa e também de seu
+sócio majoritário, por força do artigo 12 da Lei n° 8.429/1992, que prevê, dentre as sanções
+
+23 de 33
+
+impostas ao responsável pela prática de ato de improbidade administrativa, a proibição de
+contratar com o Poder Público, inclusive por intermédio de pessoa jurídica da qual seja
+sócio majoritário.
+11.14. Constatando-se situação de irregularidade do contratado, será providenciada sua
+notificação, por escrito, para que, no prazo de 5 (cinco) dias úteis, regularize sua situação ou, no
+mesmo prazo, apresente sua defesa. O prazo poderá ser prorrogado uma vez, por igual período,
+a critério do contratante.
+11.15. Não havendo regularização ou sendo a defesa considerada improcedente, o contratante
+deverá comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal quanto à
+inadimplência do contratado, bem como quanto à existência de pagamento a ser efetuado, para
+que sejam acionados os meios pertinentes e necessários para garantir o recebimento de seus
+créditos.
+11.16. Persistindo a irregularidade, o contratante deverá adotar as medidas necessárias à
+rescisão contratual nos autos do processo administrativo correspondente, assegurada ao
+contratado a ampla defesa.
+11.17. Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até
+que se decida pela rescisão do contrato, caso o contratado não regularize sua situação.
+11.18. O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da
+liquidação da despesa, nos termos do Decreto Municipal nº 11.985/2024.
+11.19. Em caso de atraso de pagamento motivado exclusivamente pelo contratante, incidirá
+correção monetária desde a data de seu vencimento até a data do efetivo pagamento,
+processando-se o cálculo com base na variação do Índice de Preços ao Consumidor Amplo
+Especial – IPCA-E, do Instituto de Geografia e Estatística – IBGE, ou por outro índice oficial que
+vier a substituí-lo. Ainda, fica convencionado que os juros de mora serão calculados à taxa de
+0,5% (meio por cento) ao mês, ou 6% (seis por cento) ao ano, mediante a aplicação das
+seguintes fórmulas:
+I = (TX / 100) / 365
+EM = I x N x VP, onde:
+I = Índice de atualização financeira;
+TX = Percentual da taxa de juros de mora anual;
+EM = Encargos moratórios;
+N = Número de dias entre a data prevista para pagamento e a do efetivo pagamento;
+VP = Valor da parcela em atraso.
+11.20. O pagamento será realizado por meio de ordem bancária, para crédito em banco, agência
+e conta corrente indicados pelo contratado.
+11.21. Será considerada data do pagamento o dia em que constar como emitida a ordem
+bancária para pagamento.
+11.22. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+11.22.1. Independentemente do percentual de tributo inserido na planilha, quando houver,
+serão retidos na fonte, quando da realização do pagamento, os percentuais estabelecidos
+na legislação vigente.
+
+24 de 33
+
+11.23. O contratado regularmente optante pelo Simples Nacional, nos termos da Lei
+Complementar nº 123/2006, não sofrerá a retenção tributária quanto aos impostos e
+contribuições abrangidos por aquele regime. No entanto, o pagamento ficará condicionado à
+apresentação de comprovação, por meio de documento oficial, de que faz jus ao tratamento
+tributário favorecido previsto na referida Lei Complementar.
+12. SELEÇÃO, CRITÉRIO DE JULGAMENTO E MODO DE FORNECIMENTO
+12.1. O fornecedor será selecionado por meio da realização de procedimento de LICITAÇÃO, na
+modalidade PREGÃO, sob a forma ELETRÔNICA, com adoção do critério de julgamento pelo
+MENOR PREÇO POR GRUPO.
+12.2. O fornecimento do objeto será parcelado.
+13. HABILITAÇÃO JURÍDICA
+13.1. Para fins de habilitação jurídica deverão ser apresentados os documentos abaixo, conforme
+respectivo enquadramento:
+13.1.1. PESSOA FÍSICA: cédula de identidade (RG) ou documento equivalente que, por
+força de lei, tenha validade para fins de identificação em todo o território nacional;
+13.1.2. EMPRESÁRIO INDIVIDUAL: inscrição no Registro Público de Empresas Mercantis,
+a cargo da Junta Comercial da respectiva sede;
+13.1.3. MICROEMPREENDEDOR INDIVIDUAL - MEI: CERTIFICADO DA CONDIÇÃO DE
+MICROEMPREENDEDOR INDIVIDUAL - CCMEI, cuja aceitação ficará condicionada à
+verificação da autenticidade no sítio https://www.gov.br/empresas-e-negocios/pt-br
+/empreendedor;
+13.1.4. SOCIEDADE EMPRESÁRIA, SOCIEDADE LIMITADA UNIPESSOAL – SLU OU
+SOCIEDADE IDENTIFICADA COMO EMPRESA INDIVIDUAL DE RESPONSABILIDADE
+LIMITADA - EIRELI: inscrição do ato constitutivo, estatuto ou contrato social no Registro
+Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva sede,
+acompanhada de documento comprobatório de seus administradores;
+13.1.5. SOCIEDADE EMPRESÁRIA ESTRANGEIRA: portaria de autorização de
+funcionamento no Brasil, publicada no Diário Oficial da União e arquivada na Junta
+Comercial da unidade federativa onde se localizar a filial, agência, sucursal ou
+estabelecimento, a qual será considerada como sua sede, conforme Instrução Normativa
+DREI/ME n.º 77, de 18/2020.
+13.1.6. SOCIEDADE SIMPLES: inscrição do ato constitutivo no Registro Civil de Pessoas
+Jurídicas do local de sua sede, acompanhada de documento comprobatório de seus
+administradores;
+13.1.7. FILIAL, SUCURSAL OU AGÊNCIA DE SOCIEDADE SIMPLES OU EMPRESÁRIA:
+inscrição do ato constitutivo da filial, sucursal ou agência da sociedade simples ou
+empresária, respectivamente, no Registro Civil das Pessoas Jurídicas ou no Registro
+Público de Empresas Mercantis onde opera, com averbação no Registro onde tem sede a
+matriz.
+13.1.8. SOCIEDADE COOPERATIVA: ata de fundação e estatuto social, com a ata da
+assembleia que o aprovou, devidamente arquivado na Junta Comercial ou inscrito no
+Registro Civil das Pessoas Jurídicas da respectiva sede, além do registro de que trata o art.
+107 da Lei nº 5.764/1971.
+
+25 de 33
+
+13.1.9. AGRICULTOR FAMILIAR: Declaração de Aptidão ao Pronaf – DAP ou DAP-P
+válida, ou, ainda, outros documentos definidos pela Secretaria Especial de Agricultura
+Familiar e do Desenvolvimento Agrário, nos termos do art. 4º, §2º do Decreto nº 10.880
+/2021.
+13.1.10. PRODUTOR RURAL: matrícula no Cadastro Específico do INSS – CEI, que
+comprove a qualificação como produtor rural pessoa física, nos termos da Instrução
+Normativa RFB n. 971/2009 (arts. 17 a 19 e 165).
+13.2. Os documentos apresentados deverão estar acompanhados de todas as alterações ou da
+consolidação respectiva.
+14. HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA
+14.1. Para fins de habilitação fiscal, social e trabalhista deverão ser apresentados os documentos
+abaixo:
+14.1.1. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no Cadastro de
+Pessoas Físicas, conforme o caso;
+14.1.2. Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação
+de certidão expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e
+pela Procuradoria-Geral da Fazenda Nacional (PGFN), referente a todos os créditos
+tributários federais e à Dívida Ativa da União (DAU) por elas administrados, inclusive
+aqueles relativos à Seguridade Social, nos termos da Portaria Conjunta nº 1.751/2014, do
+Secretário da Receita Federal do Brasil e da Procuradora-Geral da Fazenda Nacional;
+14.1.3. Prova de regularidade fiscal perante a Fazenda Estadual, mediante apresentação
+de certidão expedida pela Secretaria de Estado da Fazenda, do domicílio ou sede do
+proponente;
+14.1.4. Prova de regularidade fiscal perante a Fazenda Municipal, mediante apresentação
+de certidão expedida pelo Município, do domicílio ou sede do proponente;
+14.1.5. Prova de inscrição no cadastro de contribuintes estadual ou municipal, relativo ao
+domicílio ou sede do proponente, pertinente ao seu ramo de atividade e compatível com o
+objeto;
+14.1.6. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+14.1.7. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho,
+mediante a apresentação de certidão negativa ou positiva com efeito de negativa, nos
+termos do Título VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº
+5.452/1943;
+14.2. Caso o proponente seja considerado isento dos tributos estaduais ou municipais
+relacionados ao objeto, deverá comprovar tal condição mediante a apresentação de declaração
+da Fazenda respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+14.3. O fornecedor enquadrado como microempreendedor individual que pretenda auferir os
+benefícios do tratamento diferenciado previstos na Lei Complementar n. 123/2006, estará
+dispensado da prova de inscrição nos cadastros de contribuintes estadual e municipal.
+15. HABILITAÇÃO ECONÔMICO-FINANCEIRA
+15.1. Para fins de habilitação econômico-financeira deverão ser apresentados os documentos
+abaixo:
+
+26 de 33
+
+15.1.1. Certidão negativa de insolvência civil expedida pelo distribuidor do domicílio ou sede
+do licitante, caso se trate de pessoa física, ou de sociedade simples;
+15.1.2. Certidão negativa de falência expedida pelo distribuidor da sede do fornecedor.
+16. DOCUMENTAÇÃO PERTINENTE ÀS COOPERATIVAS
+16.1. Caso admitida a participação de cooperativas, será exigida a seguinte documentação
+complementar:
+16.1.1. A relação dos cooperados que atendem aos requisitos técnicos exigidos para a
+contratação e que executarão o contrato, com as respectivas atas de inscrição e a
+comprovação de que estão domiciliados na localidade da sede da cooperativa, respeitado o
+disposto nos arts. 4º, inciso XI, 21, inciso I e 42, §§2º a 6º da Lei n. 5.764/1971;
+16.1.2. A declaração de regularidade de situação do contribuinte individual – DRSCI, para
+cada um dos cooperados indicados;
+16.1.3. A comprovação do capital social proporcional ao número de cooperados
+necessários à execução contratual;
+16.1.4. O registro previsto na Lei n. 5.764/1971, art. 107;
+16.1.5. A comprovação de integração das respectivas quotas-partes por parte dos
+cooperados que executarão o contrato; e
+16.1.6. Os seguintes documentos para a comprovação da regularidade jurídica da
+cooperativa:
+a) ata de fundação;
+b) estatuto social com a ata da assembleia que o aprovou;
+c) regimento dos fundos instituídos pelos cooperados, com a ata da assembleia;
+d) editais de convocação das três últimas assembleias gerais extraordinárias;
+e) três registros de presença dos cooperados que executarão o contrato em assembleias
+gerais ou nas reuniões seccionais; e
+f) ata da sessão que os cooperados autorizaram a cooperativa a contratar o objeto da
+licitação;
+16.1.7. A última auditoria contábil-financeira da cooperativa, conforme dispõe o art. 112 da
+Lei n. 5.764/1971, ou uma declaração, sob as penas da lei, de que tal auditoria não foi
+exigida pelo órgão fiscalizador.
+17. ESTIMATIVA DE VALOR
+17.1. O custo estimado total da contratação é de R$ 1.033.179,25 (Um milhão, trinta e três mil,
+cento e setenta e nove reais e vinte e cinco centavos) conforme custos unitários apostos na
+planilha em anexo.
+17.2. Os preços poderão ser alterados ou atualizados em decorrência de eventual redução dos
+preços praticados no mercado ou de fato que eleve o custo dos bens, das obras ou dos serviços,
+nas seguintes situações:
+17.2.1. Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução da
+
+27 de 33
+
+ata tal como pactuada, nos termos da alínea “d” do inciso II do caput do art. 124 da Lei nº
+14.133, de 2021;
+17.2.2. Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais
+ou a superveniência de disposições legais, com comprovada repercussão sobre os preços
+registrados;
+17.2.3. Na hipótese de previsão de reajustamento ou repactuação sobre os preços
+registrados, nos termos da Lei nº 14.133, de 2021.
+17.2.3.1. No caso do reajustamento, deverá ser respeitada a contagem da anualidade
+e o índice previstos para a contratação;
+17.2.3.2. No caso da repactuação, poderá ser a pedido do interessado, conforme
+critérios definidos para a contratação.
+17.3. Os preços inicialmente registrados e/ou contratados são fixos e irreajustáveis no prazo de
+um ano contado da data do orçamento estimado, em 20/07/2026.
+17.3.1. Após o interregno de um ano, e independentemente de pedido do adjudicatário e/ou
+contratado, os preços iniciais serão reajustados, mediante a aplicação, pelo contratante, do
+índice IPCA, exclusivamente para as obrigações iniciadas e concluídas após a ocorrência
+da anualidade.
+17.3.2. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será
+contado a partir dos efeitos financeiros do último reajuste.
+17.3.3. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o
+Contratante pagará ao Contratado a importância calculada pela última variação conhecida,
+liquidando a diferença correspondente tão logo seja(m) divulgado(s) o(s) índice(s) definitivo
+(s).
+17.3.4. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão),
+obrigatoriamente, o(s) definitivo(s).
+17.3.5. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser extinto(s) ou
+de qualquer forma não possa(m) mais ser utilizado(s), será(ão) adotado(s), em substituição,
+o(s) que vier(em) a ser determinado(s) pela legislação então em vigor.
+17.3.6. Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo
+índice oficial, para reajustamento do preço do valor remanescente, por meio de termo
+aditivo.
+17.3.7. O reajuste será realizado por apostilamento.
+18. ADEQUAÇÃO ORÇAMENTÁRIA
+18.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos
+consignados no Orçamento Geral do Município.
+18.2. A contratação será atendida pelas seguintes dotações:
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Administração
+
+07001
+
+93
+
+1000
+
+R$ 1.063.273,33
+
+3.3.90.39.00.00
+
+07001
+
+88
+
+1000
+
+R$ 420.386,71
+
+3.3.90.30.00.00
+
+Recurso
+
+Municipal
+
+28 de 33
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+Gabinete
+
+02001
+
+8
+
+1000
+
+R$ 2.469,00
+
+3.3.90.30.00.00
+
+Municipal
+
+02001
+
+11
+
+1000
+
+28.742,96
+
+3.3.90.39.00.00
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+Desenvolvimento
+Urbano
+
+18001
+
+578
+
+1000
+
+R$ 499.858,68
+
+3.3.90.39.00.00
+
+Municipal
+
+18001
+
+576
+
+1000
+
+R$ 101.105,85
+
+3.3.90.30.00.00
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+Meio Ambiente
+
+12005
+
+382
+
+1000
+
+R$ 250.003,41
+
+3.3.90.30.00.00
+
+Municipal
+
+12005
+
+388
+
+1000
+
+R$ 820.007,18
+
+3.3.90.39.00.00
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+Mulher
+
+21001
+
+627
+
+1000
+
+R$ 12.000,00
+
+3.3.90.39.00.00
+
+Municipal
+
+21001
+
+624
+
+1000
+
+R$ 100,00
+
+3.3.90.30.00.00
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+Assistência Social
+
+13.003
+
+429
+
+1000
+
+R$ 65.460,97
+
+3.3.90.39.00.00
+
+Municipal
+
+13.003
+
+438
+
+934
+
+R$ 180.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+13.003
+
+441
+
+933
+
+R$20.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+13.003
+
+446
+
+940
+
+R$ 84.116,97
+
+3.3.90.39.00.00
+
+Federal
+
+13.003
+
+451
+
+941
+
+R$ 43.414,53
+
+3.3.90.39.00.00
+
+Federal
+
+29 de 33
+
+13.003
+
+425
+
+1.000
+
+R$ 59.542,00
+
+3.3.90.30.00.00
+
+Municipal
+
+13.003
+
+435
+
+934
+
+R$98.467,20
+
+3.3.90.30.00.00
+
+Federal
+
+13.003
+
+440
+
+933
+
+R$ 25.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+13.003
+
+443
+
+940
+
+R$ 23.814,60
+
+3.3.90.30.00.00
+
+Federal
+
+13.003
+
+449
+
+941
+
+R$ 4,94
+
+3.3.90.30.00.00
+
+Federal
+
+Recurso
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Desenvolvimento
+Econômico
+
+09001
+
+147
+
+1000
+
+R$ 25.644,21
+
+3.3.90.30.00.00
+
+09001
+
+152
+
+1000
+
+R$ 15.445,08
+
+3.3.90.39.00.00
+
+09002
+
+166
+
+1000
+
+R$ 28.269,60
+
+3.3.90.30.00.00
+
+09002
+
+168
+
+1000
+
+R$ 101.877,96
+
+3.3.90.39.00.00
+
+09003
+
+199
+
+1000
+
+R$ 50,00
+
+3.3.90.30.00.00
+
+09003
+
+201
+
+1000
+
+R$ 52.486,80
+
+3.3.90.39.00.00
+
+Municipal
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+Esporte, Lazer e
+Juventude
+
+22001
+
+638
+
+1000
+
+R$ 64.611,28
+
+3.3.90.30.00.00
+
+Municipal
+
+22001
+
+646
+
+1000
+
+R$ 258.588,33
+
+3.3.90.39.00.00
+
+Secretaria
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Cultura e
+Igualdade Racial
+
+14001
+
+461
+
+1000
+
+R$ 17.150,00
+
+3.3.90.30.00.00
+
+14001
+
+469
+
+1000
+
+R$ 151.733,67
+
+3.3.90.39.00.00
+
+14001
+
+489
+
+1000
+
+R$ 12.000,00
+
+3.3.90.30.00.00
+
+Recurso
+
+Municipal
+
+30 de 33
+
+Secretaria
+
+14001
+
+497
+
+1000
+
+R$ 59.444,53
+
+3.3.90.39.00.00
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+10.001
+
+217
+
+1000
+
+R$ 300.000,00
+
+3.3.90.39.00.00
+
+Municipal
+
+10.002
+
+236
+
+103
+
+R$ 447.015,44
+
+3.3.90.39.00.00
+
+Municipal
+
+10.002
+
+236
+
+104
+
+R$ 645.674,17
+
+3.3.90.39.00.00
+
+Municipal
+
+10.002
+
+236
+
+107
+
+R$ 1.079.915,89
+
+3.3.90.39.00.00
+
+Federal
+
+10.003
+
+248
+
+103
+
+R$ 1.000,00
+
+3.3.90.39.00.00
+
+Municipal
+
+10.003
+
+248
+
+104
+
+R$ 1.000,00
+
+3.3.90.39.00.00
+
+Municipal
+
+10.003
+
+248
+
+107
+
+R$ 357.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+10.004
+
+258
+
+102
+
+R$ 1.196.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+10.001
+
+213
+
+1000
+
+R$ 100,00
+
+3.3.90.30.00.00
+
+Municipal
+
+10.002
+
+232
+
+103
+
+R$ 164.416,00
+
+3.3.90.30.00.00
+
+Municipal
+
+10.002
+
+232
+
+104
+
+R$ 1.000,00
+
+3.3.90.30.00.00
+
+Municipal
+
+10.002
+
+232
+
+107
+
+R$ 1.191.443,00
+
+3.3.90.30.00.00
+
+Federal
+
+10.003
+
+245
+
+103
+
+R$ 1.000,00
+
+3.3.90.30.00.00
+
+Municipal
+
+10.003
+
+245
+
+104
+
+R$ 1.000,00
+
+3.3.90.30.00.00
+
+Municipal
+
+10.003
+
+245
+
+107
+
+R$ 1.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+10.004
+
+255
+
+102
+
+R$ 1.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+10.004
+
+266
+
+102
+
+R$ 1.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+Órgão
+
+Despesa
+
+Fonte
+
+Saldo
+
+Dotação
+
+Recurso
+
+11.001
+
+289
+
+303
+
+R$ 1.274.456,83
+
+3.3.90.39.00.00
+
+Municipal
+
+Educação
+
+Secretaria
+
+31 de 33
+
+11.001
+
+289
+
+510
+
+R$ 446.890,00
+
+3.3.90.39.00.00
+
+Municipal
+
+11.001
+
+312
+
+303
+
+R$ 2.124.908,80
+
+3.3.90.39.00.00
+
+Municipal
+
+11.001
+
+312
+
+493
+
+R$ 42.000,00
+
+3.3.90.39.00.00
+
+Estadual
+
+11.001
+
+312
+
+494
+
+R$ 907.612,20
+
+3.3.90.39.00.00
+
+Federal
+
+11.001
+
+330
+
+303
+
+R$ 1.562.531,77
+
+3.3.90.39.00.00
+
+Municipal
+
+11.001
+
+330
+
+350
+
+R$ 350.000,00
+
+3.3.90.39.00.00
+
+Estadual
+
+11.001
+
+330
+
+494
+
+R$ 160.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+11.001
+
+354
+
+303
+
+R$ 25.000,00
+
+3.3.90.39.00.00
+
+Municipal
+
+11.001
+
+354
+
+493
+
+R$ 17.000,00
+
+3.3.90.39.00.00
+
+Estadual
+
+11.001
+
+354
+
+494
+
+R$ 30.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+11.001
+
+367
+
+494
+
+R$ 86.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+11.001
+
+373
+
+494
+
+R$ 4.000,00
+
+3.3.90.39.00.00
+
+Federal
+
+11.001
+
+283
+
+303
+
+R$ 69.475,50
+
+3.3.90.30.00.00
+
+Municipal
+
+11.001
+
+307
+
+303
+
+R$ 238.413,92
+
+3.3.90.30.00.00
+
+Municipal
+
+11.001
+
+307
+
+493
+
+R$ 513.179,00
+
+3.3.90.30.00.00
+
+Estadual
+
+11.001
+
+307
+
+494
+
+R$ 1.090.271,74
+
+3.3.90.30.00.00
+
+Federal
+
+11.001
+
+327
+
+303
+
+R$ 405.434,00
+
+3.3.90.30.00.00
+
+Municipal
+
+11.001
+
+327
+
+493
+
+R$ 154.500,00
+
+3.3.90.30.00.00
+
+Estadual
+
+11.001
+
+327
+
+494
+
+R$ 90.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+11.001
+
+340
+
+303
+
+R$ 348.626,54
+
+3.3.90.30.00.00
+
+Municipal
+
+11.001
+
+340
+
+493
+
+R$ 38.000,00
+
+3.3.90.30.00.00
+
+Estadual
+
+11.001
+
+340
+
+494
+
+R$ 132.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+11.001
+
+352
+
+493
+
+R$ 30.000,00
+
+3.3.90.30.00.00
+
+Estadual
+
+Saúde
+
+32 de 33
+
+11.001
+
+352
+
+494
+
+R$ 8.351,40
+
+3.3.90.30.00.00
+
+Federal
+
+11.001
+
+364
+
+494
+
+R$ 48.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+11.001
+
+370
+
+33494
+
+R$ 40.200,00
+
+3.3.90.30.00.00
+
+Federal
+
+11.001
+
+370
+
+494
+
+R$ 6.000,00
+
+3.3.90.30.00.00
+
+Federal
+
+18.3. A dotação relativa aos exercícios financeiros subsequentes será indicada após aprovação
+da Lei Orçamentária respectiva e liberação dos créditos correspondentes, mediante
+apostilamento.
+
+2. Responsáveis
+Todas as assinaturas eletrônicas seguem o horário oficial de Brasília e fundamentam-se no §3º do Art. 4º do Decreto nº 10.543, de 13 de novembro de
+2020.
+
+DAISY CRISTINE BATISTA BRUDECK ARTIGAS
+Secretária Municipal de Administração
+
+MAIARA DE ALMEIDA REIS SCARANTE
+Agente administrativo
+
+33 de 33
+
+ANEXO I – DO TERMO DE REFERENCIA
+PLANILHA DE CUSTOS
+Grupos destinados à ampla concorrência correspondente a COTA PRINCIPAL de 75%
+(setenta e cinco por cento).
+GRUPO QTD
+UND
+CÓDIGO
+ESPECIFICAÇÃO
+VALOR
+VALOR TOTAL
+CAT MAT
+KIT LANCHE 01
+UNITÁRIO
+(R$)
+(R$)
+Alimento Semipronto Ou
+Pronto.
+Tipo: Kit
+Lanche.
+1
+20.940 Unidade 640806 Ingredientes Principais:
+Chá Preto, Leite Integral,
+Café, Bolo Doce.
+Ingredientes Adicionais:
+Torta, Mini Sanduich.
+Sachê De Açúcar.
+Ingrediente
+Opcional:
+Sachê De Adoçante Em
+Pó.
+Complemento:
+Kit
+composto
+por:
+CHÁ R$ 1,91
+R$ 39.995,40
+PRETO – 200 ml de
+bebida coada com água,
+pronta para consumo. Tipo
+preparo: pode ser quente
+ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite
+integral quente, pronto R$ 1,25
+R$ 26.175,00
+para o consumo.
+CAFÉ – 200 ml de bebida
+quente coada com água, R$ 2,19
+R$ 45.858,60
+pronta para o consumo.
+02 fatias de BOLO DOCE
+- Sabores opcionais: toalha
+felpuda, chocolate, laranja
+e cenoura. Peso: 50 R$ 3,70
+R$ 77.478,00
+gramas
+por
+unidade
+(Variação 5% para mais ou
+menos). Os sabores serão
+definidos no momento do
+pedido.
+02 fatias de TORTA
+SALGADA em pedaços - R$ 4,33
+R$ 90.670,20
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+Sabores
+opcionais:
+sardinha, frango, milho,
+palmito, queijo e presunto.
+Peso: 50 gramas por
+unidade (Variação 5% para
+mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+02
+un.
+de
+MINI
+SANDUICHE
+- R$ 4,20
+Composição: 01 un. de
+pão de leite de 15 gr., 01
+fatia de queijo tipo
+mussarela e 01 fatia de
+presunto.
+2 un. sachê de AÇÚCAR Tipo refinado, granulado, R$ 0,19
+origem vegetal, sacarose
+de
+cana-de-açúcar.
+Embalado em sachê com
+05 ou 06 gramas.
+02
+un
+sachê
+de
+ADOÇANTE EM PÓ - R$ 0,36
+composição:
+Lactose,
+edulcorantes, sucralose e
+acesulfame de potássio e
+antiumectante dióxido de
+silício. Embalado em
+sachê com 05 ou 06
+gramas.
+Total máximo do grupo
+R$ 18,13
+
+GRUPO
+
+2
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+8.813 Unidade
+
+641622
+
+ESPECIFICAÇÃO
+KIT LANCHE 03
+Alimento Semipronto Ou
+Pronto. Tipo: Kit Lanche.
+Ingredientes Principais:
+Chá Preto, Leite Integral,
+Café.
+Ingredientes Adicionais:
+Biscoito
+Amanteigado,
+Pão De Queijo, Carolina,
+Emp.
+Ingrediente
+Opcional:
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+R$ 87.948,00
+
+R$ 3.978,60
+
+R$ 7.538,40
+
+R$ 379.642,20
+
+VALOR
+TOTAL
+(R$)
+
+Sachê De Açúcar, Sachê
+De Adoçante Em Pó.
+Apresentação: Embalado
+E Acompanhado De
+Guardanapo.
+Complemento:
+Kit
+composto
+por:
+CHÁ
+PRETO – 200 ml de bebida
+coada com água, pronta
+para
+consumo.
+Tipo
+preparo: pode ser quente
+ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite
+integral quente, pronto para
+o consumo.
+CAFÉ – 200 ml de bebida
+quente coada com água,
+pronta para o consumo.
+02
+un.
+BISCOITO
+AMANTEIGADO – Tipo
+fabricação caseira. Sabores
+opcionais:
+chocolate,
+banana e canela ou
+baunilha com 15 gramas
+por unidade, podendo
+variar 5% para mais ou
+menos. Os sabores serão
+definidos no momento do
+pedido.
+02 un. de PÃO DE
+QUEIJO – gramatura de 25
+gramas cada unidade
+(podendo variar 5% para
+mais ou menos).
+02
+un.
+de
+DOCE
+CAROLINA - peso unitário:
+70 gr (podendo variar 5%
+para mais ou para menos).
+Sabores
+de
+recheio:
+brigadeiro ou doce de leite.
+Os sabores serão definidos
+no momento do pedido.
+01 un. EMPADA – Opções
+de
+Recheio:
+frango
+desfiado e temperado ou
+palmito. Peso unitário 100
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+R$ 1,91
+
+R$ 16.832,83
+
+R$ 1,25
+
+R$ 11.016,25
+
+R$ 2,19
+
+R$ 19.300,47
+
+R$ 1,17
+
+R$ 10.311,21
+
+R$ 3,65
+
+R$ 32.167,45
+
+R$ 5,77
+
+R$ 50.851,01
+
+R$ 6,10
+
+R$ 53.759,30
+
+gr. (podendo variar 5% para
+mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+TORTA
+QUICHE
+–
+Recheio: frango desfiado e
+temperado ou palmito e
+R$ 6,75
+queijo. Peso: 100 gr.
+(podendo variar 5% para
+mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+2 un. sachê de AÇÚCAR Tipo refinado, granulado,
+origem vegetal, sacarose
+R$ 0,19
+de
+cana-de-açúcar.
+Embalado em sachê com
+05 ou 06 gramas.
+02
+un
+sachê
+de
+ADOÇANTE EM PÓ composição:
+lactose,
+R$ 0,37
+edulcorantes, sucralose e
+acesulfame de potássio e
+antiumectante dióxido de
+silício. Embalado em sachê
+com 05 ou 06 gramas.
+Total máximo do grupo
+R$ 29,35
+
+R$ 59.487,75
+
+R$ 1.674,47
+
+R$ 3.260,81
+
+R$ 258.661,55
+
+Grupos destinados à participação EXCLUSIVA de ME, EPP e MEI correspondente a cota
+reservada correspondente a 25% (vinte e cinco por cento), sem prejuízo da sua participação na
+cota principal.
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+ESPECIFICAÇÃO
+KIT LANCHE 01
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+3
+
+6.980
+
+Unidade
+
+640806
+
+Alimento Semipronto Ou
+Pronto. Tipo: Kit Lanche.
+Ingredientes Principais:
+Chá Preto, Leite Integral,
+Café, Bolo Doce.
+Ingredientes Adicionais:
+Torta, Mini Sanduich.
+Sachê De Açúcar.
+Ingrediente
+Opcional:
+Sachê De Adoçante Em
+Pó.
+Complemento:
+Kit
+composto
+por:
+CHÁ
+PRETO – 200 ml de
+bebida coada com água,
+pronta para consumo. Tipo
+preparo: pode ser quente
+ou gelado, será definido no
+momento do pedido.
+LEITE – 50 ml de leite
+integral quente, pronto
+para o consumo.
+CAFÉ – 200 ml de bebida
+quente coada com água,
+pronta para o consumo.
+02 fatias de BOLO DOCE
+- Sabores opcionais:
+toalha felpuda, chocolate,
+laranja e cenoura. Peso:
+50 gramas por unidade
+(Variação 5% para mais ou
+menos). Os sabores serão
+definidos no momento do
+pedido.
+02 fatias de TORTA
+SALGADA em pedaços Sabores
+opcionais:
+sardinha, frango, milho,
+palmito, queijo e presunto.
+Peso: 50 gramas por
+unidade (Variação 5%
+para mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+02
+un.
+de
+MINI
+SANDUICHE
+-
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+R$ 1,91
+
+R$ 13.331,80
+
+R$ 1,25
+
+R$ 8.725,00
+
+R$ 2,19
+
+R$ 15.286,20
+
+R$ 3,70
+
+R$ 25.826,00
+
+R$ 4,33
+
+R$ 30.223,40
+
+R$ 4,20
+
+R$ 29.316,00
+
+Composição: 01 un. de
+pão de leite de 15 gr., 01
+fatia de queijo tipo
+mussarela e 01 fatia de
+presunto.
+2 un. sachê de AÇÚCAR
+- Tipo refinado, granulado, R$ 0,19
+origem vegetal, sacarose
+de
+cana-de-açúcar.
+Embalado em sachê com
+05 ou 06 gramas.
+02
+un
+sachê
+de
+ADOÇANTE EM PÓ - R$ 0,36
+composição:
+Lactose,
+edulcorantes, sucralose e
+acesulfame de potássio e
+antiumectante dióxido de
+silício. Embalado em
+sachê com 05 ou 06
+gramas.
+Total máximo do grupo
+R$ 18,13
+
+GRUPO
+
+4
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+2.937 Unidade
+
+641622
+
+ESPECIFICAÇÃO
+KIT LANCHE 03
+Alimento Semipronto Ou
+Pronto. Tipo: Kit Lanche.
+Ingredientes Principais:
+Chá Preto, Leite Integral,
+Café.
+Ingredientes Adicionais:
+Biscoito
+Amanteigado,
+Pão De Queijo, Carolina,
+Emp.
+Ingrediente
+Opcional:
+Sachê De Açúcar, Sachê
+De Adoçante Em Pó.
+Apresentação: Embalado
+E
+Acompanhado De
+Guardanapo.
+Complemento:
+Kit
+composto por: CHÁ PRETO
+– 200 ml de bebida coada
+com água, pronta para
+consumo. Tipo preparo:
+pode ser quente ou gelado,
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+R$ 1.326,20
+
+R$ 2.512,80
+
+R$ 126.547,40
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 1,91
+
+R$ 5.609,67
+
+será definido no momento
+do pedido.
+
+LEITE – 50 ml de leite
+integral quente, pronto para
+o consumo.
+CAFÉ – 200 ml de bebida
+quente coada com água,
+pronta para o consumo.
+02
+un.
+BISCOITO
+AMANTEIGADO – Tipo
+fabricação caseira. Sabores
+opcionais:
+chocolate,
+banana e canela ou
+baunilha com 15 gramas
+por unidade, podendo variar
+5% para mais ou menos.
+Os sabores serão definidos
+no momento do pedido.
+02 un. de PÃO DE QUEIJO
+– gramatura de 25 gramas
+cada unidade (podendo
+variar 5% para mais ou
+menos).
+02
+un.
+de
+DOCE
+CAROLINA - peso unitário:
+70 gr (podendo variar 5%
+para mais ou para menos).
+Sabores
+de
+recheio:
+brigadeiro ou doce de leite.
+Os sabores serão definidos
+no momento do pedido.
+01 un. EMPADA – Opções
+de Recheio: frango desfiado
+e temperado ou palmito.
+Peso unitário 100 gr.
+(podendo variar 5% para
+mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+TORTA
+QUICHE
+–
+Recheio: frango desfiado e
+temperado ou palmito e
+queijo. Peso: 100 gr.
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+R$ 1,25
+
+R$ 3.671,25
+
+R$ 2,19
+
+R$ 6.432,03
+
+R$ 1,17
+
+R$ 3.436,29
+
+R$ 3,65
+
+R$ 10.720,05
+
+R$ 5,77
+
+R$ 16.946,49
+
+R$ 6,10
+
+R$ 17.915,70
+
+R$ 6,75
+
+R$ 19.824,75
+
+(podendo variar 5% para
+mais ou menos). Os
+sabores serão definidos no
+momento do pedido.
+2 un. sachê de AÇÚCAR Tipo refinado, granulado,
+origem vegetal, sacarose
+R$ 0,19
+de
+cana-de-açúcar.
+Embalado em sachê com
+05 ou 06 gramas.
+02
+un
+sachê
+de
+ADOÇANTE EM PÓ composição:
+lactose,
+R$ 0,37
+edulcorantes, sucralose e
+acesulfame de potássio e
+antiumectante dióxido de
+silício. Embalado em sachê
+com 05 ou 06 gramas.
+Total máximo do grupo
+R$ 29,35
+
+R$ 558,03
+
+R$ 1.086,69
+
+R$ 86.200,95
+
+Grupos destinados à participação exclusiva à ME e EPP em razão do valor não
+ultrapassar R$ 80.000,00, exclusiva para as empresas enquadradas como
+Microempresa – ME e Empresa de Pequeno Porte – EPP, inclusive
+Microempreendedores Individuais – MEI, nos termos da Lei Complementar n.º
+123/2006.
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+5
+
+4.160
+
+Unidade
+
+640805
+
+ESPECIFICAÇÃO
+KIT LANCHE 02
+Alimento Semipronto Ou
+Pronto. Tipo: Kit Lanche.
+Ingredientes Principais:
+Fruta, Néctar De Fruta,
+Sanduiche.
+Complemento: Kit composto
+por: 01 FRUTA – Opções:
+Banana, maçã ou laranja.
+Definida no momento do
+pedido.
+01 NECTAR DE FRUTA
+200 ml – Composição:
+Água, polpa da fruta,
+açúcar, acidulante: ácido
+cítrico INS 330, antioxidante:
+ácido ascórbico INS 300,
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 1,62
+
+R$ 6.739,20
+
+R$ 2,93
+
+R$ 12.188,80
+
+vitamina C e conservadores,
+em embalagem cartonada
+asséptica (com canudo) de
+200 ml. Sabores: abacaxi,
+laranja, morango, uva ou
+maracujá. O sabor será
+definido no momento do
+pedido.
+01
+SANDUICHE
+Composição: Pão Frances
+com peso aproximado de 50
+gr, podendo variar com 5%
+para mais ou menos, 01
+fatia
+de
+queijo
+tipo
+mussarela e 01 fatia de
+presunto, com margarina.
+Total máximo do grupo
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+6
+
+250
+
+Kg
+
+641621
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+7
+
+250
+
+Kg
+
+641621
+
+ESPECIFICAÇÃO
+Bolo Alimentício. Sabor:
+Variado.
+Tipo:
+Com
+Recheio. Prazo Validade:
+48 Horas.
+Complemento: BOLO DE
+FRUTAS - com massa de
+pão de ló branco. Recheio:
+Creme
+de
+confeiteiro,
+abacaxi, pêssego, morango.
+(as frutas podem ser em
+compota
+ou
+frescas).
+Cobertura de chantilly.
+
+ESPECIFICAÇÃO
+Bolo Alimentício. Sabor:
+Variado.
+Tipo:
+Com
+Recheio.
+Prazo Validade: 48 Horas.
+Complemento: BOLO DOIS
+AMORES - com massa de
+pão de ló branco e preto.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+R$ 5,89
+
+R$ 24.502,40
+
+R$ 10,44
+
+R$ 43.430,40
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 52,21
+
+R$ 13.052,50
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 59,35
+
+R$ 14.837,50
+
+Recheio: Brigadeiro branco e
+brigadeiro preto. Cobertura
+de chantilly.
+
+GRUPO
+
+8
+
+GRUPO
+
+QTD
+
+UND
+
+1.500 Unidade
+
+QTD
+
+UND
+
+CÓDIGO
+CAT SER
+
+3697
+
+CÓDIG
+O CAT
+MAT
+
+9
+
+75
+
+Centena
+
+610522
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+
+ESPECIFICAÇÃO
+Fornecimento
+de
+Refeições / Lanches /
+Salgados / Doces
+Complemento: CACHORRO
+QUENTE - pão de leite (50
+gr.), com salsicha picada ao
+molho de tomate refogado e
+batata palha. Embalagem
+individual plástica própria
+para cachorro quente. O
+cachorro quente deverá ter
+completo 150 gr. por
+unidade, podendo variar
+com 5% para mais ou
+menos.
+ESPECIFICAÇÃO
+Salgados Diversos. Tipo:
+Coxinha. Apresentação:
+Frito.
+Aplicação:
+Alimentação.
+Sabor:
+Frango. Peso: 20 G.
+Características
+Adicionais: Pronto Para
+Consumo.
+Complemento: Feito com
+massa de farinha de trigo e
+caldo de galinha, recheado
+com carne de frango,
+empanada em farinha de
+rosca e frito. O peso pode
+variar em 5% para mais ou
+menos.
+ESPECIFICAÇÃO
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 6,50
+
+R$ 9.750,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 81,15
+
+R$ 6.086,25
+
+VALOR
+
+VALOR
+
+CAT MAT
+
+10
+
+75
+
+Centena
+
+258319
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+11
+
+75
+
+Centena
+
+461970
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+12
+
+75
+
+Unidade
+
+641607
+
+Salgados Diversos. Tipo:
+Coquetel.
+Tamanho:
+Pequeno.
+Aplicação:
+Alimentação.
+Sabor:
+Queijo.
+Complemento: BOLINHA
+DE QUEIJO - Feito com
+massa de farinha de trigo,
+recheado
+com
+queijo,
+empanada em farinha de
+rosca e frito, com 20 gramas
+a unidade podendo variar
+com 5% para mais ou
+menos
+ESPECIFICAÇÃO
+Salgados Diversos. Tipo:
+Rissole.
+Apresentação:
+Frito.
+Aplicação:
+Alimentação.
+Sabor:
+Carne. Peso: 20 G.
+Características
+Adicionais: Pronto Para
+Consumo.
+Complemento: Feito com
+massa de farinha de trigo e
+caldo de galinha, recheado
+com carne bovina moída,
+em forma de envelope,
+empanado em farinha de
+rosca e frito. O peso pode
+variar em 5% para mais ou
+menos.
+ESPECIFICAÇÃO
+Doce confeitado. Tipo:
+Casadinho. Peso: 15 G.
+Ingredientes:
+Leite
+Condensado, Margarina,
+Chocolate
+Em
+Pó.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+UNITÁRIO
+(R$)
+
+TOTAL
+(R$)
+
+R$ 83,51
+
+R$ 6.263,25
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 81,15
+
+R$ 6.086,25
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 83,44
+
+R$ 6.258,00
+
+Características
+Adicionais:
+Recoberto
+Com Açúcar Refinado.
+Complemento: O peso pode
+variar em 5% para mais ou
+menos.
+Unidade
+de
+fornecimento: centena.
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+13
+
+75
+
+Unidade
+
+641604
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+14
+
+75
+
+Unidade
+
+641602
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+ESPECIFICAÇÃO
+Doce confeitado. Tipo:
+Brigadeiro. Peso: 15 G.
+Características Adicionais:
+Cobertura De Chocolate
+Granulado.
+Complemento:
+Produzido
+com leite condensado,
+chocolate
+em
+pó
+e
+margarina, envolto em
+granulado sabor chocolate.
+O peso pode variar em 5%
+para mais ou menos.
+Unidade de fornecimento:
+centena.
+ESPECIFICAÇÃO
+Doce confeitado. Tipo:
+Beijinho. Peso: 15 G.
+Ingredientes:
+leite
+condensado, margarina,
+coco
+ralado.
+Características
+Adicionais:
+Recoberto
+com coco ralado e cravo
+da índia.
+Complemento: O peso pode
+variar em 5% para mais ou
+menos.
+Unidade
+de
+fornecimento: centena.
+ESPECIFICAÇÃO
+Doce
+
+confeitado.
+
+Tipo:
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 84,20
+
+R$ 6.315,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 84,20
+
+R$ 6.315,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+15
+
+200
+
+Kg
+
+641601
+
+Mousse de chocolate.
+Ingredientes:
+Leite
+Condensado, Creme De
+Leite sem soro, chocolate.
+Características Adicionais:
+Embalagem
+Descartável
+Pronta Para Consumo.
+Complemento:
+sobremesa
+produzida com chocolate em
+pó, leite condensado, creme
+de leite sem soro e gelatina
+sem sabor.
+
+R$ 67,00
+
+R$ 13.400,00
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+ESPECIFICAÇÃO
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+16
+
+200
+
+Kg
+
+641600
+
+R$ 56,00
+
+R$ 11.200,00
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 6,36
+
+R$ 9.540,00
+
+17
+
+1.500 Unidade
+
+641869
+
+Doce confeitado. Tipo:
+Mousse
+de
+maracujá.
+Ingredientes:
+Leite
+Condensado, Creme De
+Leite sem soro, Suco de.
+Características Adicionais:
+Embalagem Descartável.
+Pronta Para Consumo.
+Complemento:
+sobremesa
+produzida com suco de
+maracujá, leite condensado,
+creme de leite sem soro e
+gelatina de maracujá.
+ESPECIFICAÇÃO
+Alimento Semipronto Ou
+Pronto. Tipo: Salada De
+Frutas.
+Ingredientes
+Principais: Banana, Maçã,
+Laranja,
+Mamão.
+Característica Adicional:
+Embalagem Descartável,
+Porção Individual, Com
+Tampa.
+Apresentação:
+Pronto Para Consumo.
+Complemento: sobremesa
+individual acondicionada em
+pote plástico com tampa.
+Peso: 150gr.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+18
+
+200
+
+Kg
+
+641599
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT MAT
+
+19
+
+500
+
+Caixa
+1L
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT/MAT
+
+20
+
+500
+
+Garrafa
+2 litros
+
+217785
+
+314238
+
+ESPECIFICAÇÃO
+Doce confeitado. Tipo:
+Pudim. Ingredientes: Leite
+Condensado, Leite, Ovos,
+Açúcar.
+Características
+Adicionais:
+Embalagem
+Descartável Pronta Para
+Consumo.
+ESPECIFICAÇÃO
+Suco.
+Apresentação:
+Líquido. Sabor: Variado.
+Tipo:
+Natural.
+Características Adicionais:
+Pronto Para Consumo E
+Embalagem Tipo Longa
+Vida.
+Complemento:
+NÉCTAR
+SUCO DE FRUTA, composto
+por água, suco concentrado,
+açúcar,
+aroma
+natural,
+acidulante ácido cítrico.
+Opções de sabores: abacaxi,
+laranja, morango, uva e
+maracujá. O(s) sabor(es)
+será(ão)
+definido(s)
+no
+momento do pedido.
+ESPECIFICAÇÃO
+Refrigerante.
+Material:
+Água
+Gasosa/Xarope.
+Sabor: Guaraná.
+Complemento: composto de
+água gaseificada, açúcar,
+extrato
+de
+guaraná,
+acidulante ácido cítrico,
+conservadores: benzoato de
+sódio e sorbato de potássio,
+aromatizante e corante
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR TOTAL
+(R$)
+
+R$ 48,00
+
+R$ 9.600,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 8,58
+
+R$ 4.290,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 9,21
+
+R$ 4.605,00
+
+caramelo IV. Não conter
+glúten.
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT/MAT
+
+21
+
+500
+
+Garrafa
+2 litros
+
+217784
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT/MAT
+
+22
+
+300
+
+Garrafa
+2 litros
+
+347150
+
+GRUPO
+
+QTD
+
+UND
+
+CÓDIGO
+CAT/MAT
+
+23
+
+300
+
+Garrafa
+2 litros
+
+641598
+
+ESPECIFICAÇÃO
+Refrigerante. Material: Água
+Gasosa/Xarope.
+Sabor:
+Cola.
+Complemento: composto por
+água gaseificada, açúcar,
+extrato de noz de cola,
+cafeína, corante caramelo IV,
+acidulante INS 338 e aroma
+natural. Não conter glúten.
+ESPECIFICAÇÃO
+Refrigerante.
+Material:
+Água
+Gasosa/Xarope.
+Sabor: Cola. Características
+Adicionais: Sem Açúcar.
+Complemento:
+ZERO
+AÇÚCAR, composto por
+água
+gaseificada,
+edulcorantes
+artificiais,
+extrato de noz de cola,
+cafeína, corante caramelo IV,
+acidulante INS 338 e aroma
+natural. Não conter glúten.
+ESPECIFICAÇÃO
+Refrigerante.
+Material:
+Água
+Gasosa/Xarope.
+Sabor:
+Guaraná.
+Características Adicionais:
+Sem Açúcar.
+Complemento:
+ZERO
+AÇÚCAR, composto por
+água
+gaseificada,
+edulcorantes
+artificiais,
+extrato
+de
+guaraná,
+acidulante ácido cítrico,
+conservadores: benzoato de
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 9,98
+
+R$ 4.990,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 10,82
+
+R$ 3.246,00
+
+VALOR
+UNITÁRIO
+(R$)
+
+VALOR
+TOTAL
+(R$)
+
+R$ 9,54
+
+R$ 2.862,00
+
+sódio e sorbato de potássio,
+aromatizante e corante
+caramelo IV. Não conter
+glúten.
+
+TOTAL GERAL GLOBAL
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+R$ 1.033,179,25
+
+MUNICÍPIO DE PIRAQUARA
+MINUTA DA ATA DE REGISTRO DE PREÇOS Nº ....../......
+Pregão Eletrônico nº 49/2026
+Processo Administrativo n° 33.691/2026
+
+O MUNICÍPIO DE PIRAQUARA, sediado na Avenida Getúlio Vargas, nº 1990, Centro, Piraquara,
+Paraná, 83301-010, inscrito no CNPJ/MF sob o nº 76.105.675/0001-67, neste ato representado pelo
+Prefeito Municipal, Sr. MARCUS MAURICIO DE SOUZA TESSEROLLI, considerando a licitação na
+modalidade pregão sob nº 49/2026, na forma eletrônica, processo administrativo sob nº 33.691/2026,
+para REGISTRO DE PREÇOS, cujo resultado foi publicado no ...... de ...../...../202....., RESOLVE
+registrar os valores da(s) empresa(s) indicada(s) e qualificada(s) nesta ATA, de acordo com a
+classificação por ela(s) alcançada(s) e na(s) quantidade(s) cotada(s), sujeitando-se as partes às
+normas constantes na Lei nº 14.133, de 1º de abril de 2021, no Decreto Municipal nº 11.001/2023, no
+termo de referência, edital e nas demais legislações aplicáveis, e em conformidade com as disposições
+a seguir:
+1. DO OBJETO
+1.1. A presente ata tem por objeto o registro de preços para a “Aquisição de lanches e bebidas”
+especificado(s) no(s) item(ns) 1.1 do Termo de Referência, anexo I do edital de pregão
+eletrônico nº 49/2026, que é parte integrante desta Ata, assim como as propostas cujos
+valores tenham sido registrados, independentemente de transcrição.
+
+2. DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+2.1. O preço registrado, as especificações do objeto, as quantidades mínimas e máximas de cada
+item, adjudicatário(s) e as demais condições ofertadas na(s) proposta(s) são as que seguem:
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+Adjudicatário razão social, CNPJ/MF, endereço, contato (e - mail e whatsapp),
+Item do TR
+
+neste ato representado(a) por ..................... (nome, qualificação e função),
+conforme atos constitutivos da empresa OU procuração apresentada nos autos.
+Marca
+
+X
+
+Especificação
+
+Modelo
+
+(se exigida (se exigido
+no edital)
+
+Un.
+
+Quant.
+
+no edital)
+
+Valor
+Unitário
+
+Prazo
+garantia ou
+validade
+
+2.2. A listagem do cadastro de reserva referente ao presente registro de preços consta como
+anexo a esta Ata.
+2.2.1. Para fins da ordem de classificação, os licitantes que aceitarem reduzir suas propostas
+para o preço do adjudicatário antecederão aqueles que mantiverem sua proposta original.
+
+3. VALIDADE, FORMALIZAÇÃO DA(S) CONTRATAÇÃO(ÕES) E CADASTRO RESERVA
+3.1. A validade da Ata de Registro de Preços será de 1 (um) ano, contado a partir do primeiro dia
+útil após a data da última assinatura inserta neste documento, podendo ser prorrogada por
+igual período, mediante a anuência do adjudicatário, desde que comprovado o preço
+vantajoso.
+3.1.1. Havendo a prorrogação da vigência da ata de registro de preços o quantitativo registrado
+poderá ser renovado até o limite do quantitativo original.
+3.1.1.1. A intenção de prorrogação e a manutenção ou redução do quantitativo deverão
+ser previamente e expressamente formalizadas no processo pelo(s) gestor(es)
+devidamente nomeado(s), e será, sequencialmente, repassada ao adjudicatário
+para a respectiva avaliação e anuência e/ou recusa.
+3.1.1.2. O ato de prorrogação da vigência da ata indicará expressamente o prazo e o
+quantitativo renovado.
+3.2. A(s) contratação(ões) com o(s) beneficiário(s) da ata será(ão) formalizada(s) por intermédio
+de instrumento contratual, e/ou emissão de nota de empenho de despesa, e/ou autorização de
+compra ou ordem de execução de serviço, ou outro instrumento hábil, seguindo-se as
+determinações do art. 95 da Lei nº 14.133/2021 e art. 70, §1º do Decreto Municipal nº
+11.001/2023, e conforme as correlatas regulamentações e prazos previstos no termo de
+referência.
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+3.2.1. O instrumento contratual será assinado, bem como os instrumentos equivalentes
+formalizados, no prazo de validade da ata de registro de preços.
+
+4. DA ALTERAÇÃO OU ATUALIZAÇÃO DOS VALORES REGISTRADOS
+4.1. Os preços registrados poderão ser alterados ou atualizados em decorrência de eventual
+redução dos preços praticados no mercado ou de fato que eleve o custo dos bens, das obras
+ou dos serviços registrados, nas seguintes situações:
+4.1.1. Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução
+da ata tal como pactuada, nos termos da alínea “d” do inciso II do caput do art. 124 da Lei
+nº 14.133/2021;
+4.1.2. Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais ou
+superveniência de disposições legais, com comprovada repercussão sobre os preços
+registrados;
+4.1.3. Na hipótese de previsão de reajustamento ou repactuação sobre os preços registrados,
+nos termos da Lei nº 14.133/2021.
+4.1.3.1. No caso do reajustamento, deverá ser respeitada a contagem da anualidade e o
+índice previstos para a contratação;
+4.1.3.2. No caso da repactuação, poderá ser a pedido do interessado, conforme critérios
+definidos para a contratação.
+4.2. Os preços inicialmente registrados e/ou contratados são fixos e irreajustáveis no prazo de um
+ano contado da data do orçamento estimado, em 20/07/2026.
+4.2.1. Após o interregno de um ano, e independentemente de pedido do adjudicatário e/ou
+contratado, os preços iniciais serão reajustados, mediante a aplicação, pelo contratante,
+do índice IPCA exclusivamente para as obrigações iniciadas e concluídas após a
+ocorrência da anualidade.
+4.2.2. Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a
+partir dos efeitos financeiros do último reajuste.
+4.2.3. No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o Contratante
+pagará ao Contratado a importância calculada pela última variação conhecida, liquidando
+a diferença correspondente tão logo seja(m) divulgado(s) o(s) índice(s) definitivo(s).
+4.2.4. Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão), obrigatoriamente,
+o(s) definitivo(s).
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+4.2.5. Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser extinto(s) ou de
+qualquer forma não possa(m) mais ser utilizado(s), será(ão) adotado(s), em substituição,
+o(s) que vier(em) a ser determinado(s) pela legislação então em vigor.
+4.2.6. Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo índice
+oficial, para reajustamento do preço do valor remanescente, por meio de termo aditivo.
+4.2.7. O reajuste será realizado por apostilamento.
+4.3. Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o adjudicatário
+não poder cumprir as obrigações estabelecidas na ata, deverá requerer a alteração do preço
+registrado, mediante comprovação do fato superveniente que alega como causa da
+impossibilidade de cumprir o compromisso.
+4.3.1. O adjudicatário deverá encaminhar, juntamente com o pedido de alteração, a
+documentação comprobatória e a planilha de custos que demonstre a inviabilidade do
+preço registrado em relação às condições inicialmente pactuadas.
+4.3.2. Na hipótese de não comprovação da existência de fato superveniente que inviabilize o
+preço registrado, o pedido será indeferido e o adjudicatário deverá cumprir as obrigações
+estabelecidas na ata, sob pena de cancelamento do seu registro, sem prejuízo das
+sanções previstas na Lei nº 14.133/2021, e demais normas aplicáveis.
+4.3.2.1. Na hipótese de cancelamento do registro nos termos do item anterior, serão
+convocados os participantes do cadastro de reserva, na ordem de classificação,
+para verificar se aceitam manter seus preços registrados.
+4.3.2.2. Se não houver êxito nas negociações serão adotadas as medidas cabíveis para a
+obtenção da contratação mais vantajosa.
+4.3.3. Na hipótese de comprovação da majoração do preço de mercado que inviabilize o preço
+registrado, este será atualizado, de acordo com a realidade dos valores praticados pelo
+mercado.
+4.4. Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por
+motivo superveniente, o adjudicatário será convocado para negociar a redução do preço
+registrado.
+4.4.1. Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o adjudicatário
+será liberado do compromisso assumido quanto ao item registrado, sem aplicação de
+penalidades administrativas.
+4.4.2. Na hipótese de cancelamento do registro nos termos do item anterior, serão convocados
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+os participantes do cadastro de reserva, na ordem de classificação, para verificar se
+aceitam reduzir seus preços aos valores de mercado.
+4.4.3. Se não houver êxito nas negociações serão adotadas as medidas cabíveis para a
+obtenção da contratação mais vantajosa.
+5. DO CANCELAMENTO DO REGISTRO DE PREÇOS
+5.1. O registro de preços será cancelado quando o adjudicatário:
+5.1.1. Descumprir as condições da ata de registro de preços, sem motivo justificado;
+5.1.2. Não retirar a nota de empenho, ou instrumento equivalente, no prazo estabelecido pela
+Administração sem justificativa razoável;
+5.1.3. Não aceitar manter seu preço registrado, na hipótese prevista no artigo 75, § 2º, do
+Decreto Municipal nº 11.001/2023; ou
+5.1.4. Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº 14.133/2021.
+5.2. O cancelamento de registros nas hipóteses previstas no item anterior será formalizado por
+despacho da autoridade máxima municipal, garantidos os princípios do contraditório e da
+ampla defesa.
+5.3. Na hipótese de cancelamento do registro de preço, serão convocados os participantes que
+compõem o cadastro de reserva, observada a ordem de classificação.
+5.4. O cancelamento dos preços registrados poderá ser realizado nas seguintes hipóteses, desde
+que devidamente comprovadas e justificadas:
+5.4.1. Por razão de interesse público;
+5.4.2. A pedido do adjudicatário, decorrente de caso fortuito ou força maior;
+5.4.3. Se não houver êxito nas negociações, nas hipóteses em que o preço de mercado tornarse superior ou inferior ao valor registrado, nos termos do artigos 74, §1º e 75, §3º, ambos
+do Decreto Municipal nº 11.001/2023.
+6. OBRIGAÇÕES DO CONTRATANTE
+6.1. Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com o
+contrato e seus anexos;
+6.2. Receber o objeto no prazo e condições estabelecidas no Termo de Referência;
+6.3. Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas no objeto
+fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou em parte, às
+suas expensas;
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+6.4. Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pelo
+Contratado;
+6.5. Efetuar o pagamento ao Contratado do valor correspondente ao fornecimento do objeto, no
+prazo, forma e condições estabelecidas no Termo de Referência.
+6.6. Aplicar ao Contratado as sanções previstas na lei;
+6.7. Cientificar a Procuradoria Geral do Município para adoção das medidas cabíveis quando do
+descumprimento de obrigações pelo Contratado;
+6.8. Explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à
+execução do presente Contrato, ressalvados os requerimentos manifestamente impertinentes,
+meramente protelatórios ou de nenhum interesse para a boa execução do ajuste.
+6.9. A Administração terá o prazo de 01 (um) mês, a contar da data do protocolo do requerimento
+para decidir, admitida a prorrogação motivada, por igual período.
+6.10. Responder eventuais pedidos de reestabelecimento do equilíbrio econômico-financeiro feitos
+pelo contratado no prazo máximo de 01 (um) mês.
+6.11. A Administração não responderá por quaisquer compromissos assumidos pelo Contratado
+com terceiros, ainda que vinculados à execução do contrato, bem como por qualquer dano
+causado a terceiros em decorrência de ato do Contratado, de seus empregados, prepostos ou
+subordinados.
+
+7. OBRIGAÇÕES DO CONTRATADO
+7.1. O Contratado deve cumprir todas as obrigações constantes no Termo de Referência e em
+seus anexos, assumindo como exclusivamente seus os riscos e as despesas decorrentes da
+boa e perfeita execução do objeto, observando, ainda, as obrigações a seguir dispostas;
+7.2. Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com o Código de
+Defesa do Consumidor (Lei nº 8.078, de 1990);
+7.3. Atender às determinações regulares emitidas pelo fiscal ou gestor do contrato ou autoridade
+superior (art. 137, II, da Lei n.º 14.133, de 2021) e prestar todo esclarecimento ou informação
+por eles solicitados;
+7.4. Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em parte,
+no prazo fixado pelo fiscal do contrato, os bens nos quais se verificarem vícios, defeitos ou
+incorreções resultantes da execução ou dos materiais empregados;
+7.5. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem como por
+todo e qualquer dano causado à Administração ou terceiros, não reduzindo essa
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+responsabilidade a fiscalização ou o acompanhamento da execução contratual pelo
+contratante, que ficará autorizado a descontar dos pagamentos devidos ou da garantia, caso
+exigida, o valor correspondente aos danos sofridos;
+7.6. Quando não for possível a verificação da regularidade no Sistema de Cadastro de
+Fornecedores – SICAF, o contratado deverá entregar ao setor responsável pela fiscalização
+do contrato, junto com a Nota Fiscal para fins de pagamento, os seguintes documentos: 1)
+prova de regularidade relativa à Seguridade Social; 2) certidão conjunta relativa aos tributos
+federais e à Dívida Ativa da União; 3) certidões que comprovem a regularidade perante a
+Fazenda Estadual e Municipal do domicílio ou sede do contratado; 4) Certidão de
+Regularidade do FGTS – CRF; e 5) Certidão Negativa de Débitos Trabalhistas – CNDT;
+7.7. Responsabilizar-se pelo cumprimento de todas as obrigações trabalhistas, previdenciárias,
+fiscais, comerciais e as demais previstas em legislação específica, cuja inadimplência não
+transfere a responsabilidade ao contratante e não poderá onerar o objeto do contrato;
+7.8. Comunicar ao Fiscal do Contrato, no prazo de 24 (vinte e quatro) horas, qualquer ocorrência
+anormal ou acidente que se verifique no local da execução do objeto contratual.
+7.9. Paralisar, por determinação do Contratante, qualquer atividade que não esteja sendo
+executada de acordo com a boa técnica ou que ponha em risco a segurança de pessoas ou
+bens de terceiros.
+7.10. Manter, durante toda a vigência do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições exigidas para habilitação na licitação;
+7.11. Cumprir, durante todo o período de execução do contrato, a reserva de cargos prevista em lei
+para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz, bem
+como as reservas de cargos previstas na legislação (art. 116, da Lei nº 14.133/2021).
+7.12. Comprovar a reserva de cargos a que se refere a cláusula acima, no prazo fixado pelo fiscal
+do contrato, com a indicação dos empregados que preencheram as referidas vagas (art. 116,
+parágrafo único, da Lei nº 14.133 de 2021);
+7.13. Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento do
+contrato;
+7.14. Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos de
+sua proposta, inclusive quanto aos custos variáveis decorrentes de fatores futuros e incertos,
+devendo complementá-los, caso o previsto inicialmente em sua proposta não seja satisfatório
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+para o atendimento do objeto da contratação, exceto quando ocorrer algum dos eventos
+arrolados no art. 124, II, d, da Lei nº 14.133/2021.
+7.15. Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou municipal, as
+normas de segurança do contratante;
+7.16. Arcar com todos os custos relacionados ao fornecimento dos produtos;
+7.17. Proceder à substituição, troca ou reposição de itens em desacordo com as
+especificações solicitadas;
+7.18. O recebimento provisório ou definitivo do objeto pela área responsável não exclui a
+responsabilidade da contratada pelos prejuízos decorrentes da execução incorreta do
+contrato ou por vícios no produto fornecido;
+7.19. Apresentar, no momento da assinatura da Ata de Registro de Preços, Licença
+Sanitária vigente do estabelecimento, expedida pelo órgão sanitário competente
+(municipal ou estadual ou federal), ou documentação comprobatória da dispensa legal
+do licenciamento sanitário, quando aplicável à atividade econômica exercida e às
+condições do estabelecimento, conforme a legislação vigente.
+7.19.1. No caso do Microempreendedor Individual – MEI, poderá ser apresentada, em
+substituição à Licença Sanitária, o Certificado da Condição de Microempreendedor
+Individual – CCMEI, acompanhada do Termo de Ciência e Responsabilidade com
+Efeito de Dispensa de Alvará e Licença de Funcionamento, desde que a atividade
+econômica e as condições do estabelecimento estejam efetivamente enquadradas
+nas hipóteses legais de dispensa do licenciamento sanitário.
+7.19.2. Independentemente da apresentação da Licença Sanitária ou da comprovação de
+sua dispensa, permanece obrigatório o cumprimento integral das normas
+sanitárias aplicáveis à manipulação, preparo, produção, armazenamento,
+transporte e fornecimento dos alimentos, ficando o fornecedor sujeito à
+fiscalização dos órgãos competentes.
+
+8. DAS PENALIDADES
+8.1. O descumprimento da Ata de Registro de Preços ensejará aplicação das penalidades
+estabelecidas no edital.
+8.1.1. As sanções também se aplicam aos integrantes do cadastro de reserva no registro de
+preços que, convocados, não honrarem o compromisso assumido injustificadamente,
+após terem assinado a ata.
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+9. CONDIÇÕES GERAIS
+9.1. As condições gerais de execução do objeto, tais como os prazos para entrega/execução e
+recebimento, as obrigações da Administração e do adjudicatário, penalidades e demais
+condições do ajuste, encontram-se definidos no Termo de Referência.
+9.2. Para firmeza e validade do pactuado, a presente Ata foi lavrada em .... (....) vias de igual teor,
+que, depois de lida e achada em ordem, vai assinada pelas partes.
+Local e data
+Assinaturas
+Prefeito Municipal e representante(s) legal(is) do adjudicatário
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br
+
+Anexo
+Cadastro Reserva
+Seguindo a ordem de classificação, segue relação de participantes que aceitaram cotar os itens com
+preços iguais ao adjudicatário:
+...
+Seguindo a ordem de classificação, segue relação de fornecedores que mantiveram sua proposta
+original:....
+
+Avenida Getúlio Vargas, 1990 – Centro – Piraquara – Paraná
+Telefone: (41) 3590-3500 | www.piraquara.pr.gov.br

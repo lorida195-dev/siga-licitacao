@@ -1,0 +1,5727 @@
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+EDITAL DO PREGÃO ELETRÔNICO Nº048/2026 – PMM-RETIFICADO
+REFERENCIA GOV Nº 987511 - 22/2026
+DATA DE ABERTURA:17/12/2026
+PROCESSO Nº101/2026-PMM
+REGISTRO DE PREÇOS
+
+PREÂMBULO
+
+A PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA, Estado do Paraná, pessoa jurídica de
+Direito Público, inscrita no CNPJ sob nº 77.774.867/0001-29, com sede na Praça Francisco
+Assis Reis, 1060, através do Prefeito Sr. Leandro Dorini em conformidade com a Lei
+nº.14.133/2021 de 01 de abril de 2021, da Lei Complementar nº 123, de 14 de dezembro de
+2006 e, no que couber, da Instrução Normativa SEGES/ME nº 73, de 30 de setembro de 2022,
+e, tendo em vista o que consta do Processo n°101/2026, torna público que dia 17 de dezembro
+de 2026 realizará a abertura de licitação, na modalidade PREGÃO, na forma ELETRÔNICO,
+pelo critério de julgamento MENOR PREÇO POR LOTE visando ao registro de preços para
+futura e eventual aquisição de materiais elétricos, destinados à manutenção, conservação,
+adequação, ampliação das instalações elétricas nos prédios, espaços e demais próprios
+públicos municipais, de forma a atender às demandas da Secretaria Municipal de Obras
+Públicas, Planejamento e Projetos, conforme especificações, condições, quantitativos e demais
+exigências estabelecidos neste Edital e seus anexos.
+O Pregão ELETRÔNICO é pautado nos princípios da legalidade, da impessoalidade, da
+moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da
+igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da
+motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da
+razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do
+desenvolvimento nacional sustentável.
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 1 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+Na data, horário e endereço eletrônico abaixo indicados, far-se-á a abertura da Sessão Pública
+de
+
+Pregão
+
+Eletrônico,
+
+mediante
+
+a
+
+utilização
+
+de
+
+recursos
+
+da
+
+internet
+
+-
+
+Sistema
+
+COMPRAS.GOV.BR https://www.gov.br/compras/pt-br.
+
+1.1. DATA E HORA DA ABERTURA: 17 DE DEZEMBRO DE 2026 ÀS 08H00MIN;
+1.2 INÍCIO DO RECEBIMENTO DAS PROPOSTAS: 02 DE DEZEMBRO DE 2026 ÀS
+08H00MIN;
+1.3. FIM DO RECEBIMENTO DAS PROPOSTAS: 17 DE DEZEMBRO DE 2026 ÀS
+07H59MIN;
+1.4.A DISPUTA SERÁ NO MODO “ABERTO”;
+1.5.UASG: 987511 – PREFEITURA MUNICIPAL DE MANGUEIRINHA/PR;
+1.6.Local da sessão pública: https://www.gov.br/compras/pt-br
+
+OBSERVAÇÃO: Não havendo expediente ou ocorrendo qualquer fato superveniente que
+impeça a realização do certame na data marcada, a sessão será remarcada automaticamente
+e terá início somente após comunicação via sistema aos participantes no sítio eletrônico oficial
+https://www.gov.br/compras/pt-br.
+
+CAPÍTULO I - DO OBJETO
+
+1.1. Registro de preços para futura e eventual aquisição parcelada de materiais elétricos,
+acessórios e equipamentos, destinados à manutenção, conservação, adequação e ampliação
+das instalações elétricas municipais, para atendimento da Secretaria Municipal de Obras
+Públicas, Planejamento e Projetos. Não integram o objeto serviços de instalação em campo,
+obras civis, ligação ou mão de obra de montagem. Os 199 itens estão distribuídos em 14 lotes,
+conforme planilha e Termo de Referência.
+LOTE 01
+ITE
+
+DESCRIÇÃO
+
+UND.
+
+QTD.
+
+M
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+TÁRIO MÁXIMO
+
+01
+
+CABO DE ALUMÍNIO DUPLEX
+
+MT
+
+1.000
+
+R$ 7,00
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 2 de 76
+
+R$ 7.000,00
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+2x10 mm², com isolação em
+XLPE/PE 0,6/1 kV, para instalações aéreas em baixa tensão em
+sistemas
+
+de
+
+distribuição
+
+de
+
+energia elétrica.
+02
+
+CABO DE ALUMÍNIO TRIPLEX
+
+MT
+
+1.500
+
+R$ 10,40
+
+R$ 15.600,00
+
+MT
+
+1.000
+
+R$ 13,23
+
+R$ 13.230,00
+
+MT
+
+2.000
+
+R$ 17,51
+
+R$ 35.020,00
+
+MT
+
+1.500
+
+R$ 30,15
+
+R$ 45.225,00
+
+MT
+
+500
+
+R$ 42,79
+
+R$ 21.395,00
+
+3x10 mm², com isolação em
+XLPE/PE 0,6/1 kV, para instalações aéreas em baixa tensão de
+sistema de distribuição de energia elétrica.
+03
+
+CABO DE ALUMÍNIO TRIPLEX
+3x16 mm², com isolação em
+XLPE/PE 0,6/1 kV, para instalações aéreas em baixa tensão de
+sistema de distribuição de energia elétrica.
+
+04
+
+CABO FLEXÍVEL DE COBRE 10
+mm², 750 V, condutor de cobre
+eletrolítico nu, têmpera mole,
+encordoamento classe 5, isolação de PVC com características
+especiais para não propagação
+e auto extinção do fogo.
+
+05
+
+CABO FLEXÍVEL DE COBRE 16
+mm², 750 V, condutor de cobre
+eletrolítico nu, têmpera mole,
+encordoamento classe 5, isolação de PVC antichama (não
+propagante e autoextinguível).
+
+06
+
+CABO FLEXÍVEL DE COBRE 25
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 3 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+mm², 750 V, condutor de cobre
+eletrolítico nu, têmpera mole,
+encordoamento classe 5, isolação de PVC antichama (não
+propagante e autoextinguível).
+07
+
+CABO FLEXÍVEL PP 2x2,5 mm²,
+
+MT
+
+2.000
+
+R$ 11,02
+
+R$ 22.040,00
+
+MT
+
+500
+
+R$ 7,98
+
+R$ 3.990,00
+
+MT
+
+1.000
+
+R$ 7,60
+
+R$ 7.600,00
+
+MT
+
+1.000
+
+R$ 9,92
+
+R$ 9.920,00
+
+MT
+
+1.500
+
+R$ 3,35
+
+R$ 5.025,00
+
+450/750 V, condutores de cobre
+eletrolítico nu, têmpera mole,
+isolação em composto termoplástico de PVC e cobertura externa em PVC flexível antichama.
+08
+
+CABO PP 2x1,5 mm², 450/750
+V, condutores de cobre eletrolítico nu, têmpera mole, isolação e
+cobertura em PVC antichama.
+
+09
+
+FIO FLEXÍVEL 4 mm², 750 V,
+condutor formado por fios de cobre nu, têmpera mole, isolação
+de PVC/A 70 °C, antichama (não
+propagante e auto extinguível).
+
+10
+
+FIO FLEXÍVEL 6 mm², 750 V,
+condutor formado por fios de cobre nu, têmpera mole, isolação
+de PVC/A 70 °C, antichama (não
+propagante e auto extinguível).
+
+11
+
+FIO FLEXÍVEL 1,5 mm², 750 V,
+condutor formado por fios de cobre nu, têmpera mole, isolação
+de PVC/A 70 °C, antichama (não
+propagante e auto extinguível).
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 4 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+12
+
+FIO FLEXÍVEL 10 mm², 750 V,
+
+MT
+
+2.000
+
+R$ 17,51
+
+R$ 35.020,00
+
+MT
+
+3.000
+
+R$ 5,24
+
+R$ 15.720,00
+
+MT
+
+70
+
+R$ 10,67
+
+R$ 746,90
+
+MT
+
+2.000
+
+R$ 5,48
+
+R$ 10.960,00
+
+MT
+
+1.000
+
+R$ 14,38
+
+R$ 14.380,00
+
+MT
+
+500
+
+R$ 7,00
+
+R$ 3.500,00
+
+MT
+
+500
+
+R$ 11,56
+
+R$ 5.780,00
+
+condutor formado por fios de cobre nu, têmpera mole, isolação
+de PVC/A 70 °C, antichama (não
+propagante e auto extinguível).
+13
+
+FIO FLEXÍVEL 2,5 mm², 750 V,
+condutor formado por fios de cobre nu, têmpera mole, isolação
+de PVC/A 70 °C, antichama (não
+propagante e auto extinguível).
+
+14
+
+FIO FLEXÍVEL 2,5 mm² PARA
+ALTA TEMPERATURA, condutor de cobre com isolação em
+borracha de silicone e trança de
+fibra de vidro, suportando até
+200 °C, 750 V.
+
+15
+
+CABO FLEXÍVEL MULTIPOLAR
+2x1,5 mm², 750 V, condutores
+de cobre nu, têmpera mole, isolação e cobertura em PVC antichama.
+
+16
+
+CABO FLEXÍVEL MULTIPOLAR
+2x4 mm², 750 V, condutores de
+cobre nu, têmpera mole, isolação e cobertura em PVC antichama.
+
+17
+
+RAMAL DE ALUMÍNIO DUPLEX
+10 mm², 0,6/1 kV, para instalações aéreas de distribuição.
+
+18
+
+RAMAL DE ALUMÍNIO DUPLEX
+16 mm², 0,6/1 kV, para instala-
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 5 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+ções aéreas de distribuição.
+19
+
+RAMAL DE ALUMÍNIO QUA-
+
+MT
+
+500
+
+R$ 21,40
+
+R$ 10.700,00
+
+MT
+
+500
+
+R$ 31,03
+
+R$ 15.515,00
+
+MT
+
+100
+
+R$ 46,37
+
+R$ 4.637,00
+
+MT
+
+100
+
+R$ 19,91
+
+R$ 1.991,00
+
+MT
+
+100
+
+R$ 21,40
+
+R$ 2.140,00
+
+MT
+
+150
+
+R$ 31,03
+
+R$ 4.654,50
+
+MT
+
+150
+
+R$ 46,37
+
+R$ 6.955,50
+
+MT
+
+2.000
+
+R$ 75,61
+
+R$ 151.220,00
+
+MT
+
+1.600
+
+R$ 56,23
+
+R$ 89.968,00
+
+DRUPLEX 16 mm², 0,6/1 kV, para instalações aéreas em baixa
+tensão.
+20
+
+RAMAL DE ALUMÍNIO QUADRUPLEX 25 mm², 0,6/1 kV, para instalações aéreas em baixa
+tensão.
+
+21
+
+RAMAL DE ALUMÍNIO QUADRUPLEX 35 mm², 0,6/1 kV, para instalações aéreas em baixa
+tensão.
+
+22
+
+RAMAL DE ALUMÍNIO TRÍPLEX
+25 mm², 0,6/1 kV, para instalações aéreas em baixa tensão.
+
+23
+
+RAMAL DE ALUMÍNIO QUADRUPLEX 4x16 mm², 0,6/1 kV,
+isolação em XLPE.
+
+24
+
+RAMAL DE ALUMÍNIO QUADRUPLEX 4x25 mm², 0,6/1 kV,
+isolação em XLPE.
+
+25
+
+RAMAL DE ALUMÍNIO QUADRUPLEX 4x35 mm², 0,6/1 kV,
+isolação em XLPE.
+
+26
+
+CABO PP 4x10 mm², 0,6/1 kV,
+condutores de cobre nu, isolação
+e capa em PVC antichama.
+
+27
+
+CABO MULTIPOLAR DE COBRE FLEXÍVEL 3x10 mm², 0,6/1
+kV, isolação em PVC/HEPR.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 6 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+28
+
+CABO PP 3x4 mm², 450/750 V,
+
+MT
+
+500
+
+R$ 25,60
+
+R$ 12.800,00
+
+MT
+
+500
+
+R$ 18,58
+
+R$ 9.290,00
+
+MT
+
+500
+
+R$ 34,09
+
+R$ 17.045,00
+
+MT
+
+500
+
+R$ 21,28
+
+R$ 10.640,00
+
+MT
+
+1.600
+
+R$ 13,61
+
+R$ 21.776,00
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+condutores de cobre flexíveis,
+isolação e capa em PVC antichama.
+29
+
+CABO PP 2x4 mm², 450/750 V,
+condutores de cobre flexíveis,
+isolação e capa em PVC antichama.
+
+30
+
+CABO PP 3x6 mm², 450/750 V,
+condutores de cobre flexíveis,
+isolação e capa em PVC antichama.
+
+31
+
+CABO PP 2x6 mm², 450/750 V,
+condutores de cobre flexíveis,
+isolação e capa em PVC antichamas.
+
+32
+
+CABO PP 4x1,5 mm², 450/750
+V, condutores de cobre flexíveis,
+isolação e capa em PVC antichama.
+
+LOTE 02
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+33
+
+ALÇA
+
+PRÉ-FORMADA
+
+PARA
+
+UN
+
+50
+
+R$ 6,27
+
+R$ 313,50
+
+UN
+
+30
+
+R$ 7,77
+
+R$ 233,10
+
+CABO DE ALUMÍNIO 10 mm²,
+em aço galvanizado ou liga de
+alumínio, para ancoragem de
+cabos de rede aérea.
+34
+
+ALÇA
+
+PRÉ-FORMADA
+
+PARA
+
+CABO DE ALUMÍNIO 16 mm²,
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 7 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+em aço galvanizado ou liga de
+alumínio.
+35
+
+ALÇA
+
+PRÉ-FORMADA
+
+PARA
+
+UN
+
+100
+
+R$ 9,72
+
+R$ 972,00
+
+UN
+
+30
+
+R$ 16,24
+
+R$ 487,20
+
+UN
+
+500
+
+R$ 52,88
+
+R$ 26.440,00
+
+UN
+
+2.000
+
+R$ 35,95
+
+R$ 71.900,00
+
+UN
+
+500
+
+R$ 29,65
+
+R$ 14.825,00
+
+UN
+
+50
+
+R$ 51,18
+
+R$ 2.559,00
+
+UN
+
+100
+
+R$ 31,40
+
+R$ 3.140,00
+
+CABO DE ALUMÍNIO 25 mm²,
+em aço galvanizado ou liga de
+alumínio.
+36
+
+ALÇA
+
+PRÉ-FORMADA
+
+PARA
+
+CABO DE ALUMÍNIO 35 mm²,
+em aço galvanizado ou liga de
+alumínio.
+37
+
+CONECTOR PERFURANTE DE
+DERIVAÇÃO (CDP) 25-120 mm²
+(tronco) x 25-120 mm² (derivação), corpo em polímero isolante
+resistente a UV, contatos em cobre estanhado.
+
+38
+
+CONECTOR PERFURANTE DE
+DERIVAÇÃO (CDP) isolado para
+tronco de 4 a 35 mm² e derivação de 1,5 a 10 mm².
+
+39
+
+CONECTOR PERFURANTE DE
+DERIVAÇÃO (CDP) isolado para
+tronco de 16 a 95 mm² e derivação de 1,5 a 10 mm².
+
+40
+
+ARMAÇÃO SECUNDÁRIA TIPO
+REX COM 2 ESTRIBOS, em aço
+galvanizado a fogo, para fixação
+de isoladores em redes aéreas.
+
+41
+
+ARMAÇÃO SECUNDÁRIA TIPO
+REX COM 1 ESTRIBO, em aço
+galvanizado a fogo.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 8 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+42
+
+ROLDANA
+
+DE
+
+PORCELANA
+
+UN
+
+10
+
+R$ 9,73
+
+R$ 97,30
+
+UN
+
+200
+
+R$ 8,33
+
+R$ 1.666,00
+
+UN
+
+200
+
+R$ 9,85
+
+R$ 1.970,00
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+PARA ARMAÇÃO 72X72 - para
+colocação de ramal, para uso
+externo, tensão nominal de 1,3
+kv, aplicação distribuição, cor
+marrom.
+43
+
+CONECTOR DE PORCELANA
+(STEARN) PARA CABOS ATÉ
+10 mm².
+
+44
+
+CONECTOR DE E EMENDA
+RÁPIDA COM ALAVANCA PARA CONDUTORES 0,2 a 4 mm²,
+até 450 V / 32 A.
+
+LOTE 03
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+45
+
+ARRUELAS LISAS EM AÇO
+
+UN
+
+250
+
+R$ 0,92
+
+R$ 230,00
+
+UN
+
+40
+
+R$ 8,64
+
+R$ 345,60
+
+UN
+
+25
+
+R$ 209,97
+
+R$ 5.249,25
+
+GALVANIZADO (conjunto com
+proporções equilibradas para diâmetros 1/4", 5/16", 1/2" e 3/4").
+46
+
+CABEÇOTE DE ENTRADA DE
+ENERGIA 1 POLEGADA em liga
+de alumínio fundido ou PVC rígido antichama.
+
+47
+
+CAIXA DE MEDIÇÃO MONOFÁSICA TIPO NA, em chapa de
+aço protegida por pintura anticorrosiva (ou policarbonato padrão
+concessionária), com visor, para
+disjuntor acoplado, dimensões
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 9 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+aprox. 320x250x170 mm.
+48
+
+CAIXA DE MEDIÇÃO TRIFÁSI-
+
+UN
+
+50
+
+R$ 259,66
+
+R$ 12.983,00
+
+UN
+
+15
+
+R$ 295,23
+
+R$ 4.428,45
+
+UN
+
+10
+
+R$ 4.690,00
+
+R$ 46.900,00
+
+UN
+
+50
+
+R$ 2.300,00
+
+R$ 115.000,00
+
+UN
+
+50
+
+R$ 3.710,00
+
+R$ 185.500,00
+
+CA TIPO CN, em chapa de aço
+protegida por pintura anticorrosiva
+
+(ou
+
+policarbonato
+
+padrão
+
+concessionária), com visor, dimensões aprox. 450x350x200
+mm.
+49
+
+CAIXA DE MEDIÇÃO TRIFÁSICA TIPO CN, metálica chapa 18,
+cor cinza com visor de vidro, para colocação de medidor, com
+suporte para disjuntor acoplado
+a caixa, dimensões altura de 450
+mm, largura 350 mm, profundidade 200mm
+
+50
+
+CONJUNTO DE COMPONENTES PARA PADRÃO DE ENTRADA TRIFÁSICO 70 A (exclusivamente
+
+fornecimento
+
+de
+
+materiais, sem instalação em
+campo), conforme normas da
+concessionária local.
+51
+
+CONJUNTO DE COMPONENTES PARA PADRÃO DE ENTRADA MONOFÁSICO 50 A
+(exclusivamente fornecimento de
+materiais, sem instalação em
+campo), conforme normas da
+concessionária local.
+
+52
+
+CONJUNTO DE COMPONEN-
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 10 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+TES PARA PADRÃO DE ENTRADA MONOFÁSICO 50 A
+COM CAIXA GEMINADA (exclusivamente fornecimento de materiais, sem instalação em campo).
+53
+
+CONJUNTO DE COMPONEN-
+
+UN
+
+50
+
+R$ 4.316,77
+
+R$ 215.838,50
+
+UN
+
+05
+
+R$ 10.776,66
+
+R$ 53.883,30
+
+UN
+
+60
+
+R$ 3.353,19
+
+R$ 201.191,40
+
+UN
+
+20
+
+R$ 855,66
+
+R$ 17.113,20
+
+UN
+
+20
+
+R$ 1.072,97
+
+R$ 21.459,40
+
+UN
+
+30
+
+R$ 1.467,67
+
+R$ 44.030,10
+
+TES PARA PADRÃO DE ENTRADA TRIFÁSICO 100 A (exclusivamente
+
+fornecimento
+
+de
+
+materiais, sem instalação em
+campo).
+54
+
+CONJUNTO DE COMPONENTES PARA PADRÃO DE ENTRADA TRIFÁSICO 200 A (exclusivamente
+
+fornecimento
+
+de
+
+materiais, sem instalação em
+campo).
+55
+
+CONJUNTO DE COMPONENTES PARA PADRÃO DE ENTRADA BIFÁSICO 50 A (exclusivamente fornecimento de materiais, sem instalação em campo).
+
+56
+
+POSTE DE CONCRETO ARMADO PADRÃO 7,5 m / 100
+daN.
+
+57
+
+POSTE DE CONCRETO ARMADO PADRÃO 7,5 m / 200
+daN.
+
+58
+
+POSTE DE CONCRETO AR-
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 11 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+MADO PADRÃO 9,0 m / 300
+daN.
+59
+
+POSTE DE CONCRETO AR-
+
+UN
+
+15
+
+R$ 723,53
+
+R$ 10.852,95
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+MADO PADRÃO 7,5 m / 75 daN.
+LOTE 04
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+60
+
+CANALETA REPERFILADA DE
+
+UN
+
+150
+
+R$ 92,33
+
+R$ 13.849,50
+
+MT
+
+750
+
+R$ 5,07
+
+R$ 3.802,50
+
+MT
+
+500
+
+R$ 7,52
+
+R$ 3.760,00
+
+UN
+
+200
+
+R$ 24,25
+
+R$ 4.850,00
+
+UN
+
+100
+
+R$ 45,92
+
+R$ 4.592,00
+
+UN
+
+100
+
+R$ 38,13
+
+R$ 3.813,00
+
+PVC RÍGIDO 50x50 mm FECHADA, em barras de 2 metros,
+antichama, para derivação de
+cabos.
+61
+
+ELETRODUTO
+
+CORRUGADO
+
+FLEXÍVEL DE PVC ¾", antichama, cor amarela, fornecido em
+rolos/lances, metro.
+62
+
+ELETRODUTO
+
+CORRUGADO
+
+FLEXÍVEL DE PVC 1", antichama, cor amarela, fornecido em
+rolos/lances.
+63
+
+ELETRODUTO DE PVC RÍGIDO
+ROSCÁVEL ¾", barra de 3 metros, cor preta/branca, classe leve/média (NBR 15465).
+
+64
+
+ELETRODUTO DE PVC RÍGIDO
+ROSCÁVEL 1 ½", barra de 3
+metros, classe média.
+
+65
+
+ELETRODUTO DE PVC RÍGIDO
+ROSCÁVEL 1", barra de 3 metros, classe média.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 12 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+66
+
+ELETRODUTO DE PVC RÍGIDO
+
+UN
+
+30
+
+R$ 53,84
+
+R$ 1.615,20
+
+UN
+
+10
+
+R$ 259,15
+
+R$ 2.591,50
+
+UN
+
+50
+
+R$ 111,51
+
+R$ 5.575,50
+
+UN
+
+1.340
+
+R$ 32,09
+
+R$ 43.000,60
+
+UN
+
+410
+
+R$ 5,01
+
+R$ 2.054,10
+
+UN
+
+2.000
+
+R$ 2,95
+
+R$ 5.900,00
+
+UN
+
+1.450
+
+R$ 4,05
+
+R$ 5.872,50
+
+UN
+
+1.000
+
+R$ 16,83
+
+R$ 16.830,00
+
+ROSCÁVEL 2", barra de 3 metros, classe média.
+67
+
+CAIXA DE PASSAGEM DE SOBREPOR
+
+EM
+
+PVC/POLICARBONATO
+
+COM
+
+TAMPA,
+
+aprox.
+
+dimensões
+
+200x200x100 mm, grau IP55.
+68
+
+CAIXA DE PASSAGEM SUBTERRÂNEA
+
+EM
+
+CONCRETO
+
+PRÉ-MOLDADO 30x30x40 cm,
+com tampa de concreto.
+69
+
+ELETRODUTO DE PVC RÍGIDO
+ANTICHAMA COR BRANCA ¾",
+barra de 3 metros.
+
+70
+
+CURVA 90° PARA ELETRODUTO DE PVC RÍGIDO ¾", cor
+branca.
+
+71
+
+ABRAÇADEIRA TIPO U OU DE
+FIXAÇÃO PARA ELETRODUTO
+¾" em PVC ou aço galvanizado,
+com parafuso e bucha 6 mm.
+
+72
+
+ADAPTADOR PARA ELETRODUTO DE PVC ¾" para caixa/condulete.
+
+73
+
+CAIXA CONDULETE MÚLTIPLA
+EM PVC ANTICHAMAS COR
+BRANCA, com saídas de ¾",
+com tampa e parafusos de fixação.
+
+LOTE 05
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 13 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+ITE
+
+DESCRIÇÃO
+
+UND.
+
+QTD.
+
+M
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+TÁRIO MÁXIMO
+
+74
+
+CENTRO
+
+DE
+
+DISTRIBUIÇÃO
+
+UN
+
+15
+
+R$ 466,96
+
+R$ 7.004,40
+
+UN
+
+20
+
+R$ 629,93
+
+R$ 12.598,60
+
+UN
+
+10
+
+R$ 93,79
+
+R$ 937,90
+
+UN
+
+100
+
+R$ 54,17
+
+R$ 5.417,00
+
+UN
+
+60
+
+R$ 67,55
+
+R$ 4.053,00
+
+UN
+
+100
+
+R$ 75,38
+
+R$ 7.538,00
+
+UN
+
+50
+
+R$ 655,00
+
+R$ 32.750,00
+
+DE EMBUTIR/SOBREPOR PARA 12 A 16 DISJUNTORES
+PADRÃO DIN, com barramento
+trifásico de 150 A.
+75
+
+CENTRO
+
+DE
+
+DISTRIBUIÇÃO
+
+DE SOBREPOR PARA 24 DISJUNTORES PADRÃO DIN, trifásico.
+76
+
+CENTRO
+
+DE
+
+DISTRIBUIÇÃO
+
+DE SOBREPOR PARA 6 A 8
+DISJUNTORES PADRÃO DIN,
+trifásico.
+77
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN BIPOLAR 32 A, curva
+C, capacidade de interrupção
+min. 3 kA (NBR NM 60898).
+78
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN BIPOLAR 40 A, curva
+C, capacidade de interrupção
+min. 3 kA.
+79
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN BIPOLAR 50 A, curva
+C, capacidade de interrupção
+min. 3 kA.
+80
+
+DISJUNTOR
+TICO
+
+TERMOMAGNÉ-
+
+DIN/CAIXA
+
+MOLDADA
+
+TRIPOLAR 150
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 14 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+81
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+UN
+
+15
+
+R$ 158,25
+
+R$ 2.373,75
+
+UN
+
+10
+
+R$ 186,17
+
+R$ 1.861,70
+
+UN
+
+15
+
+R$ 16,34
+
+R$ 245,10
+
+UN
+
+20
+
+R$ 24,82
+
+R$ 496,40
+
+UN
+
+50
+
+R$ 25,78
+
+R$ 1.289,00
+
+UN
+
+20
+
+R$ 45,78
+
+R$ 915,60
+
+UN
+
+15
+
+R$ 125,80
+
+R$ 1.887,00
+
+UN
+
+15
+
+R$ 213,43
+
+R$ 3.201,45
+
+UN
+
+25
+
+R$ 69,44
+
+R$ 1.736,00
+
+UN
+
+40
+
+R$ 61,56
+
+R$ 2.462,40
+
+UN
+
+50
+
+R$ 33,91
+
+R$ 1.695,50
+
+UN
+
+20
+
+R$ 237,47
+
+R$ 4.749,40
+
+UN
+
+05
+
+R$ 657,11
+
+R$ 3.285,55
+
+TICO DIN TRIPOLAR 50 A, curva C
+82
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN TRIPOLAR 70 A, curva C
+83
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN UNIPOLAR 32 A, curva C.
+84
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN UNIPOLAR 40 A, curva C
+85
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN UNIPOLAR 50 A, curva C.
+86
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO NEMA UNIPOLAR 50 A
+87
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO NEMA BIPOLAR 70 A.
+88
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO NEMA TRIPOLAR 70 A.
+89
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO BIPOLAR 63 A.
+90
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN BIPOLAR 20 A, curva
+C.
+91
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO UNIPOLAR 63 A, curva C.
+92
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO TRIPOLAR 100 A.
+93
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 15 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+TICO TRIPOLAR 150 A.
+94
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+UN
+
+05
+
+R$ 668,33
+
+R$ 3.341,65
+
+UN
+
+20
+
+R$ 96,40
+
+R$ 1.928,00
+
+UN
+
+20
+
+R$ 165,28
+
+R$ 3.305,60
+
+UN
+
+75
+
+R$ 121,95
+
+R$ 9.146,25
+
+UN
+
+30
+
+R$ 48,92
+
+R$ 1.467,60
+
+UN
+
+30
+
+R$ 17,30
+
+R$ 519,00
+
+UN
+
+30
+
+R$ 52,78
+
+R$ 1.583,40
+
+UN
+
+30
+
+R$ 17,85
+
+R$ 535,50
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+TICO TRIPOLAR 200 A.
+95
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO NEMA BIPOLAR 50 A
+96
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO NEMA TRIPOLAR 100 A.
+97
+
+DISPOSITIVO DE PROTEÇÃO
+CONTRA
+
+SURTOS
+
+(DPS)
+
+CLASSE II, In 20kA, Imax 40kA,
+Up <= 1,5kV, 275V.
+98
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN BIPOLAR 10 A, curva
+C.
+99
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN UNIPOLAR 10 A, curva C.
+100
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN BIPOLAR 16 A, curva
+C.
+101
+
+DISJUNTOR
+
+TERMOMAGNÉ-
+
+TICO DIN UNIPOLAR 16 A, curva C.
+LOTE 06
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+102
+
+BOTOEIRA
+
+DUPLA
+
+LI-
+
+UN
+
+10
+
+R$ 48,73
+
+R$ 487,30
+
+UN
+
+10
+
+R$ 163,09
+
+R$ 1.630,90
+
+GA/DESLIGA (1NA + 1NF), 10 A
+/ 250 V, grau IP54.
+103
+
+CAPACITOR
+
+ELETROLÍTICO
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 16 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+DE PARTIDA 216-259 uF, 250
+Vca.
+104
+
+CAPACITOR
+
+ELETROLÍTICO
+
+UN
+
+10
+
+R$ 176,98
+
+R$ 1.769,80
+
+UN
+
+10
+
+R$ 773,38
+
+R$ 7.733,80
+
+UN
+
+50
+
+R$ 320,86
+
+R$ 16.043,00
+
+UN
+
+10
+
+R$ 420,93
+
+R$ 4.209,30
+
+UN
+
+10
+
+R$ 184,14
+
+R$ 1.841,40
+
+UN
+
+10
+
+R$ 631,38
+
+R$ 6.313,80
+
+UN
+
+07
+
+R$ 696,09
+
+R$ 4.872,63
+
+UN
+
+05
+
+R$ 878,98
+
+R$ 4.394,90
+
+UN
+
+10
+
+R$ 268,01
+
+R$ 2.680,10
+
+UN
+
+50
+
+R$ 199,33
+
+R$ 9.966,50
+
+UN
+
+50
+
+R$ 142,25
+
+R$ 7.112,50
+
+DE PARTIDA 450-550 uF, 250
+Vca.
+105
+
+CONTATOR DE POTÊNCIA 9 A,
+bobina 220 Vca, 1 contato auxiliar NA.
+
+106
+
+CONTATOR DE POTÊNCIA 12
+A, bobina 220 Vca.
+
+107
+
+CONTATOR DE POTÊNCIA 18
+A, bobina 220 Vca.
+
+108
+
+MINICONTATOR DE POTÊNCIA 7 A (equiv. 2 CV), bobina
+220 Vca.
+
+109
+
+CONTATOR DE POTÊNCIA 12
+A (equiv. 4 CV), bobina 220 Vca.
+
+110
+
+CONTATOR DE POTÊNCIA 32
+A (equiv. 12,5 CV), bobina 220
+Vca
+
+111
+
+CONTATOR DE POTÊNCIA 40
+A (equiv. 15 CV), bobina 220
+Vca.
+
+112
+
+CONTATOR DE POTÊNCIA 9 A
+(equiv. 3 CV), bobina 220 Vca.
+
+113
+
+RELÉ DE PROTEÇÃO CONTRA
+FALTA DE FASE, multi voltagem
+220/380 Vca, saídas com contato reversível.
+
+114
+
+RELÉ DE TEMPO CÍCLICO /
+RETARDO 0 A 15 SEGUNDOS,
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 17 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+alimentação 220 Vca.
+115
+
+RELÉ
+
+FOTOELÉTRICO
+
+ELE-
+
+UN
+
+2.500
+
+R$ 65,41
+
+R$ 163.525,00
+
+UN
+
+50
+
+R$ 205,08
+
+R$ 10.254,00
+
+UN
+
+50
+
+R$ 167,21
+
+R$ 8.360,50
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+TRÔNICO PARA ILUMINAÇÃO
+PÚBLICA, 220 V CA, base 3 pinos, IP54.
+116
+
+RELÉ TÉRMICO DE SOBRECARGA, faixa de ajuste 20 a 30
+A.
+
+117
+
+RELÉ TÉRMICO DE SOBRECARGA, faixa de ajuste 12 a 17
+A.
+
+LOTE 07
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+118
+
+INTERRUPTOR
+
+SIMPLES
+
+1
+
+UN
+
+75
+
+R$ 21,39
+
+R$ 1.604,25
+
+UN
+
+75
+
+R$ 29,14
+
+R$ 2.185,50
+
+UN
+
+50
+
+R$ 32,75
+
+R$ 1.637,50
+
+UN
+
+100
+
+R$ 13,37
+
+R$ 1.337,00
+
+UN
+
+75
+
+R$ 28,57
+
+R$ 2.142,75
+
+UN
+
+75
+
+R$ 20,52
+
+R$ 1.539,00
+
+TECLA PARALELA (Three-way),
+10 A / 250 V, modular branco.
+119
+
+CONJUNTO INTERRUPTOR 1
+TECLA SIMPLES 10 A + 1 TOMADA 2P+T 20 A.
+
+120
+
+CONJUNTO INTERRUPTOR 1
+TECLA SIMPLES + TOMADA
+DUPLA 2P+T 20 A.
+
+121
+
+INTERRUPTOR 1 TECLA SIMPLES, 10 A / 250 V, modular
+branco.
+
+122
+
+INTERRUPTOR 3 TECLAS PARALELAS, 10 A / 250 V.
+
+123
+
+INTERRUPTOR
+
+DE
+
+POR
+
+TECLA
+
+COM
+
+1
+
+SOBRELI-
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 18 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+GA/DESLIGA, 10 A / 250 V, cor
+cinza/branca.
+124
+
+MÓDULO CEGO PARA PLACA
+
+UN
+
+50
+
+R$ 3,70
+
+R$ 185,00
+
+UN
+
+200
+
+R$ 8,98
+
+R$ 1.796,00
+
+UN
+
+200
+
+R$ 12,68
+
+R$ 2.536,00
+
+UN
+
+300
+
+R$ 14,49
+
+R$ 4.347,00
+
+UN
+
+50
+
+R$ 24,22
+
+R$ 1.211,00
+
+UN
+
+150
+
+R$ 11,75
+
+R$ 1.762,50
+
+UN
+
+1.150
+
+R$ 7,81
+
+R$ 8.981,50
+
+UN
+
+256
+
+R$ 12,01
+
+R$ 3.074,56
+
+UN
+
+30
+
+R$ 15,29
+
+R$ 458,70
+
+UN
+
+150
+
+R$ 15,05
+
+R$ 2.257,50
+
+DE INSTALAÇÃO ELÉTRICA,
+cor branca.
+125
+
+PLUGUE FÊMEA 2P+T, 20 A /
+250 V, injetado em termoplástico.
+
+126
+
+PLUGUE MACHO 2P+T, 20 A /
+250 V, injetado em termoplástico.
+
+127
+
+TOMADA DE EMBUTIR 2P+T (3
+pinos), SIMPLES, 20 A / 250 V,
+em termoplástico de alta resistência, cor branca.
+
+128
+
+TOMADA DE SOBREPOR RETANGULAR 2P+T, 20 A / 250 V,
+termoplástico antichama.
+
+129
+
+MÓDULO INTERRUPTOR SIMPLES 10 A.
+
+130
+
+PLACA / ESPELHO 4x2" COM 1
+JANELA PARA MÓDULO, cor
+branca.
+
+131
+
+PLACA / ESPELHO 4x2" / 4x4"
+PARA 4 MÓDULOS, cor branca.
+
+132
+
+MÓDULO DE TOMADA 20 A,
+cor
+
+vermelha
+
+(uso
+
+dedica-
+
+do/estabilizado).
+133
+
+MÓDULO DE TOMADA 20 A,
+cor branca, padrão brasileiro
+(NBR 14136).
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 19 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+134
+
+MÓDULO
+
+CEGO PARA
+
+SU-
+
+UN
+
+PORTE DE ESPELHO ELÉTRI-
+
+2.190
+
+R$ 5,57
+
+R$ 12.198,30
+
+1.315
+
+R$ 33,14
+
+R$ 43.579,10
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+,
+
+CO, cor branca.
+135
+
+MÓDULO
+
+KEYSTONE
+
+RJ45 UN
+
+CATEGORIA 6 (Cat 6), cor
+branca, para rede de dados.
+LOTE 08
+ITE
+
+DESCRIÇÃO
+
+UND.
+
+M
+
+TÁRIO MÁXIMO
+
+136
+
+BOCAL / SOQUETE PENDEN-
+
+UN
+
+120
+
+R$ 8,03
+
+R$ 963,60
+
+UN
+
+1.500
+
+R$ 23,06
+
+R$ 34.590,00
+
+UN
+
+1.500
+
+R$ 30,89
+
+R$ 46.335,00
+
+UN
+
+100
+
+R$ 45,23
+
+R$ 4.523,00
+
+UN
+
+30
+
+R$ 151,63
+
+R$ 4.548,90
+
+UN
+
+1.000
+
+R$ 9,36
+
+R$ 9.360,00
+
+TE E27 EM PLÁSTICO COM
+ANEL E ROSCA METÁLICA INTERNA, 4 A / 250 V.
+137
+
+LÂMPADA DE LED 30 W PARA
+ILUMINAÇÃO PÚBLICA, base
+E27, bivolt, fluxo luminoso mín.
+2.700 lm, 6.500 K.
+
+138
+
+LÂMPADA DE LED 40 W PARA
+ILUMINAÇÃO PÚBLICA, base
+E27, bivolt, fluxo luminoso mín.
+3.600 lm, 6.500 K.
+
+139
+
+LÂMPADA DE EMERGÊNCIA
+AUTÔNOMA 30 W (LED), bateria recarregável, autonomia mín.
+2 horas.
+
+140
+
+LUMINÁRIA DE EMERGÊNCIA
+TIPO FAROLETE 2 CABEÇAS
+LED, bateria 6 V.
+
+141
+
+LÂMPADA LED BULBO 12 W,
+base E27, bivolt, 6.500 K, fluxo
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 20 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+mín. 1.050 lm.
+142
+
+LÂMPADA LED BULBO 15 W,
+
+UN
+
+1.000
+
+R$ 12,05
+
+R$ 12.050,00
+
+UN
+
+100
+
+R$ 7,32
+
+R$ 732,00
+
+UN
+
+1.000
+
+R$ 20,0000
+
+R$ 20.000,00
+
+UN
+
+200
+
+R$ 192,77
+
+R$ 38.554,00
+
+UN
+
+200
+
+R$ 35,50
+
+R$ 7.100,00
+
+UN
+
+1.000
+
+R$ 74,41
+
+R$ 74.410,00
+
+UN
+
+500
+
+R$ 49,47
+
+R$ 24.735,00
+
+UN
+
+500
+
+R$ 56,87
+
+R$ 28.435,00
+
+UN
+
+200
+
+R$ 194,74
+
+R$ 38.948,00
+
+UN
+
+200
+
+R$ 74,41
+
+R$ 14.882,00
+
+base E27, bivolt, 6.500 K, fluxo
+mín. 1.300 lm
+143
+
+LÂMPADA LED BULBO 9 W,
+base E27, bivolt, 6.500 K, fluxo
+mín. 800 lm.
+
+144
+
+PLAFON EM PVC TIPO PIRÂMIDE
+
+COM
+
+SOQUETE
+
+DE
+
+LOUÇA E27, cor branca
+145
+
+PAINEL
+
+DE
+
+LED
+
+REDON-
+
+DO/QUADRADO DE EMBUTIR
+40 W, 6.500 K, bivolt.
+146
+
+PAINEL
+
+DE
+
+LED
+
+REDON-
+
+DO/QUADRADO DE EMBUTIR
+18 W, 6.500 K, bivolt.
+147
+
+PAINEL
+
+DE
+
+LED
+
+REDON-
+
+DO/QUADRADO DE EMBUTIR
+24 W, 6.500 K, bivolt.
+148
+
+PAINEL
+
+DE
+
+LED
+
+REDON-
+
+DO/QUADRADO DE SOBREPOR 18 W, 6.500 K, bivolt.
+149
+
+PAINEL
+
+DE
+
+LED
+
+REDON-
+
+DO/QUADRADO DE SOBREPOR 24 W, 6.500 K, bivolt.
+150
+
+PAINEL
+
+DE
+
+LED
+
+REDON-
+
+DO/QUADRADO DE SOBREPOR 40 W, 6.500 K, bivolt.
+151
+
+PAINEL DE LED QUADRADO
+DE EMBUTIR 24 W, 6.500 K, bivolt.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 21 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+152
+
+PAINEL DE LED QUADRADO
+
+UN
+
+200
+
+R$ 56,87
+
+R$ 11.374,00
+
+UN
+
+500
+
+R$ 46,24
+
+R$ 23.120,00
+
+UN
+
+10
+
+R$ 29,93
+
+R$ 299,30
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+DE SOBREPOR 24 W, 6.500 K,
+bivolt
+153
+
+LUMINÁRIA PLAFON DE SOBREPOR
+
+EM
+
+PLÁSTI-
+
+CO/ALUMÍNIO COM LED INTEGRADO 18W/24W.
+154
+
+DRIVER / REATOR DE REPOSIÇÃO PARA PAINEL DE LED
+18 W a 24 W, bivolt.
+
+LOTE 09
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+155
+
+HASTE
+
+COBREADA
+
+PARA
+
+UN
+
+50
+
+R$ 69,43
+
+R$ 3.471,50
+
+UN
+
+75,
+
+R$ 11,84
+
+R$ 888,00
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+ATERRAMENTO 5/8" x 2,5 m,
+alta camada de cobre (254 micrônios, NBR 13571).
+156
+
+CONECTOR / GRAMPO TIPO U
+PARA HASTE DE ATERRAMENTO 5/8", em bronze.
+
+LOTE 10
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+157
+
+ABRAÇADEIRA
+
+DE
+
+NYLON
+
+UN
+
+500
+
+R$ 0,21
+
+R$ 105,00
+
+UN
+
+1.000
+
+R$ 0,59
+
+R$ 590,00
+
+(ENFORCA-GATO) 2,5 x 100
+mm (10 cm), pacote com 100.
+158
+
+ABRAÇADEIRA
+
+DE
+
+NYLON
+
+(ENFORCA-GATO) 3,6 x 200
+mm (20 cm), pacote com 100.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 22 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+159
+
+ABRAÇADEIRA
+
+DE
+
+NYLON
+
+UN
+
+1.000
+
+R$ 0,80
+
+R$ 800,00
+
+UN
+
+02
+
+R$ 272,19
+
+R$ 544,38
+
+UN
+
+02
+
+R$ 40,48
+
+R$ 80,96
+
+UN
+
+03
+
+R$ 40,95
+
+R$ 122,85
+
+UN
+
+02
+
+R$ 69,96
+
+R$ 139,92
+
+UN
+
+02
+
+R$ 41,84
+
+R$ 83,68
+
+UN
+
+02
+
+R$ 43,27
+
+R$ 86,54
+
+UN
+
+02
+
+R$ 55,60
+
+R$ 111,20
+
+UN
+
+02
+
+R$ 96,35
+
+R$ 192,70
+
+UN
+
+02
+
+R$ 111,22
+
+R$ 222,44
+
+UN
+
+02
+
+R$ 129,96
+
+R$ 259,92
+
+UN
+
+02
+
+R$ 143,63
+
+R$ 287,26
+
+UN
+
+02
+
+R$ 2.728,45
+
+R$ 5.456,90
+
+(ENFORCA-GATO) 4,8 x 300
+mm (30 cm), pacote com 100.
+160
+
+ALICATE AMPERÍMETRO DIGITAL, CAT III 600 V, medição
+de corrente AC até 400 A e tensão até 600 V.
+
+161
+
+ALICATE DE BICO MEIA-CANA
+6 POLEGADAS, com isolação
+1.000 V (NBR 9699).
+
+162
+
+ALICATE DE BICO RETO 6 POLEGADAS, aço cromo-vanádio,
+cabo isolado 1.000 V.
+
+163
+
+ALICATE UNIVERSAL 8 POLEGADAS, aço cromo-vanádio, cabo isolado 1.000 V.
+
+164
+
+CHAVE CATRACA COMBINADA 10 mm, aço cromo-vanádio.
+
+165
+
+CHAVE CATRACA COMBINADA 11 mm, aço cromo-vanádio.
+
+166
+
+CHAVE CATRACA COMBINADA 13 mm, aço cromo-vanádio.
+
+167
+
+CHAVE CATRACA COMBINADA 14 mm, aço cromo-vanádio.
+
+168
+
+CHAVE CATRACA COMBINADA 15 mm, aço cromo-vanádio.
+
+169
+
+CHAVE CATRACA COMBINADA 17 mm, aço cromo-vanádio.
+
+170
+
+CHAVE CATRACA COMBINADA 19 mm, aço cromo-vanádio.
+
+171
+
+ESCADA EXTENSÍVEL VAZA-
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 23 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+DA EM FIBRA DE VIDRO (isolante), 29 degraus úteis, altura
+estendida aprox. 9 metros.
+172
+
+FITA DE AUTOFUSÃO 19 mm x
+
+UN
+
+10
+
+R$ 38,43
+
+R$ 384,30
+
+UN
+
+500
+
+R$ 15,05
+
+R$ 7.525,00
+
+UN
+
+04
+
+R$ 119,39
+
+R$ 477,56
+
+UN
+
+02
+
+R$ 1.653,35
+
+R$ 3.306,70
+
+UN
+
+10
+
+R$ 1.328,00
+
+R$ 13.280,00
+
+UN
+
+02
+
+R$ 1.109,60
+
+R$ 2.219,20
+
+UN
+
+03
+
+R$ 965,00
+
+R$ 2.895,00
+
+UN
+
+40
+
+R$ 21,19
+
+R$ 847,60
+
+10 m, à base de borracha de etileno-propileno (EPR).
+173
+
+FITA
+
+ISOLANTE
+
+ELÉTRICA
+
+ANTICHAMA 19 mm x 20 m,
+classe 90 °C, espessura 0,19
+mm, cor preta.
+174
+
+LANTERNA DE CABEÇA RECARREGÁVEL COM LED TRIPLO, IP54
+
+175
+
+MARTELETE PERFURADOR /
+ROMPEDOR 900 W, 127 V / 220
+V, encaixe SDS-Plus, energia de
+impacto mín. 2,5 J.
+
+176
+
+PARAFUSADEIRA / FURADEIRA A BATERIA 18 V (com 2 baterias de lítio e carregador bivolt), mandril 3/8" ou 1/2".
+
+177
+
+PARAFUSADEIRA / FURADEIRA ELÉTRICA COM VELOCIDADE VARIÁVEL E REVERSÍVEL, 127 V.
+
+178
+
+SERRA MÁRMORE 1.500 W,
+127 V, para disco de 110 mm
+
+179
+
+JOGO DE CHAVES DE FENDA
+E
+
+PHILLIPS
+
+COM
+
+PONTA
+
+IMANTADA E CABO ISOLADO
+(jogo com 6 peças).
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 24 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+180
+
+TORNO DE BANCADA (MOR-
+
+UN
+
+03
+
+R$ 646,33
+
+R$ 1.938,99
+
+UN
+
+05
+
+R$ 4.435,11
+
+R$ 22.175,55
+
+UN
+
+05
+
+R$ 5.681,34
+
+R$ 28.406,70
+
+UN
+
+05
+
+R$ 2.194,80
+
+R$ 10.974,00
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+SA) Nº 5 EM FERRO FUNDIDO
+NODULAR.
+181
+
+MARTELO ROMPEDOR A BATERIA 18 V, encaixe SDS-Plus,
+com maleta, baterias e carregador.
+
+182
+
+ESMERILHADEIRA
+
+ANGULAR
+
+A BATERIA 18 V, para disco de
+4.1/2" (115 mm), com baterias e
+carregador.
+183
+
+PARAFUSADEIRA DE IMPACTO A BATERIA 18 V, com torque ajustável, baterias e carregador.
+
+LOTE 11
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+184
+
+BOTINA DE SEGURANÇA PA-
+
+UN
+
+10
+
+R$ 192,47
+
+R$ 1.924,70
+
+UN
+
+05
+
+R$ 962,66
+
+R$ 4.813,30
+
+PAR
+
+10
+
+R$ 500,61
+
+R$ 5.006,10
+
+RA ELETRICISTA, sem componentes metálicos, solado isolante, com CA válido.
+185
+
+CINTURÃO
+TIPO
+
+PARAQUEDISTA
+
+PÁRA-QUEDAS
+
+/
+
+ABQUEDISTA COM 5 PONTOS
+DE ANCORAGEM E TALABARTE EM Y.
+186
+
+PAR DE LUVAS ISOLANTES
+DE BORRACHA PARA SERVIÇOS ELÉTRICOS CLASSE 0
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 25 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+(uso até 1.000 V), com CA válido.
+LOTE 12
+ITE
+
+DESCRIÇÃO
+
+UND.
+
+QTD.
+
+M
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+TÁRIO MÁXIMO
+
+187
+
+CHUVEIRO ELÉTRICO / DU-
+
+UN
+
+25
+
+R$ 151,65
+
+R$ 3.791,25
+
+UN
+
+30
+
+R$ 325,94
+
+R$ 9.778,20
+
+UN
+
+20
+
+R$ 572,73
+
+R$ 11.454,60
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+CHA 5.500 W, 220 V, 4 temperaturas, com mangueira e ducha
+manual, garantia de 1 ano.
+188
+
+TORNEIRA ELÉTRICA DE PAREDE / BANCADA 5.500 W, 220
+V, 3 temperaturas.
+
+189
+
+VENTILADOR DE PAREDE BIVOLT 60 cm, oscilante, com
+chave de controle de velocidade.
+
+LOTE 13
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+190
+
+TUBO EDUTOR / COLUNA EM
+
+UN
+
+100
+
+R$ 246,47
+
+R$ 24.647,00
+
+UN
+
+400
+
+R$ 181,50
+
+R$ 72.600,00
+
+UN
+
+500
+
+R$ 34,00
+
+R$ 17.000,00
+
+PVC RÍGIDO GEOMECÂNICO
+ROSCÁVEL 1.1/2" para poço artesiano, barra de 6 m.
+191
+
+TUBO EDUTOR / COLUNA EM
+PVC RÍGIDO GEOMECÂNICO
+ROSCÁVEL 1.1/4" para poço artesiano, barra de 6 m.
+
+192
+
+LUVA DE PVC RÍGIDO PARA
+TUBO EDUTOR DE POÇO ARTESIANO 1.1/2".
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 26 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+193
+
+LUVA DE PVC RÍGIDO PARA
+
+UN
+
+500
+
+R$ 33,30
+
+R$ 16.650,00
+
+UN
+
+04
+
+R$ 8.399,00
+
+R$ 33.596,00
+
+UND.
+
+QTD.
+
+PREÇO UNI-
+
+PREÇO TOTAL
+
+TUBO EDUTOR DE POÇO ARTESIANO 1.1/4".
+194
+
+BOMBA
+
+SUBMERSA
+
+PARA
+
+POÇO ARTESIANO 4 CV, 32
+estágios, corpo em aço inox, trifásica.
+LOTE 14
+ITE
+
+DESCRIÇÃO
+
+M
+
+TÁRIO MÁXIMO
+
+195
+
+REFLETOR DE LED 100 W, bi-
+
+UN
+
+200
+
+R$ 79,47
+
+R$ 15.894,00
+
+UN
+
+150
+
+R$ 133,69
+
+R$ 20.053,50
+
+UN
+
+500
+
+R$ 266,67
+
+R$ 133.335,00
+
+UN
+
+500
+
+R$ 399,04
+
+R$ 199.520,00
+
+UN
+
+200
+
+R$ 53,54
+
+R$ 10.708,00
+
+volt, 6.500 K, IP65, fluxo mín.
+10.000 lm, fator de potência >=
+0,95.
+196
+
+REFLETOR DE LED 200 W, bivolt, 6.500 K, IP65, fluxo mín.
+20.000 lm, fator de potência >=
+0,95.
+
+197
+
+REFLETOR DE LED 300 W, bivolt, 6.500 K, IP65, fluxo mín.
+30.000 lm, fator de potência >=
+0,95.
+
+198
+
+REFLETOR DE LED 400 W, bivolt, 6.500 K, IP65, fluxo mín.
+40.000 lm, fator de potência >=
+0,95.
+
+199
+
+REFLETOR DE LED 50 W, bivolt, 6.000 K / 6.500 K, IP65, fluxo mín. 5.000 lm, fator de potência >= 0,95.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 27 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+TOTAL: R$ 3.355.157,19 (três milhões e trezentos e cinquenta e cinco mil e cento e
+cinquenta e sete reais e dezenove centavos).
+1.2. Em caso de divergência entre o CATMAT e as especificações deste edital e do Termo de
+Referência, prevalecerão as especificações do edital e do Termo de Referência, que deverão
+ser compatíveis entre si.
+1.3. Os 199 itens estimados foram organizados em 14 lotes distintos segundo critérios de
+homogeneidade técnica, cadeia de fornecimento e interdependência funcional nas instalações
+elétricas municipais (Lote 01 – Cabos e Fios; Lote 02 – Acessórios para Cabos de Alumínio;
+Lote 03 – Padrões, Caixas de Medição e Postes; Lote 04 – Eletrodutos, Canaletas e
+Condutores; Lote 05 – Centros de Distribuição e Disjuntores; Lote 06 – Contatores, Relés e
+Capacitores; Lote 07 – Interruptores, Tomadas e Módulos; Lote 08 – Lâmpadas, Painéis LED e
+Luminárias; Lote 09 – Aterramento; Lote 10 – Ferramentas e Equipamentos; Lote 11 – EPI;
+Lote 12 – Chuveiros, Torneiras e Ventiladores; Lote 13 – Tubos e Bombas para Poços; e Lote
+14 – Refletores LED). A contratação estruturada por lotes proporciona ganhos expressivos de
+eficiência técnica, econômica e administrativa para a Administração Pública: (i) garantia de
+compatibilidade técnica e dimensional entre peças de um mesmo sistema (evitando que
+eletrodutos, conexões, conduletes, espelhos e módulos de fabricantes incompatíveis
+comprometam a instalação e a segurança conforme a NBR 5410); (ii) ganho de economia de
+escala, pois o volume consolidado por família de materiais atrai fabricantes e distribuidores
+atacadistas com melhores condições comerciais e descontos progressivos; (iii) redução de
+custos operacionais, logísticos e de frete, viabilizando entregas parceladas e integradas por
+frente de manutenção sem fragmentação excessiva de pedidos; (iv) celeridade na execução
+dos serviços de manutenção predial e iluminação pública, eliminando o risco de paralisação de
+obras ou reparos pela entrega parcial de itens principais sem seus respectivos acessórios de
+fixação ou conexão; e (v) racionalização da gestão e da fiscalização contratual, concentrando
+cada especialidade em um único fornecedor responsável pela garantia conjunta do subsistema,
+sem restringir a ampla competitividade do certame. A adjudicação por lote observa o art. 82, §
+1º, da Lei nº 14.133/2021, com limites máximos unitários e por lote. A contratação posterior de
+item específico do lote exige pesquisa de mercado e demonstração de vantagem, nos termos
+do § 2º do mesmo artigo.
+1.4. As despesas decorrentes da presente contratação correrão à conta de recursos
+consignados nas dotações orçamentárias apresentadas pela Secretaria Municipal de Obras
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 28 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+Públicas, Planejamento e Projetos, abaixo discriminada:
+Desp. 83 - 06..00.3..15..451..0004...2.01.5..3. Atividades do Departamento de Obras e
+Engenharia 00000/00000.01.07.00.00.1.500.0000 - Recursos Ordinários (Livres)
+Desp. 81 - 06..00.3..15..451..0004...2.01.5..3. Atividades do Departamento de Obras e
+Engenharia 00000/00000.01.07.00.00.1.500.0000 - Recursos Ordinários (Livres)
+Desp. 77 - 06..00.3..15..451..0004...2.01.5..3. Atividades do Departamento de Obras e
+Engenharia 00000/00000.01.07.00.00.1.500.0000 - Recursos Ordinários (Livres)
+CAPÍTULO II – DAS CONDIÇÕES DE PARTICIPAÇÃO E CREDENCIAMENTO
+
+2.1
+
+Poderão participar deste Pregão os interessados que estiverem previamente
+
+credenciados no Sistema de Cadastramento Unificado de Fornecedores – SICAF e perante o
+sistema eletrônico provido pela Secretaria de Gestão do Ministério da Economia (SEGES), por
+meio do sítio https://www.gov.br/compras/pt-br.
+
+2.1.1 Para ter acesso ao sistema eletrônico, os interessados em participar deste Pregão
+deverão dispor de chave de identificação e senha pessoal, obtidas junto à Secretaria de
+Gestão do Ministério da Economia (SEGES), onde também deverão informar-se a
+respeito do seu funcionamento e regulamento, bem como receber as instruções
+detalhadas de sua correta utilização.
+
+2.1.2 O uso da senha de acesso é de responsabilidade exclusiva da licitante, incluindo
+qualquer transação por ela efetuada diretamente, ou por seu representante, não
+cabendo ao provedor do sistema ou ao Município Mangueirinha/PR responsabilidade por
+eventuais danos decorrentes do uso indevido da senha, ainda que por terceiros.
+
+2.2
+
+Somente poderão apresentar proposta as empresas legalmente estabelecidas,
+
+especializadas no ramo e que satisfaçam às condições deste edital e seus anexos.
+
+2.3
+
+Não poderão participar da presente licitação, direta ou indiretamente, isoladamente ou
+
+em consórcio, empresas ou sociedades cooperativas que, por qualquer motivo:
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 29 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+2.3.1 tenham sido declaradas inidôneas para licitar ou contratar por qualquer órgão ou
+entidade da Administração Pública direta ou indireta federal, estadual, municipal ou
+distrital, tendo por fundamento o art. 87, IV, da Lei nº 8.666/1993 ou o art. 156, IV, da Lei
+nº 14.133/2021;
+
+2.3.2 estejam impedidas de licitar e contratar com o Município de Mangueirinha/PR nos
+termos do art. 7º da Lei 10.520/2002 e/ou do art. 156, III, da Lei nº 14.133/2021;
+
+2.3.3 tenham sido punidas com a suspensão do direito de licitar ou contratar com o
+Município de Mangueirinha/PR, nos termos do art. 87, III, da Lei nº 8.666/1993;
+
+2.3.4 estejam elencadas no art. 14 da Lei nº 14.133/2021;
+
+2.3.5 encontrem-se em processo de dissolução ou liquidação.
+
+2.3.6 constituam sociedades integrantes de um mesmo grupo econômico, assim
+entendidas aquelas que tenham diretores, sócios ou representantes legais comuns, ou
+que utilizem recursos materiais, tecnológicos ou humanos em comum, exceto se
+demonstrado que não agem representando interesse econômico em comum.
+
+2.3.7 em razão da prática de ato de improbidade administrativa, o sócio majoritário
+esteja proibido de contratar com o poder público, nos termos do art. 12 da Lei nº
+8.429/92;
+
+2.4
+
+A fim de verificar as condições de participação previstas neste Capítulo, a Pregoeira
+
+realizará consulta nas seguintes bases de dados:
+
+2.4.1 SICAF a fim de verificar a composição societária das empresas e certificar
+eventual participação indireta que ofenda o art. 14, IV, da Lei nº 14.133/2021;
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 30 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+2.4.2 Cadastro Nacional de Condenações Cíveis por Atos de Improbidade
+Administrativa, mantido pelo Conselho Nacional de Justiça (CNJ), no endereço
+eletrônico www.cnj.jus.br/improbidade_adm/consultar_requerido.php;
+
+2.4.3 Cadastro Nacional das Empresas Inidôneas e Suspensas (CEIS), no
+endereço eletrônico http://www.portaldatransparencia.gov.br/sancoes;
+
+2.4.4 Consulta ao Sistema Inabilitados e Inidôneos, mantido pelo Tribunal de
+Contas da União (TCU), no endereço: https://certidoes-apf.apps.tcu.gov.br.
+
+2.5
+
+Constatada a ocorrência objetiva de uma das hipóteses de impedimento de participação
+
+previstas neste Capítulo, a Pregoeira relatará o fato em campo próprio do sistema e concederá
+à respectiva licitante a oportunidade de manifestação acerca da matéria e, eventualmente, a
+comprovação do afastamento dos efeitos da causa impeditiva de participação no certame.
+CAPÍTULO III – DO CADASTRAMENTO DA PROPOSTA
+
+3.1
+
+A licitante deverá cadastrar proposta, exclusivamente por meio do sistema eletrônico,
+
+até a data e horário marcados para abertura da sessão, quando então encerrar-se-á
+automaticamente a fase de recebimento de propostas.
+
+3.2
+
+A licitante deverá consignar, na forma expressa no sistema eletrônico o preço unitário de
+
+cada item, observados o quantitativo e a unidade de fornecimento do objeto a ser contratado,
+conforme o Termo de Referência.
+
+3.2.1 Os valores deverão ser expressos em algarismo arábico, na moeda Real,
+considerados apenas até os centavos, compreendendo todos os custos diretos e
+indiretos necessários ao cumprimento do objeto deste edital, em especial o frete, tributos
+e encargos sociais.
+
+3.2.2 Não será aceito quantitativo inferior ao total previsto.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 31 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+3.3
+
+Para o adequado cadastramento da proposta, a licitante deverá consignar, nos campos
+
+próprios, as informações exigidas pelo sistema, observando, para tanto, as especificações do
+objeto constantes deste Edital.
+
+3.4
+
+O campo ‘Descrição Detalhada do Objeto Ofertado’ será destinado às informações
+
+complementares da proposta, observando-se os seguintes prazos e condições:
+
+3.4.1. Prazo de fornecimento: até 05 (cinco) dias corridos, contados do recebimento
+da Nota de Empenho, Autorização de Fornecimento ou documento equivalente.
+
+3.4.2. Local: indicado na ordem de fornecimento pela Secretaria solicitante, sem
+custo adicional.
+
+3.4.3. A Ata de Registro de Preços terá vigência de 12 (doze) meses, prorrogável
+por igual período, desde que comprovada a vantajosidade dos preços.
+
+3.5
+
+A omissão dos prazos e condições fixados no subitem anterior implica a aceitação, por
+
+parte da licitante proponente, daqueles indicados neste edital.
+
+3.6
+
+Não serão classificadas as propostas em desconformidade com este edital.
+
+3.7 A licitante deverá preencher, em campo próprio do sistema eletrônico, as declarações:
+
+3.7.1 de condições de participação:
+
+a) sobre ciência do edital;
+
+b) sobre inclusão de custos para atender obrigações trabalhistas.
+
+3.7.2 para fins de habilitação:
+
+a) sobre atendimento aos requisitos de habilitação;
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 32 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+b) sobre inexistência de impedimento à habilitação
+
+c) sobre cumprimento das reservas de cargos previstas em lei e em outras normas
+específicas;
+
+d) sobre conhecimento de todas as informações e das condições locais para o
+cumprimento das obrigações objeto da licitação;
+e) sobre ausência de trabalho noturno, perigoso ou insalubre a menores de dezoito anos
+e de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz a
+partir de quatorze anos.
+
+3.7.3 de cumprimento da legislação trabalhista:
+
+a) sobre inexistência de tratamento desumano ou degradante;
+
+b) sobre cumprimento às exigências de reserva de cargos prevista em lei, bem como
+em outras normas específicas, para pessoa com deficiência, para reabilitado da
+Previdência Social e para aprendiz.
+
+3.8
+
+A licitante que se enquadre na definição de microempresa ou empresa de pequeno porte
+
+e queira se valer dos direitos de preferência previstos na Lei Complementar nº 123/2006,
+deverá declarar sua condição em campo próprio do sistema.
+
+3.9
+
+Uma vez certificada após o devido processo administrativo, assegurados o contraditório
+
+e a ampla defesa, a declaração falsa relativa ao cumprimento dos requisitos de habilitação, à
+conformidade da proposta ou ao enquadramento como microempresa ou empresa de pequeno
+porte sujeitará a licitante às sanções previstas neste edital, sem prejuízo de outras previstas
+em lei.
+
+3.10 Até a abertura da sessão, a licitante poderá retirar ou substituir a proposta cadastrada.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 33 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+3.11 As propostas terão validade de 60 (sessenta) dias, contados da data de abertura da
+sessão pública estabelecida no preâmbulo deste edital.
+
+3.11.1 Decorrido o prazo de validade das propostas, sem convocação para assinatura
+da Ata de Registro de Preços, ficam as licitantes liberadas dos compromissos
+assumidos.
+
+3.12 A apresentação da proposta implica a aceitação plena e total das condições deste edital
+e seus anexos.
+CAPÍTULO IV – DA SESSÃO PÚBLICA
+
+4.1
+
+A abertura da sessão pública deste Pregão, conduzida pela Pregoeira, ocorrerá na data
+
+e na hora indicadas no preâmbulo deste edital, no sítio https://www.gov.br/compras/pt-br.
+
+4.2
+
+Durante a sessão pública, a comunicação entre a Pregoeira e as licitantes ocorrerá
+
+mediante troca de mensagens, em campo próprio do sistema eletrônico (“chat”).
+
+4.3.Diante da indisponibilidade momentânea do campo próprio do sistema eletrônico, a licitante
+deverá
+
+formalizar
+
+o
+
+apontamento,
+
+de
+
+imediato
+
+e
+
+exclusivamente,
+
+pelo
+
+e-mail
+
+licitacao@mangueirinha.pr.gov.br, sob pena de preclusão da oportunidade de alegação da
+matéria, devendo a Pregoeira registrar o fato no “chat” e relatar o teor das comunicações.
+
+4.4
+
+Cabe à licitante acompanhar as operações no sistema eletrônico durante a sessão
+
+pública do Pregão, ficando responsável pelo ônus decorrente da perda de negócios em razão
+de sua própria desconexão ou diante de inobservância de qualquer mensagem emitida pelo
+sistema.
+
+4.5
+
+Se ocorrer a desconexão da Pregoeira no decorrer da etapa de lances, e o sistema
+
+eletrônico permanecer acessível às licitantes, os lances continuarão sendo recebidos, sem
+prejuízo dos atos realizados.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 34 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+4.6
+
+No caso de a desconexão da Pregoeira persistir por tempo superior a 10 (dez) minutos,
+
+a sessão do Pregão será suspensa automaticamente e terá reinício somente decorridas 24
+(vinte
+
+e
+
+quatro)
+
+horas
+
+após
+
+comunicação
+
+expressa
+
+aos
+
+participantes
+
+no
+
+sítio
+
+https://www.gov.br/compras/pt-br.
+
+4.7
+
+A Pregoeira poderá suspender a sessão pública do certame, justificando, no “chat”, os
+
+motivos da suspensão e informando a data e o horário previstos para a reabertura da sessão.
+CAPÍTULO V – DO INÍCIO DA DISPUTA E DA VERIFICAÇÃO DE CONFORMIDADE DAS
+PROPOSTAS
+
+5.1
+
+A fase de lances deste Pregão será processada pelo modo de disputa “aberto”,
+
+conforme procedimento estabelecido no art. 24 da Instrução Normativa SEGES/ME nº
+73/2022.
+
+5.2
+
+A verificação da conformidade da proposta será feita exclusivamente na fase de
+
+julgamento, ressalvado o disposto no item 5.3.
+
+5.3
+
+Durante a etapa de envio de lances, tendo por fundamento o disposto nos arts. 5º, 9º e
+
+11 da Lei nº 14.133/2021, a Pregoeira poderá desclassificar a proposta que possa
+comprometer a regularidade do certame, a dinâmica da disputa e/ou causar prejuízo à
+competitividade do processo licitatório, assim compreendidos:
+
+5.3.1 proposta que apresente objeto em manifesta desconformidade com as
+características especificadas no edital ou que apresente elemento que possibilite a
+pronta identificação da licitante;
+
+5.3.2 proposta com preços manifestamente inconsistentes ou com presunção absoluta
+de inexequibilidade;
+
+5.4
+
+Serão considerados preços manifestamente inconsistentes quando ofertado valores ou
+
+percentuais simbólicos ou irrisórios, claramente incompatíveis com os praticados pelo mercado.
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 35 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+5.5
+
+Mediante despacho fundamentado registrado no sistema e acessível a todos, a
+
+Pregoeira apresentará as razões para a prévia desclassificação da proposta, esclarecendo os
+motivos que ensejaram a decisão em vista do disposto no item 5.3.
+CAPÍTULO VI – DA FORMULAÇÃO DE LANCES
+
+6.1
+
+Aberta a etapa competitiva, as licitantes classificadas poderão encaminhar lances
+
+sucessivos, exclusivamente por meio do sistema eletrônico, sendo imediatamente informadas
+do horário e do valor consignados no registro de cada lance.
+
+6.2
+
+A licitante somente poderá oferecer lance inferior ao último por ela ofertado e registrado
+
+no sistema.
+
+6.3
+
+Durante o transcurso da sessão, as licitantes serão informadas, em tempo real, do valor
+
+do menor lance registrado, mantendo-se em sigilo a identificação da ofertante.
+
+6.4
+
+Havendo empate entre as ofertas, o sistema aplicará, sucessivamente, o disposto no art.
+
+44 e 45 da Lei Complementar nº 123/2006 e, após, se for o caso, os critérios de desempate
+previstos no art. 60 da Lei nº 14.133/2021.
+
+6.4.1 Empatadas as propostas iniciais e não havendo o envio de lances após o início da
+fase competitiva, aplica-se o disposto no subitem anterior.
+
+6.4.2 Persistindo o empate após a aplicação dos critérios referidos nos subitens
+anteriores, o desempate ocorrerá por meio de sorteio eletrônico a ser realizado
+pela pregoeira.
+
+6.4.3 Não será aplicado o disposto no art. 44 e 45 da Lei Complementar nº 123/2006 na
+hipótese estabelecida no §1º do art. 4º da Lei nº 14.133/2021.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 36 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+6.5
+
+Os lances apresentados e levados em consideração para efeito de julgamento serão de
+
+exclusiva e total responsabilidade da licitante, não lhe cabendo o direito de pleitear qualquer
+alteração.
+
+6.6.
+
+O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de
+
+quinze segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+
+6.7
+
+Durante a “etapa aberta” da fase de lances, a Pregoeira poderá excluir o lance cujo valor
+
+seja manifestamente inexequível.
+
+6.7.1 A possibilidade de exclusão de lance inexequível por parte da Pregoeira não
+desonera a licitante da responsabilidade pelo registro da oferta, ainda que haja erro
+manifesto.
+
+6.8
+
+Para a formulação dos lances, a licitante deverá observar o intervalo mínimo de R$ 0,01
+
+(um centavo de real).
+CAPÍTULO VII – DO BENEFÍCIO ÀS MICROEMPRESAS E EMPRESAS DE PEQUENO
+PORTE
+
+7.1
+
+Aplicam-se à presente licitação as disposições constantes dos arts. 42 a 49 da Lei nº
+
+Complementar nº 123/2006, salvo nas hipóteses previstas no §1º do art. 4º da Lei nº
+14.133/2021.
+
+7.2
+
+Somente farão jus aos critérios de preferência estabelecidos nos arts. 44 e 45 da Lei
+
+Complementar nº 123/2006, as licitantes que se enquadrem nos termos do art. 3º da Lei
+Complementar nº 123/2006 e do §2º do art. 4º da Lei nº 14.133/2021, devendo declarar tal
+condição em campo próprio do sistema na oportunidade de cadastramento da proposta.
+
+7.3
+
+Havendo participação de microempresas e/ou empresas de pequeno porte na sessão de
+
+lances nos termos do subitem anterior, serão observados os critérios de preferência
+estabelecidos nos artigos 44 e 45 da Lei Complementar nº 123/2006.
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 37 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+7.3.1 Encerrada a fase de lances, caso a melhor oferta não tenha sido formulada por
+microempresa ou empresa de pequeno porte e haja proposta apresentada por alguma
+licitante enquadrada na condição de ME/EPP, com valor até 5% (cinco por cento)
+superior àquela melhor oferta, proceder-se-á da seguinte forma:
+
+7.3.1.1
+
+a microempresa ou empresa de pequeno porte será convocada a
+
+apresentar nova oferta que supere aquela considerada melhor classificada, no prazo de
+5 (cinco) minutos após o encerramento dos lances, sob pena de preclusão do direito de
+preferência, situação em que, atendidas as exigências habilitatórias, será declarada
+vencedora do certame;
+
+7.3.1.2
+
+não sendo vencedora da fase de lances a microempresa ou empresa de
+
+pequeno porte mais bem classificada na forma da alínea anterior, serão convocadas as
+remanescentes que porventura se enquadrem na condição de ME/EPP e cujas ofertas
+estejam dentro do limite fixado no caput deste subitem, na ordem classificatória, para o
+exercício do mesmo direito.
+
+7.3.2 Na hipótese da não contratação nos termos previstos no subitem anterior, será
+considerada como vencedora da fase de lances a licitante que, originalmente, tenha
+apresentado a melhor oferta durante a disputa.
+CAPÍTULO VIII – DO JULGAMENTO
+
+8.1
+
+O critério de julgamento adotado será o de menor preço por lote.
+
+CAPÍTULO IX - DA NEGOCIAÇÃO
+
+9.1
+
+Após o encerramento da etapa de lances da sessão pública, nos termos do art. 61 da
+
+Lei nº 14.133/2021, a Pregoeira poderá negociar condições mais vantajosas com a licitante
+mais bem classificada, observado o critério de julgamento e o valor estimado para a
+contratação.
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 38 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+9.1.1 A negociação será realizada por meio do sistema, podendo ser acompanhada
+pelas demais licitantes.
+
+9.1.2 Quando o primeiro colocado, mesmo após a negociação, for desclassificado, a
+negociação poderá ser feita com os demais licitantes classificados, exclusivamente por
+meio do sistema, respeitada a ordem de classificação.
+CAPÍTULO X – DA ACEITABILIDADE DA PROPOSTA
+
+10.1
+
+A Pregoeira solicitará à licitante vencedora o envio da proposta de preços formatada de
+
+acordo com o Anexo do edital e devidamente adequada ao último lance, por meio de campo
+próprio do sistema. A proposta ajustada deverá identificar marca, fabricante e modelo, quando
+aplicável, de cada item do lote, com valores unitários e totais. A Pregoeira poderá solicitar
+catálogo, prospecto, folder ou ficha técnica para comprovar as especificações, sem alteração
+substancial da oferta.
+
+10.1.2. Em caso de problemas técnicos ou operacionais que inviabilizem o envio da
+proposta pelo sistema, será admitido o envio do respectivo arquivo para o e-mail
+licitacao@mangueirinha.pr.gov.br, devendo a Pregoeira, nessa hipótese, informar no
+“chat” a data e o horário do recebimento e disponibilizar o conteúdo para os demais
+licitantes interessados.
+
+10.1.3. O prazo para envio da proposta é de, no mínimo, 02 (duas) horas a contar da
+convocação pelo sistema, podendo tal prazo ser alargado motivadamente pela Pregoeira
+a depender das circunstâncias ou, havendo justo motivo, mediante solicitação formal de
+prorrogação por parte da licitante.
+
+10.1.4. Para a contagem do prazo de que trata o item anterior não será considerado o
+tempo de suspensão da sessão realizada pela Pregoeira.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 39 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+10.1.5. Em caso de não envio da proposta no prazo indicado ou expirada eventual
+prorrogação concedida pela Pregoeira, a licitante será desclassificada e sujeitar-se-á às
+sanções previstas neste edital.
+
+10.1.6. A proposta será desclassificada quando:
+
+a) contiver vícios insanáveis;
+b) não obedecer às especificações técnicas pormenorizadas no edital;
+c) apresentar preços inexequíveis ou permanecer acima do orçamento estimado para a
+contratação;
+d) não tiver sua exequibilidade demonstrada, quando exigido pela Administração; e
+e) apresentar desconformidade com quaisquer outras exigências do edital, desde que
+insanável.
+
+10.1.7.1
+
+A Pregoeira poderá realizar diligências para aferir a exequibilidade da
+
+proposta ou exigir do licitante que ela seja demonstrada, conforme disposto na alínea
+“d” acima.
+
+10.2. A Pregoeira examinará a proposta quanto à conformidade técnica e aos preços unitários
+e total do lote, vedada a aceitação de preços superiores aos respectivos máximos definidos na
+planilha do Capítulo I.
+
+10.2.1. A Pregoeira poderá promover diligência destinada a embasar sua decisão no que
+tange ao julgamento da melhor proposta, admitindo a complementação de informações e
+a juntada posterior de documentos complementares à proposta.
+
+10.2.2.Havendo falhas na proposta, a Pregoeira deverá empreender diligências para a
+sua correção e/ou saneamento, de modo que a desclassificação da proposta somente
+será cabível se os vícios porventura existentes forem insanáveis, observando-se, para
+tanto, o disposto no inciso III do art. 12 da Lei nº 14.133/2021.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 40 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+10.2.3. Se houver indícios de inexequibilidade relativa da proposta, a Pregoeira
+deverá assegurar à licitante a oportunidade de demonstração e comprovação da
+viabilidade financeira e econômica da oferta aplicando-se, no que couber, o art. 34
+da Instrução Normativa 73/22 da SEGES/ME.
+CAPÍTULO XI – DA HABILITAÇÃO
+
+11.1
+
+A habilitação das licitantes será verificada mediante consulta ao Sistema de
+
+Cadastramento Unificado de Fornecedores – SICAF, quando cabível, bem como mediante a
+análise da documentação exigida neste Edital, observadas as disposições da Lei Federal nº
+14.133/2021 e demais normas aplicáveis.
+11.1.1. Caso as informações ou documentos necessários à comprovação das condições de
+habilitação não estejam disponíveis, válidos ou atualizados no SICAF na data da análise, a
+licitante deverá apresentar a documentação complementar correspondente, nos termos e
+prazos estabelecidos neste Edital, sem prejuízo da possibilidade de realização de diligências,
+quando cabíveis.
+11.1.2. Para as empresas enquadradas como Microempresa – ME ou Empresa de Pequeno
+Porte – EPP, será observado o disposto no art. 43, §§ 1º e 2º, da Lei Complementar nº
+123/2006, quanto à comprovação da regularidade fiscal e trabalhista.
+11.2. Para fins de habilitação jurídica, a Pregoeira verificará a compatibilidade entre o objeto da
+contratação e as atividades previstas no ato constitutivo ou documento equivalente da licitante,
+considerando a natureza jurídica da empresa e o objeto social nele estabelecido.
+11.3. Caso os documentos necessários à comprovação dos requisitos de habilitação não
+estejam disponíveis ou não possam ser verificados por meio do SICAF, a licitante deverá
+apresentar a documentação comprobatória exigida neste Edital, na forma e no prazo
+estabelecidos, observadas as disposições da Lei Federal nº 14.133/2021.
+11.3.1. A apresentação de documentação complementar será limitada aos documentos
+necessários à comprovação das condições de habilitação não comprovadas ou não passíveis
+de verificação por meio do SICAF, vedada a exigência de documentos já regularmente
+disponíveis e válidos no sistema.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 41 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+11.4. DOS DOCUMENTOS DE HABILITAÇÃO JURÍDICA:
+
+a) No caso de empresário individual: inscrição no Registro Público de Empresas Mercantis,
+a cargo da Junta Comercial da respectiva sede.
+b) Em se tratando de microempreendedor individual – MEI: Certificado da Condição de
+Microempreendedor Individual - CCMEI, cuja aceitação ficará condicionada à verificação
+da autenticidade no sítio www.portaldoempreendedor.gov.br.
+
+c) No caso de sociedade empresária ou empresa individual de responsabilidade limitada EIRELI: ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado na
+Junta Comercial da respectiva sede, acompanhado de documento comprobatório de
+seus administradores.
+
+d) Inscrição no Registro Público de Empresas Mercantis onde opera, com averbação no
+Registro onde tem sede a matriz, no caso de ser o participante sucursal, filial ou
+agência.
+
+e) No caso de sociedade simples: inscrição do ato constitutivo no Registro Civil das
+Pessoas Jurídicas do local de sua sede, acompanhada de prova da indicação dos seus
+administradores.
+
+f) No caso de empresa ou sociedade estrangeira em funcionamento no País: decreto de
+autorização.
+
+g) Os documentos acima deverão estar acompanhados de todas as alterações ou da
+consolidação respectiva.
+
+11.4.1 DOS DOCUMENTOS DE REGULARIDADE FISCAL, SOCIAL E TRABALHISTA:
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 42 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+a) Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ) ou no Cadastro
+de Pessoas Físicas (CPF), conforme o caso.
+
+b) Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de
+certidão expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e
+pela Procuradoria-Geral da Fazenda Nacional (PGFN), referente a todos os créditos
+tributários federais e à Dívida Ativa da União (DAU) por elas administrados, inclusive
+aqueles relativos à Seguridade Social, nos termos da Portaria Conjunta nº 1.751, de
+02/10/2014, do Secretário da Receita Federal do Brasil e da Procuradora-Geral da
+Fazenda Nacional.
+
+c) Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS).
+
+d) Prova de inexistência de débitos inadimplidos perante a justiça do trabalho, mediante a
+apresentação de certidão negativa ou positiva com efeito de negativa, nos termos do
+Título VII-A da Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452,
+de 1º de maio de 1943.
+
+e) Prova de inscrição no cadastro de contribuintes estadual e/ou municipal, relativo ao
+domicílio ou sede do licitante, pertinente ao seu ramo de atividade e compatível com o
+objeto contratual.
+
+f) Prova de regularidade com a Fazenda Estadual do domicílio ou sede do licitante.
+
+g) Caso o licitante seja considerado isento dos tributos estaduais relacionados ao objeto
+licitatório, deverá comprovar tal condição mediante declaração da Fazenda Estadual do
+seu domicílio ou sede, ou outra equivalente, na forma da lei.
+
+h) Prova de regularidade com a Fazenda Municipal do domicílio ou sede do licitante.
+
+11.4.2. DOS DOCUMENTOS DE QUALIFICAÇÃO ECONÔMICO-FINANCEIRA:
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 43 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+a) Certidão Negativa de Falência, expedida pelo distribuidor da sede da pessoa jurídica
+
+11.4.4. OUTROS DOCUMENTOS:
+
+11.4.4.1.A licitante deverá preencher em campo próprio do sistema, sob pena de inabilitação,
+as declarações indicadas no subitem 3.7.2 deste edital.
+
+11.4.5.Os documentos exigidos neste Capítulo que não estejam contemplados no SICAF
+ao tempo da consulta pela Administração, deverão ser enviados por meio do sistema,
+quando solicitado pela Pregoeira, até a conclusão da fase de habilitação.
+
+11.4.6.O prazo para envio dos documentos de que trata o item 11.4 é de, no mínimo, 02
+(duas) horas, a contar da convocação pelo sistema, podendo tal prazo ser alargado
+motivadamente pela Pregoeira a depender das circunstâncias ou, havendo justo motivo,
+mediante solicitação formal de prorrogação por parte da licitante.
+
+11.4.7. Para a contagem do prazo de que trata o item anterior, não será considerado o
+tempo de suspensão da sessão realizada pela Pregoeira.
+
+11.4.8. Em caso de não envio dos documentos complementares no prazo indicado ou
+expirada eventual prorrogação concedida pela Pregoeira, a licitante será inabilitada e
+sujeitar-se-á às sanções previstas neste edital.
+
+11.5
+
+O licitante se responsabiliza pela veracidade e autenticidade dos documentos por ele
+
+encaminhados.
+
+11.5.1.Havendo dúvida razoável quanto à autenticidade ou em razão de outro motivo
+devidamente justificado, a Pregoeira, a qualquer momento, poderá solicitar ao licitante o
+envio, em original ou por cópia autenticada, dos documentos remetidos nos termos do
+item anterior.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 44 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+11.6
+
+Encerrado o prazo para envio da documentação de que trata os itens 11.4, 11.4.1,
+
+11.4.2 e 11.3, poderá ser admitida, mediante decisão fundamentada da Pregoeira, a
+apresentação de novos documentos de habilitação para:
+
+a) a aferição das condições de habilitação da licitante decorrentes de fatos
+existentes à época da abertura do certame;
+b. atualização de documentos cuja validade tenha expirado após a data de recebimento
+das propostas;
+c. a apresentação de documentos de cunho declaratório emitidos unilateralmente pela
+licitante.
+
+11.6.1. A apresentação de documentos complementares ou substitutivos será realizada
+nos termos do item 11.7 e, findo o prazo assinalado sem o envio da nova
+documentação, restará preclusa essa oportunidade conferida ao licitante, implicando sua
+inabilitação.
+
+11.7
+
+Caso seja necessário, para fins de confirmação, esclarecimento ou saneamento da
+
+documentação de habilitação ou, ainda, nas hipóteses admitidas no item 11.6, a Pregoeira, a
+título de diligência, poderá solicitar à licitante o envio de documentação complementar, por
+meio do campo de “anexos” do sistema.
+
+11.7.1 - Em caso de problemas técnicos ou operacionais que inviabilizem o envio pelo
+sistema, será admitido o envio dos respectivos documentos para o e-mail
+licitacao@mangueirinha.pr.gov.br, devendo a Pregoeira, nessa hipótese, informar no
+“chat” a data e o horário do recebimento e disponibilizar o conteúdo para os demais
+licitantes interessados.
+
+11.7.2 - O prazo para envio dos documentos é de, no máximo, 02 (duas) horas a
+contar da convocação pelo sistema, podendo tal prazo ser alargado motivadamente
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 45 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+pela Pregoeira a depender das circunstâncias ou, havendo justo motivo, mediante
+solicitação formal de prorrogação por parte da licitante.
+
+11.7.3 - Para a contagem do prazo de que trata o item anterior não será considerado o
+tempo de suspensão da sessão realizada pela Pregoeira.
+
+11.7.4 - Em caso de não envio dos documentos complementares no prazo indicado ou
+expirada eventual prorrogação concedida pela Pregoeira, a licitante será inabilitada e
+sujeitar-se-á às sanções previstas neste edital.
+
+11.8
+
+Os documentos de habilitação deverão se referir à empresa licitante, salvo quando,
+
+comprovadamente, após a data de emissão dos respectivos documentos, haja superveniente
+alteração contratual ou transferência de acervo técnico.
+
+11.8.1.Em se tratando de filial, os documentos de habilitação jurídica e de regularidade
+fiscal e trabalhista deverão estar em nome da filial, exceto aqueles que, pela própria
+natureza, são emitidos somente em nome da matriz.
+
+11.8.2.Os documentos relativos à habilitação técnica e econômico-financeira poderão
+ser apresentados em nome da matriz ou da filial.
+
+11.9
+
+Para fins de verificação das condições de habilitação, a Pregoeira poderá, diretamente,
+
+realizar consulta em sítios oficiais de órgãos e entidades cujos atos gozem de presunção de
+veracidade e fé pública, constituindo os documentos obtidos como meio legal de prova.
+
+11.10.As microempresas ou empresas de pequeno porte, assim declaradas para efeito dos
+benefícios da Lei Complementar nº 123/2006, deverão apresentar toda a documentação
+exigida para a comprovação de regularidade fiscal e trabalhista, mesmo que esta apresente
+alguma restrição.
+
+11.10.1
+
+Havendo alguma restrição na comprovação da regularidade fiscal e
+
+trabalhista, será assegurado o prazo de 5 (cinco) dias úteis, cujo termo inicial
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 46 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+corresponderá ao momento em que o proponente for declarado o vencedor do certame,
+prorrogável por igual período, a critério da Administração Pública, para a regularização
+da documentação, na forma do art. 43, § 1º, da Lei Complementar nº 123/2006;
+
+11.10.2
+
+A não regularização da documentação no prazo previsto no subitem acima
+
+implicará a decadência do direito à contratação, sem prejuízo das sanções previstas no
+art. 90 da Lei nº 14.133/2021, sendo facultado à Administração convocar os licitantes
+remanescentes, na ordem de classificação, para a assinatura do contrato, ou revogar a
+licitação.
+
+11.11 O documento que não tiver prazo de vigência estabelecido pelo órgão expedidor não
+será habilitante quando o intervalo entre a sua data de expedição ou revalidação e a data de
+abertura da presente licitação for superior a 180 (cento e oitenta) dias corridos.
+
+11.11.1 Excetua-se o documento que, por imposição legal, tenha prazo de vigência
+indeterminado.
+11.12.Na fase de habilitação, caso conste do SICAF a existência de “Ocorrências Impeditivas
+Indiretas” em relação à primeira classificada no certame, com fundamento no art. 160 da Lei nº
+14.133/2021, a Pregoeira deverá promover diligências para o levantamento de conjunto de
+indícios no sentido de analisar a configuração da tentativa de fraude ou burla aos princípios
+estabelecidos no art. 5º da Lei nº 14.133/2021 ou da configuração das hipóteses previstas no
+art. 5º, IV, “e”, e no art. 14 da Lei nº 12.846/2013 (Lei Anticorrupção).
+
+11.12.1
+
+Constituem indícios para a configuração da tentativa de fraude ou burla a
+
+confusão societária e/ou o compartilhamento de estrutura humana e física entre as
+pessoas jurídicas envolvidas, em especial as seguintes características:
+
+a)
+
+identidade dos sócios;
+
+b)
+
+atuação no mesmo ramo de atividades;
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 47 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+c)
+
+data de constituição da nova empresa posterior à data de aplicação da sanção de
+
+suspensão/impedimento ou declaração de inidoneidade;
+
+d)
+
+compartilhamento ou transferência da mesma estrutura física, técnica e/ou de
+
+recursos humanos.
+
+e)
+
+identidade (ou proximidade) de endereço dos estabelecimentos;
+
+f)
+
+identidade de telefones, e-mails e demais informações de contato.
+
+11.12.2
+
+Diante da presença de um conjunto convergente de indícios referidos no
+
+subitem anterior, a Pregoeira registrará, no “chat”, as ocorrências levantadas,
+suspenderá o certame e oportunizará à licitante o exercício do contraditório e da ampla
+defesa, em campo próprio do sistema, no prazo de 5 (cinco) dias, devendo a licitante
+apresentar todos os esclarecimentos e documentação tendentes a ilidir a suspeita da
+prática de comportamento ilícito.
+
+11.12.3
+
+Constatada a tentativa de fraudar ou burlar os efeitos da sanção aplicada a
+
+outra empresa, com esteio no §1º do art. 14 c/c art. 160 da Lei nº 14.133/2021, a
+Pregoeira, ao estender à licitante os efeitos das sanções que acarretem a
+impossibilidade de licitar e contratar com a Administração:
+
+a) inabilitará a licitante por inaptidão jurídica para assumir obrigações com a Administração;
+
+b) relatará o fato à autoridade superior para a instauração de procedimento administrativo
+específico objetivando a apuração exauriente acerca dos fatos e a eventual
+responsabilização da licitante pela prática de comportamento inidôneo.
+CAPÍTULO XII – DA DECLARAÇÃO DA LICITANTE VENCEDORA
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 48 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+12.1
+
+Diante da desclassificação ou inabilitação da primeira colocada, a Pregoeira examinará
+
+a proposta subsequente e assim sucessivamente, na ordem de classificação, até a seleção da
+proposta que melhor atenda a este edital.
+
+12.2
+
+Constatado que a licitante detentora da melhor proposta atende às exigências
+
+habilitatórias fixadas neste edital, a licitante será declarada vencedora.
+CAPÍTULO XIII – DO RECURSO
+
+13.1
+
+Qualquer licitante poderá, no prazo de até 10 (dez) minutos do término do julgamento
+
+das propostas e após o ato de habilitação ou inabilitação, em campo próprio do sistema,
+manifestar sua intenção de recorrer, sob pena de preclusão.
+
+13.1.1.O registro da intenção de recurso deverá ser efetivado exclusivamente por meio
+do sistema, observando-se os procedimentos operacionais estabelecidos na plataforma
+Compras.gov.br.
+
+13.1.2.Após a declaração final da vencedora do certame, a licitante que tenha registrado
+a intenção de recurso na forma do item 13.1 deverá apresentar, em momento único, as
+razões recursais, exclusivamente em campo próprio do sistema, no prazo de 3 (três)
+dias úteis.
+
+13.1.3.Diante da apresentação das razões recursais, as demais licitantes ficam, desde
+logo, intimadas a apresentar as contrarrazões, também via sistema, no prazo de 3 (três)
+dias úteis, que começará a correr do término do prazo para o registro das razões
+recursais de que trata o item 13.1.2.
+
+13.2
+
+Para a formulação das razões e contrarrazões recursais, havendo solicitação nesse
+
+sentido, será assegurada aos licitantes interessados, além dos documentos constantes do
+sistema, vista imediata dos autos do procedimento administrativo licitatório.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 49 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+13.2.1.Na análise do recurso, a Administração poderá promover diligências destinadas a
+esclarecer ou complementar a instrução do processo, constituindo meio legal de prova
+os documentos obtidos.
+
+13.3
+
+A Pregoeira poderá reconsiderar ou não a decisão recorrida e, em caso de não
+
+reconsideração, os autos serão encaminhados ao Prefeito na qualidade de AUTORIDADE
+COMPETENTE, para julgamento do recurso, observados os prazos previstos no §2º do art. 165
+da Lei nº 14.133/2021.
+
+13.4
+
+O provimento do recurso implicará a invalidação apenas dos atos insuscetíveis de
+
+aproveitamento.
+CAPÍTULO XIV – DA ADJUDICAÇÃO E HOMOLOGAÇÃO
+
+14.1
+
+O objeto deste Pregão será adjudicado pelo Prefeito na qualidade de AUTORIDADE
+
+COMPETENTE, quando houver recurso, e também nos demais casos.
+
+14.2
+
+A homologação deste Pregão compete à AUTORIDADE COMPETENTE.
+
+14.3. O objeto será adjudicado por lote à licitante vencedora.
+
+14.4
+
+Antes da homologação da licitação, para os fins de que trata o inciso VII do art. 82 da Lei
+
+nº 14.133/2021, as licitantes que tenham apresentado propostas não recusadas para lotes
+adjudicados à licitante vencedora, serão convocadas, por meio do Sistema Eletrônico
+Compras.gov.br, para que, dentro do prazo estipulado e procedimentos operacionais,
+manifestem seu interesse em aderir ao cadastro de reserva, desde que aceitem ofertar o objeto
+a preços iguais ao da licitante vencedora. O cadastro de reserva observará a ordem de
+classificação e as condições legais aplicáveis.
+CAPÍTULO XV – DA ASSINATURA DA ATA DE REGISTRO DE PREÇOS
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 50 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+15.1
+
+Após homologado o resultado deste Pregão, o MUNICÍPIO convocará a licitante
+
+vencedora para assinatura da Ata de Registro de Preços, para que ocorra dentro do prazo de 5
+(cinco) dias úteis de sua convocação.
+
+15.1.1.O prazo de convocação de que trata o item 15.1 poderá ser prorrogado 1 (uma)
+vez, por igual período, mediante solicitação da licitante vencedora durante seu
+transcurso, devidamente justificada, e desde que o motivo apresentado seja aceito pela
+Administração.
+
+15.1.2. Será permitida a assinatura eletrônica da Ata de Registro de Preços, mediante
+uso da certificação digital.
+
+15.2.A recusa injustificada de fornecedor classificado em assinar a Ata de Registro de Preços
+ensejará a aplicação das penalidades previstas neste edital e seus anexos.
+CAPÍTULO XVI – DA VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS
+
+16.1. A Ata de Registro de Preços terá vigência de 12 (doze) meses, contados da assinatura,
+com divulgação no PNCP e no Diário Oficial do Município.
+16.2. A vigência poderá ser prorrogada por igual período, mediante justificativa, aprovação da
+autoridade competente e comprovação da vantajosidade dos preços, nos termos do art. 84 da
+Lei nº 14.133/2021.
+16.3. A existência de preços registrados não obriga a Administração a contratar. As
+contratações decorrentes da Ata serão formalizadas por contrato ou instrumento equivalente,
+quando legalmente admitido, respeitada sua vigência e a disponibilidade orçamentária.
+
+CAPÍTULO XVII – DAS ALTERAÇÕES CONTRATUAIS E DOS TERMOS ADITIVOS
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 51 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+17.1. Os contratos decorrentes da Ata poderão ser alterados nas hipóteses dos arts. 124 a 136
+da Lei nº 14.133/2021, mediante motivação formal, interesse público e disponibilidade
+orçamentária.
+17.2. Os acréscimos e supressões observarão o art. 125 da Lei nº 14.133/2021 e não
+autorizam aumento dos quantitativos registrados na Ata.
+17.3. É vedada a descaracterização do objeto. As alterações serão formalizadas e divulgadas
+conforme a legislação vigente.
+
+CAPÍTULO XVIII – DA GESTÃO E DO CANCELAMENTO DO REGISTRO
+
+18.1. A Secretaria Municipal de Obras Públicas, Planejamento e Projetos acompanhará a
+gestão da Ata, a fiscalização dos fornecimentos e a manutenção da vantajosidade dos preços.
+18.2.1. O Registro do Fornecedor será cancelado pelo Órgão Gerenciador, quando o mesmo:
+18.2.1.1. Descumprir as condições prevista na Ata de Registro de Preços, sem motivo
+justificado.
+18.2.1.2. Não retirar a nota de empenho, ou instrumento equivalente, no prazo estabelecido
+pelo Órgão Gerenciador sem justificativa razoável.
+18.2.1.3. Não aceitar manter seu preço registrado, na hipótese prevista no artigo 27, § 2º, do
+Decreto n. º 11.462/2023.
+18.2.1.4. Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei n. º
+14.133/2021.
+18.2.1.5. Na hipótese de aplicação de sanção prevista nos incisos III ou IV do caput do art. 156
+da Lei n. º 14.133/2021, caso a penalidade aplicada ao fornecedor não ultrapasse o prazo de
+vigência presentes na Ata de Registro de Preços, poderá o Órgão Gerenciador, mediante
+decisão fundamentada, decidir pela manutenção do registro de preços, vedadas contratações
+derivadas da Ata de Registro de Preços enquanto perdurarem os efeitos da sanção.
+18.2.2. O cancelamento de registros nas hipóteses previstas no item 18.2.1 será formalizado
+por despacho do Órgão Gerenciador, garantidos os princípios do contraditório e da ampla
+defesa.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 52 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+18.2.3. Na hipótese de cancelamento do Registro do Fornecedor, o Órgão Gerenciador poderá
+convocar os licitantes que compõem o cadastro de reserva, observada a ordem de
+classificação.
+18.2.4. O cancelamento dos preços registrados poderá ser realizado pelo Órgão Gerenciador,
+em determinada Ata de Registro de Preços, total ou parcialmente, nas seguintes hipóteses,
+desde que devidamente comprovadas e justificadas:
+18.2.4.1. Por razão de interesse público.
+18.2.4.2. A pedido do Fornecedor, decorrente de caso fortuito ou força maior.
+18.2.4.3. Se não houver êxito nas negociações, nas hipóteses em que o preço de mercado
+tornar-se superior ou inferior ao preço registrado, nos termos dos artigos 26, § 3º e 27, § 4º,
+ambos do Decreto n. º 11.462/2023.
+CAPÍTULO XIX – DO CONTROLE E DAS ALTERAÇÕES DE PREÇOS
+
+19.1. O reajuste das contratações observará a variação do IPCA/IBGE, após o interstício
+mínimo de 12 meses contado da data-base do orçamento estimado, conforme arts. 25, § 7º, e
+92, § 3º, da Lei nº 14.133/2021.
+19.2. O reajuste não se confunde com o reequilíbrio econômico-financeiro, cabível mediante
+comprovação dos pressupostos legais.
+19.3.1. Os preços registrados poderão ser alterados ou atualizados em decorrência de eventual
+redução dos preços praticados no mercado ou de fato que eleve o custo do objeto, nas
+seguintes situações:
+19.3.1.1. Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a entrega, nos
+termos da alínea “d” do inciso II do caput do art. 124 da Lei n. º 14.133/2021.
+19.3.1.2. Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais
+ou a superveniência de disposições legais, com comprovada repercussão sobre os preços
+registrados.
+19.3.2. Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por
+motivo superveniente, o Órgão Gerenciador convocará o fornecedor para negociar a redução
+do preço registrado.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 53 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+19.3.3. Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o Fornecedor
+Registrado será liberado do compromisso assumido quanto ao item registrado, sem aplicação
+de penalidades administrativas.
+19.3.4. Na hipótese prevista anteriormente, o Órgão Gerenciador convocará os Fornecedores
+Registrados do cadastro de reserva, na ordem de classificação, para verificar se aceitam
+reduzir seus preços aos valores de mercado e não convocará os licitantes ou fornecedores que
+tiveram seu registro cancelado.
+19.3.5. Se não obtiver êxito nas negociações, o Órgão Gerenciador procederá ao
+cancelamento da Ata de Registro de Preços, adotando as medidas cabíveis para obtenção de
+contratação mais vantajosa.
+19.3.6. Na hipótese de redução do preço registrado, o gerenciador comunicará aos órgãos e às
+entidades que tiverem firmado Contratos decorrentes da Ata de Registro de Preços para que
+avaliem a conveniência e a oportunidade de diligenciarem as negociação com vista à alteração
+contratual, observado o disposto no art. 124 da Lei n. º 14.133/2021.
+19.3.7. Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o
+Fornecedor não poder cumprir as obrigações estabelecidas na Ata de Registro de Preços, será
+facultado ao Fornecedor Registrado requerer ao Órgão Gerenciador a alteração do preço
+registrado, mediante comprovação de fato superveniente que supostamente o impossibilite de
+cumprir o compromisso.
+19.3.8. Neste caso, o Fornecedor Registrado encaminhará, juntamente com o pedido de
+alteração, a documentação comprobatória ou à planilha de custos que demonstre a
+inviabilidade do preço registrado em relação às condições inicialmente pactuadas.
+19.3.9. Na hipótese de não comprovação da existência de fato superveniente que inviabilize o
+preço registrado, o pedido será indeferido pelo Órgão Gerenciador e o Fornecedor Registrado
+deverá cumprir as obrigações estabelecidas na Ata de Registro de Preços, sob pena de
+cancelamento do seu registro, sem prejuízo das sanções previstas na Lei n. º 14.133/2021 e na
+legislação aplicável.
+
+CAPÍTULO XX – DA NOTA DE EMPENHO
+20.1: Durante a vigência da Ata de Registro de Preços o Município poderá convocar o
+contratado para retirada da nota de empenho, dentro do prazo de 5 (cinco) dias úteis de sua
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 54 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+convocação, sob pena de decair o direito à contratação, sem prejuízo das sanções previstas
+neste edital.
+
+20.2.O prazo de convocação de que trata o item 20.1 poderá ser prorrogado 1 (uma) vez, por
+igual período, mediante solicitação do contratado beneficiário durante seu transcurso,
+devidamente justificada, e desde que o motivo apresentado seja aceito pela Administração.
+
+20.3
+
+A nota de empenho vincula-se aos termos do edital do Pregão Eletrônico
+
+nº048/2026 constante do Processo nº 101/2026, do contrato e da proposta vencedora.
+
+20.4
+
+O contratado obriga-se a fornecer o objeto licitado, nas condições estabelecidas no
+
+edital e no contrato independentemente de sua transcrição na nota de empenho, substitutiva do
+contrato.
+
+20.5
+
+Para a retirada da nota de empenho referida no item 20.1, o contratado terá que
+
+comprovar documentalmente que o faz por meio de seu representante legal, com poderes para
+tal.
+
+20.5.1. Será permitido o envio da nota de empenho por meio eletrônico (e-mail) ou via
+fax, desde que o contratado acuse, por meio eletrônico (e-mail) ou documento oficial e
+no mesmo prazo estabelecido no item 20.1, o recebimento da mesma.
+
+20.5.1.1 A contratada deverá informar seu endereço eletrônico (e- mail) para
+fins do subitem anterior.
+
+20.6. A nota de empenho poderá substituir o contrato somente nas hipóteses do art. 95 da Lei
+nº 14.133/2021.
+
+CAPÍTULO XXI – DA EXTINÇÃO CONTRATUAL
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 55 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+21.1
+
+O contrato decorrente da presente licitação poderá ser extinto nas hipóteses previstas
+
+nos arts. 137 a 139 da Lei nº 14.133/2021, mediante procedimento administrativo devidamente
+motivado, observadas as disposições legais aplicáveis e assegurados o contraditório e a ampla
+defesa nas hipóteses previstas em lei.
+21.2. Constituirão motivos para a extinção contratual, devidamente formalizados e
+fundamentados nos autos do processo administrativo, especialmente:
+21.2.1. O não cumprimento ou o cumprimento irregular das cláusulas contratuais, das
+especificações técnicas, das condições de fornecimento, dos prazos de entrega ou das demais
+obrigações estabelecidas no Edital, no Termo de Referência e no instrumento contratual.
+21.2.2. O atraso injustificado no fornecimento dos materiais elétricos.
+21.2.3. A entrega de produtos em desacordo com as especificações contratadas, com
+irregularidades
+
+de
+
+qualidade,
+
+composição,
+
+quantidade,
+
+acondicionamento,
+
+rotulagem,
+
+conservação ou prazo de validade, quando caracterizado descumprimento contratual que
+justifique a extinção.
+21.2.4. O descumprimento de determinações regulares emitidas pelo fiscal ou gestor do
+contrato, ou por autoridade superior, no exercício de suas competências legais.
+21.2.5. A alteração social ou a modificação da finalidade ou da estrutura da empresa que
+restrinja sua capacidade de concluir o contrato.
+21.2.6. A decretação de falência ou de insolvência civil, a dissolução da sociedade ou o
+falecimento da Contratada, quando pessoa física, observadas as disposições legais aplicáveis.
+21.2.7. A ocorrência de caso fortuito ou força maior, regularmente comprovados, que impeçam
+a execução do contrato.
+21.2.8. A existência de razões de interesse público, devidamente justificadas pela autoridade
+máxima do órgão ou entidade contratante, nos termos da legislação vigente.
+21.2.9. O descumprimento das obrigações relativas à reserva de cargos prevista em lei para
+pessoas com deficiência, reabilitados da Previdência Social ou aprendizes, quando aplicáveis.
+21.3. A extinção contratual poderá ocorrer:
+I – Por ato unilateral e escrito da Administração, nas hipóteses legalmente admitidas, exceto
+quando o descumprimento decorrer de sua própria conduta;
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 56 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+II – Por acordo entre as partes, mediante conciliação, mediação ou outro meio consensual
+admitido em lei, desde que demonstrado o interesse da Administração;
+III – Por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral,
+quando cabível, ou por decisão judicial.
+21.4. A extinção contratual por ato unilateral da Administração e a extinção consensual deverão
+ser precedidas de autorização escrita e fundamentada da autoridade competente, com a
+devida formalização no processo administrativo, observadas as disposições do art. 138 da Lei
+nº 14.133/2021.
+21.5. A Contratada poderá requerer a extinção contratual quando configuradas as hipóteses
+legais que lhe assegurem esse direito, mediante solicitação formal acompanhada das
+justificativas e dos documentos comprobatórios pertinentes, cabendo à Administração analisar
+o pedido e adotar as providências legalmente cabíveis.
+21.6. A extinção contratual decorrente de culpa exclusiva da Contratada poderá acarretar, sem
+prejuízo das sanções previstas neste Edital e na legislação aplicável, as consequências
+estabelecidas no art. 139 da Lei nº 14.133/2021, inclusive:
+a) Assunção imediata do objeto contratual pela Administração, no estado e local em que se
+encontrar, quando cabível;
+b) Execução da garantia contratual, caso exigida e constituída, para ressarcimento de
+prejuízos, pagamento de verbas devidas e demais finalidades legalmente previstas;
+c) Retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à
+Administração e das multas aplicadas, observadas as disposições legais.
+21.7. A extinção contratual não afastará a responsabilidade da Contratada pelos danos e
+prejuízos decorrentes de sua atuação, tampouco impedirá a aplicação das sanções
+administrativas
+
+legalmente
+
+cabíveis,
+
+mediante
+
+procedimento
+
+próprio,
+
+assegurados
+
+o
+
+contraditório e a ampla defesa.
+21.8. A extinção do contrato deverá ser precedida, sempre que possível, de levantamento das
+obrigações já cumpridas ou parcialmente cumpridas, dos pagamentos efetuados e ainda
+devidos, das indenizações e multas eventualmente aplicáveis, observadas as disposições do
+art. 138, § 1º, da Lei nº 14.133/2021.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 57 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+21.9. A extinção contratual observará integralmente as disposições dos arts. 137, 138 e 139 da
+Lei nº 14.133/2021, sem prejuízo das demais normas legais e contratuais aplicáveis.
+
+CAPÍTULO XXII – DA FORMA DE PAGAMENTO
+
+22.1. O pagamento será efetuado em moeda brasileira corrente, no prazo máximo de 30 (trinta)
+dias corridos, contados a partir do recebimento da nota fiscal/fatura discriminada, em duas vias,
+acompanhada da nota de empenho, ordem de fornecimento e termo de recebimento definitivo
+do objeto, devidamente emitido pelo Gestor.
+
+22.2. O faturamento deverá ser protocolado, em 02 (duas) vias, no protocolo geral na sede do
+Município de Mangueirinha e deverá ser apresentado, conforme segue, de modo a padronizar
+condições e forma de apresentação: O faturamento será emitido em nome do Município de
+Mangueirinha, CNPJ 77.774.867/0001-29, acompanhado de certidões atualizadas de
+regularidade federal, FGTS e CNDT.
+
+22.3
+
+As eventuais despesas bancárias decorrentes de transferência de valores para outras
+
+praças ou agências são de responsabilidade da contratada.
+
+22.4. Havendo incorreções na documentação fiscal, o fornecedor será notificado para
+saneamento; a parcela incontroversa será paga no prazo previsto, observado o art. 143 da Lei
+nº 14.133/2021.
+CAPÍTULO XXIII – DO PRAZO E DO LOCAL DA ENTREGA
+
+23.1. O fornecimento será parcelado, de acordo com a necessidade da Administração, sem
+exigência de quantidade ou valor mínimo por pedido.
+23.2. Os materiais deverão ser entregues em até 05 (cinco) dias corridos do recebimento da
+Nota de Empenho, Autorização de Fornecimento ou documento equivalente, no local indicado
+pela Secretaria solicitante, sem custo adicional. A prestação dos serviços de montagem e
+instalação deverá ser integralmente executada no prazo máximo de 10 (dez) dias corridos,
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 58 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+contados do recebimento da Ordem de Serviço emitida pela Administração, observadas as
+especificações técnicas, as normas de segurança aplicáveis e as orientações da Secretaria
+Municipal solicitante.
+23.3. Os produtos serão novos, de primeira linha, compatíveis com as especificações e normas
+técnicas aplicáveis (ABNT, INMETRO e concessionária, quando exigíveis), com garantia contra
+defeitos de fabricação.
+23.4. A entrega deverá observar as marcas e modelos ofertados. Eventual substituição
+dependerá de justificativa e autorização prévia da Administração, sem alteração de preço ou
+redução da qualidade.
+23.5. O recebimento provisório será sumário, pelo responsável pela fiscalização, e o definitivo
+será realizado por servidor ou comissão designada, mediante termo detalhado, em até 5
+(cinco) dias úteis do recebimento provisório, observada a conformidade do objeto, conforme
+art. 140, II, da Lei nº 14.133/2021.
+23.6. Os materiais em desconformidade serão rejeitados total ou parcialmente, devendo o
+fornecedor recolher e substituir os itens no prazo fixado pela fiscalização, sem ônus à
+Administração.
+23.7. A solicitação de prorrogação do prazo deverá ser formalizada antes do vencimento, com
+justificativa, sujeita à aprovação da Administração.
+23.8. O recebimento não afasta a responsabilidade por vícios, qualidade, segurança e garantia
+dos materiais.
+
+CAPÍTULO XXIV - DA FISCALIZAÇÃO
+
+24.1
+
+Caberá aos gestores designados pela autoridade competente do Município promover
+
+todas as ações necessárias ao fiel cumprimento dos ajustes decorrentes do contrato.
+
+24.2. O fornecedor registrado deverá indicar representante para interlocução com a
+Administração.
+CAPÍTULO XXV – DOS ACRÉSCIMOS E SUPRESSÕES
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 59 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+25.1
+
+O contrato poderá sofrer acréscimos ou supressões quantitativas, mediante justificativa
+
+formal da Secretaria Municipal de Obras Públicas, Planejamento e Projetos, observadas as
+disposições dos arts. 124 e 125 da Lei nº 14.133/2021, desde que preservadas a natureza e a
+finalidade da contratação.
+
+25.2. A Contratada ficará obrigada a aceitar, nas mesmas condições contratuais, os
+acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado
+do contrato, ressalvadas as hipóteses legais de supressão consensual, mediante autorização
+da Administração e observância dos requisitos legais aplicáveis.
+.
+
+CAPÍTULO XXVI - DA RESCISÃO
+
+26.1.A rescisão do contrato poderá ser:
+
+a) determinada por ato unilateral e escrito do MUNICÍPIO, exceto no caso de
+descumprimento decorrente de sua própria conduta;
+
+b) consensual, por acordo entre as partes; ou
+
+c) determinada por decisão judicial.
+
+26.2
+
+A rescisão administrativa ou a consensual deverá ser precedida de autorização escrita e
+
+fundamentada da autoridade competente do MUNICÍPIO.
+
+26.3
+
+Os casos de rescisão contratual deverão ser formalmente motivados nos autos do
+
+processo, assegurados o contraditório e a ampla defesa.
+CAPÍTULO XXVII – DAS PENALIDADES
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 60 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+27.1
+
+Comete infração administrativa, nos termos da Lei nº 14.133, de 2021, a Contratada que:
+
+27.1.1. Der causa à inexecução parcial do contrato;
+
+27.1.2. Der causa à inexecução parcial do contrato que cause grave dano à
+Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo;
+
+27.1.3.Der causa à inexecução total do contrato;
+
+27.1.4.Deixar de entregar a documentação exigida para o certame;
+
+27.1.5.Não mantiver a proposta, salvo em decorrência de fato superveniente
+devidamente justificado;
+
+27.1.6.Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocada dentro do prazo de validade de sua proposta;
+
+27.1.7.Ensejar o retardamento da execução ou da entrega do objeto da contratação
+sem motivo justificado;
+
+27.1.8.Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante o Pregão
+
+27.1.9.Fraudar a contratação ou praticar ato fraudulento na execução do contrato;
+
+27.1.10.Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+27.1.11.Praticar atos ilícitos com vistas a frustrar os objetivos da contratação;
+
+27.1.12.Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013;
+
+27.2.Serão aplicadas ao responsável pelas infrações administrativas acima descritas as
+seguintes sanções:
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 61 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+27.2.1.Advertência, quando a Contratada der causa à inexecução parcial do contrato,
+sempre que não se justificar a imposição de penalidade mais grave (art. 156, §2º, da
+Lei);
+
+27.2.2.Impedimento de licitar e contratar, quando praticadas as condutas descritas nos
+subitens 27.1.2, 27.1.3, 27.1.4, 27.1.5, 27.1.6 e 27.1.7, sempre que não se justificar a
+imposição de penalidade mais grave (art. 156, §4º, da Lei); Prazo máximo de 3 (três)
+anos.
+
+27.2.3.Declaração de inidoneidade para licitar e contratar, quando praticadas as
+condutas descritas nos subitens 27.1.8, 27.1.9, 27.1.10, 27.1.11 e 27.1.12, bem como
+nos subitens 27.1.2, 27.1.3, 27.1.4, 27.1.5, 27.1.6 e 27.1.7, que justifiquem a imposição
+de penalidade mais grave (art. 156, §5º, da Lei). Prazo de 3 (três) a 6 (seis) anos.
+
+27.2.4.Multa:
+
+a) Moratória de 1% (um por cento) por dia de atraso injustificado sobre o valor da
+parcela inadimplida, até o limite de 7 (sete) dias;
+
+b) Moratória de 0,5% (cinco décimos por cento) por dia de atraso injustificado sobre
+o valor total do contrato, até o máximo de 10% (dez por cento), pela
+inobservância do prazo fixado para apresentação, suplementação ou reposição
+da garantia;
+
+27.3.O atraso superior a 15 (quinze) dias autoriza a Contratante a promover a rescisão do
+contrato por descumprimento ou cumprimento irregular de suas cláusulas, conforme dispõe o
+inciso I do art. 137 da Lei nº 14.133, de 2021;
+
+27.4. Multa compensatória de 20% (vinte por cento) sobre o valor do ajuste ou da parcela
+inadimplida, no caso de inexecução total do respectivo objeto.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 62 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+27.5.A aplicação das sanções previstas neste Contrato não exclui, em hipótese alguma, a
+obrigação de reparação integral do dano causado à Contratante (art. 156, §9º).
+
+27.6.Todas as sanções previstas neste Contrato poderão ser aplicadas cumulativamente com a
+multa (art. 156, §7º).
+
+27.7.Antes da aplicação da multa será facultada a defesa do interessado no prazo de 15
+(quinze) dias úteis, contado da data de sua intimação (art. 157).
+
+27.8.Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do pagamento
+eventualmente devido pela Contratante à Contratada, além da perda desse valor, a diferença
+será descontada da garantia prestada ou será cobrada judicialmente (art. 156, §8º).
+
+27.9.Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida
+administrativamente no prazo máximo de 30 (trinta) dias, a contar da data do recebimento da
+comunicação enviada pela autoridade competente.
+
+27.10.A aplicação das sanções será realizada em processo administrativo que assegure o
+contraditório e a ampla defesa à Contratada, observando-se o procedimento previsto no caput
+e parágrafos do art. 158 da Lei nº 14.133, de 2021, para as penalidades de impedimento de
+licitar e contratar e de declaração de inidoneidade para licitar ou contratar.
+
+27.11.Na aplicação das sanções serão considerados:
+
+27.12.A natureza e a gravidade da infração cometida;
+
+27.13.As peculiaridades do caso concreto;
+
+27.14.As circunstâncias agravantes ou atenuantes;
+
+27.15.Os danos que dela provierem para a Contratante ;
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 63 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+27.16.A implantação ou o aperfeiçoamento de programa de integridade, conforme normas e
+orientações dos órgãos de controle.
+
+27.17.Os atos previstos como infrações administrativas na Lei nº 14.133, de 2021, ou em
+outras leis de licitações e contratos da Administração Pública que também sejam tipificados
+como atos lesivos na Lei nº 12.846, de 2013, serão apurados e julgados conjuntamente, nos
+mesmos autos, observados o rito procedimental e autoridade competente definidos na referida
+Lei (art. 159).
+
+27.18.A personalidade jurídica da Contratada poderá ser desconsiderada sempre que utilizada
+com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos
+neste Contrato ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das
+sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com
+poderes de administração, à pessoa jurídica sucessora ou à empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com a Contratada, observados, em
+todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia
+(art. 160).
+
+27.19.A Contratante deverá, no prazo máximo de 15 (quinze) dias úteis, contado da data de
+aplicação da sanção, informar e manter atualizados os dados relativos às sanções por ela
+aplicadas, para fins de publicidade no Cadastro Nacional de Empresas Inidôneas e Suspensas
+(CEIS) e no Cadastro Nacional de Empresas Punidas (CNEP), instituídos no âmbito do Poder
+Executivo Federal (art. 161).
+
+27.20.As sanções de impedimento de licitar e contratar e declaração de inidoneidade para
+licitar ou contratar são passíveis de reabilitação na forma do art. 163 da Lei nº 14.133/2021.
+CAPÍTULO XXVIII – DA IMPUGNAÇÃO AO EDITAL
+
+28.1
+
+Até o terceiro dia útil anterior à data fixada para abertura da sessão pública, qualquer
+
+pessoa, física ou jurídica, poderá impugnar o ato convocatório deste Pregão mediante petição
+a ser enviada exclusivamente para o endereço eletrônico licitacao@mangueirinha.pr.gov.br
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 64 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+28.2
+
+Compete a Pregoeira, auxiliada pelo setor técnico competente, decidir sobre a
+
+impugnação.
+
+28.3.A impugnação não enseja efeito suspensivo automático, devendo a Administração
+respondê-la em até 3 (três) dias úteis, limitado ao último dia útil anterior à data prevista para a
+abertura do certame.
+
+28.4
+
+Acolhida a impugnação contra este edital, será designada nova data para a realização
+
+do certame, exceto quando, inquestionavelmente, a alteração não afetar a formulação das
+propostas.
+
+28.5
+
+Os pedidos de esclarecimentos deverão ser enviados à Pregoeira até o terceiro dia útil
+
+anterior à data fixada para abertura da sessão pública, exclusivamente para o endereço
+eletrônico licitacao@mangueirinha.pr.gov.br.
+
+28.5.1.A Pregoeira, auxiliada pelo setor técnico competente, prestará os esclarecimentos
+solicitados em até 3 (três) dias úteis, limitado ao último dia útil anterior à data prevista
+para a abertura do certame.
+
+CAPÍTULO XXIX - DO REGIME DE ENTREGA
+
+29.1. O fornecimento ocorrerá de forma parcelada durante a vigência da Ata, mediante ordem
+de fornecimento, conforme as condições do Capítulo XXIII.
+29.2. O fornecedor suportará os custos de transporte, carga, descarga, embalagem,
+substituição e demais despesas necessárias à entrega.
+29.3. Os quantitativos indicados representam estimativas máximas, não havendo obrigação de
+aquisição integral.
+
+CAPÍTULO XXX- OBRIGAÇÕES DO CONTRATADO
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 65 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+30.1
+
+Constituem obrigações da Contratada, além daquelas estabelecidas neste Edital, no
+
+Termo de Referência, no instrumento contratual e na legislação aplicável:
+
+a) A Contratada deverá manter as condições de habilitação e qualificação exigidas durante
+todo o período de vigência do Contrato.
+b) A Contratada deverá cumprir fielmente o objeto licitado de forma que o material entregue
+seja de qualidade e em conformidade com o descritivo da solicitação.
+c) A Contratada deverá responder, integral e exclusivamente por todos os danos e
+prejuízos de qualquer natureza causados direta ou indiretamente, por seus empregados,
+representantes ou prepostos na entrega do objeto, que sejam decorrentes de sua culpa
+ou dolo, não excluindo ou reduzindo essa responsabilidade da fiscalização ou
+acompanhamento pela Contratante.
+d) A Contratada deverá indicar um preposto para acompanhar e responder pelo
+cumprimento das obrigações contratuais perante a Administração, com poderes para
+receber e dar ciência de comunicações, notificações e decisões, mantendo canal de
+comunicação permanente e eficiente.
+e) A Contratada deverá comparecer à sede da Contratante, quando solicitado pela mesma,
+para esclarecimento de quaisquer problemas relativos ao objeto ora licitado.
+f) A Contratada deverá comunicar imediatamente a Contratante qualquer irregularidade ou
+dificuldade que impossibilite a entrega do objeto.
+g) A Contratada deverá responsabilizar-se por todas as obrigações trabalhistas, sociais,
+previdenciárias, tributárias e as demais previstas na legislação específica, cuja
+inadimplência não transfere responsabilidade a Contratante.
+h) É de responsabilidade do Contratada os prejuízos causados por eventuais danos por
+retardamento, negligência, imprudência, imperícia ou dolo próprio ou de funcionário da
+Contratada.
+i) A Contratada deverá adotar práticas sustentáveis em conformidade com a Política
+Nacional de Resíduos Sólidos Lei n. º 12.305/2010 e demais normas ambientais
+aplicáveis, promovendo a destinação adequada de embalagens e resíduos.
+j) No âmbito do objeto adquirido, a Contratada deverá observar integralmente as
+disposições da Lei n. º 13.709/2018 – Lei Geral de Proteção de Dados Pessoais (LGPD),
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 66 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+comprometendo-se
+
+a
+
+guardar
+
+sigilo
+
+quanto
+
+aos
+
+dados
+
+pessoais
+
+aos
+
+quais
+
+eventualmente tenham acesso em razão do objeto.
+k) A Contratada deverá manter atualizados seus dados cadastrais junto ao Portal Nacional
+de Contratações Públicas (PNCP) e demais cadastros públicos pertinentes, conforme
+determina a legislação vigente.
+l) A Contratada deverá atender ao cumprimento efetivo de todas as obrigações
+trabalhistas e previdenciárias em relação aos empregados contratados, inclusive e
+especialmente no tocante às normas de saúde e segurança do trabalho e registro dos
+trabalhadores, sob pena de aplicação das penalidades previstas no Contrato.
+m) A Contratada deverá fornecer gratuitamente aos seus empregados todos os
+Equipamentos de Proteção Individual (EPIs) e Equipamentos de Proteção Coletiva
+(EPCs) necessários ao desempenho das atividades, responsabilizando-se por sua
+substituição, manutenção, orientação quanto ao uso e guarda dos respectivos
+comprovantes de entrega.
+n) A Contratada deverá assegurar que seus empregados estejam devidamente
+capacitados para o exercício das atividades contratadas, promovendo os treinamentos
+obrigatórios previstos na legislação de segurança e saúde no trabalho.
+o) A Contratada deverá apresentar ao fiscal do contrato, sempre que solicitado ou na
+periodicidade estabelecida
+
+pela
+
+Administração,
+
+documentos comprobatórios do
+
+cumprimento das obrigações trabalhistas, previdenciárias e de saúde e segurança do
+trabalho.
+p) A Contratada deverá comunicar imediatamente à Administração qualquer acidente de
+trabalho ocorrido durante a execução contratual, adotando todas as providências legais
+cabíveis.
+q) A Contratada deverá atender prontamente às notificações expedidas pela fiscalização
+do contrato, promovendo a regularização das irregularidades apontadas dentro do prazo
+estabelecido.
+r) A Contratada não deverá utilizar mão de obra em desacordo com a legislação
+trabalhista, sendo vedada qualquer forma de trabalho infantil, trabalho análogo ao de
+escravo ou contratação irregular de trabalhadores.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 67 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+s) A Contratada deverá elaborar, implementar e manter atualizados, bem como
+disponibilizar à Contratante todos os documentos e medidas de saúde e segurança do
+trabalho exigidos pela legislação.
+t) A Contratada deverá cumprir integralmente as normas de saúde, higiene, medicina,
+salubridade e segurança do trabalho previstas na legislação vigente, nas Normas
+Regulamentadoras do Ministério do Trabalho e Emprego e demais normas aplicáveis,
+quando o trabalho for realizado em suas dependências ou em local por elas designado.
+u) A Contratada deverá cumprir as exigências de reserva de cargos prevista em lei, bem
+como em outras normas específicas, para pessoa com deficiência, para reabilitado da
+Previdência Social e para aprendiz.
+v) O fornecedor deverá entregar os materiais no local, prazo e condições estabelecidos,
+substituindo os itens defeituosos, avariados ou incompatíveis com o descritivo.
+
+CAPÍTULO XXXI - DAS OBRIGAÇÕES DO CONTRATANTE
+
+31.1. É de responsabilidade do Contratante:
+
+a) O Contratante deverá fornecer todos os esclarecimentos necessários sobre o objeto
+licitado sempre que solicitado pelo Contratado, garantindo que as informações sejam
+transmitidas de forma clara, precisa e tempestiva.
+b) É responsabilidade do Contratante acompanhar e fiscalizar o processo de entrega do
+objeto, observando o cumprimento das obrigações pactuadas com o Contratado. Todas
+as falhas, inconformidades ou irregularidades detectadas durante o processo deverão
+ser devidamente registradas em documento próprio e comunicadas ao Contratado, para
+que sejam adotadas as medidas corretivas cabíveis dentro do prazo necessário.
+c) O Contratante deverá cumprir rigorosamente todos os compromissos financeiros
+assumidos com o Contratado, efetuando os pagamentos nas condições e prazos
+estabelecidos.
+d) No caso de inadimplemento ou descumprimento das obrigações contratuais por parte do
+Contratado, o Contratante deverá aplicar as sanções administrativas previstas na
+legislação vigente e estabelecidas da Ata de Registro de Preços.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 68 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+e) O Contratante deverá emitir ordem de fornecimento para o Contratado, estabelecendo
+os prazos, locais de entrega e quantitativos necessários, conforme demanda.
+f) O Contratante deverá proceder ao recebimento definitivo do objeto apenas após a
+verificação de qualidade e quantidade, rejeitando qualquer item que esteja em
+desacordo com as exigências previstas na Contrato.
+g) O Contratante deverá verificar se o Contratado atende a todos os requisitos necessários
+e indispensáveis para seu registro, analisando também a conformidade e validade das
+condições.
+h) Em caso de irregularidades ou necessidade de ajustes, caberá ao Contratante notificar
+prontamente o Contratado, assegurando a implementação das medidas corretivas
+necessárias para o cumprimento das condições estabelecidas.
+i) O Contratante deverá designar um servidor específico, denominado de Fiscal, para
+acompanhar e fiscalizar a entrega e execução do objeto, bem como o cumprimento das
+obrigações trabalhistas, previdenciárias e de saúde e segurança do trabalho pelo
+Contratado. Esse profissional será responsável por monitorar os prazos, verificar a
+conformidade dos itens com as especificações e registrar em documentação apropriada
+os respectivos atos de fiscalização e quaisquer falhas ou inconsistências detectadas.
+Conforme art. 117, § 1º a § 3º da n. º Lei 14.133/2021:
+j) O fiscal da Ata de Registro de Preços anotará em registro próprio todas as ocorrências
+relacionadas à entrega e execução da Ata de Registro de Preços, determinando o que
+for necessário para a regularização das faltas ou dos defeitos observados.
+k) O fiscal da Ata de Registro de Preços informará a seus superiores, em tempo hábil para
+a adoção das medidas convenientes, a situação que demandar decisão ou providência
+que ultrapasse sua competência.
+l) O fiscal da Ata de Registro de Preços será auxiliado pelos órgãos de assessoramento
+jurídico e de controle interno da Administração, que deverão dirimir dúvidas e subsidiá-lo
+com informações relevantes para prevenir riscos na execução contratual.
+m) O Contratante deverá designar um servidor específico, denominado de Gestor, para
+coordenar a execução da Ata de Registro de Preços, garantindo o cumprimento das
+obrigações estabelecidas e o alcance dos objetivos da contratação. Esse profissional
+será responsável na fiscalização técnica, administrativa e setorial, além de ser
+responsável pelas providências em casos de extinção do contrato.
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 69 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+n) O Contratante deverá notificar o Contratado, caso constatado algum descumprimento de
+direitos laborais, inclusive e especialmente de normas de saúde e segurança no
+trabalho, oferecendo-lhes prazo para a regularização sob pena de rescisão contratual.
+o) O Contratante deverá aplicar, nos termos da lei e da Ata de Registro de Preços, as
+respectivas penalidades ao Contratado caso o mesmo descumpra as obrigações
+trabalhistas, inclusive e especialmente as obrigações relativas ao meio ambiente do
+trabalho, saúde e segurança, em relação aos empregados por elas contratados e
+engajados no fornecimento e na prestação de serviços ao ente público.
+
+CAPÍTULO XXXII - DO TRATAMENTO E DA PROTEÇÃO DE DADOS PESSOAIS
+
+32.1
+
+As partes se obrigam a cumprir a Lei Geral de Proteção de Dados - Lei nº 13.709/2018,
+
+no que for cabível em face do objeto deste contrato, em especial a:
+
+a) Guardar sigilo quanto aos dados pessoais aos quais eventualmente tenham acesso em
+razão da execução do objeto deste contrato;
+b) Tratar os dados pessoais recebidos de acordo com a finalidade da contratação, de modo
+legítimo e lícito, entendendo-se por tratamento de dados os atos que se refiram a coleta,
+produção, recepção, classificação, utilização, acesso, reprodução, transmissão,
+distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou
+controle da informação, modificação, comunicação, transferência, difusão ou extração
+de dados;
+c) Garantir ao titular de dados a consulta gratuita e facilitada aos seus dados pessoais,
+bem como a forma, duração e finalidade do tratamento;
+d) não utilizar os dados pessoais recebidos ou tratá-los com fins discriminatórios, ilícitos,
+abusivos ou para finalidade distinta da contratação;
+e) Fazer uso somente dos dados pessoais que forem imprescindíveis à execução do
+objeto;
+f) Adotar todas as medidas previstas em lei para evitar o vazamento de dados pessoais
+que receber ou o acesso por pessoal não autorizado;
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 70 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+g) Em caso de vazamento de dados pessoais, adotar as providências necessárias para
+mitigar as consequências do dano, informando ao CONTRATANTE , no prazo de até 48
+(quarenta e oito) horas:
+h) a descrição da natureza dos dados pessoais afetados;
+i) Não compartilhar com terceiros, em hipótese alguma, os dados pessoais que receber
+em decorrência do contrato;
+j) A CONTRATADA ficará obrigado a reparar os danos patrimoniais ou morais, individuais
+ou coletivos, que sua ação ou omissão, no exercício da atividade de tratamento de
+dados pessoais relativas a este contrato, em violação à legislação de proteção de dados
+pessoais, causarem ao CONTRATANTE
+
+ou a terceiros, sem prejuízo das demais
+
+sanções contratuais.
+
+CAPÍTULO XXXIII - DAS DISPOSIÇÕES GERAIS
+
+33.1. Integram o edital: Documento de Formalização da Demanda, Estudo Técnico Preliminar,
+Termo de Referência, planilha de especificações do Capítulo I, Anexo I (credenciamento,
+quando necessário), Anexo II (proposta comercial), Anexo III (declaração unificada) e Anexo IV
+(minuta da Ata de Registro de Preços).
+
+33.2
+
+Os atos normativos do Município referenciados neste edital podem ser consultados no
+
+sítio eletrônico https://leismunicipais.com.br/prefeitura/pr/mangueirinha.
+
+33.3
+
+É facultado a Pregoeira, em qualquer fase do pregão, promover diligências destinadas a
+
+esclarecer, sanear ou complementar a instrução do processo desta licitação, constituindo meio
+legal de prova os documentos obtidos.
+
+33.4
+
+No julgamento das propostas e na fase de habilitação, a Pregoeira poderá sanar erros
+
+ou falhas que não alterem a substância das propostas e dos documentos e a sua validade
+jurídica, mediante despacho fundamentado, registrado em ata e acessível a todos, atribuindolhes validade e eficácia para fins de classificação e habilitação.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 71 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+33.5
+
+As decisões da Pregoeira durante os procedimentos do Pregão serão fundamentadas e
+
+registradas em Ata com acompanhamento em tempo real por todos os participantes.
+
+33.6
+
+Os casos omissos e as dúvidas suscitadas em qualquer fase do presente Pregão serão
+
+resolvidos pela Pregoeira.
+CAPÍTULO XXXIV – DO FORO
+
+34.1
+
+Para dirimir qualquer controvérsia decorrente da realização do presente Pregão que não
+
+possa ser resolvida administrativamente, fica definido o foro da Comarca de Mangueirinha/PR,
+com exclusão de qualquer outro.
+
+Mangueirinha/PR , 01 de dezembro de 2026
+Assinado de forma digital por
+
+LEANDRO
+LEANDRO DORINI:74562541920
+2026.12.01 13:08:32
+DORINI:74562541920 Dados:
+-03'00'
+Leandro Dorini
+Prefeito
+
+Responsável pelo julgamento
+Daiane de Mello Moraes
+Agente de Contratação
+Decreto nº 272/2023
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 72 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+ANEXO I
+
+Para
+Prefeitura Municipal de Mangueirinha
+PREGÃO ELETRÔNICO Nº 048/2026– PMM
+
+CARTA DE CREDENCIAMENTO
+
+Pela presente, credenciamos o(a) Senhor(a)........................, portador(a) da Cédula de
+Identidade nº ..............................., inscrito(a) no CPF sob o nº ........................., a participar do
+processo licitatório, sob a modalidade Pregão Eletrônico Nº 048/2026 – PMM, instaurado por
+este órgão público.
+Na qualidade de representante legal da empresa .............................................., outorgase ao acima credenciado, poderes para formulação de propostas, lances, negociação e a para
+a prática de todos os demais atos inerentes ao pregão.
+
+Mangueirinha/PR, ..... de ........ de 2026.
+
+Nome e assinatura do representante legal da empresa
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 73 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+ANEXO II
+Para
+Prefeitura Municipal de Mangueirinha
+PREGÃO ELETRÔNICO Nº 048/2026 – PMM
+
+MODELO- PADRÃO DE PROPOSTA COMERCIAL
+
+A empresa ..............................., estabelecida na (endereço completo, telefone, fax e
+endereço eletrônico, se houver), inscrita no CNPJ sob nº ......................., neste ato
+representada
+
+por............................., cargo, RG.................., CPF.................., (endereço),
+
+propõe fornecer ao Município de Mangueirinha-PR, em estrito cumprimento ao previsto no
+processo da PREGÃO ELETRÔNICO Nº 48/2026 – PMM, conforme abaixo discriminado:
+ITEM
+
+QTDE
+
+ESPECIFICAÇÕES
+
+TOTAL R$
+
+Informar o lote, item, descrição, unidade, quantidade, marca, fabricante/modelo quando
+aplicável, preço unitário, total por item e valor global do lote, conforme planilha do edital.
+Informar que a validade desta proposta é de 60 (sessenta) dias corridos, contados
+da data da abertura da sessão pública.
+Prazo de pagamento:
+Prazo de entrega:
+Prazo de vigência:
+Informar o código da agência e o número da conta corrente da empresa, para efeito de
+pagamento:
+
+Local e data:
+(nome e assinatura do representante legal do licitante)
+CPF
+RG :
+Cargo
+OBSERVAÇÃO: Caso utilize o modelo deste edital, deverá inserir o timbre da empresa.
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 74 de 76
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+ANEXO III
+MODELO DE DECLARAÇÃO UNIFICADA
+Para
+Prefeitura Municipal de Mangueirinha
+PREGÃO ELETRÔNICO Nº 048/2026 – PMM
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado, que:
+
+( ) Não possuímos em nosso quadro de servidores menores de dezoito anos em trabalho
+noturno, perigoso ou insalubre, e de qualquer trabalho a menores de dezesseis anos, salvo na
+condição de aprendiz a partir de quatorze anos, em cumprimento ao disposto no inciso XXXIII
+do artigo 7º da Constituição Federal;
+( ) Declaramos que não fomos declaradas inidôneas para licitar ou contratar por qualquer órgão
+ou entidade da Administração Pública direta ou indireta federal, estadual, municipal ou distrital,
+tendo por fundamento o art. 87, IV, da Lei nº 8.666/1993 ou o art. 156, IV, da Lei nº
+14.133/2021;
+( ) Declaramos que não estamos impedidas de licitar e contratar com o Município de
+Mangueirinha/PR nos termos do art. 7º da Lei 10.520/2002 e/ou do art. 156, III, da Lei nº
+14.133/2021;
+( ) Declaramos que não fomos punidas com a suspensão do direito de licitar ou contratar com
+o Município de Mangueirinha/PR, nos termos do art. 87, III, da Lei nº 8.666/1993;
+( ) Declaramos que não estamos elencados nos dispostos do Art. 14 da Lei nº 14.133/2021;
+( ) Declaramos que não estamos em processo de dissolução ou liquidação.
+( ) Declaramos que não respondemos por prática de ato de improbidade administrativa, e o
+nosso(a) o sócio(a) majoritário não está proibido(a) de contratar com o poder público, nos
+termos do art. 12 da Lei nº 8.429/92;
+( ) Comprometo-me a manter durante a execução do contrato, em compatibilidade com as
+obrigações assumidas, todas as condições de habilitação e qualificação exigidas na licitação.
+( ) Declaramos, para os devidos fins de direito, na qualidade de Proponente dos procedimentos
+licitatórios, instaurados por este Município, que o(a) responsável legal da empresa é o(a)
+Sr.(a).............................................................,
+
+Portador(a)
+
+do
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 75 de 76
+
+RG
+
+sob
+
+nº
+
+PREFEITURA DO MUNICÍPIO DE MANGUEIRINHA/PR
+CNPJ: 77.774.867/0001-29
+
+................................................. e CPF nº ........................................................, cuja função/cargo
+é..................................................(sócio administrador/procurador/diretor/etc), responsável pela
+assinatura do contrato. MUNICÍPIO DE MANGUEIRINHA Estado do Paraná Praça Francisco
+Assis
+
+Reis,
+
+1060
+
+–
+
+CEP
+
+85540-000
+
+CNPJ
+
+77.774.867/0001-29
+
+/
+
+e-mail:
+
+licitacao@mangueirinha.pr.gov.br – Telefone: (46) 3243-1122
+( ) Declaramos, para os devidos fins que em caso de qualquer comunicação futura referente e
+este processo licitatório, bem como em caso de eventual contratação, concordo que o Contrato
+seja encaminhado para o seguinte endereço:
+E-mail: Telefone: (
+
+)
+
+( ) Caso altere o citado e-mail ou telefone comprometo-me em protocolizar pedido de alteração
+junto ao Sistema de Protocolo deste Município, sob pena de ser considerado como intimado
+nos dados anteriormente fornecidos.
+( )Nomeamos e constituímos o senhor(a)........................................., portador(a) do CPF/MF
+sob n.º..................................., para ser o(a) responsável para acompanhar a execução do
+contrato, referente ao PREGÃO ELETRÔNICO Nº 048/2026 – PMM
+e todos os atos necessários ao cumprimento das obrigações contidas no instrumento
+convocatório, seus Anexos.
+
+Mangueirinha/PR, ... de .... de 2026.
+
+Assinatura do representante legal da empresa
+
+Praça Francisco Assis Reis, nº1060, CEP 85540.000, Mangueirinha/PR
+Site: https://mangueirinha.pr.gov.br/, Telefone: (46) 3243-8042
+Página 76 de 76

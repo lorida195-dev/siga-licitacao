@@ -1,0 +1,1612 @@
+PREGÃO ELETRÔNICO REGISTRO DE PREÇOS
+56/2026
+CONTRATANTE (UASG)
+MUNICIPIO DE VITORINO-PR
+OBJETO
+REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA
+PRESTAÇÃO DE SERVIÇOS RECAPAGEM DE PNEUS PARA OS VEÍCULOS DA FROTA
+MUNICIPAL ATENDENDO TODAS AS SECRETARIAS MUNICIPAIS.
+VALOR TOTAL DA CONTRATAÇÃO
+709.121,90
+DATA DA SESSÃO PÚBLICA
+Dia 18/12/2026, AS 08:00 horas
+LOCAL DA SESSÃO
+https://bllcompras.com
+CRITÉRIO DE JULGAMENTO:
+MENOR PREÇO POR ITEM
+MODO DE DISPUTA:
+aberto
+PREFERENCIAL ME/EPP/EQUIPARADAS
+SIM
+
+1
+
+PREGÃO ELETRÔNICO 56/2026
+(Processo Administrativo 126/2026)
+O Município de Vitorino/PR, por meio da Gerência de Licitações e Contratos da Secretaria Municipal
+de Administração e Planejamento, com sede no endereço impresso abaixo, torna público que realizará
+licitação, na modalidade PREGÃO, na forma ELETRÔNICA, nos termos da Lei 14.133/2021, e demais
+normais legais e regulamentares aplicáveis e, ainda, de acordo com as condições estabelecidas no
+presente edital.
+1 DO OBJETO
+1.1 O objeto da presente licitação é a REGISTRO DE PREÇO PARA CONTRATAÇÃO DE
+EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS RECAPAGEM DE PNEUS
+PARA OS VEÍCULOS DA FROTA MUNICIPAL ATENDENDO TODAS AS SECRETARIAS
+MUNICIPAIS, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.
+1.2 A licitação será dividida em ITENS, conforme tabela constante do Termo de Referência, facultandose ao licitante a participação em quantos ITENS forem de seu interesse.
+2 DA PARTICIPAÇÃO NA LICITAÇÃO
+2.1 Poderão participar deste Pregão os interessados que estiverem previamente credenciados no Sistema
+de Cadastramento Unificado de Fornecedores (SICAF) e no Sistema de Compras
+https://bllcompras.com.
+2.1.1 Os interessados deverão atender às condições exigidas no cadastramento no SICAF até o terceiro
+dia útil anterior à data prevista para recebimento das propostas.
+2.2 O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em seu nome,
+assume como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados diretamente
+ou por seu representante, excluída a responsabilidade do provedor do sistema ou do órgão ou entidade
+promotora da licitação por eventuais danos decorrentes de uso indevido das credenciais de acesso, ainda
+que por terceiros.
+2.3 É de responsabilidade do cadastrado conferir a exatidão de seus dados cadastrais nos Sistemas
+relacionados no item anterior e mantê-los atualizados junto aos órgãos responsáveis pela informação,
+devendo proceder, imediatamente, à correção ou à alteração dos registros tão logo identifique incorreção
+ou aqueles se tornem desatualizados.
+2.4 A não observância do disposto no item anterior poderá ensejar desclassificação no momento da
+habilitação.
+2.5 Os itens/grupos cujo valor seja inferior a R$ 80.000,00 (oitenta mil reais) serão exclusivamente
+abertos à participação de ME/EPP (Lei Complementar 123/2006, art. 48).
+2.5.1 A obtenção do benefício a que se refere o item anterior fica limitada às ME/EPP que, no anocalendário de realização da licitação, ainda não tenham celebrado contratos com a Administração
+Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento
+como EPP.
+2.5.2 Será aplicado o beneficio para as ME/EPPs (CONFORME TERMO DE REFERENCIA).
+2.6 Será concedido tratamento favorecido a ME/EPP, sociedades cooperativas (Lei 14.133/2021, art.
+16), agricultor familiar, produtor rural pessoa física e microempreendedor individual (MEI), nos limites
+previstos da Lei Complementar 123/2006.
+2.7 Não poderão disputar esta licitação:
+
+2
+
+I aquele que não atenda às condições deste edital e seu(s) anexo(s);
+II pessoa física ou jurídica responsável pela elaboração de anteprojeto, projeto básico ou projeto
+executivo, quando a licitação versar sobre fornecimento de bens ou serviços a ele relacionados — a
+menos que a elaboração do projeto básico e do projeto executivo nas contratações integradas, e do
+projeto executivo nos demais regimes de execução, estejam previstos na licitação e no objeto do contrato
+como encargos contratuais do contratado;
+III pessoa jurídica, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do
+projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista
+ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou
+subcontratado, quando a licitação versar sobre serviços ou fornecimento de bens a ela necessários;
+IV pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da
+licitação em decorrência de sanção que lhe foi imposta — extensível a quem atua em substituição a
+pessoa física ou jurídica impedida com o intuito de burlar a efetividade da sanção a ela aplicada,
+inclusive a sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a
+utilização fraudulenta da personalidade jurídica;
+V aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou
+civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na
+licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+VI empresas controladoras, controladas ou coligadas (Lei 6.404/1976) concorrendo entre si;
+VII pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha sido
+condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão
+de trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos
+vedados pela legislação trabalhista;
+VIII agente público do órgão ou entidade licitante — inclusive terceiro que auxilie a condução da
+contratação na qualidade de integrante de equipe de apoio, profissional especializado ou funcionário ou
+representante de empresa que preste assessoria técnica;
+IX agente público do órgão ou entidade contratante que participar, direta ou indiretamente, da licitação
+ou da execução do contrato, quando estiver configurado conflito de interesses no exercício ou após o
+exercício do cargo ou emprego;
+X organizações da sociedade civil de interesse público (OSCIP), atuando nessa condição.
+2.8 A critério da Administração e exclusivamente a seu serviço, a pessoa física ou jurídica responsável
+pela elaboração de anteprojeto, projeto básico ou projeto executivo poderá participar no apoio das
+atividades de planejamento da contratação, de execução da licitação ou de gestão do contrato, desde que
+sob supervisão exclusiva de agentes públicos do órgão ou entidade.
+2.9 Equiparam-se a responsável pela elaboração do projeto as empresas integrantes do mesmo grupo
+econômico.
+2.10 Em licitações e contratações realizadas no âmbito de projetos e programas parcialmente financiados
+por agência oficial de cooperação estrangeira ou por organismo financeiro internacional com recursos
+do financiamento ou da contrapartida nacional, não poderá participar pessoa física ou jurídica que
+integre o rol de pessoas sancionadas por essas entidades ou que seja declarada inidônea (Lei
+14.133/2021, art. 156).
+3 DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+
+3
+
+3.1 Quando a fase de habilitação for anterior a fase de apresentação de propostas e lances, os licitantes
+encaminharão, até a data e o horário estabelecidos para abertura da sessão pública, simultaneamente os
+documentos de habilitação e a proposta com preço ou percentual de desconto, observado o disposto
+neste Edital (itens 7.1 e 7.9.1).
+3.2 Quando a fase de habilitação for posterior a fase de apresentação de propostas e lances, os licitantes
+encaminharão, exclusivamente por meio do sistema eletrônico, a proposta com o preço ou o percentual
+de desconto, conforme o critério de julgamento adotado neste Edital, até a data e o horário estabelecidos
+para abertura da sessão pública.
+3.3 Na presente licitação, a fase de habilitação será posterior à fase de apresentação de propostas e
+lances e de julgamento.
+3.4 No cadastramento da proposta inicial, o licitante declarará, em campo próprio do sistema, que:
+I está ciente e concorda com as condições contidas no edital e seus anexos, bem como de que a proposta
+apresentada compreende a integralidade dos custos para atendimento dos direitos trabalhistas
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infra legais, nas convenções
+coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de sua entrega em
+definitivo e que cumpre plenamente os requisitos de habilitação definidos no instrumento convocatório;
+II não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não emprega menor de
+16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz (CF/1988, art. 7º, XXXIII);
+III não possui, em sua cadeia produtiva, empregados executando trabalho degradante ou forçado
+(CF/1988, art. 1º, III e IV e art. 5º, III);
+IV cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, previstas em lei e em outras normas específicas.
+3.5 O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio do sistema
+eletrônico, que cumpre os requisitos estabelecidos na Lei 14.133/2021 (art. 16).
+3.6 O fornecedor enquadrado como ME/EPP ou sociedade cooperativa deverá declarar, em campo
+próprio do sistema eletrônico, que cumpre os requisitos e está apto a usufruir do tratamento legal
+favorecido (Lei Complementar 123/2006, art. 3º e artigos 42 a 49; Lei 14.133/2021 (art. 4º, §§ 1º ao 3º).
+3.6.1 No item exclusivo para participação de ME/EPP, a assinalação do campo “não” impedirá o
+prosseguimento no certame para aquele item;
+3.6.2 Nos itens em que a participação não for exclusiva para ME/EPP, a assinalação do campo “não”
+apenas produzirá o efeito de o licitante não ter direito ao tratamento legal favorecido, mesmo sendo
+ME/EPP ou sociedade cooperativa.
+3.7 A falsidade das declarações acima sujeitará o licitante às sanções previstas na Lei 14.133/2021, e
+neste Edital.
+3.8 Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de habilitação anteceder
+as fases de apresentação de propostas e lances e de julgamento, os documentos de habilitação
+anteriormente inseridos no sistema, até a abertura da sessão pública.
+3.9 Na etapa de apresentação da proposta e dos documentos de habilitação pelos licitantes não haverá
+ordem de classificação, mas somente após os procedimentos de abertura da sessão pública e da fase de
+envio de lances.
+3.10 Serão disponibilizados para acesso público os documentos que compõem a proposta dos licitantes
+convocados para apresenta-la, após a etapa de envio de lances.
+3.11 Desde que disponibilizada a funcionalidade no sistema, o licitante poderá parametrizar o seu valor
+final mínimo ou o seu percentual de desconto máximo quando do cadastramento da proposta e obedecerá
+às seguintes regras:
+
+4
+
+I a aplicação do intervalo mínimo de diferença de valores ou de percentuais entre os lances incidirá tanto
+em relação aos lances intermediários quanto em relação ao lance que cobrir a melhor oferta (IN SEGES
+73/2022, art. 19, I);
+II os lances serão de envio automático pelo sistema, respeitado o valor final mínimo estabelecido e o
+intervalo de que trata o subitem acima (IN SEGES 73/2022, art. 19, II).
+3.12 O valor final mínimo ou o percentual de desconto final máximo parametrizado no sistema poderá
+ser alterado pelo fornecedor durante a fase de disputa, sendo vedado:
+I valor superior a lance já registrado pelo fornecedor no sistema, quando adotado o critério de julgamento
+por menor preço (IN SEGES 73/2022, art. 19, § 1º, I); e
+II percentual de desconto inferior a lance já registrado pelo fornecedor no sistema, quando adotado o
+critério de julgamento por maior desconto (IN SEGES 73/2022, art. 19, § 1º, II).
+3.13 O valor final mínimo ou o percentual de desconto final máximo parametrizado possuirá caráter
+sigiloso para os demais fornecedores e para o órgão ou entidade promotora da licitação, podendo ser
+disponibilizado estrita e permanentemente aos órgãos de controle externo e interno (IN SEGES 73/2022,
+art. 19, § 2º).
+3.14 Caberá ao licitante interessado em participar da licitação acompanhar as operações no sistema
+eletrônico durante o processo licitatório e se responsabilizar pelo ônus decorrente da perda de negócios
+diante da inobservância de mensagens emitidas pela Administração ou de sua desconexão.
+3.15 O licitante deverá comunicar imediatamente ao provedor do sistema qualquer acontecimento que
+possa comprometer o sigilo ou a segurança, para imediato bloqueio de acesso.
+4 DO PREENCHIMENTO DA PROPOSTA
+4.1 O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico, dos
+seguintes campos:
+I valor total do Lote e os valores do ITEM;
+II marca;
+III fabricante;
+IV descrição do objeto, contendo as informações similares à especificação do Termo de Referência, para
+análise oportuna na fase de aceitação da proposta;
+4.2 Todas as especificações do objeto contidas na proposta vinculam o licitante.
+4.3 Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na execução
+do objeto.
+4.4 Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de
+erro, omissão ou qualquer outro pretexto.
+4.5 Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a
+cotação adequada será a que corresponde à média dos efetivos recolhimentos da empresa nos últimos
+doze meses.
+4.6 Independentemente do percentual de tributo porventura inserido na planilha, no pagamento serão
+retidos na fonte os percentuais estabelecidos na legislação vigente.
+4.7 A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas
+contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o proponente o
+compromisso de executar o objeto licitado nos seus termos, bem como de fornecer os materiais,
+
+5
+
+equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades adequadas à perfeita
+execução contratual, promovendo, quando requerido, sua substituição.
+4.8 O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data de sua
+apresentação.
+4.9 Os valores das propostas devem respeitar os preços máximos estabelecidos.
+4.10 Caso o critério de julgamento seja o de maior desconto, o preço já decorrente da aplicação do
+desconto ofertado deverá respeitar os preços máximos estabelecidos.
+5 DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE
+LANCES
+5.1 A abertura da presente licitação dar-se-á automaticamente em sessão pública, por meio de sistema
+eletrônico, na data, horário e local indicados neste edital.
+5.2 Os licitantes poderão retirar ou substituir a proposta ou os documentos de habilitação, quando for o
+caso, anteriormente inseridos no sistema, até a abertura da sessão pública.
+5.2.1 Será desclassificada a proposta que identifique o licitante.
+5.2.2 A desclassificação, sempre fundamentada, ainda que sucintamente, será registrada no sistema com
+acompanhamento em tempo real por todos os licitantes.
+5.2.3 A não desclassificação da proposta não impede o seu julgamento definitivo em sentido contrário,
+na etapa de aceitação.
+5.3 O sistema ordenará automaticamente as propostas classificadas, sendo que somente estas
+participarão da etapa de lances dinâmicos.
+5.4 O sistema disponibilizará campo próprio para troca de mensagens entre pregoeiro e licitantes.
+5.5 Iniciada a competição dinâmica, os licitantes deverão encaminhar lances exclusivamente por meio
+de sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no
+registro.
+5.6 O lance deverá ser ofertado pelo valor do Item.
+5.7 Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para abertura da sessão
+e as regras estabelecidas no Edital.
+5.8 O licitante somente poderá oferecer lance com valor inferior ao último por ele ofertado e registrado
+pelo sistema.
+5.9 O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em
+relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá ser de
+R$ 0,01 (IN SEGES 73/2022, art. 22, § 1º).
+5.10 O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de quinze
+segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+5.11 O procedimento seguirá de acordo com o modo de disputa especificado na ficha de licitação.
+5.12 Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa “aberto”, os
+licitantes apresentarão lances públicos e sucessivos, com prorrogações.
+5.12.1 A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será prorrogada
+automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos do período de
+duração da sessão pública.
+5.12.2 A prorrogação automática da etapa de lances, de que trata o subitem anterior, será de dois minutos
+e ocorrerá sucessivamente sempre que houver lances enviados nesse período de prorrogação, inclusive
+no caso de lances intermediários.
+
+6
+
+5.12.3 Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública encerrarse-á automaticamente, e o sistema ordenará e divulgará os lances conforme a ordem final de
+classificação.
+5.12.4 Definida a melhor proposta, se a diferença em relação à proposta classificada em segundo lugar
+for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado pela equipe de apoio, poderá admitir o
+reinício da disputa aberta, para a definição das demais colocações.
+5.12.5 Após o reinício previsto no item supra, os licitantes serão convocados para apresentar lances
+intermediários.
+6 DA FASE DE JULGAMENTO
+6.1 Encerrada a fase de negociação, o pregoeiro verificará se o licitante provisoriamente classificado em
+primeiro lugar atende às condições de participação no certame, conforme previsto na Lei 14.133/2021
+(art. 14), legislação correlata e no presente Edital (item 2.7), especialmente quanto à (in)existência de
+sanção que impeça a participação no certame ou a futura contratação, mediante a consulta aos seguintes
+cadastros:
+I SICAF;
+II Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS), mantido pela Controladoria-Geral da
+União (https://www.portaltransparencia.gov.br/sancoes/ceis); e
+III Cadastro Nacional de Empresas Punidas (CNEP), mantido pela Controladoria-Geral da União
+(https://www.portaltransparencia.gov.br/sancoes/cnep);
+IV Cadastro de restrições ao direito de contratar com a Administração Pública, mantido pelo Tribunal
+de Contas do Estado do Paraná (TCE/PR) (https://crcap.tce.pr.gov.br/ConsultarImpedidos.aspx).
+6.2 A consulta aos cadastros será realizada em nome da empresa licitante e também de seu sócio
+majoritário.
+6.3 Caso conste na consulta de situação do licitante a existência de ocorrências impeditivas indiretas, o
+pregoeiro diligenciará para verificar se houve fraude por parte das empresas apontadas no Relatório de
+Ocorrências Impeditivas Indiretas (IN SEGES-ME 3/2018, art. 29, caput).
+6.3.1 A tentativa de burla será verificada por meio dos vínculos societários, linhas de fornecimento
+similares, dentre outros (IN SEGES-ME 3/2018, art. 29, §1º).
+6.3.2 O licitante será convocado para manifestação previamente a uma eventual desclassificação (IN
+SEGES-ME 3/2018, art. 29, §2º).
+6.3.3 Constatada a existência de sanção, o licitante será considerado impedido, por falta de condição de
+participação.
+6.4 Caso atendidas as condições de participação, será iniciado o procedimento de habilitação.
+6.5 Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de algum
+tratamento favorecido à ME/EPP, o pregoeiro verificará se tem efetivamente direito ao benefício, em
+conformidade do que dispõe este Edital (itens 2.5.1 e 3.6).
+6.6 Verificadas as condições de participação e de utilização do tratamento favorecido, o pregoeiro
+examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à compatibilidade
+do preço em relação ao máximo estipulado para contratação neste Edital e em seus anexos (IN SEGESME 73/2022, art. 29 a 35).
+6.7 Será desclassificada a proposta vencedora que:
+I contiver vícios insanáveis;
+II não obedecer às especificações técnicas contidas no Termo de Referência;
+III apresentar preços inexequíveis ou acima do preço máximo definido para a contratação;
+
+7
+
+IV não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+V apresentar desconformidade com quaisquer outras exigências deste Edital ou seus anexos, desde que
+insanável.
+6.8 No caso de bens e serviços em geral, é indício de inexequibilidade das propostas valores inferiores
+a 50% (cinquenta por cento) do valor orçado pela Administração, devendo o pregoeiro realizar
+diligências verificadoras no sentido de comprovar que:
+I o custo do licitante ultrapassa o valor da proposta;
+II inexistem custos de oportunidade capazes de justificar o vulto da oferta.
+6.9 Em contratação de serviços de engenharia, além das disposições acima, a análise de exequibilidade
+e sobrepreço considerará o seguinte:
+I nos regimes de execução por empreitada por preço global ou empreitada integral, semi-integrada ou
+integrada, a caracterização do sobrepreço dar-se-á pela superação do valor global estimado e, nos
+regimes de execução por tarefa, pela superação do valor total da tarefa;
+II no regime de empreitada por preço unitário, a caracterização do sobrepreço dar-se-á pela superação
+do valor global estimado e pela superação de custo unitário tido como relevante, conforme planilha
+anexa ao edital;
+III independentemente do regime de execução, serão consideradas inexequíveis as propostas cujos
+valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela Administração;
+IV será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85% (oitenta e cinco
+por cento) do valor orçado pela Administração, equivalente à diferença entre este último e o valor da
+proposta, sem prejuízo das demais garantias exigíveis de acordo com a Lei.
+6.10 Se houver indícios de inexequibilidade da proposta de preço, ou em caso da necessidade de
+esclarecimentos complementares, poderão ser efetuadas diligências, para que a empresa comprove a
+exequibilidade da proposta.
+6.11 Caso o custo global estimado do objeto licitado tenha sido decomposto em seus respectivos custos
+unitários por meio de Planilha de Custos e Formação de Preços elaborada pela Administração, o licitante
+classificado em primeiro lugar será convocado para apresentar Planilha por ele elaborada, com os
+respectivos valores adequados ao valor final da sua proposta, sob pena de não aceitação.
+6.11.1 Em se tratando de serviços de engenharia, o licitante vencedor será convocado a apresentar à
+Administração, por meio eletrônico, as planilhas com indicação dos quantitativos e dos custos unitários,
+seguindo o modelo elaborado pela Administração, bem como com detalhamento das Bonificações e
+Despesas Indiretas (BDI) e dos Encargos Sociais (ES), com os respectivos valores adequados ao valor
+final da proposta vencedora, admitida a utilização dos preços unitários, no caso de empreitada por preço
+global, empreitada integral, contratação semi-integrada e contratação integrada, exclusivamente para
+eventuais adequações indispensáveis no cronograma físico-financeiro e para balizar excepcional
+aditamento posterior do contrato.
+6.12 Erros no preenchimento da planilha não constituem motivo para a desclassificação da proposta,
+devendo a planilha ser ajustada pelo fornecedor no prazo indicado pelo sistema, desde que não haja
+majoração do preço.
+6.12.1 O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem a substância
+das propostas.
+6.12.2 Considera-se erro no preenchimento da planilha passível de correção a indicação de recolhimento
+de impostos e contribuições na forma do Simples Nacional, quando não cabível esse regime.
+
+8
+
+6.13 Caso o Termo de Referência exija a apresentação de amostra, o licitante classificado em primeiro
+lugar deverá apresentá-la, conforme disciplinado no Termo de Referência, sob pena de não aceitação da
+proposta.
+6.14 Por meio de mensagem no sistema, será divulgado o local e horário de realização do procedimento
+para a avaliação das amostras, cuja presença será facultada a todos os interessados, incluindo os demais
+licitantes.
+6.15 Os resultados das avaliações serão divulgados por meio de mensagem no sistema.
+6.16 No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem justificativa aceita pelo
+Pregoeiro, ou havendo entrega de amostra fora das especificações previstas neste Edital, a proposta do
+licitante será recusada.
+6.17 Se a(s) amostra(s) apresentada(s) pelo primeiro classificado não for(em) aceita(s), o pregoeiro
+analisará a aceitabilidade da proposta ou lance ofertado pelo segundo classificado, realizando a seguir a
+verificação da(s) amostra(s) dele, e assim sucessivamente até que uma atenda às especificações
+constantes no Termo de Referência.
+6.18 Caso tenha sido exigida garantia de proposta, o pregoeiro deverá verificar seu recolhimento.
+7 DA FASE DE HABILITAÇÃO
+7.1 Para fins de habilitação, será exigida a documentação prevista no Termo de Referência, necessária
+e suficiente para demonstrar a capacidade do licitante de realizar o objeto da licitação (Lei 14.133/2021,
+artigos 62 a 70).
+7.2 Os documentos exigidos para fins de habilitação poderão ser apresentados em original e por cópia
+(em meio físico e virtual).
+7.3 Os documentos exigidos para fins de habilitação jurídica, fiscal, social e trabalhista e econômicoﬁnanceira, poderão ser substituídos pelo certificado de registro cadastral, em conformidade com as
+exigências deste edital.
+7.4 Será verificado se o licitante apresentou declaração de que atende aos requisitos de habilitação, e o
+declarante responderá pela veracidade das informações prestadas, na forma da lei (Lei 14.133/2021, art.
+63, I).
+7.5 Será verificado se o licitante apresentou no sistema, sob pena de inabilitação, a declaração de que
+cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência
+Social, previstas em lei e em outras normas específicas.
+7.6 O licitante deverá apresentar, sob pena de desclassificação, declaração de que suas propostas
+econômicas compreendem a integralidade dos custos para atendimento dos direitos trabalhistas
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções
+coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das propostas.
+7.7 Caso o Termo de Referência considere imprescindível a avaliação prévia do local de execução para
+o conhecimento pleno das condições e peculiaridades do objeto a ser contratado, o licitante deverá
+declarar, sob pena de inabilitação, que conhece o local e as condições de fornecimento da entrega dos
+bens e/ou serviços, assegurado a ele o direito de realização de vistoria prévia.
+7.7.1 Caso o licitante opte por realizar vistoria prévia terá disponibilizado pela Administração data e
+horário exclusivos, a ser agendado através do e-mail licita@vitorino.pr.gov.br ou do número de
+WhatsApp (46-920004285) da Secretaria interessada, de modo que seu agendamento não coincida com
+o agendamento de outros licitantes.
+
+9
+
+7.7.2 Caso o licitante opte por não realizar vistoria, poderá substituir a declaração exigida no presente
+item por declaração formal assinada pelo seu responsável técnico acerca do conhecimento pleno das
+condições e peculiaridades da contratação.
+7.8 A habilitação será verificada por meio de consulta ao Sistema de Cadastro Único de Fornecedores
+(SICAUF) do Município, quanto aos documentos por ele abrangidos.
+7.8.1 Também poderão ser consultadas informações do licitante junto aos sistemas de cadastro de
+fornecedores de outros Poderes Públicos, destacadamente o Cadastro Único de Fornecedores do Estado
+do Paraná (CAUF/PR) ou o Sistema de Cadastramento Unificado de Fornecedores da União Federal
+(SICAF).
+7.8.2 É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais, no sistema de
+cadastro que pretende utilizar para fins de habilitação, e mantê-los atualizados junto aos órgãos
+responsáveis pela informação, devendo proceder, imediatamente, à correção ou à alteração dos registros
+tão logo identifique incorreção ou aqueles se tornem desatualizados (IN SEGES-ME 3/2018, art. 7º,
+caput).
+7.8.3 A não observância do disposto no item anterior poderá ensejar desclassificação no momento da
+habilitação (IN SEGES-ME 3/2018, art. 7º, par. único).
+7.9 A verificação pelo pregoeiro, em sítios eletrônicos oficiais de órgãos e entidades emissores de
+certidões constitui meio legal de prova, para fins de habilitação.
+7.9.1 Os documentos exigidos para habilitação que não estejam contemplados no SICAUF, no SICAF
+ou no CAUF/PR, serão enviados por meio do sistema, em formato digital, no prazo de duas horas,
+prorrogável por igual período, contado da solicitação do pregoeiro.
+7.9.2 Somente haverá a necessidade de comprovação do preenchimento de requisitos mediante
+apresentação dos documentos originais não-digitais quando houver dúvida em relação à integridade do
+documento digital ou quando a lei expressamente o exigir (IN SEGES-ME 3/2018, art. 4º, § 1º, e art. 6º,
+§ 4º).
+7.10 A verificação no SICAUF ou a exigência dos documentos nele não contidos somente serão feitas
+em relação ao licitante vencedor.
+7.10.1 Na hipótese de a fase de habilitação anteceder a fase de apresentação de propostas e lances, os
+licitantes encaminharão, por meio do sistema, simultaneamente os documentos de habilitação e a
+proposta com o preço ou o percentual de desconto, podendo ser substituída pelo registro cadastral junto
+ao SICAUF do Município, ou junto ao SICAF ou CAUF/PR (IN SEGES-ME 73/2022, art. 36, § 1º e
+art. 39, § 1º).
+7.10.2 Em qualquer caso, os documentos relativos à regularidade fiscal que constem do Termo de
+Referência somente serão exigidos, em momento posterior ao julgamento das propostas, e apenas do
+licitante mais bem classificado.
+7.10.3 Respeitada a exceção do subitem anterior, relativa à regularidade fiscal, quando a fase de
+habilitação anteceder as fases de apresentação de propostas e lances e de julgamento, a verificação ou
+exigência do presente subitem ocorrerá em relação a todos os licitantes.
+7.11 Após a entrega dos documentos para habilitação, não será permitida a substituição ou a
+apresentação de novos documentos, salvo em sede de diligência (Lei 14.133/2021, art. 64, e IN SEGESME 73/2022, art. 39, § 4º), para efeito de:
+I complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que
+necessária para apurar fatos existentes à época da abertura do certame;
+II atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas;
+
+10
+
+7.12 Na análise dos documentos de habilitação, o pregoeiro, no que auxiliado por equipe de apoio,
+poderá sanar erros ou falhas, que não alterem a substância dos documentos e sua validade jurídica,
+mediante decisão fundamentada, registrada em ata e acessível a todos, atribuindo-lhes eﬁcácia para fins
+de habilitação e classificação.
+7.13 Na hipótese de o licitante não atender às exigências de habilitação, o pregoeiro examinará a
+proposta subsequente e assim sucessivamente, na ordem de classificação, até a apuração de uma
+proposta que atenda ao presente edital, observado o prazo disposto no subitem 7.9, I).
+7.14 Somente serão disponibilizados para acesso público os documentos de habilitação do licitante cuja
+proposta atenda ao edital de licitação, após concluídos os procedimentos de que trata o subitem anterior.
+7.15 A comprovação de regularidade fiscal e trabalhista da ME/EPP somente será exigida para efeito de
+contratação, e não como condição para participação na licitação (Decreto 8.538/2015, art. 4º).
+7.16 Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não caberá
+exclusão de licitante por motivo relacionado à habilitação, salvo em razão de fatos supervenientes ou só
+conhecidos após o julgamento.
+8 DOS RECURSOS
+8.1 Das decisões de julgamento das propostas, habilitação ou inabilitação de licitantes, anulação ou
+revogação da licitação, cabe recurso administrativo (Lei 14.133/2021, art. 165).
+8.2 O prazo recursal é de 3 (três) dias úteis, contados da data da intimação ou da lavratura da ata.
+8.3 Quando o recurso apresentado impugnar o julgamento das propostas ou a habilitação ou inabilitação
+do licitante:
+I a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão;
+II o prazo para apresentação das razões recursais será iniciado na data de intimação ou de lavratura da
+ata de habilitação ou inabilitação;
+III na hipótese de adoção da inversão de fases de habilitação e de julgamento e classificação das
+propostas (Lei 14.133/2021, art. 17, § 1º), o prazo para apresentação das razões recursais terá início na
+data de intimação da ata de julgamento.
+8.4 Os recursos deverão ser encaminhados em campo próprio do sistema.
+8.5 O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, a qual
+poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse mesmo prazo, encaminhar
+recurso para a autoridade superior, a qual deverá proferir sua decisão no prazo de 10 (dez) dias úteis,
+contado do recebimento dos autos.
+8.6 Os recursos interpostos fora do prazo não serão conhecidos.
+8.7 O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será de 3 (três) dias
+úteis, contados da data da intimação pessoal ou da divulgação da interposição do recurso, assegurada a
+vista imediata dos elementos indispensáveis à defesa de seus interesses.
+8.8 O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até
+que sobrevenha decisão final da autoridade competente.
+8.9 O acolhimento do recurso invalida tão somente os atos insuscetíveis de aproveitamento.
+8.10 Os autos do processo permanecerão com vista franqueada aos interessados no sítio eletrônico
+www.vitorino.pr.gov.br .
+9 DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+9.1 Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou culpa:
+
+11
+
+I deixar de entregar a documentação exigida para o certame ou não entregar qualquer documento que
+tenha sido solicitado pelo pregoeiro durante o certame;
+II salvo em decorrência de fato superveniente devidamente justificado, não mantiver a proposta, em
+especial quando:
+a) não enviar a proposta adequada ao último lance ofertado ou após a negociação;
+b) recusar-se a enviar o detalhamento da proposta, quando exigível;
+c) pedir para ser desclassificado, quando encerrada a etapa competitiva; ou
+d) deixar de apresentar amostra;
+e) apresentar proposta ou amostra em desacordo com as especificações do edital;
+III não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando
+convocado dentro do prazo de validade de sua proposta;
+IV recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de preço, ou a aceitar ou retirar
+o instrumento equivalente no prazo estabelecido pela Administração;
+V apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa
+durante a licitação;
+VI fraudar a licitação;
+VII comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em especial quando:
+a) agir em conluio ou em desconformidade com a lei;
+b) induzir deliberadamente a erro no julgamento;
+c) apresentar amostra falsificada ou deteriorada;
+VIII praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+IX praticar ato lesivo contra a Administração Pública (Lei 12.846/2013, art. 5º).
+9.2 A Administração poderá, garantida a prévia defesa, aplicar aos licitantes e/ou adjudicatários as
+seguintes sanções, sem prejuízo das responsabilidades civil e criminal:
+I advertência;
+II multa;
+III impedimento de licitar e contratar e
+IV declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os motivos determinantes
+da punição ou até que seja promovida sua reabilitação perante a própria autoridade que aplicou a
+penalidade.
+9.3 Na aplicação das sanções serão considerados:
+I a natureza e a gravidade da infração cometida;
+II as peculiaridades do caso concreto;
+III as circunstâncias agravantes ou atenuantes;
+IV os danos que dela provierem para a Administração Pública;
+V a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos
+órgãos de controle.
+9.4 A multa será recolhida em percentual de 0,5% a 30% incidente sobre o valor do contrato licitado,
+recolhida no prazo máximo de 30 (trinta) dias úteis, a contar da comunicação oficial.
+9.4.1 Para as infrações previstas no item 9.1, subitens I, II, III e IV, a multa será de 0,5% a 15% do
+valor do contrato licitado.
+9.4.2 Para as infrações previstas no item 9.1, subitens V, VI, VII, VIII e IX, a multa será de 15% a
+30% do valor do contrato licitado.
+9.5 As sanções de advertência, impedimento de licitar e contratar e declaração de inidoneidade para
+licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à penalidade de multa.
+
+12
+
+9.6 Na aplicação da sanção de multa será facultada a defesa do interessado no prazo de 15 (quinze) dias
+úteis, contado da data de sua intimação.
+9.7 A sanção de impedimento de licitar e contratar será aplicada ao responsável em decorrência das
+infrações administrativas relacionadas no item 9.1, subitens I, II, III e IV, quando não se justificar a
+imposição de penalidade mais grave, e impedirá o responsável de licitar e contratar no âmbito da
+Administração Pública direta e indireta do ente federativo a qual pertencer o órgão ou entidade, pelo
+prazo máximo de 3 (três) anos.
+9.8 Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para licitar ou contratar,
+em decorrência da prática das infrações dispostas no item 9.1, subitens V, VI, VII, VIII e IX, bem
+como pelas infrações administrativas previstas no item 9.1, subitens I, II, III e IV que justifiquem a
+imposição de penalidade mais grave que a sanção de impedimento de licitar e contratar, pelo prazo
+mínimo de 3 (três) anos e máximo de 6 (seis) anos (Lei 14.133/2021, art. 156, § 5º).
+9.9 A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de preço, ou em
+aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração, configuram
+descumprimento total da obrigação assumida e sujeitam o licitante às penalidades previstas bem como
+à imediata perda da garantia de proposta em favor do Município (IN SEGES-ME 73/2022, art. 45, § 4º).
+9.10 A apuração de responsabilidade relacionadas às sanções de impedimento de licitar e contratar e de
+declaração de inidoneidade para licitar ou contratar demandará a instauração de processo de
+responsabilização a ser conduzido pelo fiscal do contrato, que avaliará fatos e circunstâncias conhecidos
+e intimará o licitante ou o adjudicatário para, no prazo de 15 (quinze) dias úteis, contado da data de sua
+intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+9.11 Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de advertência, multa e
+impedimento de licitar e contratar, contado da data da intimação, o qual será dirigido à autoridade que
+tiver proferido a decisão recorrida, que, se não a reconsiderar no prazo de 5 (cinco) dias úteis,
+encaminhará o recurso com sua motivação à autoridade superior, que deverá proferir sua decisão no
+prazo máximo de 20 (vinte) dias úteis, contado do recebimento dos autos.
+9.12 Caberá a apresentação de pedido de reconsideração da aplicação da sanção de declaração de
+inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis, contado da data da intimação,
+e decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu recebimento.
+9.13 O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até
+que sobrevenha decisão final da autoridade competente.
+9.14 A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a obrigação de
+reparação integral dos danos causados.
+10 DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+10.1 Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na aplicação da Lei
+14.133/2021, devendo protocolar o pedido até 3 (cinco) dias úteis antes da data da abertura do certame.
+10.2 A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio eletrônico oficial
+no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da abertura do certame.
+10.3 A impugnação e o pedido de esclarecimento poderão ser realizados por forma eletrônica, através
+da própria plataforma.
+10.4 As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no certame.
+10.4.1 A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pelo
+agente de contratação, nos autos do processo de licitação.
+10.5 Acolhida a impugnação, será definida e publicada nova data para a realização do certame.
+
+13
+
+11 DAS DISPOSIÇÕES GERAIS
+11.1 Será divulgada ata da sessão pública no sistema eletrônico.
+11.2 Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do
+certame na data marcada, a sessão será automaticamente transferida para o primeiro dia útil subsequente,
+no mesmo horário anteriormente estabelecido, desde que não haja comunicação em contrário, pelo
+Pregoeiro.
+11.3 Todas as referências de tempo no Edital, no aviso e durante a sessão pública observarão o horário
+de Brasília/DF.
+11.4 A homologação do resultado desta licitação não implicará direito à contratação.
+11.5 As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da disputa
+entre os interessados, desde que não comprometam o interesse da Administração, o princípio da
+isonomia, a finalidade e a segurança da contratação.
+11.6 Os licitantes assumem todos os custos de preparação e apresentação de suas propostas e a
+Administração não será, em nenhum caso, responsável por esses custos, independentemente da
+condução ou do resultado do processo licitatório.
+11.7 Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia do início e
+incluir-se-á o do vencimento, somente se iniciando e vencendo a contagem em dias de expediente na
+Administração.
+11.8 O desatendimento de exigências formais não essenciais não importará o afastamento do licitante,
+desde que seja possível o aproveitamento do ato, observados os princípios da isonomia e do interesse
+público.
+11.9 Em caso de divergência entre disposições deste Edital e de seus anexos ou demais peças que
+compõem o processo, prevalecerá as deste Edital.
+11.10 O Edital e seus anexos estão disponíveis, na íntegra, no Portal de Transparência do Município de
+Vitorino e endereço eletrônico www.vitorino.pr.gov.br e https://bllcompras.com .
+11.11 Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+I ANEXO I – Termo de Referência
+II ANEXO II – Minuta de Termo de Contrato / Ata de Registro de Preço
+Vitorino, 03/12/2026
+
+Rafael Geremia
+Pregoeiro
+
+14
+
+ANEXO I – Termo de Referência
+1 OBJETO
+1.1. O presente Termo de Referência destina-se à FORMAÇÃO DE REGISTRO DE PREÇOS para
+futura e eventual contratação de serviços de recapagem, recauchutagem e vulcanização de pneus
+utilizados nos veículos e maquinários integrantes da frota municipal, destinados ao atendimento das
+demandas das Secretarias Municipais, conforme especificações, quantidades e condições estabelecidas
+neste instrumento.
+Especificação do objeto
+Abreviações:
+Und.: Unidade de medida do serviço
+Qtd.: Quantidade de serviços estimada
+PTL: Preço total estimado do conjunto de serviços
+PUMáx: Preço unitário máximo, em reais
+PTMáx: Preço total máximo estimado do item, em reais
+: Itens exclusivos ME e EPP, conforme art. 48, I, da Lei Complementar 123/2006
+: Itens de ampla concorrência, reservada a cota conforme art. 48, III, da Lei Complementar
+123/2006
+SERVIÇOS DE RECAPAGEM,
+RECAUCHUTAGEM E VULCANIZAÇÃO
+Item
+Especificação
+Und.
+57
+Recapagem pneu 1000x20 borrachudo
+UN
+58
+Recapagem
+pneu
+275/80R22.5
+UN
+borrachudo
+59
+Recapagem pneu 275/80R22.5 liso
+UN
+60
+Recauchutagem pneu 19.5L/24
+UN
+61
+Recauchutagem pneu 17.5/25
+UN
+62
+Vulcanização linha pesada
+UN
+63
+Recapagem pneu 10.00 R20
+UN
+borrachudo 16 lonas
+64
+Recauchutagem pneu 12/16.5
+UN
+65
+Recauchutagem pneu 12.5/80-18
+UN
+66
+Recapagem pneu 215/75R17.5 misto
+UN
+67
+Recapagem pneu 1000x20 liso
+UN
+68
+Vulcanização (genérica)
+UN
+69
+Recauchutagem pneu 18.4/30
+UN
+70
+Recauchutagem pneu 1400/24
+UN
+
+PTL:
+
+71
+72
+73
+74
+
+Recapagem pneu 14-17.5
+Recapagem pneu 12.4/24
+Recauchutagem pneu 23.1-26 R3
+Recapagem pneu 900x20 liso
+
+UN
+UN
+UN
+UN
+
+R$ 709.121,90
+
+Qtd
+130
+100
+
+PUMáx
+R$ 534,00
+R$ 878,50
+
+PTMáx
+R$ 69.420,00
+R$ 87.850,00
+
+50
+12
+48
+250
+20
+
+R$ 800,00
+R$ 2.617,00
+R$ 1.739,00
+R$ 399,50
+R$ 596,00
+
+R$ 40.000,00
+R$ 32.052,00
+R$ 83.472,00
+R$ 99.875,00
+R$ 11.920,00
+
+8
+8
+100
+50
+70
+04
+60
+
+R$ 1.045,00
+R$ 1.700,00
+R$ 515,00
+R$ 500,00
+R$ 424,99
+R$ 2.600,00
+R$ 1.710,00
+
+04
+04
+04
+30
+
+R$ 1.917,00
+R$ 1.350,00
+R$ 3.063,90
+R$ 600,00
+
+R$ 8.360,00
+R$ 13.600,00
+R$ 51.500,00
+R$ 25.000,00
+R$ 29.749,30
+R$ 10.400,00
+R$
+102.600,00
+R$ 7.668,00
+R$ 5.400,00
+R$ 12.255,60
+R$ 18.000,00
+
+1.2. O prazo de vigência da Ata de Registro de Preços será de 1 (um) ano, contado na forma
+estabelecida no edital, e poderá ser prorrogado, por igual período, desde que comprovada a
+manutenção da vantajosidade dos preços registrados, nos termos do art. 84 da Lei nº 14.133/2021.
+
+15
+
+2 REQUISITOS DA CONTRATAÇÃO
+Subcontratação
+2.1. Não é admitida a subcontratação do objeto contratual.
+Garantia da contratação
+2.2. Não será exigida garantia contratual de que trata o art. 96 e seguintes da Lei nº 14.133/2021.
+Estrutura operacional e execução dos serviços
+2.3. Para a contratação e a execução dos serviços, a adjudicatária deverá dispor de estrutura
+operacional efetiva, fixa e regular, mantida sob sua responsabilidade direta, situada no perímetro
+territorial delimitado neste Termo de Referência. Essa exigência constitui condição de formalização e
+execução da contratação, e não requisito de sede, domicílio ou estabelecimento previamente existente
+para participação no certame.
+2.3.1. Considera-se estrutura operacional o estabelecimento dotado de instalações, equipamentos,
+recursos materiais, pessoal e condições de funcionamento compatíveis com a efetiva execução dos
+serviços adjudicados, compreendendo, conforme o caso, recebimento, triagem, armazenamento,
+recapagem, recauchutagem, vulcanização e liberação dos pneus.
+2.3.2. A estrutura operacional deverá estar localizada no Município de Vitorino/PR ou em um dos
+municípios relacionados no quadro abaixo, abrangendo os municípios com divisa territorial direta com
+Vitorino/PR e aqueles limítrofes a esses municípios.
+Para facilitar a identificação do perímetro admitido, cada município está relacionado uma única vez,
+ainda que possua divisa com mais de um dos municípios considerados.
+MUNICÍPIOS VIZINHOS DE VITORINO/PR
+Bom Sucesso do Sul/PR
+Jupiá/SC
+Mariópolis/PR
+Pato Branco/PR
+Renascença/PR
+São Lourenço do Oeste/SC
+MUNICÍPIOS VIZINHOS DOS VIZINHOS DE
+VITORINO/PR
+Campo Erê/SC
+Clevelândia/PR
+Coronel Vivida/PR
+Formosa do Sul/SC
+Francisco Beltrão/PR
+Galvão/SC
+Honório Serpa/PR
+Irati/SC
+Itapejara d’Oeste/PR
+Marmeleiro/PR
+
+16
+
+Novo Horizonte/SC
+Saltinho/SC
+São Bernardino/SC
+2.3.3. A mera existência de escritório administrativo, endereço comercial, garagem, pátio, depósito ou
+ponto de coleta, sem capacidade para efetiva prestação dos serviços adjudicados, não atende à exigência
+de estrutura operacional.
+Não será admitido o encaminhamento dos pneus para execução dos serviços em estabelecimento
+situado fora das localidades abrangidas pelo item 2.3.2.
+2.3.4. No momento da assinatura da Ata de Registro de Preços, a adjudicatária deverá informar o
+endereço completo da unidade operacional e comprovar sua instalação e efetivo funcionamento,
+mediante documentação idônea, sem prejuízo de diligência ou vistoria da Administração. A ausência de
+comprovação da estrutura, quando regularmente exigida para a formalização, impedirá a assinatura da
+Ata quanto aos itens correspondentes, observados o edital e o devido processo legal.
+2.3.5. A contratada deverá manter a unidade operacional em efetivo funcionamento durante toda a
+vigência da Ata de Registro de Preços e dos instrumentos dela decorrentes. Eventual alteração do
+endereço dependerá de prévia comunicação à Administração e demonstração da manutenção de todos
+os requisitos técnicos, ambientais e territoriais previstos neste instrumento.
+2.3.6. A perda superveniente da estrutura operacional, a mudança não comunicada de endereço ou a
+prestação dos serviços em unidade situada fora do perímetro estipulado caracterizam descumprimento
+contratual e sujeitam a contratada às medidas cabíveis, assegurados o contraditório e a ampla defesa.
+2.3.7. Os serviços de recapagem e recauchutagem deverão observar integralmente a Portaria INMETRO
+nº 433/2021 e demais normas técnicas e regulamentares aplicáveis à reforma de pneus, inclusive os
+requisitos de avaliação da conformidade e a utilização do Selo de Identificação da Conformidade,
+quando exigível.
+2.3.8. Para os serviços sujeitos a licenciamento ambiental, a adjudicatária deverá apresentar, por ocasião
+da assinatura da Ata de Registro de Preços, documento de licenciamento válido, expedido pelo órgão
+ambiental competente, compatível com a atividade e com a unidade operacional indicada.
+2.3.8.1. A exigência do item 2.3.8 constitui condição da contratação, e não requisito de habilitação, salvo
+previsão legal específica em sentido diverso. A ausência de documento ambiental exigível inviabiliza a
+formalização da Ata para os respectivos itens, observados o edital e os procedimentos legalmente
+aplicáveis.
+Justificativa da delimitação geográfica
+2.4. A delimitação territorial da unidade executora decorre das peculiaridades operacionais dos serviços
+de recapagem, recauchutagem e vulcanização, que exigem retirada, transporte, triagem, processamento
+e devolução dos pneus à frota municipal no prazo máximo de 5 (cinco) dias. A redução das distâncias
+de deslocamento e dos riscos logísticos visa diminuir a indisponibilidade dos veículos e maquinários
+utilizados em serviços públicos, facilitar o atendimento de intercorrências e permitir fiscalização eficaz
+da execução, sem exigir que as empresas interessadas tenham sede prévia na região.
+2.4.1. A experiência do procedimento licitatório precedente revelou que as licitantes classificadas, em
+princípio, não demonstraram dispor de estrutura de execução no perímetro anteriormente definido,
+restrito a Vitorino e aos municípios diretamente limítrofes. A Administração instaurou diligências para
+verificar a possibilidade de atendimento desse requisito pelas empresas convocadas, inclusive as
+
+17
+
+subsequentes na ordem de classificação. O resultado dessas diligências deverá integrar os autos e
+subsidiar a definição final da necessidade de nova disputa.
+2.4.2. Diante desse cenário, propõe-se ampliar o perímetro de execução para alcançar também os
+municípios limítrofes aos municípios que fazem divisa direta com Vitorino/PR, de modo a possibilitar
+a participação efetiva de maior número de prestadores tecnicamente aptos, inclusive estabelecidos na
+região ampliada, e a preservar a logística de retirada e devolução dos pneus. A ampliação territorial não
+constitui preferência por empresas locais, restrição à sede ou proibição de participação de licitantes de
+outras localidades, desde que atendam às condições de execução quando da contratação.
+2.4.3. A escolha do perímetro e a exigência de execução efetiva no estabelecimento indicado deverão
+permanecer justificadas no Estudo Técnico Preliminar e no processo administrativo, com avaliação da
+proporcionalidade da medida, dos custos logísticos, do prazo de atendimento e de seus efeitos sobre a
+competitividade e a economicidade, em observância aos arts. 5º e 9º, inciso I, da Lei nº 14.133/2021. A
+delimitação não dispensa a ampla publicidade e a divulgação da licitação a potenciais prestadores,
+inclusive fora da região abrangida.
+3 MODELO DE EXECUÇÃO
+Prazo e cronograma
+3.1. Os serviços serão executados no prazo máximo de 5 (cinco) dias, contado do recebimento da
+respectiva Ordem de Serviço, compreendidas todas as etapas necessárias à execução integral: retirada
+dos pneus no endereço indicado pela Secretaria Municipal solicitante, transporte até a estrutura
+operacional, realização da recapagem, recauchutagem ou vulcanização e devolução dos pneus no mesmo
+local da retirada. O prazo somente será considerado cumprido com a efetiva devolução dos pneus
+devidamente reparados à Secretaria solicitante.
+3.2. Eventual pedido de prorrogação deverá ser apresentado por escrito antes do término do prazo de
+execução, devidamente fundamentado e acompanhado dos documentos comprobatórios pertinentes.
+3.2.1. A prorrogação somente será admitida em caráter excepcional, mediante prévia e expressa
+autorização do fiscal ou do gestor, quando demonstrada a ocorrência de caso fortuito, força maior ou
+outra circunstância superveniente não imputável à contratada.
+3.2.2. A mera apresentação do pedido não suspenderá nem prorrogará automaticamente o prazo
+estabelecido, permanecendo a contratada responsável pelo cumprimento da obrigação até que haja
+decisão expressa da Administração.
+Local de entrega, retirada e execução
+3.3. A retirada e a devolução dos pneus ocorrerão no endereço indicado pela Secretaria Municipal
+solicitante na Ordem de Serviço, observado o horário de funcionamento da unidade pública responsável.
+3.3.1. A execução material dos serviços ocorrerá exclusivamente na estrutura operacional comprovada
+pela contratada no momento da assinatura da Ata de Registro de Preços, respeitado o perímetro descrito
+no item 2.3.2.
+3.3.2. Todos os custos, riscos e responsabilidades referentes à retirada, ao transporte, à guarda, à
+execução dos serviços e à devolução dos pneus serão de responsabilidade exclusiva da contratada e
+deverão estar contemplados no preço ofertado, não sendo devido qualquer pagamento adicional pela
+Administração.
+4 GARANTIA DOS SERVIÇOS
+4.1. Os serviços deverão contar com garantia compatível com as normas legais e técnicas aplicáveis e
+com os prazos previstos no Código de Defesa do Consumidor, no que couber, contados do recebimento
+definitivo, sem prejuízo da responsabilidade da contratada por vícios, defeitos ou execução inadequada.
+5 MODELO DE GESTÃO
+Cláusulas gerais de gestão
+
+18
+
+5.1. O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas contratuais e as
+normas da Lei 14.133/2021, dos regulamentos administrativos, e cada parte responderá pelas
+consequências de sua inexecução total ou parcial.
+5.2. Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de
+execução será prorrogado automaticamente pelo tempo correspondente, anotadas tais circunstâncias
+mediante simples apostila.
+5.3. As comunicações entre a Administração e a contratada devem ser realizadas por escrito sempre que
+o ato exigir tal formalidade, admitindo-se o uso de mensagem eletrônica para esse fim.
+5.4. A Administração poderá convocar representante da contratada para adoção de providências que
+devam ser cumpridas de imediato.
+5.5. Após a assinatura do contrato ou instrumento equivalente, a Administração poderá convocar o
+representante da contratada para reunião inicial para apresentação do plano de fiscalização, que conterá
+informações acerca das obrigações contratuais, dos mecanismos de fiscalização, das estratégias para
+execução do objeto, do plano complementar de execução da contratada, quando houver, do método de
+aferição dos resultados e das sanções aplicáveis, dentre outros.
+Fiscalização do contrato (Ver Lei 14.133/2021, art. 117, § 1º; Dec. 11.246/2022, art. 22 e 23)
+5.6. O fiscal do contrato acompanhará a sua execução para que sejam cumpridas todas as condições
+estabelecidas de modo a assegurar os melhores resultados para a Administração.
+5.7. O fiscal anotará no histórico de gerenciamento do contrato todas as ocorrências relacionadas a sua
+execução, inclusive com descrição das medidas necessárias à regularização de faltas ou defeitos
+observados.
+5.8. Identificada qualquer inexatidão ou irregularidade, o fiscal notificará a contratada para promover as
+substituições, correções, refazimentos, remoções, etc., assinalando prazo para cumprimento.
+5.9. O fiscal informará o gestor do contrato, em tempo hábil, da situação que demande decisão ou adoção
+de medidas que ultrapassem suas competências.
+5.10. No caso de ocorrências que possam inviabilizar a execução do contrato nas datas aprazadas, o
+fiscal comunicará o fato imediatamente ao gestor.
+5.11. O fiscal do contrato comunicará o gestor do contrato, em tempo hábil, o término do contrato sob
+sua responsabilidade, com vistas à tempestiva renovação ou à prorrogação contratual.
+5.12. O fiscal deverá acompanhar a manutenção das condições de habilitação da contratada, o empenho,
+o pagamento, as garantias, as glosas e a formalização de termos aditivos e apostilamentos, solicitando
+quaisquer documentos comprobatórios pertinentes, caso necessário.
+5.13. Caso ocorra descumprimento das obrigações contratuais, o fiscal atuará tempestivamente na
+solução do problema, reportando ao gestor do contrato para que tome as providências cabíveis.
+Gestão do contrato (Ver Lei 14.133/2021, art. 158; Dec. 11.246/2022, art. 21)
+5.14. O gestor do contrato coordenará a execução e a fiscalização, mantendo o histórico formal de
+gerenciamento, inclusive ordens de serviço, registros de ocorrências, alterações, suspensões e
+prorrogações, e poderá determinar estudo sobre adequações necessárias à melhor satisfação do interesse
+público.
+5.15. O gestor do contrato acompanhará a manutenção das condições de habilitação da contratada, para
+efeito de empenho de despesa e pagamento, e anotará os problemas que obstem o fluxo normal da
+liquidação e do pagamento da despesa no relatório de riscos eventuais.
+5.16. O gestor do contrato emitirá documento comprobatório do cumprimento de obrigações (atestado
+de cumprimento de obrigação), com menção do desempenho da contratada na execução do objeto (com
+base em indicadores objetivamente definidos e aferidos) e de eventuais penalidades aplicadas, devendo
+constar do cadastro para fins de atestado de cumprimento de obrigações.
+5.17. O gestor do contrato tomará providências para a formalização de processo administrativo de
+responsabilização para fins de aplicação de sanções, na forma do que dispõe o regulamento da
+Administração.
+
+19
+
+5.18. O gestor do contrato deverá providenciar a elaboração de relatório final com informações sobre a
+consecução dos objetivos que tenham justificado a contratação e eventuais condutas a serem adotadas
+para o aprimoramento das atividades da Administração.
+5.19. O gestor do contrato deverá adotar os encaminhamentos necessários à realização do empenho,
+liquidação e pagamento da contratada, conforme o valor dimensionado por seu fiscal e por ele atestado,
+nos termos do regulamento da Administração.
+Preposto (em caso de serviços)
+5.20. Antes do início da execução dos serviços, a contratada designará formalmente um preposto seu,
+indicando no instrumento os poderes e deveres em relação à execução do objeto contratado, inclusive
+contato de telefone/WhatsApp.
+5.21. O preposto deverá encontrar-se no local da execução do objeto durante a execução.
+5.22. A Administração poderá recusar justificadamente a indicação ou a manutenção do preposto,
+hipótese em que a contratada deverá designar outro para o exercício da atividade, no prazo máximo de
+2 (dois) dias.
+6 VERIFICAÇÃO, MEDIÇÃO E PAGAMENTO
+Recebimento dos serviços
+6.1. Os serviços serão recebidos provisoriamente, no prazo de 5 (cinco) dias, pelos fiscais técnico e
+administrativo, mediante termo detalhado que especifique o cumprimento das exigências técnicas e
+administrativas.
+6.1.1. Para efeito de recebimento provisório, ao final de cada período de faturamento, o fiscal técnico
+do contrato deverá apurar o resultado das avaliações da execução do objeto e, se for o caso, a análise do
+desempenho e qualidade dos serviços conforme indicadores previstos, do que poderá resultar no
+redimensionamento de valores a serem pagos à contratada, registrando em relatório de execução a ser
+encaminhado ao gestor do contrato.
+6.1.2. Será considerado como ocorrido o recebimento provisório com a entrega do termo detalhado ou,
+em havendo mais de um a ser feito, com a entrega do último.
+6.1.3. A contratada fica obrigada a reparar, corrigir, remover, reconstruir ou substituir, às suas expensas,
+no todo ou em parte, o objeto em que se verificarem vícios, defeitos ou incorreções resultantes de
+execução ou emprego de materiais.
+6.1.4. O fiscal não atestará a medição de serviços até que sejam sanadas todas as eventuais pendências
+que possam vir a ser apontadas no termo de recebimento provisório.
+6.1.5. Os serviços poderão ser rejeitados, no todo ou em parte, quando em desacordo com as
+especificações constantes neste Termo de Referência e na proposta, sem prejuízo da aplicação das
+penalidades.
+6.1.6. Nos serviços de reforma de pneus submetidos à Portaria INMETRO nº 433/2021, o recebimento
+ficará condicionado à verificação do atendimento às exigências regulamentares aplicáveis, inclusive
+quanto à presença do Selo de Identificação da Conformidade, quando exigível, podendo o serviço ser
+recusado caso constatada qualquer desconformidade.
+6.2. Os serviços serão recebidos definitivamente no prazo de 5 (cinco) dias, contados do recebimento
+provisório, por servidor ou comissão designada pela autoridade competente, após a verificação da
+qualidade e quantidade do serviço e consequente aceitação mediante termo detalhado, obedecendo o
+procedimento seguinte:
+6.2.1. Análise de toda a documentação apresentada pelo fiscal.
+6.2.2. Emissão de documento comprobatório do cumprimento de obrigações (atestado de cumprimento
+de obrigação), com menção do desempenho da contratada na execução do objeto (com base em
+indicadores objetivamente definidos e aferidos) e de eventuais penalidades aplicadas, devendo constar
+do cadastro para fins de atestado de cumprimento de obrigações.
+6.2.3. Comunicar a empresa para que emita a nota fiscal ou fatura, com o valor exato dimensionado pela
+ação fiscal.
+
+20
+
+6.2.4. Enviar a documentação pertinente ao setor de contratos para a formalização dos procedimentos
+de liquidação e pagamento, no valor dimensionado pela fiscalização e gestão.
+6.3. Havendo controvérsia sobre a dimensão, a qualidade ou a quantidade dos serviços executados, a
+parcela incontroversa poderá ser liquidada e paga separadamente, observado o art. 143 da Lei nº
+14.133/2021, mediante emissão do documento fiscal correspondente.
+6.4. Nenhum prazo de recebimento ocorrerá enquanto pendente a solução, pelo contratado, de
+inconsistências verificadas na execução do objeto ou no instrumento de cobrança.
+6.5. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela
+segurança do serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato.
+Liquidação e pagamento (IN SEGES/ME 77/2022, art. 7º, § 3º)
+6.6. Recebida a nota fiscal ou documento de cobrança equivalente, correrá o prazo de dez dias úteis para
+fins de liquidação, na forma desta seção, prorrogáveis por igual período.
+6.7. Para fins de liquidação, o setor competente deverá verificar se a nota fiscal ou instrumento de
+cobrança equivalente apresentado expressa os elementos necessários e essenciais do documento, tais
+como:
+a) prazo de validade;
+b) data da emissão;
+c) dados do contrato e do órgão contratante;
+d) período respectivo de execução do contrato;
+e) valor a pagar; e
+f) eventual destaque do valor de retenções tributárias cabíveis.
+6.8. Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente, ou
+circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que o contratado
+providencie as medidas saneadoras, reiniciando-se o prazo após a comprovação da regularização da
+situação, sem ônus ao contratante;
+6.9. A nota fiscal ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado da
+comprovação da regularidade fiscal, através das certidões negativas de débito junto à Fazenda Nacional,
+às Receitas Federal, Estadual e Municipal, à Previdência Social, ao Fundo de Garantia por Tempo de
+Serviço e à Justiça do Trabalho (Lei 14.133/2021, art. 92, XVI).
+6.10. A Administração deverá também verificar a manutenção das demais condições de habilitação e
+qualificação exigidas no edital.
+6.11. Constatando-se a situação de irregularidade, a contratada será notificada por escrito para que, no
+prazo de 5 (cinco) dias úteis, regularize sua situação ou, no mesmo prazo, apresente sua defesa.
+6.11.1. O prazo de defesa poderá ser prorrogado uma vez, por igual período, a critério da Administração.
+6.12. Não havendo regularização ou sendo a defesa considerada improcedente, a Administração deverá
+comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal da inadimplência da
+contratada, bem como quanto à existência de pagamento a ser efetuado, para que sejam adotadas as
+medidas adequadas e necessárias para garantir o recebimento de seus créditos.
+6.13. Persistindo a irregularidade, a Administração deverá adotar as medidas necessárias à rescisão
+contratual nos autos do processo administrativo correspondente, assegurada ao contratado a ampla
+defesa.
+6.14. Havendo a efetiva execução do objeto, os pagamentos serão realizados normalmente, até que se
+decida pela rescisão do contrato, caso o contratado não regularize sua situação.
+6.15. O pagamento será efetuado no prazo de até 10 (dez) dias úteis contados da finalização da liquidação
+da despesa.
+6.16. O pagamento será realizado por meio de ordem bancária, para crédito em banco, agência e conta
+corrente indicados pelo contratado.
+6.17. Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para
+pagamento.
+6.18. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+
+21
+
+6.19. Independentemente do percentual de tributo inserido na planilha, quando houver, serão retidos na
+fonte, quando da realização do pagamento, os percentuais estabelecidos na legislação vigente.
+6.20. A contratada regularmente optante do Simples Nacional não sofrerá a retenção tributária quanto
+aos impostos e contribuições abrangidos por aquele regime, mas o pagamento ficará condicionado à
+apresentação de comprovação, por meio de documento oficial, de que faz jus ao tratamento tributário
+favorecido (LC 123/2006).
+7 REGIME DE EXECUÇÃO E SELEÇÃO DO FORNECEDOR
+Forma de seleção e critério de julgamento da proposta
+7.1. O fornecedor será selecionado por meio da realização de procedimento de LICITAÇÃO, na
+modalidade PREGÃO, sob a forma ELETRÔNICA, com adoção do critério de julgamento pelo
+MENOR PREÇO POR ITEM.
+Forma de execução
+7.2. A prestação dos serviços ocorrerá conforme demanda da Administração, mediante emissão de
+Ordem de Serviço.
+Exigências de habilitação
+7.3. Para fins de habilitação, deverá o licitante comprovar os seguintes requisitos:
+Habilitação jurídica
+7.4. Pessoa física: cédula de identidade ou documento equivalente que, por força de lei, tenha validade
+para fins de identificação em todo o território nacional;
+7.5. Empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da Junta
+Comercial da respectiva sede;
+7.6. Microempreendedor Individual (MEI): Certificado da Condição de Microempreendedor Individual
+(CCMEI), cuja aceitação ficará condicionada à verificação da autenticidade no sítio
+https://www.gov.br/empresas-e-negocios/pt-br/empreendedor;
+7.7. Sociedade empresária, sociedade limitada unipessoal (SLU) ou sociedade identificada como
+empresa individual de responsabilidade limitada (EIRELI): inscrição do ato constitutivo, estatuto ou
+contrato social no Registro Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva
+sede, acompanhada de documento comprobatório de seus administradores;
+7.8. Sociedade empresária estrangeira: portaria de autorização de funcionamento no Brasil, publicada
+no Diário Oficial da União e arquivada na Junta Comercial da unidade federativa onde se localizar a
+filial, agência, sucursal ou estabelecimento, a qual será considerada como sua sede (Instrução Normativa
+DREI/ME 77, de 18/3/2020).
+7.9. Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas Jurídicas do local de
+sua sede, acompanhada de documento comprobatório de seus administradores;
+7.10. Filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato constitutivo da
+filial, sucursal ou agência da sociedade simples ou empresária, respectivamente, no Registro Civil das
+Pessoas Jurídicas ou no Registro Público de Empresas Mercantis onde opera, com averbação no Registro
+onde tem sede a matriz
+7.11. Sociedade cooperativa: ata de fundação e estatuto social, com a ata da assembleia que o aprovou,
+devidamente arquivado na Junta Comercial ou inscrito no Registro Civil das Pessoas Jurídicas da
+respectiva sede, além do registro próprio junto à Organização das Cooperativas Brasileiras ou na
+entidade estadual, se houver (Lei 5.764/1971, art. 107).
+7.12. Os documentos apresentados deverão estar acompanhados de todas as alterações ou da
+consolidação respectiva.
+Habilitação fiscal, social e trabalhista
+7.13. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas ou no Cadastro de Pessoas Físicas,
+conforme o caso;
+7.14. Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de certidão
+expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral
+da Fazenda Nacional (PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da União
+
+22
+
+(DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social (Portaria Conjunta
+SRFB-PGFN 1.751, de 2/10/2014).
+7.15. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+7.16. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a
+apresentação de certidão negativa ou positiva com efeito de negativa, nos termos da Consolidação das
+Leis do Trabalho (Decreto-Lei 5.452/1943, art. 642-A);
+7.17. Prova de inscrição no cadastro de contribuintes estadual, distrital ou municipal/distrital relativo ao
+domicílio ou sede do fornecedor, pertinente ao seu ramo de atividade e compatível com o objeto
+contratual;
+7.18. Prova de regularidade com a Fazenda Estadual, Distrital ou Municipal do domicílio ou sede do
+fornecedor, relativa à atividade em cujo exercício contrata ou concorre;
+7.19. Caso o fornecedor seja considerado isento dos tributos estadual, distrital ou municipal relacionados
+ao objeto contratual, deverá comprovar tal condição mediante a apresentação de declaração da Fazenda
+respectiva do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+7.20. O fornecedor enquadrado como microempreendedor individual que pretenda auferir os benefícios
+do tratamento diferenciado previstos no Estatuto das Microempresas e Empresas de Pequeno Porte (LC
+123/2006), estará dispensado da prova de inscrição nos cadastros de contribuintes estadual e municipal.
+Qualificação econômico-financeira
+7.21. Certidão negativa de insolvência civil expedida pelo distribuidor do domicílio ou sede do licitante,
+caso se trate de pessoa física, desde que admitida a sua participação na licitação (IN SEGES/ME
+116/2021, art. 5º, II, “c”), ou de sociedade simples;
+7.22. Certidão negativa de falência expedida pelo distribuidor da sede do fornecedor (Lei
+14.133/2021, art. 69, caput, II);
+7.23. Balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis
+dos 2 (dois) últimos exercícios sociais;
+7.23.1. O balanço patrimonial deverá demonstrar índices de Liquidez Geral (LG), Liquidez Corrente
+(LC) e Solvência Geral (SG) superiores a 1 (um).
+7.23.2. As empresas criadas no exercício financeiro da licitação deverão atender a todas as exigências
+da habilitação e poderão substituir os demonstrativos contábeis pelo balanço de abertura.
+7.23.3. Os documentos referidos acima limitar-se-ão ao último exercício no caso de a pessoa jurídica ter
+sido constituída há menos de 2 (dois) anos;
+7.23.4. Os documentos referidos acima deverão ser exigidos com base no limite definido pela Receita
+Federal do Brasil para transmissão da Escrituração Contábil Digital (ECD) ao Sped.
+7.24. Caso a empresa licitante apresente resultado inferior ou igual a 1 (um) em qualquer dos índices de
+Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC), será exigido capital mínimo
+correspondente a 10% (dez por cento) do valor estimado da contratação, observados os limites legais e
+os critérios definidos no edital.
+7.25. As empresas criadas no exercício financeiro da licitação deverão atender a todas as exigências da
+habilitação e poderão substituir os demonstrativos contábeis pelo balanço de abertura (Lei 14.133/2021,
+art. 65, § 1º).
+7.26. O atendimento dos índices econômicos previstos neste item deverá ser atestado mediante
+declaração assinada por profissional habilitado da área contábil, apresentada pelo fornecedor.
+Qualificação técnica dos serviços
+7.27. Comprovação de aptidão para execução de serviços similares de complexidade tecnológica e
+operacional equivalente ou superior aos itens objeto da contratação, mediante apresentação de certidões
+ou atestados emitidos por pessoas jurídicas de direito público ou privado ou, quando aplicável, pelo
+conselho profissional competente, na forma admitida pela legislação.
+7.28. Para participação nos itens correspondentes aos serviços de recapagem e recauchutagem de pneus,
+o licitante deverá comprovar possuir registro ativo e regular perante o INMETRO para a execução de
+serviços de reforma de pneus, em conformidade com a Portaria INMETRO nº 433/2021 e demais normas
+aplicáveis.
+
+23
+
+7.28.1. A exigência prevista no item anterior aplica-se exclusivamente aos itens submetidos à
+regulamentação específica dos serviços de reforma de pneus, não se estendendo aos serviços que, por
+sua natureza, não estejam abrangidos pela Portaria INMETRO nº 433/2021.
+8 REGISTRO DE PREÇOS
+8.1. Os preços dos serviços registrados não geram para a Administração obrigação de contratar,
+observado o caráter eventual da demanda e as condições da Ata de Registro de Preços.
+8.2. Os preços registrados poderão ser alterados ou atualizados em decorrência de redução dos valores
+praticados no mercado ou de fato superveniente que eleve os custos dos serviços, observados os
+requisitos legais e as hipóteses a seguir:
+a) em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou
+previsíveis de consequências incalculáveis, que inviabilizem a execução da ata tal como pactuada (Lei
+14.133/2021, art. 124, II, “d”);
+b) em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais ou superveniência
+de disposições legais, com comprovada repercussão sobre os preços registrados;
+c) serão reajustados os preços registrados, respeitada a contagem da anualidade e o índice previsto para
+a contratação; ou
+d) poderão ser repactuados, a pedido do interessado, conforme critérios definidos para a contratação.
+9 ADEQUAÇÃO ORÇAMENTÁRIA
+9.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos
+consignados no Orçamento Anual do Município de Vitorino (Lei 14.133/2021, art. 72, IV), conforme
+dotação anexada pelo órgão contábil competente.
+9.2. Como fonte de recursos para liquidação e pagamento indicamos as seguintes fontes:
+ Secretaria Municipal de Administração e Planejamento: fonte livre 1000 e 1511 taxas prestação de serviços;
+ Secretaria Municipal de Saúde: fonte Pab Fixo 1302;
+ Secretaria Municipal de Desenvolvimento Social: fonte livre 1000;
+ Secretaria Municipal de Educação, Cultura, Esportes e Lazer: fonte livre 1103 e 1104.
+ Secretaria Municipal de Agricultura: fonte livre 1000;
+ Secretaria de Desenvolvimento e Defesa do Meio Ambiente de Vitorino/PR: fonte livre;
+10 ÓRGÃO GESTOR E AGENTE DE FISCALIZAÇÃO DO CONTRATO
+10.1. A contratação é de interesse das Secretarias Municipais.
+10.2. A fiscalização será realizada por servidor da Secretaria, que está devidamente cientificado da
+realização da presente contratação.
+
+ANEXO II
+ATENÇÃO – Este Anexo (Minuta de Contrato) é para simples conhecimento dos licitantes, não
+sendo necessário o seu preenchimento.
+ATA DE REGISTRO DE PREÇOS
+PREGÃO ELETRÔNICO
+O MUNICÍPIO DE VITORINO (CNPJ/MF 76.995.463/0001-00), pessoa jurídica de direito público
+interno com sede e foro no Município de Vitorino/PR na Rua Barão de Capanema, 134, Centro,
+
+24
+
+representado pelo Prefeito Municipal, MARCIANO VOTTRI (CPF/MF 056.916.679-98, CI/RG
+91163080/PR), brasileiro, solteiro, agrônomo, considerando o julgamento da licitação acima epigrafada,
+RESOLVE registrar os preços da(s) empresa(s) indicada(s) e qualificada(s) nesta ATA, de acordo com
+a classificação por ela(s) alcançada(s) e na(s) quantidade(s) cotada(s), atendendo as condições previstas
+no edital de licitação, sujeitando-se as partes às normas da Lei 14.133/2021 e em conformidade com as
+disposições a seguir:
+1 OBJETO (Lei 14.133/2021, art. 92, I e II)
+1.1
+A
+presente ata tem por objeto o registro de preços para a eventual contratação dos objetos especificados
+no Termo de Referência de edital de licitação em epígrafe, que é parte integrante deste documento, assim
+como as propostas cujos preços tenham sido registrados, independentemente de transcrição.
+2 DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+2.1
+O preço
+registrado, as especificações do objeto, as quantidades mínimas e máximas de cada item, os fornecedores
+e as demais condições ofertadas nas propostas são as que seguem:
+FORNECEDOR
+Razão social:
+CNPJ:
+Logradouro:
+Bairro:
+Responsável:
+e-mail:
+Item Qtd
+Und
+
+I.E.
+
+Descrição do bem/serviço
+
+n.:
+CEP:
+CPF:
+Wpp:
+Vlr unit
+
+compl.:
+
+Vlr total
+
+2.2
+A
+listagem do cadastro de reserva referente ao presente registro de preços consta como anexo a esta ata.
+3 GERENCIAMENTO E PARTICIPAÇÃO
+3.1
+O órgão
+gerenciador será a Secretaria Municipal de …
+3.2
+Poderão
+fruir dos bens/serviços cujos preços estão registrados na presente ata todos os demais órgãos superiores
+da Administração Municipal de Vitorino, através de atos próprios de contratação, através de pedido de
+contratação, acompanhado de Documento de Formalização de Demanda.
+4
+DA
+ADESÃO À ATA DE REGISTRO DE PREÇOS (item obrigatório)
+4.1.
+Não será
+admitida a adesão à ata de registro de preços decorrente desta licitação ou desta contratação direta,
+conforme justificativa apresentada nos estudos técnicos preliminares.
+
+25
+
+5VALIDADE, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS E CADASTRO
+RESERVA
+5.1
+A
+validade da ata de registro de preços será de 1 (um) ano, contado a partir do primeiro dia útil subsequente
+à data da publicação do extrato da ata, não sendo admitida sua prorrogação uma vez por igual período,
+mediante a anuência do fornecedor, desde que comprovado o preço vantajoso.
+5.2
+A
+contratação com os fornecedores registrados na ata deverá ser formalizada por instrumento de contrato
+ou documento equivalente, assinado no prazo de validade da ata de registro de preços e com vigência
+estabelecida no próprio instrumento contratual,
+5.2.1
+A
+formalização do contrato ou do instrumento equivalente deverá ser antecedida da indicação da
+disponibilidade dos créditos orçamentários respectivos no momento da contratação, bem como a
+previsão no plano plurianual quando ultrapassar 1 (um) exercício financeiro.
+5.3
+A
+contratação com os fornecedores registrados na ata deverá ser formalizada pela Secretaria interessada e,
+além de instrumento contratual, deverá contar com emissão de nota de empenho de despesa, autorização
+de compra ou outro instrumento hábil (Lei 14.133/2021, art. 95).
+5.3.1
+Os
+contratos decorrentes do sistema de registro de preços poderão ser alterados na forma da lei (Lei
+14.133/2021, art. 124).
+5.4
+Após a
+homologação da licitação, deverão ser observadas as seguintes condições para formalização da ata de
+registro de preços:
+5.4.1
+Serão
+registrados na ata os preços e os quantitativos do adjudicatário, devendo ser observada a possibilidade
+de o licitante oferecer ou não proposta em quantitativo inferior ao máximo previsto no edital ou no aviso
+de contratação direta e se obrigar nos limites dela;
+5.4.2
+Será
+incluído na ata, na forma de anexo, o registro dos licitantes ou dos fornecedores que:
+a)
+aceitare
+m cotar os bens, as obras ou os serviços com preços iguais aos do adjudicatário, observada a classificação
+da licitação; e
+b)
+mantiver
+em sua proposta original.
+5.4.3
+Será
+respeitada, nas contratações, a ordem de classificação dos licitantes ou dos fornecedores registrados na
+ata.
+5.5
+O
+registro contido no anexo da ata tem por objetivo a formação de cadastro de reserva para o caso de
+impossibilidade de atendimento pelo signatário da ata.
+
+26
+
+5.6
+Para fins
+da ordem de classificação, os licitantes ou fornecedores que aceitarem reduzir suas propostas para o
+preço do adjudicatário antecederão aqueles que mantiverem sua proposta original.
+5.7
+A
+habilitação dos licitantes que comporão o cadastro de reserva a que se refere o item 5.6.2, “b” somente
+será efetuada quando houver necessidade de contratação dos licitantes remanescentes, nas seguintes
+hipóteses:
+a)
+quando o
+licitante vencedor não assinar a ata de registro de preços, no prazo e nas condições estabelecidos no
+edital ou no aviso de contratação direta; e
+b)
+quando
+houver o cancelamento do registro do licitante ou do registro de preços.
+5.8
+O preço
+registrado com indicação dos licitantes e fornecedores será divulgado no PNCP e ficará disponibilizado
+durante a vigência da ata de registro de preços.
+5.9
+Após a
+homologação da licitação, o licitante mais bem classificado ou o fornecedor, no caso da contratação
+direta, será convocado para assinar a ata de registro de preços, no prazo e nas condições estabelecidos
+no edital de licitação ou no aviso de contratação direta, sob pena de decair o direito, sem prejuízo das
+sanções legalmente previstas (Lei 14.133/2021).
+5.9.1
+O prazo
+de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação do licitante
+ou fornecedor convocado, desde que apresentada dentro do prazo, devidamente justificada, e que a
+justificativa seja aceita pela Administração.
+5.10
+A ata de
+registro de preços será assinada por meio de assinatura digital e disponibilizada no Sistema de Registro
+de Preços.
+5.11
+Quando o
+convocado não assinar a ata de registro de preços no prazo e nas condições estabelecidos no edital ou
+no aviso de contratação, fica facultado à Administração convocar os licitantes remanescentes do cadastro
+de reserva, na ordem de classificação, para fazê-lo em igual prazo e nas condições propostas pelo
+primeiro classificado.
+5.12
+Na
+hipótese de nenhum dos licitantes remanescentes aceitar a contratação, a Administração, observados o
+valor estimado e sua eventual atualização nos termos do edital, poderá:
+a)
+convocar
+para negociação os demais licitantes ou fornecedores remanescentes cujos preços foram registrados sem
+redução, observada a ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima
+do preço do adjudicatário; ou
+b)
+adjudicar
+e firmar o contrato nas condições ofertadas pelos licitantes ou fornecedores remanescentes, atendida a
+ordem classificatória, quando frustrada a negociação de melhor condição.
+5.13
+A
+existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas,
+
+27
+
+mas não obrigará a Administração a contratar, facultada a realização de licitação específica para a
+aquisição pretendida, desde que devidamente justificada.
+6
+
+28
+
+ALTER
+AÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS
+6.1
+Os
+preços registrados poderão ser alterados ou atualizados em decorrência de eventual redução dos preços
+praticados no mercado ou de fato que eleve o custo dos bens, das obras ou dos serviços registrados, nas
+seguintes situações:
+a)
+em caso
+de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis
+de consequências incalculáveis, que inviabilizem a execução da ata tal como pactuada (Lei 14.133/2021,
+art. 124, II, “d”).
+b)
+em caso
+de criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a superveniência de
+disposições legais, com comprovada repercussão sobre os preços registrados;
+6.2
+Havendo
+previsão no edital de cláusula de reajustamento ou repactuação sobre os preços registrados:
+a)
+no caso
+do reajustamento, deverá ser respeitada a contagem da anualidade e o índice previstos para a contratação;
+b)
+no caso
+da repactuação, poderá ser a pedido do interessado, conforme critérios definidos para a contratação.
+7
+NEGOC
+IAÇÃO DE PREÇOS REGISTRADOS
+7.1
+Na
+hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por motivo
+superveniente, o órgão ou entidade gerenciadora convocará o fornecedor para negociar a redução do
+preço registrado.
+7.1.1
+Caso não
+aceite reduzir seu preço aos valores praticados pelo mercado, o fornecedor será liberado do compromisso
+assumido quanto ao item registrado, sem aplicação de penalidades administrativas.
+7.1.2
+Na
+hipótese prevista no item anterior, o gerenciador convocará os fornecedores do cadastro de reserva, na
+ordem de classificação, para verificar se aceitam reduzir seus preços aos valores de mercado e não
+convocará os licitantes ou fornecedores que tiveram seu registro cancelado.
+7.1.3
+Se não
+obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá ao cancelamento da ata de
+registro de preços, adotando as medidas cabíveis para obtenção de contratação mais vantajosa.
+7.1.4
+Na
+hipótese de redução do preço registrado, o órgão gerenciador comunicará aos órgãos interessados no
+registro de preços para que avaliem a conveniência e a oportunidade de diligenciarem negociação com
+vistas à alteração contratual (Lei 14.133/2021, art. 124).
+
+7.2
+Na
+hipótese de o preço de mercado tornar-se superior ao preço registrado e o fornecedor não poder cumprir
+as obrigações estabelecidas na ata, será facultado ao fornecedor requerer ao órgão gerenciador a
+alteração do preço registrado, mediante comprovação de fato superveniente que supostamente o
+impossibilite de cumprir o compromisso.
+7.2.1
+Neste
+caso, o fornecedor encaminhará, juntamente com o pedido de alteração, a documentação comprobatória
+ou a planilha de custos que demonstre a inviabilidade do preço registrado em relação às condições
+inicialmente pactuadas.
+7.2.2
+Não
+hipótese de não comprovação da existência de fato superveniente que inviabilize o preço registrado, o
+pedido será indeferido pelo órgão gerenciador e o fornecedor deverá cumprir as obrigações estabelecidas
+na ata, sob pena de cancelamento do seu registro, nos termos desta ata e da legislação aplicável.
+7.2.3
+Na
+hipótese de cancelamento do registro do fornecedor, o gerenciador convocará os fornecedores do
+cadastro de reserva, na ordem de classificação, para verificar se aceitam manter seus preços registrados.
+7.2.4
+Se não
+obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá ao cancelamento da ata de
+registro de preços e adotará as medidas cabíveis para a obtenção da contratação mais vantajosa.
+7.2.5
+Na
+hipótese de comprovação da majoração do preço de mercado que inviabilize o preço registrado, o órgão
+gerenciador atualizará o preço registrado, de acordo com a realidade dos valores praticados pelo
+mercado.
+7.2.6
+O órgão
+gerenciador comunicará aos órgãos participantes que tiverem firmado contratos decorrentes da ata de
+registro de preços sobre a efetiva alteração do preço registrado, para que avaliem a necessidade de
+alteração contratual (Lei 14.133/2021, art. 124).
+8
+REMAN
+EJAMENTO DAS QUANTIDADES REGISTRADAS NA ATA DE REGISTRO DE PREÇOS
+8.1
+As
+quantidades previstas para os itens com preços registrados nas atas de registro de preços poderão ser
+remanejadas pelo órgão ou entidade gerenciadora entre os órgãos ou as entidades participantes e não
+participantes do registro de preços.
+8.2
+O
+remanejamento somente poderá ser feito de órgão participante para órgão participante.
+8.3
+O órgão
+ou entidade gerenciadora que tiver estimado as quantidades que pretende contratar será considerado
+participante para efeito do remanejamento.
+8.4
+Na
+hipótese de remanejamento de órgão ou entidade participante para órgão ou entidade não participante,
+serão observados os limites do regulamento aprovado pela União, aqui observado subsidiariamente
+(Decreto 11.462/2023, art. 32).
+
+29
+
+8.5
+Competir
+á ao órgão ou à entidade gerenciadora autorizar o remanejamento solicitado, com a redução do
+quantitativo inicialmente informado pelo órgão ou pela entidade participante, desde que haja prévia
+anuência do órgão ou da entidade que sofrer redução dos quantitativos informados.
+8.6.
+Na
+hipótese da compra centralizada, não havendo indicação, pelo órgão gerenciador, dos quantitativos dos
+participantes da compra centralizada, a distribuição das quantidades para a execução descentralizada
+será por meio do remanejamento.
+9
+CANCE
+LAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS REGISTRADOS
+9.1
+O
+registro do fornecedor será cancelado pelo gerenciador, quando o fornecedor:
+a)
+descump
+rir as condições da ata de registro de preços, sem motivo justificado;
+b)
+não
+retirar a nota de empenho, ou instrumento equivalente, no prazo estabelecido pela Administração sem
+justificativa razoável;
+c)
+não
+aceitar manter seu preço registrado (Decreto 11.462/2023, art. 27, § 2º); ou
+d)
+sofrer
+sanção legal (Lei 14.133/2021, art. 156, III ou IV).
+9.1.1
+Na
+hipótese de aplicação de sanção legal (Lei 14.133/2021, art. 156, III ou IV), caso a penalidade aplicada
+ao fornecedor não ultrapasse o prazo de vigência da ata de registro de preços, poderá o órgão ou a
+entidade gerenciadora poderá, mediante decisão fundamentada, decidir pela manutenção do registro de
+preços, vedadas contratações derivadas da ata enquanto perdurarem os efeitos da sanção.
+9.2
+O
+cancelamento de registros nas hipóteses acima previstas será formalizado por decisão do órgão
+gerenciador, garantidos os princípios do contraditório e da ampla defesa.
+9.3
+Na
+hipótese de cancelamento do registro do fornecedor, o órgão gerenciador poderá convocar os licitantes
+que compõem o cadastro de reserva, observada a ordem de classificação.
+9.4
+O
+cancelamento dos preços registrados poderá ser realizado pelo órgão gerenciador, em determinada ata
+de registro de preços, total ou parcialmente, nas seguintes hipóteses, desde que devidamente
+comprovadas e justificadas:
+a)
+por razão
+de interesse público;
+b)
+a pedido
+do fornecedor, decorrente de caso fortuito ou força maior; ou
+
+30
+
+c)
+se
+não
+houver êxito nas negociações, nas hipóteses em que o preço de mercado tornar-se superior ou inferior
+ao preço registrado (Decreto 11.462/2023, artigos 26, § 3º e 27, § 4º).
+31
+
+10
+DAS
+PENALIDADES
+10.1
+O
+descumprimento da ata de registro de preços ensejará aplicação das penalidades estabelecidas no edital
+ou no aviso de contratação direta.
+10.1.1
+As
+sanções também se aplicam aos integrantes do cadastro de reserva no registro de preços que,
+convocados, não honrarem o compromisso assumido injustificadamente após terem assinado a ata.
+10.2
+É
+da
+competência do gerenciador a aplicação das penalidades decorrentes do descumprimento do pactuado
+nesta ata de registro de preço (Decreto 11.462/2023, art. 7º, XIV), exceto nas hipóteses em que o
+descumprimento disser respeito às contratações dos órgãos ou entidade participante, caso no qual caberá
+ao respectivo órgão participante a aplicação da penalidade (Decreto 11.462/2023, art. 8º, IX).
+10.3
+O órgão
+ou entidade participante deverá comunicar ao órgão gerenciador qualquer das ocorrências, dada a
+necessidade de instauração de procedimento para cancelamento do registro do fornecedor.
+11
+CONDI
+ÇÕES GERAIS
+11.1
+As
+condições gerais de execução do objeto, tais como os prazos para entrega e recebimento, as obrigações
+da Administração e do fornecedor registrado, penalidades e demais condições do ajuste, encontram-se
+definidos no Termo de Referência, anexo ao Edital.
+11.2
+No caso
+de adjudicação por preço global de grupo de itens, só será admitida a contratação de parte de itens do
+grupo se houver prévia pesquisa de mercado e demonstração de sua vantagem para o órgão ou a entidade.
+Para firmeza e validade do pactuado, a presente ata foi lavrada em X (xis) vias de igual teor, que, depois
+de lida e achada em ordem, vai assinada pelas partes e encaminhada cópia aos demais órgãos
+participantes (se houver).
+Vitorino, [dia] de [mês] de [ano].
+
+Representante legal do MUNICÍPIO

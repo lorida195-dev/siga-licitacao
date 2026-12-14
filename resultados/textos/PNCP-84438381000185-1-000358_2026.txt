@@ -1,0 +1,464 @@
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+
+ESTUDO TÉCNICO PRELIMINAR
+1. INFORMAÇÕES BÁSICAS
+Área Requisitante: Coordenadoria de Tecnologia da Informação
+2. ALINHAMENTO ENTRE A CONTRATAÇÃO E O PLANEJAMENTO
+2.1. A contratação está alinhada às atribuições permanentes da Coordenadoria de Tecnologia da Informação e
+ao planejamento de manutenção, ampliação e modernização da infraestrutura tecnológica do SAMAE, estando
+prevista no Plano de Contratações Anuais.
+2.2. Os recursos de Tecnologia da Informação sustentam os sistemas corporativos, a telemetria, o
+videomonitoramento, a comunicação de dados, a gestão administrativa e o atendimento ao público, sendo
+necessário planejar a reposição e a atualização dos ativos para preservar a disponibilidade, a segurança, o
+desempenho e a continuidade dos serviços.
+3. DESCRIÇÃO DA NECESSIDADE
+3.1. A Coordenadoria de Tecnologia da Informação é responsável pela administração da infraestrutura
+computacional que sustenta os sistemas corporativos utilizados pelo SAMAE, abrangendo servidores,
+equipamentos de rede, soluções de armazenamento, videomonitoramento, atendimento aos usuários e demais
+recursos tecnológicos indispensáveis ao funcionamento da Autarquia.
+3.2. A crescente utilização de soluções digitais exige investimentos contínuos na atualização da infraestrutura
+tecnológica, garantindo níveis adequados de disponibilidade, desempenho, segurança da informação e
+continuidade dos serviços públicos.
+3.3. A presente contratação visa suprir demandas relacionadas à ampliação da capacidade de armazenamento dos
+servidores NAS, expansão do sistema de videomonitoramento, modernização da infraestrutura de rede, reposição
+de componentes de hardware sujeitos ao desgaste natural, aquisição de ferramentas destinadas às atividades de
+manutenção da equipe técnica e fornecimento de licenças necessárias à operação dos sistemas existentes.
+3.4. A ausência da contratação poderá ocasionar indisponibilidade de serviços, redução da capacidade
+operacional da infraestrutura tecnológica, aumento do risco de falhas em equipamentos críticos,
+comprometimento da segurança das informações e prejuízos à continuidade das atividades administrativas e
+operacionais do SAMAE.
+4. LEVANTAMENTO DE MERCADO
+4.1. Para o atendimento da necessidade administrativa, foram analisadas as alternativas disponíveis no
+mercado, considerando a natureza dos itens, a infraestrutura tecnológica atualmente utilizada pelo SAMAE, os
+requisitos de compatibilidade, os custos envolvidos, a continuidade dos serviços e o aproveitamento dos
+equipamentos já incorporados ao patrimônio da Autarquia.
+4.2.
+4.3. Os produtos pretendidos podem ser divididos em duas categorias principais: bens e materiais de
+informática padronizados, amplamente comercializados por distribuidores, revendedores especializados e
+comércio eletrônico; e produtos vinculados à infraestrutura existente, cuja aquisição exige a comprovação de
+compatibilidade técnica, especialmente em relação aos servidores Synology NAS DS1817+ e DS1819+, ao
+sistema Synology Surveillance Station, à rede corporativa e ao notebook Samsung indicado no Termo de
+Referência.
+Rua: Erwino Menegotti, 478 – Água Verde - Jaraguá do Sul - SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 1 de 7
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+Solução 01 – Manutenção da infraestrutura atual, sem aquisição imediata
+4.4. A primeira alternativa consistiria na manutenção dos equipamentos e componentes atualmente disponíveis,
+realizando-se novas aquisições somente após a ocorrência de falhas, insuficiência de capacidade ou
+indisponibilidade dos recursos. Embora essa alternativa não gere desembolso imediato, apresenta elevado risco
+operacional, uma vez que a ausência de estoque mínimo e de capacidade adicional pode ocasionar interrupções,
+perda de desempenho, demora na recuperação dos serviços e necessidade de aquisições emergenciais,
+normalmente realizadas em condições menos favoráveis.
+
+Solução 02 – Contratação de serviços em nuvem, locação ou terceirização da infraestrutura
+4.3. Foram consideradas, ainda, soluções baseadas em armazenamento em nuvem, videomonitoramento como
+serviço, locação de equipamentos ou contratação de infraestrutura gerenciada. Tais modelos poderiam atender
+parcialmente às necessidades de armazenamento ou monitoramento, porém demandariam migração de dados
+e sistemas, adequações de segurança e conectividade, custos recorrentes, capacitação da equipe e maior
+dependência de fornecedores externos. Além disso, essas alternativas não atenderiam integralmente às demais
+demandas, como cabos, baterias, memórias, headsets, ferramentas e outros materiais necessários às atividades
+rotineiras da Coordenadoria de Tecnologia da Informação.
+Solução 03 – Aquisição de bens, componentes e licenças para ampliação e atualização da infraestrutura
+existente
+4.4. A aquisição de bens novos, componentes de reposição, materiais e licenças perpétuas permite ampliar a
+capacidade dos equipamentos existentes, substituir elementos sujeitos ao desgaste, expandir o sistema de
+videomonitoramento, modernizar a rede corporativa e fornecer à equipe técnica os recursos necessários às
+atividades de instalação e manutenção.
+4.5. Essa alternativa possibilita o aproveitamento dos ativos já pertencentes ao SAMAE, prolonga sua vida útil,
+reduz a necessidade de substituições integrais, evita custos recorrentes de locação ou assinatura, expande seu
+potencial e mantém a gestão direta da infraestrutura tecnológica pela Autarquia. Para os itens vinculados a
+equipamentos e sistemas já instalados, deverá ser exigida a comprovação de compatibilidade, admitindo-se
+produtos equivalentes ou superiores sempre que atendidos integralmente os requisitos técnicos.
+
+5. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+5.1. A solução consiste na aquisição de 10 itens, incluindo licenças perpétuas de software, equipamentos de
+rede e armazenamento, componentes, materiais de consumo e ferramentas de apoio.
+5.2. Os bens deverão ser novos, sem uso anterior, recondicionamento ou remanufatura, e incluir todos os
+componentes, acessórios, cabos, fontes, licenças, chaves de ativação, manuais, certificados e demais
+documentos necessários ao pleno funcionamento, quando aplicável.
+5.3. Em observância ao princípio da eficiência administrativa, previsto no art. 37 da Constituição Federal, bem
+como visando assegurar a continuidade operacional, a interoperabilidade e a otimização dos recursos públicos,
+os itens 1, 3, 4 e 5, além de atenderem integralmente às especificações técnicas estabelecidas neste instrumento,
+deverão ser plenamente compatíveis com a infraestrutura tecnológica atualmente existente no Samae de
+Jaraguá do Sul, composta pelos servidores Synology NAS DS1817+ e DS1819+ e pelo sistema Synology
+Surveillance Station, aos quais se destinam.
+Da mesma forma, o item 8 deverá ser compatível com o notebook Samsung especificado, admitindo-se o
+fornecimento de equipamento equivalente ou superior, desde que seja comprovado o atendimento integral aos
+requisitos técnicos e de compatibilidade necessários à sua perfeita integração ao ambiente computacional da
+Autarquia.
+Quanto aos demais itens, embora não haja necessidade de compatibilidade com equipamento ou fabricante
+específico, deverão observar rigorosamente todas as especificações técnicas previstas, de modo a garantir sua
+Rua: Erwino Menegotti, 478 – Água Verde - Jaraguá do Sul - SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 2 de 7
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+plena integração à infraestrutura tecnológica existente, preservando a padronização, a interoperabilidade, a
+segurança, a manutenção e o adequado funcionamento do ambiente de Tecnologia da Informação do Samae de
+Jaraguá do Sul.
+6. ESTIMATIVA DAS QUANTIDADES A SEREM CONTRATADAS
+6.1. As quantidades foram definidas pela Coordenadoria de Tecnologia da Informação com base, nas
+necessidades atuais da infraestrutura, expansão planejada dos sistemas, no histórico de utilização, necessidade
+de reposição de equipamentos e componentes e na capacidade instalada dos ambientes tecnológicos.
+
+Item
+1
+
+Descrição do Item
+HD Sata 3.5” 14TB, 7200 RPM,
+cache 512MB
+
+Unid.
+
+Quant.
+
+Valores unitários
+
+Unid.
+
+20
+
+R$ 3.096,00
+
+Unid.
+
+1
+
+Licença
+
+20
+
+R$ 485,00
+
+2
+
+R$ 184,90
+
+6
+
+Switch core gerenciável layer 3 - 24
+portas gigabit ethernet POE+ 4
+portas SFP ou SFP+
+Licenças perpétuas synology
+surveillance station – device licence
+PACK
+Módulo de memória RAM DDR3L
+NON-ECC sodimm 8GB
+1.600MHZ – para synology
+DS1817+
+Módulo de memória RAM DDR4
+ECC sodimm 16GB 2.133 ou
+2.666MHZ – para synology
+DS1819+
+Headset com fio fone de ouvido
+com microfone
+
+7
+
+Caixa de cabo ethernet cat6 cmx
+u/utp (vermelho)
+
+Unid.
+
+10
+
+R$ 1.189,90
+
+8
+
+Bateria para notebook samsung
+np550xda-kh2br
+
+Unid.
+
+2
+
+R$ 371,06
+
+9
+
+Bolsa de ferramentas
+
+Unid.
+
+1
+
+R$ 210,38
+
+10
+
+Claviculário metálico para 100
+chaves
+
+Unid.
+
+1
+
+R$ 539,63
+
+2
+
+3
+
+4
+
+5
+
+Unid.
+
+R$ 12.381,47
+
+R$ 719,59
+
+Unid.
+
+2
+
+Unid.
+
+10
+
+R$ 212,10
+
+7. ESTIMATIVA DE VALORES
+7.1. O custo estimado da contratação é de R$ 101.322,58 (cento e um mil, trezentos e vinte e dois reais e
+cinquenta e oito centavos), conforme os valores unitários e totais constantes na pesquisa de preços juntada ao
+presente processo.
+8. DESCRIÇÃO DOS REQUISITOS DA CONTRATAÇÃO
+8.1. A seleção do fornecedor será realizada por meio de Pregão, sob a forma eletrônica, com critério de
+julgamento pelo menor preço por item, por se tratar de bens comuns cujos padrões de desempenho e qualidade
+podem ser objetivamente definidos por especificações usuais de mercado.
+Rua: Erwino Menegotti, 478 – Água Verde - Jaraguá do Sul - SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 3 de 7
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+8.2. A contratação será formalizada por contrato, e cada Contratado deverá fornecer integralmente os
+quantitativos dos itens que lhe forem adjudicados no prazo máximo de 30 (trinta) dias corridos, contado do
+recebimento da Autorização de Fornecimento.
+8.3. A proposta ajustada deverá indicar a marca e o modelo dos produtos ofertados e, quando aplicável, ser
+acompanhada de prospectos, catálogos técnicos, datasheets ou documentação equivalente suficiente para
+comprovar o atendimento às especificações.
+8.4. Não será exigida amostra, sendo a conformidade verificada pela documentação técnica e no recebimento,
+mediante inspeções, testes de funcionamento e verificação de compatibilidade, a critério da fiscalização.
+8.5. As marcas e os modelos que serão indicados no Termo de Referência possuem caráter de referência de
+qualidade, desempenho e compatibilidade, admitindo-se equivalentes ou superiores. Para as licenças Synology
+Surveillance Station e para os componentes vinculados aos equipamentos existentes, deverá ser comprovada
+compatibilidade integral com a infraestrutura do SAMAE.
+8.6. Foi realizado levantamento preliminar em fontes públicas para identificar microempresas e empresas de
+pequeno porte sediadas na região da AMVALI com potencial de fornecimento dos itens desta contratação.
+8.7. Para os itens 1 a 8, recomenda-se a ampla participação. Esses produtos apresentam especificidades
+técnicas e, em razão dos requisitos de compatibilidade, procedência e garantia, são usualmente comercializados
+por fornecedores especializados ou distribuidores autorizados. Para esses itens, o levantamento de mercado não
+permitiu confirmar, por item, a existência de pelo menos três ME/EPP competitivas sediadas em Jaraguá do
+Sul ou na região da AMVALI e aptas a atender às exigências do edital.
+8.8. Para os itens 9 (bolsa de ferramentas) e 10 (claviculário metálico), identifica-se no levantamento de
+mercado potenciais fornecedores locais, sendo eles Refer Comércio Ltda, DS Ferramentas Brasil Ltda e Jordan
+Ferragens e Acessórios Ltda para a bolsa de ferramentas e Floriani Equipamentos para Escritório Ltda,
+Empório Geral — Schiewe Comércio e Serviços Ltda e Solicity Papel Ltda para o Claviculário Metálico. Por
+essa razão, recomenda-se manter a participação exclusiva de ME/EPP nesses dois itens.
+9. JUSTIFICATIVA PARA O PARCELAMENTO OU NÃO DA CONTRATAÇÃO
+9.1. Nos termos do art. 40, inciso V, alínea "b", da Lei nº 14.133/2021, as compras deverão observar, sempre
+que tecnicamente viável e economicamente vantajoso, o parcelamento do objeto, visando ampliar a
+competitividade e possibilitar a participação de maior número de fornecedores.
+9.2. Para a presente contratação, não foi encontrado óbice ao parcelamento do objeto, motivo pelo qual a licitação
+será por item e não por lotes ou global.
+10. CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES
+10.1. Não há contratações que guardam relação com o objeto da compra pretendida, tanto entre aquelas já realizadas,
+quanto entre as futuras.
+11. RESULTADOS PRETENDIDOS
+11.1 Com a contratação pretende-se:
+a) ampliar a capacidade de armazenamento dos servidores;
+b) modernizar a infraestrutura de rede corporativa;
+c) expandir o sistema de videomonitoramento;
+d) aumentar a disponibilidade dos serviços de TI;
+e) reduzir riscos de indisponibilidade dos sistemas;
+Rua: Erwino Menegotti, 478 – Água Verde - Jaraguá do Sul - SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 4 de 7
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+f) proporcionar maior segurança da informação;
+g) melhorar o desempenho da infraestrutura tecnológica;
+h) disponibilizar ferramentas adequadas para manutenção;
+l) assegurar continuidade dos serviços públicos prestados pelo SAMAE.
+12. PROVIDÊNCIAS PREVIAMENTE À CELEBRAÇÃO DO CONTRATO
+12.1. Para viabilizar a adequada execução da contratação, deverão ser adotadas previamente as seguintes providências
+administrativas e operacionais:
+a) concluir e validar a pesquisa de preços e o orçamento estimado;
+c) revisar e validar as especificações técnicas, especialmente as exigências de compatibilidade e certificação;
+d) verificar a disponibilidade orçamentária e emitir a respectiva reserva de dotação;
+13. POSSÍVEIS IMPACTOS AMBIENTAIS
+e) designar formalmente o gestor e os fiscais do contrato;
+13.1. Os principais impactos ambientais estão associados à fabricação, ao consumo de energia, às embalagens e
+ao descarte de componentes eletrônicos e baterias. Como medidas mitigadoras, deverão ser observadas:
+a) aquisição de produtos duráveis, eficientes e compatíveis com os equipamentos existentes, evitando
+substituições prematuras;
+b) separação e destinação adequada das embalagens para reciclagem;
+c) encaminhamento de baterias, cabos, memórias, discos e demais resíduos eletroeletrônicos para logística
+reversa ou destinação ambientalmente adequada;
+d) cumprimento da legislação ambiental aplicável.
+14. DECLARAÇÃO DE VIABILIDADE
+14.1. Após a análise da necessidade administrativa, das alternativas disponíveis no mercado, da viabilidade
+técnica da solução, da estimativa de custos e dos benefícios esperados, conclui-se que a contratação mostra-se
+tecnicamente adequada, economicamente vantajosa e plenamente viável.
+14.2. A solução proposta atende ao interesse público, assegura a continuidade dos serviços de Tecnologia da
+Informação do SAMAE e encontra-se alinhada aos princípios da eficiência, economicidade, planejamento e
+competitividade previstos na Lei nº 14.133/2021.
+14.2. Dessa forma, opina-se pela viabilidade da contratação, recomendando-se o prosseguimento do processo
+licitatório na modalidade Pregão Eletrônico, com julgamento pelo menor preço por item.
+
+Charles Sérgio Pereira
+Coordenador de TI
+
+Ricardo Rafael Pellis
+Técnico em Informática
+Responsável Técnico
+Rua: Erwino Menegotti, 478 – Água Verde - Jaraguá do Sul - SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 5 de 7
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+
+DIMAS MULLER BOENO
+•••.428.969-••
+Data: 02/12/2026 14:18
+
+Dimas Müller Boeno
+Analista de Compras e Licitações
+Responsável pela confecção do Documento
+
+Rua: Erwino Menegotti, 478 – Água Verde - Jaraguá do Sul - SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 6 de 7
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE JARAGUÁ DO SUL
+SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA ESGOTO
+ANEXO I DO ESTUDO TÉCNICO PRELIMINAR – MAPA DE RISCOS
+Fase
+
+Planejamento
+
+Planejamento/Licitação
+
+Licitação
+
+Risco
+
+Definição inadequada das
+especificações ou dos requisitos
+de compatibilidade
+
+Pesquisa de preços insuficiente
+ou desatualizada
+
+Oferta de produto sem
+comprovação das especificações
+
+Execução Contratual
+
+Atraso na entrega dos bens ou
+das licenças
+
+Desfazimento
+
+Descarte inadequado de
+componentes eletrônicos,
+baterias ou mídias com dados
+
+Responsável
+
+Consequências
+
+Medidas
+
+Área Requisitante
+
+Aquisição de produtos incompatíveis,
+desempenho insuficiente,
+impossibilidade de instalação ou
+necessidade de substituição.
+
+Confeccionar, revisar e validar
+tecnicamente o Termo de
+Referência; exigir marca/modelo
+e documentação técnica;
+confirmar compatibilidade com a
+infraestrutura existente.
+
+Setor de Compras
+
+Licitação deserta ou fracassada,
+preços superiores ao mercado ou
+orçamento incompatível com a rápida
+evolução tecnológica.
+
+Realizar pesquisa com fontes
+idôneas e atuais, conferir a
+equivalência dos modelos
+pesquisados e revisar os valores
+antes da publicação.
+
+Agente de Contratação e
+Área Técnica
+
+Aceitação de proposta incompatível,
+atraso no julgamento ou posterior
+rejeição do produto.
+
+Exigir indicação de marca e
+modelo e, quando aplicável,
+prospectos, catálogos, datasheets
+e certificações; realizar
+diligência técnica quando
+necessária.
+
+Contratada
+
+Indisponibilidade de recursos, atraso
+na ampliação da infraestrutura e
+prejuízo às atividades de TI.
+
+Acompanhar o prazo de 30 dias,
+registrar comunicações, notificar
+a contratada e aplicar as sanções
+cabíveis quando houver
+inadimplemento.
+
+Área Requisitante
+
+Danos ambientais, exposição de
+informações e descumprimento de
+procedimentos internos.
+
+Promover eliminação segura de
+dados, logística reversa e
+destinação ambientalmente
+adequada, com registro da baixa
+patrimonial quando aplicável.
+
+Rua: Erwino Menegotti, 478 – Água Verde – Jaraguá do Sul – SC
+89254-000 – Telefone/WhatsApp: (47) 2106-9100 – www.samaejs.com.br
+
+Página 6 de 6
