@@ -1,0 +1,24 @@
+name: Diagnóstico de município
+on:
+  workflow_dispatch:
+    inputs:
+      ibge: {description: "Código IBGE do município", required: true}
+      uf: {description: "UF", required: true}
+      termo: {description: "Termo a procurar no objeto", required: true}
+      tce: {description: "Procurar também no TCE-RS (nome do órgão)", required: false, default: ""}
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: PNCP
+        run: python3 -u ferramentas/diagnostico.py "${{ inputs.ibge }}" "${{ inputs.uf }}" "${{ inputs.termo }}"
+      - name: TCE-RS
+        if: ${{ inputs.tce != '' }}
+        continue-on-error: true
+        run: |
+          curl -fsSL --retry 5 --retry-all-errors --retry-delay 60 --max-time 2700 -o tce.zip "https://dados.tce.rs.gov.br/dados/licitacon/licitacao/ano/$(date +%Y).csv.zip"
+          unzip -o -j tce.zip licitacao.csv -d d
+          head -1 d/licitacao.csv
+          grep -i "${{ inputs.tce }}" d/licitacao.csv | cut -c1-600 | tail -40
