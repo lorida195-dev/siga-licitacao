@@ -1,0 +1,37 @@
+name: Histórico de licitações
+
+on:
+  schedule:
+    - cron: "37 4 * * *" # 01:37 em Brasília, depois do radar
+  workflow_dispatch:
+    inputs:
+      max_resultados:
+        description: "Quantos editais encerrados consultar para itens e vencedores"
+        default: "600"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  historico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Histórico (PNCP)
+        run: python3 -u historico.py --max-resultados ${{ inputs.max_resultados || '600' }}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add estado resultados
+          git diff --cached --quiet || git commit -m "Histórico $(date +%Y-%m-%d)"
+          git pull --rebase -X theirs -q && git push
