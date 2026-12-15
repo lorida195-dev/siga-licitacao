@@ -9,7 +9,11 @@ from pathlib import Path
 RES = Path(__file__).parent / "resultados"
 dest = Path(sys.argv[1] if len(sys.argv) > 1 else "pub_hist")
 (dest / "hist").mkdir(parents=True, exist_ok=True)
-hist = json.loads((RES / "historico.json").read_text(encoding="utf-8"))
+hist = {"atualizado": "", "itens": []}
+for f in sorted(RES.glob("historico_??.json")):
+    j = json.loads(f.read_text(encoding="utf-8"))
+    hist["itens"] += j["itens"]
+    hist["atualizado"] = max(hist["atualizado"], j.get("atualizado") or "")
 try:
     itens = json.loads((RES / "historico_itens.json").read_text(encoding="utf-8"))
 except Exception:

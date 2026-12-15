@@ -20,7 +20,7 @@ from datetime import datetime, timedelta
 import radar
 
 RES = radar.RESULTADOS
-HIST = RES / "historico.json"
+HIST = RES / "historico.json"  # antigo (um arquivo só)
 HIST_ITENS = RES / "historico_itens.json"
 ESTADO = radar.RAIZ / "estado" / "historico.json"
 MODS = [6, 8, 4, 7, 5]  # pregão eletr., dispensa, concorrência eletr., pregão presencial, concorrência presencial
@@ -66,18 +66,36 @@ def varrer_publicadas(ini, fim, uf, mod):
     return saida
 
 
-def buscar_editais(perfil, cls, dias, hoje):
-    estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {}
-    ufs = perfil.get("ufs_prioritarias") or ["SC", "PR", "RS"]
+def arq_uf(uf):
+    return RES / f"historico_{uf}.json"
+
+
+def ler_uf(uf):
     try:
-        atual = {i["id"]: i for i in json.loads(HIST.read_text(encoding="utf-8"))["itens"]}
+        return {i["id"]: i for i in json.loads(arq_uf(uf).read_text(encoding="utf-8"))["itens"]}
     except Exception:
-        atual = {}
+        return {}
+
+
+def gravar_uf(uf, atual, inicio_min):
+    limite = inicio_min.isoformat()
+    itens = [i for i in atual.values() if (i.get("publicado") or "9999") >= limite]
+    itens.sort(key=lambda i: i.get("encerramento") or i.get("abertura") or i.get("publicado") or "", reverse=True)
+    arq_uf(uf).write_text(json.dumps({"atualizado": datetime.now(radar.FUSO).isoformat(timespec="minutes"), "itens": itens},
+                                     ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return itens
+
+
+def buscar_editais(perfil, cls, dias, hoje, ufs):
+    """Grava depois de cada modalidade, para não perder o trabalho se o tempo acabar."""
+    ESTADO.parent.mkdir(exist_ok=True)
     inicio_min = hoje - timedelta(days=dias)
-    novos = 0
     for uf in ufs:
+        atual = ler_uf(uf)
         for mod in MODS:
+            estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {}
             chave = f"{uf}-{mod}"
+            # estado guarda até onde já varreu; continua dali (3 dias de folga)
             desde = datetime.strptime(estado[chave], "%Y-%m-%d").date() - timedelta(days=3) if chave in estado else inicio_min
             desde = max(desde, inicio_min)
             t0, n, d = time.time(), 0, desde
@@ -89,21 +107,23 @@ def buscar_editais(perfil, cls, dias, hoje):
                         continue
                     it.update(compat=c["compat"], grupos=c["grupos"], tipo=radar.tipo_objeto(it["objeto"]))
                     it["objeto"] = it["objeto"][:600]
-                    if it["id"] not in atual:
-                        novos += 1
                     atual[it["id"]] = it
                     n += 1
                 d = ate + timedelta(days=1)
-            estado[chave] = hoje.isoformat()
+                # salva o progresso a cada janela de 15 dias
+                gravar_uf(uf, atual, inicio_min)
+                estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {}
+                estado[chave] = (d - timedelta(days=1)).isoformat()
+                ESTADO.write_text(json.dumps(estado, indent=0, sort_keys=True))
             print(f"  histórico {uf} mod {mod}: {n} no perfil desde {desde} em {time.time() - t0:.0f}s", flush=True)
-    limite = inicio_min.isoformat()
-    itens = [i for i in atual.values() if (i.get("publicado") or "9999") >= limite]
-    itens.sort(key=lambda i: i.get("encerramento") or i.get("abertura") or i.get("publicado") or "", reverse=True)
-    HIST.write_text(json.dumps({"atualizado": datetime.now(radar.FUSO).isoformat(timespec="minutes"), "itens": itens},
-                               ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    ESTADO.parent.mkdir(exist_ok=True)
-    ESTADO.write_text(json.dumps(estado, indent=0, sort_keys=True))
-    print(f"Histórico: {len(itens)} editais ({novos} novos)", flush=True)
+        itens = gravar_uf(uf, atual, inicio_min)
+        print(f"Histórico {uf}: {len(itens)} editais", flush=True)
+
+
+def todos_editais():
+    itens = []
+    for f in sorted(RES.glob("historico_??.json")):
+        itens += json.loads(f.read_text(encoding="utf-8"))["itens"]
     return itens
 
 
@@ -177,10 +197,12 @@ def main(argv):
     hoje = datetime.now(radar.FUSO).date()
     perfil = json.loads(radar.PERFIL.read_text(encoding="utf-8"))
     cls = radar.Classificador(perfil)
-    print("Histórico de editais (PNCP)…", flush=True)
-    itens = buscar_editais(perfil, cls, arg(argv, "--dias", 365), hoje)
+    ufs = [arg(argv, "--uf", "")] if "--uf" in argv else (perfil.get("ufs_prioritarias") or ["SC", "PR", "RS"])
+    if "--sem-editais" not in argv:
+        print("Histórico de editais (PNCP)…", flush=True)
+        buscar_editais(perfil, cls, arg(argv, "--dias", 365), hoje, ufs)
     if "--sem-resultados" not in argv:
-        buscar_resultados(itens, hoje, arg(argv, "--max-resultados", 500))
+        buscar_resultados(todos_editais(), hoje, arg(argv, "--max-resultados", 500))
     return 0
 
 

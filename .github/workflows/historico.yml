@@ -2,7 +2,7 @@ name: Histórico de licitações
 
 on:
   schedule:
-    - cron: "37 4 * * *" # 01:37 em Brasília, depois do radar
+    - cron: "37 4 * * *" # 01:37 em Brasília
   workflow_dispatch:
     inputs:
       max_resultados:
@@ -13,25 +13,57 @@ permissions:
   contents: write
 
 concurrency:
-  group: radar
+  group: historico
   cancel-in-progress: false
 
 jobs:
-  historico:
+  editais:
     runs-on: ubuntu-latest
-    timeout-minutes: 330
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        uf: [SC, PR, RS]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Histórico (PNCP)
-        run: python3 -u historico.py --max-resultados ${{ inputs.max_resultados || '600' }}
+      - name: Editais ${{ matrix.uf }} (PNCP)
+        timeout-minutes: 320
+        run: python3 -u historico.py --uf ${{ matrix.uf }} --sem-resultados
       - name: Guardar
         if: always()
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add estado resultados
-          git diff --cached --quiet || git commit -m "Histórico $(date +%Y-%m-%d)"
-          git pull --rebase -X theirs -q && git push
+          git add resultados/historico_${{ matrix.uf }}.json estado/historico.json || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Histórico ${{ matrix.uf }} $(date +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && break; sleep $((i*15)); done
+  resultados:
+    needs: editais
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Itens e vencedores
+        timeout-minutes: 180
+        run: |
+          git pull -q || true
+          python3 -u historico.py --sem-editais --max-resultados ${{ inputs.max_resultados || '600' }}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add resultados/historico_itens.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Histórico: itens e vencedores $(date +%Y-%m-%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && break; sleep $((i*15)); done
