@@ -22,7 +22,20 @@ import radar
 RES = radar.RESULTADOS
 HIST = RES / "historico.json"  # antigo (um arquivo só)
 HIST_ITENS = RES / "historico_itens.json"
-ESTADO = radar.RAIZ / "estado" / "historico.json"
+ESTADO_ANTIGO = radar.RAIZ / "estado" / "historico.json"
+
+
+def estado_arq(uf):
+    return radar.RAIZ / "estado" / f"historico_{uf}.json"
+
+
+def ler_estado(uf):
+    for f in (estado_arq(uf), ESTADO_ANTIGO):
+        if f.exists():
+            e = {k: v for k, v in json.loads(f.read_text()).items() if k.startswith(uf + "-")}
+            if e:
+                return e
+    return {}
 MODS = [6, 8, 4, 7, 5]  # pregão eletr., dispensa, concorrência eletr., pregão presencial, concorrência presencial
 
 
@@ -88,12 +101,12 @@ def gravar_uf(uf, atual, inicio_min):
 
 def buscar_editais(perfil, cls, dias, hoje, ufs):
     """Grava depois de cada modalidade, para não perder o trabalho se o tempo acabar."""
-    ESTADO.parent.mkdir(exist_ok=True)
+    estado_arq("XX").parent.mkdir(exist_ok=True)
     inicio_min = hoje - timedelta(days=dias)
     for uf in ufs:
         atual = ler_uf(uf)
         for mod in MODS:
-            estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {}
+            estado = ler_estado(uf)
             chave = f"{uf}-{mod}"
             # estado guarda até onde já varreu; continua dali (3 dias de folga)
             desde = datetime.strptime(estado[chave], "%Y-%m-%d").date() - timedelta(days=3) if chave in estado else inicio_min
@@ -112,9 +125,9 @@ def buscar_editais(perfil, cls, dias, hoje, ufs):
                 d = ate + timedelta(days=1)
                 # salva o progresso a cada janela de 15 dias
                 gravar_uf(uf, atual, inicio_min)
-                estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {}
+                estado = ler_estado(uf)
                 estado[chave] = (d - timedelta(days=1)).isoformat()
-                ESTADO.write_text(json.dumps(estado, indent=0, sort_keys=True))
+                estado_arq(uf).write_text(json.dumps(estado, indent=0, sort_keys=True))
             print(f"  histórico {uf} mod {mod}: {n} no perfil desde {desde} em {time.time() - t0:.0f}s", flush=True)
         itens = gravar_uf(uf, atual, inicio_min)
         print(f"Histórico {uf}: {len(itens)} editais", flush=True)
