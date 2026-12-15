@@ -1,0 +1,13 @@
+name: Busca no PNCP
+on:
+  workflow_dispatch:
+    inputs:
+      termos: {description: "Termos separados por ;", required: true}
+jobs:
+  busca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          IFS=';' read -ra T <<< "${{ inputs.termos }}"
+          python3 -u ferramentas/busca_pncp.py "${T[@]}"
