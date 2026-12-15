@@ -1,0 +1,3375 @@
+PREGÃO ELETRÔNICO SRP Nº 32/2026
+CONTRATANTE
+Consórcio Intermunicipal de Saúde do Oeste do Paraná – CISOP.
+OBJETO
+Registro de Preços para eventual e futura Aquisição de Pneus, visando atender as demandas do CISOP
+e do SIMPR.
+VALOR TOTAL DA CONTRATAÇÃO
+R$ 49.013,92 (quarenta e nove mil e treze reais e noventa e dois centavos).
+DATA DA SESSÃO PÚBLICA
+Dia 07/01/2027 às 9h00min (horário de Brasília)
+LOCAL DA SESSÃO PÚBLICA
+https://bnc.org.br
+CRITÉRIO DE JULGAMENTO:
+menor preço por item
+MODO DE DISPUTA:
+Aberto
+PREFERÊNCIA ME/EPP/EQUIPARADAS
+Exclusiva para Micro e Pequenas Empresas
+PREGOEIRA
+Cassieli Seghatti, designada através da Portaria n° 077/2026.
+
+•
+
+pág. 1
+
+SUMÁRIO
+1. PREÂMBULO: ........................................................................................................................................ 3
+2. DO OBJETO DO PREGÃO .................................................................................................................... 3
+3. DO TIPO DO PREGÃO .......................................................................................................................... 4
+4. DA DOTAÇÃO ORÇAMENTÁRIA .......................................................................................................... 4
+5. DAS DISPOSIÇÕES PRELIMINARES ................................................................................................... 4
+6. DO RECEBIMENTO, ABERTURA DAS PROPOSTAS E DATA DO PREGÃO ...................................... 4
+7. DAS CONDIÇÕES PARA PARTICIPAÇÃO ........................................................................................... 4
+8. DO CREDENCIAMENTO NO SISTEMA DE LICITAÇÕES DA BOLSA NACIONAL DE COMPRAS (BNC) E
+DA PARTICIPAÇÃO ................................................................................................................................... 6
+9. DA DISPONIBILIDADE E AQUISIÇÃO DO EDITAL............................................................................... 7
+10. DO REGULAMENTO OPERACIONAL DO PREGÃO ELETRÔNICO .................................................. 7
+11. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO .......................... 8
+12. DO PREENCHIMENTO DA PROPOSTA ............................................................................................. 8
+13. DA ABERTURA DA SESSÃO PÚBLICA .............................................................................................. 9
+14. DA FORMULAÇÃO DE LANCES ....................................................................................................... 10
+15. DA ACEITABILIDADE DA PROPOSTA VENCEDORA ...................................................................... 12
+16. DAS CONDIÇÕES DE HABILITAÇÃO ............................................................................................... 13
+17. DO LOCAL DA ENTREGA DA DOCUMENTAÇÃO............................................................................ 15
+18. DA ATA DE REGISTRO DE PREÇOS ............................................................................................... 15
+19. DA FORMA DO CADASTRO DE RESERVA...................................................................................... 16
+20. DOS ESCLARECIMENTOS AO EDITAL ............................................................................................ 17
+21. DAS PROVIDÊNCIAS E IMPUGNAÇÃO AO EDITAL ........................................................................ 17
+22. DOS RECURSOS ADMINISTRATIVOS E REABERTURA DA SESSÃO PÚBLICA .......................... 18
+23. DAS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS ....................................................................... 19
+24. DA ADJUDICAÇÃO ............................................................................................................................ 21
+25. DA HOMOLOGAÇÃO ......................................................................................................................... 22
+26. DA DIVULGAÇÃO DO RESULTADO FINAL DO PREGÃO ............................................................... 22
+27. DO PRAZO DE VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS ................................................... 22
+28. DO REAJUSTE, ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS ....................... 22
+29. DA FISCALIZAÇÃO DA ATA .............................................................................................................. 24
+30. DA GESTÃO DA ATA ......................................................................................................................... 24
+31. DAS CONDIÇÕES DE ENTREGA DO OBJETO ................................................................................ 24
+32. DAS CONDIÇÕES DE PAGAMENTO ................................................................................................ 25
+33. DA FISCALIZAÇÃO, DA FRAUDE E CORRUPÇÃO .......................................................................... 27
+34. DA PROTEÇÃO DE DADOS .............................................................................................................. 28
+35. DAS DISPOSIÇÕES FINAIS .............................................................................................................. 29
+36. DAS INFORMAÇÕES......................................................................................................................... 31
+37. DA RELAÇÃO DE ANEXOS ............................................................................................................... 31
+
+•
+
+pág. 2
+
+EDITAL DE PREGÃO ELETRÔNICO Nº 32/2026
+PROCESSO ADMINISTRATIVO N° 70/2026
+SISTEMA DE REGISTRO DE PREÇOS
+1. PREÂMBULO:
+O CONSÓRCIO INTERMUNICIPAL DE SAÚDE DO OESTE DO PARANÁ – CISOP, Pessoa Jurídica
+devidamente inscrito no CNPJ sob nº 00.944.673/0001-08, torna pública a realização de procedimento de
+licitação, por intermédio da Sra. Cassieli Seghatti, pregoeira oficial, designada pela Portaria nº 077/2026 do
+CSIOP, a qual realizará a licitação, na modalidade pregão, na forma eletrônica, nos termos da Lei Federal nº
+14.133 de 1º de abril de 2021, e na Resolução nº 01/2024 do CISOP, que regulamentou a Lei de Licitações no
+âmbito do Consórcio Intermunicipal de Saúde do Oeste do Paraná – CISOP, e demais legislações aplicáveis e
+ainda de acordo com as condições estabelecidas neste edital e seus anexos.
+Pregão Eletrônico nº: 32/2026
+
+Data de Abertura: 07/01/2027
+Horário: 09h00min.
+Portal BNC: https://bnc.org.br
+Objeto: Registro de Preços para eventual e futura Aquisição de Pneus, visando atender as demandas do
+CISOP e do SIMPR, conforme condições, quantidades e exigências estabelecidas neste edital e seus
+anexos.
+Valor Total Estimado:
+R$ 49.013,92 (quarenta e nove mil e treze reais e noventa e dois centavos).
+Forma de
+Modo de Disputa
+Instrumento
+Vistoria
+Adjudicação
+Aberto
+Item
+Ata de Registro de Preços
+Não
+Exclusiva para
+Exclusiva para
+Reserva Cota
+Exclusiva ME/EPP?
+Exige Amostra
+âmbito local?
+âmbito Regional?
+ME/EPP?
+Sim
+Não
+Não
+Não
+Não
+1.1. RECEBIMENTO DAS PROPOSTAS: Até às 08h00min do dia 07 de janeiro de 2027.
+1.2. ABERTURA E JULGAMENTO DAS PROPOSTAS: Até às 09h00min do dia 07 de janeiro de 2027.
+1.3. INÍCIO DA SESSÃO DA DISPUTA DE PREÇOS: Até às 09h00min do dia 07 de janeiro de 2027.
+1.4. Para todas as referências de tempo será observado o horário de Brasília (DF).
+1.5. Para participação na licitação, os interessados deverão providenciar o seu cadastramento, sua certificação
+e seu credenciamento no portal de licitações, sistema portal de licitações Bolsa Nacional de Compras - BNC, de
+acordo com a Licença de Uso de Software celebrado com o CISOP.
+2. DO OBJETO DO PREGÃO
+
+•
+
+pág. 3
+
+2.1. Registro de Preços para eventual e futura Aquisição de Pneus, visando atender as demandas do
+CISOP e do SIMPR, conforme condições, quantidades e exigências estabelecidas neste edital e seus anexos.
+2.2. Os pneus ofertados deverão ser novos, de primeiro uso, fabricados com matéria-prima virgem e de acordo
+com as normas técnicas vigentes da ABNT e regulamentações do INMETRO (Portaria INMETRO nº 379/2021
+ou substituta). Não serão aceitos pneus remanufaturados, recauchutados, recapados, remoldados, reformados,
+recondicionados, reciclados ou submetidos a qualquer outro processo similar de reaproveitamento de carcaça,
+atender integralmente às especificações constantes no Termo de Referência.
+3. DO TIPO DO PREGÃO
+3.1. Este pregão eletrônico é do tipo MENOR PREÇO POR ITEM.
+4. DA DOTAÇÃO ORÇAMENTÁRIA
+4.1. As despesas decorrentes da presente licitação onerarão os seguintes recursos orçamentários conforme
+apontado pelo departamento contábil do CISOP:
+Conta
+6
+34
+
+Fonte
+2000
+1007
+
+Administração
+CISOP
+SIMPR
+
+Descrição
+PNEUS
+PNEUS
+
+Rubrica
+3.3.90.30.39.01
+3.3.90.30.39.01
+
+5. DAS DISPOSIÇÕES PRELIMINARES
+5.1. O pregão eletrônico será realizado em sessão pública, por meio da INTERNET, mediante condições de
+segurança – criptografia e autenticação – em todas as suas fases através do Sistema de Pregão Eletrônico
+(Licitações) da Bolsa Nacional de Compras (BNC).
+5.2. Os trabalhos serão conduzidos pela pregoeira do CISOP, mediante a inserção e monitoramento de dados
+gerados ou transferidos para o aplicativo “BNC” constante da página eletrônica da Bolsa Nacional de
+Compras(BNC) https://bnc.org.br.
+6. DO RECEBIMENTO, ABERTURA DAS PROPOSTAS E DATA DO PREGÃO
+6.1. O fornecedor deverá observar as datas e os horários limites previstos para a inscrição ecadastramento e a
+abertura da proposta, atentando também para a data e horário para início da disputa previsto nos itens 1.1., 1.2.
+e 1.3.
+7. DAS CONDIÇÕES PARA PARTICIPAÇÃO
+7.1. Poderão participar deste pregão eletrônico os interessados cujo ramo de atividade seja compatível com o
+objeto da licitação e que estiverem previamente cadastradas junto a Bolsa Nacional de Compras (BNC).
+
+•
+
+pág. 4
+
+7.2. Os itens objeto deste pregão eletrônico para participação exclusiva de microempresas e empresas de
+pequeno porte, nos termos do Art. 48 da Lei Complementar nº 123 de 14 de dezembro de 2006.
+7.2.1. A obtenção do benefício a que se refere o item anterior fica limitada às microempresas e às empresas de
+pequeno porte que, no ano-calendário de realização da licitação, ainda não tenham celebrado contratos com a
+Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de
+enquadramento como empresa de pequeno porte.
+7.3. É vedada a participação de empresa em forma de consórcios ou grupos de empresas.
+OBS: Justifica-se a vedação de participação de consórcio, tendo em vista que o objeto lançado nesta licitação
+não se mostra complexo ou de grande vulto técnico, não justificando a participação de consórcios.
+7.4. Nas contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do contrato
+na aplicação dos limites acima.
+7.5. Não será admitida a participação, direta ou indiretamente, na licitação:
+a) de funcionários ou dirigentes do CISOP ou de pessoas jurídicas cujos sócios sejam funcionários ou
+dirigentes do CISOP;
+b) de empresas estrangeiras que não funcionem no País;
+c) de interessados que se encontrem sob falência, concordata, concurso de credores, dissolução e
+liquidação, de consórcio de empresas, qualquer que seja sua forma de constituição;
+d) de empresas com participação societária entre si e empresas do mesmo grupo econômico de direito e/ou
+de fato, exceto para propostas para itens ou lotes distintos;
+e) de empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou executivo
+ou da qual o autor do projeto seja dirigente, gerente, acionista ou detentor de mais de 5% (cinco por
+cento) do capital com direito a voto ou controlador, responsável técnico ou subcontratado (quando for o
+caso);
+f) também estão abrangidos pela proibição aqueles que tenham sido punidos com suspensão temporária
+de participação em licitação e impedimento de contratar com a Administração, e ainda, aqueles
+declarados inidôneos para licitar ou contratar com a Administração Pública, a ser verificado no momento
+do credenciamento dos interessados.
+7.6. No caso de constar Certidão Positiva em relação aos débitos e, se tratando o licitante de Micro ou Pequena
+Empresa, enquadradas no disposto no item 7.2, sagrando-se vencedor do certame, este fará jus ao prazo de 5
+(cinco) dias úteis para apresentar a Certidão Negativa de Débitos ou a Certidão Positiva com Efeitos de Negativa
+de Débitos, em atendimento ao disposto no Art. 43, § 1º, da Lei Complementar nº 123 de 14 de dezembro de
+2006.
+7.7. O licitante deverá estar credenciado, de forma direta ou através de empresas associadas à Bolsa Nacional
+de Compras (BNC), até no mínimo uma hora antes do horário fixado no edital para o recebimento das propostas.
+7.8. O cadastramento do licitante deverá ser requerido acompanhado dos seguintes documentos:
+a) Instrumento particular de mandato outorgando a corretora associada, por meio de seu operador
+• pág. 5
+
+devidamente credenciado junto a Bolsa Nacional de Compras (BNC), poderes específicos de sua
+representação no pregão eletrônico.
+b) Declaração de seu pleno conhecimento, de aceitação e de atendimento as exigências de habilitação
+previstas neste edital.
+c) Especificações do item objeto da licitação em conformidade com este edital, constando preço, marca e
+modelo e em caso de itens específicos mediante solicitação da pregoeira no ícone ARQ, inserção de
+catálogos do fabricante. “A empresa participante do certame não deve ser identificada”.
+d) O custo de operacionalização e uso do sistema ficará a cargo do Licitante, que pagará a Bolsa Nacional
+de Compras (BNC), provedora do sistema eletrônico, o equivalente ao percentual estabelecido pela
+mesma sobre o valor contratual ajustado, a título de taxa pela utilização dos recursos de tecnologia da
+informação, em conformidade com o regulamento operacional da Bolsa Nacional de Compras (BNC).
+7.9. A participação no pregão eletrônico dar-se-á por meio de digitação da chave e senha, pessoal e intransferível
+do representante credenciado e subsequente envio da proposta, acompanhada dos documentos de habilitação,
+exclusivamente por meio do sistema eletrônico, observado data e horário limite estabelecidos.
+OBS.: a informação dos dados para acesso deve ser feita na página inicial do site https://bnc.org.br, opção
+“Acesso Identificado”.
+7.10. Caberá ao licitante interessado em participar do pregão eletrônico, responsabilizar-se formalmente pelas
+transações efetuadas em seu nome, assumir como firmes e verdadeiras suas propostas e seus lances, inclusive
+os atos praticados diretamente ou por seu representante, excluída a responsabilidade do provedor do sistema
+ou do CISOP por eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros.
+7.11. A chave de identificação e a senha dos operadores poderão ser utilizadas em qualquer pregão eletrônico,
+salvo quando canceladas por solicitação do credenciado, por iniciativa da Bolsa Nacional de Compras (BNC),
+devidamente justificada.
+7.12. A licitante deverá manifestar, por meio de seu operador designado, em campo próprio do sistema, pleno
+conhecimento, aceitação e atendimento às exigências de habilitação previstas no edital.
+7.13. Qualquer dúvida em relação ao acesso no sistema operacional, poderá ser esclarecida pela Bolsa Nacional
+de Compras (BNC), através do telefone / WhatsApp: (42) 3026-4550, e-mail: contato@bnc.org.br, podendo ser
+feito até uma hora antes do horário fixado neste edital para o recebimento das propostas.
+8. DO CREDENCIAMENTO NO SISTEMA DE LICITAÇÕES DA BOLSA NACIONAL DE COMPRAS (BNC) E
+DA PARTICIPAÇÃO
+8.1. As pessoas jurídicas ou firmas individuais interessadas deverão nomear através do instrumento de mandato,
+com firma reconhecida, operador devidamente credenciado em qualquer empresa associada à Bolsa Nacional
+de Compras (BNC), atribuindo poderes para formular lances de preços e praticar os demais atos e operações
+no site: https://bnc.org.br.
+8.2. A participação do licitante no pregão eletrônico se dará por meio de participação direta ou através de
+empresas associadas à Bolsa Nacional de Compras (BNC), a qual deverá manifestar, por meio de seu operador
+•
+
+pág. 6
+
+designado, em campo próprio do sistema, pleno conhecimento, aceitação e atendimento às exigências de
+habilitação previstas no edital.
+8.3. O acesso do operador ao pregão eletrônico, para efeito de encaminhamento de proposta de preço e lances
+sucessivos de preços, em nome do licitante, somente se dará mediante prévia definição de senha privativa.
+8.4. É de exclusiva responsabilidade do usuário o sigilo da senha, bem como seu uso em qualquer transação
+efetuada diretamente ou por seu representante, não cabendo a Bolsa Nacional de Compras (BNC) a
+responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros.
+8.5. O credenciamento do fornecedor e de seu representante legal junto ao sistema eletrônico da Bolsa Nacional
+de Compras (BNC), implica a responsabilidade legal pelos atos praticados e a presunção de capacidade técnica
+para realização das transações inerentes ao pregão eletrônico.
+8.6. Caberá ao licitante acompanhar as operações no sistema eletrônico da Bolsa Nacional de Compras (BNC),
+durante todo o andamento do processo, ficando responsável pelo ônus decorrente da perda de negócios diante
+da inobservância de quaisquer mensagens emitidas pelo sistema ou de sua desconexão.
+8.7. A participação no pregão eletrônico se dará por meio da digitação da senha pessoal e intransferível do
+representante credenciado (operador da corretora de mercadorias ou licitante direto) e subsequente
+cadastramento para participar do pregão eletrônico e encaminhamento da proposta de preços, exclusivamente
+por meio do sistema eletrônico da Bolsa Nacional de Compras (BNC), observados data e horário limite
+estabelecidos.
+9. DA DISPONIBILIDADE E AQUISIÇÃO DO EDITAL
+9.1. O presente edital poderá ser adquirido no endereço eletrônico www.cisop.com.br, na aba “Licitações” ou em
+(http://www.bnc.org.br/), ou através do Portal Nacional de Contratações Públicas - PNCP conforme os arts. 54 e 55,
+II, "a", da Lei nº 14.133/2021.
+9.2. Sem prejuízo das publicações necessárias, qualquer alteração, modificação ou informação referente a este
+edital, estará disponível nos sites supracitados, cabendo aos interessados inteira responsabilidade em
+acompanhar as informações prestadas pelo CISOP e pela Bolsa Nacional de Compras (BNC), não cabendo aos
+mesmos, alegar desconhecimento sobre quaisquer informações prestadas com referência a este edital.
+10. DO REGULAMENTO OPERACIONAL DO PREGÃO ELETRÔNICO
+10.1. O pregão eletrônico será conduzido pela pregoeira do CISOP, com o auxílio da equipe de apoio, que terá,
+em especial, as seguintes atribuições:
+a) responder as questões formuladas pelos fornecedores, relativas ao pregão eletrônico;
+b) abrir as propostas de preços;
+c) analisar a aceitabilidade das propostas;
+d) desclassificar propostas indicando os motivos;
+e) conduzir os procedimentos relativos aos lances e à escolha da proposta do lance de menor preço;
+f) verificar a habilitação do proponente classificado em primeiro lugar;
+•
+
+pág. 7
+
+g)
+h)
+i)
+j)
+k)
+
+declarar os vencedores do pregão eletrônico;
+receber, examinar e decidir sobre a pertinência dos recursos;
+elaborar a ata da sessão com o auxílio eletrônico;
+encaminhar o processo à autoridade superior para adjudicar, homologar e autorizar a contratação;
+abrir processo administrativo para apuração de irregularidades visando a aplicação de penalidades
+previstas na legislação.
+
+11. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+11.1. No pregão eletrônico, a fase de habilitação será após as fases de apresentação de propostas, lances e
+de julgamento.
+11.2. Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico da Bolsa Nacional de
+Compras (BNC), proposta com a descrição, marca ofertada e o preço de cada item, conforme o Termo de
+Referência (TR) até a data e o horário estabelecidos para abertura da sessão pública.
+11.2.1. O envio da proposta e dos documentos de habilitação exigidos neste edital, ocorrerá por meio de chave
+de acesso e senha.
+11.2.2. As Microempresas e Empresas de Pequeno Porte deverão encaminhar a documentação de habilitação,
+ainda que haja alguma restrição de regularidade fiscal e trabalhista, nos termos do Art. 43, § 1º da Lei
+Complementar nº 123 de 14 de dezembro de 2006.
+11.3. Até a abertura da sessão pública os licitantes poderão retirar ou substituir a proposta anteriormente
+inseridos no sistema eletrônico da Bolsa Nacional de Compras (BNC).
+11.4. O licitante deverá dar oferta de forma clara e precisa, sem alternativas de preços ou qualquer outra condição
+que induza o julgamento a ter mais de um resultado.
+11.5. Não será estabelecida, nessa etapa do pregão eletrônico, ordem de classificação entre as propostas
+apresentadas, o que somente ocorrerá após a realização dos procedimentos de negociação e julgamento da
+proposta.
+11.6. Os documentos que compõem a proposta e a habilitação do licitante melhor classificado somente serão
+disponibilizados para avaliação da pregoeira e para acesso público após o encerramento do envio de lances.
+12. DO PREENCHIMENTO DA PROPOSTA
+12.1. O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico Bolsa Nacional
+de Compras (BNC), dos seguintes campos:
+a) Preço unitário e total de cada item, com 2 (duas) casas decimais após a vírgula (R$ 0,00);
+b) Descrição detalhada do produto e serviço, contendo todas as informações e especificações do Termo
+de Referência (TR).
+c) Marca do item cotado (obrigatória para todos os lotes).
+•
+
+pág. 8
+
+12.1.1. A proposta deverá ser elaborada considerando as condições estabelecidas neste edital e seus anexos.
+12.2. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na execução dos
+serviços.
+12.3. Não será aceita cobrança posterior de qualquer tributo ou assemelhado adicional, salvo se alterado ou
+criado após a data de abertura do pregão eletrônico e que venha expressamente a incidir sobre o objeto deste
+edital, na forma da lei.
+12.4. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro,
+omissão ou qualquer outro pretexto.
+12.5. O prazo de validade da proposta não será inferior a 120 (cento e vinte) dias, a contar da data de sua
+apresentação.
+12.6. O licitante declarará, em campo próprio do sistema, o cumprimento dos requisitos para a habilitação e a
+conformidade de sua proposta com as exigências deste edital.
+12.7. Serão desclassificadas as propostas que conflitem com as normas deste edital ou da legislação em vigor.
+13. DA ABERTURA DA SESSÃO PÚBLICA
+13.1. A partir das 09h00min do dia 07 de janeiro de 2027, horário de Brasília/DF, a sessão pública na internet,
+no sítio eletrônico http://www.bnc.org.br/ será aberta por comando da pregoeira, com a divulgação das propostas
+eletrônicas recebidas passando a pregoeira a avaliar a devida aceitabilidade.
+13.2. A pregoeira verificará as propostas apresentadas, desclassificando, de plano, aquelas que sejam omissas,
+apresentem irregularidades ou defeitos capazes de dificultar o julgamento, ou que identifiquem o licitante, bem
+como aquelas que não estejam em conformidade com os outros requisitos estabelecidos neste edital.
+13.3. A desclassificação de proposta será sempre fundamentada e registrada no sistema eletrônico da Bolsa
+Nacional de Compras (BNC), com acompanhamento em tempo real por todos os participantes.
+13.4. A não desclassificação da proposta não impede o seu julgamento definitivo em sentido contrário, levado a
+efeito na fase de aceitação.
+13.5. A comunicação entre a pregoeira e os licitantes ocorrerá exclusivamente mediante troca de mensagens,
+em campo próprio do sistema eletrônico da Bolsa Nacional de Compras (BNC).
+13.6. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do pregão
+eletrônico na data marcada, a sessão pública será automaticamente transferida para o primeiro dia útil
+subsequente, no horário estabelecido neste edital, desde que não haja comunicação da pregoeira em contrário.
+•
+
+pág. 9
+
+14. DA FORMULAÇÃO DE LANCES
+14.1. A partir do horário previsto neste edital, terá início a sessão pública do pregão eletrônico, com a divulgação
+das propostas de preços recebidas pelo sistema eletrônico da Bolsa Nacional de Compras (BNC), passando a
+pregoeira a avaliar a aceitabilidade das propostas.
+14.2. O sistema eletrônico da Bolsa Nacional de Compras (BNC) ordenará automaticamente as propostas
+classificadas pela pregoeira, sendo que somente estas participarão da fase de lances.
+14.3. Aberta a etapa competitiva, os licitantes com propostas classificadas poderão encaminhar lances
+exclusivamente por meio do sistema eletrônico da Bolsa Nacional de Compras (BNC), sendo imediatamente
+informados do recebimento e respectivo horário de registro e valor.
+14.4. Os licitantes poderão oferecer lances sucessivos, não sendo aceitos dois ou mais lances de mesmo valor,
+prevalecendo aquele que for recebido e registrado em primeiro lugar pelo sistema eletrônico da Bolsa Nacional
+de Compras (BNC).
+14.5. O licitante somente poderá oferecer lance inferior ao último que tenha sido anteriormente registrado no
+sistema eletrônico da Bolsa Nacional de Compras (BNC).
+14.6. O intervalo mínimo de diferença de valores entre os lances, que incidirá tanto em relação aos lances
+intermediários quanto em relação à proposta que cobrir a melhor oferta, deverá ser de até 2 (duas) casas
+decimais.
+14.7. O intervalo entre os lances enviados pelo mesmo licitante não poderá ser inferior a 20 (vinte) segundos e
+o intervalo entre lances não poderá ser inferior a 3 (três) segundos, sob pena de serem automaticamente
+descartados pelo sistema eletrônico da Bolsa Nacional de Compras (BNC), os respectivos lances.
+14.8. Será adotado para o envio de lances no pregão eletrônico o modo de disputa “ABERTO”, em que os
+licitantes apresentarão lances públicos e sucessivos, com prorrogações.
+14.9. A etapa de lances da sessão pública terá duração de 10 (dez) minutos e, após isso, será prorrogada
+automaticamente pelo sistema eletrônico da Bolsa Nacional de Compras (BNC), quando houver lance ofertado
+nos últimos dois minutos do período de duração da sessão pública.
+14.10. A prorrogação automática da etapa de lances, de que trata o item anterior, será de 2 (dois) minutos e
+ocorrerá sucessivamente sempre que houver lances enviados nesse período de prorrogação, inclusive no caso
+de lances intermediários.
+14.11. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública encerrar-se-á
+automaticamente.
+14.12. Encerrada a fase competitiva sem que haja a prorrogação automática pelo sistema eletrônico da Bolsa
+Nacional de Compras (BNC), poderá a pregoeira, assessorada pela equipe de apoio, justificadamente, admitir o
+reinício da sessão pública de lances, em prol da consecução do melhor preço.
+•
+
+pág. 10
+
+14.13. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido e registrado
+em primeiro lugar.
+14.14. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real, do valor do
+menor lance registrado, vedada a identificação do licitante.
+14.15. Se ocorrer a desconexão da pregoeira no decorrer da etapa de lances, e o sistema eletrônico da Bolsa
+Nacional de Compras (BNC), permanecer acessível aos licitantes, os lances continuarão sendo recebidos, sem
+prejuízo dos atos realizados.
+14.16. Caso a desconexão da pregoeira persista por tempo superior a 10 (dez) minutos, a sessão do pregão
+eletrônico será suspensa automaticamente e terá reinício somente após comunicação expressa aos participantes
+no sítio http://www.bnc.org.br/ .
+14.17. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+14.18. Havendo eventual empate entre propostas ou lances, o critério de desempate será aquele previsto no Art.
+60 da Lei Federal nº 14.133 de 1º de abril de 2021.
+14.19. Os critérios de desempate serão aplicados nos termos do item 14.18, caso não haja envio de lances após
+o início da fase competitiva.
+14.20. Na hipótese de persistir o empate, a proposta vencedora será sorteada pelo sistema eletrônico da Bolsa
+Nacional de Compras (BNC), dentre as propostas empatadas.
+14.21. Encerrada a etapa de envio de lances da sessão pública, a pregoeira deverá encaminhar, pelo sistema
+eletrônico da Bolsa Nacional de Compras (BNC), contraproposta ao licitante que tenha apresentado o melhor
+preço, para que seja obtida melhor proposta, vedada a negociação em condições diferentes das previstas neste
+edital.
+14.21.1. A negociação será realizada por meio do sistema eletrônico da Bolsa Nacional de Compras (BNC),
+podendo ser acompanhada pelos demais licitantes.
+14.22. Após a negociação do preço, a pregoeira iniciará a fase de aceitação e julgamento da proposta.
+14.23. Os fornecedores, a qualquer momento, depois de finalizado o processo, poderão registrar
+questionamentos a pregoeira via sistema eletrônico da Bolsa Nacional de Compras (BNC), acessando a
+sequência “Relatório de “Disputa” /” Chat de Mensagens” /” Enviar Mensagens”, para cada item disputado. Esta
+opção estará disponível até o momento da declaração de vencedor no sistema eletrônico da Bolsa Nacional de
+Compras (BNC).
+14.24. A pregoeira responderá os questionamentos formulados pelos licitantes, via sistema eletrônico da Bolsa
+Nacional de Compras (BNC), ficando registradas no Relatório da Disputa as mensagens tanto dos licitantes
+quanto as respostas da pregoeira.
+•
+
+pág. 11
+
+15. DA ACEITABILIDADE DA PROPOSTA VENCEDORA
+15.1. Encerrada a etapa de negociação, a pregoeira examinará a proposta classificada em primeiro lugar
+quanto à sua adequação ao objeto e à compatibilidade do preço em relação ao valor máximo estabelecido neste
+edital e em seus anexos.
+15.2. Serão desclassificadas as propostas que apresentarem preços superiores ao limite máximo fixado para
+a contratação, bem como aquelas que contiverem valores manifestamente inexequíveis, vícios insanáveis,
+desconformidade com as especificações técnicas do Termo de Referência ou qualquer outra irregularidade que
+comprometa sua análise e julgamento.
+15.3. Consideram-se inexequíveis as propostas que apresentem preços simbólicos, irrisórios, de valor zero ou
+incompatíveis com os custos de mercado, incluindo insumos, mão de obra e encargos, ressalvados os casos em
+que se referirem a materiais e instalações de propriedade do próprio licitante, para os quais haja renúncia total
+ou parcial da remuneração. Constitui, ainda, indício de inexequibilidade a apresentação de proposta com valor
+inferior a 70% (setenta por cento) do valor estimado da contratação.
+15.4. Na presença de indícios de inexequibilidade, ou quando necessário para esclarecimentos
+complementares, a pregoeira poderá realizar diligências, inclusive mediante solicitação de documentos que
+comprovem a viabilidade da proposta, sendo a inexequibilidade somente declarada após a devida verificação de
+que os custos do licitante são incompatíveis com o valor ofertado e de que inexistem justificativas aptas a
+demonstrar sua exequibilidade.
+15.5. Qualquer interessado poderá requerer a realização de diligências para aferir a exequibilidade e a
+legalidade das propostas, desde que apresente elementos que fundamentem sua solicitação.
+15.6. A pregoeira poderá convocar o licitante para encaminhar documentos complementares, por meio do
+sistema eletrônico, no prazo estabelecido, sob pena de não aceitação da proposta. Dentre esses documentos,
+poderão ser exigidas informações detalhadas sobre o objeto ofertado, tais como marca, modelo, fabricante,
+procedência, bem como catálogos, folhetos ou similares. O prazo concedido poderá ser prorrogado, mediante
+solicitação justificada do licitante, desde que apresentada antes de seu término e aceita pela pregoeira.
+15.7. Erros formais no preenchimento da proposta poderão ser sanados, desde que não alterem sua
+substância, sendo permitido ao licitante realizar os devidos ajustes no prazo indicado no sistema eletrônico.
+15.8. Caso seja necessária a suspensão da sessão pública para realização de diligências, sua retomada
+ocorrerá mediante aviso prévio no sistema, com antecedência mínima de 24 (vinte e quatro) horas, sendo todos
+os atos devidamente registrados em ata.
+15.9. Para fins de análise quanto ao atendimento das especificações do objeto, a pregoeira poderá solicitar
+manifestação da área técnica ou do setor requisitante.
+15.10. Quando houver apenas um item por lote, o sistema ao final da sessão de disputa automaticamente
+atualizará a proposta do fornecedor pelo melhor lance ofertado. No entanto quando se tratar de mais de um item
+•
+
+pág. 12
+
+por lote, o Pregoeiro solicitará ao licitante declarado vencedor que atualize os preços unitários na plataforma,
+com identificação do valor unitário de cada item que compõe o lote (adequado a sua proposta final).
+15.11. Na hipótese de desclassificação da proposta vencedora, será examinada a proposta subsequente,
+observada a ordem de classificação, e assim sucessivamente.
+15.12. Encerrada a análise da aceitabilidade das propostas, será verificada a habilitação do licitante, nos termos
+deste edital.
+16. DAS CONDIÇÕES DE HABILITAÇÃO
+16.1. Encerradas a etapa de lances e a fase competitiva, a empresa melhor classificada terá o prazo de 2
+(duas) horas para encaminhar os documentos de habilitação, que deverão ser juntados na plataforma eletrônica
+de licitações, prazo este prorrogável por igual período, a critério da pregoeira.
+16.2. Após as consultas delineadas no item 16.1, a pregoeira examinará os documentos de habilitação exigidos
+abaixo, sendo que a não inclusão de qualquer documento elencado abaixo, no sistema eletrônico da Bolsa
+Nacional de Compras (BNC), acarretará na inabilitação do participante.
+16.3. Habilitação Jurídica:
+a) Registro comercial, no caso de empresa individual;
+b) Ato constitutivo, estatuto ou contrato social em vigor, bem como suas alterações, devidamente
+registrados (com certificado na Junta Comercial), em se tratando de sociedades comerciais, e no caso
+de sociedades de ações, acompanhadas de documentos de eleição de seus administradores;
+c) Inscrição do ato constitutivo, no caso de sociedades civis, acompanhada de prova da diretoria em
+exercício;
+d) Inscrição no Cadastro Nacional de Pessoa Jurídica – CNPJ
+e) Decreto de autorização, em se tratando de empresa ou sociedade estrangeira em funcionamento no
+País, e ato de registro ou autorização para funcionamento expedido pelo órgão competente,quando
+a atividade assim o exigir.
+f) A pregoeira irá verificar eventual descumprimento das condições de participação, especialmente quanto à
+existência de sanção que impeça a participação no pregão eletrônico ou a futura contratação, mediante
+a consulta nos seguintes cadastros:
+f.1) Cadastro de Impedidos de Licitar, do Tribunal de Contas do Estado do Paraná (TCE-PR)
+(https://crcap.tce.pr.gov.br/ConsultarImpedidos.aspx);
+f.2) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela Controladoria-Geral
+da União (https://certidoes.cgu.gov.br/) e Cadastro Nacional de Empresas Punidas – CNEP, mantido
+pela Controladoria-Geral da União.
+f.3) Consulta Consolidada de Pessoa Jurídica do Tribunal de Contas da União (https://certidoesapf.apps.tcu.gov.br).
+16.4. Regularidade Fiscal e Trabalhista:
+a) Certidão Negativa de Débitos Relativos aos Tributos Federais e à Dívida Ativa da União (que abrange
+•
+
+pág. 13
+
+b)
+c)
+d)
+e)
+
+inclusive as contribuições sociais);
+Certidão Negativa de Débitos de Tributos Estaduais;
+Certidão Negativa de Débitos de Tributos Municipais da sede do licitante;
+Certificado de Regularidade do FGTS - CRF;
+Certidão Negativa de Débitos Trabalhistas (CNDT).
+
+16.5. Qualificação Econômico-Financeira:
+a) Certidão Negativa de Pedido de Falência ou Concordata, expedida pelo distribuidor da sede do licitante
+a menos de 90 (noventa) dias da data da sessão pública, caso não houver menção quanto ao prazo de
+validade;
+a.1) No caso de certidão positiva de recuperação judicial ou extrajudicial, o licitante deverá apresentar a
+comprovação de que o respectivo plano de recuperação foi acolhido judicialmente, na forma do Art. 58
+da Lei Federal nº 11.101 de 09 de fevereiro de 2005, sob pena de inabilitação, devendo, ainda, comprovar
+todos os demais requisitos de habilitação.
+16.6. Documentação Complementar:
+16.6.1. Declaração Conjunta, nos moldes do ANEXO III deste edital, sob as penas da Lei, que:
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+h.
+
+Não mantém em seu quadro de pessoal, menores de 18 (dezoito) anos em horário noturno de trabalho,
+ou em serviços perigosos ou insalubres, não mantendo ainda, em qualquer trabalho, menores de
+16 (dezesseis) anos, salvo na condição de aprendiz, a partir de 14 (quatorze) anos;
+Nenhum dos sócios da proponente é funcionário ou dirigente do CISOP;
+Não está suspensa temporariamente de participar em licitação ou impedida de contratarcom a
+Administração, por prazo não superior a 2 (dois) anos;
+Não foi declarada inidônea para licitar ou contratar com a Administração Pública, emqualquer de
+suas esferas;
+Cumpriu plenamente os requisitos de habilitação, conforme exigidos pelo edital em referência;
+Até a presente data inexistem fatos impeditivos para sua habilitação no presente processo e que está
+ciente da obrigatoriedade de declarar ocorrências posteriores.
+Declara o cumprimento das exigências legais relativas à reserva de cargos para pessoas com
+deficiência e reabilitados da Previdência Social, bem como que a proposta econômica apresentada
+contempla a integralidade dos custos necessários ao atendimento dos direitos trabalhistas assegurados
+na Constituição Federal, na legislação trabalhista, nas normas infralegais, nas convenções coletivas de
+trabalho e nos termos de ajustamento de conduta vigentes.
+Declara que suas propostas econômicas compreendem a integralidade dos custos para atendimento
+dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na
+data de entrega das propostas.
+
+16.6.2. No caso da empresa se enquadrar em regime de tributação de Microempresa ou Empresa de Pequeno
+Porte, deverá apresentar declaração, conforme modelo do ANEXO V.
+16.6.3. As microempresas e empresas de pequeno porte, por ocasião da participação em certames licitatórios,
+deverão apresentar toda a documentação exigida para efeito de comprovação de regularidade fiscal, mesmo que
+• pág. 14
+
+esta apresente alguma restrição.
+16.6.4. Havendo alguma restrição na comprovação da regularidade fiscal, será assegurado às mesmas o prazo
+de 5 (cinco) dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado o
+vencedor do pregão eletrônico, prorrogáveis por igual período, a critério do CISOP, para a regularização da
+documentação, pagamento ou parcelamento do débito, e emissão de eventuais certidões negativas ou positivas
+com efeito de certidão negativa.
+16.6.5. A não regularização da documentação, no prazo previsto no subitem 16.6.4, implicará decadência do
+direito à contratação, sem prejuízo das sanções previstas no Art. 155 e seguintes da Lei Federal 14.133 de 1º
+de abril de 2021, sendo facultado ao CISOP convocar os licitantes remanescentes, na ordem declassificação,
+para a assinatura da ata de registro de preços, ou revogar a licitação.
+16.6.6. Todas as certidões exigidas deverão ser expedidas pela sede do domicílio da licitante.
+16.6.7. Havendo licitante que possua matriz e filiais, toda documentação deverá ser apresentada para empresa
+que estiver apresentando a proposta, ou seja, se a proposta for da matriz, toda documentação deverá referir-se
+à matriz e se for a filial, toda documentação deverá referir-se à filial.
+16.6.8. Não serão aceitos protocolos de solicitação de certidões ou de quaisquer outros documentos em
+substituição daqueles exigidos no presente edital e seus anexos.
+16.6.9. A falta ou irregularidade de qualquer dos documentos mencionados acarretará a inabilitação do licitante.
+16.6.10. Constatado o atendimento às exigências de habilitação fixadas no edital, o licitante será declarado
+vencedor.
+17. DO LOCAL DA ENTREGA DA DOCUMENTAÇÃO
+17.1. As propostas e documentações deverão ser entregues no seguinte endereço: SISTEMA DE COMPRAS:
+Bolsa Nacional de Compras – BNC, acesso por meiodo sítio eletrônico https://bnc.org.br/
+18. DA ATA DE REGISTRO DE PREÇOS
+18.1. Homologado o resultado da licitação, o licitante mais bem classificado terá o prazo de 5 (cinco) dias,
+contados a partir da data de sua convocação, para assinar a ata de registro de preços, cujo prazo de validade
+encontra-se nela fixado, sob pena de decadência do direito à contratação, sem prejuízo das sanções previstas
+na Lei Federal nº 14.133 de 1º de abril de 2021.
+18.2. Serão formalizadas tantas atas de registro de preços quantas forem necessárias para o registro de todos
+os itens constantes no Termo de Referência (TR), com a indicação do licitante vencedor, a descrição dos itens,
+as respectivas quantidades, marca/modelo, preços unitários, preços totais e demais condições.
+
+•
+
+pág. 15
+
+18.3. A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas,
+mas não obrigará o CISOP a contratar, facultada a realização de licitação específica para a aquisição pretendida,
+desde que devidamente justificada.
+18.4. Na hipótese de a contratada não assinar a ata de registro de preços no prazo e condições de fornecimento
+previstas na mesma, serão convocados os demais licitantes, na ordem de classificação, para que, possam firmar
+ata de registro de preços com o CISOP, desde que aceitem as mesmas condições do primeiro colocado, na
+forma do inciso VII do Art. 82 da Lei Federal nº 14.133 de 1º de abril de 2021.
+18.5. Será firmada ata de registro de preços com prazo de validade de 12 (doze) meses, com possibilidade de
+prorrogação, mediante justificativa, observada ainda a manutenção da economicidade ao CISOP.
+18.6. Não será admitido acréscimos de quantitativos na ata de registro de preços, conforme dispõe o Art. 23 do
+Decreto Federal nº 11.462 de 31 de março de 2023.
+18.7. A contratação com os fornecedores registrados na ata de registro de preços será formalizada pelo CISOP,
+por intermédio de instrumento contratual, emissão de nota de empenho de despesa, autorização de compra ou
+outro instrumento hábil, conforme o Art. 95 da Lei nº 14.133 de 1º de abril de 2021.
+18.8. O instrumento contratual de que trata o item 18.7. deverá ser assinado no prazo de validade da ata de
+registro de preços.
+18.9. As atas de registro de preços decorrentes do sistema de registro de preços poderão ser alteradas,
+observado o Art. 124 da Lei nº 14.133 de 1º de abril de 2021.
+19. DA FORMA DO CADASTRO DE RESERVA
+19.1. Após a homologação da licitação, será incluído na ata de registro de preços, na forma de anexo, o registro
+dos licitantes que aceitarem cotar o objeto com preço igual ao do adjudicatário, observada a classificação na
+licitação;
+19.2. Os quantitativos estimados para as demandas de serviços apresentados pelo setor responsável não
+vinculam qualquer obrigação do CISOP e não geram qualquer direito a contratada;
+19.3. O prazo de vigência da contratação é de até 12 meses, contados da publicação do PCNP, prorrogável,
+ressalvado os prazos legais da vigência da ata de registro de preços, na forma dos Art. 106 e 107 da Lei Federal
+nº 14.133 de 1º de abril de 2021;
+19.4. Em caso de prorrogação da vigência da ata de registro de preços, as quantidades previstas inicialmente
+serão renovadas, na sua totalidade, independentemente do quantitativo utilizado no período da vigência, não
+sendo possível o acúmulo das quantidades não utilizadas;
+
+•
+
+pág. 16
+
+19.5. A habilitação dos licitantes que comporão o cadastro de reserva será efetuada quando houver necessidade
+de contratação dos licitantes remanescentes, nas seguintes hipóteses:
+19.5.1. Quando o licitante vencedor não assinar a ata de registro de preços no prazo e nas condições
+estabelecidos no edital; ou
+19.5.2. Quando houver o cancelamento do registro do fornecedor ou do registro de preços, nas hipóteses
+previstas nos Art. 28 e Art. 29 do Decreto Federal nº 11.462 de 31 de março de 2023.
+20. DOS ESCLARECIMENTOS AO EDITAL
+20.1. É facultado a qualquer interessado a apresentação de pedido de esclarecimentos sobre o ato
+convocatório do pregão eletrônico e seus anexos, observado, para tanto, o prazo de até 3 (três) dias úteis
+anteriores à data fixada para abertura das propostas.
+20.1.1. Os esclarecimentos sobre o conteúdo do edital e seus anexos somente serão prestados e considerados
+quando solicitados por escrito à pregoeira ou à equipe de apoio endereçados ao e-mail: licitacao@cisop.com.br,
+ou inseridos em campo próprio no portal.
+20.1.2. As respostas a todos os questionamentos (dúvidas ou esclarecimentos) serão disponibilizadas no site do
+CISOP – www.cisop.com.br, na aba “Licitação”, bem como no endereço: http://www.bnc.org.br/ , para ciência de
+todos os interessados.
+20.1.3. As dúvidas a serem equacionadas por telefone serão somente aquelas de caráter estritamente informal.
+20.1.4. Os esclarecimentos deverão ser prestados no prazo de 2 (dois) dias úteis, a contar do recebimento da
+solicitação por parte da autoridade subscritora do edital, passando a integrar os autos do pregão eletrônico,
+dando-se ciência às demais licitantes.
+21. DAS PROVIDÊNCIAS E IMPUGNAÇÃO AO EDITAL
+21.1. É facultado a qualquer interessado a apresentação de pedido de providências ou de impugnação ao ato
+convocatório deste edital e seus anexos, observado, para tanto, o prazo de até 3 (três) dias úteis anteriores à
+data fixada para abertura do processo, na forma do Art. 164 da Lei Federal nº 14.133 de 1º de abril de 2021.
+21.1.1. A impugnação referida no item 21.1 deverá ser apresentada por escrito, dirigida à pregoeira, e conter o
+nome completo do responsável, indicação do número do pregão eletrônico, a razão social da empresa, número
+do CNPJ, telefone, endereço eletrônico, para contato, endereçados ao e-mail: licitacao@cisop.com.br, ou
+inseridos em campo próprio no sistema eletrônico da Bolsa Nacional de Compras (BNC).
+21.1.2. A impugnação não possui efeito suspensivo e caberá à pregoeira, auxiliada pela equipe de apoio, decidir
+sobre a impugnação no prazo de 2 (dois) dias úteis, contado da data de recebimento da impugnação.
+
+•
+
+pág. 17
+
+21.1.2.1. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pela
+pregoeira, nos autos do processo de licitação.
+21.1.3. O acolhimento do pedido de providências ou de impugnação exige, desde que implique em modificação
+do ato convocatório do pregão eletrônico, além da alteração decorrente, divulgação pela mesma forma que se
+deu o texto original e designação de nova data para a realização do certame.
+22. DOS RECURSOS ADMINISTRATIVOS E REABERTURA DA SESSÃO PÚBLICA
+22.1. A intenção de interpor recurso em face da decisão da pregoeira somente poderá ser promovida via sistema
+eletrônico da Bolsa Nacional de Compras (BNC), por qualquer licitante, após a empresa arrematante ser
+declarada vencedora e provisoriamente habilitada.
+22.2. A pregoeira informará o horário que o sistema eletrônico da Bolsa Nacional de Compras (BNC), será
+liberada para receber a intenção, imediatamente após declarar a(s) empresa(s) provisoriamente habilitada(s).
+22.3. O sistema eletrônico da Bolsa Nacional de Compras (BNC), a partir do horário informado pela pregoeira,
+ficará aberta por 15 minutos para receber as intenções resumidas e de forma motivada.
+22.4. Havendo quem se manifeste, caberá a pregoeira verificar a tempestividade e a existência de motivação da
+intenção de recorrer, para decidir se admite ou não o recurso, fundamentadamente.
+22.4.1. Nesse momento, a pregoeira não adentrará no mérito recursal, mas apenas verificará as condições de
+admissibilidade do recurso.
+22.4.2. A falta de manifestação motivada do licitante quanto à intenção de recorrer importará a decadência desse
+direito.
+22.4.3. Uma vez admitido o recurso, o recorrente terá, a partir de então, o prazo de três dias para apresentar as
+razões, pelo sistema eletrônico da Bolsa Nacional de Compras (BNC), ficando os demais licitantes, desde logo,
+intimados para, querendo, apresentarem contrarrazões também pelo sistema eletrônico da Bolsa Nacional de
+Compras (BNC), em outros três dias, que começarão a contar do término do prazo do recorrente, sendo-lhes
+assegurada vista imediata dos elementos indispensáveis à defesa de seus interesses.
+22.5. O acolhimento do recurso invalida tão somente os atos insuscetíveis de aproveitamento.
+22.6. Os autos do processo permanecerão com vista franqueada aos interessados, no endereço constante neste
+edital.
+22.7. Não serão conhecidos os recursos apresentados fora do prazo legal e/ou subscritos por representante não
+habilitado ou não identificado no processo para responder pelo licitante.
+22.8. A sessão pública poderá ser reaberta:
+22.8.1.
+
+Nas hipóteses de provimento de recurso que leve à anulação de atos anteriores à realização da sessão
+•
+
+pág. 18
+
+pública precedente ou em que seja anulada a própria sessão pública, situação em que serão repetidos os atos
+anulados e os que dele dependam.
+22.8.2. Quando houver erro na aceitação do preço melhor classificado ou quando o licitante
+declarado
+vencedor não assinar a ata de registro de preços, não retirar o instrumento equivalente ou não comprovar a
+regularização fiscal e trabalhista, nos termos do Art. 43, §1º, da Lei Complementar nº 123 de 14 de dezembro de
+2006. Nessas hipóteses, serão adotados os procedimentos imediatamente posteriores ao encerramento da etapa
+de lances.
+22.8.3. Todos os licitantes remanescentes deverão ser convocados para acompanhar a sessão reaberta.
+22.8.4. A convocação se dará por meio do sistema eletrônico da Bolsa Nacional de Compras (BNC), (“chat”),
+e-mail, de acordo com a fase do procedimento licitatório.
+23. DAS INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+23.1. O licitante ou o Fornecedor Registrado que incorrer nas infrações previstas no art. 155 da Lei nº 14.133, de
+1º de abril de 2021, apuradas em regular processo administrativo, ficará sujeito às sanções previstas no art. 156
+da mesma Lei, aplicáveis também aos contratos decorrentes desta Ata.
+23.2. A aplicação das sanções será precedida de processo administrativo, com garantia de contraditório e ampla
+defesa.
+23.3. Comete infração administrativa o licitante ou o Fornecedor Registrado que:
+I.
+II.
+III.
+IV.
+V.
+VI.
+VII.
+VIII.
+IX.
+X.
+XI.
+XII.
+
+der causa à inexecução parcial do contrato;
+der causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento
+dos serviços públicos ou ao interesse coletivo;
+der causa à inexecução total do contrato;
+deixar de entregar a documentação exigida para o certame;
+não mantiver a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando
+convocado dentro do prazo de validade de sua proposta;
+ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa
+durante a licitação ou a execução do contrato;
+fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+
+23.4. Pelas infrações acima, serão aplicadas as seguintes sanções:
+a)
+
+Advertência, pela infração do inciso I do item 23.3, quando não se justificar a imposição de penalidade
+mais grave (art. 156, I e §2º);
+•
+
+pág. 19
+
+b)
+
+Multa (art. 156, II e §3º), de 0,5% (cinco décimos por cento) a 30% (trinta por cento) sobre o valor do
+contrato ou da nota de empenho inadimplido, aplicável a qualquer das infrações do item 23.3, com a
+seguinte gradação:
+I - de 0,5% a 15%, para as infrações dos incisos I a VII do item 23.3;
+II - de 15% a 30%, para as infrações dos incisos VIII a XII do item 23.3;
+
+c)
+
+Impedimento de licitar e contratar, pelo prazo máximo de 3 (três) anos, pelas infrações dos incisos II,
+III, IV, V, VI e VII do item 23.3, quando não se justificar a imposição de penalidade mais grave, com
+efeitos no âmbito da Administração Pública direta e indireta do ente federativo sancionador (art. 156, III
+e §4º);
+
+d)
+
+Declaração de inidoneidade para licitar ou contratar, pelo prazo de 3 (três) a 6 (seis) anos, pelas
+infrações dos incisos VIII, IX, X, XI e XII do item 23.3, bem como pelas dos incisos II, III, IV, V, VI e VII
+quando justificarem penalidade mais grave que a do impedimento, com efeitos perante a Administração
+Pública direta e indireta de todos os entes federativos (art. 156, IV e §5º).
+
+23.4.1. A sanção de declaração de inidoneidade será precedida de análise jurídica e aplicada pela autoridade
+competente, nos termos do art. 156, §6º.
+23.5. O não cumprimento ou o cumprimento irregular de normas editalícias ou de cláusulas contratuais autoriza
+a Administração a promover a extinção do contrato, conforme o art. 137, I, da Lei nº 14.133/2021, sem prejuízo
+da aplicação das sanções cabíveis e do cancelamento do registro do fornecedor, na forma da legislação e do
+regulamento aplicáveis.
+23.6. A aplicação das sanções previstas nesta Ata não exclui, em hipótese alguma, a obrigação de reparação
+integral do dano causado à Contratante (art. 156, §9º).
+23.7. A multa poderá ser aplicada cumulativamente com as demais sanções (art. 156, §7º).
+23.7.1. Antes da aplicação da multa, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis,
+contado da data de sua intimação (art. 157).
+23.7.2. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do pagamento eventualmente
+devido pelo ao Fornecedor Registrado, além da perda desse valor, a diferença será cobrada judicialmente (art.
+156, §8º).
+23.7.3. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida administrativamente
+no prazo máximo de 15 (quinze) dias, contado do recebimento da comunicação enviada pela autoridade
+competente.
+23.7.4. O atraso injustificado na execução do contrato sujeitará o Fornecedor Registrado a multa de mora de
+0,5% por dia de atraso, limitada a 30% do valor da parcela em atraso (art. 162), podendo a Administração
+convertê-la em compensatória e promover a extinção unilateral do contrato, com aplicação cumulada das demais
+sanções (art. 162, parágrafo único).
+•
+
+pág. 20
+
+23.8. A aplicação das sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar
+ou contratar será precedida de processo de responsabilização, que assegure o contraditório e a ampla defesa e
+observe o procedimento previsto no art. 158 da Lei nº 14.133/2021.
+23.9. Na aplicação das sanções serão considerados (art. 156, §1º):
+a)
+b)
+c)
+d)
+e)
+
+a natureza e a gravidade da infração cometida;
+as peculiaridades do caso concreto;
+as circunstâncias agravantes ou atenuantes;
+os danos que dela provierem para a Contratante;
+a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos
+órgãos de controle.
+
+23.10. Os atos previstos como infrações administrativas na Lei nº 14.133/2021 ou em outras leis de licitações e
+contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº 12.846/2013 serão
+apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade
+competente definidos na referida Lei (art. 159).
+23.11. A personalidade jurídica do Fornecedor Registrado poderá ser desconsiderada sempre que utilizada com
+abuso de direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Ata ou para
+provocar confusão patrimonial. Nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão
+estendidos aos seus administradores e sócios com poderes de administração, à pessoa jurídica sucessora ou à
+empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o Fornecedor
+Registrado, observados, em todos os casos, o contraditório, a ampla defesa e a análise jurídica prévia (art. 160).
+23.12. As sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou contratar
+serão registradas no Portal Nacional de Contratações Públicas (PNCP), no Cadastro Nacional de Empresas
+Inidôneas e Suspensas (CEIS), no Cadastro Nacional de Empresas Punidas (CNEP) e no cadastro de impedidos
+de licitar do Tribunal de Contas do Estado do Paraná, nos termos do art. 161 e da regulamentação aplicável.
+23.13. O registro da sanção ocorrerá somente após a decisão final da autoridade competente, inclusive quanto
+a eventual recurso ou pedido de reconsideração.
+23.14. As sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou contratar
+são passíveis de reabilitação perante a própria autoridade que as aplicou, nos termos do art. 163 da Lei nº
+14.133/2021, mediante o cumprimento cumulativo dos requisitos ali previstos: reparação integral do dano,
+pagamento da multa, transcurso do prazo mínimo de 1 (um) ano, no caso de impedimento, ou de 3 (três) anos,
+no caso de inidoneidade, cumprimento das condições definidas no ato punitivo e análise jurídica prévia.
+24. DA ADJUDICAÇÃO
+24.1. A falta de manifestação imediata e motivada da intenção de interpor recurso, por parte da proponente,
+importará na decadência do direito de recurso.
+24.2. Existindo recurso e constatada a regularidade dos atos praticados e após a decisão do mesmo, a autoridade
+•
+
+pág. 21
+
+competente deve praticar o ato de adjudicação do objeto do certame à(s) proponente(s) vencedora(s).
+25. DA HOMOLOGAÇÃO
+25.1. Cabe a autoridade competente homologar o PREGÃO.
+25.2. A partir do ato de homologação será(ão) convocada(s) a(s) proponente(s) adjudicatária(s) para assinar a
+Ata de Registro de Preços, respeitada a validade de sua proposta.
+26. DA DIVULGAÇÃO DO RESULTADO FINAL DO PREGÃO
+26.1. O resultado final do pregão eletrônico será comunicado às proponentes e publicado no site oficial do
+CISOP, no seguinte endereço: www.cisop.com.br.
+27. DO PRAZO DE VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS
+27.1. A vigência da ata de registro de preços decorrente desta contratação terá início a partir da data da
+publicação de seu extrato no Diário Oficial do CISOP, com duração de 12 (doze) meses, podendo ser prorrogada
+por igual período, conforme disposto no Art. 84 da Lei Federal nº 14.133 de 1º de abril de 2021. A prorrogação
+implicará a renovação das quantidades registradas, desde que comprovado o preço vantajoso.
+27.2. Caso a ata de registro de preços resulte a formalização de contrato, este poderá ter vigência de 12 (doze)
+meses, prorrogável por igual período, respeitado o limite máximo de vigência previsto no Art. 105 da Lei Federal
+nº 14.133 de 1º de abril de 2021, que admite prorrogação por até 60 (sessenta) meses nas hipóteses de
+fornecimento contínuo.
+28. DO REAJUSTE, ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS
+28.1. Do reajuste
+28.1.1. Os preços registrados poderão ser reajustados, a pedido da detentora, após o interregno mínimo de 1
+(um) ano, contado da data do orçamento estimado, fixada em (26/11/2026), correspondente à data de
+consolidação do mapa de preços constante do processo licitatório, nos termos dos arts. 25, §7º, 92, V, e 135 da
+Lei Federal nº 14.133/2021.
+28.1.2. O reajuste será calculado pela variação acumulada do IPCA/IBGE no período. Em caso de extinção do
+índice, será adotado outro índice oficial que o substitua. Na ausência de substituto, será adotado o índice que
+melhor reflita a variação dos custos do objeto, definido por ato motivado do CISOP, com registro nos autos.
+28.1.3. Reajustados os preços da ata, os contratos dela decorrentes partirão do preço atualizado, mantida a
+mesma data-base, vedada a dupla correção pelo mesmo período.
+28.2. Da revisão para restabelecimento do equilíbrio econômico-financeiro
+•
+
+pág. 22
+
+28.2.1. Os preços registrados poderão ser revistos a qualquer tempo, por acordo entre as partes, para
+restabelecer o equilíbrio econômico-financeiro inicial, em caso de força maior, caso fortuito, fato do príncipe ou
+fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução tal como
+pactuado, respeitada a repartição objetiva de riscos estabelecida neste edital e na ata (art. 124, II, “d”, da Lei nº
+14.133/2021).
+28.2.2. O pedido de revisão deverá ser instruído com planilha que demonstre, de forma clara, a composição do
+preço de cada item da proposta e o impacto do fato alegado, com custo de aquisição, notas fiscais de fábrica,
+indústria ou distribuidor, encargos e lucro, de modo a comprovar o desequilíbrio econômico-financeiro.
+28.2.3. A revisão dependerá de comprovação do desequilíbrio, de justificativa da necessidade, de manifestação
+dos setores técnico e jurídico e de aprovação da autoridade competente.
+28.2.4. O Consórcio terá o prazo de 30 (trinta) dias corridos para analisar e responder ao pedido de revisão dos
+preços registrados por reequilíbrio econômico-financeiro, contados do recebimento do pedido devidamente
+instruído, nos termos do art. 92, XI, da Lei nº 14.133/2021.
+28.2.5. Provocada pelo CISOP, a detentora deverá responder às demandas relativas ao reequilíbrio no prazo
+máximo de 5 (cinco) dias úteis.
+28.2.6. Até a decisão sobre o pedido, a detentora permanece obrigada ao fornecimento aos preços registrados.
+28.3. Da alteração de tributos
+28.3.1. Em caso de criação, alteração ou extinção de tributos ou encargos legais, ou de superveniência de
+disposições legais, com comprovada repercussão sobre os preços registrados, estes serão revistos para mais
+ou para menos, a qualquer tempo e independentemente do prazo de 1 (um) ano, nos termos do art. 134 da Lei
+nº 14.133/2021.
+28.4. Da redução dos preços de mercado
+28.4.1. Quando o preço de mercado se tornar inferior ao preço registrado, o CISOP convocará a detentora para
+negociar a redução, em prazo por ele fixado.
+28.4.2. Frustrada a negociação, o CISOP poderá liberar a detentora do compromisso quanto ao item e convocar
+os demais licitantes registrados, observada a ordem de classificação, ou revogar o registro, na forma do
+regulamento aplicável.
+28.5. Dos contratos decorrentes da ata
+28.5.1. Os contratos decorrentes da ata serão reajustados após 12 (doze) meses, contados da data do orçamento
+estimado indicada no item 28.1.1, pelo índice previsto no item 28.1.2, formalizado o reajuste por apostilamento.
+28.5.2. A ata de registro de preços não se converte em contrato. Os contratos decorrentes são instrumentos
+autônomos, firmados com base nos preços registrados.
+•
+
+pág. 23
+
+29. DA FISCALIZAÇÃO DA ATA
+29.1. Nos termos do Art. 117 da Lei Federal nº 14.133 de 1º de abril de 2021, será designado representante para
+acompanhar e fiscalizar o objeto desta licitação, anotando em registro próprio todas as ocorrências relacionadas
+com a execução e determinando o que for necessário à regularização de falhas ou defeitos observados.
+29.2. Fica designada a seguinte fiscal:
+REGINEI APARECIDA BIOLCHI – CISOP
+29.3. A fiscalização de que trata este item não exclui nem reduz a responsabilidade da contratada, inclusive
+perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios
+redibitórios, e, na ocorrência desta, não implica em corresponsabilidade do contratante ou de seus agentes e
+prepostos.
+29.4. O representante do CISOP e/ou do SIMPR anotará em registro próprio todas as ocorrências relacionadas
+com a execução da Ata de Registro de Preço, indicando dia, mês e ano, bem como o nome dos funcionários
+eventualmente envolvidos, determinando o que for necessário à regularização das falhas ou defeitos observados
+e encaminhando os apontamentos à autoridade competente para as providências cabíveis.
+30. DA GESTÃO DA ATA
+30.1. O gestor da Ata de Registro de Preço coordenará a atualização do processo de acompanhamento e
+fiscalização da ata de registro de preços contendo todos os registros formais da execução no histórico de
+gerenciamento da ata de registro de preços, a exemplo da requisição de serviços, do registro de ocorrências,
+das alterações e das prorrogações contratuais, elaborando relatório com vistas à verificação da necessidade de
+adequações da ata de registro de preços para fins de atendimento da finalidade do contratante.
+30.2. O gestor da Ata de Registro de Preço acompanhará os registros realizados pelo fiscal do contratante, de
+todas as ocorrências relacionadas à execução da ata de registro de preços e as medidas adotadas, informando,
+se for o caso, à autoridade superior àquelas que ultrapassarem a sua competência.
+30.3. O gestor da Ata de Registro de Preço tomará providências para a formalização de processo administrativo
+de responsabilização para fins de aplicação de sanções, a ser conduzido pela comissão de que trata o Art. 158
+da Lei Federal n° 14.133 de 1º de abril de 2021, ou pelo agente ou pelo setor com competência para tal, conforme
+o caso.
+31. DAS CONDIÇÕES DE ENTREGA DO OBJETO
+31.1. A contratada deverá realizar a entrega dos materiais esportivos no prazo máximo de 10 (dez) dias úteis,
+contados a partir do recebimento da requisição emitida pelo contratante, a qual será encaminhada ao endereço
+eletrônico da contratada.
+31.2. A entrega dos itens poderá ser solicitada para o seguinte endereço:
+•
+
+pág. 24
+
+LOCAL
+
+ENDEREÇO
+
+TELEFONE
+
+CISOP
+
+AV. Brasil, nº 11.368 – FAG, Cascavel – PR
+
+(45) 3220 - 4892
+
+SIMPR
+
+Rua Poente do Sol, nº 788 - Bairro Brasmadeira, Cascavel - PR
+
+(45) 3222 - 2256
+
+31.3. O transporte dos itens deverá obedecer a critérios adequados, de modo a não afetar a identidade,
+qualidade, integridade e a esterilidade dos mesmos.
+31.4. No que couber, os itens entregues deverão atender aos padrões de especificação e qualidade e possuir
+registro nos órgãos fiscalizadores competentes, de acordo com a legislação vigente, tais como INMETRO.
+31.5. Que os itens sejam constituídos, no todo ou parte, por material reciclado, atóxico, biodegradável, conforme
+ABNT NBR - 15448-1 e 15448-2.
+31.6. Os produtos devem ser novos, entregues em embalagem lacrada e ter garantia contra defeitos de
+fabricação e de funcionamento. O valor da proposta deve abarcar o frete, impostos, seguros e outros custos
+relacionados. Em caso de desconformidade, os produtos deverão ser substituídos às custas da Contratada.
+31.7. As demais condições estão detalhadas no Termo de Referência, que integra este edital como anexo.
+32. DAS CONDIÇÕES DE PAGAMENTO
+32.1. O pagamento será efetuado em até 30 (trinta) dias contados a partir da data da liquidação da despesa.
+32.2. A liquidação será processada após a apresentação da nota fiscal/fatura ou instrumento de cobrança
+equivalente, desde que estejam aceitos, atestados e acompanhados do Termo de Recebimento Definitivo emitido
+pelo fiscal da ata de registro de preços, conforme Resolução nº 28/2025 do contratante, e que a documentação
+fiscal e contratual esteja completa e regular.
+32.3. Se o término do prazo para pagamento ocorrer em dia sem expediente no contratante, o pagamento deverá
+ser efetuado no primeiro dia útil subsequente.
+32.4. A nota fiscal/fatura ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado da
+comprovação da regularidade fiscal, sendo:
+a) Certidão Negativa Federal;
+b) Certidão Negativa Estadual;
+c) Certidão Negativa Municipal;
+d) Certidão de Regularidade perante o FGTS;
+e) Certidão Negativa para com débitos Trabalhistas (CNDT).
+32.5. O contratante reserva-se o direito de não atestar a nota fiscal/fatura ou instrumento de cobrança equivalente
+para pagamento, se os produtos entregues e os serviços prestados não estiverem em conformidade com as
+•
+
+pág. 25
+
+exigências apresentadas em edital.
+32.6. Havendo erro na apresentação da nota fiscal/fatura ou instrumento de cobrança equivalente, ou
+circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que a contratada providencie as
+medidas saneadoras, reiniciando-se o prazo após a comprovação da regularização da situação, sem ônus ao
+contratante.
+32.7. A Nota Fiscal deverá ser apresentada em nome do CISOP, CNPJ nº 00.944.673/0001-08, indicando o
+número de conta corrente para pagamento, o nome do Banco e a respectiva Agência, e também os dados do
+contrato.
+32.8. § 5º Havendo atraso no pagamento, desde que a CONTRATADA não tenha concorrido de qualquer forma
+para ele, incidirão, sobre o valor da parcela em atraso, encargos moratórios calculados pro rata die, a contar do
+dia seguinte ao vencimento do prazo de pagamento até a data do efetivo pagamento, à taxa nominal de 6% a.a.
+(seis por cento ao ano), em regime de juros simples [acrescidos de correção monetária pelo IPCA/IBGE, ou índice
+que venha a substituí-lo].
+32.9. I – O valor dos encargos será calculado pela fórmula: EM = I × N × VP, onde: EM = encargos moratórios
+devidos; N = número de dias corridos entre a data prevista para o pagamento e a do efetivo pagamento; VP =
+valor da parcela em atraso; e I = índice de compensação financeira, igual a 0,00016438, assim apurado: I =
+(6/100)/365.
+33.
+
+DAS AMOSTRAS
+
+33.1. Para os itens objetos desta licitação não são necessários envio de amostra, contudo, junto com o envio
+dos documentos de habilitação e proposta ajustada, a empresa deverá anexar também o folder e/ou a ficha
+técnica do item correspondente ao equipamento cotado.
+34.
+
+DA GARANTIA, MANUTENÇÃO E ASSISTÊNCIA TÉCNICA
+
+34.1. A contratada deverá assegurar garantia mínima de 5 (cinco) anos (somando garantia legal e contratual)
+contra defeitos de fabricação, contados a partir da data da nota fiscal ou, na falta dela, da data de fabricação
+informada no código DOT, conforme previsto no Código de Defesa do Consumidor, ou garantia superior ofertada
+pelo fabricante, prevalecendo aquela mais vantajosa para a CONTRATANTE.
+34.2. Durante o período de garantia, a contratada ficará responsável pela substituição ou reparo, sem ônus à
+Administração, dos itens que apresentarem defeitos, vícios ou incompatibilidade com as especificações exigidas.
+35.
+
+DOS CRITÉRIOS DE SUSTENTABILIDADE
+
+35.1. É de responsabilidade das empresas participantes e da contratada, dentro das determinações legais, se
+atentarem às regras de sustentabilidade voltadas especificamente ao objeto deste processo licitatório, de modo
+a promover o desenvolvimento sustentável;
+•
+
+pág. 26
+
+35.2. Pelo presente edital, as empresas participantes e contratadas são responsáveis pela organização e
+manutenção de suas atividades de modo a preservar o desenvolvimento econômico e sustentável de suas
+atividades, eximindo, desde já, o CISOP de eventuais vícios ocultos a este.
+36. DA FISCALIZAÇÃO, DA FRAUDE E CORRUPÇÃO
+36.1. Caberá ao gestor de contratos do CISOP, promover todas as ações necessárias ao fiel cumprimento das
+condições estipuladas neste instrumento, em especial:
+I.
+
+Propor a aplicação das penalidades previstas na ata de registro de preços e na legislação, no caso
+de constatar irregularidade cometida pela contratada;
+
+II.
+
+Encaminhar o fato à deliberação superior, com vistas a oficiar aos órgãos públicos competentes para
+a adoção das medidas corretivas e punitivas aplicáveis, no caso de haver indícios de apropriação
+indébita e de prejuízo ao Erário;
+
+III.
+
+liberar a garantia contratual, desde que não constatada qualquer pendência de responsabilidade da
+contratada.
+
+36.2. A contratada deverá indicar preposto, aceito pelo gestor de contratos do CISOP, durante o período de
+vigência, para representá-la sempre que for necessário.
+36.3. A constatação, no curso da presente licitação, de condutas ou procedimentos que impliquem em atos,
+contrários ao alcance dos fins nela objetivados, ensejará a formulação de imediata representação ao
+MINISTÉRIO PÚBLICO para que sejam adotadas as providências direcionadas à apuração dos fatos e
+instauração do competente procedimento criminal, sem prejuízo da abertura de processo administrativo para os
+fins estabelecidos na Lei Federal nº 14.133 de 1º de abril de 2021.
+36.4. Os licitantes e contratadas devem observar e fazer observar, por seus fornecedores e subcontratados, se
+admitida subcontratação, o mais alto padrão de ética durante todo o processo de licitação, de contratação e de
+execução do objeto contratual.
+36.5. Para os propósitos destas cláusulas, definem-se as seguintes práticas:
+a.
+b.
+c.
+d.
+
+“prática corrupta”: oferecer, dar, receber ou solicitar, direta ou indiretamente, qualquer vantagem com
+o objetivo de influenciar a ação de servidor público no processo de licitação ou na execução da ata de
+registro de preços;
+“prática fraudulenta”: a falsificação ou omissão dos fatos, com o objetivo de influenciar o processo
+de licitação ou de execução da ata de registro de preços;
+“prática colusiva”: esquematizar ou estabelecer um acordo entre dois ou mais licitantes, com ou sem
+o conhecimento de representantes ou prepostos do órgão licitador, visando estabelecer preços
+em níveis artificiais e não-competitivos;
+“prática coercitiva”: causar danos ou ameaçar causar dano, direta ou indiretamente, às pessoas
+ou sua propriedade, visando influenciar sua participação em um processo licitatório ou afetar a
+execução da ata de registro de preços;
+•
+
+pág. 27
+
+e.
+b)
+
+“prática obstrutiva”: (i) destruir, falsificar, alterar ou ocultar provas em inspeções ou fazer declarações
+falsas aos representantes do organismo financeiro multilateral, com o objetivo de impedir materialmente
+a apuração de alegações de prática prevista neste edital;
+(ii) atos cuja intenção seja impedir materialmente o exercício do direito de o organismo financeiro
+multilateral promover inspeção.
+
+36.6. Na hipótese de financiamento, parcial ou integral, por organismo financeiro multilateral,
+mediante adiantamento ou reembolso, este organismo imporá sanção sobre uma empresa ou pessoa
+física, inclusive declarando-a inelegível, indefinidamente ou por prazo determinado, para a outorga de contratos
+financiados pelo organismo se, em qualquer momento, constatar o envolvimento da empresa, diretamente ou por
+meio de um agente, em práticas corruptas, fraudulentas, oclusivas, coercitivas ou obstrutivas ao participar da
+licitação ou da execução um contrato financiado pelo organismo.
+36.7. Considerando os propósitos das cláusulas acima, o licitante vencedor, como condição para a contratação,
+deverá concordar e autorizar que, na hipótese de a ata de registro de preços vir a ser financiada, em parte ou
+integralmente, por organismo financeiro multilateral, mediante adiantamento ou reembolso, permitirá que o
+organismo financeiro e/ou pessoas por ele formalmente indicadas possam inspecionar o local de execução da
+ata de registro de preços e todos os documentos, contas e registros relacionados à licitação e à execução da ata
+de registro de preços.
+37. DA PROTEÇÃO DE DADOS
+37.1. As partes envolvidas deverão observar as disposições da Lei 13.709 de 14/08/2018, Lei Geral de Proteção
+de Dados, quanto ao tratamento dos dados pessoais que lhes forem confiados, em especial quanto à finalidade
+e boa-fé na utilização de informações pessoais para consecução dos fins a que se propõe o presente edital.
+37.2. O Consórcio Intermunicipal de Saúde do Oeste do Paraná, figura na qualidade de Controlador dos dados
+quando fornecidos à Contratada para tratamento, sendo esta enquadrada como Operador dos Dados. A
+Contratada será Controlador dos dados com relação a seus próprios dados e suas atividades de tratamento.
+37.3. As partes estão obrigadas a guardar o mais completo sigilo por si, por seus empregados ou prepostos, nos
+termos da Lei Complementar nº 105 de 10 de janeiro de 2001 e da Lei Geral de Proteção de Dados (LGPD),
+cujos teores declaram ser de seu inteiro conhecimento em relação aos dados, informações ou documentos de
+qualquer natureza, exibidos, manuseados ou que por qualquer forma ou modo venham tomar conhecimento ou
+ter acesso em razão deste contrato, ficando, na forma da lei, responsáveis pelas consequências da sua
+divulgação indevida e/ou descuidada ou de sua incorreta utilização, sem prejuízo das penalidades aplicáveis nos
+termos da lei.
+37.4. Em caso de necessidade de coleta de dados pessoais indispensáveis ao fornecimento, esta será realizada
+mediante prévia aprovação do CISOP, responsabilizando-se a Contratada por obter o consentimento dos titulares
+(salvo nos casos em que opere outra hipótese legal de tratamento). Os dados assim coletados só poderão ser
+utilizados no fornecimento dos itens especificados neste edital, e em hipótese alguma poderão ser
+compartilhados ou utilizados para outros fins.
+•
+
+pág. 28
+
+37.4.1. Eventualmente, as partes podem ajustar que o CISOP será responsável por obter o consentimento dos
+titulares, observadas as demais condicionantes do item 37.4.
+37.5. A Contratada dará conhecimento formal aos seus empregados das obrigações e condições acordadas
+neste item, inclusive no tocante à Política de Privacidade do CISOP, cujos princípios deverão ser aplicados à
+coleta e tratamento dos dados pessoais de que trata este item.
+37.6. Os dados pessoais tratados e operados serão eliminados após o término do contrato objeto deste edital,
+no âmbito e nos limites técnicos das atividades, autorizada a conservação para as seguintes finalidades:
+37.6.1. Cumprimento de obrigação legal ou regulatória pelo controlador;
+37.6.2. Estudo por órgão de pesquisa, garantida, sempre que possível, a anonimização dos dados pessoais;
+37.6.3. Uso exclusivo do controlador, vedado seu acesso por terceiro, e desde que anonimizados os dados.
+37.7. O Encarregado indicado pela Contratada manterá contato formal com o Encarregado pelo contrato indicado
+pelo CISOP, no prazo de 24 (vinte e quatro) horas da ocorrência de qualquer incidente que implique violação ou
+risco de violação de dados pessoais, para que este possa adotar as providências devidas, na hipótese de
+questionamento das autoridades competentes.
+37.8. Os casos omissos em relação ao tratamento dos dados pessoais que forem confiados à Contratada e não
+puderem ser resolvidos com amparo na LGPD, deverão ser submetidos à Fiscalização para que seja decidido
+previamente sobre a questão.
+38. DAS DISPOSIÇÕES FINAIS
+38.1. O presente edital se submete integralmente ao disposto nos Arts. 42 a 49 da Lei Complementar nº 123 de
+14 de agosto de 2006 (alterada pela Lei Complementar nº 147 de 07 de agosto de 2014), atendendo o direito de
+preferência para as Microempresas e Empresas de Pequeno Porte para efeito do desempate quando verificado
+ao final da disputa de preços.
+38.2. A presente licitação não importa necessariamente em contratação, podendo o CISOP revogá-la, no todo
+ou em parte, por razões de interesse público, derivada de fato superveniente comprovado ou anulá-la por
+ilegalidade, de ofício ou por provocação mediante ato escrito e fundamentado disponibilizado no sistema
+eletrônico utilizado na realização do certame, dando assim, a todos os participantes da licitação, ciência de seu
+teor.
+38.3. O CISOP poderá, ainda, prorrogar, a qualquer tempo, os prazos para recebimento das propostas ou para
+sua abertura.
+•
+
+pág. 29
+
+38.4. O proponente é responsável pela fidelidade e legitimidade das informações prestadas e dos documentos
+apresentados em qualquer fase da licitação. A falsidade de qualquer documento apresentado ou a inverdade das
+informações nele contidas implicará a imediata desclassificação do licitante que o tiver apresentado, ou, caso
+tenha sido o vencedor, a rescisão da ata de registro de preços ou do pedido de compra, sem prejuízo das demais
+sanções cabíveis.
+38.5. É facultado à pregoeira, ou à autoridade a ele superior, em qualquer fase da licitação, promover diligências
+com vistas a esclarecer ou a complementar a instrução do processo.
+38.6. O licitante intimado para prestar quaisquer esclarecimentos adicionais deverá fazê-lo no prazo determinado
+pela pregoeira, sob pena de desclassificação/inabilitação.
+38.7. O desatendimento de exigências formais não essenciais não importará no afastamento do licitante, desde
+que seja possível a aferição da sua qualificação e a exata compreensão da sua proposta.
+38.8. As normas que disciplinam este processo licitatório serão sempre interpretadas em favor da ampliação da
+disputa entre os licitantes, desde que não comprometam o interesse do CISOP, a finalidade e a segurança da
+contratação.
+38.9. As decisões referentes a este processo licitatório poderão ser comunicadas aos licitantes por qualquer meio
+de comunicação que comprove o recebimento ou, ainda, mediante publicação no Diário Oficial do CISOP.
+38.10. A participação do licitante no pregão eletrônico implica em aceitação de todos os termos deste edital.
+38.11. Não cabe à Bolsa Nacional de Compras (BNC), qualquer responsabilidade pelas obrigações assumidas
+pelo fornecedor com o licitante, em especial com relação à forma e às condições de entrega dos produtos
+e a prestação dos serviços e quanto à quitação financeira da negociação realizada.
+38.12. O foro designado para julgamento de quaisquer questões judiciais resultantes deste edital será o de
+Cascavel - PR, considerado aquele a que está vinculado a pregoeira.
+38.13. A pregoeira e a equipe de apoio atenderão aos interessados no horário de 08h00min às 12h00min e
+das 13h00min às 17h00min, de segunda a sexta-feira, exceto feriados, no departamento de licitações e compras
+do CISOP, localizado na Avenida Brasil, nº 11.368, bairro FAG Cascavel - Pr.
+38.14. A documentação apresentada para fins de habilitação do licitante vencedor fará parte dos autos da
+licitação e não será devolvida ao proponente, mesmo nos casos de desclassificação ou inabilitação do licitante.
+38.15. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do certame
+na data marcada, a sessão será automaticamente transferida para o primeiro dia útilsubsequente, no mesmo
+anteriormente estabelecido, desde que não haja comunicação da pregoeira em contrário.
+38.16. Os casos omissos deste edital serão resolvidos pela pregoeira nos termos da legislação pertinente.
+39. DA ADESÃO À ATA DE REGISTRO DE PREÇOS.
+•
+
+pág. 30
+
+39.1 Não será admitida a adesão à ata de registro de preços decorrente desta licitação, pois o gerenciador da
+ata não possui regulamentação para tanto, se tratando de um órgão com uma pequena estrutura administrativa,
+não tendo condições de comportar todo o processo que a abertura à adesão as atas de registro de preços
+demandariam.
+40. DAS INFORMAÇÕES
+40.1. Informações complementares e cópia deste edital poderão ser obtidas no departamento de licitações e
+compras do CISOP, no endereço: Avenida Brasil, nº 11.368, bairro Fag, Cascavel - PR, no horário de 08h00min
+às 12h00min e das 13h00min às 17h00min, exceto feriados, ou pelo telefone (45) 3220-4850 e/ou através do email licitacao@cisop.com.br.
+41. DA RELAÇÃO DE ANEXOS
+41.1. Integram o presente edital os seguintes anexos:
+ANEXO I
+ANEXO II
+ANEXO III
+ANEXO IV
+ANEXO V
+ANEXO VI
+
+Termo de Referência
+Minuta Ata de Registro de Preços
+Modelo de Declaração Conjunta
+Modelo de Proposta de Preços
+Modelo de Declaração de Microempresas e Empresas de Pequeno Porte
+Estudo Técnico Preliminar
+Cascavel, 11 de dezembro de 2026.
+
+MAXWELL SCAPINI
+Presidente do CISOP
+
+•
+
+pág. 31
+
+ANEXO I
+TERMO DE REFERÊNCIA
+PREGÃO ELETRÔNICO Nº 32/2026
+PROCESSO ADMINISTRATIVO Nº 70/2026
+1. DA INTRODUÇÃO
+1.1. O presente anexo apresenta aos interessados a descrição técnico-analítica do objeto da presente licitação,
+bem como as demais informações concernentes especificamente ao detalhamento do mesmo, visando a correta
+formalização das propostas, a fim de garantir o fiel atendimento às necessidades do contratante.
+2. DO OBJETO
+2.1. O objeto da presente licitação é o registro de preços para eventual e futura Aquisição de pneus para
+frota de veículos do CISOP e do SIMPR, conforme condições, quantidades e exigências estabelecidas no edital
+e seus anexos.
+3. DA FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+3.1. A Fundamentação da contratação e de seus quantitativos encontra-se pormenorizada em tópico específico
+do Estudo Técnico Preliminar (ETP), apêndice deste Termo de Referência (TR).
+3.2. O objeto da contratação não faz parte do PCA, considerando que o CISOP está em fase de implementação
+do mesmo, entretanto, está previsto no Plano de Ação Conjunta de Interesse Comum - PLACIC, publicado no
+site do contratante.
+4. DA FUNDAMENTAÇÃO LEGAL
+4.1. As aquisições dos itens, tem amparo legal e cumprimento da fundamentação legal, nos termos da Lei Federal
+nº 14.133 de 1º de abril de 2021 e Resolução nº 01/2024 do contratante.
+5. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+5.1. A descrição da solução como um todo encontra-se pormenorizada em tópico específico do Estudo Técnico
+Preliminar (ETP), apêndice deste Termo de Referência (TR).
+5.2. Esta solução atende todos os requisitos exigidos para a contratação.
+6. DO INTERESSE PÚBLICO
+6.1. Diante do exposto resta demonstrado o interesse público pela contratação pretendida, tendo em vista a
+continuidade dos serviços prestados pelo contratante.
+7. DA DESCRIÇÃO DETALHADA DO OBJETO
+7.1. Conforme a lista padronizada do contratante, seguem as quantidades, descrições e valores máximos dos
+itens.
+
+•
+
+pág. 32
+
+LOTE ITEM
+
+CÓDIGO
+(USO
+INTERNO)
+
+QTDE QTDE QTDE
+UND
+CISOP SIMPR TOTAL
+
+DESCRIÇÃO DO ITEM
+
+PREÇO
+MÉDIO
+UNITÁRIO
+
+PREÇO
+MÉDIO
+TOTAL
+
+1
+
+1
+
+1886
+
+36
+
+0
+
+36
+
+2
+
+1
+
+2867
+
+8
+
+0
+
+8
+
+PNEUS 215/75, R 17,5 LISO. (USO
+R$ 872,32 R$ 31.403,52
+MISTO)
+UND PNEUS 225/65 R 16
+R$ 631,13 R$ 5.049,04
+
+3
+
+1
+
+3396
+
+0
+
+8
+
+8
+
+UND PNEUS 185/70 R 14
+
+R$ 410,72
+
+R$ 3.285,76
+
+4
+5
+6
+
+1
+1
+1
+
+3914
+3913
+11109
+
+8
+8
+8
+
+0
+0
+0
+
+8
+8
+8
+
+UND PNEUS 185/65 R 14
+UND PNEUS 215/65 R 16
+UND PNEUS 185/60 R 15
+
+R$ 355,96
+R$ 493,47
+R$ 310,02
+Total:
+
+R$ 2.847,68
+R$ 3.947,76
+R$ 2.480,16
+R$ 49.013,92
+
+UND
+
+7.1.1. Os itens objetos desta contratação são caracterizados como comuns.
+7.1.2. As quantidades constantes neste Termo de Referência (TR) são estimativas, não obrigando contratante a
+aquisição em sua totalidade.
+8. DA ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+8.1. A presente licitação tem o valor total máximo de R$ 49.013,92 (quarenta e nove mil e treze reais e noventa
+e dois centavos).
+8.2. A empresa licitante que apresentar os valores superiores aos do item 7.1 deste Termo de Referência (TR),
+será desclassificada automaticamente do item que se apresentar irregular, perdendo assim o direito de
+participação na etapa de lances.
+8.3. Os valores constantes do item 7.1, são os preços máximos por item, que serão admitidos nesta licitação.
+9. DO PRAZO DE VIGÊNCIA DA ATA DE REGISTRO DE PREÇOS
+9.1. A vigência da ata de registro de preços decorrente desta contratação será de 12 (doze) meses, podendo ser
+prorrogada por igual período, conforme disposto no Art. 84 da Lei Federal nº 14.133 de 1º de abril de 2021. A
+prorrogação implicará a renovação das quantidades registradas, desde que comprovado o preço vantajoso.
+9.2. Caso a ata de registro de preços resulte a formalização de contrato, este poderá ter vigência de 12 (doze)
+meses, prorrogável por igual período, respeitado o limite máximo de vigência previsto no Art. 105 da Lei Federal
+nº 14.133 de 1º de abril de 2021, que admite prorrogação por até 60 (sessenta) meses nas hipóteses de
+fornecimento contínuo.
+10. DA ANÁLISE VISUAL E TESTE PRÁTICO DAS AMOSTRAS
+10.1. Para os itens deste edital, não será exigido o envio de amostras. No entanto, a pregoeira poderá, durante
+a análise das propostas, solicitar ficha técnica, folder ou qualquer outro documento que comprove as
+características técnicas de todos os itens, visando à comparação das especificações deste com as exigências
+dispostas em edital.
+11. DA FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+•
+
+pág. 33
+
+11.1. A seleção do fornecedor será realizada por meio de licitação na modalidade Pregão, na forma Eletrônica,
+nos termos da Lei nº 14.133/2021, do regulamento do pregão eletrônico e demais normas aplicáveis.
+11.2. O procedimento licitatório será processado pelo Sistema de Registro de Preços (SRP), conforme disposto
+nos arts. 82 a 86 da Lei nº 14.133/2021, visando ao registro de preços para contratações futuras e eventuais, de
+acordo com a necessidade da Administração.
+11.3. O critério de julgamento das propostas será o de MENOR PREÇO POR ITEM, nos termos do art. 33, inciso
+I, da Lei nº 14.133/2021, desde que atendidas integralmente as exigências técnicas, operacionais e
+administrativas estabelecidas neste Termo de Referência e no edital.
+11.4. Será classificada em primeiro lugar, para cada item, a proposta que apresentar o menor preço, considerada
+exequível e compatível com os valores estimados pela Administração, observadas as especificações do objeto.
+11.5. A disputa ocorrerá em ambiente eletrônico, com a apresentação de lances sucessivos, assegurando-se os
+princípios da isonomia, competitividade, transparência, julgamento objetivo e vinculação ao instrumento
+convocatório.
+11.6. Encerrada a fase de lances, a Pregoeira poderá promover negociação com o licitante melhor classificado,
+visando à obtenção de condições mais vantajosas, conforme previsto no art. 61 da Lei nº 14.133/2021.
+11.7. A habilitação do licitante vencedor obedecerá ao disposto nos arts. 62 a 70 da Lei nº 14.133/2021, devendo
+ser comprovado o atendimento às exigências de habilitação jurídica, regularidade fiscal e trabalhista, qualificação
+econômico-financeira.
+11.8. O registro dos preços não implica obrigação de contratação por parte da Administração, que poderá realizar
+as contratações durante a vigência da Ata de Registro de Preços, conforme a conveniência e oportunidade
+administrativa.
+12. DOS REQUISITOS DA CONTRATAÇÃO
+12.1. Os pneus ofertados deverão ser novos, de primeiro uso, fabricados com matéria-prima virgem e de acordo
+com as normas técnicas vigentes da ABNT e regulamentações do INMETRO (Portaria INMETRO nº 379/2021
+ou substituta). Não serão aceitos pneus remanufaturados, recauchutados, recapados, remoldados, reformados,
+recondicionados, reciclados ou submetidos a qualquer outro processo similar de reaproveitamento de carcaça,
+atender integralmente às especificações constantes neste Termo de Referência.
+Sustentabilidade:
+12.2. Além dos critérios de sustentabilidade eventualmente inseridos na descrição do objeto, devem ser atendidos
+os seguintes requisitos:
+12.2.1 A contratada deverá seguir parâmetros sustentáveis minimizando o impacto de suas ações, promovendo
+a eficiência energética, incentivando a produção e o consumo responsáveis, bem como fomentar a inclusão
+social.
+•
+
+pág. 34
+
+12.2.2. Vale salientar que as contratações públicas devem se atentar para as quatro dimensões da
+sustentabilidade, sendo elas: social, econômica, cultural e ambiental.
+12.2.3. Dessa forma, recomenda-se que a contratada priorize itens fabricados com matérias-primas recicladas
+ou recicláveis, bem como embalagens que possibilitem reutilização ou destinação correta. Sempre que possível,
+deve-se optar por produtos que apresentem certificações ambientais ou que sigam práticas sustentáveis em seus
+processos produtivos.
+Subcontratação:
+12.2.4. Não é admitida a subcontratação parcial ou total do objeto contratual.
+Validade e Garantia:
+12.1.6. A contratada deverá assegurar garantia mínima de 5 (cinco) anos (somando garantia legal e contratual)
+contra defeitos de fabricação, contados a partir da data da nota fiscal ou, na falta dela, da data de fabricação
+informada no código DOT, conforme previsto no Código de Defesa do Consumidor, ou garantia superior ofertada
+pelo fabricante, prevalecendo aquela mais vantajosa para a CONTRATANTE.
+12.1.7. Durante o período de garantia, a contratada ficará responsável pela substituição ou reparo, sem ônus à
+Administração, dos itens que apresentarem defeitos, vícios ou incompatibilidade com as especificações exigidas.
+13. DO MODELO DE EXECUÇÃO DO OBJETO
+13.1. A contratada deverá realizar a entrega dos itens no prazo máximo de 10 (dez) dias úteis, contados a partir
+do recebimento da requisição emitida pelo contratante, a qual será encaminhada ao endereço eletrônico da
+contratada.
+13.2. A entrega dos itens poderá ser solicitada para os seguintes endereços:
+LOCAL ENDEREÇO
+TELEFONE
+Avenida Brasil, nº 11.368 - Bairro Fag - Entrada pelos fundos (estacionamento) CISOP
+(45) 3220 - 4850
+Cascavel/PR
+SIMPR Rua Poente do Sol, nº 788 - Bairro Brasmadeira, Cascavel - PR
+
+(45) 3222 - 2256
+
+13.3. O transporte dos itens deverá obedecer a critérios adequados, de modo a não afetar a identidade,
+qualidade, integridade e a esterilidade dos mesmos.
+13.4. No que couber, os itens entregues deverão atender aos padrões de especificação e qualidade e possuir
+registro nos órgãos fiscalizadores competentes, de acordo com a legislação vigente, tais como INMETRO, se for
+o caso.
+13.5. Que os itens sejam constituídos, no todo ou parte, por material reciclado, atóxico, biodegradável, conforme
+ABNT NBR - 15448-1 e 15448-2.
+•
+
+pág. 35
+
+13.6. Os produtos devem ser novos, entregues em embalagem lacrada e ter garantia contra defeitos de
+fabricação e de funcionamento. O valor da proposta deve abarcar o frete, impostos, seguros e outros custos
+relacionados. Em caso de desconformidade, os produtos deverão ser substituídos às custas da Contratada.
+13.7. Todas as despesas e custos (diretos e indiretos) necessários ao fornecimento do objeto ora licitado correrão
+inteira e exclusivamente por conta da Contratada, inclusive aqueles decorrentes da correção de
+desconformidades.
+13.8. O recebimento provisório será realizado no ato da entrega dos materiais, produtos, bens e serviços,
+que deverão ser entregues pelo fornecedor no local previamente designado pelo CISOP. O ato provisório consiste
+na conferência física e quantitativa do material, mediante a aposição da assinatura do responsável pelo setor
+recebedor (almoxarifado do CISOP ou SIMPR) no documento de entrega. Este procedimento observará,
+subsidiariamente, as diretrizes estabelecidas na Resolução nº 28/2025 do CISOP.
+13.9. O Recebimento Definitivo ocorrerá no prazo de até 10 (dez) dias após o recebimento provisório. Neste
+prazo, o Fiscal do Contrato verificará a qualidade e a aderência integral dos itens às especificações do Termo de
+Referência e da proposta. Estando os itens em total conformidade, o Fiscal emitirá o Termo de Recebimento
+Definitivo, que será anexado à nota fiscal e será o documento indispensável para fins de liquidação e pagamento.
+13.10. O objeto da contratação poderá ser rejeitado, no todo ou em parte, quando for constatado desacordo com
+as especificações constantes no Termo de Referência e na proposta. O material ou serviço rejeitado deverá ser
+corrigido, refeito ou substituído no prazo fixado pelo Fiscal do Contrato e às custas exclusivas da Contratada,
+sem prejuízo da aplicação das penalidades cabíveis.
+13.10.1. O recebimento provisório ou definitivo não excluirá a responsabilidade civil pela solidez e pela segurança
+do serviço nem a responsabilidade ético-profissional pela perfeita execução do contrato.
+14. DO MODELO DE GESTÃO DA ATA DE REGISTRO DE PREÇO
+14.1. A ata de registro de preços deverá ser executada fielmente pelas partes, de acordo com as cláusulas
+avençadas e as normas da Lei Federal n° 14.133 de 1º de abril de 2021.
+14.2. As comunicações entre o contratante e a contratada devem ser realizadas por escrito sempre que o ato
+exigir tal formalidade, admitindo-se o uso de mensagem eletrônica para esse fim.
+14.2.1. A contratada deverá manter, durante toda a vigência da ata de registro de preços, um preposto
+formalmente indicado e aceito pelo contratante.
+14.2.2. Este representante, cujos dados de identificação e qualificação profissional devem ser fornecidos em
+declaração, terá a função de representar a contratada administrativamente perante o contratante, sendo
+responsável por tratar de todos os assuntos pertinentes à execução da ata de registro de preços, manter contato
+direto com os fiscais da mesma, para sanar demandas de fornecimento, e esclarecer questões relativas à
+emissão e faturamento dos itens entregues.
+14.3. A execução da ata de registro de preços deverá ser acompanhada e fiscalizada pelos fiscais do contratante,
+ou pelos respectivos substitutos (Lei Federal n° 14.133 de 1º de abril de 2021 Art. 117. caput).
+•
+
+pág. 36
+
+Da Fiscalização:
+14.4. Nos termos do Art. 117 da Lei Federal nº 14.133 de 1º de abril de 2021, será designado representante para
+acompanhar e fiscalizar o objeto desta licitação, anotando em registro próprio todas as ocorrências relacionadas
+com a execução e determinando o que for necessário à regularização de falhas ou defeitos observados.
+14.5. Ficam designadas as seguintes fiscais:
+REGINEI APARECIDA BIOLCHI – CISOP
+14.6. A fiscalização de que trata este item não exclui nem reduz a responsabilidade da contratada, inclusive
+perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios
+redibitórios, e, na ocorrência desta, não implica em corresponsabilidade do contratante ou de seus agentes e
+prepostos.
+14.7. O representante do CISOP e/ou do SIMPR anotará em registro próprio todas as ocorrências relacionadas
+com a execução da ata de registro de preços, indicando dia, mês e ano, bem como o nome dos funcionários
+eventualmente envolvidos, determinando o que for necessário à regularização das falhas ou defeitos observados
+e encaminhando os apontamentos à autoridade competente para as providências cabíveis.
+Gestão da ata:
+14.8. O gestor da ata de registro de preços, coordenará a atualização do processo de acompanhamento e
+fiscalização da ata de registro de preços contendo todos os registros formais da execução no histórico de
+gerenciamento da ata de registro de preços, a exemplo da requisição de serviços, do registro de ocorrências,
+das alterações e das prorrogações contratuais, elaborando relatório com vistas à verificação da necessidade de
+adequações da ata de registro de preços para fins de atendimento da finalidade do contratante.
+14.9. O gestor da ata de registro de preços, acompanhará os registros realizados pelo fiscal do contratante, de
+todas as ocorrências relacionadas à execução da ata de registro de preços e as medidas adotadas, informando,
+se for o caso, à autoridade superior àquelas que ultrapassarem a sua competência.
+14.10. O gestor da ata de registro de preços, tomará providências para a formalização de processo administrativo
+de responsabilização para fins de aplicação de sanções, a ser conduzido pela comissão de que trata o Art. 158
+da Lei Federal n° 14.133 de 1º de abril de 2021, ou pelo agente ou pelo setor com competência para tal, conforme
+o caso.
+15. DOS CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+15.1. O pagamento será efetuado em até 30 (trinta) dias contados a partir da data da liquidação da despesa.
+15.2. A liquidação será processada após a apresentação da nota fiscal/fatura ou instrumento de cobrança
+equivalente, desde que estejam aceitos, atestados e acompanhados do Termo de Recebimento Definitivo emitido
+pelo fiscal da ata de registro de preços, conforme Resolução nº 28/2025 do contratante, e que a documentação
+fiscal e contratual esteja completa e regular.
+•
+
+pág. 37
+
+15.3. Se o término do prazo para pagamento ocorrer em dia sem expediente no contratante, o pagamento deverá
+ser efetuado no primeiro dia útil subsequente.
+15.4. A nota fiscal/fatura ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado da
+comprovação da regularidade fiscal, sendo:
+f) Certidão Negativa Federal;
+g) Certidão Negativa Estadual;
+h) Certidão Negativa Municipal;
+i) Certidão de Regularidade perante o FGTS;
+j) Certidão Negativa para com débitos Trabalhistas (CNDT).
+15.5. O contratante reserva-se o direito de não atestar a nota fiscal/fatura ou instrumento de cobrança equivalente
+para pagamento, se os produtos entregues não estiverem em conformidade com as exigências apresentadas em
+edital.
+15.6. Havendo erro na apresentação da nota fiscal/fatura ou instrumento de cobrança equivalente, ou
+circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que a contratada providencie as
+medidas saneadoras, reiniciando-se o prazo após a comprovação da regularização da situação, sem ônus ao
+contratante.
+15.7. A Nota Fiscal deverá ser apresentada em nome do CISOP, CNPJ nº 00.944.673/0001-08, indicando o
+número de conta corrente para pagamento, o nome do Banco e a respectiva Agência (Conta bancária em nome
+da Pessoa Jurídica da empresa), e também os dados do contrato.
+Forma de Pagamento:
+15.8. O pagamento será realizado por meio de ordem bancária, para crédito em banco, agência e conta corrente
+em nome de pessoa jurídica, indicados pela contratada.
+15.9. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+15.10. Independentemente do percentual de tributo, quando houver, serão retidos na fonte, quando da realização
+do pagamento, os percentuais estabelecidos na legislação vigente.
+15.11 A contratada deverá observar o disposto na Resolução nº 1/2025 do contratante e no Decreto Federal nº
+9.580 de 22 de novembro de 2018, que trata sobre a retenção do Imposto de Renda.
+16. DA DOTAÇÃO ORÇAMENTÁRIA
+16.1. As despesas decorrentes da presente licitação onerarão os seguintes recursos orçamentários conforme
+apontado pelo departamento contábil do contratante:
+Conta
+6
+34
+
+Fonte
+2000
+1007
+
+Administração
+CISOP
+SIMPR
+
+Descrição
+PNEUS
+PNEUS
+
+Rubrica
+3.3.90.30.39.01
+3.3.90.30.39.01
+•
+
+pág. 38
+
+17. DAS ATRIBUIÇÕES DA CONTRATADA
+17.1. Constituem atribuições da contratada:
+17.2. Executar o objeto deste Termo de Referência (TR) em estrita conformidade com as disposições do edital e
+seus anexos e com os termos da proposta de preços, não sendo admitidas retificações, cancelamentos, quer
+que seja nos preços, quer seja nas condições estabelecidas.
+17.3. Executar o objeto deste Termo de Referência de acordo com a Nota de Autorização de Despesa (NAD),
+emitidas pelo CISOP e/ou pelo SIMPR.
+17.4. Executar o objeto deste Termo de Referência, no local designado pelo departamento de compras do CISOP,
+conforme Nota de Autorização de Despesa (NAD), no prazo estipulado, e pelo preço constante na Ata de Registro
+de Preço, onde o CISOP e/ou o SIMPR, ficam isentos de quaisquer custos com despesas do objeto licitado.
+17.5. Responsabilizar-se pelos produtos entregues, sob pena de responder pelos danos causados ao
+contratante.
+17.6. Não transferir a outrem, no todo ou em parte, o objeto adjudicado, sem prévia e expressa anuência do
+contratante.
+17.7. Aceitar, nas mesmas condições, os acréscimos ou supressões que se fizerem, nos termos do Art. 125 da
+Lei Federal nº 14.133 de 1º de abril de 2021.
+17.8. Manter, durante a duração da ata de registro de preços, todas as condições de idoneidade exigidas no
+edital, mais especificamente nas condições exigidas para os documentos de habilitação relacionados à
+regularidade fiscal, de modo que as certidões devem estar válidas ou mesmo renovadas, durante o período de
+contratação.
+17.9. Responder, em relação aos seus empregados, por todas as despesas decorrentes do objeto desta licitação
+como: salários, seguros de acidentes, tributos, indenizações, vale-refeição, vales-transportes e outras que
+porventura venham a ser reguladas em acordo coletivo.
+17.10. Selecionar e treinar os empregados que irão trabalhar na execução do objeto desta licitação, tendo
+funções profissionais legalmente registradas em suas carteiras de trabalho.
+17.11. Responsabilizar-se por todos e quaisquer danos e/ou prejuízos que vierem a causar ao contratante ou a
+terceiros, tendo como agente a contratada, na pessoa de prepostos ou estranhos, decorrentes de sua culpa ou
+dolo.
+17.12. Comunicar por escrito, ao CISOP, qualquer anormalidade verificada na execução do objeto desta licitação,
+relatando-as em Livro de Ocorrências, com os danos e circunstâncias julgados necessários ao relato e
+esclarecimento dos fatos.
+
+•
+
+pág. 39
+
+17.13. No interesse da normalidade da execução do objeto desta licitação, manter, diariamente,
+independentemente de qualquer superveniência, a quantidade mínima de pessoal para a realização desta
+execução.
+17.14. Manter, durante a execução da ata de registro de preços as condições que ensejaram a contratação.
+17.15. Ressarcir ao CISOP do equivalente a todos os danos decorrentes de paralisação ou interrupção do objeto
+contratual, exceto quando isso ocorrer por exigência do contratante ou ainda por caso fortuito ou força maior,
+circunstâncias devidamente comunicadas ao contratante no prazo de 48 (quarenta e oito) horas, após a sua
+ocorrência.
+17.16. Executar no prazo, local e condições propostas no edital e na ata de registro de preços, sem qualquer
+ônus adicional para o contratante.
+17.17. Observar rigorosamente todas as especificações técnicas, gerais, descritas neste Termo de Referência
+(TR).
+17.18. Responsabilizar-se por quaisquer multas ou despesas de qualquer natureza impostas ao contratante em
+decorrência de descumprimento de qualquer cláusula ou condição desta licitação, dispositivo legal ou
+regulamento, por sua parte.
+18. DAS ATRIBUIÇÕES DO CONTRATANTE
+18.1. Constituem atribuições do contratante:
+18.2. Efetuar o pagamento dos produtos entregues, desde que cumpridas todas as formalidades e exigências
+desta contratação.
+18.3. Prestar as informações e os esclarecimentos que venham a ser solicitados pelos empregados da
+contratada.
+18.4. Comunicar à contratada, quaisquer irregularidades nos produtos entregues, objetivando a imediata
+reparação.
+18.5. Executar, por meio do responsável do contratante, a fiscalização e o atesto das notas fiscais/fatura ou
+instrumento de cobrança equivalente, correspondentes dos produtos entregues, conforme detalhamento nas
+especificações.
+18.6. Promover o acompanhamento do objeto licitado nos prazos fixados para tal.
+18.7. Fornecer à contratada a relação de funcionários autorizados a acompanhar e fiscalizar a execução da ata
+de registro de preços.
+19. DAS DISPOSIÇÕES GERAIS E INFORMAÇÕES COMPLEMENTARES
+19.1. Nenhuma indenização será devida às licitantes pela elaboração ou pela apresentação de documentação
+referente ao edital.
+•
+
+pág. 40
+
+19.2. A adjudicação do objeto da licitação à licitante vencedora e a homologação do certame não implicarão
+direito à contratação.
+19.3. Na contagem dos prazos estabelecidos no edital, exclui-se o dia de início e inclui-se o dia do vencimento,
+observando-se que só se iniciam e vencem prazos em dia de expediente na sede administrativa do CISOP,
+exceto quando for explicitamente disposto em contrário.
+19.4. O CISOP poderá revogar a presente licitação por razões de interesse público, derivado de fato
+superveniente devidamente comprovado, pertinente e suficiente para justificar tal conduta, devendo anulá-la por
+ilegalidade, de ofício ou por provocação de qualquer pessoa, mediante ato escrito e fundamentado.
+19.5. No caso de alteração do edital no curso do prazo estabelecido para o recebimento das propostas de preços
+e documentos de habilitação, este prazo será reaberto, exceto quando, inquestionavelmente, a alteração não
+afetar a formulação das propostas.
+19.6. Os casos omissos serão decididos pelo contratante, segundo as disposições contidas na Lei Federal nº
+14.133 de 1º de abril de 2021, e demais normas aplicáveis e, subsidiariamente, segundo as disposições contidas
+na Lei Federal nº 8.078 de 11 de setembro de 1990 – Código de Defesa do Consumidor – e normas e princípios
+gerais das atas de registro de preços.
+Este é o Termo de Referência.
+Cascavel, 27 de novembro de 2026.
+
+_________________________
+Leticia Dias
+Coordenadora de Licitações
+
+•
+
+pág. 41
+
+ANEXO II
+PREGÃO ELETRÔNICO Nº 32/2026
+PROCESSO ADMINISTRATIVO Nº 70/26
+MINUTA DA ATA DE REGISTRO DE PREÇO Nº .../......
+Pelo presente instrumento, o CISOP - CONSÓRCIO INTERMUNICIPAL DE SAÚDE DO OESTE DO PARANÁ,
+Pessoa Jurídica, inscrito no CNPJ/MF sob nº 00.944.673/0001-08, com sede à Avenida Brasil, nº 11.368, bairro
+FAG, Cascavel - PR, devidamente representado pelo seu Presidente, Sr. MAXWELL SCAPINI, brasileiro,
+casado, portador da cédula de identidade/RG nº 6.503.825-0, e inscrito no CPF/MF sob o nº 022.495.859-38,
+doravante denominado gerenciador da ata, e de outro lado a empresa, ...................................,
+CNPJ........................., com sede na ......................., nº ......, bairro .................., na cidade de ............... - ....., neste
+ato representada por ........................., CPF nº ......................., doravante denominada detentora da ata, em
+observância às disposições da Lei nº 14.133, de 2021 e da Resolução 01/2024 do CISOP, resolvem celebrar a
+presente ata de registro de preços, mediante as cláusulas e condições a seguir estabelecidas.
+Parágrafo Único. Para fins de comunicação oficial e execução contratual, a DETENTORA DA ATA, indica
+expressamente o endereço eletrônico (e-mail) .................................................... e o telefone/WhatsApp
+........................................ como canais oficiais, comprometendo-se a mantê-los ativos e atualizados, sob pena de
+presumirem-se válidas e recebidas todas as notificações, ordens de fornecimento/serviço, notas de empenho e
+demais documentos encaminhados pelo CONTRATANTE.
+
+1. DO OBJETO.
+1.1. A presente ata de registro de preço tem por objeto o ................................................................
+1.2. É parte integrante desta ata de registro de preço todas as peças especificas do edital de pregão eletrônico
+nº .../....
+2. DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS.
+2.1. Os preços registrados, as especificações do objeto, as quantidades e as demais condições ofertadas na
+proposta são as que seguem:
+
+LOTE ITEM
+
+CÓDIG
+O
+CISOP
+(uso
+interno)
+
+QTDE
+C.
+C.
+CISOP
+(uso
+interno)
+
+QTDE
+C.C.
+SIMPR
+(uso
+interno)
+
+QTDE
+TOTA
+L
+
+UND
+
+...
+
+...
+
+....
+
+....
+
+...
+
+UND
+
+...
+
+DESCRIÇÃO
+DOS
+VALOR
+SERVIÇOS/MAT MARCA
+UNITÁRIO
+ERIAIS/EQUIPA
+MENTOS
+...........................
+...........................
+R$ ............
+..............
+
+VALOR
+TOTAL
+
+R$ ...........
+
+•
+
+pág. 42
+
+VALOR TOTAL: R$...........
+
+2.2. Os valores constantes na tabela acima são estimativos para o período de 12 (doze) meses, podendo variar,
+de acordo com a demanda, não obrigando ao CISOP ou ao SIMPR à aquisição da totalidade dos itens.
+3. DA ADESÃO À ATA DE REGISTRO DE PREÇOS.
+3.1 Não será admitida a adesão à ata de registro de preços decorrente desta licitação, pois o gerenciador da ata
+não possui regulamentação para tanto, se tratando de um órgão com uma pequena estrutura administrativa, não
+tendo condições de comportar todo o processo que a abertura à adesão as atas de registro de preços
+demandariam.
+4. VALIDADE, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS E CADASTRO RESERVA.
+4.1. O prazo de vigência desta ata de registro de preços será de ___ (____) meses, com início em ___ de
+___________ de ....... e vencimento em ____ de ________ de .......
+4.1.1. O prazo de vigência poderá ser prorrogado por igual período, mediante a comprovação da vantajosidade
+do preço e desde que a detentora da ata tenha cumprido satisfatoriamente suas obrigações.
+4.2. As compras serão formalizadas após o empenho e encaminhada a detentora da ata.
+4.2.1. O instrumento contratual de que trata o item 4.2 deverá ser formalizado no prazo de validade da ata de
+registro de preços.
+4.3. A ata de registro de preços poderá ser alterada, observado o Art. 124 da Lei Federal nº 14.133 de 1º de abril
+de 2021.
+4.4. O preço registrado com indicação do licitante vencedor será divulgado no PNCP e ficará disponibilizado
+durante a vigência desta ata de registro de preços.
+4.5. Após a homologação da licitação, o licitante vencedor de cada item, será convocado para assinar esta ata
+de registro de preços, no prazo e nas condições estabelecidos no edital de licitação, sob pena de decair do direito,
+sem prejuízo das sanções previstas na Lei Federal nº 14.133 de 1º de abril de 2021.
+4.6. O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação do
+licitante, desde que apresentada dentro do prazo, devidamente justificada, e que a justificativa seja aceita pelo
+gerenciador da ata.
+4.7. A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas,
+mas não obrigará o gerenciador da ata a contratar, facultada a realização de licitação específica para a aquisição
+pretendida, desde que devidamente justificada.
+
+•
+
+pág. 43
+
+5. MODELO DE EXECUÇÃO DO OBJETO.
+Sobre a execução:
+5.1. Os itens contratados deverão ser entregues no prazo máximo de 10 (dez) dias úteis, contados da data de
+recebimento da requisição, a qual será encaminhada por meio eletrônico, de forma parcelada, conforme a
+necessidade do órgão.
+5.2. A entrega dos bens/serviços poderá ser solicitada para os seguintes endereços, que correspondem aos
+almoxarifados do CISOP e do SIMPR:
+LOCAL ENDEREÇO
+TELEFONE
+AV. Brasil, nº 11.368 - Bairro Fag - Entrada pelos fundos (estacionamento) CISOP
+(45) 3225 - 4892
+Cascavel/PR
+SIMPR Rua Poente do Sol, nº 788 - Bairro Brasmadeira - Cascavel/PR
+
+(45) 3222-2256
+
+5.3. O transporte dos itens deverá obedecer a critérios adequados, de modo a não afetar a identidade, qualidade,
+integridade e a esterilidade dos mesmos.
+5.4. No que couber, os itens entregues deverão atender aos padrões de especificação e qualidade e possuir
+registro nos órgãos fiscalizadores competentes, de acordo com a legislação vigente, tais como INMETRO.
+5.5. Que os itens sejam constituídos, no todo ou parte, por material reciclado, atóxico, biodegradável, conforme
+ABNT NBR - 15448-1 e 15448-2.
+5.6. Os produtos devem ser novos, entregues em embalagem lacrada e ter garantia contra defeitos de fabricação
+e de funcionamento. O valor da proposta deve abarcar o frete, impostos, seguros e outros custos relacionados.
+Em caso de desconformidade, os produtos deverão ser substituídos às custas da Contratada.
+5.7. O CONTRATANTE exercerá fiscalização direta da execução, designando servidor para acompanhar e
+atestar o cumprimento do objeto, conforme Resolução nº 28/2025 do CISOP.
+5.8. O recebimento inicial dos serviços prestados será considerado provisório, devendo conter a assinatura do
+responsável pelo setor do CISOP e/ou do SIMPR.
+5.9. Posteriormente, no prazo de até 10 dias, os fiscais deste contrato verificarão as especificações dos serviços
+prestados e, se estiverem de acordo, será emitido o termo de recebimento definitivo, que ficará anexado à nota
+fiscal para fins de liquidação e pagamento.
+5.10. As demais condições estão detalhadas no Termo de Referência, que integra este edital como anexo.
+5.11. Garantia, Manutenção e Assistência técnica.
+•
+
+pág. 44
+
+5.11.1. Não haverá exigência de garantia contratual da execução, conforme o artigo 92.
+5.11.2. A contratada deverá assegurar garantia mínima de 5 (cinco) anos (somando garantia legal e contratual)
+contra defeitos de fabricação, contados a partir da data da nota fiscal ou, na falta dela, da data de fabricação
+informada no código DOT, conforme previsto no Código de Defesa do Consumidor, ou garantia superior ofertada
+pelo fabricante, prevalecendo aquela mais vantajosa para a CONTRATANTE.
+5.11.3. Durante o período de garantia, a contratada ficará responsável pela substituição ou reparo, sem ônus à
+Administração, dos itens que apresentarem defeitos, vícios ou incompatibilidade com as especificações exigidas.
+6. MODELO DE GESTÃO DA ATA DE REGISTRO DE PREÇOS.
+6.1. Esta ata de registro de preços deverá ser executada fielmente pelas partes, de acordo com as cláusulas
+avençadas e as normas da Lei Federal n° 14.133 de 1º de abril de 2021.
+6.2. As comunicações entre o gerenciador da ata e a detentora da ata devem ser realizadas por escrito sempre
+que o ato exigir tal formalidade, admitindo-se o uso de mensagem eletrônica para esse fim.
+6.2.1. A contratada deverá manter, durante toda a vigência da ata, um preposto formalmente indicado e aceito
+pela administração. Este representante, cujos dados de identificação e qualificação profissional devem ser
+fornecidos em declaração, terá a função de representar a empresa administrativamente perante o órgão, sendo
+responsável por tratar de todos os assuntos pertinentes à execução da ata, manter contato direto com o Fiscal
+para sanar demandas de fornecimento, e esclarecer questões relativas à emissão e faturamento dos itens
+entregues.
+6.3. A execução da ata de registro de preços deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) da ata, ou
+pelos respectivos substitutos (Lei n° 14.133. de 2021. art. 117. caput).
+6.4. Da Fiscalização.
+6.4.1. Nos termos do Art. 117 da Lei Federal nº 14.133 de 1º de abril de 2021, será designado representante para
+acompanhar e fiscalizar a entrega dos itens desta ata de registro de preços, anotando em registro próprio todas
+as ocorrências relacionadas com a execução e determinando o que for necessário à regularização de falhas ou
+defeitos observados.
+6.4.2. Fica(m) designado o(s) seguinte(s) fiscal(is):
+REGINEI APARECIDA BIOLCHI – CISOP
+6.4.3. A fiscalização de que trata este item não exclui nem reduz a responsabilidade da detentora da ata, inclusive
+perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios
+redibitórios, e, na ocorrência desta, não implica em corresponsabilidade do gerenciador da ata ou de seus
+agentes e prepostos.
+
+•
+
+pág. 45
+
+6.4.4. O(s) fiscal(is) do gerenciador da ata anotará(ão) em registro próprio todas as ocorrências relacionadas com
+a execução da ata de registro de preços, indicando dia, mês e ano, bem como o nome dos funcionários
+eventualmente envolvidos, determinando o que for necessário à regularização das falhas ou defeitos observados
+e encaminhando os apontamentos à autoridade competente para as providências cabíveis.
+6.5. Gestão da ATA.
+6.5.1. O gestor de contrato coordenará a atualização do processo de acompanhamento e fiscalização da ata,
+contendo todos os registros formais da execução no histórico de gerenciamento da ata, a exemplo da ordem de
+serviço, do registro de ocorrências, das alterações e das prorrogações contratuais, elaborando relatório com
+vistas à verificação da necessidade de adequações da ata, para fins de atendimento da finalidade da
+administração.
+6.5.2. O gestor de contrato acompanhará os registros realizados pelo(s) fiscal(is) desta ata de registro de preços,
+de todas as ocorrências relacionadas à execução desta ata de registro de preços e as medidas adotadas,
+informando, se for o caso, à autoridade superior àquelas que ultrapassarem a sua competência.
+6.5.3. O gestor de contrato tomará providências para a formalização de processo administrativo de
+responsabilização para fins de aplicação de sanções, a ser conduzido pela comissão de que trata o Art. 158 da
+Lei Federal n° 14.133 de 1º de abril de 2021, pelo agente ou pelo setor com competência para tal, conforme o
+caso.
+7. CRITÉRIOS DE MEDIÇÃO E PAGAMENTO
+7.1. O pagamento será efetuado em até 30 (trinta) dias contados a partir da data da liquidação da despesa. A
+liquidação será processada após a apresentação da nota fiscal/fatura ou instrumento de cobrança equivalente,
+desde que estejam aceitos, atestados e acompanhados do Termo de Recebimento Definitivo emitido pelo(s)
+fiscal(is) desta ata de registro de preços, conforme Resolução nº 28/2025 do gerenciador da ata, e que a
+documentação fiscal e contratual esteja completa e regular.
+7.2. Se o término do prazo para pagamento ocorrer em dia sem expediente no gerenciador da ata, o pagamento
+deverá ser efetuado no primeiro dia útil subsequente.
+7.3. A nota fiscal/fatura ou instrumento de cobrança equivalente deverá ser obrigatoriamente acompanhado da
+comprovação da regularidade fiscal, sendo:
+a)
+b)
+c)
+d)
+e)
+
+Certidão Negativa Federal;
+Certidão Negativa Estadual;
+Certidão Negativa Municipal;
+Certidão de Regularidade perante o FGTS;
+Certidão Negativa para com débitos Trabalhistas (CNDT).
+
+7.4. O CISOP reserva-se o direito de não atestar a Nota Fiscal para pagamento se os bens/serviços fornecidos
+não estiverem em conformidade com as exigências apresentadas em Edital.
+
+•
+
+pág. 46
+
+7.4.1 Havendo erro na apresentação da nota fiscal/fatura ou instrumento de cobrança equivalente, ou
+circunstância que impeça a liquidação da despesa, esta ficará sobrestada até que o contratado providencie as
+medidas saneadoras, reiniciando-se o prazo após a comprovação da regularização da situação, sem ônus ao
+contratante.
+7.5. A nota fiscal/fatura ou instrumento de cobrança equivalente, deverá ser apresentada em nome do Consórcio
+Intermunicipal de Saúde do Oeste do Paraná - CISOP, CNPJ nº 00.944.673/0001-08, indicando o número de
+conta corrente no nome da detentora da ata, o nome do Banco e a respectiva Agência, e também os dados da
+ata de registro de preços, para a efetuação do pagamento.
+7.6. Forma de Pagamento.
+7.6.1. O pagamento será realizado por meio de ordem bancária, para crédito em banco agência e conta corrente,
+no nome da detentora da ata.
+7.6.2. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+7.6.3. Independentemente do percentual de tributo, quando houver, serão retidos na fonte, quando da realização
+do pagamento, os percentuais estabelecidos na legislação vigente.
+7.6.4. A contratada deverá observar o disposto na Resolução nº 01/2025 do gerenciador da ata e no Decreto
+9.580 de 22 de novembro de 2018, que trata sobre a retenção do Imposto de Renda.
+7.6.5. § 5º Havendo atraso no pagamento, desde que a detentora da Ata não tenha concorrido de qualquer forma
+para ele, incidirão, sobre o valor da parcela em atraso, encargos moratórios calculados pro rata die, a contar do
+dia seguinte ao vencimento do prazo de pagamento até a data do efetivo pagamento, à taxa nominal de 6% a.a.
+(seis por cento ao ano), em regime de juros simples , acrescidos de correção monetária pelo IPCA/IBGE, ou
+índice que venha a substituí-lo.
+7.6.6. I – O valor dos encargos será calculado pela fórmula: EM = I × N × VP, onde: EM = encargos moratórios
+devidos; N = número de dias corridos entre a data prevista para o pagamento e a do efetivo pagamento; VP =
+valor da parcela em atraso; e I = índice de compensação financeira, igual a 0,00016438, assim apurado: I =
+(6/100)/365.
+8. INFRAÇÕES E SANÇÕES ADMINISTRATIVAS.
+8.1. O licitante ou o Fornecedor Registrado que incorrer nas infrações previstas no art. 155 da Lei nº 14.133, de
+1º de abril de 2021, apuradas em regular processo administrativo, ficará sujeito às sanções previstas no art. 156
+da mesma Lei, aplicáveis também aos contratos decorrentes desta Ata.
+8.2. A aplicação das sanções será precedida de processo administrativo, com garantia de contraditório e ampla
+defesa.
+8.3. Comete infração administrativa o licitante ou o Fornecedor Registrado que:
+XIII.
+
+der causa à inexecução parcial do contrato;
+
+•
+
+pág. 47
+
+XIV.
+XV.
+XVI.
+XVII.
+XVIII.
+XIX.
+XX.
+XXI.
+XXII.
+XXIII.
+XXIV.
+
+der causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos serviços públicos
+ou ao interesse coletivo;
+der causa à inexecução total do contrato;
+deixar de entregar a documentação exigida para o certame;
+não mantiver a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado dentro do prazo de
+validade de sua proposta;
+ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação ou a
+execução do contrato;
+fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+
+8.4. Pelas infrações acima, serão aplicadas as seguintes sanções:
+e)
+f)
+
+g)
+h)
+
+Advertência, pela infração do inciso I do item 8.3, quando não se justificar a imposição de penalidade mais grave (art. 156,
+I e §2º);
+Multa (art. 156, II e §3º), de 0,5% (cinco décimos por cento) a 30% (trinta por cento) sobre o valor do contrato ou da nota de
+empenho inadimplido, aplicável a qualquer das infrações do item 8.3, com a seguinte gradação:
+I - de 0,5% a 15%, para as infrações dos incisos I a VII do item 8.3;
+II - de 15% a 30%, para as infrações dos incisos VIII a XII do item 8.3;
+Impedimento de licitar e contratar, pelo prazo máximo de 3 (três) anos, pelas infrações dos incisos II, III, IV, V, VI e VII do
+item 8.3, quando não se justificar a imposição de penalidade mais grave, com efeitos no âmbito da Administração Pública
+direta e indireta do ente federativo sancionador (art. 156, III e §4º);
+Declaração de inidoneidade para licitar ou contratar, pelo prazo de 3 (três) a 6 (seis) anos, pelas infrações dos incisos
+VIII, IX, X, XI e XII do item 8.3, bem como pelas dos incisos II, III, IV, V, VI e VII quando justificarem penalidade mais grave
+que a do impedimento, com efeitos perante a Administração Pública direta e indireta de todos os entes federativos (art. 156,
+IV e §5º).
+
+8.4.1. A sanção de declaração de inidoneidade será precedida de análise jurídica e aplicada pela autoridade
+competente, nos termos do art. 156, §6º.
+8.5. O não cumprimento ou o cumprimento irregular de normas editalícias ou de cláusulas contratuais autoriza a
+Administração a promover a extinção do contrato, conforme o art. 137, I, da Lei nº 14.133/2021, sem prejuízo da
+aplicação das sanções cabíveis e do cancelamento do registro do fornecedor, na forma da legislação e do
+regulamento aplicáveis.
+8.6. A aplicação das sanções previstas nesta Ata não exclui, em hipótese alguma, a obrigação de reparação
+integral do dano causado à Contratante (art. 156, §9º).
+8.7. A multa poderá ser aplicada cumulativamente com as demais sanções (art. 156, §7º).
+8.7.1. Antes da aplicação da multa, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis,
+contado da data de sua intimação (art. 157).
+8.7.2. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do pagamento eventualmente
+devido pelo ao Fornecedor Registrado, além da perda desse valor, a diferença será cobrada judicialmente (art.
+156, §8º).
+•
+
+pág. 48
+
+8.7.3. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida administrativamente no
+prazo máximo de 15 (quinze) dias, contado do recebimento da comunicação enviada pela autoridade competente.
+8.7.4. O atraso injustificado na execução do contrato sujeitará o Fornecedor Registrado a multa de mora de 05%
+por dia de atraso, limitada a 30% do valor da parcela em atraso (art. 162), podendo a Administração convertê-la
+em compensatória e promover a extinção unilateral do contrato, com aplicação cumulada das demais sanções
+(art. 162, parágrafo único).
+8.8. A aplicação das sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar
+ou contratar será precedida de processo de responsabilização, que assegure o contraditório e a ampla defesa e
+observe o procedimento previsto no art. 158 da Lei nº 14.133/2021.
+8.9. Na aplicação das sanções serão considerados (art. 156, §1º):
+f)
+g)
+h)
+i)
+j)
+
+a natureza e a gravidade da infração cometida;
+as peculiaridades do caso concreto;
+as circunstâncias agravantes ou atenuantes;
+os danos que dela provierem para a Contratante;
+a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de controle.
+
+8.10. Os atos previstos como infrações administrativas na Lei nº 14.133/2021 ou em outras leis de licitações e
+contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº 12.846/2013 serão
+apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade
+competente definidos na referida Lei (art. 159).
+8.11. A personalidade jurídica do Fornecedor Registrado poderá ser desconsiderada sempre que utilizada com
+abuso de direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Ata ou para
+provocar confusão patrimonial. Nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão
+estendidos aos seus administradores e sócios com poderes de administração, à pessoa jurídica sucessora ou à
+empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o Fornecedor
+Registrado, observados, em todos os casos, o contraditório, a ampla defesa e a análise jurídica prévia (art. 160).
+8.12. As sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou contratar
+serão registradas no Portal Nacional de Contratações Públicas (PNCP), no Cadastro Nacional de Empresas
+Inidôneas e Suspensas (CEIS), no Cadastro Nacional de Empresas Punidas (CNEP) e no cadastro de impedidos
+de licitar do Tribunal de Contas do Estado do Paraná, nos termos do art. 161 e da regulamentação aplicável.
+8.13. O registro da sanção ocorrerá somente após a decisão final da autoridade competente, inclusive quanto a
+eventual recurso ou pedido de reconsideração.
+8.14. As sanções de impedimento de licitar e contratar e de declaração de inidoneidade para licitar ou contratar
+são passíveis de reabilitação perante a própria autoridade que as aplicou, nos termos do art. 163 da Lei nº
+14.133/2021, mediante o cumprimento cumulativo dos requisitos ali previstos: reparação integral do dano,
+pagamento da multa, transcurso do prazo mínimo de 1 (um) ano, no caso de impedimento, ou de 3 (três) anos,
+no caso de inidoneidade, cumprimento das condições definidas no ato punitivo e análise jurídica prévia.
+•
+
+pág. 49
+
+9. DAS OBRIGAÇÕES DO GERENCIADOR DA ATA.
+9.1. Efetuar o pagamento dos materiais/equipamentos/produtos/serviços entregues ou prestados, desde que
+cumpridas todas as formalidades e exigências desta contratação.
+9.2. Prestar as informações e os esclarecimentos que venham a ser solicitado pelos empregados da detentora
+da ata.
+9.3. Comunicar à detentora da ata, quaisquer irregularidades nos materiais/equipamentos/ produtos/serviços
+entregues ou prestados, objetivando a imediata reparação.
+9.4. Executar, por meio do(s) fiscal(is) do gerenciador da ata, a fiscalização e o atesto das notas fiscais/faturas
+correspondentes dos materiais/equipamentos/produtos/serviços entregues ou prestados, conforme
+detalhamento nas especificações.
+9.5. Promover o acompanhamento do objeto desta ata de registro de preços nos prazos fixados para tal.
+9.6. Fornecer à detentora da ata a relação de servidores autorizados a acompanhar e fiscalizar a execução da
+ata de registro de preços e atestar os relatórios de visita, se necessário.
+10. DAS OBRIGAÇÕES DA DETENTORA DA ATA.
+10.1. Executar o objeto desta ata de registro de preços, em estrita conformidade com as disposições do edital e
+seus anexos e com os termos da proposta de preços, não sendo admitidas retificações, cancelamentos, quer
+que seja nos preços, quer seja nas condições estabelecidas.
+10.2. Executar o objeto desta ata de registro de preços de acordo com as requisições de compras/serviços,
+emitidas pelo gerenciador da ata.
+10.3. Executar o objeto desta ata de registro de preços, no local designado pelo departamento de compras do
+gerenciador da ata, conforme requisição de compras/serviços no prazo estipulado, e pelo preço contratado, onde
+o gerenciador da ata fica isento de quaisquer custos com transportes e demais despesas com o objeto contratado.
+10.4. Responsabilizar-se pelos materiais/equipamentos/produtos/serviços entregues ou prestados, sob pena de
+responder pelos danos causados ao gerenciador da ata.
+10.5. Não transferir a outrem, no todo ou em parte, o objeto adjudicado, sem prévia e expressa anuência do
+gerenciador da ata.
+10.6. Aceitar, nas mesmas condições, os acréscimos ou supressões que se fizerem, nos termos do Art. 125 da
+Lei Federal nº 14.133 de 1º de abril de 2021, se houver formalização de contrato.
+10.7. Manter, durante a duração da ata de registro de preços, todas as condições de idoneidade exigidas nesta
+licitação; mais especificamente nas condições exigidas para os documentos de habilitação relacionados à
+regularidade fiscal, de modo que as certidões devem estar válidas ou mesmo renovadas, durante o período de
+contratação.
+• pág. 50
+
+10.8. Responder, em relação aos seus empregados, por todas as despesas decorrentes do objeto desta ata de
+registro de preços, tais como: salários, seguros de acidentes, tributos, indenizações, vale-refeição, valestransportes e outras que porventura venham a ser reguladas em acordo coletivo.
+10.9. Selecionar e treinar os empregados que irão trabalhar na execução desta ata de registro de preços, tendo
+funções profissionais legalmente registradas em suas carteiras de trabalho.
+10.10. Responsabilizar-se por todos e quaisquer danos e/ou prejuízos que vierem a causar ao gerenciador da
+ata ou a terceiros, tendo como agente a detentora da ata, na pessoa de prepostos ou estranhos, decorrentes de
+sua culpa ou dolo.
+10.11. Comunicar por escrito, ao gerenciador da ata, qualquer anormalidade verificada na execução desta ata
+de registro de preços, relatando-as em Livro de Ocorrências, com os danos e circunstâncias julgados necessários
+ao relato e esclarecimento dos fatos.
+10.12. No interesse da normalidade da execução desta ata de registro de preços, manter, diariamente,
+independentemente de qualquer superveniência, a quantidade mínima de pessoal para a realização desta
+execução.
+10.13. Manter, durante a execução desta ata de registro de preços as condições que ensejaram a contratação.
+10.14. Ressarcir ao gerenciador da ata do equivalente a todos os danos decorrentes de paralisação ou
+interrupção do objeto contratual, exceto quando isso ocorrer por exigência do gerenciador da ata ou ainda por
+caso fortuito ou força maior, circunstâncias devidamente comunicadas ao gerenciador da ata no prazo de 48
+(quarenta e oito horas), após a sua ocorrência.
+10.15. Executar no prazo, local e condições propostas nesta ata de registro de preços, sem qualquer ônus
+adicional para o gerenciador da ata.
+10.16. Observar rigorosamente todas as especificações técnicas, gerais, descritas no Termo de Referência.
+10.17. Responsabilizar-se por quaisquer multas ou despesas de qualquer natureza impostas ao gerenciador da
+ata em decorrência de descumprimento de qualquer cláusula ou condição desta ata de registro de preços,
+dispositivo legal ou regulamento, por sua parte.
+11. ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS.
+11.1. Os preços registrados poderão ser alterados ou atualizados para manter o equilíbrio econômico-financeiro
+originário, mediante os institutos do Reajuste em Sentido Estrito, da Repactuação ou do Reequilíbrio EconômicoFinanceiro (Revisão), observadas as condições fixadas nesta Ata e na Lei nº 14.133, de 2021.
+11.2. Do Reajuste em Sentido Estrito
+
+•
+
+pág. 51
+
+11.2.1. A Ata de Registro de Preços poderá ser reajustada após o interregno mínimo de 1 (um) ano, contado da
+data do orçamento estimado, fixado em (26/11/2026), correspondente à data de consolidação do mapa de preços
+constante do processo licitatório, nos termos do art. 25, §7º, e do art. 92, V, da Lei nº 14.133/2021.
+11.2.2. Após o interregno de 12 (doze) meses, os preços poderão ser reajustados mediante aplicação do Índice
+Nacional de Preços ao Consumidor Amplo – IPCA/IBGE, ou outro índice oficial que venha a substituí-lo.
+11.2.3. O reajuste será formalizado por apostilamento, nos termos do art. 136 da Lei nº 14.133/2021.
+11.2.4. No caso de conversão desta Ata em contrato ou na emissão de nota de empenho, a contagem do prazo
+de 12 (doze) meses respeitará o mesmo marco inicial indicado no item 11.2.
+11.2.4.1. Ainda na hipótese de conversão desta Ata em contrato, o contratado fica obrigado a aceitar, nas
+mesmas condições pactuadas, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial
+atualizado do contrato, nos termos do art. 125 da Lei nº 14.133, de 2021.
+11.3. Da Repactuação
+11.3.1. A repactuação visa à recomposição dos custos do contrato decorrentes da variação de salários, encargos,
+benefícios e demais custos relacionados à mão de obra, bem como de outros custos contratuais, mediante
+demonstração analítica de sua variação, sendo aplicável aos serviços contínuos com regime de dedicação
+exclusiva ou com predominância de mão de obra.
+11.3.2. O prazo mínimo de 1 (um) ano para a primeira repactuação dos custos decorrentes da mão de obra será
+contado a partir da data de início dos efeitos do Acordo, Convenção Coletiva ou Dissídio Coletivo de Trabalho ao
+qual a proposta esteja vinculada ou, quando aplicável, do ato normativo que estabeleça o salário ou remuneração
+utilizado na formação dos custos. Para as repactuações subsequentes, o interregno será contado a partir da data
+correspondente ao fato gerador da última repactuação.
+11.3.3. A repactuação dependerá de solicitação formal do interessado, acompanhada da documentação que
+fundamenta a alteração dos custos, tais como Acordo, Convenção Coletiva ou Dissídio Coletivo de Trabalho, ato
+normativo que estabeleça o salário ou remuneração aplicável, conforme o caso, bem como planilha de custos e
+formação de preços atualizada, tabela de valores ou outro demonstrativo equivalente, conforme aplicável à
+contratação, que permita demonstrar analiticamente a variação dos custos.
+11.4. Do Reequilíbrio Econômico-Financeiro (Revisão)
+11.4.1. O reequilíbrio econômico-financeiro poderá ser concedido a qualquer tempo, sem exigência de
+cumprimento de prazo mínimo, nas seguintes hipóteses:
+11.4.2. Em caso de força maior, caso fortuito, fato do príncipe ou em decorrência de fatos imprevisíveis ou
+previsíveis de consequências incalculáveis, que inviabilizem a execução da ata/contrato tal como pactuada (art.
+124, II, "d", da Lei nº 14.133/2021);
+•
+
+pág. 52
+
+11.4.3. Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais, ou a superveniência
+de disposições legais com comprovada repercussão sobre os preços registrados.
+11.4.4. O pedido interposto pelo detentor da ata deverá ser instruído com documentação que comprove o
+desequilíbrio econômico-financeiro, contendo obrigatoriamente:
+11.4.4.1. Solicitação formal, acompanhada de documentação apta a demonstrar a composição e a variação dos
+custos relacionados ao desequilíbrio alegado, mediante notas fiscais de aquisição de insumos referentes à época
+da proposta e à época do pedido, tabelas ou orçamentos oficiais de fabricantes/distribuidores, ou outros
+documentos equivalentes e hábeis, devidamente identificados com fornecedor e destinatário, a fim de comprovar
+a idoneidade da documentação e a efetiva elevação dos custos;
+11.4.4.2. O Consórcio poderá solicitar documentos, esclarecimentos ou demonstrativos complementares sempre
+que os elementos apresentados não forem suficientes para comprovar a variação dos custos ou o nexo de
+causalidade alegado.
+11.4.4.3. O Consórcio terá o prazo de 30 (trinta) dias corridos para analisar e responder ao pedido de revisão
+dos preços registrados por reequilíbrio econômico-financeiro, contados do recebimento do pedido devidamente
+instruído, nos termos do art. 92, XI, da Lei nº 14.133/2021.
+12. NEGOCIAÇÃO DE PREÇOS REGISTRADOS.
+12.1. Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por motivo
+superveniente, o gerenciador da ata convocará a detentora da ata para negociar a redução do preço registrado.
+12.1.1. Caso não aceite reduzir seu preço aos valores praticados pelo mercado, a detentora da ata será liberada
+do compromisso assumido quanto ao item registrado, sem aplicação de penalidades administrativas.
+12.2. Na hipótese de o preço de mercado tornar-se superior ao preço registrado e a detentora da ata não poder
+cumprir as obrigações estabelecidas nesta ata de registro de preços, será facultado a detentora da ata requerer
+ao gerenciador da ata a alteração do preço registrado, mediante comprovação de fato superveniente, que
+supostamente o impossibilite de cumprir o compromisso.
+12.2.1. Neste caso, a detentora da ata deverá encaminhar os documentos solicitados no item 11.1.3.2.1.
+13. CANCELAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS REGISTRADOS.
+13.1. O registro da detentora da ata será cancelado pelo gerenciador da ata, quando a detentora da ata:
+13.1.1. Descumprir as condições desta ata de registro de preços, sem motivo justificado;
+13.1.2. Não aceitar manter seu preço registrado.
+13.1.3. Sofrer sanção prevista no item 8.
+•
+
+pág. 53
+
+13.2. O cancelamento de registros nas hipóteses previstas no item 13.1 será formalizado por aditivo, garantidos
+os princípios do contraditório e da ampla defesa.
+13.3. O cancelamento dos preços registrados poderá ser realizado pelo gerenciador da ata, total ou parcialmente,
+nas seguintes hipóteses, desde que devidamente comprovadas e justificadas:
+13.3.1. Por razão de interesse público;
+13.3.2. A pedido da detentora da ata, decorrente de caso fortuito ou força maior; ou
+13.3.3. Se não houver êxito nas negociações, nas hipóteses em que o preço de mercado se tornar superior ou
+inferior ao preço registrado.
+14. DOTAÇÃO ORÇAMENTÁRIA.
+14.1. As despesas decorrentes desta ata de registro de preços onerarão os seguintes recursos orçamentários
+conforme apontado pelo departamento contábil do gerenciador da ata:
+Conta
+6
+34
+
+Fonte
+2000
+1007
+
+Administração
+CISOP
+SIMPR
+
+Descrição
+PNEUS
+PNEUS
+
+Rubrica
+3.3.90.30.39.01
+3.3.90.30.39.01
+
+15. MATRIZ DE RISCOS.
+15.1. Em observância ao disposto na Lei Federal nº 14.133 de 1º de abril de 2021, a presente Matriz de
+Gerenciamento de Riscos visa identificar e tratar os potenciais eventos que possam comprometer o alcance dos
+objetivos contratuais. Este instrumento estabelece as responsabilidades do gerenciador da ata e da detentora da
+ata, definindo as ações preventivas (mitigação) e as ações de contingência a serem adotadas, garantindo assim
+a continuidade da execução, a segurança jurídica e a proteção do interesse público:
+RISCO 01: Inexecução Contratual Parcial ou Total (Atraso/Abandono)
+PROBABILIDADE ( ) BAIXA
+
+(x) MÉDIA
+
+( ) ALTA
+
+IMPACTO
+AÇÃO
+PREVENTIVA
+
+( ) BAIXA
+
+( ) MÉDIA
+
+(x) ALTA
+
+AÇÃO DE
+CONTINGÊNCIA
+
+Responsáveis:
+Aplicar penalidades cabíveis por inexecução parcial da ata de Solicitante/fiscal da ata
+registro de preços.
+de registro de preços.
+
+Entrar em contato com a detentora da
+sempre
+lembrando
+os
+prazos
+e
+tendo
+relacionamento próximo com ela.
+
+Responsáveis:
+ata,
+Solicitante/ fiscal da ata
+um
+de registro de preços.
+
+RISCO 02: Entrega do Objeto Divergente das Especificações (Baixa Qualidade).
+PROBABILIDADE ( ) BAIXA
+
+(x) MÉDIA
+
+( ) ALTA
+
+•
+
+pág. 54
+
+IMPACTO
+AÇÃO
+PREVENTIVA
+
+( ) BAIXA
+( ) MÉDIA
+(x) ALTA
+O(s) fiscal(is) deve(m) realizar(em) a conferência rigorosa do Responsáveis: Fiscal
+objeto no ato do recebimento, verificando quantidade, da ata de registro de
+especificações, marca (se for o caso) e prazo de validade (se preços.
+aplicável), documentando formalmente a conformidade.
+
+AÇÃO DE
+CONTINGÊNCIA
+
+Recusar formalmente o objeto (Termo de Recusa). Notificar a Responsáveis: Fiscal
+detentora da ata de registro de preços para promover a da ata de registro de
+substituição imediata do item com ônus para ela, no prazo preços.
+máximo de 10 dias.
+
+RISCO 03: Falta de Gestão e Fiscalização
+PROBABILIDADE ( ) BAIXA
+
+(x) MÉDIA
+
+( ) ALTA
+
+IMPACTO
+AÇÃO
+PREVENTIVA
+
+( ) BAIXA
+( ) MÉDIA
+(x) ALTA
+Condicionar o processamento da Nota Fiscal ao Termo de Responsáveis: Fiscal
+Recebimento Definitivo formalmente atestado e assinado da ata de registro de
+pelo(s) fiscal(is) da ata de registro de preços, confirmando a preços.
+entrega/execução.
+
+AÇÃO DE
+CONTINGÊNCIA
+
+Suspender imediatamente o pagamento. Se o pagamento já Responsáveis: Gestor
+tiver ocorrido, instaurar processo de reposição ao erário e de contrato.
+aplicar as penalidades cabíveis ao(s) Fiscal(is) e/ou a
+detentora da ata, se comprovada má-fé.
+
+RISCO 04: Risco à Saúde Pública ou Operacional
+PROBABILIDADE ( ) BAIXA
+
+(x) MÉDIA
+
+( ) ALTA
+
+IMPACTO
+AÇÃO
+PREVENTIVA
+
+( ) BAIXA
+( ) MÉDIA
+(x) ALTA
+O(s) fiscal(is) deve(m) exigir os certificados de conformidade Responsáveis: Fiscal
+(qualidade/sanitário) na entrega. A fiscalização de itens críticos da ata de registro de
+deve envolver um técnico especializado na área.
+preços.
+
+AÇÃO DE
+CONTINGÊNCIA
+
+Interromper imediatamente o uso/serviço. Notificar a detentora Responsáveis: Fiscal
+da ata para solução de emergência. Acionar órgãos de controle da ata de registro de
+(Ex: Vigilância Sanitária) e instaurar processo para preços.
+responsabilização integral da detentora da ata.
+
+15.2. As partes ficam obrigadas a seguir as Ações Preventivas e de Contingência descritas na Matriz de
+Gerenciamento de Riscos. O gestor de contrato e o fiscal desta ata de registro de preços devem monitorar e
+registrar o cumprimento dessas ações, sob pena de responsabilização em caso de falha.
+16. DA SUBCONTRATAÇÃO.
+16.1. Não será admitida a subcontratação do objeto contratual.
+17. DA PUBLICAÇÃO.
+•
+
+pág. 55
+
+17.1. Incumbirá ao CISOP providenciar a publicação deste instrumento nos termos e condições previstas na
+Resolução 01/2024 do CISOP.
+18. CONDIÇÕES GERAIS.
+18.1. As condições gerais de execução do objeto e demais condições do ajuste, que por ventura não se
+encontrem definidos nesta ata de registro de preços, encontram-se definidos no Termo de Referência, anexo ao
+edital de licitação.
+19. CASOS OMISSOS.
+19.1. Os casos omissos serão decididos pelo gerenciador da ata, segundo as disposições contidas na Lei Federal
+nº 14.133 de 1º de abril de 2021, e demais normas aplicáveis e, subsidiariamente, segundo as disposições
+contidas na Lei nº 8.078 de 11 de setembro de 1990 – Código de Defesa do Consumidor – e normas e princípios
+gerais dos contratos.
+20. DO FORO
+20.1. Fica eleito o Foro da Comarca de Cascavel para dirimir os litígios que decorrerem da execução desta ata
+de registro de preços que não puderem ser compostos pela conciliação, conforme Art. 92, §1º, da Lei Federal nº
+14.133 de 1º de abril de 2021.
+20.2. As partes declaram ciência e expressam concordância que o presente instrumento poderá ser assinado por
+meio digital, eletrônico ou manuscrito, ou ainda de maneira mista, podendo, neste último caso, ser utilizada duas
+formas de assinaturas diferentes a critério das partes, sendo que as declarações constantes desse contrato,
+assinado por quaisquer dos meios acima elegidos, inclusive a forma mista, presumir-se-ão verdadeiros em
+relação às partes contratantes, nos termos dispostos nos artigos 219 e 225 da Lei nº 10.406/02 (Código Civil),
+bem como ao expresso na Medida Provisória nº 2.200-2, de 24 de agosto de 2001, no que for aplicável.
+20.3. Para firmeza e validade do que foi pactuado, lavrou-se a presente Ata, que, após lida e achada conforme,
+é assinada pelas partes, na presença das testemunhas abaixo indicadas.
+Cascavel-PR, ..... de ................ de ........
+Assinaturas:
+
+MAXWELL SCAPINI
+PRESIDENTE DO CISOP
+
+REPRESENTANTE LEGAL
+EMPRESA/FORNECEDOR
+
+•
+
+pág. 56
+
+TESTEMUNHAS
+
+REGINEI APARECIDA BIOLCHI
+FISCAL DA ATA
+
+BIANCO BRAGA DOS SANTOS
+GESTOR DE CONTRATOS
+
+•
+
+pág. 57
+
+ANEXO III
+MODELO DE DECLARAÇÕES CONJUNTA
+PREGÃO ELETRÔNICO Nº 32/2026
+PROCESSO Nº 70/2026
+A empresa ..............................., estabelecida na (endereço completo, telefone e endereço eletrônico, se houver),
+inscrita no CNPJ sob nº ......................., neste ato representada por ............................., RG..................,
+CPF.................., vem por meio desta, na qualidade de Proponente do Pregão Eletrônico em epígrafe, instaurado
+pelo CISOP, que:
+a. Não possuímos, em nosso Quadro de Pessoal, empregados menores de 18 (dezoito) anos em
+trabalho noturno, perigoso ou insalubre e em qualquer trabalho, menores de 16 (dezesseis)
+anos, salvo na condição de aprendiz, a partir de 14 (quatorze) anos, cumprindo o disposto no
+artigo 7º, inciso XXXIII, da Constituição Federal;
+b. Nenhum de nossos sócios é servidor(a) ou dirigente do CISOP;
+c. Não estamos suspensos temporariamente de participar em licitação ou impedidos de contratar
+com a Administração, por prazo não superior a 02 (dois) anos;
+d. Não fomos declarados inidôneos para licitar ou contratar com a Administração Pública, em
+qualquer e suas esferas;
+e. Que cumpre plenamente com os requisitos de habilitação, conforme exigidos pelo Edital em
+referência;
+f. Até a presente data inexistem fatos impeditivos para sua habilitação no presente processo e
+estamos cientes da obrigatoriedade de declarar ocorrências posteriores;
+g. Declara o cumprimento das exigências legais relativas à reserva de cargos para pessoas com
+deficiência e reabilitados da Previdência Social, bem como que a proposta econômica
+apresentada contempla a integralidade dos custos necessários ao atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, na legislação trabalhista, nas normas
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes.
+h. Declara que suas propostas econômicas compreendem a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas,
+nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de
+conduta vigentes na data de entrega das propostas.
+Por ser expressão da verdade, firmamos a presente.
+, em
+
+de
+
+de 2026.
+
+(Nome e assinatura do Representante Legal da Empresa Proponente apontado no contrato social ou procuração com
+poderes específicos)
+
+•
+
+pág. 58
+
+ANEXO IV
+MODELO DE PROPOSTA DE PREÇOS
+Referência: EDITAL Nº [Número do Pregão/Ano]
+Processo Administrativo Nº: [Número do Processo Administrativo]
+Objeto: [Breve descrição do objeto, conforme o edital]
+Sr. Pregoeiro,
+Apresentamos a Vossa Senhoria nossa proposta comercial referente ao Edital supracitado, comprometendo-nos
+a executar o objeto nas condições, especificações e preços a seguir detalhados, em estrita conformidade com o
+Termo de Referência/Anexo do Edital.
+1. DADOS DA PROPONENTE
+Nome/Razão Social:
+[Nome completo ou Razão Social da Empresa]
+CNPJ:
+
+[Número do CNPJ - xx.xxx.xxx/xxxx-xx]
+
+Inscrição Estadual (IE):
+
+[Número da Inscrição Estadual ou "Isento"]
+
+Endereço Completo:
+
+[Rua, Número, Bairro, Cidade, Estado, CEP]
+
+Telefone:
+
+[Número de Telefone com DDD]
+
+E-mail:
+
+[Endereço de e-mail válido]
+
+Representante Legal:
+
+[Nome completo do Representante Legal]
+
+2. ESPECIFICAÇÃO E PREÇOS
+A Proponente oferece o(s) produto(s)/serviço(s) com as especificações e preços abaixo, limitados a 02 (duas)
+casas decimais para os centavos em moeda corrente nacional, conforme exigido.
+ITEM
+
+ESPECIFICAÇÃO COMPLETA DO
+PRODUTO/SERVIÇO (CONFORME O EDITAL)
+
+UND
+
+1
+
+[Descrição detalhada do Item 1, incluindo marca e
+modelo, se for o caso]
+
+2
+
+[Descrição detalhada do Item 2, se houver]
+
+...
+
+...
+
+VALOR
+UNITÁRIO (R$)
+
+VALOR TOTAL DO
+ITEM (R$)
+
+[UN/SER/Mê
+s/etc.]
+
+R$
+[XX.XXX,XX]
+
+R$ [XX.XXX,XX]
+
+[UN/SER/Mê
+s/etc.]
+
+R$
+[XX.XXX,XX]
+
+R$ [XX.XXX,XX]
+
+...
+
+...
+
+...
+
+MARCA
+
+QTDE
+
+...
+
+VALOR TOTAL DA PROPOSTA (Somatório de todos os itens):
+
+R$
+[XXX.XXX,XX]
+
+Valor Total Global da Proposta por Extenso: [escrever o valor total global por extenso]
+3. DECLARAÇÕES E CONDIÇÕES
+3.1. INCLUSÃO DE CUSTOS:
+•
+
+pág. 59
+
+3.1.1. Declaramos que nos preços propostos acima estão incluídos todos os custos diretos e indiretos
+necessários à perfeita execução do objeto, incluindo, mas não se limitando a: entregas, encargos sociais e
+trabalhistas, despesas com materiais e/ou equipamentos, mão de obra especializada ou não, fretes, seguros em
+geral, equipamentos auxiliares, ferramentas, encargos da Legislação Tributária, Social e Previdenciária, da
+infortunística do trabalho, responsabilidade civil por quaisquer danos causados a terceiros ou dispêndios
+resultantes de impostos, taxas, regulamentos e posturas municipais, estaduais e federais, enfim, tudo o que for
+necessário para a execução total e completa do objeto desta contratação.
+( ) SIM
+
+( ) NÃO
+
+3.2. PRAZO DE VALIDADE DA PROPOSTA:
+O prazo de validade desta Proposta de Preços é de 120 (cento e vinte) dias, contados da abertura do prazo para
+envio.
+( ) SIM
+
+( ) NÃO
+
+3.3. CONFORMIDADE TÉCNICA
+Declaramos que a especificação completa do produto/serviço oferecido no item 2 é totalmente e estritamente
+conforme a descrição constante no Edital/Termo de Referência, e que as informações técnicas possibilitam a sua
+completa avaliação.
+( ) SIM
+
+( ) NÃO
+
+Por ser a expressão da verdade e nos comprometendo a cumprir fielmente todos os termos da presente
+Proposta e as condições estabelecidas no Edital de Dispensa e seus anexos, firmamos este documento.
+[Local, Cidade] – [Dia] de [Mês] de [Ano]
+
+[Assinatura do Representante Legal]
+[Nome completo do Representante Legal]
+[Cargo/Função]
+(Todas as folhas desta Proposta devem estar datadas, assinadas e rubricadas pelo Representante
+Legal, inclusive de forma digital)
+
+•
+
+pág. 60
+
+ANEXO V
+MODELO DE DECLARAÇÃO DE MICROEMPRESA E EMPRESA DE PEQUENO PORTE
+PREGÃO ELETRÔNICO Nº 32/2026
+PROCESSO Nº 70/2026
+DECLARAÇÃO
+A empresa ..............................., estabelecida na (endereço completo, telefone e endereço eletrônico, se houver),
+inscrita no CNPJ sob nº ......................., neste ato representada por ............................., RG..................,
+CPF.................., vem por meio desta, DECLARAR, sob as penas da Lei, para fins de participação no Pregão
+Eletrônico em epígrafe, que esta empresa, na presente data, é considerada:
+(OBS: Assinalar com um “X” a condição da empresa).
+1. ( ) MICROEMPRESA, conforme Inciso I do Art. 3º da Lei Complementar nº 123, de 14/12/2006;
+2. ( ) EMPRESA DE PEQUENO PORTE, conforme Inciso II do Art. 3º da Lei Complementar nº 123, de
+14/12/2006;
+3. ( ) MICROEMPREENDOR INDIVIDUAL, conforme § 1º do Art. 18 da Lei Complementar nº 123, de
+14/12/2006.
+DECLARA, também, que a empresa está excluída das vedações constantes do parágrafo 4º do artigo 3º da Lei
+Complementar nº 123, de 14 de dezembro de 2006.
+DECLARA, por fim que, NÃO assinou contrato com a administração pública de qualquer esfera (Municipal,
+Estadual, Federal, ou qualquer entidade vinculada à Lei de Licitações), cujo valor ultrapasse os limites previstos
+nos incisos I e II do Art. 3º da Lei Complementar nº 123/06, no mesmo ano calendário em que esta licitação está
+sendo promovida.
+, ____, _____de de 2026.
+______________________________________________
+(Assinatura do Representante Legal da empresa licitante)
+Importante:
+1) A DECLARAÇÃO de enquadramento como Microempresa, Empresa de Pequeno Porte ou
+Microempreendedor Individual, poderá ser objeto de diligência para confirmação da veracidade da mesma e
+implicará no tratamento diferenciado previsto na Lei Complementar nº 123/2006.
+2) A DECLARAÇÃO de enquadramento como Microempresa, Empresa de Pequeno Porte Ou
+Microempreendedor Individual, falsa ou inverídica sujeitará a licitante às penalidades previstas no Edital, bem
+como, às demais sanções penais cabíveis.
+• pág. 61
+
+ANEXO VI
+ESTUDO TÉCNICO PRELIMINAR - ETP
+INFORMAÇÕES BÁSICAS:
+Categoria do Objeto: Aquisição
+Área Requisitante: Coordenadoria de Almoxarifado e Arquivo
+1. DA INTRODUÇÃO
+1.1. O presente documento constitui o Estudo Técnico Preliminar (ETP) e caracteriza a primeira fase do
+planejamento para a contratação, em estrito atendimento ao disposto no Art. 6º, inciso XX, e Art. 18 da Lei Federal
+nº 14.133 de 1º de abril de 2021.
+1.2. Elaborado por este Departamento, o Estudo Técnico Preliminar (ETP) tem como objetivo primordial
+caracterizar o interesse público envolvido e, após análise detalhada das soluções disponíveis no mercado,
+identificar a solução técnica e economicamente mais vantajosa para suprir a necessidade administrativa ora
+especificada.
+1.3. Este estudo fornecerá a base legal e técnica necessária para a elaboração do Termo de Referência (TR),
+caso seja confirmada a viabilidade e a pertinência da contratação.
+2. DA DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO, ART. 18, § 1º, INCISO I, DA LEI 14.133 DE 1º
+ABRIL DE 2021
+2.1. O presente Estudo Técnico Preliminar (ETP) destina-se a analisar e definir a melhor solução para garantir
+a Aquisição de Pneus, visando atender as demandas do CISOP e do SIMPR.
+2.2. A presente aquisição justifica-se a presente contratação pela necessidade de garantir a manutenção
+adequada da frota de veículos utilizada pelo CISOP E SIMPR em atividades essenciais. A reposição de pneus é
+indispensável para assegurar a segurança e a eficiência do transporte realizado, os pneus desgastados ou
+danificados podem comprometer a capacidade de tração e estabilidade dos veículos, aumentando o risco de
+acidentes e dificultando o transporte eficiente dos materiais e a execução dos serviços necessários.
+2.3. Para fins desse estudo, foi utilizado como base o Documento de Formalização de Demanda – DFD, enviado
+pelo setor requisitante, foi também utilizado como base a seguinte problemática, conforme narrado no DFD:
+2.3.1 Problemática a ser resolvida:
+“A necessidade de aquisição de pneus para atender às necessidades do CISOP e do SIMPR”
+2.4.2. Interesse Público:
+2.4.2.1. A demanda apresentada está diretamente ligada às atividades-fim, garantindo a continuidade dos
+serviços prestados pelo CISOP e pelo SIMPR.
+•
+
+pág. 62
+
+2.5. Solução:
+2.5.1. Solução 1: “Aquisição de Pneus, visando o atendimento às necessidades do CISOP e SIMPR” via
+Pregão Eletrônico SRP, para garantir a continuidade e ampliação dos serviços prestados.
+2.5.1.1. Esse modelo permite que as aquisições, sejam feitas conforme a demanda, evitando desperdícios e
+otimizando recursos, além de facilidade, segurança e eficiência no atendimento das necessidades do CISOP e
+do SIMPR.
+2.5.1.2. O registro de preços também garante a contratação de fornecedores com preços e condições
+previamente estabelecidas, garantindo a transparência e a competitividade, assim, essa solução equilibra
+economia e conformidade legal, garantindo o fornecimento contínuo dos materiais essenciais ao CISOP e ao
+SIMPR.
+2.5.2. Solução 2: Adesão a Ata de Registro de Preços de Outros Órgãos Públicos
+2.5.2.1. A adesão a uma ata de registro de preços vigente, instituída por outro órgão público, representa uma
+alternativa para o atendimento da demanda, desde que os itens registrados sejam compatíveis com as
+especificações técnicas, quantidades e prazos necessários para suprir as atividades administrativas.
+2.5.2.2. Essa modalidade permite a otimização de recursos e a celeridade no atendimento da necessidade, uma
+vez que dispensa a realização de um novo procedimento licitatório. Entretanto, a adesão depende da
+disponibilidade de saldo na ata do órgão gerenciador e da concordância tanto do fornecedor quanto do órgão
+que a originou, além de estar sujeita aos limites e condições previstos na legislação e no instrumento convocatório
+original.
+2.5.2.3. Outro fator a ser considerado é que, por se tratar de uma ata gerenciada por outro ente, o CISOP não
+possui autonomia para realizar ajustes de especificações, quantidades ou cronogramas de entrega, o que pode
+resultar em restrições quanto ao atendimento integral da demanda. Ademais, a comparação de preços deve
+demonstrar efetiva vantagem econômica, evitando adesões que resultem em valores superiores aos praticados
+no mercado.
+2.6. Conclusão:
+2.6.1. Tendo em vista a especificidade do objeto e dos itens demandados, a única alternativa que se mostra
+técnica e operacionalmente viável consiste na Aquisição de Pneus, visando o atendimento às necessidades
+do CISOP e SIMPR, por meio de Pregão Eletrônico, sob o Sistema de Registro de Preços (SRP). Esta
+modalidade é a mais eficaz e insubstituível, pois garante a aquisição dos pneus para o CISOP e o SIMPR.
+2.7. Forma de Contratação:
+
+•
+
+pág. 63
+
+2.7.1. Para maximizar a eficiência e economicidade, a contratação será realizada por Pregão Eletrônico utilizando
+o Sistema de Registro de Preços (SRP), conforme a Lei nº 14.133 de 1º de abril de 2021.
+2.8. O SRP é ideal porque permite:
+2.8.1. Aquisição Parcelada: O fornecimento será feito de forma fracionada e sob demanda específica do CISOP
+e do SIMPR, evitando estocagem desnecessária.
+2.8.2. Garantia de Preço: Assegura que os preços registrados na ata de registro de preços sejam mantidos ao
+longo do tempo, garantindo a vantajosidade econômica em cada pedido.
+3. DO ALINHAMENTO COM PCA - ART. 18, § 1º, INCISO II, DA LEI 14.133 DE 1º DE ABRIL DE 2021
+3.1. O objeto da contratação não faz parte do PCA, considerando que o CISOP está em fase de implementação
+do mesmo, entretanto, está previsto no Plano de Ação Conjunta de Interesse Comum - PLACIC, publicado no
+site do CISOP.
+4. DOS REQUISITOS DA CONTRATAÇÃO - ART. 18, § 1º, INCISO III, DA LEI 14.133 DE 1º DE ABRIL DE
+2021
+4.1. Os pneus ofertados deverão ser novos, de primeiro uso, fabricados com matéria-prima virgem e de acordo
+com as normas técnicas vigentes da ABNT e regulamentações do INMETRO (Portaria INMETRO nº 379/2021
+ou substituta). Não serão aceitos pneus remanufaturados, recauchutados, recapados, remoldados, reformados,
+recondicionados, reciclados ou submetidos a qualquer outro processo similar de reaproveitamento de carcaça e
+atender integralmente às especificações constantes neste Termo de Referência.
+4.2. Materiais Comuns:
+4.2.1. Os materiais têm natureza comum, tendo em vista que seus padrões de desempenho e qualidade podem
+ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado, nos termos do art. 6º,
+inciso XIII, da Lei Federal nº 14.133 de 1º de abril de 2021.
+4.3. Exigência de Ficha Técnica e/ou Catálogo:
+4.3.1. Poderá ser solicitado o envio de Ficha Técnica ou Catálogo detalhado, a critério da pregoeira, na etapa de
+análise das propostas.
+4.3.2. O objetivo é permitir a verificação técnica objetiva dos termos e especificações, assegurando a
+conformidade técnica dos itens ofertados com as exigências estabelecidas no Termo de Referência (TR).
+4.3.3. A análise da ficha técnica é crucial para atestar, com clareza e transparência, que o material possui
+características adequadas de durabilidade, segurança e compatibilidade com o ambiente de uso.
+4.4. Validade e Garantia
+•
+
+pág. 64
+
+4.4.2. A contratada deverá assegurar garantia mínima de 5 (cinco) anos (somando garantia legal e contratual)
+contra defeitos de fabricação, contados a partir da data da nota fiscal ou, na falta dela, da data de fabricação
+informada no código DOT, conforme previsto no Código de Defesa do Consumidor, ou garantia superior ofertada
+pelo fabricante, prevalecendo aquela mais vantajosa para a CONTRATANTE.
+4.4.3. Durante o período de garantia, a contratada ficará responsável pela substituição ou reparo, sem ônus à
+Administração, dos itens que apresentarem defeitos, vícios ou incompatibilidade com as especificações exigidas.
+4.5. Prazos De Entrega e Condições De Recebimento:
+4.5.1. O Prazo de entrega dos itens deverá ser de no máximo até 10 (dez) dias úteis, a partir do recebimento
+da requisição emitida pelo CISOP e pelo SIMPR e enviada por meio eletrônico.
+4.5.2. O fornecimento dos materiais deverá ocorrer de forma parcelada, conforme as solicitações
+encaminhadas pelo CISOP e pelo SIMPR.
+4.5.3. Os itens poderão ser rejeitados, no todo ou em parte, quando em desacordo com as especificações
+constantes neste Termo de Referência (TR) e na proposta, devendo ser substituídos no prazo fixado pelos fiscais
+da ata de registro de preços, às custas da contratada, sem prejuízo da aplicação de penalidades.
+4.5.4. Todas as despesas e custos diretos e indiretos necessários ao fornecimento do objeto ora licitado
+correrão inteira e exclusivamente por conta da contratada.
+4.5.5. A entrega dos itens poderá ser solicitada para os seguintes endereços, que correspondem aos
+almoxarifados do CISOP e do SIMPR:
+LOCAL
+CISOP
+SIMPR
+
+ENDEREÇO
+TELEFONE
+Avenida Brasil, nº 11.368 - Bairro Fag - Entrada pelos fundos (estacionamento) (45) 3220 - 4850
+Cascavel/PR
+Rua Poente do Sol, nº 788 - Bairro Brasmadeira, Cascavel - PR
+
+(45) 3222 - 2256
+
+4.5.6. O transporte dos itens deverá obedecer a critérios adequados, de modo a não afetar a identidade,
+qualidade, integridade e a esterilidade dos mesmos.
+4.5.7. No que couber, os itens entregues deverão atender aos padrões de especificação e qualidade e possuir
+registro nos órgãos fiscalizadores competentes, de acordo com a legislação vigente, tais como INMETRO, se for
+o caso.
+4.5.8. Que os itens sejam constituídos, no todo ou parte, por material reciclado, atóxico, biodegradável, conforme
+ABNT NBR - 15448-1 e 15448-2.
+•
+
+pág. 65
+
+4.5.9. Os materiais devem ser novos, entregues em embalagem lacrada e ter garantia contra defeitos de
+fabricação e de funcionamento. O valor da proposta deve abarcar o frete, impostos, seguros e outros custos
+relacionados. Em caso de desconformidade, os materiais deverão ser substituídos às custas da Contratada.
+4.5.10. Todas as despesas e custos (diretos e indiretos) necessários ao fornecimento do objeto ora licitado
+correrão inteira e exclusivamente por conta da Contratada, inclusive aqueles decorrentes da correção de
+desconformidades.
+4.5.11. O recebimento provisório ocorrerá no ato da entrega dos materiais, mediante assinatura do responsável
+pelo recebimento, conforme Resolução nº 28/2025 do CISOP.
+4.5.12. O recebimento definitivo será realizado no prazo máximo de 10 dias após o recebimento provisório.
+5. DAS ESTIMATIVA DAS QUANTIDADES
+5.1. Metodologia de Quantificação:
+5.1.1. A quantidade de materiais foi baseada nas demandas do CISOP e SIMPR encaminhadas pelos setores
+competentes.
+5.1.2. Tal estimativa visa assegurar atendimento das atribuições institucionais do CISOP e do SIMPR, evitando
+paralisações, prejuízos operacionais e comprometimento das atividades assistenciais, mantendo assim a
+continuidade e a qualidade dos serviços prestados.
+6. DO LEVANTAMENTO DE MERCADO
+6.1. Metodologia da pesquisa de preços
+6.1.1. A estimativa do valor da contratação será definida com base no melhor preço aferido, conforme o art. 23,
+§1º, da Lei nº 14.133/2021, utilizando-se os parâmetros abaixo, de forma combinada ou não:
+I – Banco de Preços em Saúde (BPS) e demais painéis oficiais de preços, observando-se, quando aplicável, a
+mediana do item correspondente (art. 23, §1º, I);
+II – Contratações similares realizadas por outros órgãos e entidades da Administração Pública, em execução ou
+concluídas no período de 1 (um) ano anterior à data da pesquisa (art. 23, §1º, II);
+III – Pesquisa publicada em mídia especializada, tabelas de referência formalmente aprovadas e sítios eletrônicos
+especializados ou de domínio amplo, com registro de data e hora de acesso (art. 23, §1º, III);
+IV – Pesquisa direta com, no mínimo, 3 (três) fornecedores, mediante solicitação formal de cotação, com
+justificativa da escolha dos fornecedores e propostas obtidas há no máximo 6 (seis) meses da data de divulgação
+do edital (art. 23, §1º, IV);
+V – Base nacional de notas fiscais eletrônicas, quando disponível (art. 23, §1º, V).
+6.2. Metodologia de cálculo
+
+•
+
+pág. 66
+
+6.2.1. Para cada item, será calculado o preço unitário pela [média / mediana / menor preço] dos valores válidos
+da pesquisa, justificando-se a escolha: adotou-se a média dos valores obtidos nos orçamentos.
+6.2.2. Memória de cálculo:
+O Preço médio foi obtido mediante a seguinte formação:
+- P1 = PREÇO 1
+- P2 = PREÇO 2
+- PI = INTERNET
+- BANCO DE PREÇOS
+- PM = PREÇO MÉDIO
+O método do preço médio será obtido mediante a somatória de todos os preços obtidos durante a
+pesquisa de preços, dividido pela quantidade de preços obtidos, ou: P1 + P2 + P3 + Banco De Preços / pela
+quantidade de preços obtidos = PM.
+6.3. Mapa de preços e estimativa
+6.3.1. O mapa de preços completo, com as propostas, as capturas de tela das consultas (com data e hora de
+acesso) e a justificativa de escolha dos fornecedores, integra este ETP como Anexo I.
+6.3.2. Valor total estimado da contratação: R$ 49.013,92 (quarenta e nove mil e treze reais e noventa e
+dois centavos).
+7. DA DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+7.1. A solução adotada é a contratação de empresa para fornecimento de pneus visando o atendimento às
+necessidades do CISOP e SIMPR, a ser efetivada por processo licitatório.
+7.2. Esta modalidade é a mais eficaz e insubstituível, pois garante o suprimento contínuo e padronizado dos itens
+de reposição, essenciais para a continuidade dos serviços do CISOP e do SIMPR.
+7.3. A licitação assegurará a ampla concorrência, permitindo a seleção da proposta mais vantajosa, em total
+aderência aos princípios da economicidade e eficiência na gestão pública.
+7.4. A solução visa, fundamentalmente, ampliar e garantir a continuidade dos serviços prestados pelo CISOP e
+SIMPR.
+7.5. Esta solução atende todos os requisitos exigidos para a contratação.
+8. DA JUSTIFICATIVA PARA PARCELAMENTO OU NÃO DA SOLUÇÃO - ART. 18, § 1º, INCISO VIII, DA
+LEI 14.133 DE 1º DE ABRIL DE 2021
+•
+
+pág. 67
+
+8.1. Análise de Viabilidade do Parcelamento:
+8.1.1. Após análise detalhada, a decisão é pelo parcelamento dos lotes, com a licitação realizada por modo de
+disputa por itens.
+8.2. Fundamentação Técnica e Econômica:
+8.2.1. Viabilidade Técnica: Os materiais a serem adquiridos, são de natureza diversa e podem ser fornecidos por
+empresas distintas, sem que a aquisição separada comprometa a funcionalidade ou a qualidade final dos serviços
+prestados pelo CISOP e SIMPR.
+8.2.2. Aumento da Competitividade: O parcelamento em itens individuais aumenta a participação de
+microempresas e empresas de pequeno porte (MPEs), maximizando a competitividade e a obtenção de preços
+mais vantajosos.
+8.2.3. Economicidade: A aquisição por itens permite a negociação de preços mais competitivos para cada
+produto, otimizando o gasto público e garantindo o melhor aproveitamento dos recursos financeiros.
+8.3. Conclusão:
+8.3.1. Em função da viabilidade técnica e econômica demonstrada, a contratação será executada por meio do
+modo de disputa por item, esta abordagem não apenas atende à natureza diversa dos materiais, que permite
+fornecimentos independentes sem perda de funcionalidade, mas também promove o aumento da competitividade
+e a negociação de preços mais vantajosos para o CISOP, portanto, o parcelamento assegura o melhor
+aproveitamento dos recursos financeiros e a obtenção do menor preço global, sendo a metodologia de aquisição
+mais eficaz para a satisfação das necessidades do CISOP.
+9. DA DEMONSTRAÇÃO DOS RESULTADOS PRETENDIDOS
+9.1. Os resultados esperados desta contratação se concentram em garantir a eficiência, a economicidade e a
+qualidade operacional do CISOP e/ou do SIMPR.
+9.1.1. Garantia da Continuidade Operacional: A contratação visa assegurar a disponibilidade dos veículos em
+condições de atender as atividades administrativas e assistenciais do CISOP, evitando desabastecimentos que
+possam comprometer a rotina administrativa.
+9.1.2. Maximização da Eficiência: A adoção do Sistema de Registro de Preços contribui para a maximização da
+eficiência administrativa, permitindo que as aquisições sejam realizadas de forma parcelada, conforme a
+demanda efetiva da Administração, evitando compras em excesso, reduzindo desperdícios e otimizando a gestão
+dos estoques. Além disso, o procedimento licitatório propicia maior competitividade entre os fornecedores,
+favorecendo a obtenção de propostas mais vantajosas, racionalizando a aplicação dos recursos públicos e
+promovendo maior economicidade, planejamento e agilidade no atendimento das necessidades institucionais.
+9.1.3. Economicidade: Por meio do Sistema de Registro de Preços (SRP), a aquisição visa racionalizar o uso de
+insumos e reduzir a frequência de compras, evitando custos indiretos (como compras emergenciais mais caras)
+e garantindo que a operação interna permaneça a alternativa mais econômica para o CISOP e/ou para o SIMPR.
+• pág. 68
+
+9.1.4. Em síntese, o objetivo é dar suporte sustentável à infraestrutura existente, mantendo a qualidade dos
+serviços prestados pelo CISOP e/ou pelo SIMPR.
+10. DAS CONTRATAÇÕES CORRELATAS E/OU INTERDEPENDENTES - ART. 18, § 1º, INCISO XI, DA LEI
+14.133 DE 1º DE ABRIL DE 2021
+10.1. A análise da contratação visa verificar a existência de objetos similares (correlatos) ou que dependam
+diretamente desta aquisição para sua plena execução (interdependentes).
+10.2. Para o objeto deste Estudo Técnico Preliminar:
+10.2.1. Correlatas: Não foram identificadas outras aquisições de pneus que se sobreponham a esta demanda.
+10.2.2. Interdependentes: Esta contratação não depende da aquisição prévia de outros materiais ou serviços
+para se concretizar, inversamente, ela é de natureza complementar à infraestrutura já existente.
+10.3. Conclusão:
+10.3.1. Não se faz necessária a realização de outras contratações correlatas ou interdependentes para a plena
+satisfação do objeto pretendido. A contratação aqui estudada é suficiente para suprir a necessidade de aquisição
+de pneus para continuidade dos atendimentos realizados pelo CISOP e pelo SIMPR, sem prejuízo à execução
+de seus serviços prestados.
+11. DAS PROVIDÊNCIAS A SEREM ADOTADAS PELA ADMINISTRAÇÃO PRÉVIAS A ATA DE
+REGISTRO DE PREÇO
+11.1. Para a formalização e execução da contratação, o CISOP adotará as seguintes providências, que precedem
+a publicação do edital e o início da vigência contratual:
+1. Elaboração do Termo de Referência (TR): O presente Estudo Técnico Preliminar (ETP) servirá de insumo
+obrigatório e fundamentação técnica para a confecção do Termo de Referência (TR), que consolidará as
+especificações técnicas, os requisitos de qualidade, quantidades e as cláusulas contratuais.
+2. Designação de Fiscais e Gestores: Serão formalmente designados o gestor de contrato e o fiscal da Ata de
+Registro de Preços, esta medida é essencial para garantir o acompanhamento e a fiscalização da execução
+contratual, conforme determina a Lei Federal nº 14.133 de 1º de abril de 2021.
+3. Capacitação e Orientação: Serão realizados encontros e orientações com o fiscal e servidores envolvidos na
+gestão do contrato e no recebimento dos materiais e serviços, visando garantir a plena compreensão das
+obrigações e dos procedimentos de recebimento e aceite.
+4. Pesquisa de Preços: A estimativa de valor deverá ser ratificada na fase final da preparação, conforme a
+metodologia vigente, para a definição do preço máximo aceitável para o certame.
+11.1.2. Estas providências, juntamente com a aprovação formal do Estudo Técnico Preliminar (ETP) e do Termo
+de Referência (TR) pelas autoridades competentes, assegurarão a legalidade e a correta transição para a fase
+externa do processo licitatório.
+• pág. 69
+
+12. DOS IMPACTOS AMBIENTAIS
+12.1. Em observância ao princípio do desenvolvimento nacional sustentável (Art. 5º da Lei nº 14.133 de 1º de
+abril de 2021), esta contratação deve mitigar os impactos ambientais associados ao ciclo de vida dos materiais.
+12.2. Os materiais dessa natureza, em sua maioria, são de uso contínuo e geram resíduos sólidos após o
+consumo, como embalagens plásticas, papéis, entre outros, o que exige atenção à gestão e ao descarte
+ambientalmente adequados.
+12.3. Dessa forma, recomenda-se que a contratada priorize itens fabricados com matérias-primas recicladas ou
+recicláveis, bem como embalagens que possibilitem reutilização ou destinação correta. Sempre que possível,
+deve-se optar por materiais que apresentem certificações ambientais ou que sigam práticas sustentáveis em
+seus processos produtivos.
+12.4. É responsabilidade da CONTRATADA o integral cumprimento das exigências e demais normas ambientais
+vigentes, visando a promoção do desenvolvimento sustentável.
+13. DA ANÁLISE DE RISCOS DO PROCESSO DA CONTRATAÇÃO - ART. 18 DA LEI 14.133 DE 1º ABRIL
+DE 2021
+13.1. O contratante e a contratada deverão observar a seguinte Matriz de Gerenciamento de Riscos, que
+contempla os eventos de risco, a probabilidade e o impacto esperados, bem como as ações preventivas e de
+contingência para mitigá-los ou tratá-los.
+RISCO 01: Especificação Inadequada do Objeto
+PROBABILIDADE
+( ) BAIXA (x) MÉDIA ( ) ALTA
+IMPACTO
+( ) BAIXA ( ) MÉDIA (x) ALTA
+Elaborar TR e ETP com clareza, utilizando normas técnicas
+Responsáveis:
+(ABNT, ANVISA) e exigindo referências de gramatura, volume e
+AÇÃO PREVENTIVA
+Equipe de
+material (ex: plástico virgem, livre de BPA) para garantir a
+Planejamento
+qualidade.
+Responsáveis:
+AÇÃO DE
+Se o risco for identificado no Edital (antes da licitação), suspender Setor de
+CONTINGÊNCIA
+o certame para retificação do TR e publicação de novo aviso.
+Licitações/Jurídi
+co
+RISCO 02: Preço de Referência Irreal (Sobre-preço ou Inexequível)
+PROBABILIDADE
+( ) BAIXA (x) MÉDIA ( ) ALTA
+IMPACTO
+( ) BAIXA ( ) MÉDIA
+(x) ALTA
+Responsáveis:
+Diversificar as fontes de pesquisa (Painel de Preços, Contratos Equipe de
+AÇÃO PREVENTIVA Análogos, 3 Fornecedores) e realizar Análise Crítica para Planejamento,
+justificar a metodologia e excluir valores atípicos.
+Pesquisa de
+Preços
+•
+
+pág. 70
+
+AÇÃO DE
+CONTINGÊNCIA
+
+Responsáveis:
+Se o preço de referência for questionado ou invalidado, refazer a Equipe de
+Pesquisa de Preços com metodologia robusta e formalizar nova Planejamento,
+estimativa, anexando-a ao processo.
+Pesquisa de
+Preços
+
+RISCO 03: Restrição Indevida à Competitividade (Licitação Deserta)
+PROBABILIDADE
+( ) BAIXA (x) MÉDIA ( ) ALTA
+IMPACTO
+( ) BAIXA ( ) MÉDIA
+(x) ALTA
+Responsáveis:
+Justificar no ETP a viabilidade ou inviabilidade de parcelamento
+Setor de
+AÇÃO PREVENTIVA do objeto. Manter as exigências de qualificação estritamente
+Licitações/Jurídi
+necessárias e previstas em lei.
+co
+Responsáveis:
+Após a licitação deserta/fracassada, revisar o Edital e o TR para
+AÇÃO DE
+Setor de
+reduzir exigências ou aumentar o preço e proceder a um novo
+CONTINGÊNCIA
+Licitações/Jurídi
+certame.
+co
+RISCO 04: Falha na Dotação Orçamentária/Previsão de Crédito
+PROBABILIDADE
+(x) BAIXA ( ) MÉDIA
+( ) ALTA
+IMPACTO
+( ) BAIXA ( ) MÉDIA
+(x) ALTA
+Assegurar que o processo seja instruído com a Indicação Responsáveis:
+AÇÃO PREVENTIVA Orçamentária prévia (reserva ou previsão) e que o objeto esteja Financeiro/Cont
+em consonância com o Plano de Contratações Anual (PCA).
+abilidade
+Responsáveis:
+Suspender o andamento do processo até que o recurso
+AÇÃO DE
+Setor de
+orçamentário seja alocado ou que a dotação correta seja
+CONTINGÊNCIA
+Licitações /
+indicada.
+Jurídico
+13.2. O mapeamento realizado nesta etapa identifica os riscos principais e estabelece as medidas de tratamento
+(mitigação e contingência) necessárias para garantir o sucesso e a vantajosidade da contratação.
+13.3. Reforça-se que a gestão dos riscos não se encerra no planejamento, as ações preventivas serão inseridas
+na Ata de Registro de Preços e o fiscal da mesma será o responsável por monitorar e aplicar as ações de
+contingência na fase de execução.
+14. DA DECLARAÇÃO DE VIABILIDADE
+14.1. A equipe de planejamento atesta a viabilidade técnica e econômica da contratação, estando a solução
+proposta em estrita conformidade com o interesse público e com os princípios da Lei nº 14.133 de 01 de abril de
+2021.
+14.2. Diante dos elementos analisados, a aquisição será processada por meio de Licitação (Pregão Eletrônico)
+para a formação de Sistema de Registro de Preços (SRP).
+•
+
+pág. 71
+
+14.3. O processo licitatório adotará o modo de disputa por item e o critério de julgamento de menor preço,
+conforme determina a legislação.
+14.4. Este modelo é o mais vantajoso, pois o parcelamento por item maximiza a competitividade e a obtenção do
+menor preço por item, permitindo ao CISOP um gerenciamento flexível e eficiente das aquisições sob demanda.
+14.5. O presente Estudo Técnico Preliminar (ETP) serve como fundamento e insumo obrigatório para a
+elaboração do Termo de Referência (TR), ressalvadas as eventuais adequações apontadas pelos demais órgãos
+técnicos e jurídicos.
+Cascavel, 27 de novembro de 2026.
+
+__________________________
+Leticia Dias
+Coordenadora de Licitações
+
+•
+
+pág. 72
+
+ANEXO I
+MAPA E FORMAÇÃO DE PREÇOS REFERÊNCIA
+De: Departamento de Compras
+Para: Departamento de Licitações
+Prezado,
+Para fins de instrução de eventual processo licitatório e/ou dispensa, inexigibilidade de licitação, com
+vistas à definição do preço máximo final a ser estabelecido pelo Consórcio Intermunicipal de Saúde do Oeste do
+Paraná informamos que, neste caso, foram realizados os procedimentos de busca e pesquisa de preços, em
+especial à:
+a) Fornecedores locais;
+b) Banco de preços;
+c) Internet.
+Para cumprimento do disposto na letra “a” A base de preços para a aquisição dos objetos acima
+referendados foi obtida através de pesquisa de mercado efetuado nos seguintes estabelecimentos (cotação de
+preços anexo):
+a)
+EMPRESA 1: GIRO PNEUS E MECANICA LTDA, pessoa jurídica de direito privado,
+devidamente inscrita no CNPJ nº 63.924.574/0001-76, com endereço na Avenida Carlos Gomes, nº 2694, Maria
+Luíza, Cascavel-PR.
+b)
+EMPRESA 2: CPX DISTRIBUIDORA S.A., pessoa jurídica de direito privado, devidamente
+inscrita no CNPJ nº 10.158.356/0140-80, com endereço na Rua Treze de Maio, nº 1133, Centro, Cascavel-PR.
+c)
+EMPRESA 3: S S B VICENTE COMERCIO DE PNEUS, pessoa jurídica de direito privado,
+devidamente inscrita no CNPJ nº 23.178.034/0001-76, com endereço na Rua Beira Rio, nº 162, Coqueiral,
+Cascavel-PR.
+As empresas listadas foram identificadas por meio de pesquisas realizadas no Google, utilizando palavraschave relacionadas ao segmento de interesse. Dentre todas as consultadas, apenas aquelas que responderam
+às solicitações de cotação estão representadas no mapa.
+Diante disso, verifica-se a autenticidade da pesquisa, demonstrando-se estar com preço razoável ao
+praticado no mercado, vez que a Administração deve primar sempre pelo atendimento da necessidade e
+interesse da coletividade, todavia com aplicação contundente do princípio da economicidade.
+•
+
+pág. 73
+
+A aferição do contido acima ficou consignada da seguinte forma:
+CÓDIGO
+QTDE QTDE QTDE
+LOTE ITEM
+(USO
+UND
+CISOP SIMPR TOTAL
+INTERNO)
+
+DESCRIÇÃO DO
+ITEM
+
+EMPRESA EMPRESA EMPRESA
+BANCO DE
+INTERNET
+1
+2
+3
+PREÇOS
+
+PNEUS 215/75, R 17,5
+R$ 950,00 R$ 650,00 R$ 988,00 R$ 828,13
+LISO. (USO MISTO)
+
+1
+
+1
+
+1886
+
+36
+
+0
+
+36
+
+UND
+
+2
+
+1
+
+2867
+
+8
+
+0
+
+8
+
+UND PNEUS 225/65 R 16
+
+R$ 560,00 R$ 497,00 R$ 838,00
+
+3
+
+1
+
+3396
+
+0
+
+8
+
+8
+
+UND PNEUS 185/70 R 14
+
+4
+
+1
+
+3914
+
+8
+
+0
+
+8
+
+5
+
+1
+
+3913
+
+8
+
+0
+
+6
+
+1
+
+11109
+
+8
+
+0
+
+PREÇO
+MÉDIO
+UNITÁRIO
+
+PREÇO
+MÉDIO
+TOTAL
+
+R$ 945,49
+
+R$ 872,32 R$ 31.403,52
+
+R$ 629,50
+
+R$ 631,13
+
+R$ 5.049,04
+
+R$ 355,00 R$ 370,00 R$ 433,00 R$ 449,90
+
+R$ 445,70
+
+R$ 410,72
+
+R$ 3.285,76
+
+UND PNEUS 185/65 R 14
+
+R$ 320,00 R$ 320,00 R$ 408,00 R$ 376,90
+
+R$ 354,91
+
+R$ 355,96
+
+R$ 2.847,68
+
+8
+
+UND PNEUS 215/65 R 16
+
+R$ 460,00 R$ 490,00 R$ 598,00
+
+R$ 425,87
+
+R$ 493,47
+
+R$ 3.947,76
+
+8
+
+UND PNEUS 185/60 R 15
+
+R$ 298,00 R$ 290,00 R$ 358,50 R$ 273,90
+
+R$ 329,69
+
+R$ 310,02
+
+R$ 2.480,16
+
+N/C
+
+N/C
+
+TOTAL R$ 49.013,92
+RESPONSÁVEL PELA COTAÇÃO LUANA CRISTINA PAIVA
+
+•
+
+pág. 74
+
+Assim, considerando o objeto pretendido, e levando em consideração estarmos diante de objeto
+considerado comum pela legislação, opina-se pela adoção, neste processo pelo método do valor médio, para
+que figure como valor máximo a ser utilizado em eventual edital de licitação.
+O Preço médio foi obtido mediante a seguinte formação:
+- EMPRESA 1 = P1
+- EMPRESA 2 = P2
+- EMPRESA 3 = P3
+- INTERNET
+- BANCO DE PREÇOS
+- PM = PREÇO MÉDIO
+O método do preço médio será obtido mediante a somatória de todos os preços obtidos durante a pesquisa
+de preços, dividido pela quantidade de preços obtidos, ou:
+P1 + P2 + P3 + Internet + Banco De Preços / pela quantidade de preços obtidos = PM
+Desta forma, atestamos a veracidade dos preços, se resguardando de eventuais vícios contido nos
+orçamentos enviados pelas empresas, as quais se responsabilizam de forma clara e independente.
+Atestamos a veracidade das informações obtidas, de modo que, ainda, todos os documentos que estas
+acompanham devem ser juntados aos autos do processo, nos termos da Lei.
+Sendo o que tínhamos para o momento, aproveitamos a oportunidade para reiterar votos de estima e
+consideração.
+Cascavel, 26 de novembro de 2026.
+
+________________________________
+Luana Cristina Paiva
+Agente de Apoio
+
+pág. 75

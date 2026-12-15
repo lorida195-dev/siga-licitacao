@@ -1,0 +1,3523 @@
+233
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 1 de 31)
+
+EDITAL
+O ESTADO do PARANÁ, por intermédio do Setor de Licitação do INSTITUTO ÁGUA E TERRA, autarquia
+vinculada à SECRETARIA DE ESTADO DO DESENVOLVIMENTO SUSTENTÁVEL – SEDEST, torna
+público que realizará licitação nos seguintes termos:
+
+PREGÃO ELETRÔNICO:
+
+Acolhimento/Abertura/Divulgação de Propostas:
+
+1788/2026
+
+Até 09 h 30 min do dia 11/01/2027
+
+COMPRAS.GOV.BR:
+42/2026
+
+Início da sessão / disputa de lances:
+
+TIPO: MENOR PREÇO
+
+09 h 30 min do dia 11/01/2027
+Será sempre considerado o horário de Brasília (DF) para todas as
+indicações de tempo constantes neste edital.
+
+UASG: 928278
+1 OBJETO:
+A presente licitação tem por objeto a aquisição de veículos automotores novos, compreendendo caminhões e
+ônibus, destinados ao atendimento das demandas operacionais relacionadas à coleta, ao transporte e ao manejo de
+resíduos sólidos nos Municípios de Cascavel, Ivaiporã e Marechal Cândido Rondon, no âmbito do projeto
+regionalizado apoiado com recursos do Novo PAC.
+
+2 VALOR MÁXIMO DA LICITAÇÃO:
+O preço global máximo para o presente procedimento licitatório é de R$ 3.837.852,00 (três milhões, oitocentos
+e trinta e sete mil e oitocentos e cinquenta e dois reais).
+
+3 DOS RECURSOS ORÇAMENTÁRIOS:
+Dotação orçamentária: 6931 1854 123 8206 - Gestão de Recursos Hídricos, Resíduos Sólidos e Saneamento
+Ambiental
+Elemento da despesa: 4490.52.52 Veículos de Tração Mecânica
+Fonte: 700, detalhamento 000107
+
+4 SISTEMA DO PREGÃO ELETRÔNICO:
+O pregão será realizado por meio do sistema eletrônico de licitações do Governo Federal - compras.gov.br. O
+endereço eletrônico para recebimento e abertura de propostas é o https://www.gov.br/compras/pt-br.
+O edital está disponível na internet, nas páginas do Portal Nacional de Contratações Públicas
+(https://pncp.gov.br/), do Compras Paraná (https://www.administracao.pr.gov.br/Compras) e do Compras.gov.br
+(https://www.gov.br/compras/pt-br).
+Os trabalhos serão conduzidos pelo(a) pregoeiro(a) Sidnei Fortunato da Silva e equipe de apoio, designadas pela
+Resolução/Portaria n.º 883, de 16 de outubro de 2026, servidores(as) do IAT.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+234
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 2 de 31)
+
+E-mail:licitar@iat.pr.gov.br;
+Telefones: (41) 3304-7030, (41) 3304-7046 (41) 3304-7082;
+Endereço: Rua Padre Agostinho, nº 690, Bairro Mercês – CEP 80.430-050, Curitiba/ PR
+O atendimento será feito de segunda a sexta-feira, no horário das 08h30min às 12 h e das 13h às 17:30min,
+exceto feriados.
+
+5 ESCLARECIMENTOS, IMPUGNAÇÕES E RECURSOS:
+5.1 ESCLARECIMENTOS E IMPUGNAÇÕES:
+Qualquer pessoa é parte legítima para impugnar edital de licitação por irregularidade na aplicação da Lei Federal
+n.º 14.133, de 2021 e do Decreto n.º 10.086, de 2022, ou para solicitar esclarecimentos e providências sobre os
+seus termos, devendo protocolar o pedido, no prazo de até 3 (três) dias úteis antes da data de abertura do certame,
+em campo específico no sítio eletrônico https://www.administracao.pr.gov.br/Compras pelo qual serão
+respondidos os esclarecimentos solicitados, no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior
+à data da abertura do certame.
+5.2 RECURSOS E CONTRARRAZÕES:
+As razões de recurso e as contrarrazões poderão ser enviadas exclusivamente por meio eletrônico, observando as
+regras dispostas no item 9 das Condições Gerais deste Edital;
+5.3 DISPONIBILIDADE DOS AUTOS:
+No curso da licitação, os autos do processo licitatório estarão à disposição dos interessados no sistema EProtocolo no site https://www.eprotocolo.pr.gov.br, devendo os interessados apresentarem requisição de acesso ao
+protocolo via sistema.
+
+6 CONDIÇÕES DA LICITAÇÃO:
+6.1 A licitação e a contratação dela decorrente são reguladas pelas condições específicas e gerais do pregão e pelo
+disposto nos demais anexos do edital.
+6.2 A licitação será regida pela Lei Federal n.º 14.133, de 2021, pelo Decreto n.º 10.086, de 2022, pela Lei
+Complementar Federal n.º 123, de 2006, bem como as suas devidas alterações.
+
+CONDIÇÕES ESPECÍFICAS DO PREGÃO
+1 CRITÉRIO DE ACEITABILIDADE DE PREÇOS: PREÇO MÁXIMO
+1.1 Encerrada a fase de lances, após a negociação, serão desclassificadas as propostas que permanecerem acima
+dos valores unitários máximos e totais máximos fixados neste Edital.
+
+2 CRITÉRIO DE JULGAMENTO DAS PROPOSTAS:
+2.1 Na fase de disputa, o critério de aceitabilidade de preços no sistema de compras eletrônicas é a soma dos
+valores unitários dos itens que compõem o lote, fixada no Termo de Referência, Anexo I deste Edital.
+2.1.1 Os valores que permanecerem acima (ou com lances negativos, no caso de critério de julgamento de maior
+desconto) do(s) valor(es) unitário(s) máximo(s) e total(is) máximo(s) fixado(s) no Termo de Referência (Anexo I
+deste Edital) serão desclassificados.
+2.2 O julgamento das propostas será realizado de acordo com critério de MENOR PREÇO.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+235
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 3 de 31)
+
+2.3 Encerrada a fase de lances, após a negociação, as propostas que permanecerem acima (ou com lances
+negativos, no caso de critério de maior desconto) do(s) valor(es) unitário(s) máximo(s) e total(is) máximo(s)
+fixado(s) no Termo de Referência (Anexo I deste Edital) serão desclassificadas.
+
+3 PRAZO MÍNIMO DE VALIDADE DAS PROPOSTAS:
+3.1 O prazo de validade das propostas, que deverá constar no Descritivo das Propostas de Preços (Anexo III), não
+poderá ser inferior ao fixado neste edital.
+
+4 PROPOSTA PARCIAL:
+4.1. Não será permitido ao licitante oferecer proposta parcial.
+
+5 CONSÓRCIO:
+5.1 Não será permitida a participação de empresas em regime de consórcio, conforme justificativa técnica e
+econômica constante do procedimento administrativo.
+
+6 ANEXOS:
+Anexo I – Termo de Referência;
+Anexo II – Documentos de Habilitação;
+Anexo III – Modelo de Descritivo da Proposta de Preços;
+Anexo IV – Modelo de Procuração;
+Anexo V – Modelo de Declaração;
+Anexo VI – Locais de Entrega;
+Anexo VII – Minuta de Contrato;
+Anexo VIII – Modelo de Declaração de enquadramento ME/EPP.
+Anexo IX – Declaração LGPD.
+
+CONDIÇÕES GERAIS DO PREGÃO ELETRÔNICO
+1 A REALIZAÇÃO DO PREGÃO
+1.1 O pregão será realizado por meio eletrônico, no sistema de compras eletrônicas do Governo Federal compras.gov.br, na página https://www.gov.br/compras/pt-br.
+1.2 O pregão será conduzido por servidor(a) público(a) denominado(a) pregoeiro(a), mediante a inserção e o
+monitoramento de dados gerados ou transferidos para o sistema de compras eletrônicas adotado pela
+Administração estadual https://www.gov.br/compras/pt-br.
+1.3 O(a) pregoeiro(a) exercerá as atribuições previstas no artigo 4.º do Decreto n.º 10.086, de 2022.
+1.4 Para acesso ao sistema de compras eletrônicas, os interessados deverão se credenciar e obter chave de
+identificação e senha pessoal do sistema de compras eletrônicas adotado pela Administração estadual
+(compras.gov.br), conforme instruções que podem ser obtidas na página https://www.gov.br/compras/ptbr/acesso-a-informacao/manuais ou, ainda, por meio do telefone 0800-978-9001 (suporte técnico).
+1.4.1 O credenciamento do interessado e de seu representante junto ao sistema de compras eletrônicas adotado
+pela Administração estadual compras.gov.br implica a sua responsabilidade legal pelos atos praticados e
+presunção de capacidade para a realização das transações inerentes ao pregão eletrônico.
+1.5 Cabe ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública do pregão, ficando
+responsável pelo ônus decorrente da perda de negócios diante da inobservância de quaisquer mensagens emitidas
+pelo sistema ou de sua desconexão.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+236
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 4 de 31)
+
+2 EXIGÊNCIAS PARA PARTICIPAÇÃO
+2.1 Poderão participar deste Pregão interessados cujo ramo de atividade seja compatível com o objeto desta
+licitação, que estejam com cadastro regular no Portal Nacional de Contratações Públicas – PNCP e que
+apresentem os documentos exigidos para habilitação.
+2.1.2 Os interessados deverão efetuar seu cadastro dentro do prazo previsto no edital para apresentação de
+propostas no Portal Nacional de Contratações Públicas – PNCP e que trata a Lei Federal nº 14.133/2021, de 2021,
+recomenda-se também a prévia inscrição no Cadastro Unificado de Fornecedores do Estado do Paraná – CFPR,
+por
+intermédio
+do
+portal
+de
+Compras
+do
+Governo
+do
+Estado
+do
+Paraná
+(https://www.administracao.pr.gov.br/Compras), nos termos do Decreto Estadual nº 9.762, de 2013.
+2.2 Os interessados em participar do pregão devem dispor de chave de identificação e senha pessoal do sistema
+de compras eletrônicas, nos termos do Item 01 do presente Edital.
+2.3 Não poderão participar desta licitação pessoas físicas ou jurídicas que:
+2.3.1 tenham sido declaradas inidôneas no âmbito da União, Estados, Distrito Federal e Municípios, em qualquer
+esfera da Administração Pública;
+2.3.2 constituíram as pessoas jurídicas que foram apenadas conforme item 2.3.1, enquanto perdurarem as causas
+das penalidades, independentemente de nova pessoa jurídica que vierem a constituir ou de outra em que
+figurarem como sócios;
+2.3.3 tenham sócios comuns com as pessoas jurídicas referidas no item 2.3.2;
+2.3.4 não funcionem no País, se encontrem sob falência, dissolução ou liquidação, bem como as pessoas físicas
+sob insolvência;
+2.3.5 mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente
+do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral
+ou por afinidade, até o terceiro grau;
+2.3.6 o servidor ou dirigente de órgão ou entidade estadual, bem como a empresa da qual figurem como sócios,
+dirigentes ou da qual participem indiretamente.
+2.3.6.1 Considera-se participação indireta a existência de qualquer vínculo de natureza técnica, comercial,
+econômica, financeira ou trabalhista.
+2.3.7 As pessoas físicas e jurídicas de que trata o art. 14 da Lei Federal n.º 14.133, de 2021.
+2.4 A participação nesta licitação implica aceitação das condições estabelecidas no edital e na legislação
+aplicável.
+2.5 Além destas condições gerais, deverão ser obedecidas as exigências específicas de participação fixadas no
+edital.
+2.6 O(a) pregoeiro(a) verificará o eventual descumprimento das condições de participação, especialmente quanto
+à existência de sanção que impeça a participação no certame ou a futura contratação.
+3 PROPOSTA INICIAL
+3.1 Antes de postar a proposta comercial em formulário eletrônico, o licitante deverá manifestar, em campo
+próprio do sistema de compras eletrônicas:
+3.1.1 o pleno conhecimento e atendimento às exigências de habilitação e demais condições previstas no edital;
+3.1.2 a sua condição de microempresa, de empresa de pequeno porte ou de microempreendedor individual para
+usufruir dos benefícios da Lei Complementar Federal n.º 123, de 2006.
+3.2 A proposta de preço inicial deverá ser enviada por meio de formulário eletrônico no sistema de compras
+eletrônicas no prazo previsto no edital, de acordo com o critério de disputa estabelecido no edital.
+3.2.1 A proposta registrada poderá ser alterada ou desistida até a data e hora definida no edital. Após o prazo
+previsto para acolhimento das propostas, o sistema eletrônico não aceitará inclusão, alteração ou desistência da(s)
+proposta(s).
+3.3 Nos termos do Convênio ICMS n.º 26/2003 – CONFAZ, quando se tratar de operação interna, os licitantes
+beneficiados com a respectiva isenção fiscal devem apresentar as suas propostas e lances de preços com o valor
+líquido, ou seja, sem a carga tributária do ICMS.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+237
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 5 de 31)
+
+3.3.1 Os estabelecimentos enquadrados no Regime Fiscal do Simples Nacional não estão abrangidos pelo
+disposto no item 3.3, devendo apresentar proposta de preços com a carga tributária completa.
+3.4. O sistema ordenará, automaticamente, as propostas classificadas pelo(a) pregoeiro(a), sendo que somente
+estas participarão da fase de lances.
+3.5 O(a) Pregoeiro(a), verificará as propostas apresentadas, inclusive quanto à exequibilidade, e desclassificará
+aquelas que não estejam em conformidade com os requisitos estabelecidos neste Edital.
+4. DO PREENCHIMENTO DA PROPOSTA
+4.1 O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico, dos seguintes
+campos:
+4.1.1 Valor unitário e total do item;
+4.1.2 Marca;
+4.1.3 Fabricante;
+4.1.4 Descrição detalhada do objeto, contendo as informações similares à especificação do Termo de Referência:
+indicando, no que for aplicável, o modelo, prazo de validade ou de garantia, número do registro ou inscrição do
+bem no órgão competente, quando for o caso.
+4.2 Todas as especificações do objeto contidas na proposta vinculam o Contratado.
+4.3 Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários, trabalhistas,
+tributários, comerciais e quaisquer outros que incidam direta ou indiretamente no fornecimento dos bens.
+4.4 Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva responsabilidade
+do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, omissão ou qualquer
+outro pretexto.
+4.5 O prazo de validade da proposta não será inferior a 180 (cento e oitenta) dias, a contar da data de sua
+apresentação.
+4.5.1 Esse prazo está estabelecido para assegurar que a Administração tenha tempo suficiente para realizar a
+avaliação completa e detalhada das propostas recebidas, realizar os procedimentos administrativos internos, e
+possibilitar eventuais negociações ou ajustes que se façam necessários. Além disso, garante que as condições
+apresentadas pelo licitante permaneçam válidas e inalteradas durante o período de avaliação e decisão, e está
+alinhado com o prazo de validade comumente praticado em processos licitatórios, conforme as orientações legais
+e normativas recomendadas.
+4.6 As ofertas de propostas dos licitantes devem respeitar os preços máximos estabelecidos neste Edital.
+5. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES
+5.1 A abertura da presente licitação dar-se-á em sessão pública, por meio de sistema eletrônico, na data, horário e
+local indicados neste Edital.
+5.2 O(a) Pregoeiro(a) verificará as propostas apresentadas, desclassificando aquelas que não estejam em
+conformidade com os requisitos estabelecidos neste Edital, contenham vícios insanáveis ou não apresentem as
+especificações técnicas exigidas no Termo de Referência.
+5.2.1 Também será desclassificada a proposta que identifique o licitante.
+5.2.2 A desclassificação será sempre fundamentada e registrada no sistema, com acompanhamento em tempo real
+por todos os participantes.
+5.2.3 A não desclassificação da proposta não impede o seu julgamento definitivo em sentido contrário, levado a
+efeito na fase de aceitação.
+5.3 O sistema ordenará automaticamente as propostas classificadas, sendo que somente estas participarão da fase
+de lances.
+5.4 O sistema disponibilizará campo próprio para troca de mensagens entre o(a) Pregoeiro(a) e os licitantes.
+5.5 Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente por meio do sistema
+eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no registro.
+5.5.1 O lance deverá ser ofertado de acordo com o critério de disputa fixado no item 2 Das Condições Específicas
+deste Edital.
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+238
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 6 de 31)
+
+5.6 Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para abertura da sessão e as
+regras estabelecidas no Edital.
+5.7 O licitante somente poderá oferecer lance de valor inferior ou percentual de desconto superior ao último por
+ele ofertado e registrado pelo sistema.
+5.8 O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em relação aos
+lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá ser R$ 1.000,00 (mil reais).
+5.9 Será adotado para o envio de lances no pregão eletrônico o modo de disputa “aberto”, em que os licitantes
+apresentarão lances públicos e sucessivos, com prorrogações.
+5.9.1 A escolha do modo de disputa aberto fundamenta-se na transparência e na igualdade de condições, na
+promoção da competitividade, na eficiência do processo e no atendimento ao interesse público. Esse modo atende
+aos princípios e exigências legais, e contribui para a obtenção da proposta mais vantajosa para a Administração.
+5.10 A etapa de lances da sessão pública terá duração de 10 (dez) minutos e, após isso, será prorrogada
+automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos do período de duração da
+sessão pública.
+5.11 A prorrogação automática da etapa de lances, de que trata o item anterior, será de 02 (dois) minutos e
+ocorrerá sucessivamente sempre que houver lances enviados nesse período de prorrogação, inclusive no caso de
+lances intermediários.
+5.12 Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública encerrar-se-á
+automaticamente.
+5.13 Encerrada a fase competitiva sem que haja a prorrogação automática pelo sistema, poderá o pregoeiro,
+assessorado pela equipe de apoio, justificadamente, admitir o reinício da sessão pública de lances, em prol da
+consecução do melhor preço.
+5.14 Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido e registrado em
+primeiro lugar.
+5.15 Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real, do valor do menor
+lance registrado (ou maior desconto), vedada a identificação do licitante.
+5.16 No caso de desconexão com o(a) Pregoeiro(a), no decorrer da etapa competitiva do Pregão, o sistema
+eletrônico poderá permanecer acessível aos licitantes para a recepção dos lances.
+5.17 Quando a desconexão do sistema eletrônico para o(a) pregoeiro(a) persistir por tempo superior a dez
+minutos, a sessão pública será suspensa e reiniciada somente após decorridas, no mínimo, vinte e quatro horas da
+comunicação do fato pelo(a) Pregoeiro(a) aos participantes, no sítio eletrônico utilizado para divulgação.
+5.18 O Critério de julgamento adotado será o menor preço (ou maior desconto), conforme definido neste Edital e
+seus anexos.
+5.19 Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+5.20 Em relação a itens não exclusivos para participação de microempresas, empresas de pequeno porte e
+microempreendedores individuais, uma vez encerrada a etapa de lances, será efetivada a verificação do porte da
+entidade empresarial. O sistema identificará em coluna própria as microempresas, as empresas de pequeno porte e
+microempreendedores individuais participantes, procedendo à comparação com os valores da primeira colocada,
+se esta for empresa de maior porte, assim como das demais classificadas, para o fim de aplicar-se o disposto nos
+arts. 44 e 45 da Lei Complementar Federal n.º 123, de 2006.
+5.21 Nessas condições, as propostas de microempresas, empresas de pequeno porte e microempreendedores
+individuais que se encontrarem na faixa de até 5% (cinco por cento) acima da melhor proposta ou melhor lance
+serão consideradas empatadas com a primeira colocada.
+5.22 A ME, EPP ou MEI melhor classificada, nos termos do item anterior, terá o direito de encaminhar uma
+última oferta para desempate, obrigatoriamente em valor inferior ao da primeira colocada, no prazo de 5 (cinco)
+minutos controlados pelo sistema, contados após a comunicação automática para tanto.
+5.23 Caso a microempresa, a empresa de pequeno porte ou o microempreendedor individual melhor classificado
+desista ou não se manifeste no prazo estabelecido, serão convocadas as demais licitantes na condição de ME, EPP
+ou MEI que se encontrem naquele intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício
+do mesmo direito, no prazo estabelecido no subitem anterior.
+5.24 No caso de equivalência dos valores apresentados pelas microempresas, empresas de pequeno porte e
+microempreendedores individuais que se encontrem nos intervalos estabelecidos nos subitens anteriores, será
+realizado sorteio entre elas para que se identifique aquela que primeiro poderá apresentar melhor oferta.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+239
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 7 de 31)
+
+5.25 Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre lances finais da fase
+fechada do modo de disputa aberto e fechado.
+5.26 Havendo eventual empate entre propostas ou lances, o critério de desempate será aquele previsto no art. 60
+da Lei n.º 14.133, de 2021.
+5.27 Persistindo o empate, a proposta vencedora será sorteada pelo sistema eletrônico dentre as propostas ou os
+lances empatados.
+5.28 Encerrada a etapa de envio de lances da sessão pública, o(a) pregoeiro(a) deverá encaminhar, pelo sistema
+eletrônico, contraproposta ao licitante que tenha apresentado o melhor preço, para que seja obtida melhor
+proposta, vedada a negociação em condições diferentes das previstas neste Edital.
+5.28.1 A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais licitantes.
+5.28.2 O(a) pregoeiro(a) solicitará ao licitante melhor classificado que, no prazo de 02 (duas) horas, envie a
+proposta adequada ao último lance ofertado após a negociação realizada, acompanhada, se for o caso, dos
+documentos complementares, quando necessários à confirmação daqueles exigidos neste Edital e já apresentados.
+5.28.3 É facultado ao(a) pregoeiro(a) prorrogar o prazo estabelecido, a partir de solicitação fundamentada feita no
+chat pelo licitante, antes de findo o prazo previsto no item 5.28.2.
+5.29 Após a negociação do preço, o(a) Pregoeiro(a) iniciará a fase de aceitação e julgamento da proposta.
+6. DA ACEITABILIDADE DA PROPOSTA VENCEDORA
+6.1 Encerrada a etapa de negociação, o(a) pregoeiro(a) examinará a proposta classificada em primeiro lugar
+quanto à adequação ao objeto e à compatibilidade do preço em relação ao máximo estipulado para contratação
+neste Edital e em seus anexos, observado o disposto no art. 95 do Decreto n.º 10.086, de 2022.
+6.2 O licitante qualificado como produtor rural pessoa física deverá incluir, na sua proposta, os percentuais das
+contribuições previstas no art. 176 da Instrução Normativa RFB n. 971, de 2009, em razão do disposto no art.
+184, inciso V da citada Instrução, sob pena de desclassificação.
+6.3 Será desclassificada a proposta, ou o lance vencedor, que apresentar preço final superior ao(s) preço(s)
+máximo(s) fixado(s), desconto menor do que o mínimo exigido ou que apresentar preço manifestamente
+inexequível.
+6.3.1 Considera-se inexequível a proposta que apresente preços global ou unitários simbólicos, irrisórios ou de
+valor zero, incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos respectivos encargos,
+ainda que o ato convocatório da licitação não tenha estabelecido limites mínimos, exceto quando se referirem a
+materiais e instalações de propriedade do próprio licitante, para os quais ele renuncie a parcela ou à totalidade da
+remuneração.
+6.4 Qualquer interessado poderá requerer que se realizem diligências para aferir a exequibilidade e a legalidade
+das propostas, devendo apresentar as provas ou os indícios que fundamentam a suspeita.
+6.5 Na hipótese de necessidade de suspensão da sessão pública para a realização de diligências, com vistas ao
+saneamento das propostas, a sessão pública somente poderá ser reiniciada mediante aviso prévio no sistema com,
+no mínimo, vinte e quatro horas de antecedência, e a ocorrência será registrada em ata.
+6.6 O(a) Pregoeiro(a) poderá convocar o licitante para enviar documento digital complementar, por meio de
+funcionalidade disponível no sistema, no prazo de 24 (vinte e quatro) horas, sob pena de não aceitação da
+proposta.
+6.6.1 É facultado ao(a) pregoeiro(a) prorrogar o prazo estabelecido, a partir de solicitação fundamentada feita no
+chat pelo licitante, antes de findo o prazo.
+6.6.2 Dentre os documentos passíveis de solicitação pelo(a) Pregoeiro(a), destacam-se os que contenham as
+características do material ofertado, tais como marca, modelo, tipo, fabricante e procedência, além de outras
+informações pertinentes, a exemplo de catálogos, folhetos ou propostas, encaminhados por meio eletrônico.
+6.7 Se a proposta ou lance vencedor for desclassificado, o(a) Pregoeiro(a) examinará a proposta ou lance
+subsequente, e, assim sucessivamente, na ordem de classificação.
+6.8 Havendo necessidade, o(a) Pregoeiro(a) suspenderá a sessão, informando no chat a nova data e horário para a
+sua continuidade.
+6.9 O(a) Pregoeiro(a) poderá encaminhar, por meio do sistema eletrônico, contraproposta ao licitante que
+apresentou o lance mais vantajoso, com o fim de negociar a obtenção de melhor preço, vedada a negociação em
+condições diversas das previstas neste Edital.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+240
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 8 de 31)
+
+6.9.1 Também nas hipóteses em que o(a) Pregoeiro(a) não aceitar a proposta e passar à subsequente, poderá
+negociar com o licitante para que seja obtido preço melhor.
+6.9.2 A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais licitantes.
+6.10 Nos itens não exclusivos para a participação de microempresas, empresas de pequeno porte e
+microempreendedores individuais, sempre que a proposta não for aceita, e antes de o(a) Pregoeiro(a) passar à
+subsequente, haverá nova verificação, pelo sistema, da eventual ocorrência do empate ficto, previsto nos artigos
+44 e 45 da Lei Complementar Federal n.º 123, de 2006, seguindo-se a disciplina antes estabelecida, se for o caso.
+6.11 Encerrada a análise quanto à aceitação da proposta, o(a) Pregoeiro(a) verificará a habilitação do licitante,
+observado o disposto neste Edital.
+7. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+7.1 Os licitantes encaminharão, exclusivamente por meio de sistema eletrônico, a proposta com a descrição do
+objeto ofertado e o preço final proposto (conforme modelo do Anexo III) e os documentos de habilitação
+(conforme Anexo II), até a data e o horário estabelecidos pelo pregoeiro.
+7.2 O envio da proposta ocorrerá por meio de chave de acesso e senha.
+7.3 Os licitantes poderão deixar de apresentar os documentos de habilitação que constem no sistema de registro
+cadastral unificado disponível no Portal Nacional de Contratações Públicas (PNCP) ou do Cadastro Unificado de
+Fornecedores do Estado do Paraná, desde que os referidos documentos estejam atualizados, assegurado aos
+demais licitantes o direito de acesso aos dados constantes dos sistemas.
+7.4 As Microempresas, Empresas de Pequeno Porte e Microempreendedores Individuais deverão encaminhar a
+documentação de habilitação, ainda que haja alguma restrição de regularidade fiscal e trabalhista, nos termos do
+art. 43, § 1º da Lei Complementar Federal n.º 123, de 2006.
+7.5 Incumbirá ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública do Pregão,
+ficando responsável pelo ônus decorrente da perda de negócios, diante da inobservância de quaisquer mensagens
+emitidas pelo sistema ou de sua desconexão.
+7.6 Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a proposta anteriormente inserida
+no sistema.
+7.7 Não será estabelecida, nessa etapa do certame, ordem de classificação entre as propostas apresentadas, o que
+somente ocorrerá após a realização dos procedimentos de negociação e julgamento da proposta.
+7.8 Os documentos que compõem a proposta e a habilitação do licitante melhor classificado somente serão
+disponibilizados para avaliação do(a) pregoeiro(a) e para acesso público após o encerramento do envio de lances
+fechados.
+8. DESCRITIVO DA PROPOSTA
+8.1 A proposta deverá ser formulada de acordo com o valor final da disputa, sem emendas, rasuras ou entrelinhas,
+assinada por meio eletrônico com uso de certificação digital ICP-Brasil, pelo representante legal do licitante (ou
+seu procurador devidamente qualificado) e deverá conter, de acordo com o modelo definido neste edital, a
+identificação da licitação, o CNPJ e o nome empresarial completo do licitante, a descrição do produto/serviço
+oferecido para cada item e/ou lote da licitação; o valor global, os preços unitários e globais por item e/ou lote,
+cotados em moeda corrente nacional; e o prazo de validade da proposta, que não poderá ser inferior ao
+estabelecido no edital.
+8.1.1 A proposta definitiva deverá observar os preços unitários máximos da planilha de composição de preços
+fixada pelo edital e seus anexos, sob pena de desclassificação, inclusive quando o(s) lote(s) reunir(em) itens
+diversos e independente do critério de disputa.
+8.1.2 As empresas beneficiárias do disposto no Convênio ICMS n.º 26/2003 – CONFAZ (item 3.3) deverão, de
+forma expressa e obrigatoriamente, indicar em sua proposta o preço onerado e o preço desonerado (o qual deve
+ser igual ou menor ao preço do arrematante), discriminando o percentual de desconto relacionado à isenção fiscal.
+8.1.2.1 Para o licitante abrangido pelo benefício de que trata o item 3.3, e que participar da licitação com o preço
+desonerado do ICMS (preço líquido), a soma do preço proposto (preço líquido) com o valor do respectivo
+imposto não pode ultrapassar o valor máximo estabelecido no edital. Caso esta soma ultrapasse o máximo
+previsto no edital, o(a) pregoeiro(a) desclassificará a proposta.
+8.1.3 Constatado erro de cálculo em qualquer operação, o(a) pregoeiro(a) poderá efetuar diligência visando sanar
+o erro ou falha, desde que não alterem a substância da proposta, do documento e sua validade jurídica.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+241
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 9 de 31)
+
+8.1.4 Os preços deverão ser cotados em reais, com até duas casas decimais após a vírgula. Serão desconsiderados
+os valores depois da segunda casa decimal após a vírgula.
+8.2 Nos termos do §1º do Art. 63 da Lei Federal n.º 14.133/2021, o licitante deverá declarar, sob pena de
+desclassificação, que sua proposta econômica compreende a integralidade dos custos para atendimento dos
+direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas
+convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das
+propostas, conforme Anexo III.
+9. OS RECURSOS
+9.1 Qualquer licitante poderá, em campo próprio do sistema de compras eletrônicas, manifestar de forma
+imediata e motivada a intenção de recorrer, sob pena de preclusão, em relação às fases de julgamento e
+habilitação, possuindo o prazo de 3 (três) dias úteis para apresentação das razões recursais após a formalização do
+término da etapa de antecede a adjudicação.
+9.1.1 As razões recursais devem ser apresentadas exclusivamente por meio eletrônico e com uso de certificação
+digital ICP-Brasil.
+9.1.2 Os demais licitantes ficarão desde logo intimados para apresentar contrarrazões ao recurso no prazo de 3
+(três) dias úteis contados do término do prazo de apresentação das razões do recorrente, exclusivamente por meio
+eletrônico e assinadas com uso de certificação digital ICP-Brasil.
+9.2 A não apresentação das razões recursos no prazo fixado implicará a decadência do direito de recorrer.
+9.3 As razões e as contrarrazões de recurso que não forem apresentadas conforme o disposto nos itens anteriores,
+ou subscritas por representante não habilitado ou não credenciado para responder pelo licitante, não serão
+conhecidas pelo(a) pregoeiro(a).
+9.4 Os autos do processo de licitação poderão ser acessados pelos interessados no sistema E-Protocolo no site
+https://www.eprotocolo.pr.gov.br.
+9.5 O acolhimento do recurso implicará invalidação apenas de ato insuscetível de aproveitamento.
+10. ADJUDICAÇÃO E HOMOLOGAÇÃO
+10.1 Examinada a aceitabilidade da proposta, a regularidade e a habilitação do licitante vencedor, bem como a
+análise técnica referente às amostras, quando exigidas, o procedimento licitatório será encaminhado pelo(a)
+pregoeiro(a) à autoridade máxima para adjudicação e homologação.
+10.2 Será permitida a adjudicação e a homologação parcial do procedimento licitatório, quando o seu objeto
+possuir mais de um lote.
+11. CONTRATO, RECEBIMENTO E PAGAMENTO
+11.1 O adjudicatário será notificado para assinar o contrato ou retirar a nota de empenho (ou documento
+equivalente) no prazo de 5 (cinco) dias úteis, prorrogável a critério do órgão ou entidade contratante, sob pena de
+decair do direito à contratação e incidir nas penalidades previstas neste edital.
+11.2 Para a assinatura do contrato ou retirada da nota de empenho, o adjudicatário deverá estar credenciado no
+Cadastro Unificado de Fornecedores do Sistema de Gestão de Materiais, Obras e Serviços – GMS, para a
+comprovação das condições de habilitação consignadas no edital, que deverão ser mantidas pelo licitante durante
+a vigência do contrato.
+11.3 Antes da assinatura do contrato, a Administração realizará consulta ao Cadastro Informativo Estadual –
+Cadin Estadual, haja vista a vedação contida no art. 3º, inc. I, da Lei Estadual n.º 18.466, de 2015.
+11.4 Os pagamentos ficarão condicionados à prévia informação pelo credor dos dados da conta-corrente junto à
+instituição financeiro contratada pelo Estado, conforme o disposto no Decreto Estadual n.º 4.505, de 2016,
+ressalvadas as exceções previstas na mesma norma.
+11.5 Se o adjudicatário não apresentar as comprovações dos itens 11.2 e 11.4 ou se recusar a assinar o contrato ou
+retirar a nota de empenho, a Administração Pública poderá revogar a licitação, sem prejuízo da aplicação das
+sanções previstas na Lei Federal n.º 14.133/2021, e no Decreto Estadual n.º 10.086/2022, ou ainda, convocar os
+licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas condições ofertadas pelo
+licitante vencedor.
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+242
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 10 de 31)
+
+11.5.1 A recusa injustificada do adjudicatário ou a justificativa não aceita pela Administração, implicará a
+instauração de procedimento administrativo autônomo para eventual aplicação de sanções administrativas.
+11.5.2 Na hipótese de nenhum dos licitantes aceitar a contratação nos termos do item 11.5, a Administração
+Pública poderá convocar os licitantes remanescentes, na ordem de classificação, para a celebração do contrato nas
+condições ofertadas por estes, desde que o valor seja igual ou inferior ao orçamento estimado para a contratação,
+inclusive quanto aos preços atualizados, nos termos do instrumento convocatório.
+11.6 A entrega, o recebimento do objeto da licitação e os pagamentos serão efetuados no local, nos prazos e na
+forma estabelecida nos anexos deste edital.
+11.7 Nos casos de eventuais atrasos de pagamento, desde que o Contratado não tenha concorrido para tanto, fica
+convencionado que a taxa de compensação financeira devida pela Contratante, entre a data do vencimento e o
+efetivo adimplemento da parcela, é calculada mediante a aplicação da seguinte fórmula:
+EM = I x N x VP, sendo:
+EM = Encargos moratórios;
+N = Número de dias entre a data prevista para o pagamento e a do efetivo pagamento;
+VP = Valor da parcela a ser paga.
+I = Índice de compensação financeira = 0,00016438, assim apurado:
+I
+=
+I = 0,00016438
+(TX)
+I = (6/100)
+TX = Percentual da taxa anual = 6%.
+365
+11.8 Antes de cada pagamento, a Contratante deverá realizar consulta no Portal Nacional de Contratações
+Públicas e no Sistema de Gestão de Materiais, Obras e Serviço - GMS para verificar a manutenção das condições
+de habilitação definidas neste edital.
+12 SANÇÕES ADMINISTRATIVAS
+12.1. O licitante e o contratado que incorram em infrações sujeitam-se às sanções administrativas previstas no art.
+156 da Lei Federal n.º 14.133, de 2021 e nos arts. 193 ao 227 do Decreto n.º 10.086, de 17 de janeiro 2022, sem
+prejuízo de eventuais implicações penais nos termos do que prevê o Capítulo II-B do Título XI do Código Penal.
+12.2. A multa não poderá ser inferior a 0,5% (cinco décimos por cento), nem superior a 30% (trinta por cento)
+sobre o valor total do lote no qual participou ou do contrato, observando ainda as seguintes variações:
+a) multa de 0,5% a 5%, nos casos das infrações previstas no art. 195, do Decreto Estadual 10.086/2022;
+b) multa de 5% a 30%, nos casos das infrações previstas no art. 196, do Decreto Estadual 10.086/2022;
+c) multa de 15% a 30%, nos casos das infrações previstas no art. 197, do Decreto Estadual 10.086/2022;
+12.3. O cálculo da multa será justificado e levará em conta o disposto nos arts. 210 a 212, do Decreto Estadual
+10.086/2022.
+12.4. A multa poderá ser descontada do pagamento devido pela Administração Pública estadual, decorrente de
+outros contratos firmados entre as partes, caso em que a Administração reterá o pagamento até o adimplemento
+da multa, com o que concorda o licitante ou contratante.
+12.4.1. A retenção de pagamento de outros contratos, pela Administração Pública, no período compreendido entre
+a decisão final que impôs a multa e seu adimplemento, suspende a fluência de prazo para a Administração, não
+importando em mora, nem gera compensação financeira.
+12.5. Multa de mora diária de até 0,3% (três décimos por cento), calculada sobre o valor global do contrato ou da
+parcela em atraso, até o 30º (trigésimo) dia de atraso na entrega; a partir do 31º (trigésimo primeiro) dia, a multa
+de mora será convertida em compensatória, aplicando-se, no mais, o disposto nos itens acima.
+12.6 O procedimento para aplicação das sanções seguirá o disposto no Capítulo XVI, do Título I, do Decreto n.º
+10.086, de 2022. e na Lei n.º 20.656, de 2021.
+12.7 Nos casos não previstos no instrumento convocatório, inclusive sobre o procedimento de aplicação das
+sanções administrativas, deverão ser observadas as disposições da Lei Federal n.º 14.133, de 2021 e no Decreto
+n.º 10.086, de 2022.
+12.8 Sem prejuízo das sanções previstas nos itens anteriores, a responsabilização administrativa e civil de pessoas
+jurídicas pela prática de atos contra a Administração Pública, nacional ou estrangeira, na participação da presente
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+243
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 11 de 31)
+
+licitação e nos contratos ou vínculos derivados, também se dará na forma prevista na Lei Federal n.º 12.846, de
+2013, e regulamento no âmbito do Estado do Paraná.
+12.9 Quaisquer penalidades aplicadas serão transcritas no Portal Nacional de Contratações Públicas (PNCP) e no
+Cadastro Unificado de Fornecedores do Estado do Paraná (CFPR).
+13 DISPOSIÇÕES GERAIS
+13.1 Todas as referências de tempo deste edital correspondem ao horário de Brasília-DF.
+13.2 Ocorrendo decretação de feriado ou outro fato superveniente que impeça a realização da sessão pública de
+abertura das propostas na data designada no edital, ela será automaticamente transferida para o primeiro dia útil
+subsequente, no mesmo horário, independentemente de nova comunicação.
+13.3 É facultado ao(a) pregoeiro(a) a promoção de diligência destinada a esclarecer ou a complementar a
+instrução do processo.
+13.4 O licitante é responsável pelo ônus decorrente da perda de negócios, resultante da inobservância de
+quaisquer mensagens emitidas pelo(a) pregoeiro(a) ou pelo sistema, ainda que ocorra a sua desconexão.
+13.5 A não apresentação de qualquer documento ou a apresentação com prazo de validade expirado implicará
+desclassificação ou inabilitação do licitante.
+13.6 Os documentos que não mencionarem o prazo de validade serão considerados válidos por 90 (noventa) dias
+da data da emissão, salvo disposição contrária de Lei a respeito.
+13.7 Os licitantes encaminharão os documentos exigidos nesta licitação exclusivamente por meio do sistema de
+que trata o item 1.1 das Condições Gerais do Pregão Eletrônico. O(a) pregoeiro(a), se julgar necessário, verificará
+a autenticidade e a veracidade do documento.
+13.8 O(a) pregoeiro(a) poderá, no interesse público, relevar faltas meramente formais que não comprometam a
+lisura e o real conteúdo da proposta, podendo promover diligências destinadas a esclarecer ou complementar a
+instrução do procedimento licitatório, inclusive solicitar pareceres.
+13.9 A realização da licitação não implica necessariamente a contratação total ou parcial do montante previsto,
+porquanto estimado, podendo a autoridade competente, inclusive, revogá-la, total ou parcialmente, por fatos
+supervenientes, de interesse público, ou anulá-la por ilegalidade, de ofício ou por provocação do interessado,
+mediante manifestação escrita e fundamentada, assegurado o contraditório e a ampla defesa, conforme dispõe o
+art. 71 da Lei Federal n.º 14.133, de 2021.
+13.10 O foro é o da Comarca da Região Metropolitana de Curitiba – Foro Central de Curitiba, no qual serão
+dirimidas todas as questões não resolvidas na esfera administrativa.
+O servidor que subscreve este edital e seus anexos atesta que observou integralmente a Minuta Padronizada
+aprovada pelo Procurador-Geral do Estado do Paraná.
+Curitiba, assinado e datado eletronicamente.
+
+Suellen Azevedo Costa
+Membro de Apoio da Comissão de Contratação
+Instituto Água e Terra – IAT/PR
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+244
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 12 de 31)
+
+ANEXO I
+TERMO DE REFERÊNCIA
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+34
+
+245
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 1 de 18)
+
+TERMO DE REFERÊNCIA- TR
+1.
+OBJETO
+1.1
+Aquisição de veículos automotores novos, compreendendo caminhões e ônibus,
+destinados ao atendimento das demandas operacionais relacionadas à coleta, ao
+transporte e ao manejo de resíduos sólidos nos Municípios de Cascavel, Ivaiporã e
+Marechal Cândido Rondon, no âmbito do projeto regionalizado apoiado com recursos do
+Novo PAC, conforme condições, quantidades e especificações da planilha abaixo:
+LOTE
+
+Descrição/ Especificação
+
+Quantidade Valor unitário
+por cidade máximo (média)
+
+Veículo Novo. Fabricação/Modelo mínimo
+2025/2026. Mínima Potência efetiva líquida
+290 CV. 8 marchas à frente. Tração 6x4.
+Combustível Diesel. Capacidade admissível
+sobre o eixo traseiro 17.000 kg. Peso bruto
+total homologado 23.000 Kg. Distância entre
+eixos dianteiros e traseiros, compatível para a
+instalação a caçamba basculante. 3 eixos.
+Direção tipo hidráulica. Cabine simples com
+LOTE 1
+ar-condicionado e rádio. Espelhos externos
+Caminhão
+Ivaiporã —
+com braços fixados à cabine. Macaco
+caçamba
+2 un.
+hidráulico tipo garrafa, compatível com o
+basculante
+veículo. Kit de ferramentas Exigido por lei e
+normas do CONTRAN. Caçamba basculante
+com capacidade para 12 m³. Costelas com
+reforços nas laterais. Escada de acesso
+lateral. Suporte de estepe frontal. Tampa
+traseira com pinos e buchas reforçadas.
+Para-choque traseiro homologado
+CONTRAN. Faixas refletivas e caixa de
+ferramentas.
+
+R$892.666,67
+
+Veículo Novo. Tipo: Caminhão equipamento
+rool on roll off ; Fabricação/Modelo: corrente
+ou superior. Cabine: para no mínimo 02 (dois)
+ocupantes; tração 6x4; motorádiesel;
+LOTE 2
+potência mínima de 300 CV; direção
+Caminhão
+Cascavel —
+hidráulica; capacidade: tração
+R$781.877,00
+Roll On
+1 un.
+mínimapara23.000 Kg; incluso: equipamento
+Roll Off
+roll on roll off compatível com caminhão
+6x4deaté23 toneladas de PBT, capacidade
+para operação de caçambas estacionarias de
+no mínimo 40m³, modelo: metálico tipo roll on
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+35
+
+246
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 2 de 18)
+
+roll off, padrão nacional; sistema: com braços
+basculantes, guias de roletes, trava de
+caçamba, sistema hidráulico completo com
+bomba, comandos, pistões e reservatório,
+acionamento por tomada de força do
+caminhão e válvula de segurança. Estrutura:
+em aço de alta resistência e possuir
+acabamento anticorrosivo; sistema de
+suspensão: pneumática ou mecânica forçada;
+sistema de freios: ar com ABS; peso bruto
+total (PBT) até 23.000kg, sistema de eixo:
+contar com três eixos, sendo um dianteiro de
+direção e dois traseiros contração, ambos
+com rodagem dupla.
+Equipamento Novo. Tipo Attack 10/V10L
+Urbano, 31 lugares (com 01 ppd). Sem Ar
+Condicionado. Motor Cummins 175 cv, PBT
+de 10.000 kg, garantia de 2 anos (trem de
+força), câmbio 6 marchas, freio pneumático
+com ABS, porta urbana duas folhas (dianteira
+e traseira) com sistema door brake, janela de
+vidros móveis, poltrona do motorista com
+Ivaiporã —
+amortecimento hidráulico, meia parede de
+1 un.
+separação atrás do motorista em tubo com
+vidro superior, poltrona dos passageiros
+urbana encosto alto 860mm, catraca 3 braços
+acionamento eletromecânica, caixa de troco,
+campainha, cofre, pega mão no teto em tubo
+de aço encapsulado, tomada 12v no painel,
+itinerário eletrônico grande, elevador semiautomático, revestimento das poltronas.
+
+R$732.833,33
+
+Caminhão, novo, 0km, no chassi, ano/modelo
+corrente ou superior. Configuração de eixos
+4x2, com Peso Bruto Total (PBT) mínimo de
+16.000 kg. Deverá ser equipado com motor
+diesel de no mínimo 4 cilindros, turbo
+Marechal
+LOTE 4
+alimentado com intercooler, potência mínima
+Cândido
+Caminhão de 185 cv. A caixa de câmbio deverá ser
+Rondon —
+4x2
+manual, com no mínimo 6 marchas à frente e
+1 un.
+1 à ré. A distância entre eixos deverá ser de
+aproximadamente 4.800 mm. O veículo
+deverá contar com cabine avançada
+equipada com ar-condicionado de fábrica,
+direção hidráulica e sistema de freios a ar
+
+R$537.808,33
+
+LOTE 3
+Ônibus
+
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+36
+
+247
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 3 de 18)
+
+com ABS, EBD e ASR. O chassi ofertado
+deverá ser plenamente compatível para a
+montagem e operação do implemento coletor
+compactador bipartido
+1.2 ESPECIFICAÇÕES TÉCNICAS
+Lote
+
+1
+
+2
+
+3
+
+Objeto
+
+Especificações técnicas mínimas
+
+Caminhão
+com
+caçamba
+basculante
+
+Veículo novo, fabricação/modelo mínimo 2025/2026, movido a
+diesel; potência efetiva líquida mínima de 290 cv; transmissão
+com, no mínimo, oito marchas à frente; tração 6x4; três eixos;
+capacidade admissível mínima de 17.000 kg sobre o conjunto de
+eixos traseiros; PBT homologado mínimo de 23.000 kg; distância
+entre eixos compatível com o implemento; direção hidráulica ou
+equivalente; cabine simples com ar-condicionado e rádio;
+espelhos externos fixados à cabine; macaco hidráulico tipo
+garrafa; ferramentas e equipamentos obrigatórios. Deverá ser
+equipado com caçamba basculante de, no mínimo, 12 m³, com
+reforços laterais, escada de acesso, suporte frontal para estepe,
+tampa traseira com pinos e buchas reforçadas, para-choque
+homologado, faixas refletivas e caixa de ferramentas.
+
+Caminhão
+com
+equipamento
+Roll On Roll
+Off
+
+Veículo novo, ano/modelo corrente ou superior, movido a diesel;
+cabine para, no mínimo, dois ocupantes; potência mínima de 300
+cv; tração 6x4; direção hidráulica ou equivalente; PBT de até
+23.000 kg, observados os limites legais e a compatibilidade com o
+implemento; três eixos, sendo um dianteiro direcional e dois
+traseiros com tração e rodagem dupla; freios a ar com ABS;
+suspensão pneumática ou mecânica reforçada. Equipamento Roll
+On Roll Off compatível com o caminhão e com caçambas
+estacionárias de volume mínimo de 40 m³, fabricado em aço de
+alta resistência, com proteção anticorrosiva, braços basculantes,
+guias com roletes, trava da caçamba e sistema hidráulico
+completo, incluindo bomba, comandos, cilindros, reservatório,
+tomada de força e válvula de segurança.
+
+Ônibus
+urbano
+acessível
+
+Veículo novo para transporte urbano; capacidade para 31
+passageiros, incluindo espaço reservado para uma pessoa com
+deficiência; potência mínima de 175 cv; PBT mínimo de 10.000 kg;
+transmissão com, no mínimo, seis marchas à frente; freios
+pneumáticos com ABS; portas urbanas dianteira e traseira com
+duas folhas e sistema de segurança; janelas com vidros móveis;
+assento do motorista com amortecimento; divisória de proteção;
+poltronas urbanas com encosto alto; catraca eletromecânica de
+três braços; caixa para troco, campainha, cofre, pega-mão,
+
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+37
+
+248
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 4 de 18)
+
+Lote
+
+Objeto
+
+Especificações técnicas mínimas
+tomada de 12 V e itinerário eletrônico; elevador semiautomático
+para acessibilidade; revestimento das poltronas; sem arcondicionado para os passageiros. Deverá atender às normas de
+acessibilidade aplicáveis e possuir garantia mínima de 24 meses
+para o trem de força.
+
+4
+
+Caminhão
+4x2 no
+chassi
+
+Veículo novo, zero-quilômetro, fornecido no chassi, ano/modelo
+corrente ou superior; configuração 4x2; PBT mínimo de 16.000 kg;
+motor a diesel com, no mínimo, quatro cilindros, turboalimentado
+e com intercooler; potência mínima de 185 cv; transmissão manual
+com, no mínimo, seis marchas à frente e uma à ré; distância entre
+eixos de aproximadamente 4.800 mm, admitida variação
+tecnicamente compatível; cabine avançada com ar-condicionado
+de fábrica; direção hidráulica ou equivalente; freios a ar com ABS,
+EBD e ASR. O chassi deverá ser técnica e dimensionalmente
+compatível com o implemento coletor compactador bipartido,
+mediante comprovação documental, sem comprometer os limites
+de peso, a estabilidade, a segurança, a dirigibilidade e a
+capacidade operacional do conjunto.
+
+1.2.1 Os veículos, as máquinas e os equipamentos deverão atender integralmente
+às especificações técnicas individualizadas constantes neste Termo de Referência, bem
+como às normas legais, regulamentares e técnicas aplicáveis a cada item.
+1.2.2 Todos os bens deverão ser novos, de primeiro uso, pertencentes à linha normal
+de produção do fabricante e entregues em perfeitas condições de funcionamento, não
+sendo admitidos bens usados, remanufaturados, recondicionados, recuperados ou
+provenientes de mostruário.
+1.2.3 No caso dos veículos e das máquinas automotoras, o ano de fabricação e o
+ano-modelo deverão ser correspondentes ao ano da entrega ou posteriores, observadas
+as condições específicas estabelecidas para cada item.
+1.2.4 Os bens deverão apresentar qualidade, resistência, segurança, durabilidade,
+capacidade e desempenho compatíveis com as atividades de coleta, transporte,
+carregamento, descarregamento, movimentação, compactação e manejo de resíduos
+sólidos às quais se destinam.
+1.2.5 O fornecimento deverá compreender todos os componentes, implementos,
+acessórios, equipamentos de segurança, chaves, ferramentas especiais e demais
+elementos indispensáveis ao pleno funcionamento e à utilização adequada dos bens, ainda
+que não mencionados individualmente, desde que sejam inerentes à configuração
+contratada.
+1.2.6 Os bens deverão atender, conforme aplicável, às normas da Associação
+Brasileira de Normas Técnicas – ABNT, às normas regulamentadoras de segurança e
+saúde no trabalho, às regulamentações do Conselho Nacional de Trânsito – CONTRAN e
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+38
+
+249
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 5 de 18)
+
+da Secretaria Nacional de Trânsito – SENATRAN, às exigências do Instituto Nacional de
+Metrologia, Qualidade e Tecnologia – INMETRO e às normas ambientais vigentes.
+1.2.7 Os veículos deverão ser entregues com toda a documentação necessária ao
+registro, ao licenciamento, ao emplacamento e à circulação, quando aplicável, sem prejuízo
+das responsabilidades que forem atribuídas à Administração no Termo de Referência ou
+no contrato.
+1.2.8 Cada bem deverá possuir identificação do fabricante, marca, modelo, número
+de série, chassi, ano de fabricação e demais elementos necessários à sua individualização
+e ao respectivo controle patrimonial, conforme a natureza do objeto.
+1.2.9 A contratada deverá fornecer, em língua portuguesa, os manuais de operação,
+segurança e manutenção, o catálogo ou a ficha técnica oficial do fabricante, o plano de
+manutenção preventiva, a relação dos componentes e acessórios e o termo ou certificado
+de garantia.
+1.2.10 Os bens deverão possuir garantia mínima de 12 meses contra defeitos de
+fabricação, contada a partir do recebimento definitivo, sem prejuízo de prazo superior
+previsto nas especificações individualizadas, oferecido pelo fabricante ou apresentado na
+proposta da contratada.
+1.2.11 Durante o período de garantia, a contratada deverá prestar assistência técnica
+e realizar, sem ônus adicional para a Administração ou para os municípios beneficiários, o
+diagnóstico e a correção de falhas, incluindo mão de obra, deslocamento, transporte e
+substituição de peças, componentes, acessórios ou do próprio bem, quando necessária.
+1.2.12 A proposta deverá ser acompanhada de catálogo, prospecto, ficha técnica
+oficial ou outro documento emitido pelo fabricante que permita verificar objetivamente o
+atendimento às especificações exigidas para o respectivo item.
+1.2.13 Serão aceitos bens com características equivalentes ou superiores às
+especificações mínimas estabelecidas, desde que a equivalência seja demonstrada pela
+licitante e tecnicamente aceita pela Administração.
+1.2.14 Não será exigida marca ou modelo específico. Qualquer referência
+eventualmente utilizada nas especificações terá caráter meramente indicativo do padrão de
+qualidade e desempenho pretendido, admitindo-se produtos equivalentes ou superiores,
+salvo hipótese excepcional devidamente justificada nos termos do art. 41 da Lei Federal nº
+14.133/2021.
+1.2.15 As especificações deverão observar, sempre que disponível e compatível com
+a necessidade administrativa, o catálogo eletrônico de padronização adotado pela
+Administração.
+1.2.16 Não se aplica prazo de validade aos bens objeto desta contratação.
+Entretanto, peças, baterias, fluidos, insumos ou componentes que possuam prazo de
+validade deverão ser entregues dentro do período recomendado pelo fabricante e em
+condições que não comprometam sua utilização, segurança ou vida útil.
+1.2.17 As especificações técnicas individualizadas deverão definir, para cada item,
+os parâmetros mínimos de capacidade, potência, dimensões, desempenho, implementos,
+acessórios, sistemas de segurança, consumo, emissões e demais características
+necessárias ao atendimento da demanda, sem a inclusão de exigências excessivas ou
+irrelevantes que possam restringir injustificadamente a competitividade.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+39
+
+250
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 6 de 18)
+
+•
+
+•
+•
+
+•
+
+1.3 DO FORNECIMENTO
+1.3.1. O fornecimento será realizado em etapa única para cada lote, com entrega
+integral dos respectivos veículos, conforme as quantidades e locais especificados no item
+1.3.3
+1.3.2. Os veículos deverão ser entregues no prazo máximo de 90 dias corridos,
+contado da assinatura do contrato, recebimento da ordem de fornecimento ou instrumento
+equivalente, admitida prorrogação somente mediante justificativa formal da contratada e
+prévia autorização da Administração.
+1.3.3. A distribuição dos veículos observará os seguintes destinos:
+Lote 1: dois caminhões com caçamba basculante – Município de Ivaiporã - Secretaria de
+Meio Ambiente e Serviços Urbanos Rua Lorena, s/n - Jardim Ouro Preto. CEP: 86870-452.
+Lago Jardim Botânico.
+Lote 2: um caminhão com equipamento Roll On Roll Off – Município de Cascavel - Rua Di
+Cavalcanti 141, Country, Cascavel - Ecoponto Manaus - CEP: 85813-280.
+Lote 3: um ônibus urbano acessível – Município de Ivaiporã - Secretaria de Meio Ambiente
+e Serviços Urbanos Rua Lorena, s/n - Jardim Ouro Preto. CEP: 86870-452. Lago Jardim
+Botânico
+Lote 4: um caminhão 4x2 no chassi – Município de Marechal Cândido Rondon - Pátio de
+Máquinas da Secretaria de Agricultura, Pecuária e Desenvolvimento Sustentável, anexo ao
+Parque de Exposições - Rua Ceará, 1499, Centro - CEP: 85960-122.
+1.3.4. A entrega deverá ser agendada previamente e os horários e responsáveis pelo
+recebimento serão informados pela contratante na ordem de fornecimento ou em
+documento específico, com antecedência suficiente para organização da entrega.
+1.3.5. A entrega compreenderá todos os custos de transporte, frete, seguro, carga,
+descarga e demais despesas necessárias à disponibilização dos veículos nos locais
+indicados, sem qualquer ônus adicional para a Administração ou para os municípios
+beneficiários.
+1.3.6. Os veículos deverão ser entregues em condições plenas de funcionamento,
+devidamente abastecidos em quantidade suficiente para a realização das inspeções de
+recebimento, acompanhados dos respectivos manuais, certificados de garantia, catálogos
+técnicos, chaves, ferramentas, acessórios e documentação necessária ao registro,
+licenciamento e emplacamento.
+1.3.7. Quando aplicável, a entrega deverá incluir demonstração operacional e
+orientação aos servidores ou operadores indicados pelos municípios beneficiários.
+1.3.8. A entrega somente será considerada concluída após a conferência das
+quantidades, da documentação e da conformidade dos veículos com as especificações
+estabelecidas neste Termo de Referência, sem prejuízo das regras relativas ao
+recebimento provisório e definitivo.
+
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+40
+
+251
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 7 de 18)
+
+2. DA JUSTIFICATIVA E DO OBJETIVO DA CONTRATAÇÃO
+2.1. A presente contratação decorre da necessidade de ampliar e aprimorar a
+estrutura de transporte e apoio operacional dos Municípios de Cascavel, Ivaiporã e
+Marechal Cândido Rondon, no âmbito das ações do Novo Programa de Aceleração do
+Crescimento – Novo PAC, no eixo de Gestão de Resíduos Sólidos.
+2.2. Os municípios beneficiários apresentam limitações relacionadas à insuficiência,
+à inadequação ou à indisponibilidade de veículos compatíveis com as atividades de coleta,
+transporte, transbordo, descarga de materiais, movimentação de caçambas estacionárias,
+deslocamento de equipes e operação com implemento coletor compactador. Isso reduz a
+produtividade e a continuidade dos serviços, aumenta o tempo de execução das atividades
+e pode gerar maior dependência de locações, empréstimos ou contratações emergenciais.
+2.3. A insuficiência da estrutura disponível também pode provocar elevação dos
+custos operacionais, aumento do esforço manual, exposição dos trabalhadores a riscos
+ergonômicos e de segurança e prejuízos às atividades de coleta seletiva, transporte e
+destinação ambientalmente adequada dos resíduos sólidos. O atraso na implementação da
+solução poderá, ainda, comprometer o cronograma, as metas e as demais condições
+estabelecidas para a execução da proposta contemplada pelo Novo PAC.
+2.4. A solução definida consiste na aquisição de veículos novos, zero-quilômetro e
+adequados às necessidades operacionais de cada município, compreendendo:
+I- dois caminhões com caçamba basculante para o Município de Ivaiporã;
+II- um caminhão com equipamento Roll On Roll Off para o Município de Cascavel;
+III- um ônibus urbano acessível para o Município de Ivaiporã; e
+IV- um caminhão 4x2 no chassi para o Município de Marechal Cândido Rondon.
+2.5. O quantitativo total foi definido com base nas demandas apresentadas pelos
+municípios beneficiários e nas diferentes funções que cada bem desempenhará. As
+quantidades não decorrem de consumo rotineiro do IAT, mas das necessidades específicas
+identificadas para a execução do projeto regionalizado financiado com recursos do Novo
+PAC.
+2.6. As especificações técnicas foram estabelecidas considerando a finalidade de
+cada veículo, as condições de operação nos municípios, a capacidade de carga e
+transporte, a potência, a configuração dos eixos, a segurança, a acessibilidade, a
+compatibilidade com implementos e equipamentos correlatos, a durabilidade, a eficiência
+operacional e o atendimento às normas técnicas e ambientais aplicáveis. O detalhamento
+integral consta neste Termo de Referência.
+2.7. A contratação tem por objetivo fortalecer a capacidade operacional dos
+municípios beneficiários e assegurar condições adequadas para a execução das atividades
+relacionadas ao manejo de resíduos sólidos, especialmente coleta, transporte, transbordo,
+movimentação de caçambas, descarga de materiais, transporte de cargas e equipes e
+operação de sistema coletor compactador.
+Com a aquisição, pretende-se:
+Iampliar a disponibilidade de veículos adequados às atividades municipais;
+IImelhorar a continuidade, a eficiência e a segurança dos serviços;
+IIIreduzir paralisações causadas pela indisponibilidade ou inadequação da frota;
+IVdiminuir a dependência de locações, empréstimos e contratações emergenciais;
+Vreduzir o esforço manual e a exposição dos trabalhadores a riscos operacionais;
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+41
+
+252
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 8 de 18)
+
+VIincorporar bens duráveis ao patrimônio público;
+VIImelhorar o aproveitamento dos recursos humanos, materiais e financeiros;
+VIIIfortalecer as ações municipais de coleta seletiva, transporte e destinação
+ambientalmente adequada dos resíduos;
+IXassegurar o cumprimento das metas e do cronograma do Novo PAC; e
+Xproporcionar benefícios ambientais, sanitários, sociais e econômicos à população
+atendida.
+2.8. A contratação deverá assegurar a entrega de todos os veículos em condições
+plenas de funcionamento e segurança, devidamente acompanhados da documentação, dos
+acessórios, da garantia, da assistência técnica e da capacitação operacional prevista neste
+Termo de Referência.
+3. DESCRIÇÃO DA SOLUÇÃO
+3.1. A solução consiste no fornecimento integral dos veículos especificados no item
+1 deste Termo de Referência, compreendendo todos os componentes, implementos,
+acessórios, documentos e serviços necessários à sua disponibilização em condições
+plenas de funcionamento, segurança e utilização pelos municípios beneficiários.
+3.2. Os veículos deverão ser novos, zero-quilômetro, de primeiro uso e pertencentes
+à linha normal de produção do fabricante, sendo fornecidos com as respectivas carrocerias,
+sistemas hidráulicos, componentes, ferramentas, equipamentos obrigatórios e dispositivos
+de segurança previstos nas especificações técnicas.
+3.3. A solução deverá assegurar a compatibilidade entre os veículos e os
+equipamentos previstos em contratações correlatas. O caminhão Roll On Roll Off deverá
+ser compatível com as respectivas caçambas estacionárias, enquanto o caminhão 4x2 no
+chassi deverá apresentar compatibilidade técnica, estrutural e dimensional com o
+implemento coletor compactador bipartido, sem comprometer os limites de peso, a
+estabilidade, a segurança, a dirigibilidade e a capacidade operacional do conjunto.
+3.4. O fornecimento abrangerá a entrega descentralizada nos endereços indicados
+pelo Instituto Água e Terra – IAT, incluindo todos os custos de transporte, seguro, frete,
+carga, descarga, montagem, instalação, regulagem, integração, demonstração operacional,
+quando aplicáveis, sem despesas adicionais para a Administração ou para os municípios
+beneficiários.
+3.5. Cada veículo deverá ser entregue acompanhado de manual de operação,
+segurança e manutenção em língua portuguesa; catálogo ou ficha técnica do fabricante;
+relação dos componentes e acessórios; certificado de garantia; plano de manutenção
+preventiva; chaves e ferramentas; certificados e declarações de conformidade; e
+documentação necessária ao registro, licenciamento, emplacamento e circulação.
+3.6. Quando necessário à operação segura e adequada, a contratada deverá
+capacitar os operadores indicados pelos municípios. A capacitação poderá ser realizada
+presencialmente ou mediante material audiovisual, conforme a complexidade do veículo,
+devendo ser disponibilizado canal de atendimento para esclarecimento de dúvidas e
+orientações complementares.
+3.7. Os veículos deverão possuir garantia integral mínima de 12 (doze) meses,
+contada do recebimento definitivo, sem prejuízo de prazo superior oferecido pelo fabricante.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+42
+
+253
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 9 de 18)
+
+Para o ônibus urbano, o conjunto denominado trem de força deverá possuir garantia mínima
+de 24 (vinte e quatro) meses.
+3.8. Durante a garantia, a contratada deverá prestar assistência técnica e
+providenciar, sem custos adicionais, os reparos, ajustes e substituições de peças ou
+componentes decorrentes de defeitos de fabricação. Quando necessário, deverá substituir
+o próprio veículo. O atendimento poderá ser realizado por estrutura própria ou credenciada,
+desde que cumpridos os prazos e as condições estabelecidos neste Termo de Referência.
+3.9. A solução deverá considerar todo o ciclo de vida dos veículos, incluindo
+fabricação, transporte, operação, consumo de combustível, manutenção preventiva e
+corretiva, disponibilidade de peças, garantia, assistência técnica e destinação
+ambientalmente adequada dos componentes e materiais ao final da vida útil.
+3.10. Os veículos deverão atender às normas técnicas, ambientais, de trânsito e de
+segurança aplicáveis, especialmente às regulamentações da ABNT, do CONTRAN, da
+SENATRAN e do INMETRO. Os veículos movidos a diesel deverão observar os limites
+vigentes de emissão de poluentes, inclusive as exigências correspondentes à fase
+PROCONVE P8 e a utilização de ARLA 32, quando aplicável.
+3.11. Deverão ser observadas as exigências de logística reversa e destinação
+ambientalmente adequada de pneus, baterias, óleos lubrificantes, filtros, embalagens e
+demais componentes sujeitos a controle ambiental.
+3.12. O recebimento definitivo ficará condicionado à aprovação dos veículos nas
+inspeções aplicáveis, à comprovação da conformidade com as especificações, à entrega
+integral da documentação exigida e à realização da capacitação dos operadores, quando
+prevista, sem prejuízo da responsabilidade da contratada por vícios, defeitos ou
+incompatibilidades durante o período de garantia.
+4. PESQUISA DE PREÇOS
+4.1. A pesquisa de preços foi realizada em conformidade com o Decreto Estadual nº
+10.086/2022, utilizando-se contratações similares, bancos de preços, sítios especializados
+ou cotações de fornecedores.
+4.2. Os preços coletados foram analisados quanto à atualidade, à compatibilidade
+das especificações e às condições de fornecimento. Os valores inexequíveis,
+inconsistentes ou excessivamente elevados foram desconsiderados mediante justificativa
+de valor fora do praticado.
+4.3. O valor unitário máximo de cada item corresponde à média aritmética dos preços
+válidos obtidos.
+Automotor
+Caminhões
+caçamba
+basculante
+Caminhão Roll
+On Roll Off
+
+Valor unitário
+do orçamento
+
+Fonte do orçamento
+
+Data do
+orçamento
+
+R$878.000,00
+
+(Cotação Própria) Chiapetti
+
+27/07/2026
+
+R$900.000,00
+
+(Cotação Própria) Ingá Veículos LTDA
+
+27/07/2026
+
+R$900.000,00
+
+(Cotação Própria) Iveco - Turim Diesel
+
+06/07/2026
+
+R$800.631,00
+
+Valor Médio Tabela FIPE (684.631,00) +
+05/08/2026
+(Cotação Própria) Valor
+
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+43
+
+254
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 10 de 18)
+
+médio do Equipamento (Robustec)
+(116.000,00)
+
+Ônibus
+
+R$ 835.000,00
+
+(Contrato de licitação) Contrato N°
+116/2026, Processo Licitatório N°
+28/07/2026
+071/2026, Pregão /Eletrônico 027/2026 Taquarituba SP
+
+R$ 710.000,00
+
+(Ata de Registro de Preços) 071/2026 Campestre MG
+
+R$753.000,00
+
+(Cotação Própria) Grupo Icavel Veículos
+02/07/2026
+LTDA
+
+R$675.500,00
+
+(Cotação Própria) Mascarello
+Carrocerias e Ônibus LTDA
+
+30/06/2026
+
+02/07/2026
+
+R$770.000,00
+
+(Cotação Própria) Rodo Service - Volare 28/07/2026
+
+R$528.000,00
+
+(Cotação Própria) Possoli Caminhões
+LTDA
+
+10/07/2026
+
+R$540.000,00
+
+(Cotação Própria) Idisa Veículos LTDA
+
+13/07/2026
+
+R$545.425,00
+
+(Registro de preços, pregão) Contrato de
+registro de preços n° 008/2026 Consórcio Intermunicipal Multifinalitário 14/04/2026
+da Microrregião do Circuito das Águas
+(CIMAG)
+
+Caminhão 4x2
+
+5. PARCELAMENTO DO OBJETO
+5.1. A contratação será parcelada em quatro itens, correspondentes às diferentes
+categorias de veículos que compõem a solução:
+I – caminhão com caçamba basculante, com duas unidades;
+II – caminhão com equipamento Roll On Roll Off, com uma unidade;
+III – ônibus urbano acessível, com uma unidade; e
+IV – caminhão 4x2 no chassi, com uma unidade.
+5.2. O parcelamento justifica-se pela diversidade técnica e funcional dos veículos,
+que pertencem a segmentos distintos do mercado e podem ser fornecidos por empresas
+especializadas diferentes. A reunião de todos os objetos em lote único poderia restringir a
+participação de fornecedores, reduzir a competitividade e dificultar a obtenção da proposta
+mais vantajosa.
+5.3. O julgamento e a adjudicação serão realizados individualmente por item,
+permitindo que os licitantes apresentem propostas somente para os veículos que estejam
+aptos a fornecer. Essa modelagem também reduz o risco de insucesso integral da
+contratação e facilita o acompanhamento da entrega, do recebimento, da garantia e da
+assistência técnica.
+5.4. Os dois caminhões com caçamba basculante permanecerão reunidos no mesmo
+item por possuírem especificações e destinação equivalentes, preservando a padronização
+e a possibilidade de obtenção de economia de escala.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+44
+
+255
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 11 de 18)
+
+5.5. Conclui-se que o parcelamento em quatro itens tecnicamente homogêneos é
+técnica e economicamente adequado, amplia a competitividade e favorece a seleção da
+proposta mais vantajosa para cada categoria de veículo.
+6. SUSTENTABILIDADE
+6.1. A contratação observará critérios de sustentabilidade ambiental durante o
+fornecimento, a operação, a manutenção e o desfazimento dos veículos, em conformidade
+com os arts. 361 a 365 do Decreto Estadual nº 10.086/2022.
+6.2. Os veículos movidos a diesel deverão atender aos limites vigentes de emissão
+de poluentes e de ruído, conforme a legislação ambiental aplicável na data de sua entrega.
+6.3. Os veículos deverão possuir consumo de combustível compatível com sua
+capacidade e finalidade, materiais resistentes e duráveis, disponibilidade de peças de
+reposição e condições adequadas para realização de manutenção preventiva, contribuindo
+para o prolongamento da vida útil e a redução de paralisações e resíduos.
+6.4. As embalagens utilizadas no transporte de peças, componentes e acessórios
+deverão possuir volume compatível com a proteção necessária e ser produzidas,
+preferencialmente, com materiais recicláveis.
+6.5. A contratada deverá fornecer orientações sobre condução econômica,
+manutenção preventiva, prevenção de vazamentos e destinação ambientalmente
+adequada dos componentes e consumíveis.
+6.6. A contratada deverá apresentar declaração de atendimento e responsabilização
+pela logística reversa, assegurando a destinação ambientalmente adequada de pneus,
+baterias, óleos lubrificantes, filtros, embalagens e demais componentes pós-consumo, na
+proporção dos bens fornecidos à Administração. Essa responsabilidade está prevista
+expressamente no art. 364 do Decreto Estadual nº 10.086/2022.
+7 CONTRATAÇÃO DE MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE
+7.1. Não será adotada participação exclusiva de microempresas e empresas de
+pequeno porte, uma vez que o valor estimado de cada item ultrapassa R$ 80.000,00
+(oitenta mil reais).
+7.2. Os itens referentes ao caminhão Roll On Roll Off, ao ônibus urbano acessível e
+ao caminhão 4x2 no chassi são compostos por uma única unidade, não sendo
+materialmente divisíveis para fins de reserva de cota.
+7.3. A criação de itens separados com especificações idênticas e apenas uma
+unidade em cada grupo poderia comprometer a economia de escala, gerar preços distintos
+para bens equivalentes e dificultar a padronização do fornecimento, da garantia e da
+assistência técnica.
+7.4. O afastamento da cota reservada fundamenta-se na inviabilidade de
+fracionamento dos quantitativos e na possibilidade de prejuízo à economicidade e ao
+conjunto da contratação, nos termos do art. 49, inciso III, da Lei Complementar Federal nº
+123/2006 e do art. 120, inciso II e § 1º, do Decreto Estadual nº 10.086/2022.
+7.5. Permanecem assegurados às microempresas e empresas de pequeno porte os
+demais benefícios previstos na Lei Complementar Federal nº 123/2006 e na Lei Federal nº
+14.133/2021, inclusive o tratamento favorecido relacionado à regularidade fiscal e
+trabalhista e aos critérios de desempate, desde que atendidos os requisitos legais.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+45
+
+256
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 12 de 18)
+
+8 CLASSIFICAÇÃO DOS BENS E SERVIÇOS COMUNS
+8.1. Os objetos dessa licitação são classificados como bens comuns pois possuem
+especificações usuais de mercado e padrões de qualidade definidas em edital, conforme
+estabelece o inciso XIII do art. 6º da Lei Federal n.º 14.133, de 2021.
+9. DO LOCAL E DO PRAZO DA ENTREGA, E DOS CRITÉRIOS DE ACEITAÇÃO DO
+OBJETO.
+9.1. O prazo de entrega dos bens é de 90 dias corridos, contados do recebimento da
+ordem de fornecimento pelo contratante ou instrumento equivalente em remessa única, no
+endereço indicado no Anexo VI deste edital.
+9.2. Os bens serão recebidos provisoriamente no prazo de 90 dias corridos, pelo(a)
+responsável pelo acompanhamento e fiscalização do contrato, para efeito de posterior
+verificação de sua conformidade com as especificações constantes neste Termo de
+Referência e na proposta.
+9.3. O veículo deverá ser entregue devidamente plotado de acordo com a arte
+realizada pelo órgão oficial do Governo do Estado do Paraná e do Instituto Água e Terra.
+9.4 Os bens poderão ser rejeitados, no todo ou em parte, quando em desacordo com
+as especificações constantes neste Termo de Referência e na proposta, devendo ser
+substituídos no prazo de 30 dias corridos, a contar da notificação do contratado, às suas
+custas, sem prejuízo da aplicação das penalidades.
+9.5 Os bens serão recebidos definitivamente no prazo de 30 dias corridos, contados
+do recebimento provisório, após a verificação da qualidade e quantidade do material e
+consequente aceitação mediante termo circunstanciado.
+9.5.1 Na hipótese de a verificação a que se refere o subitem anterior não ser
+procedida dentro do prazo fixado, reputar-se-á como realizada, consumando-se o
+recebimento definitivo no dia do esgotamento do prazo.
+9.6 O recebimento provisório ou definitivo do objeto não exclui a responsabilidade do
+contratado pelos prejuízos resultantes da incorreta execução do contrato.
+9.7 O Contratado deverá ter disponibilidade e capacidade de entregar o objeto nos
+endereços relacionados a seguir, conforme as condições e as necessidades do licitante:
+• Município de Ivaiporã - Secretaria de Meio Ambiente e Serviços Urbanos Rua Lorena,
+s/n - Jardim Ouro Preto. CEP: 86870-452. Lago Jardim Botânico.
+• Município de Cascavel - Rua Di Cavalcanti 141, Country, Cascavel - Ecoponto Manaus CEP: 85813-280.
+• Município de Marechal Cândido Rondon - Pátio de Máquinas da Secretaria de
+Agricultura, Pecuária e Desenvolvimento Sustentável, anexo ao Parque de Exposições Rua Ceará, 1499, Centro - CEP: 85960-122.
+9.8 Os critérios para o recebimento estão especificados no item 7 do Anexo VII
+(minuta do contrato).
+10. OBRIGAÇÕES DO CONTRATADO E DO CONTRATANTE
+10.1 São obrigações do Contratado:
+10.1.1 efetuar a entrega do objeto em perfeitas condições, conforme especificações,
+prazo e local constantes no edital e seus anexos, acompanhado da respectiva nota fiscal,
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+46
+
+257
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 13 de 18)
+
+na qual constarão as indicações referentes à: marca, fabricante, modelo, procedência e
+prazo de garantia ou validade, e acompanhado do manual do usuário, com uma versão em
+português e da relação da rede de assistência técnica autorizada, quando cabível;
+10.1.2 responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com
+os artigos 12, 13 e 17 a 27, do Código de Defesa do Consumidor (Lei n.º 8.078, de 1990);
+10.1.3 substituir, reparar ou corrigir, às suas expensas, no prazo fixado no termo de
+referência, o objeto com avarias ou defeitos;
+10.1.4 comunicar ao Contratante, no prazo máximo de 24 (vinte e quatro) horas que
+antecede a data da entrega, os motivos que impossibilitem o cumprimento do prazo
+previsto, com a devida comprovação;
+10.1.5 indicar preposto para representá-lo durante a execução do contrato, e manter
+comunicação com representante da Administração para a gestão do contrato;
+10.1.6 manter durante toda a vigência do contrato, em compatibilidade com as
+obrigações assumidas, todas as condições de habilitação e qualificação exigidas na
+licitação;
+10.1.7 manter atualizado os seus dados no Portal Nacional de Contratações Públicas
+(PNCP) e no Cadastro Unificado de Fornecedores do Estado do Paraná, conforme
+legislação vigente;
+10.1.8 guardar sigilo sobre todas as informações obtidas em decorrência do
+cumprimento do contrato;
+10.1.9 arcar com o ônus decorrente de eventual equívoco no dimensionamento dos
+quantitativos de sua proposta, devendo complementá-los, caso o previsto inicialmente em
+sua proposta não seja satisfatório para o atendimento ao objeto da licitação, exceto quando
+houver:
+10.1.9.1 alteração qualitativa do projeto ou de suas especificações pela
+Administração;
+10.1.9.2 retardamento na expedição da ordem de execução do serviço ou
+autorização de fornecimento, interrupção da execução do contrato ou diminuição do ritmo
+do trabalho, por ordem e no interesse da Administração;
+10.1.9.3 aumento das quantidades inicialmente previstas no contrato, nos limites
+permitidos pela Lei Federal n.º 14.133, de 2021.
+10.2 São obrigações do Contratante:
+10.2.1 receber o objeto no prazo e condições estabelecidas neste edital e seus
+anexos;
+10.2.2 exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de
+acordo com as cláusulas contratuais e os termos de sua proposta;
+10.2.3 verificar minuciosamente, no prazo fixado, a conformidade do objeto recebido
+provisoriamente, com as especificações constantes do edital e da proposta, para fins de
+aceitação e recebimento definitivo;
+10.2.4 comunicar ao Contratado, por escrito, as imperfeições, falhas ou
+irregularidades verificadas, fixando prazo para a sua correção;
+10.2.5 acompanhar e fiscalizar o cumprimento das obrigações do Contratado,
+através de comissão ou de servidores especialmente designados;
+10.2.6 efetuar o pagamento ao Contratado no valor correspondente ao fornecimento
+do objeto, no prazo e forma estabelecidos neste edital e seus anexos;
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+47
+
+258
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 14 de 18)
+
+10.2.7 efetuar as eventuais retenções tributárias devidas sobre o valor da nota fiscal
+e fatura fornecida pelo Contratado, no que couber;
+10.2.8 emitir decisão sobre as solicitações e reclamações relacionadas à execução
+do contrato, ressalvados requerimentos manifestamente impertinentes, meramente
+protelatórios ou de nenhum interesse para a boa execução do contrato;
+10.2.9 ressarcir o contratado, nos casos de extinção de contrato por culpa exclusiva
+da Administração, pelos prejuízos regularmente comprovados que houver sofrido, além de
+devolver a garantia, quando houver, e efetuar os pagamentos devidos pela execução do
+contrato até a data de extinção e pelo custo de eventual desmobilização;
+10.2.10 adotar providências necessárias para a apuração das infrações
+administrativas, quando se constatar irregularidade que configure dano à Administração,
+além de remeter cópias dos documentos cabíveis ao Ministério Público competente, para a
+apuração dos ilícitos de sua competência;
+10.2.11 prestar as informações e os esclarecimentos que venham a ser solicitados
+pelo Contratado.
+11. FORMA DE PAGAMENTO
+11.1 O pagamento de cada fatura deverá ser realizada em um prazo não superior a
+30 (trinta) dias contados a partir do atesto da Nota Fiscal, após comprovado o adimplemento
+do Contratado em todas as suas obrigações, já deduzidas as glosas e notas de débitos e
+mediante verificação do Certificado de Regularidade Fiscal (CRF), emitido por meio do
+Sistema de Gestão de Materiais, Obras e Serviços – GMS, destinado a comprovar a
+regularidade com os Fiscos Federal, Estadual (inclusive do Estado do Paraná para licitantes
+sediados em outro Estado da Federação) e Municipal, com o FGTS, INSS e negativa de
+débitos trabalhistas (CNDT), observadas as disposições do Termo de Referência.
+11.2 Nenhum pagamento será efetuado sem a apresentação dos documentos
+exigidos, bem como enquanto não forem sanadas irregularidades eventualmente
+constatadas na nota fiscal, no fornecimento dos bens ou no cumprimento de obrigações
+contratuais.
+11.2.1 Os pagamentos ficarão condicionados à prévia informação pelo credor, dos
+dados da conta-corrente junto à instituição financeira Contratada pelo Estado, conforme o
+disposto no Decreto n.º 4.505, de 2016, ressalvadas as exceções previstas no mesmo
+diploma legal.
+11.3 O prazo estabelecido no item 11.1 ficará suspenso na hipótese prevista no item
+12.4.1 das Condições Gerais do Pregão.
+11.3.1. Decorrido o prazo de adimplemento da multa, caso esta não tenha sido paga,
+os valores serão descontados da fatura apresentada.
+11.4 As notas fiscais devem ser emitidas em nome do Instituto Água e Terra, CNPJ
+nº 68.596.162/0001-78,
+Logradouro: Rua Desembargador Motta, 3384.
+CEP: 80430-050, Curitiba/PR.
+A/C do Sr. Wagner Luiz Rodrigues
+Órgão/Entidade Avaliador: IAT/DIAFI.
+Fone: (41) 3304-7085 E-mail: wagnerluiz@iat.pr.gov.br
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+48
+
+259
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 15 de 18)
+
+constando número da licitação, lote/item e validado dos produtos, para fins de
+rastreabilidade em estoque.
+11.5 Nos casos de eventuais atrasos de pagamento, desde que o Contratado não
+tenha concorrido, de alguma forma, para tanto, fica convencionado que a taxa de
+compensação financeira devida pela Contratante, entre a data do vencimento e o efetivo
+adimplemento da parcela, é calculada mediante a aplicação da seguinte fórmula:
+EM = I x N x VP, sendo:
+EM = Encargos moratórios;
+N = Número de dias entre a data prevista para o pagamento e a do efetivo pagamento;
+VP = Valor da parcela a ser paga.
+I = Índice de compensação financeira = 0,00016438, assim apurado:
+
+I = (TX)
+
+I = (6/100)
+365
+
+I = 0,00016438
+TX = Percentual da taxa anual = 6%.
+
+12. CRITÉRIOS DE SELEÇÃO DO FORNECEDOR E REQUISITOS DE CONTRATAÇÃO
+12.1 As exigências de habilitação jurídica e de regularidade fiscal e trabalhista são
+as usuais para a generalidade dos objetos, conforme disciplinado no edital.
+12.2 Os critérios de qualificação econômico-financeira a serem atendidos pelo
+fornecedor estão previstos no edital.
+12.3 Os critérios de qualificação técnica a serem atendidos pelo fornecedor serão
+aqueles estabelecidos no Anexo II deste edital:
+12.4. Os critérios de aceitabilidade de preços serão:
+12.4.1. Valor máximo global do lote 1 – Caminhão caçamba basculante (2 unidades)
+– R$1.785.333,34.
+Valor máximo global do lote 2 – Caminhão Roll On Roll Off – R$ 781.877,00
+Valor máximo global do lote 3 – Ônibus – R$ 732 833,33
+Valor máximo global do lote 4 – Caminhão 4x2 – R$ 537 808,33
+12.4.2 Valores unitários: conforme planilha de composição de preços anexa ao edital.
+12.5 O critério de julgamento da proposta está definido no item 2 das Condições
+Específicas do Pregão.
+12.6 As regras de desempate entre propostas são as discriminadas no edital.
+13 ALTERAÇÃO SUBJETIVA
+13.1 É admissível a continuidade do contrato administrativo quando houver fusão,
+cisão ou incorporação do Contratado com outra pessoa jurídica, desde que:
+a) sejam observados pela nova pessoa jurídica todos os requisitos de habilitação exigidos
+na licitação original;
+b) sejam mantidas as demais cláusulas e condições do contrato; e
+c) não haja prejuízo à execução do objeto pactuado e haja anuência expressa da
+Administração à continuidade do contrato.
+13.2 A alteração subjetiva a que se refere o item 13.1 deverá ser formalizada por
+termo aditivo ao contrato.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+49
+
+260
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 16 de 18)
+
+14.SUBCONTRATAÇÃO
+14.1 É vedada a subcontratação de pessoa física ou jurídica, se aquela ou os
+dirigentes desta mantiverem vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público
+que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou
+se deles forem cônjuge, companheiro ou parente em linha reta, colateral, ou por afinidade,
+até o terceiro grau.
+15. DA GARANTIA DE EXECUÇÃO
+15.1. Não haverá exigência de garantia contratual da execução, considerando que o
+objeto consiste na aquisição de veículos com entrega determinada, fiscalização pela
+Administração e pagamento condicionado ao recebimento definitivo.
+15.2. Os riscos de inadimplemento serão mitigados mediante a verificação da
+conformidade dos veículos, o recebimento provisório e definitivo, a aplicação das sanções
+previstas no edital e no contrato e a exigência de garantia e assistência técnica dos bens.
+15.3. A exigência de garantia de execução poderia representar custo adicional aos
+licitantes e refletir nos preços das propostas, sem benefício proporcional aos riscos
+identificados nesta contratação.
+16. DA GARANTIA CONTRATUAL DOS BENS
+16.1. Os veículos deverão possuir garantia contratual mínima de 12 (doze) meses,
+contada do recebimento definitivo, sem prejuízo da garantia legal e de prazo superior
+oferecido pelo fabricante.
+16.1.1. Para o ônibus urbano, a garantia contratual do conjunto denominado trem de
+força será de, no mínimo, 24 (vinte e quatro) meses, contado a partir do primeiro dia útil
+subsequente ao término da garantia legal, ou pelo prazo fornecido pelo fabricante, se
+superior.
+16.1.2. A exigência de garantia contratual justifica-se pelo elevado valor dos veículos,
+por sua natureza permanente e por sua relevância para a continuidade das atividades de
+coleta, transporte e manejo de resíduos sólidos nos municípios beneficiários.
+16.2. A garantia será prestada com a finalidade de manter os veículos em perfeitas
+condições de uso, funcionamento e segurança, sem qualquer ônus ou custo adicional para
+o Contratante ou para os municípios beneficiários.
+16.3. A garantia abrangerá a realização da manutenção corretiva pelo próprio
+Contratado ou por assistência técnica autorizada, de acordo com as especificações e
+normas técnicas do fabricante.
+16.4. Entende-se por manutenção corretiva aquela destinada à correção dos vícios
+ou defeitos apresentados pelos veículos, compreendendo o diagnóstico, a substituição de
+peças e componentes e a realização dos ajustes, reparos e correções necessários.
+16.5. As peças ou componentes que apresentarem vício ou defeito durante o período
+de garantia deverão ser substituídos por outros novos, de primeiro uso, originais ou
+homologados pelo fabricante, com padrões de qualidade e desempenho iguais ou
+superiores aos utilizados na fabricação do veículo.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+50
+
+261
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 17 de 18)
+
+16.6. Após a notificação, o Contratado deverá iniciar o atendimento em até 5 (cinco)
+dias úteis e concluir a reparação ou a substituição necessária no prazo máximo de 15
+(quinze) dias úteis, contado da data em que o veículo for disponibilizado para atendimento
+ou retirado pelo Contratado ou pela assistência técnica autorizada.
+16.7. O prazo para conclusão do atendimento poderá ser prorrogado uma única vez,
+por igual período, mediante solicitação escrita e tecnicamente justificada do Contratado,
+desde que aceita pelo Contratante.
+16.8. Caso a prorrogação resulte na indisponibilidade do veículo e comprometa a
+continuidade das atividades municipais, o Contratado deverá disponibilizar veículo
+equivalente, com especificações iguais ou superiores, para utilização provisória durante a
+execução dos reparos.
+16.9. Decorrido o prazo estabelecido sem o atendimento da solicitação ou a
+apresentação de justificativa aceita pelo Contratante, este poderá contratar empresa
+diversa para executar os reparos, ajustes ou substituições necessários e exigir do
+Contratado o reembolso dos respectivos custos, sem prejuízo da aplicação das penalidades
+cabíveis e sem perda da garantia.
+16.10. Todos os custos referentes à mão de obra, às peças, aos componentes, ao
+deslocamento da equipe técnica, à remoção e ao transporte dos veículos cobertos pela
+garantia serão de responsabilidade do Contratado.
+16.11. A garantia legal e a garantia contratual possuem prazos de vigência próprios
+e desvinculados do prazo do contrato, permitindo a fiscalização e a aplicação de
+penalidades pelo descumprimento de suas condições mesmo após o encerramento da
+vigência contratual.
+
+17. DA VIGÊNCIA
+17.1. O contrato a ser firmado terá vigência de 12 (doze) meses, podendo ser
+prorrogado por meio de Termo Aditivo, por um ou mais períodos, desde que satisfeitos os
+requisitos dos artigos 106 e 107 da Lei Federal n.º 14.133/2021.
+18. DO REAJUSTAMENTO.
+18.1 A periodicidade de reajuste do valor deste contrato será anual, conforme
+disposto
+na Lei Federal n.º 10.192, de 2001, utilizando-se o índice Nacional de Preços ao
+Consumidor Amplo.
+18.1.1. A data-base do reajuste será vinculada à data do orçamento estimado.
+18.1.2. O reajuste será concedido mediante simples apostila, conforme dispõe o art.
+136 da Lei Federal n.º 14.133, de 2021.
+18.2 Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será
+contado a partir do último reajuste.
+18.3. Não serão admitidos apostilamentos com efeitos financeiros retroativos à data
+da sua assinatura.
+18.4. A concessão de reajustes não pagos na época oportuna será apurada por
+procedimento próprio.
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+51
+
+262
+
+7
+
+34
+
+Protocolo n° 26.773.240-0 – TERMO DE REFERÊNCIA (página 18 de 18)
+
+19. DOS RECURSOS
+19.1 As despesas decorrentes da presente contratação correrão à conta de recursos
+específicos consignados no Orçamento Geral do Estado deste exercício, na dotação abaixo
+discriminada:
+Gestão/Unidade: Conforme indicado na Declaração Orçamentária;
+Fonte de Recursos: Conforme indicado na Declaração Orçamentária;
+Programa de Trabalho: Conforme indicado na Declaração Orçamentária;
+Elemento de Despesa: Conforme indicado na Declaração Orçamentária.
+20. SANÇÕES ADMINISTRATIVAS
+O licitante e o contratado que incorram em infrações sujeitam-se às sanções
+administrativas previstas no art. 156 da Lei Federal n.º 14.133, de 2021 e nos arts. 193 ao
+227 do Decreto n.º 10.086, de 17 de janeiro 2022, sem prejuízo de eventuais implicações
+penais nos termos do que prevê o Capítulo II-B do Título XI do Código Penal.
+21. DECRETO ESTADUAL N.º 10.086, de 2022.
+Os servidores que subscrevem este Termo de Referência atestam que observaram
+integralmente a regulamentação estabelecida pelo Decreto n.º 10.086, de 2022 e as
+orientações constantes da Minuta Padronizada aprovada pelo Procurador-Geral do Estado
+do Paraná.
+Assinado e data eletronicamente
+Rodrigo Duwe
+Engenheiro Químico
+Agente Profissional
+
+Vera Solange Carpen
+Chefe de Divisão de Resíduos Sólidos
+
+Carlos Alberto Galerani
+Gerente de Saneamento
+
+Roberto Machado Correa
+Diretor de Saneamento Ambiental e
+Recursos Hídricos
+
+Rua Santo Antônio, 239 | Rebouças | Curitiba/PR | CEP 80230.120
+
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55. Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em:
+03/11/2026 16:48. Demais assinaturas na folha 51a. A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: c0055a92f259ca95f272918dce21e540
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+51a
+
+263
+
+7
+
+34
+
+Documento: 06Termo_de_referencia_veiculo.pdf.
+Assinatura Avançada realizada por: Carlos Alberto Galerani (XXX.207.689-XX) em 03/11/2026 16:55 Local: IAT/DISAR/GESA/DRS, Rodrigo Duwe
+(XXX.660.749-XX) em 04/11/2026 09:16 Local: IAT/DISAR/GESA/DRS, Vera Solange Carpen (XXX.841.309-XX) em 04/11/2026 11:16 Local:
+IAT/DISAR/GESA/DRS.
+Inserido ao protocolo 26.773.240-0 por: Vera Solange Carpen em: 03/11/2026 16:48.
+
+Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021.
+A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código:
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo 26.773.240-0
+por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste documento pode ser
+validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+264
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 13 de 31)
+
+ANEXO II
+DOCUMENTOS DE HABILITAÇÃO
+1. O licitante convocado para apresentar os documentos de habilitação, deverá entregar, no prazo máximo de 02
+(duas) horas, a contar da notificação, os documentos de habilitação, os quais devem ser enviados por processo
+eletrônico de comunicação à distância conforme estabelecido no presente Edital:
+1.1 Todos os licitantes deverão estar registrados no sistema de registro cadastral unificado disponível no Portal
+Nacional de Contratações Públicas (PNCP), para efeito de cadastro unificado de licitantes.
+1.2 DOCUMENTOS DE HABILITAÇÃO JURÍDICA: Cédula de Identidade, no caso de pessoa física.
+Registro comercial, no caso de empresa individual. Ato constitutivo, estatuto ou contrato social em vigor,
+devidamente registrado, em se tratando de sociedades comerciais e, no caso de sociedades por ações,
+acompanhado de documentos de eleição de seus administradores. Inscrição do ato constitutivo, no caso de
+sociedades civis, acompanhada de ato formal de designação de diretoria em exercício. Decreto de autorização, em
+se tratando de empresa ou sociedade estrangeira em funcionamento no País. Procuração do representante do
+licitante no pregão, se for o caso.
+1.3 DOCUMENTOS DE HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA: Prova de inscrição no
+Cadastro de Pessoas Físicas (CPF) ou no Cadastro Nacional de Pessoas Jurídicas (CNPJ); Prova de inscrição no
+cadastro de contribuintes estadual e/ou municipal, se houver, relativo ao domicílio ou sede do licitante, pertinente
+ao seu ramo de atividade e compatível com o objeto contratual; Certificado de regularidade do FGTS, emitido
+pela Caixa Econômica Federal; Certidões de regularidade com a Fazenda Federal (Certidão Conjunta de Débitos
+relativos a Tributos Federais e à Dívida Ativa da União e Certidão relativa a Contribuições Previdenciárias);
+Fazenda Estadual (inclusive do Estado do Paraná paro licitantes sediados em outro Estado da Federação); e
+Fazenda Municipal; e Certidão Negativa de Débitos Trabalhistas (CNDT), instituída pela Lei Federal n.º
+12.440/2011; Declaração do cumprimento do disposto no inciso XXXIII do art. 7º da Constituição Federal.
+1.4 DOCUMENTOS DE HABILITAÇÃO ECONÔMICO-FINANCEIRA:
+1.4.1 O fornecedor deverá encaminhar:
+1.4.1.1 balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos 2
+(dois) últimos exercícios sociais, que comprovem a boa situação financeira da empresa, vedada a sua substituição
+por balancetes ou balanços provisórios, podendo ser atualizados por índices oficiais quando encerrado há mais de
+3 (três) meses da data de apresentação da proposta;
+1.4.1.2 para pessoa jurídica, certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do
+licitante;
+1.4.1.3 os documentos exigidos no item 1.4.1.1 serão limitados ao último exercício no caso de a pessoa jurídica
+ter sido constituída há menos de 2 (dois) anos.
+1.4.1.3.1 as empresas criadas no exercício financeiro da licitação deverão atender a todas as exigências da
+habilitação e ficarão autorizadas a substituir os demonstrativos contábeis pelo balanço de abertura.
+1.4.1.4 a comprovação da situação financeira da empresa será constatada mediante obtenção de índices de
+Liquidez Geral (LG), Solvência Geral (SG) e Liquidez Corrente (LC), resultantes da aplicação das fórmulas:
+Ativo Circulante + Realizável a Longo Prazo
+LG = ---------------------------------------------------------;
+Passivo Circulante + Passivo Não Circulante
+Ativo Total
+SG = ----------------------------------------------------------;
+Passivo Circulante + Passivo Não Circulante
+Ativo Circulante
+LC = -----------------------; e
+Passivo Circulante
+1.4.1.5 As empresas, cadastradas ou não no Portal Nacional de Contratações Pública (PNCP), deverão apresentar
+resultado: superior ou igual a 0,5 (cinco décimos) no índice de Liquidez Geral (LG); superior ou igual a 0,5
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+265
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 14 de 31)
+
+(cinco décimos) no índice de Solvência Geral (SG); superior ou igual a 0,5 (cinco décimos) no índice de Liquidez
+Corrente (LC).
+1.4.1.6 As empresas DEVERÃO APRESENTAR OS ÍNDICES JÁ CALCULADOS, com assinatura do contador
+e do representante legal da empresa, que serão analisados com base no balanço apresentado.
+1.4.1.7 As empresas deverão comprovar capital social ou patrimônio líquido mínimo de 10% do valor estimado
+da contratação ou item pertinente.
+1.5 DOCUMENTOS DE QUALIFICAÇÃO TÉCNICA:
+1.5.1 1 (um) ou mais atestados de capacidade técnica fornecido(s) por pessoa jurídica de direito público ou
+privado, que comprove(m) a aptidão do licitante para desempenho de atividade pertinente e compatível em
+características, quantidades e prazos com o(s) lote(s) arrematado(s).
+1.5.1.1 Para fins de comprovação da capacidade técnica, serão considerados compatíveis os fornecimentos
+anteriores de veículos pertencentes à mesma categoria ou de características técnicas e operacionais semelhantes
+às do objeto licitado, não sendo exigida identidade de marca, modelo, potência, configuração ou implemento.
+1.5.1.2 Considerando os quantitativos reduzidos previstos para cada lote, não será exigido quantitativo mínimo de
+fornecimento anterior, sendo suficiente a comprovação de experiência compatível com a natureza do objeto.
+1.5.1.3 Será admitido o somatório de atestados de capacidade técnica, quando necessário à demonstração da
+experiência da licitante.
+1.5.1.4 A Administração poderá realizar diligências para verificar a autenticidade dos atestados e esclarecer
+informações relativas ao objeto fornecido, observadas as disposições da Lei Federal nº 14.133/2021.
+1.6 DECLARAÇÃO DE INEXISTÊNCIA DE FATO IMPEDITIVO, NÃO UTILIZAÇÃO DE MÃO DE
+OBRA DE MENORES, DECLARAÇÃO DE ATENDIMENTO À LOGÍSTICA REVERSA DOS
+PRODUTOS E DECLARAÇÃO DE RESERVA DE CARGOS (Anexo V).
+1.7 COMPROVANTE DA CONDIÇÃO DE ME OU EPP, se for o caso: Certidão Simplificada original da
+Junta Comercial da sede do licitante ou documento equivalente, além de Declaração escrita sob as penas da lei,
+de que cumpre os requisitos legais de qualificação da condição de microempresa, de empresa de pequeno porte
+ou microempreendedor individual, estando apto a usufruir dos benefícios previstos nos art. 42 a art. 49 da Lei
+Complementar Federal n.º 123, de 2006 (ANEXO VIII), bem como o Demonstrativo de Resultado do Exercício
+– DRE, a que se refere a Resolução n.º 1.418, de 2012, de Conselho Federal de Contabilidade – CFC, ou outra
+norma que vier a substituir (art. 12, parágrafo único, do Decreto Estadual n.º 2.474, de 2015).
+1.7.1 De acordo com o art. 43, §1°, da Lei Complementar Federal n° 123, de 2006, havendo alguma restrição na
+comprovação da regularidade fiscal e trabalhista das microempresas, empresas de pequeno porte ou
+microempreendedor individual, será assegurado o prazo de 5 (cinco) dias úteis, cujo termo inicial corresponderá
+ao momento em que o proponente for declarado vencedor do certame, prorrogável por igual período, para a
+regularização da documentação, pagamento ou parcelamento do débito e emissão de eventuais certidões
+negativas ou positivas com efeito de certidão negativa.
+1.7.1.1 A prorrogação do prazo previsto no item anterior deverá ser concedida pela Administração sempre que
+requerida pelo licitante, salvo na hipótese de urgência da contratação, devidamente justificada.
+1.8 A não-regularização da documentação, no prazo previsto no parágrafo anterior, implicará na decadência do
+direito à contratação, sem prejuízo das sanções previstas no art. 156 da Lei Federal n.º 14.133, de 2021, sendo
+facultado ao órgão ou entidade responsável pelo processo licitatório convocar os licitantes remanescentes, na
+ordem de classificação, ou revogar a licitação.
+1 . 9 N a h i p ó t e s e d o i t e m 1 . 7 . 1 , a s microempresas, as empresas de pequeno porte e os
+microempreendedores individuais deverão apresentar toda a documentação exigida para efeito de comprovação
+de regularidade fiscal e trabalhista, mesmo que esta apresente alguma restrição.
+1.10 Eventuais informações/certidões vencidas no registro cadastral deverão ser supridas pela apresentação do
+respectivo documento atualizado.
+1.11 Todos os documentos apresentados deverão identificar o licitante, com a indicação do nome empresarial e o
+CNPJ da matriz, quando o licitante for a matriz, ou da filial, quando o licitante for a filial (salvo para os
+documentos que são emitidos apenas em nome da matriz). Quando a proposta for apresentada pela MATRIZ, e o
+fornecimento for através de sua filial, o CNPJ da filial deverá constar da proposta.
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+266
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+34
+
+– EDITAL (página 15 de 31)
+
+Pregão Eletrônico n° 1788/2026
+
+ANEXO III
+MODELO DE DESCRITIVO DA PROPOSTA DE PREÇOS
+PREGÃO ELETRÔNICO N° 1788 Ano: 2026
+DADOS DO FORNECEDOR
+Fornecedor:
+CNPJ/CPF:
+Inscrição Estadual:
+Endereço:
+Bairro:
+CEP:
+Cidade:
+Estado:
+Telefone:
+Fax:
+e-mail:
+Banco: 001 – Banco do Brasil
+Agência:
+Conta-corrente:
+Constitui objeto desta licitação: Aquisição de veículos automotores novos, compreendendo caminhões e ônibus,
+destinados ao atendimento das demandas operacionais relacionadas à coleta, ao transporte e ao manejo de
+resíduos sólidos nos Municípios de Cascavel, Ivaiporã e Marechal Cândido Rondon, para atender ao IAT.
+1. Especificações técnicas:
+Lote
+
+Descrição
+
+Valor
+Valor
+Valor Total
+Valor Total Alíquota %
+Quantidade Unitário
+Unitário s/
+Bruto
+s/ ICMS
+ICMS
+Bruto
+ICMS
+
+Caminhão caçamba basculante - Veículo Novo.
+Fabricação/Modelo mínimo 2025/2026. Mínima Potência
+efetiva líquida 290 CV. 8 marchas à frente. Tração 6x4.
+Combustível Diesel. Capacidade admissível sobre o eixo
+traseiro 17.000 kg. Peso bruto total homologado 23.000 Kg.
+Distância entre eixos dianteiros e traseiros, compatível para
+a instalação a caçamba basculante. 3 eixos. Direção tipo
+hidráulica. Cabine simples com ar-condicionado e rádio.
+1
+2 unidades
+Espelhos externos com braços fixados à cabine. Macaco
+hidráulico tipo garrafa, compatível com o veículo. Kit de
+ferramentas Exigido por lei e normas do CONTRAN.
+Caçamba basculante com capacidade para 12 m³. Costelas
+com reforços nas laterais. Escada de acesso lateral. Suporte
+de estepe frontal. Tampa traseira com pinos e buchas
+reforçadas. Para-choque traseiro homologado CONTRAN.
+Faixas refletivas e caixa de ferramentas. - Para Ivaiporã/PR
+
+R$
+
+R$
+
+R$
+
+R$
+
+%
+
+2
+
+Caminhão Roll On Roll Off - Veículo Novo. Tipo:
+Caminhão
+equipamento
+rool
+on
+roll
+off
+;
+Fabricação/Modelo: corrente ou superior. Cabine: para no
+mínimo 02 (dois) ocupantes; tração 6x4; motorádiesel;
+potência mínima de 300 CV; direção hidráulica;
+capacidade: tração mínimapara23.000 Kg; incluso:
+equipamento roll on roll off compatível com caminhão
+6x4deaté23 toneladas de PBT, capacidade para operação de
+caçambas estacionarias de no mínimo 40m³, modelo:
+metálico tipo roll on roll off, padrão nacional; sistema: com
+1 unidade
+braços basculantes, guias de roletes, trava de caçamba,
+sistema hidráulico completo com bomba, comandos, pistões
+e reservatório, acionamento por tomada de força do
+caminhão e válvula de segurança. Estrutura: em aço de alta
+resistência e possuir acabamento anticorrosivo; sistema de
+suspensão: pneumática ou mecânica forçada; sistema de
+freios: ar com ABS; peso bruto total (PBT) até 23.000kg,
+sistema de eixo: contar com três eixos, sendo um dianteiro
+de direção e dois traseiros contração, ambos com rodagem
+dupla. – Para Cascavel/PR
+
+R$
+
+R$
+
+R$
+
+R$
+
+%
+
+3
+
+Ônibus - Equipamento Novo. Tipo Attack 10/V10L Urbano,
+31 lugares (com 01 ppd). Sem Ar Condicionado. Motor
+Cummins 175 cv, PBT de 10.000 kg, garantia de 2 anos 1 unidade
+(trem de força), câmbio 6 marchas, freio pneumático com
+ABS, porta urbana duas folhas (dianteira e traseira) com
+
+R$
+
+R$
+
+R$
+
+R$
+
+%
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+267
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+34
+
+– EDITAL (página 16 de 31)
+
+Pregão Eletrônico n° 1788/2026
+
+sistema door brake, janela de vidros móveis, poltrona do
+motorista com amortecimento hidráulico, meia parede de
+separação atrás do motorista em tubo com vidro superior,
+poltrona dos passageiros urbana encosto alto 860mm,
+catraca 3 braços acionamento eletromecânica, caixa de
+troco, campainha, cofre, pega mão no teto em tubo de aço
+encapsulado, tomada 12v no painel, itinerário eletrônico
+grande, elevador semiautomático, revestimento das
+poltronas. – Para Ivaiporã/PR
+
+4
+
+Caminhão 4x2 - Caminhão, novo, 0km, no chassi,
+ano/modelo corrente ou superior. Configuração de eixos
+4x2, com Peso Bruto Total (PBT) mínimo de 16.000 kg.
+Deverá ser equipado com motor diesel de no mínimo 4
+cilindros, turbo alimentado com intercooler, potência
+mínima de 185 cv. A caixa de câmbio deverá ser manual, 1 unidade
+com no mínimo 6 marchas à frente e 1 à ré. A distância
+entre eixos deverá ser de aproximadamente 4.800 mm. O
+veículo deverá contar com cabine avançada equipada com
+ar-condicionado de fábrica, direção hidráulica e sistema de
+freios a ar. – Para Marechal Cândido Rondon/PR
+
+R$
+
+R$
+
+R$
+
+R$
+
+%
+
+2. A validade da proposta é de 180 (cento e oitenta) dias.
+3. A empresa vencedora é responsável pela qualidade e integridade do produto durante o período de validade e,
+inclusive, pelo seu transporte. Constatado qualquer problema, cabe ao Contratado efetuar a troca do produto nos
+termos do Edital e da legislação vigente.
+4. O preço unitário estimado para o objeto encontra-se com a carga tributária completa. Nas operações previstas
+com o benefício do ICMS, na proposta de preço, o valor não pode ser maior do que o máximo UNITÁRIO
+estimado para o item, independentemente de tratar-se de “operação interna”, conforme estabelece o Convênio
+ICMS n.º 26, de 2003 - CONFAZ.
+4.1 as empresas beneficiárias do disposto no Convênio ICMS 26, de 2003 - CONFAZ deverão, de forma expressa
+e obrigatoriamente, indicar em sua proposta o preço onerado e o preço desonerado (o qual deve ser igual ou
+menor ao preço do arrematante), discriminando o percentual de desconto relacionado à isenção fiscal.
+4.2 para o licitante abrangido pelo benefício de que trata o item 4 e que participar da licitação com o preço
+desonerado do ICMS (preço líquido), a soma do preço proposto (preço líquido) com o valor do respectivo
+imposto não pode ultrapassar o valor máximo estabelecido no edital.
+5. O arrematante atesta o atendimento das exigências técnicas conforme Anexo I do Edital.
+6. O arrematante DECLARA que, para fins do disposto no § 1.º do art. 63 da Lei Federal n.º 14.133/2021, a
+proposta compreende a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na
+Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos
+termos de ajustamento de conduta vigentes na data de entrega desta proposta.
+
+Local e data
+________________________________
+Representante Legal
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+268
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 17 de 31)
+
+ANEXO IV
+MODELO DE PROCURAÇÃO1
+OUTORGANTE: XXXXXXXX, pessoa jurídica de direito privado, neste ato representado por XXXXXXXX,
+portador da Carteira de Identidade n.º XXXXXXXX, CPF n.º XXXXXXXX, residente e domiciliado na Rua
+XXXXXXXX, n.º XXXXXXXX, Cidade XXXXXXXX, Estado XXXXXXXX, CEP XXXXXXXX.
+OUTORGADO: XXXXXXXX, portador da Carteira de Identidade n.º XXXXXXXX, e do CPF n.º
+XXXXXXXX, residente e domiciliado no(a) XXXXXXXX, n.º XXXXXXXX, Cidade XXXXXXXX, Estado
+XXXXXXXX, CEP XXXXXXXX.
+PODERES: Por este instrumento, o OUTORGANTE confere ao OUTORGADO os mais amplos e gerais poderes,
+para em seu nome representá-lo no(a) Pregão Eletrônico n.º 1788/2026, podendo para tanto protocolar e receber
+documentos, assinar declarações, propostas e contratos de fornecimento, interpor recurso, efetuar e efetivar lances
+no pregão, enfim, todos os atos necessários ao fiel e cabal cumprimento deste mandato.
+Local e data
+
+_________________
+OUTORGANTE
+
+1 A procuração deverá ser acompanhada de cópia do documento oficial de identidade do outorgado.
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+269
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 18 de 31)
+
+ANEXO V
+MODELO DE DECLARAÇÃO
+(timbre ou identificação do licitante)
+XXXXXXXX, inscrito no CNPJ n.º XXXXXXXX, por intermédio de seu representante legal, o(a) Sr.(a)
+XXXXXXXX, portador(a) da Carteira de Identidade n.º XXXXXXXX e do CPF n.º XXXXXXXX, DECLARA,
+para os devidos fins, que tem pleno conhecimento das regras contidas no edital de licitação e que possui as
+condições de habilitação previstas no edital, bem como:
+1. INEXISTÊNCIA DE FATO IMPEDITIVO
+Que não se enquadra em nenhuma das vedações contidas no art. 14 da Lei Federal n.º 14.133/2021, em especial:
+1.1 Não mantém vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente
+do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral
+ou por afinidade, até o terceiro grau.
+1.2. Nos 5 (cinco) anos anteriores à divulgação do edital, não foi condenado(a) judicialmente, com trânsito em
+julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo
+ou por contratação de adolescentes nos casos vedados pela legislação trabalhista.
+2. NÃO UTILIZAÇÃO DE MÃO DE OBRA DE MENORES
+Que não utiliza a mão de obra direta ou indireta de menores de 18 (dezoito) anos para a realização de trabalhos
+noturnos, perigosos ou insalubres, bem como não utiliza, para qualquer trabalho, mão de obra direta ou indireta
+de menores de 16 (dezesseis) anos, exceto na condição de aprendiz a partir de 14 (quatorze) anos, conforme
+determina o art. 7º, inc. XXXIII da Constituição Federal.
+3. DECLARAÇÃO DE ATENDIMENTO À POLÍTICA AMBIENTAL DE LICITAÇÃO SUSTENTÁVEL
+Que atesta o atendimento à política pública ambiental de licitação sustentável, em especial que se responsabiliza
+integralmente com a logística reversa dos produtos, embalagens e serviços pós-consumo no limite da proporção
+que fornecerem ao poder público, assumindo a responsabilidade pela destinação final, ambientalmente adequada.
+4. DECLARAÇÃO DE RESERVA DE CARGOS
+Que para fins do disposto no inciso IV do art. 63 da Lei Federal n.º 14.133/2021, cumpre as exigências de reserva
+de cargos para pessoa com deficiência e para reabilitado da Previdência Social, previstas em lei e em outras
+normas específicas.
+Local e data.
+_______________________________
+
+Nome do representante legal
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+270
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 19 de 31)
+
+ANEXO VI
+LOCAIS DE ENTREGA
+Lote 1
+Local de Entrega: dois caminhões com caçamba basculante – Município de Ivaiporã - Secretaria de Meio
+Ambiente e Serviços Urbanos Rua Lorena, s/n - Jardim Ouro Preto. CEP: 86870-452. Lago Jardim Botânico
+Responsável pelo Recebimento: Diretoria de Saneamento Ambiental e Recursos Hídricos
+Telefone: (41) 3213-4700 - (41) 3213-4800
+Horário de Funcionamento: 8h30 às 12h e das 13h30 às 17:30h
+
+Lote 2
+Local de Entrega: um caminhão com equipamento Roll On Roll Off – Município de Cascavel - Rua Di
+Cavalcanti 141, Country, Cascavel - Ecoponto Manaus - CEP: 85813-280.
+Responsável pelo Recebimento: Diretoria de Saneamento Ambiental e Recursos Hídricos
+Telefone: (41) 3213-4700 - (41) 3213-4800
+Horário de Funcionamento: 8h30 às 12h e das 13h30 às 17:30h
+
+Lote 3
+Local de Entrega: um ônibus urbano acessível – Município de Ivaiporã - Secretaria de Meio Ambiente e
+Serviços Urbanos Rua Lorena, s/n - Jardim Ouro Preto. CEP: 86870-452. Lago Jardim Botânico
+Responsável pelo Recebimento: Diretoria de Saneamento Ambiental e Recursos Hídricos
+Telefone: (41) 3213-4700 - (41) 3213-4800
+Horário de Funcionamento: 8h30 às 12h e das 13h30 às 17:30h
+
+Lote 4
+Local de Entrega: um caminhão 4x2 no chassi – Município de Marechal Cândido Rondon - Pátio de Máquinas
+da Secretaria de Agricultura, Pecuária e Desenvolvimento Sustentável, anexo ao Parque de Exposições - Rua
+Ceará, 1499, Centro - CEP: 85960-122
+Responsável pelo Recebimento: Diretoria de Saneamento Ambiental e Recursos Hídricos
+Telefone: (41) 3213-4700 - (41) 3213-4800
+Horário de Funcionamento: 8h30 às 12h e das 13h30 às 17:30h
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+271
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+34
+
+Pregão Eletrônico n° 1788/2026
+
+– EDITAL (página 20 de 31)
+
+ANEXO VII
+MINUTA PADRÃO – CONTRATO DE FORNECIMENTO
+CONTRATO ADMINISTRATIVO N° [XXXXXXXX]
+CONTRATANTE: [O ESTADO DO PARANÁ, através do órgão XXXXXXXX] ou [A ENTIDADE
+PÚBLICA], com sede no(a) XXXXXXXX, inscrito(a) no CNPJ sob o n.º XXXXXXXX, neste ato
+representado(a) pelo(a) [CARGO E NOME DA AUTORIDADE], nomeado pelo Decreto n.º XXXXXXXX,
+inscrito(a) no CPF sob o n.º XXXXXXXX, portador da carteira de identidade n.º XXXXXXXX.
+CONTRATADO(A): [NOME], inscrito no CNPJ/CPF sob o n.º XXXXXXXX, com sede no(a) XXXXXXXX,
+neste ato representado por [NOME E QUALIFICAÇÃO], inscrito(a) no CPF sob o n.º XXXXXXXX, portador
+da carteira de identidade n.º XXXXXXXX, residente e domiciliado no(a) XXXXXXXX, e-mail XXXXXXXX e
+telefone XXXXXXXX.
+O presente Contrato será regido pela Lei Federal n.º 14.133, de 1º de abril de 2021, pelo Decreto n.º 10.086, de
+17 de janeiro 2022; pelo edital do Pregão Eletrônico n.º 1788/2026, registrado no Compras.gov.br sob o nº
+42/2026 (protocolo n.º 26.773.240-0) do procedimento licitatório que originou o presente instrumento, com todos
+os seus anexos, pela proposta do licitante vencedor e pelas cláusulas e condições seguintes:
+1 OBJETO:
+Aquisição de veículos automotores novos, compreendendo caminhões e ônibus, destinados ao atendimento das
+demandas operacionais relacionadas à coleta, ao transporte e ao manejo de resíduos sólidos nos Municípios de
+Cascavel, Ivaiporã e Marechal Cândido Rondon, conforme descrito no Termo de Referência.
+Lote
+
+1
+
+Descrição do
+objeto
+
+Exigências complementares
+
+Caminhão
+caçamba
+basculante
+
+Veículo Novo. Fabricação/Modelo mínimo
+2025/2026. Mínima Potência efetiva
+líquida 290 CV. 8 marchas à frente. Tração
+6x4. Combustível Diesel. Capacidade
+admissível sobre o eixo traseiro 17.000 kg.
+Peso bruto total homologado 23.000 Kg.
+Distância entre eixos dianteiros e traseiros,
+compatível para a instalação a caçamba
+basculante. 3 eixos. Direção tipo
+hidráulica. Cabine simples com arcondicionado e rádio. Espelhos externos
+com braços fixados à cabine. Macaco
+hidráulico tipo garrafa, compatível com o
+veículo. Kit de ferramentas Exigido por lei
+e normas do CONTRAN. Caçamba
+basculante com capacidade para 12 m³.
+Costelas com reforços nas laterais. Escada
+de acesso lateral. Suporte de estepe frontal.
+Tampa traseira com pinos e buchas
+reforçadas.
+Para-choque
+traseiro
+homologado CONTRAN. Faixas refletivas
+e caixa de ferramentas. - Para Ivaiporã/PR
+
+Unidade
+Valor
+de
+Quantidade
+unitário
+medida
+
+Valor
+total
+
+unidade
+
+R$
+
+2
+
+R$
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+272
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+2
+
+3
+
+4
+
+34
+
+Pregão Eletrônico n° 1788/2026
+
+– EDITAL (página 21 de 31)
+
+Caminhão Roll
+On Roll Off
+
+Veículo
+Novo.
+Tipo:
+Caminhão
+equipamento rool on roll off ;
+Fabricação/Modelo: corrente ou superior.
+Cabine: para no mínimo 02 (dois)
+ocupantes; tração 6x4; motorádiesel;
+potência mínima de 300 CV; direção
+hidráulica;
+capacidade:
+tração
+mínimapara23.000
+Kg;
+incluso:
+equipamento roll on roll off compatível
+com caminhão 6x4deaté23 toneladas de
+PBT, capacidade para operação de
+caçambas estacionarias de no mínimo
+40m³, modelo: metálico tipo roll on roll
+off, padrão nacional; sistema: com braços
+basculantes, guias de roletes, trava de
+caçamba, sistema hidráulico completo com
+bomba, comandos, pistões e reservatório,
+acionamento por tomada de força do
+caminhão e válvula de segurança.
+Estrutura: em aço de alta resistência e
+possuir acabamento anticorrosivo; sistema
+de suspensão: pneumática ou mecânica
+forçada; sistema de freios: ar com ABS;
+peso bruto total (PBT) até 23.000kg,
+sistema de eixo: contar com três eixos,
+sendo um dianteiro de direção e dois
+traseiros contração, ambos com rodagem
+dupla. – Para Cascavel/PR
+
+unidade
+
+1
+
+R$
+
+R$
+
+Ônibus
+
+Equipamento Novo. Tipo Attack 10/V10L
+Urbano, 31 lugares (com 01 ppd). Sem Ar
+Condicionado. Motor Cummins 175 cv,
+PBT de 10.000 kg, garantia de 2 anos (trem
+de força), câmbio 6 marchas, freio
+pneumático com ABS, porta urbana duas
+folhas (dianteira e traseira) com sistema
+door brake, janela de vidros móveis,
+poltrona do motorista com amortecimento
+hidráulico, meia parede de separação atrás
+do motorista em tubo com vidro superior,
+poltrona dos passageiros urbana encosto
+alto 860mm, catraca 3 braços acionamento
+eletromecânica, caixa de troco, campainha,
+cofre, pega mão no teto em tubo de aço
+encapsulado, tomada 12v no painel,
+itinerário eletrônico grande, elevador
+semiautomático,
+revestimento
+das
+poltronas. – Para Ivaiporã/PR
+
+unidade
+
+1
+
+R$
+
+R$
+
+Caminhão 4x2
+
+Caminhão, novo, 0km, no chassi,
+ano/modelo
+corrente
+ou
+superior.
+Configuração de eixos 4x2, com Peso
+Bruto Total (PBT) mínimo de 16.000 kg.
+Deverá ser equipado com motor diesel de
+no mínimo 4 cilindros, turbo alimentado
+com intercooler, potência mínima de 185
+cv. A caixa de câmbio deverá ser manual,
+com no mínimo 6 marchas à frente e 1 à ré.
+A distância entre eixos deverá ser de
+aproximadamente 4.800 mm. O veículo
+deverá contar com cabine avançada
+equipada com ar-condicionado de fábrica,
+direção hidráulica e sistema de freios a ar.
+
+unidade
+
+1
+
+R$
+
+R$
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+273
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 22 de 31)
+
+– Para Marechal Cândido Rondon/PR
+
+2 FUNDAMENTO:
+Este contrato decorre do Pregão Eletrônico n.º 1788/2026, registrado no Compras.gov.br sob o nº 42/2026, objeto
+do processo administrativo n.º 26.773.240-0, com homologação publicada no sítio eletrônico oficial e no Diário
+Oficial do Estado n.º XXXXXXXX, de XXXXXXXX e conforme ato de autorização nas fls. [XXXX] deste
+protocolo.
+3 FORMA DE FORNECIMENTO:
+Os bens deverão ser fornecidos em entrega única, conforme descrito no Termo de Referência.
+4 PREÇO E VALOR DO CONTRATO:
+4.1 O Contratante pagará ao Contratado os preços unitários previstos em sua proposta, que é parte integrante
+deste contrato:
+4.2 O valor total do contrato é de R$ XXXXXXXX (VALOR POR EXTENSO).
+4.3 No preço pactuado estão inclusas todas as despesas necessárias à execução do objeto do contrato, inclusive
+tributos, encargos trabalhistas e despesas com transporte e locomoção.
+5. DO REAJUSTE:
+5.1 A periodicidade de reajuste do valor deste contrato será anual, conforme disposto na Lei Federal n.º 10.192,
+de 2001, utilizando-se o índice IPCA.
+5.1.1. A data-base do reajuste será vinculada à data do orçamento estimado.
+5.1.2. O reajuste será concedido mediante simples apostila, conforme dispõe o art. 136 da Lei Federal n.º 14.133,
+de 2021.
+5.2 Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a partir do último
+reajuste.
+5.3. Não serão admitidos apostilamentos com efeitos financeiros retroativos à data da sua assinatura.
+5.4. A concessão de reajustes não pagos na época oportuna será apurada por procedimento próprio.
+6. A RESPONSABILIDADE DA GESTÃO E FISCALIZAÇÃO DO CONTRATO:
+6.1 A responsabilidade pela gestão deste contrato caberá ao(à) servidor(a) ou comissão designados, conforme
+item 6.3 deste Contrato, o(a) qual será responsável pelas atribuições definidas no art. 10 do Decreto n.º 10.086, de
+2022.
+6.2 A responsabilidade pela fiscalização deste contrato caberá ao(à) servidor(a) ou comissão designados,
+conforme o item 6.3 deste, o(a) qual será responsável pelas atribuições definidas nos arts. 11 e 12 do Decreto n.º
+10.086, de 2022.
+6.3 Os responsáveis pela gestão e fiscalização do contrato serão designados por ato administrativo próprio do
+Contratante.
+6.4 A gestão e a fiscalização do contrato serão exercidas pelo Contratante, que realizará a fiscalização, o controle
+e a avaliação dos bens fornecidos, bem como aplicará as penalidades, após o devido processo legal, caso haja
+descumprimento das obrigações contratadas.
+7. PRAZO E CONDIÇÕES DE ENTREGA E DE RECEBIMENTO:
+7.1 Os bens deverão ser entregues no local (Anexo VI), na forma, nos prazos e de acordo com as especificações
+técnicas contidas no Termo de Referência (Anexo I), que integra o presente contrato para todos os fins.
+7.2 O recebimento provisório será feito no local da entrega, no prazo máximo de 90 (noventa) dias, a contar da
+data da entrega, de acordo com o contido no Termo de Referência.
+7.3 O recebimento definitivo será feito no prazo de até 30 (trinta) dias da expedição do termo de recebimento
+provisório, depois de conferidos os itens recebidos, consignando eventuais intercorrências.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+274
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 23 de 31)
+
+7.4 Os bens poderão ser rejeitados, no todo ou em parte, quando em desacordo com as especificações constantes
+neste Termo de Referência e na proposta, devendo ser substituídos no prazo de 30 (trinta) dias, a contar da
+notificação do contratado, às suas custas, sem prejuízo da aplicação das penalidades.
+8 FONTE DE RECURSOS:
+8.1 A despesa correrá por conta da seguinte dotação orçamentária:
+Gestão/Unidade: 6931 - IAT;
+Fonte de Recursos: 700, detalhamento 000107;
+Programa de Trabalho: 6931 1854 123 8206 - Gestão de Recursos Hídricos, Resíduos Sólidos e Saneamento
+Ambiental;
+Elemento de Despesa: 4490.52.52 Veículos de Tração Mecânica.
+9 VIGÊNCIA:
+
+9.1 O contrato terá vigência de 12 (doze) meses, contados de __/__/____ a __/__/____ podendo
+ser prorrogado por meio de Termo Aditivo, por um ou mais períodos, desde que satisfeitos os requisitos dos
+artigos 106 e 107 da Lei Federal n.º14.133/2021.
+10 OBRIGAÇÕES E RESPONSABILIDADES DAS PARTES:
+O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as normas desta
+Lei, e cada parte responderá pelas consequências de sua inexecução total ou parcial
+10.1 São obrigações do Contratado:
+10.1.1 efetuar a entrega do objeto em perfeitas condições, conforme especificações, prazo e local constantes no
+edital e seus anexos, acompanhado da respectiva nota fiscal, na qual constarão as indicações referentes à: marca,
+fabricante, modelo, procedência e prazo de garantia ou validade, e acompanhado do manual do usuário, com uma
+versão em português e da relação da rede de assistência técnica autorizada, quando cabível;
+10.1.2 responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com os artigos 12, 13 e 17 a 27,
+do Código de Defesa do Consumidor (Lei n.º 8.078, de 1990);
+10.1.3 substituir, reparar ou corrigir, às suas expensas, no prazo fixado no termo de referência, o objeto com
+avarias ou defeitos;
+10.1.4 comunicar ao Contratante, no prazo máximo de 24 (vinte e quatro) horas que antecede a data da entrega,
+os motivos que impossibilitem o cumprimento do prazo previsto, com a devida comprovação;
+10.1.5 indicar preposto para representá-lo durante a execução do contrato, e manter comunicação com
+representante da Administração para a gestão do contrato;
+10.1.6 manter durante toda a vigência do contrato, em compatibilidade com as obrigações assumidas, todas as
+condições de habilitação e qualificação exigidas na licitação;
+10.1.7 manter atualizado os seus dados no Portal Nacional de Contratações Públicas (PNCP) e no Cadastro
+Unificado de Fornecedores do Estado do Paraná, conforme legislação vigente;
+10.1.8 guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento do contrato;
+10.1.9 arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos de sua proposta,
+devendo complementá-los, caso o previsto inicialmente em sua proposta não seja satisfatório para o atendimento
+ao objeto da licitação, exceto quando houver:
+10.1.9.1 alteração qualitativa do projeto ou de suas especificações pela Administração;
+10.1.9.2 retardamento na expedição da ordem de execução do serviço ou autorização de fornecimento,
+interrupção da execução do contrato ou diminuição do ritmo do trabalho, por ordem e no interesse da
+Administração;
+10.1.9.3 aumento das quantidades inicialmente previstas no contrato, nos limites permitidos pela Lei Federal n.º
+14.133, de 2021;
+10.1.10. cumprir as exigências de reserva de cargos prevista em lei, bem como em outras normas específicas,
+para pessoa com deficiência, para reabilitado da Previdência Social e para aprendiz.
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+275
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 24 de 31)
+
+10.2 São obrigações do Contratante:
+10.2.1 receber o objeto no prazo e condições estabelecidas neste edital e seus anexos;
+10.2.2 exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com as cláusulas
+contratuais e os termos de sua proposta;
+10.2.3 verificar minuciosamente, no prazo fixado, a conformidade do objeto recebido provisoriamente, com as
+especificações constantes do edital e da proposta, para fins de aceitação e recebimento definitivo;
+10.2.4 comunicar ao Contratado, por escrito, as imperfeições, falhas ou irregularidades verificadas, fixando prazo
+para a sua correção;
+10.2.5 acompanhar e fiscalizar o cumprimento das obrigações do Contratado, através de comissão ou de
+servidores especialmente designados;
+10.2.6 efetuar o pagamento ao Contratado no valor correspondente ao fornecimento do objeto, no prazo e forma
+estabelecidos neste edital e seus anexos;
+10.2.7 efetuar as eventuais retenções tributárias devidas sobre o valor da nota fiscal e fatura fornecida pelo
+Contratado, no que couber;
+10.2.8 emitir decisão sobre as solicitações e reclamações relacionadas à execução do contrato, ressalvados
+requerimentos manifestamente impertinentes, meramente protelatórios ou de nenhum interesse para a boa
+execução do contrato;
+10.2.9 ressarcir o contratado, nos casos de extinção de contrato por culpa exclusiva da Administração, pelos
+prejuízos regularmente comprovados que houver sofrido, além de devolver a garantia, quando houver, e efetuar
+os pagamentos devidos pela execução do contrato até a data de extinção e pelo custo de eventual desmobilização;
+10.2.10 adotar providências necessárias para a apuração das infrações administrativas, quando se constatar
+irregularidade que configure dano à Administração, além de remeter cópias dos documentos cabíveis ao
+Ministério Público competente, para a apuração dos ilícitos de sua competência;
+10.2.11 prestar as informações e os esclarecimentos que venham a ser solicitados pelo Contratado.
+11 FORMA DE PAGAMENTO
+11.1 O pagamento de cada fatura deverá ser realizada em um prazo não superior a 30 (trinta) dias contados a
+partir do atesto da Nota Fiscal, após comprovado o adimplemento do Contratado em todas as suas obrigações, já
+deduzidas as glosas e notas de débitos e mediante verificação do Certificado de Regularidade Fiscal (CRF),
+emitido por meio do Sistema de Gestão de Materiais, Obras e Serviços – GMS, destinado a comprovar a
+regularidade com os Fiscos Federal, Estadual (inclusive do Estado do Paraná para licitantes sediados em outro
+Estado da Federação) e Municipal, com o FGTS, INSS e negativa de débitos trabalhistas (CNDT), observadas as
+disposições do Termo de Referência.
+11.2 Nenhum pagamento será efetuado sem a apresentação dos documentos exigidos, bem como enquanto não
+forem sanadas irregularidades eventualmente constatadas na nota fiscal, no fornecimento dos bens ou no
+cumprimento de obrigações contratuais.
+11.2.1 Os pagamentos ficarão condicionados à prévia informação pelo credor, dos dados da conta-corrente junto à
+instituição financeiro Contratado pelo Estado, conforme o disposto no Decreto n.º 4.505, de 2016, ressalvadas as
+exceções previstas no mesmo diploma legal.
+11.3 O prazo estabelecido no item 11.1 ficará suspenso na hipótese prevista no item 12.4.1 das Condições Gerais
+do Pregão.
+11.3.1. Decorrido o prazo de adimplemento da multa, caso esta não tenha sido paga, os valores serão descontados
+da fatura apresentada.
+11.4 Nos casos de eventuais atrasos de pagamento, desde que o Contratado não tenha concorrido, de alguma
+forma, para tanto, fica convencionado que a taxa de compensação financeira devida pela Contratante, entre a data
+do vencimento e o efetivo adimplemento da parcela, é calculada mediante a aplicação da seguinte fórmula:
+EM = I x N x VP, sendo:
+EM = Encargos moratórios;
+N = Número de dias entre a data prevista para o pagamento e a do efetivo pagamento;
+VP = Valor da parcela a ser paga.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+276
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 25 de 31)
+
+I = Índice de compensação financeira = 0,00016438, assim apurado:
+I = (TX)
+
+I = (6/100)
+365
+
+I = 0,00016438
+TX = Percentual da taxa anual = 6%.
+
+12. DA GARANTIA DE EXECUÇÃO
+12.1 Não haverá exigência de garantia contratual da execução, pelas razões apresentados no Termo de Referência.
+13. DA GARANTIA CONTRATUAL DOS BENS.
+13.1 O prazo de garantia contratual dos bens, complementar à garantia legal, é de, no mínimo, 12 (doze) meses,
+ou pelo prazo fornecido pelo fabricante, se superior, contado a partir do primeiro dia útil subsequente ao fim do
+prazo da garantia legal.
+13.1.1 Para o ônibus urbano, a garantia contratual do conjunto denominado trem de força será de, no mínimo, 24
+(vinte e quatro) meses, contado a partir do primeiro dia útil subsequente ao término da garantia legal, ou pelo
+prazo fornecido pelo fabricante, se superior.
+13.2 A garantia será prestada com vistas a manter os equipamentos fornecidos em perfeitas condições de uso, sem
+qualquer ônus ou custo adicional para o Contratante.
+13.3 A garantia abrange a realização da manutenção corretiva dos bens pelo próprio Contratado, ou, se for o caso,
+por meio de assistência técnica autorizada, de acordo com as normas técnicas específicas.
+13.4 Entende-se por manutenção corretiva aquela destinada a corrigir os defeitos apresentados pelos bens,
+compreendendo a substituição de peças, a realização de ajustes, reparos e correções necessárias.
+13.5 As peças que apresentarem vício ou defeito no período de vigência da garantia deverão ser substituídas por
+outras novas, de primeiro uso, e originais, que apresentem padrões de qualidade e desempenho iguais ou
+superiores aos das peças utilizadas na fabricação do equipamento.
+13.6 Uma vez notificado, o Contratado deverá iniciar o atendimento em até 5 (cinco) dias úteis e concluir a
+reparação ou a substituição necessária no prazo máximo de 15 (quinze) dias úteis, contados a partir da data de
+retirada do equipamento das dependências da Administração pelo Contratado ou pela assistência técnica
+autorizada.
+13.7 O prazo indicado no subitem anterior, durante seu transcurso, poderá ser prorrogado uma única vez, por
+igual período, mediante solicitação escrita e justificada do Contratado, aceita pelo Contratante.
+13.8 Na hipótese do subitem acima, o Contratado deverá disponibilizar equipamento equivalente, de
+especificação igual ou superior ao anteriormente fornecido, para utilização em caráter provisório pelo
+Contratante, de modo a garantir a continuidade dos trabalhos administrativos durante a execução dos reparos.
+13.9 Decorrido o prazo para reparos e substituições sem o atendimento da solicitação do Contratante ou a
+apresentação de justificativas pelo Contratado, fica o Contratante autorizado a contratar empresa diversa para
+executar os reparos, ajustes ou a substituição do bem ou de seus componentes, bem como a exigir do Contratado
+o reembolso pelos custos respectivos, sem que tal fato acarrete a perda da garantia dos equipamentos.
+13.10 O custo referente ao transporte dos equipamentos cobertos pela garantia será de responsabilidade do
+Contratado.
+13.11 A garantia legal ou contratual do objeto tem prazo de vigência próprio e desvinculado daquele fixado no
+contrato, permitindo eventual aplicação de penalidades em caso de descumprimento de alguma de suas
+condições, mesmo depois de expirada a vigência contratual.
+14. SANÇÕES ADMINISTRATIVAS
+14.1. O licitante e o contratado que incorram em infrações sujeitam-se às sanções administrativas previstas no art.
+156 da Lei Federal n.º 14.133, de 2021 e nos arts. 193 ao 227 do Decreto n.º 10.086, de 17 de janeiro 2022, sem
+prejuízo de eventuais implicações penais nos termos do que prevê o Capítulo II-B do Título XI do Código Penal.
+14.2. A multa não poderá ser inferior a 0,5% (cinco décimos por cento), nem superior a 30% (trinta por cento)
+sobre o valor total do lote no qual participou ou do contrato, observando ainda as seguintes variações:
+a) multa de 0,5% a 5%, nos casos das infrações previstas no art. 195, do Decreto Estadual 10.086/2022;
+b) multa de 5% a 30%, nos casos das infrações previstas no art. 196, do Decreto Estadual 10.086/2022;
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+277
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 26 de 31)
+
+c) multa de 15% a 30%, nos casos das infrações previstas no art. 197, do Decreto Estadual 10.086/2022;
+14.3. O cálculo da multa será justificado e levará em conta o disposto nos arts. 210 a 212, do Decreto Estadual
+10.086/2022.
+14.4. A multa poderá ser descontada do pagamento devido pela Administração Pública estadual, decorrente de
+outros contratos firmados entre as partes, caso em que a Administração reterá o pagamento até o adimplemento
+da multa, com o que concorda o licitante ou contratado.
+14.4.1. A retenção de pagamento de outros contratos, pela Administração Pública, no período compreendido entre
+a decisão final que impôs a multa e seu adimplemento, suspende a fluência de prazo para a Administração, não
+importando em mora, nem gera compensação financeira.
+14.5. Multa de mora diária de até 0,3% (três décimos por cento), calculada sobre o valor global do contrato ou da
+parcela em atraso, até o 30º (trigésimo) dia de atraso na entrega; a partir do 31º (trigésimo primeiro) dia, a multa
+de mora será convertida em compensatória, aplicando-se, no mais, o disposto nos itens acima.
+14.6 O procedimento para aplicação das sanções seguirá o disposto no Capítulo XVI, do Título I, do Decreto n.º
+10.086, de 2022. e na Lei n.º 20.656, de 2021.
+14.7 Nos casos não previstos no instrumento convocatório, inclusive sobre o procedimento de aplicação das
+sanções administrativas, deverão ser observadas as disposições da Lei Federal n.º 14.133, de 2021 e no Decreto
+n.º 10.086, de 2022.
+14.8 Sem prejuízo das sanções previstas nos itens anteriores, a responsabilização administrativa e civil de pessoas
+jurídicas pela prática de atos contra a Administração Pública, nacional ou estrangeira, na participação da presente
+licitação e nos contratos ou vínculos derivados, também se dará na forma prevista na Lei Federal n.º 12.846, de
+2013, e regulamento no âmbito do Estado do Paraná,.
+14.9 Quaisquer penalidades aplicadas serão transcritas no Portal Nacional de Contratações Públicas (PNCP) e no
+Cadastro Unificado de Fornecedores do Estado do Paraná (CFPR).
+14.10 As multas previstas neste edital poderão ser descontadas do pagamento eventualmente devido pelo
+contratante decorrente de outros contratos firmados com a Administração Pública estadual.
+15. CASOS DE EXTINÇÃO:
+15.1 O presente instrumento poderá ser extinto:
+15.1.1 por ato unilateral e escrito da Administração, exceto no caso de descumprimento decorrente de sua própria
+conduta;
+15.1.2 de forma consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução
+de disputas, desde que haja interesse da Administração; ou
+15.1.3 por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão
+judicial.
+15.2 No caso de rescisão consensual, a parte que pretender rescindir o Contrato comunicará sua intenção à outra,
+por escrito.
+15.3 Os casos de extinção contratual devem ser formalmente motivados nos autos do processo, assegurado o
+contraditório e o direito de prévia e ampla defesa ao Contratado.
+15.4 O Contratado, desde já, reconhece todos direitos da Administração Pública, em caso de extinção
+administrativa por inexecução total ou parcial deste contrato.
+16. ALTERAÇÕES CONTRATUAIS, ACRÉSCIMOS E SUPRESSÕES:
+16.1 Este contrato poderá ser alterado em qualquer das hipóteses previstas nos artigos 124 e 125 da Lei Federal
+n.º 14.133. de 2021.
+16.1.1 Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 da Lei Federal n.º 14.133, de 2021,
+o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25%
+(vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas compras.
+16.2 É admissível a continuidade do contrato administrativo quando houver fusão, cisão ou incorporação do
+Contratado com outra pessoa jurídica, desde que:
+a) sejam observados pela nova pessoa jurídica todos os requisitos de habilitação exigidos na licitação original;
+b) sejam mantidas as demais cláusulas e condições do contrato; e
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+278
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 27 de 31)
+
+c) não haja prejuízo à execução do objeto pactuado e haja anuência expressa da Administração à continuidade do
+contrato.
+16.3 A substituição de consorciado deverá ser expressamente autorizada pelo órgão ou entidade contratante e
+condicionada à comprovação de que a nova empresa do consórcio possui, no mínimo, os mesmos quantitativos
+para efeito de habilitação técnica e os mesmos valores para efeito de qualificação econômico-financeira
+apresentados pela empresa substituída para fins de habilitação do consórcio no processo licitatório que originou o
+contrato.
+16.4 As alterações previstas nesta cláusula serão formalizadas por termo aditivo ao contrato.
+16.5 Não será admitida a subcontratação do fornecimento.
+16.6 Concluída a instrução do requerimento de reequilíbrio econômico-financeiro, a Administração terá o prazo
+de 30 (trinta) dias para decidir, admitida a prorrogação motivada por igual período
+17. DA PROTEÇÃO DE DADOS PESSOAIS
+17.1 O CONTRATANTE e o CONTRATADO, na condição de operadora, comprometem-se a proteger os direitos
+fundamentais de liberdade e de privacidade e o livre desenvolvimento da personalidade da pessoa natural,
+relativos ao tratamento de dados pessoais, inclusive nos meios digitais.
+17.2 O tratamento de dados pessoais indispensáveis ao próprio fornecimento de bens por parte do
+CONTRATADO, se houver, será realizado mediante prévia e fundamentada aprovação do CONTRATANTE,
+observados os princípios do art. 6º da LGPD, especialmente o da necessidade;
+17.3 Os dados tratados pelo CONTRATADO somente poderão ser utilizados no fornecimento dos BENS
+especificados neste contrato, e em hipótese alguma poderão ser utilizados para outros fins, observadas as
+diretrizes e instruções transmitidas pelo CONTRATANTE;
+17.4 Os registros de tratamento de dados pessoais que o CONTRATADO realizar serão mantidos em condições
+de rastreabilidade e de prova eletrônica a qualquer tempo;
+17.5 o Contratado deverá apresentar evidências e garantias suficientes de que aplica adequado conjunto de
+medidas técnicas e administrativas de segurança, para a proteção dos dados pessoais, segundo a legislação e o
+disposto nesta Cláusula;
+17.6 o Contratado dará conhecimento formal aos seus empregados das obrigações e condições acordadas nesta
+Cláusula, inclusive no tocante à Política de Privacidade do CONTRATANTE, cujos princípios e regras deverão
+ser aplicados à coleta e tratamento dos dados pessoais.
+17.7 O eventual acesso, pelo CONTRATADO, às bases de dados que contenham ou possam conter dados
+pessoais ou segredos comerciais ou industriais implicará para o CONTRATADO e para seus prepostos – devida e
+formalmente instruídos nesse sentido – o mais absoluto dever de sigilo, no curso do presente contrato e após o
+seu encerramento.
+17.8 O encarregado do CONTRATADO manterá contato formal com o encarregado do CONTRATANTE, no
+prazo de 24 (vinte e quatro) horas da ocorrência de qualquer incidente que implique violação ou risco de violação
+de dados pessoais, para que este possa adotar as providências devidas, na hipótese de questionamento das
+autoridades competentes.
+17.9 A critério do controlador e do encarregado de Dados do CONTRATANTE, o CONTRATADO poderá ser
+provocada a preencher um relatório de impacto à proteção de dados pessoais, conforme a sensibilidade e o risco
+inerente do objeto deste contrato, no tocante a dados pessoais.
+17.10 o Contratado responde pelos danos que tenha causado em virtude da violação da segurança dos dados ao
+deixar de adotar as medidas de segurança previstas no art. 46 da LGPD, destinadas a proteger os dados pessoais
+de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou
+qualquer forma de tratamento inadequado ou ilícito.
+17.11 Os representantes legais do CONTRATADO, bem como os empregados que necessariamente devam ter
+acesso a dados pessoais sob controle do Estado para o cumprimento de suas tarefas, deverão firmar termo de
+compromisso e confidencialidade, em que se responsabilizem pelo cumprimento da LGPD e pelo disposto nesta
+Cláusula.
+17.12 As informações sobre o tratamento de dados pessoais por parte do CONTRATADO, envolvendo a sua
+finalidade, previsão legal, formas de execução e prazo de armazenamento, deverão ser publicadas na forma do §
+1º do art. 10 do Decreto Estadual n.º 6.474, de 2020.
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+279
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 28 de 31)
+
+17.13 As manifestações do titular de dados ou de seu representante legal quanto ao tratamento de dados pessoais
+com base neste contrato serão atendidas na forma dos artigos 11, 12 e 13 do Decreto Estadual n.º 6.474, de 2020.
+17.14 O CONTRATANTE poderá, a qualquer tempo, requisitar informações acerca dos dados pessoais confiados
+ao Contratado, bem como realizar inspeções e auditorias, inclusive por meio de auditores independentes, a fim de
+zelar pelo cumprimento dos deveres e obrigações aplicáveis;
+17.15 Eventual compartilhamento de dados pessoais com empresa SUBCONTRATADA dependerá de
+autorização prévia do CONTRATANTE, hipótese em que o SUBCONTRATADO ficará sujeita aos mesmos
+limites impostos ao CONTRATADO.
+17.16 Encerrada a vigência do contrato ou não havendo mais necessidade de utilização dos dados pessoais, sejam
+eles sensíveis ou não, o Contratado providenciará o descarte ou devolução, para o CONTRATANTE, de todos os
+dados pessoais e as cópias existentes, atendido o princípio da segurança.
+17.17 As dúvidas decorrentes da aplicação da LGPD serão objeto de consulta por parte do encarregado do
+CONTRATANTE à Controladoria-Geral do Estado, que poderá consultar a Procuradoria-Geral do Estado em
+caso de dúvida jurídica devidamente fundamentada.
+18. MATRIZ DE ALOCAÇÃO DE RISCOS
+18.1 A presente cláusula estabelece a alocação dos riscos relacionados à execução contratual, observados os arts.
+22 e 103 da Lei Federal nº 14.133/2021, o Termo de Referência e o Mapa de Riscos integrante do processo
+administrativo.
+18.2 Constituem riscos atribuídos ao CONTRATADO, desde que decorrentes de fatos sob sua responsabilidade:
+I – atrasos na fabricação, aquisição, montagem, implementação, transporte e entrega dos veículos, ressalvadas as
+hipóteses legalmente justificadas;
+II – danos, avarias ou perdas ocorridos durante o transporte, carga, descarga e entrega dos bens, até o respectivo
+recebimento;
+III – fornecimento de veículos em desconformidade com as especificações técnicas, a proposta aceita ou as
+normas legais e regulamentares aplicáveis;
+IV – incompatibilidade dos componentes e implementos integrantes do objeto contratado, quando decorrente de
+falha de fornecimento ou de informações técnicas prestadas pelo CONTRATADO;
+V – ausência ou insuficiência de documentos, manuais, certificados, acessórios e demais elementos exigidos para
+o recebimento dos bens;
+VI – defeitos de fabricação, falhas cobertas pela garantia e descumprimento das obrigações de assistência técnica;
+VII – custos ordinários de transporte, frete, seguro, tributos, mão de obra e demais despesas necessárias ao
+fornecimento integral do objeto.
+18.3 Constituem riscos atribuídos ao CONTRATANTE, quando não decorrentes de inadimplemento do
+CONTRATADO:
+I – atraso na emissão da ordem de fornecimento ou na disponibilização das informações e providências que sejam
+de responsabilidade da Administração;
+II – alterações das especificações ou das condições de execução determinadas pela Administração, observados os
+procedimentos legais aplicáveis;
+III – atrasos injustificados no recebimento, na liquidação ou no pagamento dos bens regularmente entregues e
+aceitos;
+IV – indisponibilidade de recursos orçamentários ou financeiros necessários ao cumprimento das obrigações
+assumidas pela Administração;
+V – atrasos ou impedimentos relativos a contratações correlatas de responsabilidade da Administração, quando
+comprovadamente afetarem a execução do objeto contratado.
+18.4 Os riscos relativos à compatibilidade entre o caminhão Roll On Roll Off e as caçambas estacionárias, bem
+como entre o caminhão 4x2 no chassi e o implemento coletor compactador bipartido, serão apurados conforme a
+origem da incompatibilidade, observadas as especificações e as responsabilidades estabelecidas nos respectivos
+instrumentos contratuais.
+18.5 A ocorrência de evento de risco deverá ser comunicada tempestivamente pela parte que dele tiver
+conhecimento, acompanhada, sempre que possível, de documentação comprobatória e da indicação das medidas
+necessárias para prevenir ou mitigar seus efeitos.
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+280
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 29 de 31)
+
+18.6 A parte responsável pelo risco deverá adotar as providências cabíveis para mitigar seus efeitos e suportar as
+consequências que lhe forem contratualmente atribuídas, sem prejuízo das hipóteses legais de alteração
+contratual, prorrogação de prazo ou recomposição do equilíbrio econômico-financeiro.
+18.7 A alocação de riscos prevista nesta cláusula não afasta a aplicação das hipóteses de revisão contratual
+legalmente admitidas, especialmente diante de fatos supervenientes extraordinários, observados os requisitos da
+Lei Federal nº 14.133/2021.
+18.8 O Mapa de Riscos constante do processo administrativo constitui instrumento de acompanhamento e
+gerenciamento da contratação, não substituindo as disposições de alocação de responsabilidades estabelecidas
+nesta cláusula.
+19. DISPOSIÇÕES GERAIS:
+19.1 Integram o presente contrato, para todos os fins: o edital da licitação e seus anexos e a proposta apresentada
+pelo Contratado durante a licitação.
+19.2 Este contrato é regido pela Lei Federal n.º 14.133, de 2021, pelo Decreto n.º 10.086, de 2022 e demais leis
+estaduais e federais pertinentes ao objeto do contrato, aplicando-se referida legislação aos casos omissos no
+presente contrato.
+19.3 O Contratante enviará o resumo deste contrato à publicação no Diário Oficial do Estado do Paraná e no sítio
+eletrônico oficial, sem prejuízo de disponibilização da íntegra do contrato no Portal Nacional de Contratações
+Públicas (PNCP) e no sistema GMS.
+19.4 As questões decorrentes da execução deste instrumento, que não possam ser dirimidas administrativamente,
+serão processadas e julgadas na Justiça Estadual, no Foro Central da Comarca da Região Metropolitana de
+Curitiba – PR, com exclusão de qualquer outro, por mais privilegiado que seja.
+Local e data
+CONTRATANTE
+
+CONTRATADA
+
+Testemunhas
+1 – Nome:
+2 – Nome:
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+281
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 30 de 31)
+
+ANEXO VIII
+MODELO DE DECLARAÇÃO DE MICROEMPRESA E EMPRESA DE PEQUENO PORTE
+
+XXXXXXXX, inscrito no CNPJ n.º XXXXXXXX, por intermédio de seu representante legal, o(a) Sr.(a)
+XXXXXXXX, portador(a) da Carteira de Identidade n.º XXXXXXXX e do CPF n.º XXXXXXXX, DECLARA,
+para os fins dispostos no Pregão Eletrônico n.º 1788/2026, sob as penas da Lei, que esta empresa, na presente
+data, é considerada:
+
+(
+
+) MICROEMPRESA, conforme Inciso I do artigo 3º da Lei Complementar nº 123, de 14/12/2006;
+
+( ) EMPRESA DE PEQUENO PORTE, conforme Inciso II do artigo 3º da Lei Complementar nº 123, de
+14/12/2006;
+( ) MICROEMPREENDEDOR INDIVIDUAL, conforme parágrafo 1º do artigo 18-A da Lei Complementar nº
+123, de 14/12/2006, com redação dada pela Lei Complementar nº 188, de 2021.
+(
+
+) COOPERATIVA, nos termos do Art. 34, da Lei Federal nº 11488/2007.
+
+DECLARA ainda:
+1. Que a empresa está excluída das vedações constantes do parágrafo 4º do artigo 3º da Lei Complementar n.º
+123, de 14 de dezembro de 2006;
+2. Que não extrapolou a receita bruta máxima relativa ao enquadramento como empresa de pequeno porte, de
+que trata o art. 3º, II da Lei Complementar nº 123, de 2006, em relação aos valores dos contratos celebrados com
+a Administração Pública no ano-calendário de realização da licitação.
+
+Local e data
+
+________________________________
+Representante Legal
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+282
+
+ESTADO DO PARANÁ
+INSTITUTO ÁGUA E TERRA - IAT
+Diretoria Administrativa e Financeira
+Setor de Licitação
+Protocolo n° 26.773.240-0
+
+Pregão Eletrônico n° 1788/2026
+
+34
+
+– EDITAL (página 31 de 31)
+
+ANEXO IX
+DECLARAÇÃO LGPD
+XXXXXXXX, inscrito no CNPJ n.º XXXXXXXX, por intermédio de seu representante legal, o(a) Sr.(a)
+XXXXXXXX, portador(a) da Carteira de Identidade n.º XXXXXXXX e do CPF n.º XXXXXXXX, DECLARA,
+para os devidos fins, que tem pleno conhecimento das regras contidas no edital de licitação e que possui as
+condições de habilitação previstas no edital, bem como tem ciência de que:
+1. Como condição para participar desta licitação e ser contratado(a), o(a) interessado(a) deve fornecer para a
+Administração Pública diversos dados pessoais, entre eles:
+1.1. aqueles inerentes a documentos de identificação;
+1.2. referentes a participações societárias;
+1.3. informações inseridas em contratos sociais;
+1.4. endereços físicos e eletrônicos;
+1.5. estado civil;
+1.6. eventuais informações sobre cônjuges;
+1.7. relações de parentesco;
+1.8. número de telefone;
+1.9. sanções administrativas que esteja cumprindo perante a Administração Pública;
+1.10. informações sobre eventuais condenações no plano criminal ou por improbidade administrativa; dentre
+outros necessários à contratação.
+2. Essas informações constarão do processo administrativo e serão objeto de tratamento por parte da
+Administração Pública.
+3. O tratamento dos dados pessoais relacionados aos processos de contratação se presume válido, legítimo e,
+portanto, juridicamente adequado.
+
+Local e data
+
+________________________________
+Representante Legal
+
+Procuradoria-Geral do Estado do Paraná
+Minuta Padronizada para aquisição de bens sem objeto definido – Lei Federal n.º 14.133, de 2021 – Decreto Estadual n.º 10.086, de 2022.
+Atualização: maio/2025.
+Acesso em: 18/11/2026 às 09h04min
+
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO. Inserido ao protocolo
+26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56. Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021. A autenticidade deste
+documento pode ser validada no endereço: https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código: 187cfd1916f7a0f2275491b22f3690e3
+
+282a
+34
+
+Documento: EditalPrege1788.2026VeiculosNovoPACorganized.pdf.
+Assinatura Avançada realizada por: Suellen Azevedo Costa (XXX.045.259-XX) em 01/12/2026 11:56 Local: IAT/DIAFI/GEAD/DAG/LICITACAO.
+Inserido ao protocolo 26.773.240-0 por: Suellen Azevedo Costa em: 01/12/2026 11:56.
+
+Documento assinado nos termos do Art. 38 do Decreto Estadual nº 7304/2021.
+A autenticidade deste documento pode ser validada no endereço:
+https://www.eprotocolo.pr.gov.br/spiweb/validarDocumento com o código:
