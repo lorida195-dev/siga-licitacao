@@ -21,7 +21,7 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +37,8 @@ jobs:
           unzip -l tce.zip
           unzip -o -j -C tce.zip 'licitacao.csv' -d dados
           unzip -o -j -C tce.zip 'item.csv' -d dados || echo "sem item.csv no zip"
+          unzip -o -j -C tce.zip 'licitante.csv' -d dados || echo "sem licitante.csv no zip"
+          unzip -o -j -C tce.zip 'pessoas.csv' -d dados || echo "sem pessoas.csv no zip"
           ls -la dados
       - name: Buscar editais (PNCP + TCE-RS) e avisar
         env:
@@ -48,6 +50,10 @@ jobs:
           if [ -f dados/licitacao.csv ]; then TCE="--tce-csv dados/licitacao.csv"; else TCE="--sem-tce"; echo "TCE-RS não baixou hoje"; fi
           if [ -f dados/item.csv ]; then TCE="$TCE --tce-itens dados/item.csv"; fi
           python3 -u radar.py $TCE ${{ inputs.sem_envio && '--sem-envio' || '' }}
+      - name: Histórico do TCE-RS (editais do ano, itens e vencedores)
+        continue-on-error: true
+        run: |
+          if [ -f dados/licitacao.csv ]; then python3 -u historico_tce.py dados; else echo "TCE-RS não baixou hoje; histórico do TCE fica como estava"; fi
       - name: Guardar histórico
         run: |
           git config user.name "radar-bot"

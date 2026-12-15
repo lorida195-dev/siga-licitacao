@@ -10,7 +10,9 @@ RES = Path(__file__).parent / "resultados"
 dest = Path(sys.argv[1] if len(sys.argv) > 1 else "pub_hist")
 (dest / "hist").mkdir(parents=True, exist_ok=True)
 hist = {"atualizado": "", "itens": []}
-for f in sorted(RES.glob("historico_??.json")):
+for f in sorted(RES.glob("historico_??.json")) + [RES / "historico_TCERS.json"]:
+    if not f.exists():
+        continue
     j = json.loads(f.read_text(encoding="utf-8"))
     hist["itens"] += j["itens"]
     hist["atualizado"] = max(hist["atualizado"], j.get("atualizado") or "")
@@ -18,7 +20,11 @@ try:
     itens = json.loads((RES / "historico_itens.json").read_text(encoding="utf-8"))
 except Exception:
     itens = {}
-campos = ["id", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "homologado", "abertura",
+try:
+    itens.update(json.loads((RES / "historico_itens_tce.json").read_text(encoding="utf-8")))
+except Exception:
+    pass
+campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "homologado", "abertura",
           "encerramento", "publicado", "situacao", "link", "compat", "tipo"]
 saida = []
 for h in hist["itens"]:
