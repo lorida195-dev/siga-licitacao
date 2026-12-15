@@ -7,7 +7,7 @@ on:
     inputs:
       max_resultados:
         description: "Quantos editais encerrados consultar para itens e vencedores"
-        default: "600"
+        default: "2500"
 
 permissions:
   contents: write
@@ -57,7 +57,7 @@ jobs:
         timeout-minutes: 180
         run: |
           git pull -q || true
-          python3 -u historico.py --sem-editais --max-resultados ${{ inputs.max_resultados || '600' }}
+          python3 -u historico.py --sem-editais --max-resultados ${{ inputs.max_resultados || '2500' }}
       - name: Guardar
         if: always()
         run: |

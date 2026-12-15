@@ -99,8 +99,15 @@ def gravar_uf(uf, atual, inicio_min):
     return itens
 
 
+def assinatura(perfil):
+    import hashlib
+    return hashlib.md5(json.dumps([perfil.get("grupos"), perfil.get("palavras_excluir")], sort_keys=True).encode()).hexdigest()[:10]
+
+
 def buscar_editais(perfil, cls, dias, hoje, ufs):
-    """Grava depois de cada modalidade, para não perder o trabalho se o tempo acabar."""
+    """Grava depois de cada modalidade, para não perder o trabalho se o tempo acabar.
+    Se as palavras do perfil mudaram, varre o ano de novo (uma vez) para incluir o que antes ficava de fora."""
+    sig = assinatura(perfil)
     estado_arq("XX").parent.mkdir(exist_ok=True)
     inicio_min = hoje - timedelta(days=dias)
     for uf in ufs:
@@ -109,7 +116,8 @@ def buscar_editais(perfil, cls, dias, hoje, ufs):
             estado = ler_estado(uf)
             chave = f"{uf}-{mod}"
             # estado guarda até onde já varreu; continua dali (3 dias de folga)
-            desde = datetime.strptime(estado[chave], "%Y-%m-%d").date() - timedelta(days=3) if chave in estado else inicio_min
+            mesmo_perfil = estado.get(f"{uf}-perfil") == sig
+            desde = datetime.strptime(estado[chave], "%Y-%m-%d").date() - timedelta(days=3) if chave in estado and mesmo_perfil else inicio_min
             desde = max(desde, inicio_min)
             t0, n, d = time.time(), 0, desde
             while d <= hoje:
@@ -128,8 +136,14 @@ def buscar_editais(perfil, cls, dias, hoje, ufs):
                 estado = ler_estado(uf)
                 estado[chave] = (d - timedelta(days=1)).isoformat()
                 estado_arq(uf).write_text(json.dumps(estado, indent=0, sort_keys=True))
+            estado = ler_estado(uf)
+            estado[chave] = hoje.isoformat()
+            estado_arq(uf).write_text(json.dumps(estado, indent=0, sort_keys=True))
             print(f"  histórico {uf} mod {mod}: {n} no perfil desde {desde} em {time.time() - t0:.0f}s", flush=True)
         itens = gravar_uf(uf, atual, inicio_min)
+        estado = ler_estado(uf)
+        estado[f"{uf}-perfil"] = sig
+        estado_arq(uf).write_text(json.dumps(estado, indent=0, sort_keys=True))
         print(f"Histórico {uf}: {len(itens)} editais", flush=True)
 
 
