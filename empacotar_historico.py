@@ -43,4 +43,17 @@ for k, v in itens.items():
     pac[f"{zlib.crc32(k.encode('utf-8')) % 64:02d}"][k] = v
 for n, c in pac.items():
     (dest / "hist" / f"{n}.json").write_text(json.dumps(c, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+# Base de preços para a ficha (Histórico, Concorrência, Preços praticados de cada item)
+por_id = {h["id"]: h for h in hist["itens"]}
+ed, linhas = [], []
+for k, ls in itens.items():
+    h = por_id.get(k, {})
+    data = (h.get("encerramento") or h.get("abertura") or h.get("publicado") or "")[:10]
+    e = len(ed)
+    ed.append([h.get("orgao") or "", h.get("uf") or "", h.get("municipio") or "", data, h.get("link") or "", k])
+    for l in ls:
+        if not (l[1] or "").strip():
+            continue
+        linhas.append([(l[1] or "")[:260], l[2], l[3] or "", l[4], l[5] or "", l[7], e])
+(dest / "precos.json").write_text(json.dumps({"e": ed, "i": linhas}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(f"Histórico para o app: {len(saida)} editais, {len(itens)} com itens")
