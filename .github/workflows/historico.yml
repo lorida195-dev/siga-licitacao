@@ -2,7 +2,7 @@ name: Histórico de licitações
 
 on:
   schedule:
-    - cron: "37 4 * * 0" # 01:37 em Brasília
+    - cron: "37 4 * * *" # 01:37 em Brasília
   workflow_dispatch:
     inputs:
       max_resultados:
