@@ -1,0 +1,109 @@
+TERMO DE REFERÊNCIA COMPLEMENTAR
+1. CONDIÇÕES, PRAZO E LOCAL DE ENTREGA
+1.1 As peças deverão ser embaladas em saco plástico transparente e posteriormente
+acondicionados em caixas de papelão resistente ao transporte e armazenagem;
+1.2 Exigência de Embalagem Fracionada: a fim de viabilizar a célere conferência do
+conteúdo dos volumes recebidos, os uniformes deverão ser acondicionados em
+embalagens plásticas com identificação visual adesiva contendo “quantidade, peça,
+tamanho, usuário” (ex: 20, camiseta manga curta verde, M, aluno);
+1.3.1 Camisetas e bermudas: Pacotes de 20 (vinte) unidades;
+1.3.2 Calças, moletons e jaquetas: Pacotes de 05 (cinco) unidades;
+1.3.3 Mediante solicitação formal, poderá a Contratante autorizar padronização
+alternativa para a embalagem.
+1.4 Os produtos deverão ser acondicionados em caixas de papelão, nas quais cada uma
+deverá conter documento legível afixado na parte externa, contendo especificação do
+conteúdo do volume, padrão “Caixa nº: quantidade, peça, tamanho, usuário” (ex: Caixa
+nº 01: 50, camiseta manga curta verde, M, aluno), além de identificar a Escola que
+corresponde o volume, com respectivo código IDT.
+1.4.1 Poderão ser acondicionados juntos nas caixas:
+a. Camisa, bermuda e calça;
+b. Moletom e jaqueta.
+1.4.2 As caixas deverão conter lacre adesivo;
+1.4.3 As caixas deverão possuir dimensões semelhantes entre si, de modo a facilitar o
+empilhamento estável;
+1.4.4 Os representantes da contratada no ato da entrega deverão tratar a equipe escolar
+com cordialidade, realizando a tarefa de entrega na forma solicitada e transitando
+estritamente no ambiente autorizado pela equipe escolar;
+
+1.4.5 Fica vedada a entrega em endereço diverso sem autorização prévia e formal da
+fiscalização do contrato;
+1.5 A entrega deverá ser agendada com a CRE e Escola com no mínimo uma semana de
+antecedência;
+1.5.1 A empresa deverá realizar a entrega dos volumes no ambiente interno do edifício
+escolar, em local indicado pela equipe escolar;
+1.6 Recebimento provisório: o representante da empresa deve permanecer no local para
+contagem total dos volumes (caixas) recebidos, devendo o representante da escola
+identificar caixas com lacre ou fita de vedações danificadas, quando existente;
+1.6.1 Constatada alguma das hipóteses do item 1.6 (lacre ou fita de vedação danificada,
+quando existente), será sinalizado no Termo de Recebimento Provisório em campo
+próprio (modelo disponibilizado no edital);
+1.7 Realizada a contagem de volumes a escola assinará o Termo de Recebimento
+Provisório.
+1.7.1 O recebimento provisório não se confunde com o recebimento definitivo, este sendo
+o que viabiliza o pagamento da despesa;
+1.8 Recebimento definitivo: é ato que dá início a contagem de prazo para pagamento da
+despesa.
+1.8.1 No prazo de até trinta dias do recebimento provisório, a unidade escolar realizará a
+conferência do conteúdo dos volumes (caixas) recebidos, identificando assim o total de
+peças recebidas, gerando o Recebimento Definitivo, bem como identificando eventuais
+faltas, as quais serão entregues como reposição em momento posterior;
+1.8.2 Havendo entrega parcial, deverá a contratante pagar a fração efetivamente recebida
+pela unidade escolar e registrada no Recebimento Definitivo, ficando pendente de
+pagamento a fração a ser entregue via reposição;
+1.8.3 As reposições deverão ocorrer nas escolas que constataram a falta, podendo ser
+determinado pela contratante a entrega no depósito central da SEDUC, na capital, ou na
+Coordenadoria Regional de Educação - CRE correspondente à unidade escolar que
+
+registrou a falta, sem ônus ao direito de a contratante considerar a falta em processo
+administrativo de sanção contratual;
+1.9 A empresa deverá emitir uma Nota Fiscal por Escola, a qual deverá ser entregue ao
+representante da escola no mesmo ato de entrega dos produtos;
+1.9.1 Na Nota Fiscal a empresa deverá utilizar os códigos de forma individual,
+considerando as variáveis de tamanho, cor e usuário (aluno ou equipe escolar), a fim de
+o documento estar parametrizado com a solução tecnológica utilizada pelo contratante
+para registros e controles informatizados;
+1.9.1.1 Assinado o contrato, em até três dias úteis deverá a empresa informar ao
+contratante o código de cada produto, conforme constará na Nota Fiscal de cobrança;
+1.9.2 Para a fase de pagamento, a empresa deverá enviar ao contratante o arquivo na
+extensão “.xml” acompanhada da respectiva Nota Fiscal;
+1.9.3 A empresa deverá protocolizar a Nota Fiscal na forma estabelecida pelo contratante,
+o qual se dará via mecanismo eletrônico a ser informado após o contrato ser assinado;
+1.9.4 No campo de informações adicionais da Nota Fiscal, deverá a empresa informar os
+seguintes dados mínimos: IDT; Nome da Escola; Nº do Edital; Nº do Contrato; Nota de
+Empenho (que constou no instrumento contratual). Exemplo: IDT 10658; ESC EST ENS
+MED ITALIA; 123/2026; 456/2026; 1234567890;
+1.10 As reposições deverão ter o seu faturamento de acordo com a legislação vigente,
+podendo a contratada adotar o procedimento de sua preferência, desde que previamente
+validado com a contratante;
+
+ANEXO I – TERMO DE RECEBIMENTO PROVISÓRIO
+Na data de ____ de _______________ de 2027, na Escola de IDT nº _________, _____ª
+CRE, procedeu-se à entrega física dos volumes correspondentes ao fornecimento de
+uniformes.
+Contratada: [LEVAR PREENCHIDO]
+Contrato nº: [LEVAR PREENCHIDO]
+Nota Fiscal Eletrônica nº: _______________________
+1. DECLARAÇÃO DE RECEBIMENTO VOLUMÉTRICO
+A unidade escolar certifica que foram recebidos, nesta data, em caráter estritamente
+PROVISÓRIO, a seguinte quantidade total de caixas:
+2. CHECKLIST DE INTEGRIDADE DAS EMBALAGENS
+No momento do descarregamento, a equipe escolar identificou a seguinte situação visual
+das caixas:
+[ ] Vedações 100% Intactas: Todas as caixas encontram-se devidamente lacradas com
+fita de vedação/lacre e sem sinais de violação.
+[ ] Vedações Danificadas / Inexistentes: Foram encontradas caixas sem vedação aparente
+ou com lacres rompidos/danificados.
+Se houver caixas danificadas, indique a numeração delas (ex: Caixa nº 04, 12):
+
+Observação: Este termo atesta única e exclusivamente a quantidade de caixas entregues
+e a integridade externa perceptível no ato. O recebimento provisório NÃO importa em
+aprovação ou aceitação das quantidades internas, tamanhos, cores ou conformidade
+técnica das peças. A conferência detalhada do conteúdo será realizada no prazo
+regulamentar de até 30 (trinta) dias, podendo a empresa manifestar ao Fiscal de Contrato
+a intenção de acompanhar o procedimento.
+
+QR CODE
+
+Assinatura / Carimbo da Escola
+
+Assinatura / RG do Entregador

@@ -1,0 +1,727 @@
+DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA
+
+-
+
+DFD
+
+Órgão/Entidade: Prefeitura Municipal de Monte Carmelo/MG
+Secretaria: Secretaria de Saúde
+Setor Requisitante: Hospital Municipal Alberto Nogueira
+Responsável pela Demanda: Poliana Cristina da Silva
+Cargo/Função: Diretora Adm Hospital
+Data: 02/10/2026
+
+1. IDENTIFICAÇÃO E DESCRIÇÃO DA NECESSIDADE
+
+ico
+úrg
+cir
+l
+va
+xo
+en
+de
+o
+çã
+si
+ui
+aq
+a
+r
+iza
+bil
+via
+e
+dad
+ali
+fin
+r
+po
+m
+te
+a
+nd
+ma
+A presente de
+s
+da
+o
+nt
+me
+di
+en
+at
+e
+to
+en
+im
+pr
+su
+ao
+o
+ad
+in
+st
+(campo para paciente simples) de
+.
+ra
+ei
+gu
+No
+o
+rt
+be
+Al
+l
+pa
+ci
+ni
+Mu
+al
+it
+sp
+Ho
+do
+s
+necessidades operacionais e assistenciai
+l
+va
+xo
+en
+do
+ão
+iç
+os
+mp
+co
+a
+ra
+pa
+l
+ia
+nc
+se
+es
+em
+O campo para paciente é um it
+a
+e
+nt
+ra
+du
+ia
+ps
+se
+as
+da
+ão
+nç
+te
+nu
+ma
+na
+ico, utilizado no isolamento e
+
+cirúrg
+s
+do
+ão
+eç
+ot
+pr
+a
+do
+in
+nt
+ra
+ga
+s,
+ai
+ri
+e ambulato
+os
+ic
+rg
+rú
+ci
+s
+to
+en
+im
+ed
+oc
+pr
+de
+ão
+realizaç
+pacientes e da equipe de saúde.
+
+al
+it
+sp
+Ho
+no
+s
+to
+en
+im
+ed
+oc
+pr
+de
+o
+ux
+fl
+to
+al
+o
+e
+a
+nd
+Considerando a grande dema
+idade encontra-se atualmente desprovida de
+
+Municipal Alberto Nogueira, a un
+ta
+ia
+ed
+im
+o
+çã
+si
+ui
+aq
+A
+.
+te
+en
+ci
+fi
+su
+e
+qu
+campos cirúrgicos para pacientes em esto
+s,
+to
+en
+im
+ed
+oc
+pr
+de
+o
+çã
+up
+rr
+te
+in
+a
+ar
+it
+ev
+ra
+pa
+l
+ve
+constitui medida indispensá
+e
+e
+en
+gi
+hi
+de
+s
+õe
+dr
+pa
+os
+e
+ar
+al
+it
+sp
+ho
+a
+ci
+ên
+st
+si
+assegurando a continuidade da as
+segurança do ambiente cirúrgico.
+2. DESCRIÇÃO SUCINTA DO OBJETO
+100 (cem) unidades de campo de paciente
+o,
+dã
+go
+al
+0%
+10
+ão
+iç
+os
+mp
+co
+,
+do
+sa
+pe
+im
+br
+do
+ci
+te
+onado em
+
+Aquisição de enxoval cirúrgico
+
+—
+
+simples, confecci
+a
+rc
+ma
+go
+lo
+a
+m
+co
+ra
+ei
+nd
+ba
+e
+rd
+ve
+r
+co
+gramatura, medindo 1,45 cm x 1,50 cm na
+.
+ra
+ei
+gu
+No
+o
+rt
+be
+Al
+l
+pa
+ci
+ni
+Mu
+al
+it
+sp
+Ho
+ao
+os
+do Hospital Municipal, destinad
+S
+A
+D
+A
+M
+I
+T
+S
+E
+S
+E
+D
+A
+D
+I
+T
+N
+A
+U
+Q
+E
+S
+EN
+IT
+S
+O
+D
+3. RELAÇÃO
+
+Item
+
+01
+
+Descrição do material
+CAMPO DE PACIENTE SIMPLES
+CONFECCIONADO EM TECIDO BRIM
+
+PESADO, COMPOSIÇÃO 100%
+ALGODÃO, GRAMATURA $280\text{ G/M}
+^2$, MEDINDO 1,45 CM X 1,50 CM NA
+COR VERDE BANDEIRA COM A
+LOGOMARCA DO HOSPITAL MUNICIPAL
+
+Unidade
+UN
+
+Quantidade
+100
+
+4. JUSTIFICATIVA DAS QUANTIDADES
+
+A quantidade estimada de 100 (cem) unidades foi definida com base na alta
+demanda e na necessidade urgente do Hospital Municipal Alberto Nogueira de
+recompor o estoque de enxovais cirúrgicos.
+A definição do quantitativo considera:
+•
+
+A ausência atual de campos de paciente disponíveis para os procedimentos do
+
+hospital;
+
+O fluxo contínuo e diário de procedimentos cirúrgicos e ambulatoriais executados
+na unidade hospitalar;
+A necessidade de rotatividade, lavagem e esterilização contínua do enxoval no
+centro cirúrgico;
+
+A manutenção dos padrões de assepsia, higiene e segurança exigidos no
+
+atendimento aos pacientes;
+A garantia do pleno e ininterrupto funcionamento dos serviços de saúde.
+
+O quantitativo poderá ser ajustado caso, durante a instrução do processo, seja
+identificada necessidade de adequação, observando-se a efetiva demanda do
+
+setor requisitante e a disponibilidade orçamentária.
+5. JUSTIFICATIVA PARA A
+
+CONTRATAÇÃO
+
+A presente contratação é extremamente necessária devido à situação atual do
+Hospital Municipal Alberto Nogueira, que se encontra sem campos de paciente
+para suprir a grande demanda de procedimentos cirúrgicos e assistenciais.
+O enxoval cirúrgico é item de uso indispensável para a manutenção do campo
+
+operatório estéril, prevenção de infecções hospitalares e garantia da integridade e
+proteção do paciente durante a realização de intervenções médicas.
+A falta desse insumo compromete diretamente a rotina hospitalar, podendo levar
+
+cancelamento ou atraso de cirurgias. Portanto, a aquisição visa regularizaro
+abastecimento e assegurar o padrão de qualidade e segurança no atendimento
+
+ao
+
+público de saúde.
+
+6. RESULTADOS PRETENDIDOS
+
+Com a realização da presente contratação, pretende-se:
+
+a) Adquirir 100 (cem) unidades de campo cirúrgico para paciente simples;
+
+b) Suprir o desabastecimento e regularizar o estoque de enxovais cirúrgicos no
+hospital;
+
+c) Garantir o suporte necessário para a realização contínua de procedimentos
+cirúrgicos e ambulatoriais;
+
+d) Assegurar as condições adequadas de assepsia, biossegurança e higiene no
+
+ambiente hospitalar;
+
+e) Evitar a paralisação ou interrupção do atendimento prestado aos pacientes;
+
+f) Promover a humanização e a qualidade na assistência à saúde no município;
+g) Promover o uso racional e eficiente dos recursos públicos
+
+A
+ÍD
+LU
+NC
+CO
+R
+SE
+RÁ
+VE
+DE
+O
+ÇÃ
+SI
+UI
+AQ
+A
+E
+QU
+EM
+TA
+7. PREVISÃO DA DA
+e
+ad
+id
+nu
+ti
+on
+sc
+de
+tar
+evi
+ra
+pa
+al
+pit
+Hos
+do
+to
+en
+im
+pr
+su
+no
+ia
+Considerando a urgênc
+ser concluída
+rá
+ve
+de
+ão
+taç
+tra
+con
+a
+e
+qu
+-se
+ima
+est
+s,
+ico
+úrg
+cir
+s
+to
+en
+im
+ed
+nos proc
+até 16/10/2026.
+
+8. GRAU DE PRIORIDADE DA CONTRATAÇÃO
+
+(X) Alta
+
+() Média
+
+() Baixa
+
+Justificativa da prioridade:
+-se
+ra
+nt
+co
+en
+al
+it
+sp
+ho
+o
+e
+qu
+ta
+vis
+em
+o
+nd
+te
+de
+da
+ri
+A contratação possui alta prio
+
+A
+.
+al
+ci
+en
+st
+si
+as
+a
+nd
+ma
+de
+de
+an
+gr
+a
+um
+de
+te
+an
+desprovido de campos de paciente di
+e
+s
+ia
+rg
+ru
+ci
+de
+ão
+aç
+iz
+al
+re
+a
+e
+nt
+me
+ta
+re
+di
+a
+et
+af
+ausência de enxoval cirúrgico
+seja
+o
+nã
+so
+ca
+e
+úd
+sa
+de
+a
+ci
+ên
+st
+si
+as
+à
+os
+sc
+ri
+do
+en
+procedimentos estéreis, traz
+sanada com urgência
+
+R
+O
+L
+A
+V
+O
+D
+AR
+IN
+IM
+EL
+PR
+VA
+TI
+MA
+TI
+ES
+9.
+que a
+e
+-s
+ma
+ti
+es
+,
+os
+eç
+pr
+de
+ar
+in
+im
+el
+pr
+to
+en
+am
+nt
+va
+le
+o/
+Com base em cotaçã
+
+despesa totalizará:
+
+R$4.950,00
+
+R$
+de
+ia
+ár
+it
+un
+va
+ti
+ma
+ti
+es
+na
+e
+-s
+ia
+se
+ba
+e
+ar
+in
+im
+el
+pr
+O valor acima possui caráter
+49,50 para o item.
+
+10. FUNDAMENTAÇÃO DA CONTRATAÇÃO
+A contratação deverá ser processada mediante contratação direta por dispensa de
+
+licitação, caso estejam preenchidos os requisitos legais aplicáveis, nos termos do
+art. 75 da Lei Federal nº 14.133/2021, observando-se o inciso correspondente ao
+
+enquadramento da despesa, o valor estimado da contratação, as contratações de
+mesma natureza realizadas no exercício e as demais condições previstas na
+legislação e regulamentação municipal.
+A definição do enquadramento legal definitivo deverá ser realizada pelo setor
+
+competente, considerando o objeto, o valor estimado, a natureza do material e os
+demais elementos necessários à adequada instrução do processo.
+
+Quando realizada por dispensa eletrônica, deverão ser observadas as disposições
+do Decreto Municipal nº 2.644/2023, bem como as demais normas aplicáveis.
+11. CONTRATAÇÕES CORRELATAS OU INTERDEPENDENTES
+
+Existem contratações correlatas ou interdependentes?
+
+(X) Não.
+
+() Sim. Especificar:
+12. RESPONSÁVEL PELA ELABORAÇÃO DA DEMANDA
+Nome: Jordanna Maria Luiza Rosa
+
+Cargo/Função: Chefe de Departamento
+Setor: Almoxarifado
+Assinatura:
+
+nartamento- Matricula 4
+
+a
+
+ProntySocarro Hospital Municipат
+-
+
+Data: 02/10/2026
+
+14. ENCAMINHAMENTO
+
+Encaminha-se o presente Documento de Formalização da Demanda ao setor
+competente para análise e prosseguimento da autorização de pagamento e
+liquidação do serviço prestado, instruindo o processo com a documentação
+médica, nota fiscal e comprovantes necessários.
+Monte Carmelo/MG, 02 de Outubro de 2026
+
+Responsável pela Demanda
+Autoridade competenteA

@@ -1,623 +1,647 @@
-# Editais novos em 15/12/2026: 312
+# Editais novos em 17/12/2026: 1146
 
-Compatíveis diretos: 51 · Para analisar: 261 · Material: 248 · Serviço: 64
+Compatíveis diretos: 183 · Para analisar: 963 · Material: 949 · Serviço: 197
 
-- **[MUNICIPIO DE CANELINHA](https://pncp.gov.br/app/editais/82562893000123/2026/169)** (SC, Pregão - Eletrônico, PNCP) · R$ 70.692,50 · encerra 08/01/2027 08:50 · _Tecidos, aviamentos, cama/mesa/banho_  
-  [Portal de Compras Públicas] - O presente Pregão Eletrônico tem por objeto o registro de preços para futura e eventual aquisição de colchões, cobertas, lençóis, fronhas e travesseiros, com a finalidade de atender às necessidades da Secretaria de Assistência Social e Habitação do Município de Canelin
-- **[MUNICIPIO DE XAVANTINA](https://pncp.gov.br/app/editais/83009878000115/2026/96)** (SC, Dispensa, PNCP) · R$ 20.725,00 · encerra — · _Confecção e vestuário, Limpeza, uso pessoal e outros, EPI_  
-  Contratação de empresa especializada para prestação de serviços de limpeza e conservação em eventos promovidos, organizados ou apoiados pelo Município de Xavantina/SC, mediante disponibilização de profissionais, incluindo o fornecimento de materiais, produtos de limpeza, utensílios, equipamentos, un
-- **[MUNICIPIO DE URUSSANGA](https://pncp.gov.br/app/editais/82930181000110/2026/430)** (SC, Dispensa, PNCP) · R$ 2.516,00 · encerra — · _Confecção e vestuário_  
-  Aquisição de 04 (quatro) pares de coturnos táticos na cor cáqui, destinados ao uso dos Policiais Militares Temporários (SEMET) lotados na Polícia Militar de Urussanga/SC, em conformidade com o Regulamento de Uniformes da Polícia Militar de Santa Catarina (RUPMSC – R-10-400), visando garantir a padro
-- **[Prefeitura municipal de Urussanga](https://diariomunicipal.sc.gov.br/?q=id:9104015)** (SC, Dispensa, DOM/SC) · R$ 2.516,00 · encerra — · _Confecção e vestuário_  
-  AVISO DE DISPENSA DE LICITAÇÃO Nº 227/2026/PMU — 1 1/Página: PROCESSO LICITATÓRIO N° HOMOLOGAÇÃO: CONTRATANTE: OBJETO: Aquisição de 04 (quatro) pares de coturnos táticos na cor cáqui, destinados ao uso dos Policiais Militares Temporários (SEMET) lotados na Polícia Militar de Urussanga/SC, em conform
-- **[Prefeitura municipal de Canelinha](https://diariomunicipal.sc.gov.br/?q=id:9106949)** (SC, Pregão Eletrônico, DOM/SC) · — · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  PROCESSO DE LICITAÇÃO 130/PMC/2026 - PREGÃO ELETRÔNICO 079/PMC/2026 - SRP — O presente Pregão Eletrônico tem por objeto o registro de preços para futura e eventual aquisição de colchões, cobertas, lençóis, fronhas e travesseiros, com a finalidade de atender às necessidades da Secretaria de Assistênc
-- **[CONSORCIO INTERMUNICIPAL DE SAUDE COSTA OESTE DO PARANA](https://pncp.gov.br/app/editais/73449977000164/2026/69)** (PR, Pregão - Eletrônico, PNCP) · R$ 19.560,00 · encerra 07/01/2027 08:59 · _Tecidos, aviamentos, cama/mesa/banho_  
-  Registro de preços para eventual aquisição de materiais hospitalares (lençol descartável, água para injetáveis, punch dermatológico de 5 mm e de 6 mm e termo-higrômetro digital), destinados ao atendimento das demandas dos setores do CISCOPAR, com entregas parceladas conforme a necessidade, pelo praz
-- **[CONSORCIO METROPOLITANO DE SAUDE DO PARANA - COMESP](https://pncp.gov.br/app/editais/08061295000118/2026/222)** (PR, Dispensa, PNCP) · R$ 100.017,54 · encerra — · _Confecção e vestuário, EPI_  
-  Contratação de empresa na prestação de serviços continuados de recepção (apoio administrativo) e servente de limpeza com atribuições de copeiragem, com fornecimento de mão de obra, uniformes, equipamentos de proteção individual - EPIs e demais recursos necessários à adequada execução dos serviços, c
-- **[MUNICIPIO DE CANOAS](https://pncp.gov.br/app/editais/88577416000118/2026/258)** (RS, Pregão - Eletrônico, PNCP) · R$ 163.758,27 · encerra 29/12/2026 09:00 · _Confecção e vestuário_  
-  Aquisição de material esportivo, camisetas e coletes, destinados à execução das Competições Escolares Canoenses – CECA 2026, bem como às ações complementares vinculadas ao CEQUINHA e ao Mini Esportes, conforme diretrizes estabelecidas no Projeto Técnico Pedagógico e na Proposta SENEAELIS nº 057134/2
-- **[MUNICIPIO DE QUARAI](https://pncp.gov.br/app/editais/88123492000153/2026/183)** (RS, Pregão - Eletrônico, PNCP) · R$ 76.096,56 · encerra 05/01/2027 08:59 · _Confecção e vestuário, EPI_  
-  [Portal de Compras Públicas] - Constitui objeto da presente licitação o Registro de Preços, pelo período de 12 (doze) meses, para aquisição futura, eventual e parcelada de Uniformes e Equipamentos de Proteção Individual - E.P.Is, recomendados para as Serventes de Escolas e o Eletricista da Secretari
-- **[MUNICIPIO DE SAO JOSE DOS AUSENTES](https://pncp.gov.br/app/editais/92868850000124/2026/107)** (RS, Dispensa, PNCP) · R$ 38.400,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  CONTRATAÇÃO DE EMPRESAS ESPECIALIZADAS PARA A PRESTAÇÃO DE SERVIÇOS DE ORNAMENTAÇÃO E DECORAÇÃO DE AMBIENTES, COM FORNECIMENTO DE MATERIAIS, EQUIPAMENTOS, MONTAGEM, INSTALAÇÃO E MANUTENÇÃO, DESTINADOS À REALIZAÇÃO DO EVENTO XX SÃO JOSÉ DOS AUSENTES EM NOITE DE NATAL E DAS CERIMÔNIAS DE FORMATURA DO 
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/784)** (RS, Dispensa, PNCP) · R$ 6.084,00 · encerra — · _Confecção e vestuário_  
-  03 VESTIDOS DE GALA COM BORDADOS.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/530)** (RS, Dispensa, PNCP) · R$ 4.290,00 · encerra — · _Confecção e vestuário, Construção e material elétrico_  
-  AQUISIÇÃO DE UNIFORMES PADRONIZADOS - CAMISETA(12), CALÇA(9) E JAQUETA(11)- PARA OS MOTORISTAS , COM OBJETIVO DE PADRONIZAÇÃO , IDENTIFICAÇÃO VISUAL NAS ATIVIDADES EXTERNAS , EM AÇÕES DESENVOLVIDAS NO TERRITÓRIO , COMO FERRAMENTA DE APOIO AO PROCESSO DE TRABALHO DOS MESMOS, FORTALECENDO O VÍNCULO EN
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/615)** (RS, Dispensa, PNCP) · R$ 3.848,00 · encerra — · _Confecção e vestuário_  
-  CAMISETAS E CALÇÕES ESPORTIVOS PERSONALIZADOS.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/824)** (RS, Dispensa, PNCP) · R$ 3.115,20 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
-  COMPRA DE CALÇAS DE BRIM COM REFORÇO NO  MEIO DAS PERNAS COM LOGO DA PREFEITURA NO BOLSO
-- **[MUNICIPIO DE LAVRAS DO SUL](https://pncp.gov.br/app/editais/88201298000149/2026/1609)** (RS, Dispensa, PNCP) · R$ 1.701,36 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  MATERIAL E TECIDOS PARA DECORACAO DAS FORMATURAS DO 9  ANO DAS ESCOLAS MUNICIPAIS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/549)** (RS, Dispensa, PNCP) · R$ 1.319,37 · encerra — · _Confecção e vestuário_  
-  COMPRA DE CARTUCHO PARA MASCARA, MASCARA SEMI FACIAL E MACACÃO TAMANHO G PARA PROTEÇÃO DOS FUNCIONARIO QUE LIDAM COM PRODUTOS QUE PODEM CAUSAR DANOS A SAÚDE.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/726)** (RS, Dispensa, PNCP) · R$ 1.124,19 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
-  MATERIAL PARA CONFECÇÃO DE ROUPAS - SOBERANAS DA FEICAD
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/772)** (RS, Dispensa, PNCP) · R$ 772,90 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  MATERIAIS PARA CONFECÇÃO DE VESTIDOS.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/655)** (RS, Dispensa, PNCP) · R$ 600,00 · encerra — · _Confecção e vestuário_  
-  PRESTAÇÃO DE SERVIÇO DE CONFECÇÃO DE ALGODÃO DOCE. DIA 25 DE ABRI DE 2026 - DIA DA MULHER - PARQUE WALTER JOBIM, DAS 15 ÀS 19 HORAS.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/708)** (RS, Dispensa, PNCP) · R$ 600,00 · encerra — · _Calçados_  
-  SAPATOS DE COUROS PARA AS SOBERANAS DA FEICAD
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/658)** (RS, Dispensa, PNCP) · R$ 473,85 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  TECIDOS E AVIAMENTOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/794)** (RS, Dispensa, PNCP) · R$ 435,00 · encerra — · _Confecção e vestuário, Calçados_  
-  3 UNIDADES DE SAPATOS E 3 UNIDADES DE MEIA CALÇA PARA AS SOBERANAS;
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/703)** (RS, Dispensa, PNCP) · R$ 400,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  SERVIÇO DE LAVAGENS DE TECIDOS DE ORNAMENTAÇÃO - 20 TECIDOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/636)** (RS, Dispensa, PNCP) · R$ 368,00 · encerra — · _Calçados_  
-  compra de botinas para os servidores que ficou faltando receber as mesmas.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/533)** (RS, Dispensa, PNCP) · R$ 348,90 · encerra — · _Calçados_  
-  BOTINA PARA PROFISSIONAIS DA VIGILÂNCIA SANITÁRIA
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/753)** (RS, Dispensa, PNCP) · R$ 160,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  PLACA DE HOMENAGEM EM AÇO INOXIDÁVEL, IMPRESSÃO ULTRAVIOLETA E ESTOJO EM OXFORD.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/628)** (RS, Dispensa, PNCP) · R$ 83,40 · encerra — · _Confecção e vestuário_  
-  LENÇOS UMEDECIDOS
-- **[MUNICIPIO DE ALEGRIA](https://pncp.gov.br/app/editais/92465228000175/2026/253)** (RS, Dispensa, PNCP) · — · encerra — · _Confecção e vestuário_  
-  Fornecimento dos materiais necessários e prestação de serviços de confecção e instalação de tampa para o caminhão VW 26.280, pertencente à Secretaria Municipal de Obras do Município de Alegria/RS
-- **[COMANDO DA MARINHA](https://pncp.gov.br/app/editais/00394502000144/2026/18428)** (DF, Dispensa, PNCP) · R$ 65.307,08 · encerra 18/12/2026 08:00 · _Confecção e vestuário_  
-  Aquisição de uniformes especiais destinados ao Gabinete do Comandante da Marinha (GCM), nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.
-- **[FUNDO MUNICIPAL DE SAUDE DE PALMELO](https://pncp.gov.br/app/editais/12028647000100/2026/22)** (GO, Dispensa, PNCP) · R$ 1.725,00 · encerra 21/12/2026 07:50 · _Confecção e vestuário_  
-  SOLICITA A AQUISIÇAO DE 45 CAMISETAS PERSONALIZADAS E 01 FAIXA PERSONALIZADA PARA A CAMPANHA JANEIRO BRANCO 2027.
-- **[INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DO MUNICIPIO DE VARGINHA - INPREV](https://pncp.gov.br/app/editais/09215261000101/2026/53)** (MG, Dispensa, PNCP) · R$ 15.966,33 · encerra 21/12/2026 07:59 · _Confecção e vestuário_  
-  [Portal de Compras Públicas] - Contratação de empresa especializada em confecção de uniformes, destinados aos servidores do Instituto de Previdência dos Servidores Públicos do Município de Varginha - INPREV.
-- **[MUNICIPIO DE SIMOES FILHO](https://pncp.gov.br/app/editais/13927827000197/2026/156)** (BA, Dispensa, PNCP) · R$ 7.284,00 · encerra 21/12/2026 23:59 · _Confecção e vestuário_  
-  Contratação de empresa especializada para fornecimento de camisa, bonés e bolsas plotados, a serem utilizados pelos servidores que farão a entrega dos carnês do Imposto Predial e Territorial Urbano – IPTU do Município de Simões Filho - BA. PROCESSO POR VALOR GLOBAL. DESCRIÇÃO EM CONFORMIDADE COM O T
-- **[MUNICIPIO DE GABRIEL MONTEIRO](https://pncp.gov.br/app/editais/44431161000105/2026/2)** (SP, Pregão - Eletrônico, PNCP) · R$ 97.156,24 · encerra 29/12/2026 09:00 · _Confecção e vestuário_  
-  Aquisição de Uniformes Escolares e Conjunto de Inverno (Abrigo Escolar), composto por Jaqueta e Calça, destinado aos alunos da unidade escolar EMEIF – Maria Gazot Talarico e Creche Colo Materno
-- **[MUNICIPIO DE VARJAO DE MINAS](https://pncp.gov.br/app/editais/01609780000134/2026/27)** (MG, Pregão - Eletrônico, PNCP) · R$ 576.000,00 · encerra 30/12/2026 08:00 · _Confecção e vestuário_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM LOCAÇÃO DE CAMINHÃO COM EQUIPAMENTO HIDROJATO COMBINADO (HIDROJATO E AUTO VÁCUO), TANQUE COM CAPACIDADE MÍNIMA PARA 9.000(NOVE MIL) LITROS  DE ÁGUA E ARMAZENAMENTO DE DETRITOS, COMPOSTO POR BOMBA DE ALTA-PRESSÃO REGULÁVEL COM MANGOTES E CONEXÕES, INCLUINDO MOT
-- **[MUNICIPIO DE PACUJA](https://pncp.gov.br/app/editais/07734148000107/2027/3)** (CE, Pregão - Eletrônico, PNCP) · R$ 1.283.940,60 · encerra 04/01/2027 08:59 · _Confecção e vestuário_  
-  REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONFECÇÃO COM FORNECIMENTO DE UNIFORMES PERSONALIZADOS, SOB DEMANDA, PARA ATENDER ÀS NECESSIDADES DAS DIVERSAS SECRETARIAS MUNICIPAIS DE PACUJÁ/CE.
-- **[MUNICIPIO DE ALEM PARAIBA](https://pncp.gov.br/app/editais/17709197000135/2026/335)** (MG, Pregão - Eletrônico, PNCP) · R$ 4.001.782,58 · encerra 06/01/2027 08:59 · _Confecção e vestuário_  
-  Registro de Preços para futura e eventual aquisição de UNIFORMES ESCOLARES E ADMINISTRATIVOS, pelo período de 12 (doze) meses, em atendimento ás demandas de diversas secretarias municipais.
-- **[MUNICIPIO DE ARAGUAPAZ](https://pncp.gov.br/app/editais/00163147000100/2026/107)** (GO, Pregão - Eletrônico, PNCP) · — · encerra 06/01/2027 08:59 · _Tecidos, aviamentos, cama/mesa/banho_  
-  CONTRATAÇÃO DE UMA EMPRESA ESPECIALIZADA PARA AQUISIÇÃO DE MATERIAIS DE EXPEDIENTE E AVIAMENTOS, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES ADMINISTRATIVAS E OPERACIONAIS DAS SECRETARIAS MUNICIPAIS E DEMAIS ÓRGÃOS INTEGRANTES DO PODER EXECUTIVO DO MUNICÍPIO DE ARAGUAPAZ – GO.
-- **[MUNICIPIO DE CAETANOPOLIS](https://pncp.gov.br/app/editais/23221351000128/2026/59)** (MG, Pregão - Eletrônico, PNCP) · R$ 180.290,10 · encerra 07/01/2027 08:00 · _Confecção e vestuário_  
-  "Aquisição de blusa de uniforme escolar para distribuição aos alunos da Rede Municipal de Ensino da Prefeitura de Caetanópolis, conforme especificações constantes neste termo de referência.”.
-- **[MUNICIPIO DE PALMAS DE MONTE ALTO](https://pncp.gov.br/app/editais/13982590000147/2026/151)** (BA, Pregão - Eletrônico, PNCP) · — · encerra 07/01/2027 08:30 · _Confecção e vestuário_  
-  [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE CONFECÇÃO, PRODUÇÃO E FORNECIMENTO DE MATERIAIS GRÁFICOS E DE SINALIZAÇÃO VISUAL, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS DIVERSAS SECRETARIAS E ÓRGÃOS DA ADMI
-- **[MUNICIPIO DE ANDRADINA](https://pncp.gov.br/app/editais/44428506000171/2026/520)** (SP, Pregão - Eletrônico, PNCP) · R$ 1.488.528,00 · encerra 08/01/2027 08:30 · _Confecção e vestuário_  
-  AQUISIÇÃO DE UNIFORMES ESCOLARES PARA A REDE DE ENSINO MUNICIPAL
-- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL](https://pncp.gov.br/app/editais/13753471000112/2026/9)** (BA, Pregão - Eletrônico, PNCP) · R$ 338.872,80 · encerra 11/01/2027 17:00 · _Confecção e vestuário_  
-  Registro de Preços para eventual CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS FUNERÁRIOS E AQUISIÇÃO DE URNAS FÚNEBRES COM TRANSLADO E HIGIENIZAÇÕES DE CORPO E VESTUÁRIOS, A FIM DE ATENDER AS FAMÍLIAS CARENTES DO MUNICÍPIO DE JAGUARARI -BA
-- **[MUNICIPIO DE VIRGEM DA LAPA](https://pncp.gov.br/app/editais/18348730000143/2026/48)** (MG, Credenciamento, PNCP) · R$ 1.113.477,50 · encerra 31/12/2027 23:59 · _Tecidos, aviamentos, cama/mesa/banho_  
-  é Inexigibilidade para proceder com o Credenciamento de pessoa física e/ou jurídica especializada com vistas à prestação de serviços de corte, costura e ornamentação, na área de confecção para atender as necessidades das secretarias municipais do Município de Virgem da Lapa/MG
-- **[MUNICIPIO DE SAO JOSE DOS CORDEIROS](https://pncp.gov.br/app/editais/08873226000109/2026/72)** (PB, Dispensa, PNCP) · R$ 52.500,00 · encerra — · _Confecção e vestuário_  
-  Contratação imediata e urgente de Empresa Especializada para prestação de serviços de Confecção, Montagem e Instalação de Mobiliários para a nova Sede do Poder Executivo Municipal, com fornecimento de material, por período de 30 (trinta) dias, visando atender ao Município de São José dos Cordeiros/P
-- **[MUNICIPIO DE BANANEIRAS](https://pncp.gov.br/app/editais/08927915000159/2026/43)** (PB, Dispensa, PNCP) · R$ 26.485,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
-  AQUISIÇÃO DE ENXOVAL, PARA SUPRIR AS DEMANDAS DA SECRETARIA DE DESENVOLVIMENTO SOCIAL DO MUNICÍPIO DE BANANEIRAS-PB
-- **[MUNICIPIO DE RONDONOPOLIS](https://pncp.gov.br/app/editais/03347101000121/2026/248)** (MT, Dispensa, PNCP) · R$ 23.814,00 · encerra — · _Confecção e vestuário_  
-  CORRESPONDE À AQUISIÇÃO DE CAMISETAS PERSONALIZADAS, DESTINADAS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA, ESPORTE E LAZER, DO MUNICÍPIO DE RONDONÓPOLIS - MT. CONFORME O OFÍCIO Nº 3640/2026/DFA/SEMECEL E O PROTOCOLO: 89583/2026.
-- **[MUNICIPIO DE SAO RAFAEL](https://pncp.gov.br/app/editais/08085417000106/2026/156)** (RN, Dispensa, PNCP) · R$ 17.624,75 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
-  CONTRATAÇÃO DE SERVIÇOS DE COSTURA PARA CONFECÇÃO DE FIGURINOS DO ESPETÁCULO HISTÓRICO-CULTURAL DA EMANCIPAÇÃO POLÍTICA DE SÃO RAFAEL/RN.
-- **[MUNICIPIO DO RECIFE](https://pncp.gov.br/app/editais/10565000000192/2026/984)** (PE, Dispensa, PNCP) · R$ 4.139,00 · encerra — · _Confecção e vestuário, Impressão e material publicitário_  
-  SERVIÇO DE CONFECÇÃO DE TROFÉUS E BANNERS PARA PREMIAÇÃO DE ESTUDANTES DA REDE MUNICIPAL DE ENSINO DO RECIFE
-- **[SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA](https://pncp.gov.br/app/editais/96291141000180/2026/8608)** (SP, Dispensa, PNCP) · R$ 3.736,36 · encerra — · _Confecção e vestuário_  
-  SERVIÇO DE CONFECÇÃO DE CARIMBOS IDENTIFICADORES, RECARGA DE TONER PARA AS IMPRESSORAS DA ÀREA DA SAÚDE DAS UNIDADES PRISIONAIS "JAIRO DE ALMEIDA BUENO", "ASP MARIA FILOMENA DE SOUSA DIAS" E DO CENTRO DE RESSOCIALIZAÇÃO MASCULINO E CONFECÇÃO DE CAPAS PARA PROCESSO.
-- **[MUNICIPIO DE PEROLANDIA](https://pncp.gov.br/app/editais/24859324000148/2026/367)** (GO, Dispensa, PNCP) · R$ 3.135,00 · encerra — · _Confecção e vestuário, Impressão e material publicitário_  
-  PRESTAÇÃO DE SERVIÇO DE CONFECÇÃO DE ADESIVOS COM LOGO DA ADMINISTRAÇÃO PARA IDENTIFICAÇÃO DA FROTA DE VEÍCULOS MUNICIPAIS DA PREFEITURA MUNICIPAL DE PEROLÂNDIA.
-- **[MUNICIPIO DE LAGUNA CARAPA](https://pncp.gov.br/app/editais/01989813000119/2026/125)** (MS, Dispensa, PNCP) · R$ 2.750,25 · encerra — · _Confecção e vestuário_  
-  Confecção e fornecimento de camisas polo institucionais personalizadas, por meio do Fundo Municipal da Criança e do Adolescente de Laguna Carapã/MS.
-- **[MUNICIPIO DE SANTANA DO PARAISO](https://pncp.gov.br/app/editais/38515573000120/2026/192)** (MG, Dispensa, PNCP) · R$ 2,95 · encerra — · _Confecção e vestuário, Limpeza, uso pessoal e outros_  
-  Cotação Eletrônica para aquisição de barracas, aventais e bonés personalizados, destinados aos feirantes que atuam nas feiras livres e demais ações promovidas pelo Município de Santana do Paraíso/MG.
-- **[MUNICIPIO DE PALHOCA](https://pncp.gov.br/app/editais/82892316000108/2026/358)** (SC, Pregão - Eletrônico, PNCP) · R$ 555.860,00 · encerra 18/12/2026 08:29 · _Limpeza, uso pessoal e outros_  
-  Aquisição de água mineral sem gás, em diferentes tamanhos de embalagens, incluindo copos, garrafas e bombonas, e vasilhames para armazenamento para atendimento do Centro Administrativo Municipal, demais Secretarias, Fundos e Autarquias.
-- **[MUNICIPIO DE BALNEARIO CAMBORIU](https://pncp.gov.br/app/editais/83102285000107/2026/638)** (SC, Pregão - Eletrônico, PNCP) · R$ 443.003,40 · encerra 18/12/2026 10:00 · _Limpeza, uso pessoal e outros_  
-  Registro de Preços de água mineral acondicionada em bombonas de 20 litros, garrafas de 500 ml e copos de 200 ml, incluindo o fornecimento de vasilhames e suportes, conforme especificações e condições estabelecidas no Termo de Referência.
-- **[Prefeitura municipal de Flor do Sertão](https://diariomunicipal.sc.gov.br/?q=id:9090487)** (SC, Licitações, DOM/SC) · — · encerra 30/12/2026 · _Limpeza, uso pessoal e outros_  
-  AVISO DE LICITAÇÃO PL 98/2026 PP 32/2026 — Constitui o objeto do presente processo o REGISTRO DE PREÇOS para futura e eventual aquisição de material de copa, cozinha, limpeza e higienização para manutenção das Secretarias Municipais do município de Flor do Sertão, conforme descrição contida no ANEXO
-- **[MUNICIPIO DE PALMITOS](https://pncp.gov.br/app/editais/85361863000147/2026/174)** (SC, Pregão - Eletrônico, PNCP) · R$ 557.394,35 · encerra 05/01/2027 08:30 · _Construção e material elétrico_  
-  REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA, CORRETIVA E EMERGENCIAL DO SISTEMA DE ILUMINAÇÃO PÚBLICA DO MUNICÍPIO DE PALMITOS/SC, COM FORNECIMENTO DE MÃO DE OBRA ESPECIALIZADA E DE MATERIAIS ELÉTRICOS E DE ILUMINAÇ
-- **[FUNDO MUNICIPAL DE EDUCACAO DE CAMBORIU](https://pncp.gov.br/app/editais/30753994000188/2026/92)** (SC, Pregão - Eletrônico, PNCP) · R$ 105.566,64 · encerra 06/01/2027 12:00 · _Limpeza, uso pessoal e outros_  
-  SELEÇÃO DE PROPOSTAS VISANDO REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE LIMPEZA, TRATAMENTO FÍSICO-QUÍMICO DA ÁGUA E MANUTENÇÃO PREVENTIVA E CORRETIVA DE 02 (DUAS) PISCINAS UTILIZADAS NAS ATIVIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE CAM
-- **[CAMARA MUNICIPAL DE PALHOCA](https://pncp.gov.br/app/editais/75813675000159/2027/2)** (SC, Pregão - Eletrônico, PNCP) · R$ 67.183,30 · encerra 11/01/2027 09:00 · _Limpeza, uso pessoal e outros_  
-  Escolha da proposta mais vantajosa para formação de registro de preços para futuras e eventuais aquisições de MATERIAIS DE LIMPEZA e MATERIAIS DE COPA, destinados ao atendimento das necessidades de consumo da Câmara Municipal de Palhoça/SC, conforme condições, quantidades e exigências estabelecidas 
-- **[MUNICIPIO DE LAGES](https://pncp.gov.br/app/editais/82777301000190/2026/330)** (SC, Pregão - Eletrônico, PNCP) · R$ 1.738.386,80 · encerra 18/01/2027 09:00 · _Alimentos e bufê_  
-  Registo de preços para contratação de serviços de preparo e fornecimento de refeições (café da manhã, almoço, café da tarde e jantar), no sistema self-service, de forma futura e eventual conforme a demanda, incluindo a disponibilização de todos os insumos, materiais, equipamentos e mão de obra neces
-- **[MUNICIPIO DE RIO FORTUNA](https://pncp.gov.br/app/editais/82926585000130/2026/117)** (SC, Pregão - Eletrônico, PNCP) · R$ 169.978,00 · encerra 19/01/2027 08:00 · _Alimentos e bufê_  
-  AQUISIÇÃO DE REFEIÇÕES PRONTAS, ACONDICIONADAS EM MARMITAS, DESTINADAS ÀS UNIDADES REQUISITANTES DO MUNICÍPIO DE RIO FORTUNA/SC.
-- **[MUNICIPIO DE BOTUVERA](https://pncp.gov.br/app/editais/83102350000196/2026/102)** (SC, Pregão - Eletrônico, PNCP) · R$ 177.226,10 · encerra 21/01/2027 08:00 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Aquisição e instalação de equipamentos, maquinários e mobiliários industriais, utensílios operacionais e demais bens necessários para a estruturação e adequação sanitária do Abatedouro Municipal, conforme documentos do processo.
-- **[MUNICIPIO DE BOTUVERA](https://pncp.gov.br/app/editais/83102350000196/2026/97)** (SC, Pregão - Eletrônico, PNCP) · R$ 177.226,10 · encerra 21/01/2027 08:00 · _Limpeza, uso pessoal e outros_  
-  EQUIPAMENTOS DIVERSOS ABATEDOURO MUNICIPAL: Aquisição e instalação de equipamentos, maquinários e mobiliários industriais, utensílios operacionais e demais bens necessários para a estruturação e adequação sanitária do Abatedouro Municipal.
-- **[AGENCIA PUBLICA INTERMUNICIPAL DE SERVICOS DO VALE EUROPEU - APIS](https://pncp.gov.br/app/editais/03269695000108/2026/159)** (SC, Dispensa, PNCP) · R$ 20.093,50 · encerra — · _Alimentos e bufê_  
-  Contratação de empresa especializada para fornecimento de alimentação e/ou lanches, mediante demanda, destinados ao desenvolvimento das atividades assistenciais, terapêuticas, socioeducativas e institucionais realizadas pelo CAPS I Microrregional de Timbó e pelo Serviço de Acolhimento Familiar da Co
-- **[SERVICO AUTONOMO MUN ICIPAL DE AGUAS E ESGOTO](https://pncp.gov.br/app/editais/05278562000115/2026/197)** (SC, Dispensa, PNCP) · R$ 16.312,50 · encerra — · _Alimentos e bufê_  
-  AQUISIÇÃO DE GÊNERO ALIMENTÍCIO (LEITE) PARA PREPARO DO CAFÉ DA AUTARQUIA QUE É SERVIDO AOS SERVIDORES E AO PÚBLICO EM GERAL QUE BUSCA ATENDIMENTO JUNTO AO SERVIÇO AUTÔNOMO MUNICIPAL DE ÁGUA E ESGOTO - SAMAE.
-- **[MUNICIPIO DE GUATAMBU](https://pncp.gov.br/app/editais/95990206000112/2026/135)** (SC, Dispensa, PNCP) · R$ 12.135,92 · encerra — · _Construção e material elétrico_  
-  AQUISIÇÃO DE TINTAS PARA DEMARCAÇÃO VIÁRIA, TINTA ACRÍLICA BRANCA À BASE DE ÁGUA E SOLVENTE/DILUENTE PARA TINTA DE DEMARCAÇÃO VIÁRIA, DESTINADOS AOS SERVIÇOS DE PINTURA DE FAIXAS DE SINALIZAÇÃO E MEIOS-FIOS NAS VIAS PÚBLICAS DO MUNICÍPIO DE GUATAMBU/SC. OS MATERIAIS SERÃO UTILIZADOS NA ORGANIZAÇÃO, 
-- **[Prefeitura municipal de Guatambú](https://diariomunicipal.sc.gov.br/?q=id:9106618)** (SC, Dispensa, DOM/SC) · R$ 12.135,92 · encerra — · _Construção e material elétrico_  
-  DISPENSA 113-2026 PMG - TINTAS DEMARCACAO VIARIA — ição de tintas para demarcação viária, tinta acrílica branca à base de água e solvente/diluente para tinta de demarcação viária, destinados aos serviços de pintura de faixas de sinalização e meios-fios nas vias públicas do Município de Guatambu/SC, 
-- **[MUNICIPIO DE URUSSANGA](https://pncp.gov.br/app/editais/82930181000110/2026/431)** (SC, Dispensa, PNCP) · R$ 10.440,00 · encerra — · _Impressão e material publicitário_  
-  Contratação de empresa especializada para prestação de serviços de comunicação visual, compreendendo a confecção e instalação de logotipos oficiais da Polícia Militar em acrílico de alto relevo, adesivos para identificação de setores internos, adesivos perfurados para portas, placas em acrílico e AC
-- **[Prefeitura municipal de Urussanga](https://diariomunicipal.sc.gov.br/?q=id:9104241)** (SC, Dispensa, DOM/SC) · R$ 10.440,00 · encerra — · _Impressão e material publicitário_  
-  AVISO DE DISPENSA DE LICITAÇÃO Nº 228/2026/PMU — 1 1/Página: PROCESSO LICITATÓRIO N° HOMOLOGAÇÃO: CONTRATANTE: OBJETO: Contratação de empresa especializada para prestação de serviços de comunicação visual, compreendendo a confecção e instalação de logotipos oficiais da Polícia Militar em acrílico de
-- **[CONSORCIO INTERMUNICIPAL DE SANEAMENTO AMBIENTAL](https://pncp.gov.br/app/editais/08484353000116/2026/55)** (SC, Dispensa, PNCP) · R$ 1.875,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  AQUISIÇÃO DE AMOSTRADORES DESCARTÁVEIS (BAILERS) PARA COLETA DE ÁGUA SUBTERRÂNEA.
-- **[Prefeitura Municipal de Rio Fortuna](https://diariomunicipal.sc.gov.br/?q=id:9105742)** (SC, Pregão Eletrônico, DOM/SC) · — · encerra — · _Alimentos e bufê_  
-  PROCESSO LICITATÓRIO Nº 148/2026 PREGÃO ELETRÔNICO Nº 15/2026 — ESTADO DE SANTA CATARINA MUNICÍPIO DE RIO FORTUNA Processo Licitatório nº 148/2026 Pregão Eletrônico nº 15/2026 O Prefeito Municipal de Rio Fortuna torna público para conhecimento dos interessados, que realizará às 09:00hrs (nove horas)
-- **[INSTITUTO DE PESOS E MEDIDAS DO ESTADO DO PARANA](https://pncp.gov.br/app/editais/76071869000199/2026/72)** (PR, Dispensa, PNCP) · R$ 7.880,00 · encerra 15/12/2026 00:00 · _Impressão e material publicitário_  
-  Aquisição de bobinas de papel branco termo sensível, não adesivo, para atendimento às
-necessidades do Instituto de Pesos e Medidas do Paraná - IPEM-PR.
-- **[MUNICIPIO DE JAGUAPITA](https://pncp.gov.br/app/editais/75457341000190/2026/110)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.166.280,40 · encerra 16/12/2026 08:20 · _Limpeza, uso pessoal e outros_  
-  REGISTRO DE PREÇOS, OBJETIVANDO FUTURAS E EVENTUAIS AQUISIÇÕES DE MATERIAIS DE LAVANDERIA, HIGIENE, LIMPEZA, DESCARTÁVEIS E UTENSÍLIOS DE USO GERAL, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DO HOSPITAL MUNICIPAL PREFEITO JOAQUIM RODRIGUES DA SILVA, DAS UNIDADES DE ATENÇÃO PRIMÁRIA À SAÚDE E DOS DE
-- **[MUNICIPIO DE CAMPO BONITO](https://pncp.gov.br/app/editais/80869621000145/2026/76)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.386.971,00 · encerra 17/12/2026 08:00 · _Limpeza, uso pessoal e outros_  
-  Aquisicao de medicamentos destinados a dispensacao em atendimento ambulatorial nas Farmacias Municipais e nas Unidades Basicas de Saude  UBS   bem como de materiais farmacologicos descartaveis para suporte aos procedimentos assistenciais realizados na Rede Municipal de Saude de Campo Bonito   PR.
-- **[MUNICIPIO DE RIO BOM](https://pncp.gov.br/app/editais/75771212000171/2026/96)** (PR, Pregão - Eletrônico, PNCP) · R$ 584.983,25 · encerra 18/12/2026 08:00 · _Limpeza, uso pessoal e outros_  
-  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COZINHA E UTENSÍLIOS, INCLUINDO RECARGA DE GÁS DE COZINHA P13, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DOS DIVERSOS SETORES DO MUNICÍPIO DE RIO BOM/PR
-- **[INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO PARANA](https://pncp.gov.br/app/editais/10652179000115/2026/498)** (PR, Dispensa, PNCP) · R$ 64.403,76 · encerra 21/12/2026 08:00 · _Alimentos e bufê_  
-  Aquisição de equipamentos destinados à estruturação do refeitório, com o objetivo de viabilizar a oferta de alimentação escolar aos estudantes.
-- **[MUNICIPIO DE ITAPEJARA D'OESTE](https://pncp.gov.br/app/editais/76995430000152/2026/215)** (PR, Pregão - Eletrônico, PNCP) · R$ 339.341,75 · encerra 21/12/2026 10:00 · _Limpeza, uso pessoal e outros_  
-  Contratação de empresa especializada na comercialização de equipamentos e utensílios em geral destinados as cozinhas das escolas municipais e destinados a implantação da panificadora municipal vinculadas ao Departamento Municipal de Educação do Município de Itapejara D’Oeste - PR.
-- **[MUNICIPIO DE ITAPEJARA D'OESTE](https://pncp.gov.br/app/editais/76995430000152/2026/217)** (PR, Pregão - Eletrônico, PNCP) · R$ 339.341,75 · encerra 21/12/2026 10:00 · _Limpeza, uso pessoal e outros_  
-  Contratacao de empresa especializada na comercializacao de equipamentos e utensilios em geral destinados as cozinhas das escolas municipais e destinados a implantacao da panificadora municipal vinculadas ao Departamento Municipal de Educacao do Municipio de Itapejara D Oeste   PR.
-- **[MUNICIPIO DE PARANAVAI](https://pncp.gov.br/app/editais/76977768000181/2026/231)** (PR, Pregão - Eletrônico, PNCP) · R$ 4.392.524,45 · encerra 22/12/2026 08:29 · _Limpeza, uso pessoal e outros_  
-  Registro de Preços para futura e eventual aquisição de materiais e utensílios de limpeza para atendimento às demandas das Secretarias Municipais.
-- **[MUNICIPIO DE RIO BRANCO DO IVAI](https://pncp.gov.br/app/editais/01612413000190/2026/89)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.231.807,56 · encerra 28/12/2026 08:50 · _Veículos e autopeças_  
-  Aquisição de pneus novos de preferencia nacional, Câmaras de ar e protetores de maquinas e veiculos pertencentes a esta municipalidade
-- **[MUNICIPIO DE FERNANDES PINHEIRO](https://pncp.gov.br/app/editais/01619323000120/2026/195)** (PR, Pregão - Eletrônico, PNCP) · R$ 570.545,33 · encerra 06/01/2027 08:30 · _Limpeza, uso pessoal e outros_  
-  aquisição de materiais de limpeza e higiene, produtos descartáveis, utensílios e acessórios de limpeza, destinados ao atendimento das necessidades das Secretarias Municipais de Fernandes Pinheiro
-- **[MUNICIPIO DE SAO CARLOS DO IVAI](https://pncp.gov.br/app/editais/75498576000120/2026/224)** (PR, Pregão - Eletrônico, PNCP) · R$ 270.996,00 · encerra 07/01/2027 13:30 · _Alimentos e bufê_  
-  FORNECIMENTO DE CESTAS BASICAS
-- **[MUNICIPIO DE ANDIRA](https://pncp.gov.br/app/editais/76235761000194/2026/149)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.200.097,76 · encerra 08/01/2027 08:59 · _Construção e material elétrico_  
-  REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS ELÉTRICOS, DE ILUMINAÇÃO DECORATIVA, ENFEITES NATALINOS E DEMAIS MATERIAIS DESTINADOS À CONFECÇÃO, MONTAGEM E ORNAMENTAÇÃO DE ESPAÇOS PÚBLICOS, INCLUINDO RUAS, PRAÇAS E DEMAIS LOCAIS DESTINADOS ÀS FESTIVIDADES NATALINAS DO MUNICÍPIO DE
-- **[MUNICIPIO DE ARAPONGAS](https://pncp.gov.br/app/editais/76958966000106/2027/4)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.250.608,23 · encerra 08/01/2027 09:00 · _Limpeza, uso pessoal e outros_  
-  Registro de preços para futura e eventual aquisição parcelada de utensílios de cozinha, em atendimento à Diversas Secretarias.
-- **[MUNICIPIO DE ARAPONGAS](https://pncp.gov.br/app/editais/76958966000106/2026/478)** (PR, Pregão - Eletrônico, PNCP) · — · encerra 08/01/2027 09:00 · _Limpeza, uso pessoal e outros_  
-  Registro de preços para futura e eventual aquisição parcelada de utensílios de cozinha, em atendimento à Diversas Secretarias.
-- **[MUNICIPIO DE PITANGA](https://pncp.gov.br/app/editais/76172907000108/2026/249)** (PR, Pregão - Eletrônico, PNCP) · R$ 216.240,00 · encerra 11/01/2027 08:00 · _Alimentos e bufê_  
-  Registro de Preços pelo período de 12 (doze) meses com renovação de saldo, para futura e eventual contratação de empresa para fornecimento de Cestas Básicas destinadas a famílias e indivíduos em situação de vulnerabilidade social, em atendimento a Secretaria Municipal de Desenvolvimento Social e Cid
-- **[MUNICIPIO DE NOVA PRATA DO IGUACU](https://pncp.gov.br/app/editais/78103884000105/2026/183)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.760.855,00 · encerra 11/01/2027 08:30 · _Construção e material elétrico_  
-  Aquisição de materiais elétricos, braços e luminárias, de forma parcelada, a serem utilizados na manutenção da iluminação pública do Município de Nova Prata do Iguaçu - PR.
-- **[MUNICIPIO DE QUITANDINHA](https://pncp.gov.br/app/editais/76002674000197/2026/124)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.177.983,18 · encerra 11/01/2027 08:45 · _Limpeza, uso pessoal e outros_  
-  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE HIGIENE, LIMPEZA E DESCARTÁVEIS
-- **[MUNICIPIO DE CALIFORNIA](https://pncp.gov.br/app/editais/75771279000106/2026/127)** (PR, Pregão - Eletrônico, PNCP) · R$ 24.802,62 · encerra 13/01/2027 08:59 · _Alimentos e bufê_  
-  Registro de Preços para futura e eventual aquisição de peças e serviços de manutenção preventiva e corretiva dos sistemas de gás liquefeito de petróleo (GLP) incluindo o fornecimento e substituição de peças, componentes, conexões, tubulações, válvulas, reguladores de pressão e demais itens necessári
-- **[MUNICIPIO DE CASCAVEL](https://pncp.gov.br/app/editais/76208867000107/2026/750)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.212.146,84 · encerra 13/01/2027 09:00 · _Alimentos e bufê_  
-  Registro de Preços para aquisição de hortifrutigranjeiros, alimentos secos, carnes e rações para alimentação do plantel Zoológico Municipal de Cascavel.
-- **[MUNICIPIO DE MANDAGUARI](https://pncp.gov.br/app/editais/76285345000109/2027/5)** (PR, Pregão - Eletrônico, PNCP) · R$ 595.804,85 · encerra 15/01/2027 09:00 · _Impressão e material publicitário_  
-  CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE PLOTAGEM, IMPRESSÃO DIGITAL E ADESIVAGEM, INCLUINDO FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, INSTALAÇÃO E REMOÇÃO, PARA ATENDER ÀS DEMANDAS DE COMUNICAÇÃO VISUAL E SINALIZAÇÃO INTERNA E EXTERNA DO MUNICÍPIO DE MANDAGUARI
-- **[MUNICIPIO DE CRUZ MACHADO](https://pncp.gov.br/app/editais/76339688000109/2026/183)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.159.773,79 · encerra 20/01/2027 08:00 · _Limpeza, uso pessoal e outros_  
-  Constitui objeto desta licitação o Registro Preço aquisição de materiais descartáveis e demais materiais para uso no Hospital Municipal, Centro de Saúde e Unidades Básicas de Saúde, conforme condições e exigências estabelecidas neste edital e seus anexos.
-- **[INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL-FUNDEPAR](https://pncp.gov.br/app/editais/22112109000153/2026/431)** (PR, Pregão - Eletrônico, PNCP) · R$ 52.544.000,00 · encerra 20/01/2027 09:30 · _Alimentos e bufê_  
-  Registro de Preços, pelo período de um ano, podendo ser prorrogado por igual período, desde que comprovado o preço vantajoso, para futura e eventual aquisição do Grupo XV Pão de queijo e Pão de batata, destinado ao Programa de Alimentação Escolar.
-- **[MUNICIPIO DE NOVA OLIMPIA](https://pncp.gov.br/app/editais/75799577000104/2026/150)** (PR, Pregão - Presencial, PNCP) · R$ 1.339.653,31 · encerra 04/02/2027 09:00 · _Alimentos e bufê_  
-  Contratação de empresas para futuro e eventual fornecimento de gêneros alimentícios, conforme demanda, visando atender às necessidades das Secretarias do Município de Nova Olímpia – PR.
-- **[CONSORCIO METROPOLITANO DE SAUDE DO PARANA - COMESP](https://pncp.gov.br/app/editais/08061295000118/2026/218)** (PR, Dispensa, PNCP) · R$ 33.500,00 · encerra — · _Impressão e material publicitário_  
-  Contratação de empresa especializada em comunicação visual para fornecimento e instalação de materiais diversos de identificação visual, incluindo placas de identificação, plotagem adesiva, totem direcional externo e placas externas de acordo com projeto de comunicação visual do COMESP condições, qu
-- **[MUNICIPIO DE ALECRIM](https://pncp.gov.br/app/editais/87612784000197/2026/137)** (RS, Dispensa, PNCP) · R$ 4.340,00 · encerra 15/12/2026 09:00 · _Alimentos e bufê_  
-  AQUISIÇÃO EMERGENCIAL DE GÊNEROS ALIMENTICIOS PARA A MERENDA ESCOLAR EM VIRTUDE DE TERMINO DE ESTOQUE DOS ITENS LICITADOS PARA SUPRIR OS ULTIMOS DIAS DO PERIODO ESCOLAR DA REDE MUNICIPAL DE ENSINO DE ALECRIM/RS.
-- **[MUNICIPIO DE CAMPO BOM](https://pncp.gov.br/app/editais/90832619000155/2026/647)** (RS, Pregão - Eletrônico, PNCP) · R$ 1.199.623,99 · encerra 16/12/2026 13:29 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Aquisição de utensilios de cozinha
-- **[CENTRO NACIONAL DE TEC ELETRONICA AVANçADA SA](https://pncp.gov.br/app/editais/10770641000189/2026/163)** (RS, Dispensa, PNCP) · R$ 3.113,50 · encerra 17/12/2026 08:00 · _Limpeza, uso pessoal e outros_  
-  Aquisição de Copo plástico descartável conforme condições e exigências estabelecidas neste instrumento
-- **[MUNICIPIO DE IJUI](https://pncp.gov.br/app/editais/90738196000109/2026/1107)** (RS, Pregão - Eletrônico, PNCP) · R$ 973.552,21 · encerra 17/12/2026 09:30 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Registro de Preços para futura e eventual aquisição de utensílios e equipamentos de cozinha para as escolas da rede municipal de ensino do Município de Ijuí/RS.
-- **[MUNICIPIO DE IJUI](https://pncp.gov.br/app/editais/90738196000109/2026/1108)** (RS, Pregão - Eletrônico, PNCP) · R$ 973.552,21 · encerra 17/12/2026 09:30 · _Limpeza, uso pessoal e outros_  
-  Registro de Precos para futura e eventual aquisicao de utensilios e equipamentos de cozinha para as escolas da rede municipal de ensino do Municipio de Ijui RS.
-- **[HOSPITAL NOSSA SENHORA DA CONCEICAO S/A](https://pncp.gov.br/app/editais/92787118000120/2026/1136)** (RS, Pregão - Eletrônico, PNCP) · — · encerra 18/12/2026 09:30 · _Limpeza, uso pessoal e outros_  
-  O presente Pregão Eletrônico tem por objeto Instrumental Médico Hospitalar (CANULAS, COPO DE BECKER E PINÇAS), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Intern
-- **[MUNICIPIO DE SARANDI](https://pncp.gov.br/app/editais/97320030000117/2026/256)** (RS, Pregão - Eletrônico, PNCP) · R$ 354.050,00 · encerra 21/12/2026 08:29 · _Limpeza, uso pessoal e outros_  
-  Aquisição de fraldas descartáveis infantis e geriátricas para a Secretaria Municipal de Saúde de Sarandi/RS.
-- **[MUNICIPIO DE PELOTAS](https://pncp.gov.br/app/editais/87455531000157/2026/456)** (RS, Dispensa, PNCP) · R$ 47.261,90 · encerra 22/12/2026 08:30 · _Construção e material elétrico_  
-  [Portal de Compras Públicas] - AQUISIÇÃO DE MATERIAIS DE CONSTRUÇÃO E MANUTENÇÃO PREDIAL - SMS
-- **[CAMARA MUNICIPAL DE NOVO HAMBURGO](https://pncp.gov.br/app/editais/94709284000133/2026/44)** (RS, Pregão - Eletrônico, PNCP) · R$ 27.397,20 · encerra 22/12/2026 12:00 · _Limpeza, uso pessoal e outros_  
-  PREGÃO SRP - Registro de preços para futura e eventual aquisição de balas e água mineral natural sem gás, em copos de 200 ml e caixas com 48 copos, para as sessões e os eventos institucionais da Câmara Municipal de Novo Hamburgo, pelo período inicial de 12 meses, com possibilidade de prorrogação por
-- **[FUNDO MUNICIPAL DA SAUDE DE MATO LEITAO](https://pncp.gov.br/app/editais/10519243000194/2026/12)** (RS, Pregão - Eletrônico, PNCP) · R$ 27.525,10 · encerra 23/12/2026 08:59 · _Limpeza, uso pessoal e outros_  
-  Maquinas, Utensílios e Equipamentos Diversos
-- **[MUNICIPIO DE ARROIO DO MEIO](https://pncp.gov.br/app/editais/87297271000139/2026/172)** (RS, Pregão - Eletrônico, PNCP) · R$ 122.287,11 · encerra 28/12/2026 07:59 · _Veículos e autopeças_  
-  AQUISIÇÃO DE VEÍCULO NOVO
-- **[MUNICIPIO DE SAO BORJA](https://pncp.gov.br/app/editais/88489786000101/2026/223)** (RS, Pregão - Eletrônico, PNCP) · R$ 89.670,28 · encerra 28/12/2026 08:29 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Registro de preços para aquisição de insumos de reação, materiais de procedimento, utensílios de rotina e equipamentos necessários para manutenção e adequação dos serviços no Laboratório de Fronteira
-- **[MUNICIPIO DE PORTO ALEGRE](https://pncp.gov.br/app/editais/92963560000160/2026/1641)** (RS, Pregão - Eletrônico, PNCP) · R$ 137.631,18 · encerra 28/12/2026 08:59 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Aquisição de itens diversos - peças e filtros para equipamentos de cozinha, dispenser de copos, carros de transporte de carga, pallet, paleteiras, escadas articuladas e de plataforma e baterias, para a Administração Pública Municipal.
-- **[MUNICIPIO DE JACUIZINHO](https://pncp.gov.br/app/editais/04217901000190/2026/72)** (RS, Pregão - Eletrônico, PNCP) · R$ 157.069,40 · encerra 29/12/2026 08:30 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE E UTENSÍLIOS DE LIMPEZA, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DAS SECRETARIAS E DEMAIS SETORES DO MUNICÍPIO DE JACUIZINHO/RS.
-- **[MUNICIPIO DE AGUDO](https://pncp.gov.br/app/editais/87531976000179/2026/117)** (RS, Pregão - Eletrônico, PNCP) · — · encerra 29/12/2026 08:59 · _Limpeza, uso pessoal e outros_  
-  Constitui objeto da presente licitacao a contratacao de empresa s  especializada s  para o fornecimento de bens permanentes  incluindo equipamentos medico hospitalares e odontologicos  mobiliario em geral  utensilios e equipamentos domesticos  bem como outros equipamentos e aparelhos permanentes  no
-- **[MUNICIPIO DE CAMPO BOM](https://pncp.gov.br/app/editais/90832619000155/2026/686)** (RS, Pregão - Eletrônico, PNCP) · R$ 77.122,48 · encerra 29/12/2026 13:29 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Registro de Preços para eventual e futura aquisição parcelada de água mineral (com e sem gás, em copos, garrafas, galões e bombonas).
-- **[MUNICIPIO DO RIO GRANDE](https://pncp.gov.br/app/editais/88566872000162/2026/741)** (RS, Pregão - Eletrônico, PNCP) · R$ 10.732.544,00 · encerra 30/12/2026 08:00 · _Construção e material elétrico_  
-  Aquisição de Material Elétrico
-- **[MUNICIPIO DE SAO SEPE](https://pncp.gov.br/app/editais/97229181000164/2026/541)** (RS, Pregão - Eletrônico, PNCP) · R$ 171.500,00 · encerra 04/01/2027 08:50 · _Alimentos e bufê_  
-  Trata-se de Requisição de Compras com objetivo de contratação de empresa especializada em prestação de serviço de fornecimento de refeições (marmitex) para a unidade de saúde CAPS1.Tal procedimento se dará por licitação, nos termos do inciso IV, do artigo 78, da Lei 14.133/21.A estimativa das quanti
-- **[MUNICIPIO DE SAO SEPE](https://pncp.gov.br/app/editais/97229181000164/2026/542)** (RS, Pregão - Eletrônico, PNCP) · R$ 171.500,00 · encerra 04/01/2027 08:50 · _Alimentos e bufê_  
-  Registro de preço para aquisição de refeições em marmitex.
-- **[FUNDACAO MUNICIPAL DE SAUDE DE SANTA ROSA](https://pncp.gov.br/app/editais/01273946000194/2026/170)** (RS, Pregão - Eletrônico, PNCP) · R$ 95.478,48 · encerra 05/01/2027 07:59 · _Construção e material elétrico_  
-  Aquisição de Materiais de Construção
-- **[SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES](https://pncp.gov.br/app/editais/87958658000199/2027/1)** (RS, Pregão - Eletrônico, PNCP) · R$ 465.074,88 · encerra 05/01/2027 09:00 · _Limpeza, uso pessoal e outros_  
+- **[MUNICIPIO DE SAO MIGUEL D'OESTE](https://pncp.gov.br/app/editais/82821174000180/2026/586)** (SC, Pregão - Eletrônico, PNCP) · R$ 42.746,66 · encerra 06/01/2027 08:15 · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE CONFECÇÃO E FORNECIMENTO DE 4.000 (QUATRO MIL) POTES DE BOLO RECHEADO E LOCAÇÃO DE CAMINHÃO-BAÚ REFRIGERADO PARA O EVENTO ALUSIVO AO 73º ANIVERSÁRIO DE EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA DE SÃO MIGUEL DO OESTE/SC, DEMANDADO PELA SECRETARIA MUNICI
+- **[MUNICIPIO DE CANELINHA](https://pncp.gov.br/app/editais/82562893000123/2026/172)** (SC, Pregão - Eletrônico, PNCP) · R$ 61.225,00 · encerra 12/01/2027 08:50 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [Portal de Compras Públicas] - Contratação de empresa para fornecimento, confecção sob medida e instalação de cortinas em tecido tipo Oxford Blackout, incluindo medição prévia, fornecimento de varões, suportes, acessórios e mão de obra necessária à instalação, destinadas às unidades escolares da Red
+- **[MUNICIPIO DE BRACO DO NORTE](https://pncp.gov.br/app/editais/82926551000145/2026/239)** (SC, Pregão - Eletrônico, PNCP) · R$ 1.484.500,00 · encerra 13/01/2027 13:59 · _Confecção e vestuário, Calçados_  
+  [Portal de Compras Públicas] - "Registro de Preços para aquisição de itens de higiene pessoal, vestuário, calçados e itens de cama, banho e apoio ao acolhimento, destinados ao atendimento dos diversos públicos acompanhados pela Secretaria Municipal de Assistência Social do Município de Braço do Nort
+- **[MUNICIPIO DE CANELINHA](https://pncp.gov.br/app/editais/82562893000123/2026/175)** (SC, Pregão - Eletrônico, PNCP) · R$ 586.710,80 · encerra 14/01/2027 07:50 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - Registro de Preços para futura e eventual aquisição de kits de uniformes escolares e camisetas avulsas, com confecção, personalização e entrega, destinados aos alunos da Rede Municipal de Ensino, com julgamento pelo menor preço por item, conforme especificações, quanti
+- **[MUNICIPIO DE LAGES](https://pncp.gov.br/app/editais/82777301000190/2026/334)** (SC, Pregão - Eletrônico, PNCP) · R$ 449.475,57 · encerra 20/01/2027 09:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Registro de preços para Contratação de empresa especializada para fornecimento e instalação de Cortinas e Persianas, para diversos órgãos e setores da Prefeitura Municipal de Lages/SC.
+- **[SANTA CATARINA TRIBUNAL DE JUSTICA](https://pncp.gov.br/app/editais/83845701000159/2026/82)** (SC, Pregão - Eletrônico, PNCP) · R$ 40.971.567,60 · encerra 21/01/2027 13:00 · _Confecção e vestuário_  
+  Contratação de serviços contínuos com regime de dedicação exclusiva de mão de obra de motorista para atendimento das unidades do Poder Judiciário do Estado de Santa Catarina, sob o regime de empreitada por preço unitário, conforme as condições, quantidades e exigências estabelecidas no termo de refe
+- **[MUNICIPIO DE JOINVILLE](https://pncp.gov.br/app/editais/83169623000110/2026/568)** (SC, Pregão - Eletrônico, PNCP) · R$ 2.648.013,01 · encerra 27/01/2027 08:30 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de materiais de artesanato e armarinho
+- **[SAMAE - Serviço Autônomo Municipal de Água e Esgoto de Timbó](https://diariomunicipal.sc.gov.br/?q=id:9136775)** (SC, Licitações, DOM/SC) · R$ 65.492,11 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  ATO DE CONTRATAÇÃO DIRETA 199/2026 - SAMAE TIMBÓ — ADEIRAS RECLINÁVEIS COM REGULAGEM DE POSIÇÃO, CONFECCIONADAS EM METAL LEVE E TECIDO/MALHA SINTÉTICA, PARA A ÁREA DE DESCANSO DO SETOR DE COLETA DE RESÍDUOS SÓLIDOS DO SAMAE TIMBÓ., cujas quantidades, especificações detalhadas e preços unitário e tot
+- **[CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DA REGIAO DA AMFRI - CIM-AMFRI](https://pncp.gov.br/app/editais/32980376000104/2026/65)** (SC, Dispensa, PNCP) · R$ 65.021,70 · encerra — · _Confecção e vestuário, Calçados_  
+  Aquisição de kit policial individual, composto por itens de vestuário, calçados, acessórios e equipamentos de uso operacional, destinado aos tripulantes e integrantes da 3ª Companhia de Aviação da Polícia Militar de Santa Catarina.
+- **[SANTA CATARINA TRIBUNAL DE CONTAS](https://pncp.gov.br/app/editais/83279448000113/2026/225)** (SC, Dispensa, PNCP) · R$ 64.442,40 · encerra — · _Confecção e vestuário, Calçados_  
+  fornecimento de uniformes sociais: camisas sociais, calças sociais, ternos e sapatos para atender as necessidades de profissionais que exercem a função de motorista, conforme condições, quantidades e exigências estabelecidas no Termo de Referência.
+- **[MUNICIPIO DE GUARAMIRIM](https://pncp.gov.br/app/editais/83102475000116/2026/167)** (SC, Dispensa, PNCP) · R$ 19.848,35 · encerra — · _Confecção e vestuário_  
+  Contratação, por dispensa de licitação, de empresa especializada em assessoria técnica para análise de amostras de uniformes escolares, incluindo avaliação técnica, ensaios laboratoriais e emissão de relatórios, para atender às necessidades da Secretaria da Educação do município de Guaramirim-SC.
+- **[FUNDACAO MUNICIPAL DO MEIO AMBIENTE DE PORTO BELO](https://pncp.gov.br/app/editais/16708223000148/2026/21)** (SC, Dispensa, PNCP) · R$ 7.130,00 · encerra — · _Confecção e vestuário_  
+  Dispensa de Licitação referente aquisição de camisas estampadas, para a ação da FAMAP junto ao municipio, para os eventos de Limpeza dos Mares.
+- **[Prefeitura municipal de Guatambú](https://diariomunicipal.sc.gov.br/?q=id:9122681)** (SC, Dispensa, DOM/SC) · R$ 7.020,70 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  DISPENSA DE LICITAÇÃO Nº 114/2026 PMG — rativos natalinos, incluindo tecidos, fitas decorativas, placas de EVA com glitter, cordões de luzes natalinas em LED, pistolas de cola quente, flores artificiais, bolas natalinas e festões aramados, destinados à confecção, montagem e ornamentação temática dos
+- **[MUNICIPIO DE LUIZ ALVES](https://pncp.gov.br/app/editais/83102319000155/2026/105)** (SC, Dispensa, PNCP) · R$ 5.490,00 · encerra — · _Calçados_  
+  Compra Direta - Aquisição de 10 (dez) pares de botas táticas operacionais (Invictus Arion 2.0 6" Cor Desert, grade 37 a 42) para emprego no policiamento ostensivo e preventivo pela Polícia Militar de Santa Catarina (Grupamento de Luiz Alves/SC) - Convênio Radiopatrulha.
+- **[SERVICO AUTONOMO MUN ICIPAL DE AGUAS E ESGOTO](https://pncp.gov.br/app/editais/05278562000115/2026/200)** (SC, Dispensa, PNCP) · R$ 2.973,75 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  AQUISIÇÃO DE 25 (VINTE E CINCO) CADEIRAS RECLINÁVEIS COM REGULAGEM DE POSIÇÃO, CONFECCIONADAS EM METAL LEVE E TECIDO/MALHA SINTÉTICA, PARA A ÁREA DE DESCANSO DO SETOR DE COLETA DE RESÍDUOS SÓLIDOS DO SAMAE TIMBÓ.
+- **[Prefeitura municipal de São Miguel do Oeste](https://diariomunicipal.sc.gov.br/?q=id:9121037)** (SC, Licitações, DOM/SC) · — · encerra — · _Confecção e vestuário_  
+  PROCESSO LICITATÓRIO 131/2026 - PREFEITURA — CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE CONFECÇÃO E FORNECIMENTO DE 4.000 (QUATRO MIL) POTES DE BOLO RECHEADO E LOCAÇÃO DE CAMINHÃO-BAÚ REFRIGERADO PARA O EVENTO ALUSIVO AO 73º ANIVERSÁRIO DE EMANCIPAÇÃO POLÍTICO-ADMINISTRATIVA DE SÃO MIGUEL 
+- **[Prefeitura municipal de Braço do Norte](https://diariomunicipal.sc.gov.br/?q=id:9123280)** (SC, Licitações, DOM/SC) · — · encerra — · _Confecção e vestuário, Calçados_  
+  AVISO DE LICITAÇÃO PROCESSO 07/2026 — rcelada aquisição de itens de higiene pessoal, vestuário, calçados e itens de cama, banho e apoio ao acolhimento, destinados ao atendimento dos diversos públicos acompanhados pela Secretaria Municipal de Assistência Social do Município de Braço do Norte/SC ”
+- **[MUNICIPIO DE CARLOPOLIS](https://pncp.gov.br/app/editais/76965789000187/2026/90)** (PR, Dispensa, PNCP) · R$ 13.879,80 · encerra 18/12/2026 09:00 · _Confecção e vestuário_  
+  [LICITANET] - Contratação de empresa para fornecimento de uniformes esportivos personalizados (camisetas, shorts e meiões), destinados às equipes de futebol das comunidades de Nova Brasília, Diogos, Pedro Salles e Araucárias
+- **[MUNICIPIO DE CARLOPOLIS](https://pncp.gov.br/app/editais/76965789000187/2026/91)** (PR, Dispensa, PNCP) · R$ 15.341,35 · encerra 18/12/2026 09:30 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [LICITANET] - Aquisição de equipamentos de costura e materiais de consumo, destinados às ações e oficinas de inclusão produtiva desenvolvidas pela Secretaria Municipal da Mulher, Igualdade Racial e do Idoso
+- **[MUNICIPIO DE ANAHY](https://pncp.gov.br/app/editais/95594800000194/2026/118)** (PR, Dispensa, PNCP) · R$ 51.800,00 · encerra 23/12/2026 09:00 · _Confecção e vestuário, Calçados_  
+  Aquisição de tênis escolares destinados aos alunos da Rede Municipal de Ensino de Anahy-PR e da APAE, visando atender às necessidades das unidades escolares e garantir o adequado fornecimento de vestuário escolar. As especificações técnicas, os quantitativos e as condições de fornecimento constam do
+- **[MUNICIPIO DE JATAIZINHO](https://pncp.gov.br/app/editais/76245042000154/2026/100)** (PR, Pregão - Eletrônico, PNCP) · R$ 37.556,50 · encerra 04/01/2027 13:30 · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
+  Registro de preços para eventual e parcelada aquisição de camisetas (Polo e Malha PV) e coletes de treino para a Secretaria Municipal de Assistência Social e para a Secretaria Municipal de Administração, Previdência, Planejamento e Finanças do município de Jataizinho/PR.
+- **[MUNICIPIO DE GUAIRA](https://pncp.gov.br/app/editais/77857183000190/2026/383)** (PR, Pregão - Eletrônico, PNCP) · R$ 2.863.418,40 · encerra 08/01/2027 08:00 · _Confecção e vestuário_  
+  Sistema de Registro de Preços (SRP), para futuro e eventual fornecimento de materiais de higiene e limpeza (a saber: panos, baldes, lixeiras, papel higiênico, rodo e lenços umedecidos), para atender as demandas das secretarias desse Município. Conforme o Memorando n° 3.199/2024.
+- **[MUNICIPIO DE SANTA HELENA](https://pncp.gov.br/app/editais/76206457000119/2026/302)** (PR, Pregão - Eletrônico, PNCP) · R$ 118.560,00 · encerra 12/01/2027 07:59 · _Confecção e vestuário_  
+  AQUISIÇÃO DE UNIFORMES ESPORTIVOS DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE ESPORTES E LAZER, CONFORME A DELIBERAÇÃO Nº 001/2026 DO CONSELHO ESTADUAL DO ESPORTE - CEE, BEM COMO COM A APROVAÇÃO DO CONSELHO MUNICIPAL DE ESPORTES E LAZER - CMEL.
+- **[MUNICIPIO DE SIQUEIRA CAMPOS](https://pncp.gov.br/app/editais/76919083000189/2026/221)** (PR, Dispensa, PNCP) · R$ 25.187,80 · encerra 14/01/2027 08:30 · _Confecção e vestuário_  
+  Aquisição de uniformes, vestimentas institucionais, acessórios cerimoniais e camisetas personalizadas, destinados ao atendimento das demandas da Secretaria Municipal de Cultura de Siqueira Campos/PR, contemplando a Banda Municipal, Orquestra de Viola, Coral Municipal e Grupo de Teatro, conforme espe
+- **[MUNICIPIO DE ITAPEJARA D'OESTE](https://pncp.gov.br/app/editais/76995430000152/2026/224)** (PR, Pregão - Eletrônico, PNCP) · R$ 50.375,70 · encerra 19/01/2027 09:00 · _Confecção e vestuário_  
+  Contratação de empresa especializada na comercialização/confecção de uniformes institucionais, destinados aos profissionais lotados no Departamento Municipal de Educação de Itapejara D’Oeste - PR.
+- **[MUNICIPIO DE CAMPINA GRANDE DO SUL](https://pncp.gov.br/app/editais/76105600000186/2026/340)** (PR, Pregão - Eletrônico, PNCP) · R$ 450.609,50 · encerra 27/01/2027 08:59 · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
+  SISTEMA DE REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE MATERIAIS TÊXTEIS, TECIDOS E INSUMOS CORRELATOS DESTINADOS À EXECUÇÃO DE OFICINAS, ATIVIDADES SOCIEOEDUCATIVAS, CAMPANHAS, PROJETOS E DEMAIS AÇÕES PROMOVIDAS PELA SECRETARIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL
+- **[MUNICIPIO DE PATO BRAGADO](https://pncp.gov.br/app/editais/95719472000105/2026/234)** (PR, Pregão - Eletrônico, PNCP) · R$ 67.202,39 · encerra 28/01/2027 00:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de mobiliário planejado sob medida, incluindo elaboração de projeto e design, fabricação, fornecimento e instalação, bem como aquisição e instalação de cortinas e equipamentos fixos complementares, destinados à estruturação dos ambientes internos da Capela Mortuária Municipal de Pato Braga
+- **[FUNDACAO ESTATAL DE ATENCAO EM SAUDE DO ESTADO DO PARANA - FUNEAS-PARANA](https://pncp.gov.br/app/editais/24039073000155/2026/1444)** (PR, Dispensa, PNCP) · R$ 6.780.326,50 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Trata o Processo Administrativo nº 26.915.352-0 da contratação de serviços continuados de lavanderia hospitalar incluindo cessão em regime de comodato sem transferência de propriedade de enxoval hospitalar equipamentos e sistema de rastreamento RFID Radio-Frequency Identification Identificação por R
+- **[MUNICIPIO DE FOZ DO IGUACU](https://pncp.gov.br/app/editais/76206606000140/2026/627)** (PR, Dispensa, PNCP) · R$ 101.023,00 · encerra — · _Confecção e vestuário_  
+  CONTRATAÇÃO DIRETA por Dispensa de Licitação Emergencial, para aquisição de AVENTAL CIRÚRGICO ESTERIL, visando atender a necessidade da Fundação Municipal de Saúde de Foz do Iguaçu, pelo período de 6 (seis) meses.
+- **[SECRETARIA DE ESTADO DA SEGURANCA PUBLICA](https://pncp.gov.br/app/editais/76416932000181/2026/484)** (PR, Dispensa, PNCP) · R$ 19.785,00 · encerra — · _Confecção e vestuário_  
+  UNIFORMES OPERAÇÃO VERÃO
+- **[SERVICO AUTONOMO DE SANEAMENTO DE PELOTAS](https://pncp.gov.br/app/editais/92220862000148/2026/1148)** (RS, Pregão - Eletrônico, PNCP) · R$ 326.529,84 · encerra 04/01/2027 10:00 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - Contratação de empresa especializada para prestação de serviços de confecção, impressão personalizada e autoenvelopamento de contas retidas (documentos/boletos de cobrança de tarifas e taxas) do Serviço Autônomo de Saneamento de Pelotas – SANEP, com tratamento e inserç
+- **[CONSORCIO INTERMUNICIPAL ESMERALDA/PINHAL DA SERRA](https://pncp.gov.br/app/editais/04676444000100/2026/57)** (RS, Pregão - Eletrônico, PNCP) · R$ 780.000,00 · encerra 04/01/2027 13:59 · _Confecção e vestuário, EPI_  
+  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE TRIAGEM, SEPARAÇÃO, CLASSIFICAÇÃO E ORGANIZAÇÃO DE RESÍDUOS SÓLIDOS RECICLÁVEIS, COM REGIME DE DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA, MEDIANTE A DISPONIBILIZAÇÃO DE, NO MÍNIMO, 05 (CINCO) PROFI
+- **[MUNICIPIO DE PASSO FUNDO](https://pncp.gov.br/app/editais/87612537000190/2026/243)** (RS, Pregão - Eletrônico, PNCP) · R$ 10.086.849,10 · encerra 05/01/2027 08:30 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - Contratação de empresa especializada para confecção e fornecimento de uniformes escolares, para compor a Coleção Uniforme Escolar 2027, do Programa Uniforme Escolar das Escolas Municipais de Passo Fundo, com previsão de entrega única, conforme especificações e condiçõe
+- **[SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES](https://pncp.gov.br/app/editais/87958658000199/2027/25)** (RS, Pregão - Eletrônico, PNCP) · R$ 33.263.099,73 · encerra 06/01/2027 09:00 · _Confecção e vestuário_  
   AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):
-0360-UTENSILIOS E MATERIAIS DESCARTAVEIS P/COPA/COZINHA;
-- **[RIO GRANDE DO SUL DEFENSORIA PUBLICA DO ESTADO DO RS](https://pncp.gov.br/app/editais/74704636000150/2026/70)** (RS, Pregão - Eletrônico, PNCP) · R$ 18.955,00 · encerra 11/01/2027 13:00 · _Limpeza, uso pessoal e outros_  
-  Aquisição de copos descartáveis.
-- **[MUNICIPIO DE ARARICA](https://pncp.gov.br/app/editais/01612918000154/2026/140)** (RS, Pregão - Eletrônico, PNCP) · R$ 30.314,72 · encerra 12/01/2027 13:00 · _Limpeza, uso pessoal e outros_  
-  MÓVEIS E UTENSÍLIOS
-- **[MUNICIPIO DE NOVO HAMBURGO](https://pncp.gov.br/app/editais/88254875000160/2026/607)** (RS, Pregão - Eletrônico, PNCP) · R$ 91.303,00 · encerra 13/01/2027 08:59 · _Limpeza, uso pessoal e outros_  
-  PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE AQUISIÇÃO DE ABSORVENTES HIGIÊNICOS DESCARTÁVEIS E NECESSAIRES INDIVIDUAIS PARA O MUNICÍPIO DE NOVO HAMBURGO.
-- **[MUNICIPIO DE NOVO HAMBURGO](https://pncp.gov.br/app/editais/88254875000160/2026/608)** (RS, Pregão - Eletrônico, PNCP) · R$ 47.584,00 · encerra 14/01/2027 08:59 · _Veículos e autopeças_  
-  PREGÃO ELETRÔNICO PARA REGISTRO DE PREÇOS DE AQUISIÇÃO DE PNEUS, CÂMARAS E PROTETORES DE CÂMARAS DE AR PARA O MUNICÍPIO DE NOVO HAMBURGO.
-- **[CAMARA MUNICIPAL DE NOVO HAMBURGO](https://pncp.gov.br/app/editais/94709284000133/2026/45)** (RS, Pregão - Eletrônico, PNCP) · R$ 27.397,20 · encerra 14/01/2027 13:00 · _Limpeza, uso pessoal e outros_  
-  PREGÃO SRP - Registro de preços para futura e eventual aquisição de balas e água mineral natural sem gás, em copos de 200 ml e caixas com 48 copos, para as sessões e os eventos institucionais da Câmara Municipal de Novo Hamburgo, pelo período inicial de 12 meses, com possibilidade de prorrogação por
-- **[MUNICIPIO DE ENCRUZILHADA DO SUL](https://pncp.gov.br/app/editais/89363642000169/2026/1432)** (RS, Dispensa, PNCP) · R$ 1.018.097,39 · encerra — · _Alimentos e bufê_  
-  Aquisicao de generos alimenticios diretamente da Agricultura  Familiar e do Empreendedor Familiar Rural  destinados ao atendimento do Programa Nacional de Alimentacao Escolar  PNAE .
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/638)** (RS, Dispensa, PNCP) · R$ 90.759,00 · encerra — · _Veículos e autopeças_  
-  compra de pneus 175/70 R 14,205/60 R16, 12,5/80, 14,00-24, 19,5-24, 17,5-25 e 16,5-28, para maquinas e veículos pesados da secretaria, conforme ata de registro de preço 009/2026, empresa ZEUS COMERCIAL LTDA.( CIRC)
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/639)** (RS, Dispensa, PNCP) · R$ 30.322,20 · encerra — · _Veículos e autopeças_  
-  COMPRA DE PNEUS 205/75 R 16 E 225/75 R 16 E  275/80 R 22.5, PARA A FROTA DA SECRETARIA DE OBRAS, CONFORME ATA DE REGISTRO DE PREÇOS Nº 004/2026(CIRC)
-- **[MUNICIPIO DE ERECHIM](https://pncp.gov.br/app/editais/87613477000120/2026/1175)** (RS, Dispensa, PNCP) · R$ 25.200,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  Contratação emergencial de manutenção preventiva, corretiva e suporte de software dos relógios de ponto biométricos.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/667)** (RS, Dispensa, PNCP) · R$ 19.020,00 · encerra — · _Veículos e autopeças_  
-  AQUISIÇÃO DE PNEUS  1400.24, CONFORME ATA DE REGISTRO DE PREÇOS DO CIRC 002/2026 PARA EMPRESA GAMA PNEUS. ITEM 134 DA ATA DE REGISTRO DE PREÇOS.
-- **[MUNICIPIO DE SOBRADINHO](https://pncp.gov.br/app/editais/87592861000194/2026/551)** (RS, Dispensa, PNCP) · R$ 18.486,60 · encerra — · _Alimentos e bufê_  
-  AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DESTINADOS AO
-HOSPITAL SÃO JOÃO EVANGELISTA II.
-- **[MUNICIPIO DE CRUZALTENSE](https://pncp.gov.br/app/editais/04213529000144/2026/202)** (RS, Dispensa, PNCP) · R$ 17.408,58 · encerra — · _Limpeza, uso pessoal e outros_  
-  Aquisição de presentes de Natal destinados às crianças do Município de Cruzaltense/RS, na faixa etária de 0 a 10 anos e participantes das oficinas do CRAS, e aos integrantes do Grupo da Terceira Idade atendido pelo Serviço de Convivência e Fortalecimento de Vínculos (SCFV), compreendendo livros infa
-- **[MUNICIPIO DE SAO FRANCISCO DE PAULA](https://pncp.gov.br/app/editais/88756879000147/2026/658)** (RS, Dispensa, PNCP) · R$ 14.800,00 · encerra — · _Impressão e material publicitário_  
-  Contratação de empresa especializada para prestação de serviços de plotagem (adesivagem) de ônibus destinado ao transporte circular de passageiros, incluindo o fornecimento dos materiais e da mão de obra necessários à execução do serviço.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/554)** (RS, Dispensa, PNCP) · R$ 12.792,00 · encerra — · _Construção e material elétrico_  
-  compra de tintas amarelas, brancas e preta e broxas para pintar a cidade
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/788)** (RS, Dispensa, PNCP) · R$ 7.469,10 · encerra — · _Limpeza, uso pessoal e outros_  
-  MATERIAIS DIVERSOS DE COPA E COZINHA
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/686)** (RS, Dispensa, PNCP) · R$ 4.540,00 · encerra — · _Veículos e autopeças_  
-  AQUISIÇÃO DE PNEUS VIA CONSORCIO CIRC PARA VEÍCULOS DA SECRETARIA DE SAÚDE
-- **[MUNICIPIO DE LAGOA VERMELHA](https://pncp.gov.br/app/editais/87613626000151/2026/506)** (RS, Dispensa, PNCP) · R$ 4.503,39 · encerra — · _Alimentos e bufê_  
-  Aquisição emergencial de genêros alimentícios para o Lar do Idoso Municipal Bem Viver.
-- **[MUNICIPIO DE TRES DE MAIO](https://pncp.gov.br/app/editais/87612800000141/2026/1120)** (RS, Dispensa, PNCP) · R$ 4.100,00 · encerra — · _Impressão e material publicitário_  
-  AQUISIÇÃO  DE 04 ADESIVOS PERSONALIZADO PARA IDENTIFICAÇÃO VISUAL DOS VEÍCULOS DE USO PARA O TRANSPORTE DE USUÁRIOS DO CADASTRO ÚNICO, SOB COORD. DA SMDSH, DESTE MUNICÍPIO.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/766)** (RS, Dispensa, PNCP) · R$ 3.890,00 · encerra — · _Eletrônicos e eletrodomésticos_  
-  BEBEDOURO INDUSTRIAL INOX
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/749)** (RS, Dispensa, PNCP) · R$ 2.475,49 · encerra — · _Limpeza, uso pessoal e outros_  
-  MATERIAL DE LIMPEZA E HIGIENIZAÇÃO - EMEF JAA E EMEF VB - SMED
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/688)** (RS, Dispensa, PNCP) · R$ 2.449,60 · encerra — · _Veículos e autopeças_  
-  AQUISIÇÃO DE PNEUS VIA CONSORCIO CIRC PARA VEÍCULOS DA SECRETARIA DE SAÚDE
-- **[MUNICIPIO DE TRES DE MAIO](https://pncp.gov.br/app/editais/87612800000141/2026/1123)** (RS, Dispensa, PNCP) · R$ 2.409,50 · encerra — · _Veículos e autopeças_  
-  AQUISIÇÃO DE 02 AMORTECEDORES DIANTEIRO, 02 COIFA AMORTECEDOR DIANTEIRO, 01 SPRAY GRAFITE, 01 SPRAY LUBRIFICANTE E PGTO. DE PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO MECÂNICA DE REPOSIÇÃO DE PEÇAS, NO VEÍCULO AMBULÂNCIA, PLACA IZY8B63, PAT. 15385, DE USO PARA TRANSPORTE DE PACIENTES EM CONSULTAS E EXAMES,
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/573)** (RS, Dispensa, PNCP) · R$ 2.354,66 · encerra — · _Limpeza, uso pessoal e outros_  
-  UTENSÍLIOS DE COPA E COZINHA  DIVERSOS
-- **[MUNICIPIO DE SOBRADINHO](https://pncp.gov.br/app/editais/87592861000194/2026/553)** (RS, Dispensa, PNCP) · R$ 1.899,90 · encerra — · _Eletrônicos e eletrodomésticos_  
-  AQUISIÇÃO DE APARELHO TELEFÔNICO MÓVEL –
-SMARTPHONE – DESTINADO À ESF 1, PELA SECRETARIA
-MUNICIPAL DE SAÚDE.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/666)** (RS, Dispensa, PNCP) · R$ 1.776,00 · encerra — · _Veículos e autopeças_  
-  AQUISIÇÃO DE PNEUS 205/60R 16 E PNEUS 1400.24, CONFORME ATA DE REGISTRO DE PREÇOS DO CIRC 009/2026 PARA EMPRESA ZEUS COMERCIAL LTDA. ITEM 73 DA ATA DE REGISTRO DE PREÇOS.
-- **[MUNICIPIO DE PROGRESSO](https://pncp.gov.br/app/editais/92454800000109/2026/1638)** (RS, Dispensa, PNCP) · R$ 1.639,99 · encerra — · _Veículos e autopeças_  
-  AQUISIÇÃO DE PEÇAS PARA VEÍCULOS E MÁQUINAS
-- **[MUNICIPIO DE SAO SEBASTIAO DO CAI](https://pncp.gov.br/app/editais/88370879000104/2026/2071)** (RS, Dispensa, PNCP) · R$ 1.500,00 · encerra — · _Veículos e autopeças_  
-  AUTOPEÇAS
-- **[MUNICIPIO DE PROGRESSO](https://pncp.gov.br/app/editais/92454800000109/2026/1640)** (RS, Dispensa, PNCP) · R$ 1.300,00 · encerra — · _Veículos e autopeças_  
-  MATERIAL PARA MANUTENÇÃO DE VEÍCULOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/539)** (RS, Dispensa, PNCP) · R$ 1.085,60 · encerra — · _Limpeza, uso pessoal e outros_  
-  JUSTIFICA-SE AQUISIÇÃO DE CABO RIGIDO PARA REDE ELETRICA DO POÇO DE SÃO JOSÉ DA PORTEIRINHA, O CONTADOR(RELOGIO) PEGOU FOGO E PARA A RGE FAZER A TROCA A PARTE DOS CABOS SERA TROCADO PELA SECRETARIA DA AGRICULTURA.
-- **[MUNICIPIO DE PROGRESSO](https://pncp.gov.br/app/editais/92454800000109/2026/1645)** (RS, Dispensa, PNCP) · R$ 1.030,00 · encerra — · _Veículos e autopeças_  
-  MATERIAL PARA MANUTENÇÃO DE VEÍCULOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/632)** (RS, Dispensa, PNCP) · R$ 1.020,00 · encerra — · _Veículos e autopeças_  
-  compra de óleos para a manutenção de veículos da secretaria
-- **[MUNICIPIO DE PROGRESSO](https://pncp.gov.br/app/editais/92454800000109/2026/1637)** (RS, Dispensa, PNCP) · R$ 745,00 · encerra — · _Veículos e autopeças_  
-  MATERIAL PARA MANUTENÇÃO DE VEÍCULOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/813)** (RS, Dispensa, PNCP) · R$ 720,00 · encerra — · _Impressão e material publicitário_  
-  LONA COM ILHÓS E BANNER.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/595)** (RS, Dispensa, PNCP) · R$ 680,00 · encerra — · _Veículos e autopeças_  
-  COMPRA EMERGENCIAL DE PNEUS PARA O VEICULO COROLLA DA SECRETARIA DE OBRAS, QUE VEIO DA RECEITA FEDERAL , MOTIVO A CIRC   ( CONSORCIO INTERMUNICIPAL DA REGIAO DO ESTADO/RS) AINDA NAO FOI LIBERADA E PRECISAMOS DO COROLLA PARA TRABALHOS DA SECRETARIA DE OBRAS
-- **[MUNICIPIO DE PROGRESSO](https://pncp.gov.br/app/editais/92454800000109/2026/1643)** (RS, Dispensa, PNCP) · R$ 655,00 · encerra — · _Veículos e autopeças_  
-  MATERIAL PARA MANUTENÇÃO DE VEÍCULOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/594)** (RS, Dispensa, PNCP) · R$ 649,00 · encerra — · _Eletrônicos e eletrodomésticos_  
-  MICRO-ONDAS 33L.
-- **[MUNICIPIO DE SETE DE SETEMBRO](https://pncp.gov.br/app/editais/01612776000125/2026/725)** (RS, Dispensa, PNCP) · R$ 616,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  Aquisição de copos térmicos personalizados destinados à distribuição aos formandos do Ensino Médio da Escola Estadual de Ensino Médio São Roque durante a cerimônia de formatura, a ser realizada no dia 19 de dezembro de 2026, às 19 horas, no Salão Paroquial de Sete de Setembro/RS.
-- **[MUNICIPIO DE SAO SEBASTIAO DO CAI](https://pncp.gov.br/app/editais/88370879000104/2026/2072)** (RS, Dispensa, PNCP) · R$ 590,00 · encerra — · _Veículos e autopeças_  
-  AUTOPEÇAS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/785)** (RS, Dispensa, PNCP) · R$ 589,64 · encerra — · _Alimentos e bufê_  
-  GÊNEROS ALIMENTÍCIOS PARA EVENTO DO GRUPO DE TERAPIA OCUPACIONAL - 20 ANOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/668)** (RS, Dispensa, PNCP) · R$ 444,00 · encerra — · _Veículos e autopeças_  
-  CÂMARA PARA PNEUS 900
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/540)** (RS, Dispensa, PNCP) · R$ 360,00 · encerra — · _Impressão e material publicitário_  
-  AQUISIÇÃO DE SUPORTE DE BANNER REGULAVEL(2,20 DE ALTURA EM ALUMINIO) PARA USO DA SECRETARIA DA AGRICULTURA.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/802)** (RS, Dispensa, PNCP) · R$ 350,00 · encerra — · _Impressão e material publicitário_  
-  FOLDERS FEICAD.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/574)** (RS, Dispensa, PNCP) · R$ 347,60 · encerra — · _Limpeza, uso pessoal e outros_  
-  UTENSÍLIOS DE COPA E COZINHA  DIVERSOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/510)** (RS, Dispensa, PNCP) · R$ 225,00 · encerra — · _Impressão e material publicitário_  
-  ADESIVO DENTAL FOTO POLIMERIZADOR
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/778)** (RS, Dispensa, PNCP) · R$ 199,50 · encerra — · _Construção e material elétrico_  
-  MATERIAL ELÉTRICO PARA MANUTENÇÃO DAS SALAS NOVAS UBS CENTRAL
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/687)** (RS, Dispensa, PNCP) · R$ 195,00 · encerra — · _EPI_  
-  AQUISIÇÃO DE MATERIAL(EPI) PARA USO DOS OPERADORES DA SECRETARIA DE AGRICULTURA
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/732)** (RS, Dispensa, PNCP) · R$ 111,75 · encerra — · _Limpeza, uso pessoal e outros_  
-  MATERIAL DE HIGIENE E LIMPEZA PARA USO NO CENTRO ADMINISTRATIVO.
-- **[MUNICIPIO DE BOM PRINCIPIO](https://pncp.gov.br/app/editais/90873787000199/2026/2698)** (RS, Dispensa, PNCP) · R$ 110,00 · encerra — · _Veículos e autopeças_  
-  MANUTENCAO DE VEICULOS
-- **[MUNICIPIO DE BOM PRINCIPIO](https://pncp.gov.br/app/editais/90873787000199/2026/2697)** (RS, Dispensa, PNCP) · R$ 100,00 · encerra — · _Veículos e autopeças_  
-  MANUTENCAO DE VEICULOS
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/604)** (RS, Dispensa, PNCP) · R$ 94,35 · encerra — · _Alimentos e bufê_  
-  GÊNEROS ALIMENTÍCIOS PARA LANCHE NO CURSO DE FORMAÇÃO DE BRIGADISTA DE INCÊNDIO NÍVEL BÁSICO 01 PROMOVIDO PELO CORPO DE BOMBEIROS MILITAR.
-- **[MUNICIPIO DE DILERMANDO DE AGUIAR](https://pncp.gov.br/app/editais/01609404000140/2026/575)** (RS, Dispensa, PNCP) · R$ 76,98 · encerra — · _Limpeza, uso pessoal e outros_  
-  UTENSÍLIOS DE COPA E COZINHA  DIVERSOS
-- **[MUNICIPIO DE BOM PRINCIPIO](https://pncp.gov.br/app/editais/90873787000199/2026/2696)** (RS, Dispensa, PNCP) · R$ 35,00 · encerra — · _Veículos e autopeças_  
-  MANUTENCAO DE VEICULOS
-- **[MUNICIPIO DE IPE](https://pncp.gov.br/app/editais/90544511000167/2026/3166)** (RS, Dispensa, PNCP) · R$ 5,42 · encerra — · _Construção e material elétrico_  
-  REFERENTE A AUQISICAO DE LAMPADA PARA MANUTENCAO DO VEICULO SIENA 1.4 FLEX JAZ 5C18 2021  SAUDE  CONFORME OS 3365
-- **[SERVICO AUTONOMO DE AGUA E ESGOTO](https://pncp.gov.br/app/editais/08491474000195/2026/21)** (RN, Dispensa, PNCP) · R$ 58.028,00 · encerra 17/12/2026 00:00 · _Veículos e autopeças_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, NOS VEÍCULOS LEVES DE PASSEIO, MÉDIOS TIPO CAMINHONETE, MOTOS, BEM COMO EM MOTOCICLETAS, MOTOBOMBAS A GASOLINA E PLACA VIBRATÓRIA, TODOS PERTENCENTES AO SAAE - SERVIÇO AUTÔNOMO DE ÁGUA E ESGOTO DE ALE
-- **[POLICIA MILITAR DO ESTADO DE MINAS GERAIS](https://pncp.gov.br/app/editais/16695025000197/2026/1509)** (MG, Dispensa, PNCP) · R$ 12.119,30 · encerra 17/12/2026 08:30 · _Construção e material elétrico_  
-  Aquisição de materiais de jardinagem, paisagismo, drenagem, pintura, ferramentas, irrigação, limpeza e manutenção predial, destinados à conservação das instalações do BPM MAmb
-- **[AGENCIA REGULADORA DE SERVICOS DE ABASTECIMENTO DE AGUA E DE ESGOTAMENTO SANITARIO DO ESTADO DE MINAS GERAIS](https://pncp.gov.br/app/editais/11099618000177/2026/7)** (MG, Dispensa, PNCP) · R$ 16.462,50 · encerra 18/12/2026 08:00 · _Limpeza, uso pessoal e outros_  
-  Serviços de DE IMPRESSÃO DE ITENS DE COMUNICAÇÃO VISUAL compreendendo os seguintes itens: Sacola de algodao, cordão para cracha, porta cracha, copo de fibra de arroz,  mousepad, pin resinado, etc
-- **[COMANDO DA MARINHA](https://pncp.gov.br/app/editais/00394502000144/2027/402)** (RJ, Dispensa, PNCP) · R$ 1.258,10 · encerra 18/12/2026 08:00 · _Eletrônicos e eletrodomésticos_  
-  Aquisição de 1 (um) televisor 32 polegadas, destinada ao atendimento das necessidades da barbearia
-do Comando da Força de Superfície.
-- **[SECRETARIA DE ESTADO DA SAUDE](https://pncp.gov.br/app/editais/46374500000194/2026/10369)** (SP, Dispensa, PNCP) · — · encerra 18/12/2026 08:00 · _Limpeza, uso pessoal e outros_  
-  Aquisição de material de consumo (copos descartáveis)
-- **[SERVICO DE AGUA E ESGOTO DE PIRASSUNUNGA](https://pncp.gov.br/app/editais/46965083000154/2026/175)** (SP, Dispensa, PNCP) · R$ 2.970,00 · encerra 18/12/2026 08:30 · _Limpeza, uso pessoal e outros_  
-  Aquisição de copos descartáveis de 180 ml para reposição do estoque do Almoxarifado do SAEP
-- **[MUNICIPIO DE PETROLINA](https://pncp.gov.br/app/editais/10358190000177/2026/414)** (PE, Dispensa, PNCP) · R$ 17.955,05 · encerra 18/12/2026 08:59 · _Eletrônicos e eletrodomésticos_  
-  [Portal de Compras Públicas] - Prestação de serviços de manutenção corretiva e limpeza de bebedouros tipo garrafão, bebedouros industriais e purificadores de água refrigerados, destinados ao atendimento das necessidades da Administração Pública Municipal.
-- **[MUNICIPIO DE BELA VISTA DE GOIAS](https://pncp.gov.br/app/editais/01005917000141/2026/147)** (GO, Dispensa, PNCP) · R$ 9.382,86 · encerra 18/12/2026 17:00 · _Eletrônicos e eletrodomésticos_  
-  SOLICITAÇÃO DE AQUISIÇÃO DE BEBEDOUROS INDUSTRIAIS E FILTROS DE ÁGUA  DISPENSA DE LICITAÇÃO PARA ATENDIMENTO AS DEMANDAS DA SECRETARIA DE ESPORTE
-- **[MUNICIPIO DE PIRACICABA](https://pncp.gov.br/app/editais/46341038000129/2026/827)** (SP, Dispensa, PNCP) · R$ 59.213,50 · encerra 21/12/2026 08:00 · _Veículos e autopeças_  
-  Contratação de empresa para a prestação de serviços de manutenção corretiva de pneus e socorro in loco para a frota oficial do Município de Piracicaba.
-- **[MUNICIPIO DE PRIMAVERA DO LESTE](https://pncp.gov.br/app/editais/01974088000105/2026/176)** (MT, Dispensa, PNCP) · R$ 15.599,00 · encerra 21/12/2026 08:00 · _Limpeza, uso pessoal e outros_  
-  [LICITANET] - AQUISIÇÃO DE 01 (UMA) MÁQUINA PARA FABRICAÇÃO DE
-FRALDAS DESCARTÁVEIS GERIÁTRICAS/ADULTAS
-- **[MUNICIPIO DE ITAPIRAPUA](https://pncp.gov.br/app/editais/02024933000144/2026/418)** (GO, Dispensa, PNCP) · R$ 34.800,00 · encerra 21/12/2026 08:14 · _Eletrônicos e eletrodomésticos_  
-  CONTRATAÇÃO DE EMPRESA(S) PARA FORNECIMENTO DE EQUIPAMENTOS, MOBILIÁRIOS E ELETRODOMÉSTICOS DESTINADOS À ESTRUTURAÇÃO E AO FUNCIONAMENTO DO CADASTRO ÚNICO (CADÚNICO), NAS UNIDADES DE ATENDIMENTO DE IT
-- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL](https://pncp.gov.br/app/editais/10972223000174/2026/2)** (GO, Dispensa, PNCP) · R$ 25.400,00 · encerra 21/12/2026 08:15 · _Eletrônicos e eletrodomésticos_  
-  [LICITANET] - Contratação de empresa(s) para fornecimento de equipamentos, mobiliários e eletrodomésticos destinados à estruturação e ao funcionamento do Cadastro Único (CadÚnico), nas unidades de atendimento de Itapirapuã e do Distrito de Jacilândia, vinculadas à Secretaria Municipal de Assistência
-- **[MUNICIPIO DE PIRAJU](https://pncp.gov.br/app/editais/46223699000150/2026/4826)** (SP, Dispensa, PNCP) · — · encerra 21/12/2026 12:00 · _Alimentos e bufê_  
-  AQUISICAO FRACIONADA DE LANCHE (PAO PRESUNTO E MUSSARELA) PARA FORNECIMENTO AOS PACIENTES TRANSPORTADOS PELO SETOR 192, DURANTE O RECESSO
-- **[MUNICIPIO DE MIRASSOL](https://pncp.gov.br/app/editais/46612032000149/2026/362)** (SP, Dispensa, PNCP) · R$ 20.762,12 · encerra 22/12/2026 09:00 · _Veículos e autopeças_  
-  Contratacao de mao de obra especializada para a reforma  recapagem  de pneus   Secretaria Municipal de Infraestrutura e Servicos
-- **[EMPRESA DE PESQUISA AGROPECUARIA DE MINAS GERAIS](https://pncp.gov.br/app/editais/17138140000123/2026/282)** (MG, Dispensa, PNCP) · — · encerra 23/12/2026 09:00 · _Limpeza, uso pessoal e outros_  
-  Aquisição de mudas de copo de leite - EMBRAPA CAFÉ 967828/2024.
-- **[MUNICIPIO DE BRITANIA](https://pncp.gov.br/app/editais/02296325000199/2026/371)** (GO, Pregão - Presencial, PNCP) · R$ 9.330.599,75 · encerra 28/12/2026 09:00 · _Alimentos e bufê, Limpeza, uso pessoal e outros_  
-  CONTRATAÇÃO DE EMPRESA VISANDO O FORNECIMENTO CONTÍNUO DE GÊNEROS ALIMENTÍCIOS, MATERIAL DE HIGIENE E LIMPEZA E MATERIAL DE COPA E COZINHA PARA ATENDER AS NECESSIDADES DOS ÓRGÃOS DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL DE BRITÂNIA-GOIÁS.
-- **[MUNICIPIO DE SAO GERALDO DA PIEDADE](https://pncp.gov.br/app/editais/18307470000168/2026/54)** (MG, Pregão - Eletrônico, PNCP) · R$ 1.265.988,00 · encerra 28/12/2026 09:00 · _Limpeza, uso pessoal e outros_  
-  Registro de Preços para futura e eventual aquisição de materiais de limpeza, higiene, descartáveis, utensílios e demais materiais de consumo destinados à limpeza, conservação e manutenção, para atender às necessidades das Secretarias Municipais e demais órgãos da Administração Pública do Município d
-- **[FUNDO MUNICIPAL DE EDUCACAO](https://pncp.gov.br/app/editais/06074663000137/2026/40)** (PE, Pregão - Eletrônico, PNCP) · R$ 147.255,00 · encerra 28/12/2026 09:00 · _Alimentos e bufê_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE FORNECIMENTO DE COFFEE BREAK, DESTINADOS AO ATENDIMENTO DAS CAPACITAÇÕES, FORMAÇÕES CONTINUADAS, REUNIÕES TÉCNICAS, ENCONTROS PEDAGÓGICOS E DEMAIS EVENTOS PROMOVIDOS PELO FUNDO MUNICIPAL DE EDUCAÇÃO DE PESQUEIRA/PE
-- **[FUNDO MUNICIPAL DE SAUDE DE BARRO ALTO](https://pncp.gov.br/app/editais/11633598000172/2026/17)** (GO, Pregão - Eletrônico, PNCP) · R$ 4.184.417,80 · encerra 29/12/2026 07:59 · _Limpeza, uso pessoal e outros_  
-  CONTRATAÇÃO DE PESSOA JURÍDICA PARA FORNECIMENTO DE INSUMOS FARMACÊUTICOS, INSTRUMENTOS E UTENSÍLIOS CIRÚRGICOS, EQUIPAMENTOS E APARELHOS MÉDICO HOSPITALARES.
-- **[SECRETARIA DE ESTADO DA ADMINISTRACAO](https://pncp.gov.br/app/editais/08761140000194/2026/392)** (PB, Pregão - Eletrônico, PNCP) · — · encerra 29/12/2026 08:59 · _Limpeza, uso pessoal e outros_  
-  REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE MATERIAIS DESCARTÁVEIS, PARA ATENDER AS NECESSIDADES DOS ÓRGÃOS/ENTIDADES DEMANDANTES.
-- **[SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA](https://pncp.gov.br/app/editais/96291141000180/2027/261)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 29/12/2026 08:59 · _Alimentos e bufê_  
-  Aquisição de gêneros alimentícios estocáveis 1º quarimestre 2027
-- **[MUNICIPIO DE RIO LARGO](https://pncp.gov.br/app/editais/12200168000120/2026/251)** (AL, Pregão - Eletrônico, PNCP) · R$ 54.523.863,30 · encerra 29/12/2026 09:00 · _Construção e material elétrico_  
-  AQUISIÇÃO DE MATERIAIS DE CONSTRUÇÃO
-PARA ATENDER AS NECESSIDADES DO MUNICÍPIO, COM VISTA A ATENDER AS
-SECRETARIAS MUNICIPAIS DE RIO LARGO/AL
-- **[MUNICIPIO DO RECIFE](https://pncp.gov.br/app/editais/10565000000192/2026/979)** (PE, Pregão - Eletrônico, PNCP) · R$ 11.435.706,54 · encerra 29/12/2026 09:00 · _Limpeza, uso pessoal e outros_  
-  FORNECIMENTO CONTÍNUO DE FRALDAS DESCARTÁVEIS INFANTIS E GERIÁTRICAS DESTINADAS AO ATENDIMENTO DOS ESTUDANTES DA REDE MUNICIPAL DE ENSINO.
-- **[FUNDO MUNICIPAL DE SAUDE DO BREJO DA MADRE DE DEUS](https://pncp.gov.br/app/editais/09159378000107/2026/16)** (PE, Pregão - Eletrônico, PNCP) · R$ 1.017.374,00 · encerra 29/12/2026 09:00 · _Alimentos e bufê_  
-  sistema de Registro de Preços, consignado em Ata, pelo prazo de 12 (doze) meses, para futuro e eventual fornecimento parcelado de gêneros alimentícios perecíveis do tipo hortifruti, goma para tapioca e polpa de frutas, destinados ao Fundo Municipal de Saúde do Brejo da Madre de Deus – PE
-- **[MUNICIPIO DE SAO MIGUEL DO TOCANTINS](https://pncp.gov.br/app/editais/25064007000106/2026/13)** (TO, Pregão - Eletrônico, PNCP) · R$ 468.201,50 · encerra 29/12/2026 09:00 · _Limpeza, uso pessoal e outros_  
-  Registro de preço para futura e eventual contratação de empresa para o fornecimento de utensilios de cozinha para o Fundo Municipal de Educação
-- **[RIO GRANDE DO NORTE SECRETARIA DA SAUDE PUBLICA](https://pncp.gov.br/app/editais/08241754010299/2026/45)** (RN, Pregão - Eletrônico, PNCP) · — · encerra 29/12/2026 09:59 · _Limpeza, uso pessoal e outros_  
-  Aquisição de materiais de consumo - Acessórios de Limpeza e Saneantes
-- **[MUNICIPIO DE CUBATAO](https://pncp.gov.br/app/editais/47492806000108/2026/129)** (SP, Pregão - Eletrônico, PNCP) · R$ 30.095.146,35 · encerra 29/12/2026 10:00 · _Construção e material elétrico_  
-  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE CONSTRUÇÃO CIVIL
-- **[MUNICIPIO DE SANTA HELENA](https://pncp.gov.br/app/editais/06226583000150/2026/91)** (MA, Pregão - Eletrônico, PNCP) · R$ 2.297.131,40 · encerra 29/12/2026 18:00 · _Alimentos e bufê_  
-  Contratação de empresa para fornecimento de gêneros alimentícios perecíveis e não perecíveis destinados ao Programa Nacional de Alimentação Escolar – PNAE, junto à Secretaria Municipal de Educação do Município de Santa Helena/MA.
-- **[FUNDACAO HOSPITALAR DO MUNICIPIO DE VARGINHA FHOMUV](https://pncp.gov.br/app/editais/19110162000100/2026/349)** (MG, Pregão - Eletrônico, PNCP) · R$ 253.799,40 · encerra 30/12/2026 07:30 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - AQUISIÇÃO DE PRODUTOS QUÍMICOS E SANEANTES
-- **[FUNDACAO HOSPITALAR DO MUNICIPIO DE VARGINHA FHOMUV](https://pncp.gov.br/app/editais/19110162000100/2026/348)** (MG, Pregão - Eletrônico, PNCP) · R$ 56.037,40 · encerra 30/12/2026 07:30 · _Alimentos e bufê_  
-  [Portal de Compras Públicas] - AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS E AFINS
-- **[MUNICIPIO DE JARDIM](https://pncp.gov.br/app/editais/07391006000186/2026/96)** (CE, Pregão - Eletrônico, PNCP) · R$ 3.420.539,85 · encerra 30/12/2026 08:00 · _Alimentos e bufê_  
-  FORNECIMENTO DE ALIMENTOS PARA A MERENDA ESCOLAR DESTINADA A CADA MODALIDADE DE ENSINO, SENDO ELES, ENSINO FUNDAMENTAL, TEMPO INTEGRAL, CRECHE, PRÉ ESCOLAR, E OS REFERENTES AO PROGRAMA NACIONAL DE ALIMENTAÇÃO ESCOLAR (PNAE), INCLUINDO TAMBÉM OS ALIMENTOS DESTINADOS A APAE JARDIM-CE, E AO ATENDIMENTO
-- **[MUNICIPIO DE CAMPO NOVO DO PARECIS](https://pncp.gov.br/app/editais/24772287000136/2026/226)** (MT, Pregão - Eletrônico, PNCP) · R$ 1.391.820,10 · encerra 30/12/2026 08:00 · _Alimentos e bufê_  
-  Registro de Preços para futura e eventual aquisição de gêneros alimentícios, contemplando os itens remanescentes do Pregão Eletrônico nº 066/2026 que não foram objeto de contratação e cuja necessidade de aquisição permanece, destinados ao atendimento das demandas das Secretarias Municipais.
-- **[MUNICIPIO DE QUARTEL GERAL](https://pncp.gov.br/app/editais/18296699000144/2026/469)** (MG, Pregão - Eletrônico, PNCP) · R$ 743.135,73 · encerra 30/12/2026 08:00 · _Alimentos e bufê_  
-  Aquisição de gêneros alimentícios destinados ao atendimento das
-demandas dos diversos setores da Prefeitura Municipal de Quartel Geral-MG,
-conforme termo de referência.
-- **[MUNICIPIO DE COLONIA LEOPOLDINA](https://pncp.gov.br/app/editais/12332987000120/2026/68)** (AL, Pregão - Eletrônico, PNCP) · R$ 1.674.878,08 · encerra 30/12/2026 09:00 · _Veículos e autopeças_  
-  1.1.	Registro de preços para contratação de empresa(s) especializada(s) no fornecimento de pneus, baterias e acessórios, para atender à demanda da frota de veículos do Poder Executivo do Município de Colônia Leopoldina/AL
-- **[MUNICIPIO DE SAO BENTO DO SAPUCAI](https://pncp.gov.br/app/editais/45195823000158/2026/92)** (SP, Pregão - Eletrônico, PNCP) · R$ 146.409,18 · encerra 30/12/2026 09:00 · _Veículos e autopeças_  
-  AQUISIÇÃO DE VEÍCULO TIPO FURGÃO REFRIGERADO PARA APOIO ÀS AÇÕES E SERVIÇOS SOCIOASSISTENCIAIS DA SECRETARIA MUNICIPAL DE CIDADANIA
-- **[POLICIA MILITAR DO ESTADO DE MINAS GERAIS](https://pncp.gov.br/app/editais/16695025000197/2026/1510)** (MG, Pregão - Eletrônico, PNCP) · R$ 75.563,02 · encerra 30/12/2026 09:00 · _Construção e material elétrico, Limpeza, uso pessoal e outros_  
-  Aquisição de utensílios de cozinha e mobiliário, materiais de construção para reforma de área do EM/5ª RPM e Reforma das BSC
-- **[MUNICIPIO DE NAZAREZINHO](https://pncp.gov.br/app/editais/08999708000100/2026/84)** (PB, Pregão - Eletrônico, PNCP) · R$ 1.372.812,55 · encerra 30/12/2026 10:00 · _Alimentos e bufê_  
-  [Portal de Compras Públicas] - Contratação de empresa para aquisição de gêneros alimentícios destinados a merenda escolar, com o objetivo de suprir as necessidades do município de Nazarezinho-PB
-- **[SAO PAULO SECRETARIA DA SEGURANCA PUBLICA](https://pncp.gov.br/app/editais/46377800000127/2026/5260)** (SP, Pregão - Eletrônico, PNCP) · R$ 649.678,10 · encerra 04/01/2027 09:00 · _EPI_  
-  Registro de Preços para Aquisição de Luvas Táticas para o 3º BPChq
-- **[ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO](https://pncp.gov.br/app/editais/11426103000134/2027/13)** (PE, Pregão - Eletrônico, PNCP) · R$ 359.572,83 · encerra 04/01/2027 09:30 · _Limpeza, uso pessoal e outros_  
-  AQUISIÇÃO DE EQUIPAMENTOS E UTENSÍLIOS VISANDO À MODERNIZAÇÃO DA INFRAESTRUTURA DE APOIO DA ALEPE, PARA ATENDER AS NECESSIDADES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE PERNAMBUCO.
-- **[MUNICIPIO DE SAO MIGUEL DOS CAMPOS](https://pncp.gov.br/app/editais/12264222000109/2026/89)** (AL, Pregão - Eletrônico, PNCP) · R$ 12.588.450,00 · encerra 05/01/2027 08:30 · _Alimentos e bufê_  
-  Registro de preços para futuras e eventuais aquisições de cestas básicas
-- **[MUNICIPIO DE JABOTICABAL](https://pncp.gov.br/app/editais/50387844000105/2026/696)** (SP, Pregão - Eletrônico, PNCP) · R$ 131.400,00 · encerra 05/01/2027 08:30 · _Alimentos e bufê_  
-  Registro de Preços visando a contratação de empresa para o fornecimento de refeições tipo marmitex, sendo oferecidas no horário de almoço para os pacientes usuários do Centro de Atenção Psicossocial - CAPS II, preparadas conforme as boas práticas de fabricação e procedimentos operacionais padronizad
-- **[MUNICIPIO DE MILHA](https://pncp.gov.br/app/editais/06741565000106/2027/3)** (CE, Pregão - Eletrônico, PNCP) · R$ 4.951.214,06 · encerra 05/01/2027 08:59 · _Alimentos e bufê_  
-  AQUISIÇÕES DE GÊNEROS ALIMENTÍCIOS DESTINADOS AOS ALUNOS DAS ESCOLAS MUNICIPAIS ASSISTIDAS PELOS PROGRAMAS: PNAEF, PNAC, PNAP, INTEGRAL, EJA, DE RESPONSABILIDADE DA SECRETARIA DE EDUCAÇÃO DO MUNICÍPIO DE MILHÃ.
-- **[MUNICIPIO DE FORTALEZA](https://pncp.gov.br/app/editais/07954605000160/2026/1215)** (CE, Pregão - Eletrônico, PNCP) · R$ 8.352.971,93 · encerra 05/01/2027 09:00 · _Alimentos e bufê_  
-  SERVIÇOS DE TRANSPORTE, CARGA, DESCARGA, ARMAZENAGEM E CONSERVAÇÃO DOS GÊNEROS ALIMENTÍCIOS PERECÍVEIS
-- **[MUNICIPIO DE BENEDITINOS](https://pncp.gov.br/app/editais/06554778000129/2026/41)** (PI, Pregão - Eletrônico, PNCP) · R$ 1.983.479,00 · encerra 05/01/2027 09:00 · _Alimentos e bufê_  
-  [Portal de Compras Públicas] - Contratação de empresa especializada para o fornecimento de gêneros alimentícios destinados ao preparo da merenda escolar, para atender às necessidades da rede pública municipal de ensino do Município de Beneditinos-PI
-- **[SUPERINTENDENCIA DE AGUA E ESGOTO DE CATANDUVA](https://pncp.gov.br/app/editais/10559279000100/2026/88)** (SP, Pregão - Eletrônico, PNCP) · R$ 477.033,00 · encerra 05/01/2027 09:00 · _Construção e material elétrico_  
-  REGISTRO DE PREÇOS DE MATERIAL HIDRÁULICO (CONEXÕES) PARA SANEAMENTO EM LATÃO FORJADO, PARA ATENDIMENTO ÀS DEMANDAS DE MANUTENÇÃO PREVENTIVA/CORRETIVA E RECOMPOSIÇÃO DE ESTOQUE DO ALMOXARIFADO DA AUTARQUIA COM RESERVA DE COTA PARA MICROEMPRESA-ME, EMPRESA DE PEQUENO PORTE-EPP, INCLUSIVE MICROEMPREEN
-- **[SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA](https://pncp.gov.br/app/editais/96291141000180/2027/260)** (SP, Credenciamento, PNCP) · R$ 162.925,00 · encerra 05/01/2027 09:00 · _Alimentos e bufê_  
-  GENEROS HORTIFRUTIGRANJEIROS E LEITE (PPAIS)
-- **[MINISTERIO PUBLICO DO ESTADO DE RONDONIA](https://pncp.gov.br/app/editais/04381083000167/2026/245)** (RO, Pregão - Eletrônico, PNCP) · R$ 103.071,00 · encerra 05/01/2027 09:30 · _Limpeza, uso pessoal e outros_  
-  Aquisição de canecas personalizadas em cerâmica, com identidade visual oficial dos 45 anos do Ministério Público do Estado de Rondônia (MPRO), destinadas à distribuição institucional no âmbito do Projeto Comemorativo dos 45 Anos do MPRO.
-- **[PROCURADORIA GERAL DE JUSTICA DE MINAS GERAIS](https://pncp.gov.br/app/editais/20971057000145/2026/189)** (MG, Pregão - Eletrônico, PNCP) · R$ 1.020.980,52 · encerra 05/01/2027 10:00 · _Eletrônicos e eletrodomésticos_  
-  AQUISIÇAO DE BEBEDOUROS, PURIFICADOR DE ÁGUA, FABRICADOR DE GELO
-- **[MUNICIPIO DE RIO DE JANEIRO](https://pncp.gov.br/app/editais/42498733000148/2027/247)** (RJ, Pregão - Eletrônico, PNCP) · — · encerra 05/01/2027 10:00 · _Veículos e autopeças_  
-  Registro de Preços para aquisição de Peças e Acessórios para carroceria do fabricante Marcopolo, modelos Torino e Viale Express – D, novos e originais, para serviços de manutenção preventiva e corretiva da Frota de Articulados Operados pela Companhia Municipal de Transportes Coletivos – CMTC - (MOBI
-- **[ILHEUS CAMARA MUNICIPAL DE VEREADORES](https://pncp.gov.br/app/editais/13009816000128/2026/27)** (BA, Pregão - Eletrônico, PNCP) · R$ 0,02 · encerra 06/01/2027 08:00 · _Alimentos e bufê_  
-  REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇO DE ORGANIZAÇÃO, EXECUÇÃO, ORNAMENTAÇÃO E BUFFET PARA A REALIZAÇÃO DAS SESSÕES, EVENTOS INSTITUCIONAIS E CORRELATOS, EM SEDE E ITINERANTES, PROMOVIDOS PELA CÂMARA DE VEREADORES DE ILHÉUS, A FIM DE ATENDER DEMAN
-- **[MUNICIPIO DE MUNDO NOVO](https://pncp.gov.br/app/editais/00163055000112/2026/166)** (GO, Pregão - Presencial, PNCP) · R$ 3.824.500,00 · encerra 06/01/2027 08:30 · _Veículos e autopeças_  
-  AQUISIÇÃO EVENTUAL, PARCELADA E POR DEMANDA DE PNEUS, CÂMARAS DE AR E PROTETORES DE CÂMARAS DE AR A SEREM FORNECIDOS DE FORMA ESPORÁDICA, CONFORME A NECESSIDADE DA ADMINISTRAÇÃO
-- **[ILHEUS CAMARA MUNICIPAL DE VEREADORES](https://pncp.gov.br/app/editais/13009816000128/2026/26)** (BA, Pregão - Eletrônico, PNCP) · R$ 3.200.852,04 · encerra 07/01/2027 08:00 · _Alimentos e bufê_  
-  Contratação de empresa especializada na prestação de serviços de administração, gerenciamento, emissão e fornecimento de vale-alimentação, por meio de cartão eletrônico com tecnologia de chip e senha individual, em arranjo de pagamento aberto, com recargas mensais, destinado à aquisição de gêneros a
-- **[MUNICIPIO DE COMODORO](https://pncp.gov.br/app/editais/01367853000129/2027/1)** (MT, Pregão - Eletrônico, PNCP) · R$ 2.248.836,04 · encerra 07/01/2027 08:00 · _Limpeza, uso pessoal e outros_  
-  [LICITANET] - AQUISIÇÃO DE UTENSÍLIOS PARA ATENDER AS DIVERSAS SECRETARIAS
-- **[MUNICIPIO DE VARZEA DA PALMA](https://pncp.gov.br/app/editais/18279059000126/2026/219)** (MG, Pregão - Eletrônico, PNCP) · — · encerra 07/01/2027 08:00 · _Construção e material elétrico_  
-  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE CIMENTO PARA ATENDER DEMANDAS DE MANUTENÇÃO E CONSERVAÇÃO DOS PRÉDIOS E LOGRADOUROS PÚBLICOS DO MUNICÍPIO DE VÁRZEA DA PALMA, CONFORME SOLICITAÇÃO DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA E TRANSPORTE.
-- **[MUNICIPIO DE SAO BERNARDO DO CAMPO](https://pncp.gov.br/app/editais/46523239000147/2026/601)** (SP, Pregão - Eletrônico, PNCP) · R$ 354.002,00 · encerra 07/01/2027 09:00 · _Limpeza, uso pessoal e outros_  
-  REGISTRO DE PREÇO PARA EVENTUAL AQUISIÇÃO DE UTENSILIOS  DE COZINHA
-- **[MUNICIPIO DE GUIRICEMA](https://pncp.gov.br/app/editais/18137943000126/2026/148)** (MG, Pregão - Eletrônico, PNCP) · R$ 3.543.151,72 · encerra 07/01/2027 09:01 · _Veículos e autopeças_  
-  Registro de preços para aquisição de câmaras de ar, pneus novos e protetores destinados à frota de veículos, máquinas e equipamentos da Prefeitura Municipal de Guiricema/MG, conforme especificações estabelecidas neste Edital e seus Anexos.
-- **[SECRETARIA DE ESTADO DE EDUCACAO DE MATO GROSSO DO SUL](https://pncp.gov.br/app/editais/02585924000122/2027/17)** (MS, Dispensa, PNCP) · R$ 163.121,61 · encerra 07/01/2027 17:00 · _Alimentos e bufê_  
-  A chamada pública tem por objeto a aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural, especificados no ANEXO I – ESPECIFICAÇÃO DOS GÊNEROS ALIMENTÍCIOS, para atendimento ao PNAE.
-- **[MUNICIPIO DE ITU](https://pncp.gov.br/app/editais/46634440000100/2026/342)** (SP, Pregão - Eletrônico, PNCP) · R$ 370.576,17 · encerra 08/01/2027 08:50 · _Veículos e autopeças_  
-  REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE EMPRESA  ESPECIALIZADA EM SERVIÇOS DE BORRACHARIA, COM CONSERTO DE PNEUS DE CAMINHÕES,  ÔNIBUS ESCOLARES, MÁQUINAS PESADAS, VEÍCULOS DE PASSEIO, CARRIOLAS E  MOTOCICLETAS, INCLUINDO SOCORRO COM DESLOCAMENTO EM CAMPO E VULCANIZAÇÃO,  PARA ATENDER ÀS SECRETARIAS 
-- **[COMPANHIA DE DESENVOLVIMENTO DE NOVA IGUACU CODENI](https://pncp.gov.br/app/editais/28732006000172/2027/1)** (RJ, Pregão - Eletrônico, PNCP) · R$ 643.504,05 · encerra 08/01/2027 09:00 · _Construção e material elétrico_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE GERENCIAMENTO INFORMATIZADO DO ABASTECIMENTO DE COMBUSTÍVEIS DA FROTA DE VEÍCULOS DA COMPANHIA DE DESENVOLVIMENTO DE NOVA IGUAÇU — CODENI, PRÓPRIA E LOCADA, MEDIANTE DISPONIBILIZAÇÃO DE SISTEMA ELETRÔNICO DE GESTÃO, MEIO DE IDENTIFIC
-- **[SERVICO SOCIAL DO COMERCIO - ADMINISTRACAO REGIONAL NO ESTADO DE MINAS GERAIS](https://pncp.gov.br/app/editais/03643856000173/2027/1)** (MG, Pregão - Eletrônico, PNCP) · R$ 359.764,23 · encerra 08/01/2027 09:00 · _Alimentos e bufê_  
-  Contratação de empresa para produção e fornecimento de lanches com entregas periódicas, para atendimento às atividades desenvolvidas pelo Sesc Santos Dumont.
-- **[MUNICIPIO DE PEDREGULHO](https://pncp.gov.br/app/editais/45318466000178/2026/311)** (SP, Pregão - Eletrônico, PNCP) · R$ 172.782,32 · encerra 11/01/2027 08:59 · _Limpeza, uso pessoal e outros_  
-  [Portal de Compras Públicas] - Aquisição de mobiliários, utensílios e equipamentos para a nova Creche Padrão FDE  seis salas, condições e demais exigências constantes no Edital e seus anexos.
-- **[MUNICIPIO DE PEDREGULHO](https://pncp.gov.br/app/editais/45318466000178/2026/312)** (SP, Pregão - Eletrônico, PNCP) · R$ 172.782,32 · encerra 11/01/2027 08:59 · _Limpeza, uso pessoal e outros_  
-  Aquisição de mobiliários, utensílios e equipamentos para a nova Creche Padrão FDE – seis salas, condições e demais exigências constantes no Edital e seus anexos.
-- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE JAGUARE](https://pncp.gov.br/app/editais/14088281000190/2026/29)** (ES, Pregão - Eletrônico, PNCP) · R$ 142.661,37 · encerra 11/01/2027 08:59 · _Limpeza, uso pessoal e outros_  
-  Aquisição de utensílios, materiais e equipamentos de cozinha e organização, destinados ao atendimento das necessidades da Sede e das unidades vinculadas à Secretaria Municipal de Assistência Social, visando garantir condições adequadas para o preparo, armazenamento, acondicionamento e distribuição d
-- **[MUNICIPIO DE CAPITAO ANDRADE](https://pncp.gov.br/app/editais/66229105000125/2026/37)** (MG, Pregão - Eletrônico, PNCP) · R$ 285.021,80 · encerra 11/01/2027 09:00 · _Alimentos e bufê_  
-  Contratação de empresa para o fornecimento de carnes e derivados para complementação da alimentação escolar servida nas Escolas da Rede Municipal de Educação e manutenção das demais Secretarias Municipais de Capitão Andrade-MG.
-- **[MUNICIPIO DE VOLTA REDONDA](https://pncp.gov.br/app/editais/32512501000143/2026/481)** (RJ, Pregão - Eletrônico, PNCP) · R$ 110.962,86 · encerra 11/01/2027 09:00 · _Construção e material elétrico_  
-  Aquisição de Ferramentas Diversas Para Atender às Necessidades da SMSP e Demais Secretarias.
-- **[MUNICIPIO DE VARZEA DA PALMA](https://pncp.gov.br/app/editais/18279059000126/2026/218)** (MG, Pregão - Eletrônico, PNCP) · — · encerra 12/01/2027 08:00 · _Construção e material elétrico_  
-  REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE MATERIAL ELÉTRICO PARA ATENDER DEMANDAS DE MANUTENÇÃO E CONSERVAÇÃO DOS PRÉDIOS E LOGRADOUROS PÚBLICOS DO MUNICÍPIO DE VÁRZEA DA PALMA, CONFORME SOLICITAÇÃO DA SECRETARIA MUNICIPAL DE INFRAESTRUTURA E TRANSPORTE.
-- **[MUNICIPIO DE CARLINDA](https://pncp.gov.br/app/editais/01617905000178/2026/18)** (MT, Pregão - Eletrônico, PNCP) · R$ 476.317,41 · encerra 12/01/2027 08:30 · _Limpeza, uso pessoal e outros_  
-  Registro de Preços para futura e eventual aquisição de reagentes laboratoriais, insumos descartáveis, peças de reposição e instrumentos — incluindo itens compatíveis com os analisadores automatizados Wiener Lab CM 250, Wiener Counter 19 e coagulômetro Max Coag — destinados a atender às demandas do L
-- **[MUNICIPIO DE LINS](https://pncp.gov.br/app/editais/44531788000138/2026/253)** (SP, Pregão - Eletrônico, PNCP) · R$ 276.086,50 · encerra 12/01/2027 08:30 · _Alimentos e bufê_  
-  tal solicitação visa a aquisição de gás para a manutençao da alimentaçao escolar para o ano letivo 2027
-- **[ASSOCIACAO APOIO ESC EST JUSCELINO KUBITSC DE OLIVEIRA](https://pncp.gov.br/app/editais/01138328000131/2027/2)** (TO, Pregão - Eletrônico, PNCP) · R$ 69.340,31 · encerra 12/01/2027 09:00 · _Alimentos e bufê_  
-  Aquisição de gêneros alimentícios para atender a demanda da Unidade escolar.
-- **[MUNICIPIO DE AVANHANDAVA](https://pncp.gov.br/app/editais/45665890000199/2026/46)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 12/01/2027 14:00 · _Alimentos e bufê_  
-  Registro de Preços para futura e eventual aquisição parcelada de 4.000 (quatro mil) cestas básicas de gêneros alimentícios, devidamente montadas, acondicionadas e prontas para distribuição, destinadas ao atendimento de famílias em situação de vulnerabilidade social assistidas pelo Fundo Municipal de
-- **[ESTADO DE GOIAS](https://pncp.gov.br/app/editais/01409580000138/2027/37)** (GO, Pregão - Eletrônico, PNCP) · R$ 2.749.385,72 · encerra 13/01/2027 09:00 · _Alimentos e bufê_  
-  Alimentação Escolar 2027 - Bloco 3 CRE Formosa: escolas do campo de Formosa: COLÉGIO ESTADUAL DE EDUCAÇÃO DO CAMPO ARTHUR RIBEIRO DE MAGALHÃES FILHO, COLÉGIO ESTADUAL DE EDUCAÇÃO DO CAMPO VIRGILÂNDIA, COLÉGIO ESTADUAL DE EDUCAÇÃO DO CAMPO PROFESSORA AURELICE GOMES DA FONSECA, COLÉGIO ESTADUAL DE EDU
-- **[MUNICIPIO DE ESTRELA DALVA](https://pncp.gov.br/app/editais/17710096000184/2026/141)** (MG, Pregão - Eletrônico, PNCP) · R$ 1.680.767,00 · encerra 13/01/2027 09:00 · _Construção e material elétrico_  
-  Registro de Preços, pelo período de 12 (doze) meses, para futura e eventual aquisição de material para manutenção de bens imóveis na forma MANILHAS E ARTEFATOS DE CIMENTO em atendimento à Secretaria Municipal de Obras e Urbanismo da Prefeitura de Estrela Dalva, conforme especificações mínimas e cond
-- **[MUNICIPIO DE UBERABA](https://pncp.gov.br/app/editais/18428839000190/2026/233)** (MG, Pregão - Eletrônico, PNCP) · R$ 107.552,88 · encerra 13/01/2027 09:00 · _Alimentos e bufê_  
-  FORNECIMENTO DE GÊNEROS ALIMENTÍCIOS DIVERSOS, em atendimento à Secretaria de Saúde [SMS].
-- **[MUNICIPIO DE SANTO ANTONIO DE PADUA](https://pncp.gov.br/app/editais/29114139000148/2027/3)** (RJ, Pregão - Eletrônico, PNCP) · R$ 105.661,12 · encerra 13/01/2027 10:00 · _Eletrônicos e eletrodomésticos_  
-  EVENTUAL AQUISIÇÃO DE EQUIPAMENTOS ELETRÔNICOS, ELETRODOMÉSTICOS E ACESSÓRIOS
-- **[MUNICIPIO DE CANITAR](https://pncp.gov.br/app/editais/57264517000105/2026/90)** (SP, Pregão - Eletrônico, PNCP) · R$ 134.195,00 · encerra 14/01/2027 09:00 · _Alimentos e bufê_  
-  REGISTRO DE PRECOS PARA AQUISICAO GENEROS ALIMENTICIOS PARA ATENDER A DEMANDA DO SERVICO DE CONVIVENCIA E FORTALECIMENTO DE VINCULO DO PROGRAMA ESPACO AMIGO E CRAS, CONFORME DESCRITO NESTE EDITAL E SEUS ANEXOS
-- **[MUNICIPIO DE MORUNGABA](https://pncp.gov.br/app/editais/45755238000165/2026/124)** (SP, Pregão - Eletrônico, PNCP) · R$ 103.366,50 · encerra 15/01/2027 07:55 · _Limpeza, uso pessoal e outros_  
-  LICITAÇÃO PARA CONTRATAÇÃO EMPRESA ESPECIALIZADA PARA LOCAÇÃO DE RELÓGIOS DE PONTO
-- **[MUNICIPIO DE BERNARDINO DE CAMPOS](https://pncp.gov.br/app/editais/44563591000180/2026/95)** (SP, Pregão - Eletrônico, PNCP) · R$ 69.089,86 · encerra 15/01/2027 09:00 · _Eletrônicos e eletrodomésticos_  
-  Aquisição de 2 (duas) câmaras para conservação de imunobiológicos (geladeiras científicas para vacinas), sendo 1 (uma) de 150 litros e 1 (uma) de 300 litros, e de 2 (dois) geradores de energia a gasolina com 2 (dois) Quadros de Transferência Automática (QTA) compatíveis, destinados às salas de vacin
-- **[MUNICIPIO DE CANITAR](https://pncp.gov.br/app/editais/57264517000105/2026/91)** (SP, Pregão - Eletrônico, PNCP) · R$ 278.231,00 · encerra 18/01/2027 09:00 · _Alimentos e bufê_  
-  REGISTRO DE PRECOS PARA AQUISICAO GENEROS ALIMENTICIOS PARA ATENDER A DEMANDA DO SERVICO DE CONVIVENCIA E FORTALECIMENTO DE VINCULOS DO PROGRAMA ESPACO AMIGO, CONFORME DESCRITO NESTE EDITAL E SEUS ANEXOS
-- **[TRIBUNAL DE JUSTICA DO ESTADO DO CEARA](https://pncp.gov.br/app/editais/09444530000101/2026/149)** (CE, Pregão - Eletrônico, PNCP) · R$ 242.559,92 · encerra 18/01/2027 10:00 · _Limpeza, uso pessoal e outros_  
-  Registro de preços visando eventual AQUISIÇÃO de COPOS PLÁSTICOS DESCARTÁVEIS E GUARDANAPOS DE PAPEL, a fim de atender as necessidades das unidades administrativas e judiciárias da capital e do interior do Estado do Ceará, conforme especificações, quantitativos e exigências estabelecidas no edital e
-- **[COMANDO DA AERONAUTICA](https://pncp.gov.br/app/editais/00394429000100/2026/3363)** (PE, Credenciamento, PNCP) · R$ 23.684.084,68 · encerra 02/12/2036 08:00 · _Veículos e autopeças_  
-  Contratação de serviços de transporte de bagagem, automóveis e motocicletas de militares, desacompanhados do respectivo usuário, no sistema porta a porta, predominantemente por modal rodoviário, incluindo os serviços acessórios necessários à adequada execução do transporte, e de fornecimento de Vale
-- **[INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO NORTE DE MINAS GERAIS](https://pncp.gov.br/app/editais/10727655000110/2026/262)** (MG, Dispensa, PNCP) · R$ 299.788,34 · encerra — · _Alimentos e bufê_  
-  Aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural, para atendimento ao Programa Nacional de Alimentação Escolar – Pnae, conforme especificações dos gêneros alimentícios e condições de fornecimento contidas no edital e seus anexos.
-- **[SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA](https://pncp.gov.br/app/editais/96291141000180/2026/8606)** (SP, Dispensa, PNCP) · R$ 291.942,00 · encerra — · _Construção e material elétrico_  
-  A pretendida contratação tem por objetivo manter a guarda dos documentos dos documentos que tramitaram do Programa SP Sem Papel disponibilizar ferramenta para consulta e atualização das informações para processos e expedientes migrados para a plataforma SEI! do Governo Estadual e manutenção do cadas
-- **[INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO](https://pncp.gov.br/app/editais/10784782000150/2026/584)** (MT, Dispensa, PNCP) · R$ 197.025,20 · encerra — · _Alimentos e bufê_  
-  Aquisição de Gêneros Alimentícios diretamente da Agricultura Familiar para atender a demanda do restaurante estudantil do IFMT - Campus São Vicente.
-- **[MUNICIPIO DE SANTANA DO MANHUACU](https://pncp.gov.br/app/editais/18385146000168/2026/95)** (MG, Dispensa, PNCP) · R$ 167.125,85 · encerra — · _Alimentos e bufê, Limpeza, uso pessoal e outros_  
-  CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE GENEROS ALIMENTICIOS, MATERIAIS DE LIMPEZA, ITENS DE HIGIENE PESSOAL, UTENSILIOS DOMESTICOS E VASILHAMES,RECARGA DE GAS LIQUEFEITO DE PETROLEO (GLP) E ARTIGOS DE CAMA,MEDA E BANHO EM CARATER EMERGENCIAL, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA MANU
-- **[INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DO SERTAO PERNAMBUCANO](https://pncp.gov.br/app/editais/10830301000104/2026/75)** (PE, Dispensa, PNCP) · R$ 96.338,94 · encerra — · _Alimentos e bufê_  
-  Aquisição de alimentos oriundos da agricultura familiar e do empreendedor familiar rural para o Campus Petrolina do IFSertãoPE, destinados à elaboração dos cardápios da alimentação estudantil. A aquisição será realizada por meio do Programa Nacional de Alimentação Escolar – PNAE. A demanda decorre d
-- **[MUNICIPIO DE ESPIRITO SANTO DO DOURADO](https://pncp.gov.br/app/editais/18675900000102/2026/202)** (MG, Dispensa, PNCP) · R$ 81.282,85 · encerra — · _Alimentos e bufê_  
-  Chamada Pública para aquisição de gêneros alimentícios diretamente da Agricultura Familiar e do Empreendedor Familiar Rural conforme §1º do art.14 da Lei nº 11.947/2009 e Resoluções do FNDE relativas ao PNAE.
-- **[CAMARA MUNICIPAL DE GUAPE](https://pncp.gov.br/app/editais/01619070000195/2026/50)** (MG, Dispensa, PNCP) · R$ 70.571,92 · encerra — · _Construção e material elétrico_  
-  contratação de empresa especializada para reforma de imóvel público para implantação da Unidade de Atendimento Integrado (UAI) de Guapé/MG, contemplando a execução de todas as adequações civis, arquitetônicas, estruturais, de acessibilidade, climatização, pintura, instalações hidrossanitárias, elétr
-- **[SERVICO AUTONOMO DE AGUA E ESGOTO](https://pncp.gov.br/app/editais/19893791000154/2026/14)** (MG, Dispensa, PNCP) · R$ 64.989,68 · encerra — · _Construção e material elétrico_  
-  Execucao de servicos de perfuracao de poco tubular profundo  com profundidade estimada de 140  cento e quarenta  metros e previsao de 20  vinte  metros de revestimento  com instalacao de sistema de bombeamento  incluindo mobilizacao e desmobilizacao  fornecimento e instalacao de conjunto motobomba d
-- **[MUNICIPIO DE CAMPO NOVO DE RONDONIA](https://pncp.gov.br/app/editais/63762033000199/2026/123)** (RO, Dispensa, PNCP) · R$ 62.270,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  Aquisição de soluções para infusão intravenosa (soros) e máscaras descartáveis, abastecimento do Hospital de Pequeno Porte – HPP - SEMUSA.
-- **[DIRETORIA DE SAUDE DA POLICIA MILITAR DO ESPIRITO SANTO](https://pncp.gov.br/app/editais/04371703000187/2026/55)** (ES, Dispensa, PNCP) · R$ 57.852,05 · encerra — · _Construção e material elétrico_  
-  Aquisição, mediante fabricação sob medida quando necessária, fornecimento e instalação de portas hospitalares com estrutura predominantemente em madeira, revestimento laminado melamínico de alta pressão, marcos, alisares, ferragens e acabamentos apropriados à higienização hospitalar, destinadas à ad
-- **[CAMARA MUNICIPAL DE SANTA RITA DO SAPUCAI](https://pncp.gov.br/app/editais/17418898000115/2026/39)** (MG, Dispensa, PNCP) · R$ 54.674,66 · encerra — · _Alimentos e bufê_  
-  AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS
-- **[MUNICIPIO DE SALESOPOLIS](https://pncp.gov.br/app/editais/46523296000126/2026/277)** (SP, Dispensa, PNCP) · R$ 51.845,00 · encerra — · _Alimentos e bufê_  
-  Aquisição de Cestas Básicas e Kits de Higiene e Limpeza
-- **[DEPARTAMENTO ESTADUAL DE TRANSITO DO ESPIRITO SANTO](https://pncp.gov.br/app/editais/28162105000166/2026/86)** (ES, Dispensa, PNCP) · R$ 45.301,96 · encerra — · _EPI_  
-  CONTRATAÇÃO DE EMPRESA(S) PARA FORNECIMENTO DE EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL PARA MOTOCICILISTAS.
-- **[HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DE MARILIA - HCFAMEMA](https://pncp.gov.br/app/editais/24082016000159/2026/812)** (SP, Dispensa, PNCP) · R$ 44.377,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  Aquisição de COPO DESCARTÁVEL e CANUDO DESCARTÁVEL
-- **[COMANDO DO EXERCITO](https://pncp.gov.br/app/editais/00394452000103/2026/26240)** (SP, Dispensa, PNCP) · R$ 42.299,90 · encerra — · _Impressão e material publicitário_  
-  Contratação direta, por dispensa de licitação (art. 75, II, da Lei nº 14.133/2021), sem disputa, de serviços gráficos para confecção de banners, porta-certificados personalizados, placas de acrílico, panfletos, pastas institucionais, banners roll-up e blocos de receituário para o Hospital Militar de
-- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL](https://pncp.gov.br/app/editais/09356616000174/2026/13)** (PB, Dispensa, PNCP) · R$ 39.995,00 · encerra — · _Alimentos e bufê_  
-  CONTRATAÇÃO DIRETA, POR DISPENSA DE LICITAÇÃO, DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SERVIÇOS DE COFFEE BREAK E BUFFET DE ALMOÇO
-- **[SECRETARIA DE EDUCACAO E CULTURA DO MUNICIPIO DE JOAO PESSOA](https://pncp.gov.br/app/editais/06068960000170/2026/24)** (PB, Dispensa, PNCP) · R$ 37.320,00 · encerra — · _Alimentos e bufê_  
-  Contratação de empresa especializada para prestação de serviços de buffet (fornecimento de mini jantar, sobremesa e equipe operacional/salão).
-- **[FUNDO MUNICIPAL DE SAUDE](https://pncp.gov.br/app/editais/09105181000195/2026/25)** (GO, Dispensa, PNCP) · R$ 29.182,50 · encerra — · _Limpeza, uso pessoal e outros_  
-  AQUISIÇÃO DE MATERIAIS DE LIMPEZA E DESCARTÁVEIS PARA ATENDER ÀS 
-NECESSIDADES DOS 43 (QUARENTA E TRÊS) ESTABELECIMENTOS VINCULADOS À 
-SECRETARIA MUNICIPAL DE SAÚDE DE FORMOSA-GO, PELO PERÍODO DE 3 (TRÊS) 
-MESES, CONFORME AS ESPECIFICAÇÕES, QUANTITATIVOS E CONDIÇÕES PREVISTOS NO 
-TERMO DE REFERÊNCIA
-- **[MUNICIPIO DE SAO SEBASTIAO](https://pncp.gov.br/app/editais/46482832000192/2026/1027)** (SP, Dispensa, PNCP) · R$ 27.580,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  AQUISICAO DE ELETRODOS DESCARTAVEIS  PAS ADESIVAS  PARA DESFIBRILADOR EXTERNO AUTOMATICO  DEA  CMOS DRAKE LIFE 400 DEA FUTURA
-- **[MUNICIPIO DE SANTANA DA VARGEM](https://pncp.gov.br/app/editais/18245183000170/2026/177)** (MG, Dispensa, PNCP) · R$ 23.425,00 · encerra — · _Alimentos e bufê_  
-  Dispensa Emergencial para aquisição de cestas básicas para atender as necessidades das famílias em situação de vulnerabilidade social atendidas pela Secretaria Municipal de Desenvolvimento Social e Habitação do Município de Santana da Vargem/MG.
-- **[FUNDO MUNICIPAL DE SAUDE](https://pncp.gov.br/app/editais/10551277000166/2026/30)** (ES, Dispensa, PNCP) · R$ 23.358,60 · encerra — · _Alimentos e bufê_  
-  Contratação de Empresa para o Fornecimento de Refeições Prontas tipo Marmitex,em atendimento aos Servidores Municipais da Secretaria Municipal de Saúde de Mimoso do Sul / ES.
-- **[MUNICIPIO DE TRES FRONTEIRAS](https://pncp.gov.br/app/editais/46601944000115/2026/12)** (SP, Dispensa, PNCP) · R$ 20.570,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ORGANIZAÇÃO E EXECUÇÃO DE ENCONTRO INTERGERACIONAL, COMPREENDENDO O FORNECIMENTO DE ALIMENTAÇÃO E BEBIDAS, A DISPONIBILIZAÇÃO DE MOBILIÁRIO, UTENSÍLIOS, EQUIPAMENTOS E AMBIENTAÇÃO, BEM COMO OS SERVIÇOS DE APOIO OPERACIONAL, DESTINADO
-- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - FMAS DE MONTIVIDIU DO NORTE](https://pncp.gov.br/app/editais/15196311000145/2026/58)** (GO, Dispensa, PNCP) · R$ 20.261,15 · encerra — · _Alimentos e bufê, Limpeza, uso pessoal e outros_  
-  AQUISIÇÃO DE UTENSÍLIOS DOMÉSTICOS, DE COZINHA E DE BUFFET, PARA SUPRIR AS NECESSIDADES OPERACIONAIS E DE EVENTOS DO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DE MONTIVIDIU DO NORTE – GO.
-- **[MUNICIPIO DE MORRO AGUDO DE GOIAS](https://pncp.gov.br/app/editais/25043621000183/2026/386)** (GO, Dispensa, PNCP) · R$ 16.572,00 · encerra — · _Construção e material elétrico_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE DESENVOLVIMENTO, IMPLANTAÇÃO, MANUTENÇÃO E SUPORTE TÉCNICO DE SITE INSTITUCIONAL, PORTAL DE TRANSPARÊNCIA INTEGRADO E PORTAL DE OUVIDORIA, INCLUINDO HOSPEDAGEM, GERENCIAMENTO E ATUALIZAÇÃO DE CONTEÚDOS, DISPONIBILIZAÇÃO DE FERRAMENTA
-- **[MUNICIPIO DE IGARACU DO TIETE](https://pncp.gov.br/app/editais/44498467000189/2026/1086)** (SP, Dispensa, PNCP) · R$ 15.413,33 · encerra — · _Alimentos e bufê_  
-  Contratação de empresa especializada para a realização da solenidade de formatura da Educação de Jovens e Adultos &#150; EJA Turma 2026 com os serviços de decoração completa, serviço de buffet e cerimonialista.
-- **[MUNICIPIO DE TRES FRONTEIRAS](https://pncp.gov.br/app/editais/46601944000115/2026/5)** (SP, Dispensa, PNCP) · R$ 12.899,99 · encerra — · _Limpeza, uso pessoal e outros_  
-  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE ALIMENTAÇÃO E BEBIDAS, DISPONIBILIZAÇÃO DE MOBILIÁRIO, UTENSÍLIOS, EQUIPAMENTOS, MATERIAIS DECORATIVOS, INSUMOS E PROFISSIONAIS, INCLUINDO OS SERVIÇOS DE TRANSPORTE, MONTAGEM, ORGANIZAÇÃO, PREPARAÇÃO E DISPONIBILIZAÇÃO DOS ALIMENTOS, ACOMPA
-- **[MUNICIPIO DE HOLAMBRA](https://pncp.gov.br/app/editais/67172437000183/2026/1303)** (SP, Dispensa, PNCP) · R$ 12.739,50 · encerra — · _Alimentos e bufê_  
-  Prestação de serviços de alimentação (Buffet / Lanche coletivo)
-- **[MUNICIPIO DE ALOANDIA](https://pncp.gov.br/app/editais/01345537000156/2026/674)** (GO, Dispensa, PNCP) · R$ 12.143,85 · encerra — · _Construção e material elétrico_  
-  AQUISIÇÃO DE MATERIAIS DE CONSTRUÇÃO, ATENDENDO AS NECESSIDADES DA SECRETARIA DE OBRAS
-- **[TRIBUNAL SUPERIOR DO TRABALHO](https://pncp.gov.br/app/editais/00509968000148/2026/4386)** (SE, Dispensa, PNCP) · R$ 11.633,40 · encerra — · _Construção e material elétrico_  
-  Contratação de licenças corporativas Premium do plano Claude Team (Anthropic), com Claude Code, ferramenta que permite a programação baseada em Inteligência Artificial
-- **[SECRETARIA DE EDUCACAO, CIENCIA E TECNOLOGIA](https://pncp.gov.br/app/editais/31287647000170/2026/64)** (PE, Dispensa, PNCP) · R$ 10.415,00 · encerra — · _Construção e material elétrico_  
-  Aquisição de materiais elétricos destinados à adequação da infraestrutura elétrica e à instalação de 
-pontos de recarga do tipo Wallbox para veículos elétricos da Secretaria de Educação, Ciência e 
-Tecnologia do Município de Toritama-PE.
-- **[MUNICIPIO DE AGUDOS](https://pncp.gov.br/app/editais/46137444000174/2026/1045)** (SP, Dispensa, PNCP) · R$ 9.400,00 · encerra — · _Alimentos e bufê_  
-  Aquisição de gêneros alimentícios perecíveis, consistentes em apresuntado e queijo mussarela fatiados, destinados ao preparo e fornecimento de lanches no período noturno aos servidores vinculados à Secretaria Municipal de Serviços Urbanos e Mobilidade. Proc. Adm. 5367
-- **[CONSELHO REGIONAL DE ODONTOLOGIA DE ALAGOAS](https://pncp.gov.br/app/editais/12316311000143/2026/9)** (AL, Dispensa, PNCP) · R$ 8.727,60 · encerra — · _Alimentos e bufê_  
-  Aquisição de cestas de gêneros alimentícios, nos termos da tabela abaixo, conforme condições e exigências estabelecidas.
-- **[MUNICIPIO DE GOIAS](https://pncp.gov.br/app/editais/02295772000123/2026/853)** (GO, Dispensa, PNCP) · R$ 5.773,50 · encerra — · _Alimentos e bufê_  
-  DESPESA PROVENIENTE COM AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA FINALIZAÇÃO DAS AÇÕES EXECUTADAS COM MULHERES EM CONTEXTO DE VIOLÊNCIA RESIDENTES NESTE MUNICÍPIO, CONSTITUI OBJETO DA EMENDA IMPOSITIVA N°51/2025 DE PROMOÇÃO DE CAMPANHA EDUCATIVAS, PREVENTIVAS E INSTITUCIONAIS DESENVOLVIDAS PELO CEAM -
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/544)** (SP, Dispensa, PNCP) · R$ 4.748,00 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[UNIVERSIDADE DE TAUBATE](https://pncp.gov.br/app/editais/45176153000122/2026/255)** (SP, Dispensa, PNCP) · R$ 4.602,15 · encerra — · _Construção e material elétrico_  
-  Aquisição de materiais de ferragens para reparo e manutenção
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/551)** (SP, Dispensa, PNCP) · R$ 4.290,40 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/548)** (SP, Dispensa, PNCP) · R$ 4.073,40 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[MUNICIPIO DE RIANAPOLIS](https://pncp.gov.br/app/editais/01300094000187/2026/298)** (GO, Dispensa, PNCP) · R$ 3.834,00 · encerra — · _Alimentos e bufê_  
-  Aquisição de produtos panificáveis e gêneros alimentícios diversos, destinados a atender às necessidades do Setor de Festividades do Município de Rianápolis-GO
-- **[UNIVERSIDADE MUNICIPAL DE SAO CAETANO DO SUL](https://pncp.gov.br/app/editais/44392215000170/2026/158)** (SP, Dispensa, PNCP) · R$ 3.700,00 · encerra — · _Alimentos e bufê_  
-  Contratação de empresa especializada para fornecimento de coffee break durante o III SE MOSTRA SUS no Campus São Paulo da USCS.
-- **[UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO](https://pncp.gov.br/app/editais/48031918000124/2026/3830)** (SP, Dispensa, PNCP) · R$ 3.595,08 · encerra — · _Limpeza, uso pessoal e outros_  
-  Módulo para pães, talheres e pratos
-- **[BRITANIA - FUNDO MUNICIPAL DE SAUDE](https://pncp.gov.br/app/editais/09332615000190/2026/179)** (GO, Dispensa, PNCP) · R$ 3.240,00 · encerra — · _Eletrônicos e eletrodomésticos_  
-  SOLICITAÇÃO DE AQUISIÇÃO DE REFIL PARA OS PURIFICADORES/BEBEDOUROS, DESTINADOS A ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE.
-- **[CONSORCIO PUBLICO INTERFEDERATIVO DE SAUDE DA REGIAO DO METRO RECONCAVO NORTE - MRN](https://pncp.gov.br/app/editais/30390856000181/2026/32)** (BA, Dispensa, PNCP) · R$ 3.200,00 · encerra — · _Alimentos e bufê_  
-  [LICITANET] - Contratação consiste na contratação de empresa especializada na prestação deserviços de buffet, em caráter eventual, para a comemoração do 7º aniversário daPoliclínica Regional de Saúde de Simões Filho.
-- **[FUNDO MUNICIPAL DE SAUDE DE PALESTINA DO PARA](https://pncp.gov.br/app/editais/11820102000170/2026/408)** (PA, Dispensa, PNCP) · R$ 2.760,00 · encerra — · _Alimentos e bufê_  
-  PRESTACAO DE SERVICOS DE FORNECIMENTO DE REFEICOES DESTINADAS AOS PROFISSIONAIS DA ATENCAO BASICA DO MUNICIPIO DE PALESTINA DO PARA/PA, EM DECORRENCIA DA REALIZACAO DE CAPACITACOES, ACOES DE SAUDE NA ZONA RURAL E JORNADAS DE TRABALHO EM HORARIO CORRIDO, DURANTE O MES DE NOVEMBRO DE 2026.
-- **[MUNICIPIO DE PINDORAMA](https://pncp.gov.br/app/editais/45122942000180/2026/1381)** (SP, Dispensa, PNCP) · R$ 2.700,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  Valor referente a aquisicao de 45 unidades de garrafas termicas personalizadas  que serao destinadas aos idosos do Artesanato  atendidos pelo Servico de Convivencia e Fortalecimento de Vinculos  que serao entregues como lembrancinhas de Natal.
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/549)** (SP, Dispensa, PNCP) · R$ 2.678,24 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/545)** (SP, Dispensa, PNCP) · R$ 2.521,00 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[FUNDO MUNICIPAL DE SAUDE DE ALEGRE](https://pncp.gov.br/app/editais/13571334000167/2026/72)** (ES, Dispensa, PNCP) · R$ 2.124,00 · encerra — · _Limpeza, uso pessoal e outros_  
-  2026-B80CX - AQUISIÇÃO DE FRALDAS DESCARTÁVEIS PARA ATENDIMENTO DE DECISÃO JUDICIAL -REQUERENTE P.A.A.
-- **[MUNICIPIO DE AGUDOS](https://pncp.gov.br/app/editais/46137444000174/2026/1043)** (SP, Dispensa, PNCP) · R$ 2.098,73 · encerra — · _Construção e material elétrico_  
-  Aquisição de materiais de construção indispensáveis para a confecção, montagem e acabamento das estruturas da "Vila das Árvores", projeto gratuito do Fundo Social de Solidariedade voltado ao lazer comunitário e fomento ao turismo e comércio local. proc. adm. 6488
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/553)** (SP, Dispensa, PNCP) · R$ 2.067,41 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/547)** (SP, Dispensa, PNCP) · R$ 2.037,56 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[MUNICIPIO DE ARACOIABA DA SERRA](https://pncp.gov.br/app/editais/46634069000178/2026/284)** (SP, Dispensa, PNCP) · R$ 964,68 · encerra — · _Impressão e material publicitário_  
-  Contratação de empresa especializada para a confecção, impressão e fornecimento de folder institucional destinado à Secretaria de Agricultura e Meio Ambiente do Município de Araçoiaba da Serra/SP
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/552)** (SP, Dispensa, PNCP) · R$ 893,84 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
-- **[MUNICIPIO DE CABREUVA](https://pncp.gov.br/app/editais/46634432000155/2026/550)** (SP, Dispensa, PNCP) · R$ 799,90 · encerra — · _Veículos e autopeças_  
-  SERVICOS DE MANUTENCAO MECANICA VEICULO
+0245-VESTUARIOS/UNIFORMES (EXCETO VESTUARIO DE SEGURANCA);
+- **[MUNICIPIO DE CANELA](https://pncp.gov.br/app/editais/88585518000185/2026/761)** (RS, Concorrência - Eletrônica, PNCP) · R$ 254.486,06 · encerra 06/01/2027 09:00 · _Calçados_  
+  Contratação de empresa especializada para a perfuração de poço tubular profundo, incluindo fornecimento de materiais, equipamentos, mão de obra, testes de vazão e qualidade da água, bem como para a implantação de rede de abastecimento de água na localidade de Morro Calçado, no município de Canela/RS
+- **[MUNICIPIO DE VIAMAO](https://pncp.gov.br/app/editais/88000914000101/2026/291)** (RS, Pregão - Eletrônico, PNCP) · R$ 15.154.700,00 · encerra 06/01/2027 14:00 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - AQUISIÇÃO DE UNIFORMES  ESCOLARES PARA OS ESTUDANTES DA  REDE MUNICIPAL DE ENSINO E CAMISETAS PARA OS SERVIDORES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO.
+- **[MUNICIPIO DE VIAMAO](https://pncp.gov.br/app/editais/88000914000101/2026/290)** (RS, Pregão - Eletrônico, PNCP) · R$ 2.828.480,00 · encerra 08/01/2027 14:00 · _Calçados_  
+  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA AQUISIÇÃO DE TÊNIS ESCOLARES PARA ATENDIMENTO DOS ESTUDANTES DA REDE MUNICIPAL DE ENSINO DE VIAMÃO/RS
+- **[MUNICIPIO DE PAROBE](https://pncp.gov.br/app/editais/88372883000101/2026/341)** (RS, Pregão - Eletrônico, PNCP) · R$ 99.404,96 · encerra 12/01/2027 07:59 · _Confecção e vestuário_  
+  Aquisição de materiais esportivos pedagógicos e fardamentos esportivos personalizados, destinados ao atendimento de 04 (quatro) escolas da Rede Municipal de Ensino de Parobé/RS, conforme especificações constantes no Termo de Referência, o qual consta em anexo do presente edital.
+- **[SUBSECRETARIA DA ADMINISTRACAO CENTRAL DE LICITACOES](https://pncp.gov.br/app/editais/87958658000199/2027/27)** (RS, Pregão - Eletrônico, PNCP) · R$ 40.348.751,03 · encerra 12/01/2027 09:00 · _Confecção e vestuário_  
+  AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):
+0245-VESTUARIOS/UNIFORMES (EXCETO VESTUARIO DE SEGURANCA);
+- **[HOSPITAL NOSSA SENHORA DA CONCEICAO S/A](https://pncp.gov.br/app/editais/92787118000120/2026/1178)** (RS, Pregão - Eletrônico, PNCP) · — · encerra 22/01/2027 09:30 · _Tecidos, aviamentos, cama/mesa/banho_  
+  O presente Pregão Eletrônico tem por objeto Material de Confecção e Costura (ROUPAS PARA PEDIATRIA), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licit
+- **[TRIBUNAL REGIONAL FEDERAL DA 4 REGIAO](https://pncp.gov.br/app/editais/92518737000119/2026/167)** (RS, Dispensa, PNCP) · R$ 71.320,00 · encerra — · _Confecção e vestuário, Calçados_  
+  Aquisição de calças táticas, botas operacionais e camisetas de gola careca para uniformização dos agentes da polícia judicial
+- **[MUNICIPIO DE ARROIO DO PADRE](https://pncp.gov.br/app/editais/04218960000183/2026/187)** (RS, Dispensa, PNCP) · R$ 10.225,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  O presente Termo de Referência tem por objeto a aquisição de camas e itens de enxoval escolar, destinados ao atendimento das necessidades da Escola Municipal de Ensino Fundamental e da Escola Municipal de Educação Infantil do Município de Arroio do Padre/RS, para utilização pelos alunos que permanec
+- **[MUNICIPIO DE CAMPO BOM](https://pncp.gov.br/app/editais/90832619000155/2026/700)** (RS, Dispensa, PNCP) · R$ 6.257,26 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de cortinas confeccionadas em tecido, com acabamento e dimensões adequados às necessidades da Administração Pública, compatíveis com sistema de instalação por varão, destinadas ao atendimento das demandas dos setores e ambientes da unidade requisitante, conforme especificações técnicas, qu
+- **[MUNICIPIO DE SANTO ANGELO](https://pncp.gov.br/app/editais/87613071000148/2026/495)** (RS, Dispensa, PNCP) · R$ 3.800,00 · encerra — · _Confecção e vestuário_  
+  Pagamento referente a confecção de camisetas para o Natal Cidade dos Anjos 2026.
+- **[TRIBUNAL REGIONAL FEDERAL DA 4 REGIAO](https://pncp.gov.br/app/editais/92518737000119/2026/169)** (RS, Dispensa, PNCP) · R$ 3.560,00 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
+  Camiseta manga curta tecido Dry preta com serigrafia personalizada
+- **[MUNICIPIO DE PORTO LUCENA](https://pncp.gov.br/app/editais/87613659000100/2026/346)** (RS, Dispensa, PNCP) · R$ 735,00 · encerra — · _Confecção e vestuário_  
+  Constitui objeto da presente contratação a aquisição de 15 (quinze) camisetas personalizadas, destinadas aos servidores da Secretaria Municipal de Saúde do Município de Porto Lucena/RS, confeccionadas conforme especificações técnicas a serem definidas pela Administração, contendo personalização inst
+- **[MUNICIPIO DE ENCRUZILHADA DO SUL](https://pncp.gov.br/app/editais/89363642000169/2026/1438)** (RS, Dispensa, PNCP) · R$ 358,00 · encerra — · _Confecção e vestuário, EPI_  
+  Aquisicao de 20 chapeus de palha aba 14cm   EPIs   para uso dos servidores que executam servicos de limpeza e manutencao em vias publicas conforme a justificativa. Proc. Adm 7298.
+- **[MUNICIPIO DE CARAGUATATUBA](https://pncp.gov.br/app/editais/46482840000139/2026/916)** (SP, Dispensa, PNCP) · R$ 294,00 · encerra 21/12/2026 00:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de Reostato (Pedal) de máquina de costura overloque
+- **[CONSELHO REGIONAL DE SERVICO SOCIAL CRESS-21.REGIAO /MS](https://pncp.gov.br/app/editais/33772773000145/2026/9)** (MS, Dispensa, PNCP) · R$ 34.320,00 · encerra 21/12/2026 08:00 · _Confecção e vestuário, EPI_  
+  Contratação de empresa para prestação de serviços de limpeza e conservação predial para atender o Conselho Regional de Serviço Social 21ª Região/MS - CRESSMS, a serem executados com regime de dedicação exclusiva de mão de obra, incluindo o fornecimento de uniformes e EPIs necessários e adequados à e
+- **[MUNICIPIO DE CRISTINAPOLIS](https://pncp.gov.br/app/editais/13096029000160/2026/44)** (SE, Dispensa, PNCP) · R$ 25.483,28 · encerra 21/12/2026 08:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [LICITANET] - AQUISIÇÃO DE EQUIPAMENTOS E MATERIAIS PARA IMPLANTAÇÃO E FUNCIONAMENTO DE OFICINA DE CORTE E COSTURA, VISANDO À CAPACITAÇÃO PROFISSIONAL, INCLUSÃO E GERAÇÃO DE RENDA.
+- **[SECRETARIA DO MEIO AMBIENTE E SUSTENTABILIDADE](https://pncp.gov.br/app/editais/13471612000104/2026/28)** (PE, Dispensa, PNCP) · R$ 3.879,72 · encerra 21/12/2026 10:00 · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇO DE CONFECÇÃO DE BOLO E CUPCAKES PARA O ANIVERSARIO DO PARQUE DOIS IRMÃOS. SEI Nº 3600007975.000028/2026-54
+- **[ESTADO DO RIO DE JANEIRO](https://pncp.gov.br/app/editais/42498600000171/2026/5352)** (RJ, Dispensa, PNCP) · R$ 43.936,51 · encerra 21/12/2026 10:30 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de 01 (uma) máquina industrial de costura com 5 (cinco) agulhas, destinada ao reaproveitamento e costura de resíduos têxteis para fabricação de estopas industriais, incluindo fornecimento, entrega, instalação, testes operacionais, treinamento e assistência técnica inicial, destinados ao re
+- **[MUNICIPIO DE LIMA DUARTE](https://pncp.gov.br/app/editais/18338186000159/2026/197)** (MG, Dispensa, PNCP) · R$ 11.157,00 · encerra 21/12/2026 17:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [Portal de Compras Públicas] - AQUISIÇÃO DE COLCHÕES, COBERTORES E TRAVESSEIROS, DESTINADOS À ESTRUTURAÇÃO E À MONTAGEM DE ABRIGOS PROVISÓRIOS PARA O ACOLHIMENTO DE PESSOAS E FAMÍLIAS EM SITUAÇÕES DE EMERGÊNCIA E CALAMIDADE PÚBLICA, conforme condições e especificações contidas no termo de referência
+- **[MUNICIPIO DE IPIRA](https://pncp.gov.br/app/editais/14042659000115/2026/287)** (BA, Dispensa, PNCP) · R$ 7.444,80 · encerra 21/12/2026 17:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AQUISIÇÃO DE MATERIAIS DESTINADOS À
+IMPLANTAÇÃO E AO FUNCIONAMENTO DA OFICINA DE CORTE E COSTURA, VOLTADA ÀS FAMÍLIAS EM SITUAÇÃO DE VULNERABILIDADE SOCIAL ACOMPANHADAS PELO SERVIÇO DE PROTEÇÃO E  ATENDIMENTO INTEGRAL À FAMÍLIA -PAIF, POR MEIO DOS CENTROS D
+- **[DEPARTAMENTO DE AGUA E ESGOTO DE SANTA BARBARA D OESTE](https://pncp.gov.br/app/editais/54010863000179/2026/585)** (SP, Dispensa, PNCP) · R$ 311,43 · encerra 21/12/2026 17:00 · _Calçados_  
+  Aquisição de Calçado de Segurança especial, mediante apresentação de recomendação médica, calçado que será fornecido ao funcionário Leonardo Budri Bernardi.
+- **[FUNDO MUNICIPAL DE SAUDE](https://pncp.gov.br/app/editais/14999490000196/2026/88)** (RJ, Dispensa, PNCP) · R$ 63.576,00 · encerra 21/12/2026 23:59 · _Tecidos, aviamentos, cama/mesa/banho_  
+  A presente dispensa em por finalidade atender às necessidades de reposição e renovação dos materiais de rouparia e enxoval hospitalar utilizados pelo Hospital Municipal de Itaocara, visando garantir condições adequadas de higiene, conforto, segurança e qualidade na assistência prestada aos pacientes
+- **[MUNICIPIO DE ESPIRITO SANTO DO PINHAL](https://pncp.gov.br/app/editais/45739083000173/2026/1330)** (SP, Dispensa, PNCP) · R$ 40.950,00 · encerra 21/12/2026 23:59 · _Confecção e vestuário_  
+  REF A COMPRA DE UNIFORMES
+- **[FUNDO ESTADUAL DO TRABALHO DO ESTADO DO AMAZONAS - FET/AM](https://pncp.gov.br/app/editais/33788681000153/2026/10)** (AM, Dispensa, PNCP) · — · encerra 22/12/2026 00:59 · _Confecção e vestuário_  
+  SERV.CONFECÇÃO DE CAMISAS E COLETES-FET
+- **[COMANDO DA MARINHA](https://pncp.gov.br/app/editais/00394502000144/2026/18506)** (RJ, Dispensa, PNCP) · R$ 13.937,76 · encerra 22/12/2026 08:00 · _Calçados_  
+  Atenção a descrição detalhada do objeto na documentação anexada: Bota de compressão Pneumática
 
-…e mais 12. Veja o CSV do dia na pasta resultados.
+Sistema compressão pneumática intermitente; Tipo: Microprocessado; Componente: 1 par de botas pneumáticas; 
+Componente: 1 unidade de controle: ajuste de pressão (Mmhg) e tempo (Min)
+tamanho: Adulto G
+Alim
+- **[CONSELHO REGIONAL DE SERVICO SOCIAL - 7 REGIAO](https://pncp.gov.br/app/editais/33673237000192/2026/60)** (RJ, Dispensa, PNCP) · R$ 2.064,80 · encerra 22/12/2026 08:00 · _Confecção e vestuário_  
+  Aquisição de 40 (quarenta) lancheiras térmicas em neoprene, na cor preta, com dimensões aproximadas de 30 × 29 × 15 cm e espessura de 3 mm, personalizadas por sublimação com a logomarca do CRESS/RJ, com fechamento superior por zíper e alça, destinadas ao atendimento de ações institucionais do Consel
+- **[MUNICIPIO DE MONTE SANTO DE MINAS](https://pncp.gov.br/app/editais/18241372000175/2026/365)** (MG, Dispensa, PNCP) · — · encerra 22/12/2026 08:30 · _Tecidos, aviamentos, cama/mesa/banho_  
+  REFERENTE AQUISIÇÃO DE CORTINAS PERSIANAS PARA SUPRIR AS NECESSIDADES DO PRÉDIO DA PREFEITURA MUNICIPAL.
+- **[MUNICIPIO DE MONTE ALEGRE](https://pncp.gov.br/app/editais/04838496000128/2026/58)** (PA, Dispensa, PNCP) · R$ 16.386,03 · encerra 22/12/2026 08:59 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE UNIFORMES OPERACIONAIS DESTINADOS AOS PROFISSIONAIS DO SERVIÇO DE ATENDIMENTO MÓVEL DE URGÊNCIA – SAMU 192, VINCULADO AO HOSPITAL MUNICIPAL EDWARD CATTETE PINHEIRO, NO MUNICÍPIO DE MONTE ALEGRE/PA.
+- **[INSTITUTO ESTADUAL DO PATRIMONIO HISTORICO E ARTISTICO DE MINAS GERAIS](https://pncp.gov.br/app/editais/16625196000140/2026/34)** (MG, Dispensa, PNCP) · R$ 13.956,00 · encerra 22/12/2026 09:00 · _Confecção e vestuário_  
+  Contratação da prestação de serviços de fornecimento de material promocional personalizado, sem dedicação exclusiva de mão de obra.
+
+SERVICOS DE CONFECCAO DE BRINDES .
+- **[PENDENCIAS CAMARA MUNICIPAL](https://pncp.gov.br/app/editais/08587396000127/2026/21)** (RN, Dispensa, PNCP) · R$ 11.800,00 · encerra 22/12/2026 09:00 · _Confecção e vestuário_  
+  CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE CONFECÇÃO E FORNECIMENTO DE QUADROS INSTITUCIONAIS ALUSIVOS AOS BIÊNIOS 2025/2026 E 2027/2028, BEM COMO DE QUADROS FOTOGRÁFICOS DOS PRESIDENTES DA CÂMARA MUNICIPAL DE PENDÊNCIAS/RN, COMPREENDENDO A ELABORAÇÃO DA ARTE GRÁFICA, I
+- **[MUNICIPIO DE FRANCA](https://pncp.gov.br/app/editais/47970769000104/2026/656)** (SP, Dispensa, PNCP) · R$ 2.653,20 · encerra 22/12/2026 09:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [Portal de Compras Públicas] - Laminado elástico de alta flexibilidade (lençol de borracha), espessura de 0,8 mm, para reposição no experimento Gerador de Van Der Graaff;
+- **[SECRETARIA MUNICIPAL DE EDUCACAO](https://pncp.gov.br/app/editais/46392114000125/2027/83)** (SP, Dispensa, PNCP) · — · encerra 22/12/2026 09:59 · _Tecidos, aviamentos, cama/mesa/banho_  
+  AQUISIÇÃO E INSTALAÇÃO DE CORTINAS TIPO ROLÔ COM TECIDO BLACKOUT (BLECAUTE),
+NA COR OFF-WHITE, SEM BANDÔ, SOB MEDIDA, COMPREENDENDO 1 (UM) ITEM DE
+FORNECIMENTO COM INSTALAÇÃO INCLUSA, DESTINADO AO ATENDIMENTO DOS AMBIENTES
+ABRANGIDOS PELO LEVANTAMENTO DA SEDE DA DRE-PJ, CONFORME ESPECIFICAÇÕES
+CONST
+- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE SANTA BARBARA DE GOIAS](https://pncp.gov.br/app/editais/13449811000116/2026/34)** (GO, Dispensa, PNCP) · R$ 4.898,17 · encerra 22/12/2026 17:00 · _Confecção e vestuário_  
+  AQUISIÇÃO DE MATERIAL TEXTIL PARA A SECRETARIA DE ASSISTENCIA SOCIAL.
+- **[DEPARTAMENTO DE AGUA E ESGOTO DE SANTA BARBARA D OESTE](https://pncp.gov.br/app/editais/54010863000179/2026/586)** (SP, Dispensa, PNCP) · R$ 250,00 · encerra 22/12/2026 17:00 · _Calçados, EPI_  
+  Trata-se de um processo de aquisição de Equipamento de Proteção Individual especial (Calçado) para atender a uma necessidade ergonômica/ saúde específica da colaboradora ROSANA CRISTINA OLEGÁRIO.
+- **[COMANDO DA MARINHA](https://pncp.gov.br/app/editais/00394502000144/2026/18533)** (RJ, Dispensa, PNCP) · R$ 34.175,60 · encerra 23/12/2026 08:00 · _Confecção e vestuário_  
+  Aquisição de uniformes, vestuário e acessórios esportivo
+- **[MUNICIPIO DE GOVERNADOR MANGABEIRA](https://pncp.gov.br/app/editais/13828496000138/2026/57)** (BA, Pregão - Eletrônico, PNCP) · R$ 1.862.062,50 · encerra 30/12/2026 08:00 · _Confecção e vestuário_  
+  Registro de preços para futura e eventual contratação de empresa especializada no fornecimento de fardamento escolar para os alunos do sistema municipal de ensino de Governador Mangabeira – Bahia, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.
+- **[MUNICIPIO DE ITACURUBA](https://pncp.gov.br/app/editais/10114502000105/2026/15)** (PE, Pregão - Eletrônico, PNCP) · R$ 59.899,40 · encerra 30/12/2026 08:00 · _Confecção e vestuário_  
+  A presente licitação tem por objeto o registro de preços, consignado em ata, para a futura e eventual aquisição parcelada de fardamento escolar personalizado, destinado ao atendimento dos estudantes regularmente matriculados na Educação Infantil (0 a 5 anos), no Ensino Fundamental — Anos Iniciais (1
+- **[MUNICIPIO DE PARICONHA](https://pncp.gov.br/app/editais/35634435000172/2026/51)** (AL, Pregão - Eletrônico, PNCP) · — · encerra 30/12/2026 08:00 · _Confecção e vestuário, Calçados_  
+  [LICITANET] - Contratação de empresa especializada para futura e eventual aquisição de fardamentos,
+uniformes, calçados e acessórios personalizados, conforme especificações técnicas e quantitativos
+constantes no Termo de Referência e seus anexos, destinados ao atendimento das necessidades das
+Secret
+- **[TRIBUNAL SUPERIOR DO TRABALHO](https://pncp.gov.br/app/editais/00509968000148/2026/4411)** (DF, Pregão - Eletrônico, PNCP) · — · encerra 30/12/2026 08:00 · _Confecção e vestuário_  
+  Contratação de empresa, mediante Sistema de Registro de Preços, para o fornecimento de uniformes, acessórios e equipamentos para os (as) agentes da Polícia Judicial.
+- **[MUNICIPIO DE LIMOEIRO](https://pncp.gov.br/app/editais/11097292000149/2026/118)** (PE, Pregão - Eletrônico, PNCP) · R$ 1.810.571,50 · encerra 30/12/2026 08:50 · _Confecção e vestuário, Calçados_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM CONFECÇÃO DE FARDAMENTO ESCOLAR, TÊNIS E SANDÁLIA INFANTIL PARA O ANO DE 2027, VISANDO ATENDER AS NECESSIDADES DA REDE MUNICIPAL DE ENSINO, POR MEIO DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E ESPORTES DE LIMOEIRO - PE.
+- **[MUNICIPIO DE TANHACU](https://pncp.gov.br/app/editais/13676309000148/2026/71)** (BA, Pregão - Eletrônico, PNCP) · R$ 778.647,38 · encerra 30/12/2026 08:59 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Contratação de empresa para fornecimento de materiais de expediente, papelaria, materiais para quadros e avisos, tecidos, aviamentos e materiais de costura e artesanato.
+- **[MUNICIPIO DE COARI](https://pncp.gov.br/app/editais/04262432000121/2026/207)** (AM, Pregão - Eletrônico, PNCP) · — · encerra 30/12/2026 09:00 · _Calçados_  
+  Registro de preços para eventual aquisição de calçados escolares tênis e meias, destinados aos alunos regularmente matriculados nas escolas da rede municipal de ensino do Município de Coari/AM
+- **[MUNICIPIO DE MOGI DAS CRUZES](https://pncp.gov.br/app/editais/46523270000188/2026/661)** (SP, Pregão - Eletrônico, PNCP) · R$ 999.278,94 · encerra 30/12/2026 10:00 · _Confecção e vestuário, Calçados_  
+  AQUISIÇÃO DE UNIFORMES OPERACIONAIS, CALÇADOS TÁTICOS, COLETES REFLETIVOS E CAPAS DE COLETE MODULAR PARA A GUARDA CIVIL MUNICIPAL DE MOGI DAS CRUZES.
+- **[MUNICIPIO DE SANTO ANTONIO DO RETIRO](https://pncp.gov.br/app/editais/01612484000192/2026/29)** (MG, Pregão - Eletrônico, PNCP) · R$ 617.275,18 · encerra 31/12/2026 08:59 · _Confecção e vestuário, Calçados_  
+  [Portal de Compras Públicas] - SRP – Sistema De Registro De Preços para futura e eventual aquisição de materiais esportivos em geral, equipamentos e acessórios para a prática de atividades esportivas, recreativas e de condicionamento físico, uniformes e vestuários esportivos, calçados, materiais de 
+- **[MUNICIPIO DE PEDRO AVELINO](https://pncp.gov.br/app/editais/08294654000187/2026/117)** (RN, Pregão - Eletrônico, PNCP) · R$ 223.196,64 · encerra 04/01/2027 09:00 · _Confecção e vestuário, Calçados_  
+  Aquisição de kits de fardamento escolar e tênis escolares, destinados aos alunos matriculados na rede municipal de ensino de Pedro Avelino/RN
+- **[FASI FUNDACAO DE ATENCAO A SAUDE DE ITABUNA](https://pncp.gov.br/app/editais/02762633000162/2026/84)** (BA, Pregão - Eletrônico, PNCP) · — · encerra 04/01/2027 14:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [LICITANET] - AQUISIÇÃO DE COLCHÕES, ROLOS, TRAVESSEIROS E ALMOFADAS DE POSICIONAMENTO, EM ATENDIMENTO AS DEMANDAS DO HOSPITAL DE BASE LUÍS EDUARDO MAGALHÃES.
+- **[MUNICIPIO DE GONCALVES](https://pncp.gov.br/app/editais/18025932000154/2026/194)** (MG, Pregão - Eletrônico, PNCP) · R$ 200.000,00 · encerra 05/01/2027 07:59 · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE MATERIAIS ESPORTIVOS, UNIFORMES E PELA PRESTAÇÃO DE SERVIÇOS DE TREINAMENTO ESPORTIVO, MEDIANTE DISPONIBILIZAÇÃO DE PROFISSIONAIS COM FORMAÇÃO EM EDUCAÇÃO FÍSICA, NECESSÁRIOS À IMPLEMENTAÇÃO E AO DESENVOLVIMENTO DO PROJETO LUTANDO PELO FUTURO
+- **[MUNICIPIO DE JATAI](https://pncp.gov.br/app/editais/01165729000180/2026/471)** (GO, Pregão - Eletrônico, PNCP) · R$ 394.760,43 · encerra 05/01/2027 08:00 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - Contratação de empresas especializadas no fornecimento de materiais esportivos, uniformes esportivos, equipamentos esportivos, eletrônicos, equipamentos de informática, incluindo computador e impressora, destinados ao atendimento dos projetos e atividades esportivas de
+- **[CAMARA MUNICIPAL DE CAMPESTRE MG](https://pncp.gov.br/app/editais/02343891000104/2026/44)** (MG, Dispensa, PNCP) · R$ 5.835,00 · encerra 05/01/2027 08:00 · _Confecção e vestuário_  
+  Placa de homenagem personalizada: chapa em aço inox escovado, espessura mínima de 0,5 mm; dimensões de 30 x 20 cm; gravação em baixo relevo (baixa corrosão), com pintura ou serigrafia em até 4 (quatro) cores, contendo o brasão, o nome do homenageado, a honraria concedida, o ato de concessão e os dem
+- **[MUNICIPIO DE POMBAL](https://pncp.gov.br/app/editais/08948697000139/2026/211)** (PB, Pregão - Eletrônico, PNCP) · R$ 1.881.258,00 · encerra 05/01/2027 09:00 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - AQUISIÇÃO PARCELADA DE FARDAMENTO ESCOLAR E ACESSÓRIOS
+- **[MUNICIPIO DE RIBEIRAO PRETO](https://pncp.gov.br/app/editais/56024581000156/2026/550)** (SP, Pregão - Eletrônico, PNCP) · R$ 402.000,00 · encerra 05/01/2027 09:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Registro de Preços para aquisição de cobertores de microfibra, pelo período de 12 meses, para atender aos locais vinculados à Secretaria Municipal de Assistência  Social, conforme edital e seus anexos.
+- **[MUNICIPIO DE POA](https://pncp.gov.br/app/editais/55021455000185/2027/2)** (SP, Pregão - Eletrônico, PNCP) · R$ 391.848,00 · encerra 05/01/2027 10:00 · _Confecção e vestuário_  
+  Registro de Preços para aquisição de uniformes e fardamentos para os servidores do Setor de Transporte e Remoção e SAMU (Serviço de Atendimento Móvel de Urgência) da Secretaria Municipal de Saúde
+- **[MUNICIPIO DE PAPAGAIOS](https://pncp.gov.br/app/editais/18313866000118/2026/93)** (MG, Pregão - Eletrônico, PNCP) · — · encerra 05/01/2027 10:00 · _Confecção e vestuário_  
+  Registro de preço para Aquisição de camisas e camisetas personalizadas, destinadas ao atendimento das demandas de todas as Secretarias Municipais
+- **[MUNICIPIO DE POCOS DE CALDAS](https://pncp.gov.br/app/editais/18629840000183/2026/217)** (MG, Pregão - Eletrônico, PNCP) · R$ 109.109,70 · encerra 05/01/2027 12:00 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - FORNECIMENTO DE ACESSÓRIOS DE FARDAMENTO (COLDRE, CINTO TÁTICO, PROTETOR LOMBAR, PORTA ALGEMA E ALGEMA) PARA UTILIZAÇÃO DA GUARDA CIVIL MUNICIPAL - SECRETARIA MUNICIPAL DE SEGURANÇA PÚBLICA E MOBILIDADE URBANA.
+- **[SECRETARIA DE ESTADO DA SAUDE](https://pncp.gov.br/app/editais/46374500000194/2026/10427)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 05/01/2027 13:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  AQUISIÇÃO DE TRAVESSEIROS HOSPITALARES E CAPAS DE TRAVESSEIRO
+- **[MUNICIPIO DE REDENCAO](https://pncp.gov.br/app/editais/07756646000142/2026/96)** (CE, Pregão - Eletrônico, PNCP) · R$ 2.618.998,86 · encerra 06/01/2027 08:00 · _Confecção e vestuário_  
+  REGISTRO DE PREÇO PARA AQUISIÇÃO DE MATERIAL E FARDAMENTO EM FORMA DE KIT ESCOLAR PARA DISTRIBUIÇÃO GRATUITA AOS ALUNOS DA REDE MUNICIPAL DE EDUCAÇÃO INFANTIL, ENSINO FUNDAMENTAL, E EDUCAÇÃO DE JOVENS E ADULTOS DO MUNICÍPIO DE REDENÇÃO-CE
+- **[AUTARQUIA MUNICIPAL DE TRANSITO](https://pncp.gov.br/app/editais/12134984000182/2026/17)** (CE, Pregão - Eletrônico, PNCP) · R$ 2.180.435,45 · encerra 06/01/2027 08:00 · _Confecção e vestuário_  
+  SELEÇÃO DE MELHOR PROPOSTA PARA REGISTRO DE PREÇOS VISANDO FUTURAS E EVENTUAIS CONTRATAÇÕES DE EMPRESA ESPECIALIZADA EM CONFECÇÃO E FORNECIMENTO DE FARDAMENTOS PARA OS PROFISSIONAIS DA AUTARQUIA MUNICIPAL DE TRÂNSITO – AMT DO EUSÉBIO-CE, conforme quantidades e especificações técnicas constantes do A
+- **[MUNICIPIO DE VOLTA REDONDA](https://pncp.gov.br/app/editais/32512501000143/2027/4)** (RJ, Pregão - Eletrônico, PNCP) · R$ 5.055,60 · encerra 06/01/2027 09:00 · _Confecção e vestuário_  
+  Aquisição de Bonés de Proteção e Protetor Solar Para Atender Às Necessidades da SMMA
+- **[MUNICIPIO DE SAO RAFAEL](https://pncp.gov.br/app/editais/08085417000106/2026/159)** (RN, Pregão - Eletrônico, PNCP) · R$ 892.517,50 · encerra 06/01/2027 10:00 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - Aquisição de fardamento pronto, destinado ao atendimento das necessidades das Secretarias e demais setores da Prefeitura Municipal de São Rafael/RN.
+- **[MUNICIPIO DE TIMON](https://pncp.gov.br/app/editais/06115307000114/2026/218)** (MA, Pregão - Eletrônico, PNCP) · R$ 4.985.740,00 · encerra 06/01/2027 23:59 · _Tecidos, aviamentos, cama/mesa/banho, Calçados_  
+  [Portal de Compras Públicas] - Registro de Preços para futura e eventual aquisição de tênis escolares e meias escolares personalizadas, destinados à distribuição gratuita aos alunos regularmente matriculados na Rede Pública Municipal de Ensino de Timon/MA, visando atender às necessidades da Secretar
+- **[MUNICIPIO DE SAO FIDELIS](https://pncp.gov.br/app/editais/29111093000103/2026/44)** (RJ, Pregão - Eletrônico, PNCP) · R$ 173.484,45 · encerra 06/01/2027 23:59 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de artigos de cama, mesa, banho, corte e costura.
+- **[MUNICIPIO DE DORES DO RIO PRETO](https://pncp.gov.br/app/editais/27167386000187/2026/290)** (ES, Pregão - Eletrônico, PNCP) · R$ 284.059,06 · encerra 07/01/2027 08:45 · _Confecção e vestuário, Alimentos e bufê_  
+  Contratação de Empresa Especializada na Confecção e Fornecimento de Uniformes destinados aos alunos da Rede Municipal de Ensino, além dos Monitores, Auxiliares de Serviços Gerais e Profissionais da Alimentação Escolar, com o Fornecimento de Aventais destinados a Equipe de Cozinha, para atender as ne
+- **[MUNICIPIO DE ITU](https://pncp.gov.br/app/editais/46634440000100/2026/348)** (SP, Pregão - Eletrônico, PNCP) · R$ 26.483,79 · encerra 07/01/2027 08:50 · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AQUISIÇÃO DE MATERIAIS ESPORTIVOS E UNIFORMES PARA A EQUIPE DE VÔLEI MASCULINO SUB-17 DA SECRETARIA MUNICIPAL DE ESPORTES DO MUNICÍPIO DE ITU
+- **[MUNICIPIO DE ITAQUAQUECETUBA](https://pncp.gov.br/app/editais/46316600000164/2026/276)** (SP, Pregão - Eletrônico, PNCP) · R$ 23.278.510,66 · encerra 07/01/2027 09:00 · _Confecção e vestuário_  
+  Registro de preços de uniformes escolares, para o uso dos estudantes matriculados nas unidades escolares do Sistema Público Municipal de Ensino de Itaquaquecetuba – SP
+- **[MUNICIPIO DO CORREGO DO OURO](https://pncp.gov.br/app/editais/02321115000103/2027/1)** (GO, Pregão - Presencial, PNCP) · R$ 1.226.082,00 · encerra 07/01/2027 09:00 · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE UNIFORMES, COMPREENDENDO UNIFORMES ESCOLARES DESTINADOS AOS ALUNOS DA REDE MUNICIPAL DE ENSINO, UNIFORMES PROFISSIONAIS DESTINADOS AOS FUNCIOMARIOS E SERVIDORES DAS DIVERSAS SECRETARIAS MUNICIPAIS, BEM COMO UNIFORMES ESPORTIVOS DESTINADOS A
+- **[MUNICIPIO DE FRANCA](https://pncp.gov.br/app/editais/47970769000104/2026/654)** (SP, Pregão - Eletrônico, PNCP) · R$ 2.949.026,60 · encerra 07/01/2027 09:30 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - Aquisição de Uniformes Esportivos
+- **[MUNICIPIO DE ROSARIO DO CATETE](https://pncp.gov.br/app/editais/13109756000115/2026/5)** (SE, Pregão - Eletrônico, PNCP) · R$ 887.516,84 · encerra 07/01/2027 10:00 · _Confecção e vestuário_  
+  A presente licitação tem por objeto o registro de preços para eventual e futura contratação de empresa especializada no fornecimento de camisas personalizadas, uniformes, coletes, jalecos, calças e conjuntos de vestuário, visando atender às necessidades das Secretarias Municipais do Município de Ros
+- **[MUNICIPIO DE CAMPANHA](https://pncp.gov.br/app/editais/18712174000142/2026/180)** (MG, Pregão - Eletrônico, PNCP) · R$ 72.344,47 · encerra 07/01/2027 13:00 · _Confecção e vestuário, EPI_  
+  [Portal de Compras Públicas] - contratação de empresa especializada para o fornecimento de Equipamentos de Proteção Individual  EPIs, uniformes e insumos operacionaisequipamentos epi
+- **[MUNICIPIO DE SACRAMENTO](https://pncp.gov.br/app/editais/18140764000148/2026/128)** (MG, Pregão - Eletrônico, PNCP) · R$ 125.408,69 · encerra 08/01/2027 08:00 · _Confecção e vestuário_  
+  Contratação de empresa para fornecimento de materiais esportivos e uniformes de treinamento esportivo para Implementação e Desenvolvimento do Projeto “Esporte de Qualidade para Todos” no Estado de Minas Gerais, para atender as necessidades da Secretaria Municipal de Esporte, com vistas ao fiel cumpr
+- **[UNIVERSIDADE DE SAO PAULO](https://pncp.gov.br/app/editais/63025530000104/2026/4908)** (SP, Dispensa, PNCP) · R$ 2.722,32 · encerra 08/01/2027 08:00 · _Confecção e vestuário_  
+  Serviço de confecção de placas de registro e homenagem aos formandos da FDRP
+- **[SERVICO AUTONOMO DE AGUA E ESGOTO](https://pncp.gov.br/app/editais/23535271000147/2026/68)** (MG, Pregão - Eletrônico, PNCP) · R$ 108.837,70 · encerra 08/01/2027 09:00 · _Confecção e vestuário_  
+  Contratação de empresa especializada em confecção de vestuário feminino e masculino padronizado para utilização como uniformes pelos servidores do SAAE Pirapora-MG.
+- **[(UO) ESP-CETESB-CIA AMBIENTAL DO EST.DE SP](https://pncp.gov.br/app/editais/43776491000170/2027/22)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 08/01/2027 09:00 · _Confecção e vestuário_  
+  FORNECIMENTO DE UNIFORMES
+- **[MUNICIPIO DE VILHENA](https://pncp.gov.br/app/editais/04092706000181/2026/279)** (RO, Pregão - Eletrônico, PNCP) · R$ 41.915,92 · encerra 08/01/2027 09:30 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição e instalação de aparelhos de ar-condicionado e cortinas de ar, visando atender as demandas estruturais da Fundação Cultural de Vilhena – FCV.
+- **[MUNICIPIO DE VILA VELHA](https://pncp.gov.br/app/editais/27165554000103/2027/9)** (ES, Pregão - Eletrônico, PNCP) · R$ 4.514.749,92 · encerra 08/01/2027 10:00 · _Confecção e vestuário, Limpeza, uso pessoal e outros_  
+  Registro de preços para  aquisição de materiais médico- hospitalares descartáveis – aventais descartáveis de proteção, aventais de expurgo, aventais cirúrgicos estéreis, camisolas descartáveis, campos cirúrgicos estéreis e toucas descartáveis
+- **[MUNICIPIO DE JARU](https://pncp.gov.br/app/editais/04279238000159/2026/324)** (RO, Pregão - Eletrônico, PNCP) · R$ 138.651,10 · encerra 08/01/2027 10:10 · _Calçados, EPI_  
+  [LICITANET] - REGISTRO DE PREÇOS, visando a futura e eventual AQUISIÇÃO DE EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL (EPIS), ESPECIFICAMENTE CALÇADOS DE SEGURANÇA.
+- **[FUNDO MUNICIPAL DE SAUDE DE MINEIROS](https://pncp.gov.br/app/editais/11924138000101/2026/806)** (GO, Pregão - Eletrônico, PNCP) · — · encerra 11/01/2027 07:00 · _Confecção e vestuário_  
+  SOLICITA PROCESSO LICITATÓRIO PARA AQUISIÇÃO DE UNIFORMES, ITENS DE SEGURANÇA, MATERIAL E EQUIPAMENTOS DE TRABALHO PARA OS AGENTES DE COMBATE ÀS ENDEMIAS E AGENTES COMUNITARIOS DE SAUDE
+- **[MUNICIPIO DE SALGUEIRO](https://pncp.gov.br/app/editais/11361243000171/2026/278)** (PE, Pregão - Eletrônico, PNCP) · R$ 954.183,72 · encerra 11/01/2027 08:00 · _Confecção e vestuário_  
+  Registro de preços para futura e eventual aquisição de fardamento escolar (camisetas regata, camisetas com manga, shorts unissex, shorts saia e calças), destinado aos alunos da Educação Infantil, do Ensino Fundamental e da Educação de Jovens e Adultos (EJA) da Rede Municipal de Ensino de Salgueiro/P
+- **[MUNICIPIO DE SANTA RITA DO SAPUCAI](https://pncp.gov.br/app/editais/18192898000102/2026/251)** (MG, Pregão - Eletrônico, PNCP) · — · encerra 11/01/2027 08:29 · _Confecção e vestuário_  
+  [Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE UNIFORMES ESPORTIVOS PARA MANUTENÇÃO DAS ATIVIDADES ESPORTIVAS PROMOVIDAS E APOIADAS PELA SECRETARIA MUNICIPAL DE CULTURA, ESPORTE, LAZER E TURISMO E ATIVIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO DE SANTA RITA DO SAPUCAÍ/MG.
+- **[MUNICIPIO DE RESPLENDOR](https://pncp.gov.br/app/editais/18413161000172/2026/61)** (MG, Pregão - Eletrônico, PNCP) · R$ 126.860,19 · encerra 11/01/2027 09:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Registro de preços para futura aquisição de cortinas, lenções e tecidos, em atendimento a Secretaria Municpal de Educação. Conforme especificações contidas no Termo de Referência parte integrante deste Edital.
+- **[(UO) ESP-CETESB-CIA AMBIENTAL DO EST.DE SP](https://pncp.gov.br/app/editais/43776491000170/2026/575)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 11/01/2027 09:00 · _Calçados_  
+  FORNECIMENTO DE CALÇADOS DE SEGURANÇA
+- **[COMANDO DA AERONAUTICA](https://pncp.gov.br/app/editais/00394429000100/2027/70)** (RJ, Pregão - Eletrônico, PNCP) · — · encerra 11/01/2027 09:00 · _Confecção e vestuário_  
+  Aquisição de Bordados II
+- **[HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL](https://pncp.gov.br/app/editais/46854998000192/2027/1)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 11/01/2027 09:00 · _Confecção e vestuário_  
+  AVENTAL CIRÚRGICO ESTÉRIL, TAMANHO G E GG
+- **[MUNICIPIO DE ILHA SOLTEIRA](https://pncp.gov.br/app/editais/59754648000104/2026/107)** (SP, Pregão - Eletrônico, PNCP) · R$ 3.486.767,60 · encerra 12/01/2027 07:59 · _Confecção e vestuário, Calçados_  
+  Registro de Preços visando à futura e eventual contratação de empresa especializada para o fornecimento de UNIFORMES ESCOLARES: camisetas, bermudas, shorts saia, calças, jaquetas, meias e tênis, destinados aos alunos da rede municipal de ensino, conforme a solicitação da Secretaria Municipal de Educ
+- **[MUNICIPIO DE ACARI](https://pncp.gov.br/app/editais/08097008000120/2026/169)** (RN, Concorrência - Eletrônica, PNCP) · R$ 1.360.800,00 · encerra 12/01/2027 08:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  [Portal de Compras Públicas] - concessão de uso onerosa de 07 (sete) galpões industriais do complexo "Acari Cidade da Moda", para implantação e operação de oficinas de costura no Município de Acari/RN
+- **[MUNICIPIO DE SANTO ANDRE](https://pncp.gov.br/app/editais/46522942000130/2026/424)** (SP, Pregão - Eletrônico, PNCP) · — · encerra 12/01/2027 09:20 · _Tecidos, aviamentos, cama/mesa/banho_  
+  - Ata de Registro de Registro para colchão, cobertor e lençol para uso do Departamento de Proteção e Defesa Civil e Secretaria de Assistência Social
+- **[MUNICIPIO DE SAO JOSE DE MIPIBU](https://pncp.gov.br/app/editais/08365850000103/2026/157)** (RN, Pregão - Eletrônico, PNCP) · R$ 126.401,83 · encerra 12/01/2027 09:30 · _Confecção e vestuário_  
+  1.1.	Contratação de empresa para aquisição de materiais esportivos e uniformes para Implementação e Desenvolvimento do Projeto da Escolinha de Esporte - Jovem Talento Mipibu Transformando Vidas em São José de Mipibu/RN
+- **[MUNICIPIO DE ITAPAGIPE](https://pncp.gov.br/app/editais/21226840000147/2026/36)** (MG, Pregão - Eletrônico, PNCP) · R$ 76.572,71 · encerra 12/01/2027 11:30 · _Confecção e vestuário_  
+  [LICITANET] - Registro de preços para futura e eventual aquisição de camisetas personalizadas para campanhas e ações de saúde, e uniformes para os servidores de todos os setores da Secretaria Municipal de Saúde.
+- **[MUNICIPIO DE ITAPECERICA](https://pncp.gov.br/app/editais/18308742000144/2026/136)** (MG, Pregão - Eletrônico, PNCP) · R$ 67.655,38 · encerra 12/01/2027 12:59 · _Tecidos, aviamentos, cama/mesa/banho_  
+  Registro de Preços para eventual aquisição de materiais de consumo para montagem de Kits de Maternidade (enxoval de bebê) a serem fornecidos, gratuitamente, às gestantes que realizarem seus partos no Município de Itapecerica-MG pelo SUS ou forem transferidas pelo Pronto Atendimento do Município.
+- **[MUNICIPIO DE SAO JOSE DO RIO PRETO](https://pncp.gov.br/app/editais/46588950000180/2026/1115)** (SP, Pregão - Eletrônico, PNCP) · R$ 242.050,00 · encerra 12/01/2027 14:00 · _Tecidos, aviamentos, cama/mesa/banho_  
+  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE COLCHONETES PARA ATENDIMENTO DAS UNIDADES ESCOLARES. SECRETARIA MUNICIPAL DE EDUCAÇÃO
+- **[MUNICIPIO DE SAPEZAL](https://pncp.gov.br/app/editais/01614225000109/2026/388)** (MT, Pregão - Eletrônico, PNCP) · R$ 185.363,50 · encerra 13/01/2027 08:59 · _Confecção e vestuário_  
+  FUTURA E EVENTUAL AQUISIÇÃO DE FARDAMENTOS, INCLUINDO CONFECÇÃO E PERSONALIZAÇÃO, para atender às necessidades dos programas GUARDA MIRIM e ÁGUIA MIRIM do município de Sapezal/MT.
+- **[MUNICIPIO DE SAPEZAL](https://pncp.gov.br/app/editais/01614225000109/2026/387)** (MT, Pregão - Eletrônico, PNCP) · R$ 185.363,50 · encerra 13/01/2027 09:00 · _Confecção e vestuário_  
+  [LICITANET] - FUTURA E EVENTUAL AQUISIÇÃO DE FARDAMENTOS, INCLUINDO CONFECÇÃO E PERSONALIZAÇÃO, para atender às necessidades dos programas GUARDA MIRIM e ÁGUIA MIRIM do município de Sapezal/MT.
+- **[MUNICIPIO DE CORONEL FABRICIANO](https://pncp.gov.br/app/editais/19875046000182/2026/184)** (MG, Pregão - Eletrônico, PNCP) · R$ 225.013,90 · encerra 13/01/2027 13:00 · _Confecção e vestuário_  
+  Registro de Preços para futura e eventual aquisição de uniformes institucionais destinados aos Vigilantes Patrimoniais e Auxiliares de Serviços da Educação, vinculados ao Departamento de Guarda e Vigilância Patrimonial da Prefeitura Municipal de Coronel Fabriciano/MG, tendo como fonte de receita, Re
+- **[MUNICIPIO DE CRUZEIRO](https://pncp.gov.br/app/editais/46668596000101/2026/270)** (SP, Pregão - Eletrônico, PNCP) · R$ 2.827.639,45 · encerra 15/01/2027 08:30 · _Confecção e vestuário_  
+  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE KITS DE UNIFORMES ESCOLARES DESTINADOS AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DE CRUZEIRO/SP, CONFORME CONDIÇÕES ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS
+- **[MUNICIPIO DE CRUZEIRO](https://pncp.gov.br/app/editais/46668596000101/2026/271)** (SP, Pregão - Eletrônico, PNCP) · R$ 2.827.639,45 · encerra 15/01/2027 08:30 · _Confecção e vestuário_  
+  REGISTRO DE PREÇOS PARA AQUISIÇÃO DE KITS DE UNIFORMES ESCOLARES DESTINADOS AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DE CRUZEIRO/SP, CONFORME CONDIÇÕES  ESTABELECIDAS NO INSTRUMENTO CONVOCATÓRIO E SEUS ANEXOS
+- **[MUNICIPIO DE URUCANIA](https://pncp.gov.br/app/editais/18316281000151/2026/169)** (MG, Pregão - Eletrônico, PNCP) · — · encerra 15/01/2027 08:30 · _Confecção e vestuário, EPI_  
+  Registro de Preços para futura e eventual aquisição de Equipamentos de Proteção Individual (EPIs), vestimentas, acessórios e materiais de proteção e segurança do trabalho, conforme especificações constantes no Termo de Referência, em atendimento as necessidades das Secretarias e demais setores da Ad
+- **[MUNICIPIO DE LOUVEIRA](https://pncp.gov.br/app/editais/46363933000144/2026/420)** (SP, Pregão - Eletrônico, PNCP) · R$ 11.951,91 · encerra 15/01/2027 08:50 · _Confecção e vestuário_  
+  Aquisição de uniformes para os servidores da Vigilância em Saúde do município de Louveira com objetivo de proporcionar a adequada identificação destes servidores durante suas atividades, especialmente nas ações realizadas em campo, como inspeções, fiscalizações e orientações
+- **[MUNICIPIO DE MARCELANDIA](https://pncp.gov.br/app/editais/03238987000175/2026/118)** (MT, Pregão - Eletrônico, PNCP) · R$ 232.491,30 · encerra 18/01/2027 08:00 · _Confecção e vestuário_  
+  AQUISIÇÃO DE CAMISETAS PERSONALIZADAS DESTINADAS À UNIFORMIZAÇÃO DOS SERVIDORES DAS DIVERSAS SECRETARIAS MUNICIPAIS DO MUNICÍPIO DE MARCELÂNDIA/ MT.
+- **[MUNICIPIO DE ARIQUEMES](https://pncp.gov.br/app/editais/04104816000116/2027/9)** (RO, Pregão - Eletrônico, PNCP) · R$ 340.720,32 · encerra 18/01/2027 09:00 · _Confecção e vestuário_  
+  Registro de Preço para Eventual e Futura Aquisição de Materiais Médicos Hospitalares, tipo Avental, Coletores, Eletrodos, Insumos Unitarização, Equipo, Extensor de Infusão, Fios de Sutura, Pinças, Seringa etc., visando suprir as necessidades da Secretaria Municipal de Saúde de Ariquemes por um perío
+- **[MUNICIPIO DE DOLCINOPOLIS](https://pncp.gov.br/app/editais/48318182000170/2026/29)** (SP, Pregão - Eletrônico, PNCP) · R$ 101.489,96 · encerra 20/01/2027 08:00 · _Confecção e vestuário_  
+  Registro de preços para futura e eventual contratação de empresa especializada na confecção e no fornecimento de camisetas, camisas e uniformes profissionais e esportivos personalizados, com entregas parceladas conforme as ordens de fornecimento emitidas pelas unidades demandantes da Prefeitura Muni
+- **[MUNICIPIO DE JANDIRA](https://pncp.gov.br/app/editais/46522991000173/2026/170)** (SP, Pregão - Eletrônico, PNCP) · R$ 3.086.091,12 · encerra 21/01/2027 09:00 · _Confecção e vestuário_  
+  AQUISICAO DE UNIFORMES
+- **[FUNDACAO OSWALDO CRUZ](https://pncp.gov.br/app/editais/33781055000135/2026/2196)** (RJ, Dispensa, PNCP) · R$ 572.700,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Contribuir em duas frentes diretas: a promoção da saúde menstrual e a geração de trabalho e renda para um grupo de costura formado majoritariamente por mulheres no território de Manguinhos
+- **[MUNICIPIO DE CIDADE OCIDENTAL](https://pncp.gov.br/app/editais/36862621000121/2026/217)** (GO, Dispensa, PNCP) · R$ 492.000,00 · encerra — · _Confecção e vestuário_  
+  PRESTAÇAO DE SERVIÇOS TECNICOS ESPECIALIZADOS DE EDUCAÇAO PROFISSIONAL E QUALIFICAÇAO TECNICA, DESTINADOS A FORMAÇAO DE 320 (TREZENTOS E VINTE) PESSOAS NOS SEGMENTOS INDUSTRIAIS DE VESTUARIO E CONSTRUÇAO CIVIL NO MUNICÍ PIO DE CIDADE OCIDENTAL ? GO.
+- **[MUNICIPIO DE PORTO MURTINHO](https://pncp.gov.br/app/editais/03107539000132/2026/227)** (MS, Dispensa, PNCP) · R$ 466.044,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de aparelhos de ar-condicionado, por meio de adesão à Ata de Registro de Preços nº 012/2026, gerenciada pelo Consórcio Público da Região Polinorte/ES, decorrente do Processo Administrativo nº 598/2025 e do Pregão Eletrônico nº 003/2026, cujo objeto é o Registro de Preços para futura e even
+- **[DEPARTAMENTO ESTADUAL DE TRANSITO](https://pncp.gov.br/app/editais/09188376000146/2026/79)** (PB, Dispensa, PNCP) · R$ 99.104,00 · encerra — · _Confecção e vestuário_  
+  AQUISIÇÃO DE CAMISAS ( ITENS 1 E 2 DO PREGÃO ELETRÔNICO Nº 162/2025)
+- **[MUNICIPIO DE CONTAGEM](https://pncp.gov.br/app/editais/18715508000131/2026/213)** (MG, Dispensa, PNCP) · R$ 64.440,00 · encerra — · _Calçados_  
+  Aquisição de botas de couro 100% impermeáveis para os Agentes de Operação e Fiscalização de Transporte e Trânsito da Transcon”, conforme condições, quantidades e exigências estabelecidas no Termo de Referência.
+- **[MUNICIPIO DE JUARA](https://pncp.gov.br/app/editais/15072663000199/2026/223)** (MT, Dispensa, PNCP) · R$ 62.319,03 · encerra — · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇO DE CONFECÇÃO, FORNECIMENTO, PRODUÇÃO, MONTAGEM E INSTALAÇÃO DE 97,44 M² DE PRATELEIRAS SUSPENSAS EM GRANITO POLIDO CINZA E DE 01 (UMA) UNIDADE DE PIA DE COZINHA EM GRANITO POLIDO CINZA, COM 02 (DUAS) CUBAS EM AÇO INOXIDÁVEL, INCLUINDO 
+- **[MUNICIPIO DE RAUL SOARES](https://pncp.gov.br/app/editais/18836965000184/2026/147)** (MG, Dispensa, PNCP) · R$ 56.034,79 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de cortinas tipo rolô em tela solar (screen) com fator de abertura de 1%, confeccionadas sob medida, com fornecimento e instalação, destinadas à Escola Municipal Coronel João Domingos da Rede Municipal de Ensino de Raul Soares/MG, sob demanda da Secretaria Municipal de Educação, conforme R
+- **[MUNICIPIO DE ANGICOS](https://pncp.gov.br/app/editais/08085409000160/2026/99)** (RN, Dispensa, PNCP) · R$ 54.885,00 · encerra — · _Confecção e vestuário_  
+  Contratação de empresa especializada para o fornecimento de artigos têxteis de uso hospitalar, destinados ao atendimento das necessidades do Hospital Municipal de Angicos/RN (HMA).
+- **[MUNICIPIO DE ARAMARI](https://pncp.gov.br/app/editais/13646740000141/2026/92)** (BA, Dispensa, PNCP) · R$ 51.800,00 · encerra — · _Confecção e vestuário_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AQUISIÇÃO DE CAMISAS PERSONALIZADAS DESTINADAS AOS ESTUDANTES DA EDUCAÇÃO DE JOVENS E ADULTOS (EJA), PARA UTILIZAÇÃO DURANTE O DESFILE CÍVICO DE 06 DE SETEMBRO, OCASIÃO EM QUE SERÁ COMEMORADA A EMANCIPAÇÃO POLÍTICA DO MUNÍCIPIO DE ARAMARI E REALIZADA A CULMI
+- **[MUNICIPIO DE BOM JARDIM](https://pncp.gov.br/app/editais/06229975000172/2026/65)** (MA, Dispensa, PNCP) · R$ 45.172,00 · encerra — · _Confecção e vestuário_  
+  Aquisição de peças de vestuário e artigos de malharia destinados à composição de figurinos e caracterização para as festividades natalinas do Município de Bom Jardim/MA
+- **[MUNICIPIO DE ITAPUA DO OESTE](https://pncp.gov.br/app/editais/63761936000155/2026/70)** (RO, Dispensa, PNCP) · R$ 39.849,00 · encerra — · _Confecção e vestuário_  
+  Aquisição de uniformes para os servidores da Secretaria Municipal de Obras e Serviços Públicos - SEMOSP, visando à identificação funcional.
+- **[MUNICIPIO DE FLORA RICA](https://pncp.gov.br/app/editais/44925279000190/2026/33)** (SP, Dispensa, PNCP) · R$ 35.962,00 · encerra — · _Confecção e vestuário_  
+  Aquisição de Uniformes para funcionários 2026
+- **[MUNICIPIO DE ITAPUA DO OESTE](https://pncp.gov.br/app/editais/63761936000155/2026/77)** (RO, Dispensa, PNCP) · R$ 34.500,00 · encerra — · _Confecção e vestuário_  
+  Aquisição de uniformes esportivos personalizados, destinados às equipes participantes do Campeonato Municipal Amadorzão de Futebol de Campo 2026, promovido pela Secretaria Municipal de Cultura, Esporte, Lazer e Turismo – SEMCELT, do Município de Itapuã do Oeste/RO
+- **[MUNICIPIO DE DOBRADA](https://pncp.gov.br/app/editais/54916283000145/2026/18)** (SP, Dispensa, PNCP) · R$ 33.595,00 · encerra — · _Confecção e vestuário_  
+  AQUISIÇÃO DE UNIFORMES PARA O PROJETO ESPAÇO AMIGO
+- **[MUNICIPIO DE CABEDELO](https://pncp.gov.br/app/editais/09012493000154/2026/156)** (PB, Dispensa, PNCP) · R$ 26.480,00 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de 800 (oitocentas) camisas personalizadas, em tecido cacharrel,
+100% sublimadas, manga curta, destinadas aos alunos participantes das ações
+educacionais do Projeto Banco+ / Semana do Empreendedor – edição 2026,
+promovidas no Município de Cabedelo/PB, em articulação entre o PROCON
+- **[MUNICIPIO DE ARAMARI](https://pncp.gov.br/app/editais/13646740000141/2026/82)** (BA, Dispensa, PNCP) · R$ 23.380,86 · encerra — · _Confecção e vestuário, EPI_  
+  AQUISIÇÃO DE FARDAMENTO E EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL – EPI’S, PARA ATENDER DEMANDAS DE SETORES VINCULADOS À SECRETARIA DE SAÚDE DE ARAMARI-BAHIA.
+- **[FUNDO MUNICIPAL DE EDUCACAO](https://pncp.gov.br/app/editais/59593430000107/2026/43)** (PE, Dispensa, PNCP) · R$ 21.663,18 · encerra — · _Confecção e vestuário, Calçados_  
+  Contratação de EMPRESA ESPECIALIZADA PARA A CONFECÇÃO E O FORNECIMENTO DE FIGURINOS TEMÁTICOS INFANTIS E INFANTOJUVENIS, INCLUINDO VESTIMENTAS, CALÇADOS E ACESSÓRIOS, DESTINADOS AOS ESTUDANTES DA REDE MUNICIPAL DE ENSINO DE CARPINA/PE QUE PARTICIPARÃO DAS APRESENTAÇÕES ARTÍSTICAS E CULTURAIS ALUSIVA
+- **[MUNICIPIO DE OLHOS-D'AGUA](https://pncp.gov.br/app/editais/01612547000100/2026/82)** (MG, Dispensa, PNCP) · R$ 21.053,34 · encerra — · _Confecção e vestuário, EPI_  
+  Aquisição de materiais, equipamentos, uniformes e Equipamentos de Proteção Individual EPIs, destinados ao atendimento das necessidades dos Agentes de Combate às Endemias ACE e dos setores de Vigilância em Saúde e Vigilância Sanitária do Município, visando garantir condições adequadas para a execução
+- **[MUNICIPIO DE SAO BERNARDO DO CAMPO](https://pncp.gov.br/app/editais/46523239000147/2026/608)** (SP, Dispensa, PNCP) · R$ 20.800,00 · encerra — · _Confecção e vestuário_  
+  Aquisição de jaqueta de couro, para os motociclistas que atuam nas motolâncias
+do Serviço de Atendimento Móvel de Urgência - SAMU
+- **[CETAS-CENTRO DE EDUCACAO TEC PROFISSIONAL NA AREA DE SAUDE DE RONDONIA](https://pncp.gov.br/app/editais/07098779000179/2026/34)** (RO, Dispensa, PNCP) · R$ 19.206,00 · encerra — · _Confecção e vestuário_  
+  objeto da presente contratação a aquisição de 426 (quatrocentos e vinte e seis) uniformes institucionais personalizados, distribuídos em 07 (sete) itens independentes, conforme especificações e condições estabelecidas neste Termo de Referência.
+- **[MUNICIPIO DE ITAPUA DO OESTE](https://pncp.gov.br/app/editais/63761936000155/2026/75)** (RO, Dispensa, PNCP) · R$ 18.860,00 · encerra — · _Confecção e vestuário_  
+  AQUISICAO DE MATERIAL DE CONSUMO - UNIFORMES ESPORTIVOS PARA PARTICIPAÇÃO DA DELEGAÇÃO DO MUNICÍPIO DE ITAPUÃ DO OESTE NOS JOGOS JIR - JOGOS INTERMUNICIPAIS DE RONDÔNIA 2026.
+- **[MUNICIPIO DE ARARAQUARA](https://pncp.gov.br/app/editais/45276128000110/2026/4491)** (SP, Dispensa, PNCP) · R$ 17.500,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Contratação para prestação de serviços de lavanderia hospitalar para Unidade de Retaguarda do Melhado e Upas envolvendo o processamento de roupas e tecidos em geral em todas as suas etapas, desde sua utilização até seu retorno em ideais condições de reuso, sob situações higiênico sanitárias adequada
+- **[FUNDO MUNICIPAL DE DIREITOS DA CRIANCA E DO ADOLESCENTE](https://pncp.gov.br/app/editais/23439872000156/2026/3)** (GO, Dispensa, PNCP) · R$ 11.875,00 · encerra — · _Confecção e vestuário_  
+  Contratação de serviços especializados para confecção de vestuário destinados aos alunos e servidores do Projeto Escola, Cultura e Lazer.
+- **[MUNICIPIO DE FLORA RICA](https://pncp.gov.br/app/editais/44925279000190/2026/24)** (SP, Dispensa, PNCP) · R$ 11.140,20 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de kits de enxoval para bebês
+- **[MINISTERIO PUBLICO DO ESTADO DA PARAIBA - PGJ](https://pncp.gov.br/app/editais/09284001000180/2026/97)** (PB, Dispensa, PNCP) · R$ 8.373,08 · encerra — · _Confecção e vestuário_  
+  Aquisição de vestuário padronizado (coletes, camisas UV e bonés)
+- **[SECRETARIA DE ESTADO DA SAUDE](https://pncp.gov.br/app/editais/27080605000609/2026/62)** (ES, Dispensa, PNCP) · R$ 7.941,67 · encerra — · _Calçados, EPI_  
+  Contratação de empresa especializada na realização de Levantamento Radiométrico (LR) com Teste de Radiação de Fuga do Cabeçote, Testes de Controle de Qualidade (CQ) nos equipamentos de raios x, aparelhos de ultrassonografia e arco cirúrgico, além da avaliação de integridade física dos EPI¿S e elabor
+- **[LAGOA DOS GATOS CAMARA MUNICIPAL](https://pncp.gov.br/app/editais/08653537000162/2026/17)** (PE, Dispensa, PNCP) · R$ 7.926,00 · encerra — · _Confecção e vestuário_  
+  A Contratação de empresa especializada para fornecimento de fardamento personalizado destinado aos servidores da Câmara Municipal de Vereadores de Lagoa dos Gatos/PE, compreendendo camisas sociais, camisas polos, calças sociais e acessórios afins, incluindo a personalização com bordado do brasão ofi
+- **[FUNDO MUNICIPAL DE SAUDE DE ITAPUA DO OESTE - RO](https://pncp.gov.br/app/editais/11264342000135/2026/3)** (RO, Dispensa, PNCP) · R$ 7.900,00 · encerra — · _Confecção e vestuário_  
+  Contratação de empresa especializada para o fornecimento de camisetas destinadas à promoção de evento em alusão às campanhas Outubro Rosa e Novembro Azul, promovidas pela Secretaria Municipal de Saúde.
+- **[MUNICIPIO DE ABAETE](https://pncp.gov.br/app/editais/18296632000100/2026/262)** (MG, Dispensa, PNCP) · R$ 7.650,00 · encerra — · _Confecção e vestuário_  
+  Aquisição de camisas de uniforme, destinadas aos servidores e colaboradores que atuam na manutenção das atividades da Vigilância Epidemiológica do município de Abaeté/MG, conforme especificações técnicas e quantitativos estabelecidos no documento.
+- **[FUNDO MUNICIPAL DE EDUCACAO](https://pncp.gov.br/app/editais/44978239000106/2026/29)** (GO, Dispensa, PNCP) · R$ 6.199,60 · encerra — · _Confecção e vestuário_  
+  AQUISIÇÃO DE CAMISAS
+- **[MUNICIPIO DE MONTE CARMELO](https://pncp.gov.br/app/editais/18593103000178/2026/1050)** (MG, Dispensa, PNCP) · R$ 4.950,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  REFERE-SE Á AQUISIÇÃO DE ENXOVAL CIRÚRGICO, DESTINADO AO SUPRIMENTO E ATENDIMENTO DAS NECESSIDADES OPERACIONAIS E ASSISTENCIAIS DO HOSPITAL MUNICIPAL ALBERTO NOGUEIRA..
+- **[MUNICIPIO DE BEBEDOURO](https://pncp.gov.br/app/editais/45709920000111/2026/3300)** (SP, Dispensa, PNCP) · R$ 4.765,00 · encerra — · _Confecção e vestuário_  
+  AQUISICAO DE UNIFORMES.
+- **[FUNDO MUNICIPAL DE SAUDE DE IVOLANDIA](https://pncp.gov.br/app/editais/11463194000188/2026/84)** (GO, Dispensa, PNCP) · R$ 3.865,33 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE TECIDOS DESTINADOS À CONFECÇÃO DE LENÇÓIS PARA O HOSPITAL MUNICIPAL NAZIR SEABRA GUIMARÃES, VISANDO ATENDER À DEMANDA DO FUNDO MUNICIPAL DE SAÚDE DE IVOLÂNDIA –GO
+- **[TRIBUNAL REGIONAL FEDERAL DA 2 REGIAO](https://pncp.gov.br/app/editais/32243347000151/2026/232)** (RJ, Dispensa, PNCP) · R$ 3.653,30 · encerra — · _Confecção e vestuário, Limpeza, uso pessoal e outros_  
+  Aquisição de 70 unidades de Garrafa térmica, material plástico resistente, capacidade de 1(um) litro, características adicionais tampa de pressão, cor sem estamparia
+- **[MUNICIPIO DE SAO JOAO DO ARAGUAIA](https://pncp.gov.br/app/editais/05854534000107/2026/890)** (PA, Dispensa, PNCP) · R$ 3.300,30 · encerra — · _Confecção e vestuário_  
+  REFERENTE AOS SERVICOS DE CONFECCAO E FORNECIMENTO DE PAES DE QUEIJO PARA O EVENTO COMEMORATIVO DO ANIVERSARIO DA CIDADE REALIZADO NO DIA 29 DE DEZEMBRO/2026.
+- **[MUNICIPIO DE LEME](https://pncp.gov.br/app/editais/46362661000168/2026/2759)** (SP, Dispensa, PNCP) · R$ 3.000,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  AQUISIÇÃO DE PERSIANAS E CORTINAS PARA EQUIPAMENTO PERTENCENTE A SECRETARIA DE ASSISTENCIA E DESENVOLVIMENTO SOCIAL
+- **[MUNICIPIO DE PALMAS](https://pncp.gov.br/app/editais/24851511000185/2026/642)** (TO, Dispensa, PNCP) · R$ 2.850,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  contratação continuada de empresa especializada para prestação de serviços de lavanderia, compreendendo a lavagem e higienização de lençóis, fronhas, toalhas e tapetes atoalhados, utilizados no alojamento de passagem da Casa da Mulher Brasileira, no Município de Palmas/TO.
+- **[MUNICIPIO DE MANICORE](https://pncp.gov.br/app/editais/04197166000109/2026/113)** (AM, Dispensa, PNCP) · R$ 2.610,00 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
+  Aquisição de coletes em brim bege, para uso dos servidores do Departamento de Fiscalização Ambiental (DFA) da Secretaria Municipal de Meio Ambiente e Desenvolvimento Sustentável (SEMADES).
+- **[MUNICIPIO DE SAO ROQUE](https://pncp.gov.br/app/editais/70946009000175/2026/520)** (SP, Dispensa, PNCP) · R$ 2.350,00 · encerra — · _Confecção e vestuário_  
+  Contratacao de servico de confeccao e instalacao de guarda corpo em rampa de acesso do predio do SISO CEO.
+- **[MUNICIPIO DE MONTE CARMELO](https://pncp.gov.br/app/editais/18593103000178/2026/1052)** (MG, Dispensa, PNCP) · R$ 2.245,88 · encerra — · _Confecção e vestuário, Calçados_  
+  REFERE-SE A AQUISIÇÃO DE CALÇADOS E, MEIAS, E PEÇAS DE ROUPA ÍNTIMA DESTINADAS AS CRIANÇAS E ADOLESCENTES ACOLHIDOS NO ABRIGO SENHOR MANOEL FERREIRA DE ALMEIDA, VISANDO ATENDER AS NECESSIDADES INDIVIDUAIS DE VESTUÁRIO, PROPORCIONAR CONDIÇÕES ADEQUADAS DE HIGIENE. CONFORTO, PROTEÇÃO E DIGNIDADE, BEM 
+- **[MUNICIPIO DE SAO ROQUE](https://pncp.gov.br/app/editais/70946009000175/2026/510)** (SP, Dispensa, PNCP) · R$ 1.309,32 · encerra — · _Confecção e vestuário_  
+  A presente solicitacao visa a aquisicao de 300  trezentas  unidades de Pin metalizado  personalizado com o personagem  Ze Gotinha   destinados a distribuicao conjunta com as camisetas das Campanhas de Vacinacao anuais do Municipio.
+- **[DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO](https://pncp.gov.br/app/editais/22604896000150/2026/1027)** (MG, Dispensa, PNCP) · R$ 1.200,00 · encerra — · _Confecção e vestuário_  
+  REFERE-SE A SERVIÇO DE CONFECÇÃO DE 500 PASTAS EM PAPEL CARTOLINA PERSONALIZADAS, PARA ARQUIVAMENTO DOS PROCESSOS ADMINISTRATIVOS DO DMAE- DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO DE MONTE CARMELO/MG.
+- **[FUNDO MUNICIPAL DE SAUDE DE LEOPOLDO DE BULHOES](https://pncp.gov.br/app/editais/11268671000154/2026/225)** (GO, Dispensa, PNCP) · R$ 669,79 · encerra — · _Calçados, EPI_  
+  AQUISIÇÃO DE BOTINAS (EPI) PARA OS AGENTES DE ENDEMIAS DA SECRETARIA MUNICIPAL DE SAÚDE
+- **[MUNICIPIO DE ARARAQUARA](https://pncp.gov.br/app/editais/45276128000110/2026/4535)** (SP, Dispensa, PNCP) · R$ 600,00 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  MATERIAL PARA CONFECÇÃO DE DOCUMENTAÇÃO MÉDICA (Etiquetas confeccionadas em papel Couchê medindo 50mm x 30mm, 1.000 etiquetas por rolo (compatível ribbon de cera para impressoras térmicas) )
+- **[FUNDO MUNICIPAL DE EDUCACAO - FME](https://pncp.gov.br/app/editais/65040444000104/2026/157)** (GO, Dispensa, PNCP) · R$ 501,42 · encerra — · _Tecidos, aviamentos, cama/mesa/banho_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO DE CORTINAS E VARÕES, COM A FINALIDADE DE ATENDER ÀS DEMANDAS DO FUNDO MUNICIPAL DE EDUCAÇÃO, CONTRIBUINDO PARA A MELHORIA DA ORGANIZAÇÃO, FUNCIONALIDADE, CONFORTO E ADEQUAÇÃO DOS AMBIENTES DESTINADOS ÀS ATIVIDADES ADMINISTRATIVAS E EDUCACIONA
+- **[MUNICIPIO DE IGARACU DO TIETE](https://pncp.gov.br/app/editais/44498467000189/2026/1104)** (SP, Dispensa, PNCP) · R$ 435,00 · encerra — · _Confecção e vestuário, Impressão e material publicitário_  
+  Contratação de empresa especializada para prestação de serviços de confecção e impressão de panfletos destinados à divulgação das vagas disponíveis e do período de matrículas para a Educação de Jovens e Adultos (EJA), da Escola Municipal Prefeito José Sahade.
+- **[SECRETARIA DA EDUCACAO-SEC](https://pncp.gov.br/app/editais/13937065000100/2026/1360)** (BA, Dispensa, PNCP) · R$ 133,50 · encerra — · _Confecção e vestuário, Tecidos, aviamentos, cama/mesa/banho_  
+  Tecidos, Aviamentos e Vestuário
+- **[MUNICIPIO DE ARTUR NOGUEIRA](https://pncp.gov.br/app/editais/45735552000186/2026/531)** (SP, Dispensa, PNCP) · — · encerra — · _Confecção e vestuário_  
+  DFD 077/2026 - AQUISIÇÃO DE 50 (CINQUENTA) CAMISETAS PERSONALIZADAS EM ALUSÃO À CAMPANHA “AGOSTO LILÁS”.
+- **[MUNICIPIO DE SANTOS](https://pncp.gov.br/app/editais/58200015000183/2026/742)** (SP, Dispensa, PNCP) · — · encerra — · _Confecção e vestuário, Limpeza, uso pessoal e outros_  
+  Contratação de empresa especializada para a prestação de SERVIÇO DE LIMPEZA E CONSERVAÇÃO, incluindo mão de obra, materiais, utensílios, equipamentos e uniformes, para atender as unidades Aquário Municipal de Santos, Orquidário Municipal de Santos e Jardim Botânico Municipal de Santos Chico Mendes d
+- **[Prefeitura municipal de Rio do Sul](https://diariomunicipal.sc.gov.br/?q=id:9121061)** (SC, Pregão Eletrônico, DOM/SC) · R$ 717.000,00 · encerra 18/12/2026 · _Veículos e autopeças_  
+  PREGÃO ELETRÔNICO Nº 037/2026/FMAS — AQUISIÇÃO DE VEÍCULO MICRO-ÔNIBUS NOVO (0 KM), ADAPTADO COM PLATAFORMA ELEVATÓRIA VEICULAR (ACESSIBILIDADE), COM CAPACIDADE MÍNIMA PARA 32 PASSAGEIROS, A FIM DE ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL DE RIO DO SUL/
+- **[FUNDO MUNICIPAL DE EDUCACAO DE MONDAI/FME](https://pncp.gov.br/app/editais/31030892000105/2026/30)** (SC, Pregão - Eletrônico, PNCP) · R$ 609.904,40 · encerra 05/01/2027 08:15 · _Alimentos e bufê_  
+  Constitui o objeto da presente licitação a realização de registro de preços para eventual e futura aquisição de gêneros alimentícios para a manutenção do programa de merenda escolar (PNAE) para o exercício 2027 do Município de Mondaí, pelo período de 12 (doze) meses, conforme regras, especificações 
+- **[MUNICIPIO DE SAO BERNARDINO](https://pncp.gov.br/app/editais/01612812000150/2026/203)** (SC, Pregão - Eletrônico, PNCP) · R$ 330.926,70 · encerra 06/01/2027 07:45 · _Alimentos e bufê_  
+  O OBJETO DA PRESENTE LICITAÇÃO CONSISTE NA CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO  DE GÊNEROS ALIMENTÍCIOS PARA O PREPARO DA MERENDA ESCOLAR AOS ALUNOS DO ENSINO FUNDAMENTAL, ENSINO INTEGRAL E EDUCAÇÃO INFANTIL (CRECHE E PRÉ-ESCOLA) DA REDE MUNICIPAL DE ENSINO PARA O ANO LETIVO DE 2027. ESTA AQU
+- **[MUNICIPIO DE BALNEARIO CAMBORIU](https://pncp.gov.br/app/editais/83102285000107/2026/652)** (SC, Pregão - Eletrônico, PNCP) · R$ 392.941,00 · encerra 07/01/2027 13:30 · _Eletrônicos e eletrodomésticos_  
+  Aquisição de materiais e equipamentos (roupas de cama e banho, cama de campanha, refrigerador) destinados à estruturação do acolhimento temporário e do atendimento humanitário em situações de crise e emergência, especialmente aquelas decorrentes de eventos climáticos extremos.
+- **[MUNICIPIO DE CORUPA](https://pncp.gov.br/app/editais/83102467000170/2026/96)** (SC, Credenciamento, PNCP) · R$ 1.213.430,20 · encerra 08/01/2027 08:30 · _Alimentos e bufê_  
+  Constitui objeto da presente Chamada Pública é a aquisição de alimentos provenientes da agricultura familiar, destinados ao atendimento do cardápio da alimentação escolar, no âmbito do PNAE, destinados à alimentação dos estudantes da rede municipal de ensino de Corupá/SC, no âmbito do PNAE, conforme
+- **[MUNICIPIO DE TIMBO GRANDE](https://pncp.gov.br/app/editais/78497492000160/2026/36)** (SC, Pregão - Eletrônico, PNCP) · R$ 867.284,75 · encerra 08/01/2027 13:00 · _Construção e material elétrico_  
+  PREGÃO ELETRÔNICO REGISTRO DE PREÇO PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESAS DE MATERIAIS DE CONSTRUÇÃO EM GERAL, DESTINADOS À EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA, CORRETIVA, CONSERVAÇÃO E PEQUENAS REFORMAS DOS PRÉDIOS E ESPAÇOS PÚBLICOS VINCULADOS ÀS SECRETARIAS MUNICIPAIS, LOCALIZA
+- **[MUNICIPIO DE JOACABA](https://pncp.gov.br/app/editais/82939380000199/2026/351)** (SC, Pregão - Eletrônico, PNCP) · R$ 12.472.763,06 · encerra 08/01/2027 13:20 · _Alimentos e bufê_  
+  Contratação de empresa especializada na prestação de serviços continuados, com regime de dedicação exclusiva de mão de obra, compreendendo limpeza e conservação de ambientes internos e externos de próprios públicos municipais, conservação de áreas verdes e jardinagem, pequenos reparos e manutenção p
+- **[MUNICIPIO DE JOACABA](https://pncp.gov.br/app/editais/82939380000199/2026/353)** (SC, Pregão - Eletrônico, PNCP) · R$ 12.472.763,06 · encerra 08/01/2027 13:20 · _Alimentos e bufê_  
+  [Portal de Compras Públicas] - Contratação de empresa especializada na prestação de serviços continuados, com regime de dedicação exclusiva de mão de obra, compreendendo limpeza e conservação de ambientes internos e externos de próprios públicos municipais, conservação de áreas verdes e jardinagem, 
+- **[MUNICIPIO DE XANXERE](https://pncp.gov.br/app/editais/83009860000113/2026/333)** (SC, Dispensa, PNCP) · R$ 2.277.415,00 · encerra 11/01/2027 08:45 · _Alimentos e bufê_  
+  Chamada Publica é a aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural ou de suas organizações, destinados ao atendimento do Programa Nacional de Alimentação Escolar (PNAE), para os 4.404 educandos das 22 unidades municipais de ensino de Xanxerê - SC, conforme
+- **[FUNDO MUNICIPAL DE EDUCACAO DE CAMBORIU](https://pncp.gov.br/app/editais/30753994000188/2026/97)** (SC, Pregão - Eletrônico, PNCP) · R$ 7.485.908,31 · encerra 12/01/2027 12:00 · _Alimentos e bufê_  
+  SELEÇÃO DE PROPOSTAS VISANDO REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PERECÍVEIS E NÃO PERECÍVEIS, DESTINADOS AO FORNECIMENTO DE ALIMENTAÇÃO ESCOLAR DURANTE O EXERCÍCIO DE 2027, VISANDO ATENDER ÀS NECESSIDADES DA REDE MUNICIPAL DE ENSINO DE C
+- **[MUNICIPIO DE CATANDUVAS](https://pncp.gov.br/app/editais/82939414000145/2026/204)** (SC, Pregão - Eletrônico, PNCP) · R$ 194.955,05 · encerra 12/01/2027 13:30 · _Construção e material elétrico_  
+  Contratação de empresa especializada para serviço de impermeabilização com manta asfáltica do ginásio da EMEB Alfredo Gomes, com fornecimento de materiais, ferramentas, equipamentos e mão de obra, conforme descritos nos projetos, memorial descritivo e termo de referência (Anexo “II”).
+- **[Prefeitura Municipal de Siderópolis](https://diariomunicipal.sc.gov.br/?q=id:9122533)** (SC, Licitações, DOM/SC) · — · encerra 13/01/2027 · _Veículos e autopeças_  
+  10/2026 AVISO — MUNICÍPIO DE SIDERÓPOLIS PROCESSO DE LICITAÇÃO FMAS 10/2026 EDITAL DE PREGÃO ELETRÔNICO FMAS Nº. 01/2026 AVISO DE LICITAÇÃO Código TC/SC: DE029CA5AE24ADCEA8675DCFA036BEA823380617 1. Objeto: Aquisição de veículo automotor novo, zero quilômetro, tipo hatch, ano de fabricação/modelo 202
+- **[MUNICIPIO DE CHAPECO](https://pncp.gov.br/app/editais/83021808000182/2026/811)** (SC, Pregão - Eletrônico, PNCP) · R$ 5.928.969,36 · encerra 13/01/2027 08:55 · _Veículos e autopeças_  
+  [Portal de Compras Públicas] - AQUISIÇÃO DE VEÍCULOS UTILITÁRIOS DESTINADOS ÀS ATIVIDADES OPERACIONAIS, DE MANUTENÇÃO, FISCALIZAÇÃO, OBRAS E SERVIÇOS DE INFRAESTRUTURA URBANA E RURAL DAS SECRETARIAS DO MUNICÍPIO DE CHAPECÓ/SC.
+- **[MUNICIPIO DE CHAPECO](https://pncp.gov.br/app/editais/83021808000182/2026/814)** (SC, Pregão - Eletrônico, PNCP) · R$ 5.928.969,36 · encerra 13/01/2027 08:55 · _Veículos e autopeças_  
+  AQUISIÇÃO DE VEÍCULOS UTILITÁRIOS DESTINADOS ÀS ATIVIDADES OPERACIONAIS, DE MANUTENÇÃO, FISCALIZAÇÃO, OBRAS E SERVIÇOS DE INFRAESTRUTURA URBANA E RURAL DAS SECRETARIAS DO MUNICÍPIO DE CHAPECÓ/SC.
+- **[Prefeitura municipal de Presidente Getúlio](https://diariomunicipal.sc.gov.br/?q=id:9139289)** (SC, Licitações, DOM/SC) · — · encerra 14/01/2027 · _Alimentos e bufê_  
+  PROCESSO ADMINISTRATIVO 211 2026 — AVISO DE LICITAÇÃO PROCESSO ADMINISTRATIVO Nº211/2026 PREGÃO ELETRONICO P/ NORMAL Nº 11/12026 O Município de Presidente Getúlio torna público que realizará licitação para AQUISIÇÃO DOS GENEROS ALIMENTICIOS PARA ATENDER A ALIMENTAÇÃO ESCOLAR DA REDE MUNICIPAL DE ENS
+- **[MUNICIPIO DE SANTA CECILIA](https://pncp.gov.br/app/editais/85997237000141/2026/125)** (SC, Pregão - Eletrônico, PNCP) · R$ 410.343,18 · encerra 14/01/2027 08:30 · _Alimentos e bufê_  
+  O REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL aquisição regular de refeições prontas, acondicionadas em embalagens individuais do tipo marmita pelo período de 12 (doze) meses, com fornecimento de segunda-feira a domingo, conforme a programação e as necessidades dos serviços da Secretarias Municipais d
+- **[MUNICIPIO DE PRESIDENTE GETULIO](https://pncp.gov.br/app/editais/83102434000120/2026/217)** (SC, Pregão - Eletrônico, PNCP) · R$ 490.582,50 · encerra 14/01/2027 14:00 · _Alimentos e bufê_  
+  AQUISIÇÃO DOS GENEROS ALIMENTICIOS PARA ATENDER A ALIMENTAÇÃO ESCOLAR DA REDE MUNICIPAL DE ENSINO.
+- **[MUNICIPIO DE CORUPA](https://pncp.gov.br/app/editais/83102467000170/2026/95)** (SC, Pregão - Eletrônico, PNCP) · R$ 2.875.541,50 · encerra 18/01/2027 08:10 · _Alimentos e bufê_  
+  O presente pregão tem como objeto o REGISTRO DE PREÇO PARA FUTURA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PERECÍVEIS E NÃO PERECÍVEIS, DESTINADOS A MERENDA ESCOLAR DOS CENTROS DE EDUCAÇÃO INFANTIL (CEI's) E ESCOLAS MUNICIPAIS DO MUNICÍPIO DE CORUPÁ/SC, ATRAVÉS DO PROGRAMA DE ALIMENTAÇÃO ESCOLAR - PNAE, PA
+- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE RIO DO SUL - FMAS](https://pncp.gov.br/app/editais/12984303000175/2026/38)** (SC, Pregão - Eletrônico, PNCP) · R$ 717.000,00 · encerra 19/01/2027 08:00 · _Veículos e autopeças_  
+  AQUISIÇÃO DE VEÍCULO MICRO-ÔNIBUS NOVO (0 KM), ADAPTADO COM PLATAFORMA ELEVATÓRIA VEICULAR (ACESSIBILIDADE), COM CAPACIDADE MÍNIMA PARA 32 PASSAGEIROS, A FIM DE ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA E DESENVOLVIMENTO SOCIAL DE RIO DO SUL/SC.
+- **[MUNICIPIO DE SAO BERNARDINO](https://pncp.gov.br/app/editais/01612812000150/2026/202)** (SC, Dispensa, PNCP) · R$ 112.616,85 · encerra 20/01/2027 07:45 · _Alimentos e bufê_  
+  A PRESENTE CHAMADA PÚBLICA TEM POR OBJETO A AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DIRETAMENTE DA AGRICULTURA FAMILIAR E DO EMPREENDEDOR FAMILIAR RURAL OU DE SUAS ORGANIZAÇÕES, DESTINADOS AO PREPARO DA ALIMENTAÇÃO ESCOLAR A SER OFERECIDA AOS ALUNOS DA REDE MUNICIPAL DE ENSINO DE SÃO BERNARDINO/SC DURANTE
+- **[MUNICIPIO DE MAJOR VIEIRA](https://pncp.gov.br/app/editais/83102392000127/2026/232)** (SC, Pregão - Eletrônico, PNCP) · R$ 55.889,00 · encerra 20/01/2027 08:00 · _Limpeza, uso pessoal e outros_  
+  REGISTRO DE PREÇOS PARA AQUISIÇÃO PARCELADA DE ÁGUA MINERAL (GALÃO DE 20 LITROS COM TROCA DO CASCO, COPO DE 200 ML E GARRAFAS DE 500 ML COM E SEM GÁS) DESTINADA AO ATENDIMENTO DAS SECRETARIAS E FUNDOS DO MUNICÍPIO DE MAJOR VIEIRA/SC.
+- **[MUNICIPIO DE NOVA ITABERABA](https://pncp.gov.br/app/editais/95990131000170/2026/288)** (SC, Credenciamento, PNCP) · R$ 210.534,30 · encerra 20/01/2027 10:00 · _Alimentos e bufê_  
+  Aquisição de gêneros alimentícios provenientes da Agricultura Familiar e do Empreendedor Familiar Rural, destinados ao atendimento do Programa Nacional de Alimentação Escolar - PNAE, para a composição da merenda escolar, com o objetivo de suprir as necessidades nutricionais dos alunos da rede munici
+- **[MUNICIPIO DE JOINVILLE](https://pncp.gov.br/app/editais/83169623000110/2026/650)** (SC, Pregão - Eletrônico, PNCP) · R$ 1.152.424,62 · encerra 25/01/2027 08:30 · _Limpeza, uso pessoal e outros_  
+  Aquisição de utensílios de copa e cozinha.
+- **[MUNICIPIO DE GUARAMIRIM](https://pncp.gov.br/app/editais/83102475000116/2026/169)** (SC, Pregão - Eletrônico, PNCP) · R$ 484.457,91 · encerra 25/01/2027 13:29 · _Veículos e autopeças_  
+  REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE BORRACHARIA, COMPREENDENDO TROCA E CONSERTO DE PNEUS, VULCANIZAÇÃO, GEOMETRIA, BALANCEAMENTO, CAMBAGEM, CASTER, ALINHAMENTO DE EIXO, BEM COMO FORNECIMENTO E SUBSTITUIÇÃO DE CÂMARAS DE AR E PROT
+- **[SERVICO AUTONOMO MUNICIPAL DE AGUA E ESGOTO](https://pncp.gov.br/app/editais/83158105000109/2026/74)** (SC, Pregão - Eletrônico, PNCP) · R$ 195.638,40 · encerra 29/01/2027 07:30 · _Construção e material elétrico_  
+  REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA, EM LOTE ÚNICO, PARA EXECUÇÃO DE SERVIÇOS DE PERFURAÇÃO E DESMONTE DE ROCHA PODENDO INCLUIR DETONAÇÕES CONTROLADAS COM USO DE EXPLOSIVOS, FRAGMENTAÇÃO DE MATERIAL ROCHOSO E REGULARIZAÇÃO DA VALA, INCLUINDO A RETIRADA DO M
+- **[Prefeitura municipal de Guaramirim](https://diariomunicipal.sc.gov.br/?q=id:9134916)** (SC, Chamadas Públicas, DOM/SC) · — · encerra 05/02/2027 · _Alimentos e bufê_  
+  AVISO DE CHAMADA PÚBLICA Nº 182/2026 – PMG — CHAMADA PÚBLICA PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PROVENIENTES DA AGRICULTURA FAMILIAR E DO EMPREENDEDOR FAMILIAR RURAL, PARA ALIMENTAÇÃO ESCOLAR, A FIM DE ATENDER AOS ALUNOS DAS UNIDADES ESCOLARES MUNICIPAIS, CONFORME DETERMINA O PROGRAMA NACIONAL D
+- **[Prefeitura municipal de Corupá](https://diariomunicipal.sc.gov.br/?q=id:9123265)** (SC, Licitações, DOM/SC) · R$ 700.000,00 · encerra — · _Alimentos e bufê_  
+  EDITAL CHAMADA PÚBLICA AGRICULTURA FAMILIAR 005/2026 — da Pública é a aquisição de alimentos provenientes da agricultura familiar, destinados ao atendimento do cardápio da alimentação escolar, no âmbito do PNAE, destinados à alimentação dos estudantes da rede municipal de ensino de Corupá/SC, no âmb
+- **[MUNICIPIO DE SAO LOURENCO D'OESTE](https://pncp.gov.br/app/editais/83021873000108/2026/885)** (SC, Dispensa, PNCP) · R$ 654.887,60 · encerra — · _Alimentos e bufê, EPI_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SERVIÇOS CONTÍNUOS, COM REGIME DE DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA TERCEIRIZADA, COMPREENDENDO A DISPONIBILIZAÇÃO DE PROFISSIONAIS DEVIDAMENTE UNIFORMIZADOS E EQUIPADOS COM EQUIPAMENTOS DE PROTEÇÃO INDIVIDUAL (EPIS) PARA A EXECUÇÃO DE SERVIÇ
+- **[Câmara de Vereadores de Nova Itaberaba](https://diariomunicipal.sc.gov.br/?q=id:9135924)** (SC, Dispensa, DOM/SC) · R$ 65.492,11 · encerra — · _Alimentos e bufê_  
+  PROCESSO ADMINISTRATIVO N° 48/2026 DISPENSA DE LICITAÇÃO N° 26/2026 - AVISO DE CONTRATAÇÃO — nto de salgados, doces e bebidas (sucos e refrigerantes zero açúcar) para coffee break, destinados à sessão solene de encerramento da 1ª Câmara de Vereadores Mirins de Nova Itaberaba – SC, a realizar-se no d
+- **[MUNICIPIO DE RANCHO QUEIMADO](https://pncp.gov.br/app/editais/82892357000196/2026/94)** (SC, Dispensa, PNCP) · R$ 47.917,56 · encerra — · _Alimentos e bufê_  
+  Contratação de empresa com espaço amplo, situado no município de Rancho Queimado/SC, com infraestrutura para acomodar 332 (trezentas e trinta e duas) pessoas e que ofereça serviço de jantar em formato buffet, para o evento de capacitação destinado aos servidores municipais, a ser realizado no dia 22
+- **[INSTITUTO FEDERAL DE EDUCACAO CIENCIA E TECNOLOGIA CATARINENSE](https://pncp.gov.br/app/editais/10635424000186/2026/323)** (SC, Dispensa, PNCP) · R$ 46.545,66 · encerra — · _Alimentos e bufê_  
+  A presente contratação tem por objeto a aquisição de gêneros alimentícios provenientes da agricultura familiar, no âmbito do Programa Nacional de Alimentação Escolar (PNAE), com a finalidade de atender às demandas do Instituto Federal Catarinense. A contratação justifica-se pela necessidade premente
+- **[MUNICIPIO DE JOINVILLE](https://pncp.gov.br/app/editais/83169623000110/2026/651)** (SC, Dispensa, PNCP) · R$ 45.141,30 · encerra — · _Alimentos e bufê_  
+  Aquisição emergencial de gêneros alimentícios perecíveis.
+- **[Prefeitura municipal de Ibicaré](https://diariomunicipal.sc.gov.br/?q=id:9138316)** (SC, Licitações, DOM/SC) · R$ 40.000,00 · encerra — · _Alimentos e bufê_  
+  EDITAL DE LICITAÇÃO Nº 267/2026 — ca é a aquisição de gêneros alimentícios da agricultura familiar e do empreendedor familiar rural, destinado aos alunos da creche, educação infantil e ensino fundamental da Rede Municipal de Ensino, em atendimento ao Programa Nacional de Alimentação Escolar - PNAE, 
+- **[CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DA REGIAO DA AMFRI - CIM-AMFRI](https://pncp.gov.br/app/editais/32980376000104/2026/53)** (SC, Dispensa, PNCP) · R$ 29.610,00 · encerra — · _Alimentos e bufê, Limpeza, uso pessoal e outros_  
+  Contratação de empresa para fornecimento de coffee break completo para 300 pessoas no evento Café PROMOBIS, no Teatro Governador Pedro Ivo, em Florianópolis/SC, incluindo variedade de doces e salgados, sucos, café, leite, atendimento operacional, logística, montagem da mesa e utensílios descartáveis
+- **[CAMBORIU CAMARA DE VEREADORES](https://pncp.gov.br/app/editais/83551507000160/2026/26)** (SC, Dispensa, PNCP) · R$ 26.158,00 · encerra — · _Alimentos e bufê_  
+  O objeto da presente contratação consiste na AQUISIÇÃO DE 82 (OITENTA E QUATRO) CESTAS DE NATAL, COMPOSTOS POR GÊNEROS ALIMENTÍCIOS DE ORIGEM ANIMAL E UMA BOLSA TÉRMICA, DESTINADOS À DISTRIBUIÇÃO AOS SERVIDORES DA CÂMARA DE VEREADORES DE CAMBORIÚ-CMC, conforme condições, quantidades e especificações
+- **[CAMARA MUNICIPAL DE ANTONIO CARLOS](https://pncp.gov.br/app/editais/07409010000124/2026/42)** (SC, Dispensa, PNCP) · R$ 18.627,00 · encerra — · _Eletrônicos e eletrodomésticos_  
+  Contratação de instituição especializada para a prestação de serviços continuados de tecnologia da informação e comunicação, compreendendo a continuidade da disponibilização de licença de uso institucional, hospedagem, configuração, parametrização, manutenção, atualização e suporte técnico do sistem
+- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE TIJUCAS](https://pncp.gov.br/app/editais/11647750000176/2026/26)** (SC, Dispensa, PNCP) · R$ 17.900,00 · encerra — · _Construção e material elétrico_  
+  Adesão à Ata de Registro de Preços nº 82/2025/PMT,  oriunda do Pregão Eletrônico 050/PMT/2025 pertencente à Secretaria Municipal de Educação de Tijucas/SC, aquisição de 01 (um) parque infantil colorido em madeira plástica, com ferragens galvanizadas e pintura eletrostática a pó, incluindo transporte
+- **[Prefeitura municipal de Tijucas](https://diariomunicipal.sc.gov.br/?q=id:9122254)** (SC, Dispensa, DOM/SC) · R$ 17.900,00 · encerra — · _Construção e material elétrico_  
+  AVISO DE PUBLICAÇÃO DO PROCESSO LICITATÓRIO Nº 026/FMAS/2026 DISPENSA DE LICITAÇÃO Nº 014/FMAS/2026 — Adesão à Ata de Registro de Preços nº 82/2025/PMT, oriunda do Pregão Eletrônico 050/PMT/2025 pertencente à Secretaria Municipal de Educação de Tijucas/SC, aquisição de 01 (um) parque infantil colori
+- **[Prefeitura Municipal de Águas Mornas](https://diariomunicipal.sc.gov.br/?q=id:9123185)** (SC, Dispensa, DOM/SC) · R$ 16.937,00 · encerra — · _Limpeza, uso pessoal e outros_  
+  PROCESSO ADMINISTRATIVO Nº 095/2026 - DISPENSA DE LICITAÇÃO Nº 050/2026 — na prestação de serviços de decoração e sonorização, incluindo a disponibilização de utensílios e equipamentos, bem como o fornecimento de bebidas e materiais de consumo, destinados à realização da confraternização de encerram
+- **[ASSEMBLEIA LEGISLATIVA DO ESTADO DE SANTA CATARINA](https://pncp.gov.br/app/editais/83599191000187/2026/870)** (SC, Dispensa, PNCP) · R$ 13.065,00 · encerra — · _Limpeza, uso pessoal e outros_  
+  Aquisição de canecas e de ecobags.
+- **[FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE MAFRA](https://pncp.gov.br/app/editais/15470555000174/2026/20)** (SC, Dispensa, PNCP) · R$ 4.551,54 · encerra — · _Alimentos e bufê_  
+  Aquisição de gêneros alimentícios, incluindo frutas, verduras, legumes, ovos e leite UHT integral, destinados à alimentação das crianças e dos adolescentes acolhidos no Abrigo Institucional do Município de Mafra/SC, através da Secretaria Municipal de Assistência Social e Habitação.
+- **[MUNICIPIO DE SANTIAGO DO SUL](https://pncp.gov.br/app/editais/01612781000138/2026/162)** (SC, Dispensa, PNCP) · R$ 3.967,20 · encerra — · _Impressão e material publicitário_  
+  Despesa empenhada para Aquisição de 120m² de piso vinílico (2MM Flexwood PVC Flooring - Ref. W53609) e 16 KG de cola/adesivo (Cola Branca Extra 4 KG Unipega), destinados à colocação na sala alugada junto ao SER Guarany, no Município de Santiago do Sul/SC, onde são realizadas as aulas de dança do gru
+- **[Prefeitura Municipal de Águas Mornas](https://diariomunicipal.sc.gov.br/?q=id:9137395)** (SC, Dispensa, DOM/SC) · R$ 3.385,00 · encerra — · _Alimentos e bufê_  
+  PROCESSO ADMINISTRATIVO Nº 096/2026 - DISPENSA DE LICITAÇÃO Nº 051/2026 — , bolos e cucas destinados à composição do lanche a ser servido aos participantes da confraternização de encerramento das atividades anuais do grupo de idosos do Município de Águas Mornas
+- **[CAMARA MUNICIPAL DE VEREADORES DE ITAPIRANGA](https://pncp.gov.br/app/editais/78484995000109/2026/11)** (SC, Dispensa, PNCP) · R$ 1.875,34 · encerra — · _Construção e material elétrico_  
+  Contratação de empresa especializada em serviços de vidraçaria para realização de manutenção corretiva em portas e janelas de vidro da sede da Câmara Municipal de Vereadores de Itapiranga/SC, incluindo fornecimento e substituição de ferragens e acessórios para conserto de 01 (uma) porta de vidro que
+- **[MUNICIPIO DE MARAVILHA](https://pncp.gov.br/app/editais/82821190000172/2026/1312)** (SC, Dispensa, PNCP) · R$ 1.811,96 · encerra — · _Construção e material elétrico_  
+  EMPENHO PARA AQUISIÇÃO DE MATERIAIS E FERRAMENTAS PARA A EQUIPE DE MANUTENÇÃO DO PERÍMETRO URBANO, VISSANDO ATENDER AS NECESSIDADES DA EQUIPE GARANTINDO OS RECURSOS NECESSÁRIOS PARA A EXECUÇÃO DE SERVIÇOS DE CONSERVAÇÃO, MANUTENÇÃO E PEQUENOS REPAROS EM VIAS, PRAÇAS, ÁREAS VERDES E DEMAIS ESPAÇOS PÚ
+- **[CONSORCIO INTERMUNICIPAL DE SAUDE DO OESTE DE SC](https://pncp.gov.br/app/editais/01336261000140/2026/507)** (SC, Dispensa, PNCP) · R$ 1.617,00 · encerra — · _Alimentos e bufê_  
+  Compra de coffee break para assembleia de prefeitos a realizar-se no dia 16/12 no auditório da UCEFF.
+- **[AGENCIA PUBLICA INTERMUNICIPAL DE SERVICOS DO VALE EUROPEU - APIS](https://pncp.gov.br/app/editais/03269695000108/2026/161)** (SC, Dispensa, PNCP) · R$ 1.295,00 · encerra — · _Limpeza, uso pessoal e outros_  
+  Aquisição de garrafas personalizadas, destinadas às ações institucionais de conscientização ambiental, em atendimento às práticas do Programa Lixo Zero, incentivo ao uso de recipientes reutilizáveis para redução de copos descartáveis e apoio à transição para a nova sede do CISAMVE.
+- **[CAMARA MUNICIPAL DE VEREADORES DE NOVA ITABERABA](https://pncp.gov.br/app/editais/04562315000183/2026/48)** (SC, Dispensa, PNCP) · R$ 822,86 · encerra — · _Alimentos e bufê_  
+  Contratação de empresa para o fornecimento de salgados, doces e bebidas (sucos e refrigerantes zero açúcar) para coffee break, destinados à sessão solene de encerramento da 1ª Câmara de Vereadores Mirins de Nova Itaberaba - SC, a realizar-se no dia 18 de dezembro de 2026, às 08h00, com entrega na se
+- **[CONSELHO REGIONAL DE PSICOLOGIA CRP 12A REGIAO](https://pncp.gov.br/app/editais/37115508000145/2026/98)** (SC, Dispensa, PNCP) · R$ 732,40 · encerra — · _Limpeza, uso pessoal e outros_  
+  Renovação de seguro patrimonial pelo período de 12 (doze) meses, destinado à
+cobertura dos bens imóveis e móveis, máquinas, equipamentos eletrônicos, mobiliários,
+utensílios e instalações pertencentes ou sob responsabilidade do CRP/SC.
+- **[Prefeitura municipal de Xanxerê](https://diariomunicipal.sc.gov.br/?q=id:9134718)** (SC, Licitações, DOM/SC) · — · encerra — · _Alimentos e bufê_  
+  AVISO DE EDITAL DE CHAMADA PUBLICA NR. DL 0087/2026 — AVISO EDITAL DE CHAMADA PÚBLICA PROCESSO ADM. Nº 0317/2026 – DISPENSA Nº 0087/2026 O MUNICÍPIO DE XANXERÊ-SC , torna público aos interessados que está realizando CHAMADA PÚBLICA para a Aquisição de Gêneros Alimentícios da Agricultura Familiar des
+- **[Prefeitura municipal de Xanxerê](https://diariomunicipal.sc.gov.br/?q=id:9134769)** (SC, Licitações, DOM/SC) · — · encerra — · _Alimentos e bufê_  
+  AVISO DE EDITAL DE CHAMADA PÚBLICA DL. 0087/2026 — AVISO EDITAL DE CHAMADA PÚBLICA PROCESSO ADM. Nº 0317/2026 – DISPENSA Nº 0087/2026 O MUNICÍPIO DE XANXERÊ-SC , torna público aos interessados que está realizando CHAMADA PÚBLICA para a Aquisição de Gêneros Alimentícios da Agricultura Familiar destin
+- **[Prefeitura Municipal de Capivari de Baixo](https://diariomunicipal.sc.gov.br/?q=id:9137238)** (SC, Licitações, DOM/SC) · — · encerra — · _Veículos e autopeças_  
+  ATA SESSÃO P.E Nº 40/2026/PMCB (MANUTENÇÃO MECÃNICA VEÍCULOS — Registro de preços para contratação de serviços de manutenção mecânica, elétrica, funilaria, chapeação, pintura e guincho, com fornecimento de peças, destinados aos veículos leves, médios, pesados e máquinas/implementos agrícolas
+- **[MUNICIPIO DE CURITIBA](https://pncp.gov.br/app/editais/76417005000186/2026/575)** (PR, Dispensa, PNCP) · R$ 22.493,29 · encerra 18/12/2026 09:30 · _Impressão e material publicitário_  
+  Serviços  de  plotagem compreendendo  remoção,  confecção  de  material  gráfico  e aplicação  de  identidade  visual veicular, sob demanda.
+- **[MUNICIPIO DE CARLOPOLIS](https://pncp.gov.br/app/editais/76965789000187/2026/92)** (PR, Dispensa, PNCP) · R$ 52.336,39 · encerra 18/12/2026 10:00 · _Construção e material elétrico_  
+  [LICITANET] - Contratação de empresa para fornecimento de ferramentas e equipamentos ao Departamento de Manutenção de Frota - Emenda Impositiva - Ofícios nº 006/2026 e 015/2026
+- **[MUNICIPIO DE SANTA HELENA](https://pncp.gov.br/app/editais/76206457000119/2026/300)** (PR, Dispensa, PNCP) · R$ 38.070,00 · encerra 21/12/2026 07:59 · _Impressão e material publicitário_  
+  CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA CONFECÇÃO, FORNECIMENTO E, QUANDO NECESSÁRIO, INSTALAÇÃO DE MATERIAIS DE COMUNICAÇÃO VISUAL E SINALIZAÇÃO, COMPREENDENDO ADESIVOS PERSONALIZADOS, PLACAS INFORMATIVAS, EDUCATIVAS, DE IDENTIFICAÇÃO, ADVERTÊNCIA E NOTIFICAÇÃO, PAINÉIS DE IDENTIFICAÇÃO E T
+- **[MUNICIPIO DE ATALAIA](https://pncp.gov.br/app/editais/75731018000162/2026/121)** (PR, Pregão - Eletrônico, PNCP) · R$ 373.239,05 · encerra 29/12/2026 08:30 · _Alimentos e bufê_  
+  Constitui objeto da presente licitação o Registro de preços para contratação de empresa local habilitada para o fornecimento de gêneros alimentícios de uso geral, destinados ao atendimento das necessidades das secretarias e setores da administração pública do Município de Atalaia, conforme condições
+- **[MUNICIPIO DE DIAMANTE DO NORTE](https://pncp.gov.br/app/editais/76972082000106/2026/109)** (PR, Pregão - Eletrônico, PNCP) · R$ 77.734,80 · encerra 29/12/2026 08:30 · _Alimentos e bufê_  
+  Fornecimento de cestas básicas
+- **[MUNICIPIO DE ROSARIO DO IVAI](https://pncp.gov.br/app/editais/80059264000150/2026/56)** (PR, Pregão - Eletrônico, PNCP) · R$ 77.000,00 · encerra 06/01/2027 08:30 · _Alimentos e bufê_  
+  CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO PARCELADO DE REFEIÇÕES PRONTAS (DO TIPO MARMITEX A SEREM RETIRADAS NA SEDE DO ESTABELECIMENTO FORNECEDOR), DESTINADAS AO ATENDIMENTO DAS NECESSIDADES DO MUNICÍPIO DE ROSÁRIO DO IVAÍ
+- **[MUNICIPIO DE BOA ESPERANCA DO IGUACU](https://pncp.gov.br/app/editais/95589255000148/2026/132)** (PR, Pregão - Eletrônico, PNCP) · R$ 58.318,70 · encerra 06/01/2027 08:30 · _EPI_  
+  Registro de Preços para futura e eventual aquisição de sêmen bovino convencional e sexado, bainhas e luvas para realização de procedimentos de inseminação artificial, visando atender ao Programa Municipal de Inseminação Artificial em Gado Leiteiro e de Corte de Boa Esperança do Iguaçu/PR, conforme c
+- **[MUNICIPIO DE CORONEL VIVIDA](https://pncp.gov.br/app/editais/76995455000156/2026/151)** (PR, Pregão - Eletrônico, PNCP) · R$ 973.851,50 · encerra 07/01/2027 08:00 · _Alimentos e bufê_  
+  FORNECIMENTO DE MARMITAS E LANCHES
+- **[MUNICIPIO DE CORONEL VIVIDA](https://pncp.gov.br/app/editais/76995455000156/2026/150)** (PR, Pregão - Eletrônico, PNCP) · R$ 853.248,00 · encerra 07/01/2027 08:00 · _Construção e material elétrico_  
+  REGISTRO DE PRECOS PARA A PRESTACAO DE SERVICOS DE MANUTENCAO E INSTALACOES ELETRICAS PREDIAIS PREVENTIVAS E CORRETIVAS  COMPREENDENDO FORNECIMENTO DE MAO DE OBRA QUALIFICADA E FORNECIMENTO INTEGRAL DE INSUMOS  PECAS E MATERIAIS ELETRICOS SOB DEMANDA  COM BASE NA TABELA SINAPI  SEM DESONERACAO  DO E
+- **[COMANDO DO EXERCITO](https://pncp.gov.br/app/editais/00394452000103/2027/1289)** (PR, Pregão - Eletrônico, PNCP) · R$ 67.340,00 · encerra 07/01/2027 08:30 · _Alimentos e bufê_  
+  Aquisição de gêneros alimentícios, conforme condições, quantidades, exigências e estimativas estabelecidas neste
+instrumento
+- **[MUNICIPIO DE ARIRANHA DO IVAI](https://pncp.gov.br/app/editais/01612453000131/2026/40)** (PR, Pregão - Eletrônico, PNCP) · R$ 8.468.204,60 · encerra 07/01/2027 23:59 · _Construção e material elétrico_  
+  AQUISIÇÃO DE MATERIAL DE CONSTRUÇÃO, ELÉTRICO, MADEIRAS E EQUIPAMENTOS PARA A MANUTENÇÃO DAS SECRETARIAS DESTA MUNICIPALIDADE.
+- **[MUNICIPIO DE PIRAQUARA](https://pncp.gov.br/app/editais/76105675000167/2027/1)** (PR, Pregão - Eletrônico, PNCP) · R$ 17.855.314,32 · encerra 08/01/2027 09:00 · _Alimentos e bufê_  
+  Aquisição de Hortifrutigranjeiros destinados às Secretarias Municipais de Piraquara, com Entrega Ponto a Ponto
+- **[MUNICIPIO DE SANTA TEREZINHA DE ITAIPU](https://pncp.gov.br/app/editais/75425314000135/2026/285)** (PR, Pregão - Eletrônico, PNCP) · R$ 163.210,00 · encerra 11/01/2027 07:00 · _Limpeza, uso pessoal e outros_  
+  REGISTRO DE PRECOS PARA A FUTURA E EVENTUAL AQUISICAO PARCELADA DE FRALDAS DESCARTAVEIS GERIATRICAS E INFANTIS  TOTALIZANDO 129.000 UNIDADES DISTRIBUIDAS EM NOVE TAMANHOS ITENS  4 GERIATRICOS E 5 INFANTIS   PARA ATENDIMENTO CONTINUO DOS USUARIOS DO SISTEMA UNICO DE SAUDE  SUS  VINCULADOS A SECRETARI
+- **[MUNICIPIO DE MANDAGUARI](https://pncp.gov.br/app/editais/76285345000109/2026/345)** (PR, Pregão - Eletrônico, PNCP) · R$ 7.158.699,36 · encerra 11/01/2027 08:00 · _Veículos e autopeças_  
+  CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NO FORNECIMENTO DE PNEUS NOVOS, CÂMARAS DE AR E PROTETORES DE PNEUS, DESTINADOS À MANUTENÇÃO DA FROTA DE VEÍCULOS, MÁQUINAS E EQUIPAMENTOS DAS SECRETARIAS DO MUNICÍPIO DE MANDAGUARI/PR.
+- **[MUNICIPIO DE CRUZEIRO DO OESTE](https://pncp.gov.br/app/editais/76381854000127/2026/150)** (PR, Pregão - Eletrônico, PNCP) · R$ 2.279.957,49 · encerra 11/01/2027 08:00 · _Alimentos e bufê_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO PARCELADO DE GÊNEROS ALIMENTÍCIOS, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DAS ESCOLAS E DOS CENTROS MUNICIPAIS DE EDUCAÇÃO INFANTIL (CMEIS) DA REDE MUNICIPAL DE ENSINO E DA SECRETARIA MUNICIPAL DE EDUCAÇÃO.
+- **[MUNICIPIO DE PRADO FERREIRA](https://pncp.gov.br/app/editais/01613136000130/2027/2)** (PR, Pregão - Eletrônico, PNCP) · R$ 346.076,56 · encerra 12/01/2027 08:00 · _Alimentos e bufê_  
+  AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS (DERIVADOS DE PANIFICAÇÃO, CONFEITARIA E LATICÍNIOS) DESTINADOS À SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS, SECRETARIA MUNICIPAL DE SAÚDE E ASSISTÊNCIA SOCIAL E DEPARTAMENTO MUNICÍPAL DE RAZÃO SOCIAL, SECRETARIA DE EDUCAÇÃO, CULTURA, ESPORTE e TURISMO E O DE
+- **[MUNICIPIO DE SALGADO FILHO](https://pncp.gov.br/app/editais/76205699000198/2027/3)** (PR, Pregão - Eletrônico, PNCP) · R$ 3.292.500,00 · encerra 12/01/2027 08:30 · _Veículos e autopeças_  
+  “Registro de preços para futura e eventual contratação de empresa especializada na prestação de serviços de manutenção mecânica em geral para veículos leves e intermediários, e para o fornecimento de peças genuínas da marca do equipamento ou original da fábrica ou marcas homologadas pelas montadoras
+- **[MUNICIPIO DE FLORIDA](https://pncp.gov.br/app/editais/75772400000114/2026/119)** (PR, Pregão - Eletrônico, PNCP) · R$ 931.129,25 · encerra 12/01/2027 08:45 · _Limpeza, uso pessoal e outros_  
+  Registro de Preços para futura e eventual aquisição de produtos de limpeza, higiene, saneantes e materiais de expediente, destinados ao atendimento das necessidades das Secretarias Municipais do Município de Flórida.
+- **[MUNICIPIO DE BOA VENTURA DE SAO ROQUE](https://pncp.gov.br/app/editais/01612906000120/2026/121)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.596.500,00 · encerra 13/01/2027 08:00 · _Veículos e autopeças_  
+  REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS DE GERENCIAMENTO DA MANUTENÇÃO DA FROTA DE VEÍCULOS PERTENCENTES AO MUNICÍPIO, COM IMPLANTAÇÃO DE SISTEMA INFORMATIZADO, INCLUINDO SERVIÇOS, FORNECIMENTO DE PEÇAS E ACESSÓRIOS ATRAVÉS DA REDE CREDENCIADA, PA
+- **[MUNICIPIO DE NOSSA SENHORA DAS GRACAS](https://pncp.gov.br/app/editais/76970300000165/2026/107)** (PR, Pregão - Eletrônico, PNCP) · R$ 71.693,75 · encerra 13/01/2027 08:30 · _Impressão e material publicitário_  
+  Registro de Preços para futura e eventual aquisição de materiais gráficos, materiais de expediente, embalagens, placas e artigos de identificação visual, bem como para a contratação de serviços gráficos, de impressão, plotagem, digitalização, encadernação e confecção de materiais personalizados, abr
+- **[MUNICIPIO DE CRUZEIRO DO IGUACU](https://pncp.gov.br/app/editais/95589230000144/2027/1)** (PR, Pregão - Eletrônico, PNCP) · R$ 317.611,00 · encerra 13/01/2027 10:00 · _Software_  
+  Contratação de empresa especializada para prestação de serviços de implantação, migração de
+dados e treinamento de usuários e de licença de uso de sistema web de gestão de saúde pública,
+incluindo manutenção, hospedagem em nuvem, atualização e suporte técnico remoto, serviço de
+integração do sistema
+- **[MUNICIPIO DE CAMPO LARGO](https://pncp.gov.br/app/editais/76105618000188/2026/806)** (PR, Pregão - Eletrônico, PNCP) · R$ 7.345.152,11 · encerra 14/01/2027 08:00 · _Veículos e autopeças_  
+  Registro de Preços Contratação de empresa especializada para o
+fornecimento parcelado de pneus novos (de primeiro uso), câmaras de ar e
+protetores de rodas, bem como para a prestação de serviços contínuos de
+reforma e recapagem de pneus
+- **[MUNICIPIO DE CAMPO LARGO](https://pncp.gov.br/app/editais/76105618000188/2026/802)** (PR, Pregão - Eletrônico, PNCP) · R$ 7.235.278,51 · encerra 14/01/2027 08:00 · _Veículos e autopeças_  
+  Contratação de empresa especializada para o fornecimento parcelado de pneus novos (de primeiro uso), câmaras de ar e protetores de rodas, bem como para a prestação de serviços contínuos de reforma e recapagem de pneus, destinados à manutenção preventiva e corretiva e ao suporte operacional da Frota 
+- **[MUNICIPIO DE MANDAGUARI](https://pncp.gov.br/app/editais/76285345000109/2026/341)** (PR, Pregão - Eletrônico, PNCP) · R$ 58.217,41 · encerra 15/01/2027 08:00 · _Impressão e material publicitário_  
+  REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA EM SERVIÇOS DE REPROGRAFIA, ENCADERNAÇÃO E PLOTAGEM
+- **[MUNICIPIO DE RIO NEGRO](https://pncp.gov.br/app/editais/76002641000147/2026/477)** (PR, Pregão - Eletrônico, PNCP) · R$ 594.944,12 · encerra 15/01/2027 08:30 · _Construção e material elétrico_  
+  CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE EMISSÃO DE CÓPIAS REPROGRÁFICAS (PAGAMENTO POR CÓPIA), COM A UTILIZAÇÃO DAS IMPRESSORAS DO MUNICÍPIO, INCLUINDO A OBRIGATORIEDADE DE MANUTENÇÃO PREVENTIVA E CORRETIVA, RESPOSIÇÃO DE PEÇAS E FORNECIMENTO DE TONER E REFIS PARA IMPRESSORAS COM TANQUE
+- **[MUNICIPIO DE ARARUNA](https://pncp.gov.br/app/editais/75359760000199/2026/145)** (PR, Pregão - Eletrônico, PNCP) · R$ 97.560,00 · encerra 15/01/2027 08:30 · _Alimentos e bufê_  
+  Registro de preços para futura e eventual aquisição de cestas básicas completas, compostas por gêneros alimentícios não perecíveis, montadas e acondicionadas pelo fornecedor, com entrega parcelada, destinadas à concessão do benefício eventual de auxílio-alimentação às famílias e indivíduos em situaç
+- **[MUNICIPIO DE CASCAVEL](https://pncp.gov.br/app/editais/76208867000107/2026/753)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.572.873,20 · encerra 19/01/2027 09:00 · _Impressão e material publicitário_  
+  Registro de preços para contratação de empresa especializada na prestação de serviços de impressão gráfica de materiais didático-pedagógicos, destinados ao atendimento das demandas da Secretaria Municipal de Educação de Cascavel/PR.
+- **[INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL-FUNDEPAR](https://pncp.gov.br/app/editais/22112109000153/2026/432)** (PR, Pregão - Eletrônico, PNCP) · R$ 177.810.000,00 · encerra 19/01/2027 09:30 · _Alimentos e bufê_  
+  Registro de Preços, pelo período de um ano, podendo ser prorrogado por igual período, desde que comprovado o preço vantajoso, para futura e eventual aquisição do Grupo XXIII AVES II que compreende carne de frango, destinadas ao Programa de Alimentação Escolar
+- **[INSTITUTO MUNICIPAL DE ADMINISTRACAO PUBLICA](https://pncp.gov.br/app/editais/78802394000199/2026/34)** (PR, Pregão - Eletrônico, PNCP) · R$ 931.009,00 · encerra 19/01/2027 10:00 · _Alimentos e bufê_  
+  Contratação de empresa especializada para fornecimento de coffee break para atendimento das demandas do IMAP, SGM, SMDT, SME, SMGP, SMMA,SMOP, SMU, pelo SISTEMA DE REGISTRO DE PREÇOS para o período de 1 (um) ano.
+- **[CONSELHO REGIONAL DE EDUCACAO FISICA DA 9 REGIAO - ESTADO DO PARANA](https://pncp.gov.br/app/editais/04485030000196/2027/6)** (PR, Pregão - Eletrônico, PNCP) · R$ 90.847,15 · encerra 19/01/2027 10:00 · _Veículos e autopeças_  
+  Contratação de empresa especializada na administração e no gerenciamento da frota institucional do CREF9/PR, por meio de sistema informatizado, cartão eletrônico e rede credenciada, para prestação, sob demanda, de serviços de manutenção preventiva e corretiva, diagnóstico, funilaria, pintura, lavage
+- **[MUNICIPIO DE IMBAU](https://pncp.gov.br/app/editais/01613770000172/2026/225)** (PR, Pregão - Eletrônico, PNCP) · R$ 806.695,78 · encerra 19/01/2027 13:00 · _Veículos e autopeças_  
+  Aquisição de Pneus, Protetor e Câmara de Ar
+- **[MUNICIPIO DE RIO NEGRO](https://pncp.gov.br/app/editais/76002641000147/2027/6)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.484.333,06 · encerra 21/01/2027 08:30 · _Construção e material elétrico_  
+  Aquisição de materiais de construção, elétricos, hidráulicos, tintas, madeiras e ferramentas.
+- **[MUNICIPIO DE RIO NEGRO](https://pncp.gov.br/app/editais/76002641000147/2026/530)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.484.333,06 · encerra 21/01/2027 08:30 · _Construção e material elétrico_  
+  Aquisição de materiais de construção, elétricos, hidráulicos, tintas, madeiras e ferramentas.
+- **[INSTITUTO MUNICIPAL DE ADMINISTRACAO PUBLICA](https://pncp.gov.br/app/editais/78802394000199/2026/33)** (PR, Pregão - Eletrônico, PNCP) · R$ 116.650,00 · encerra 21/01/2027 10:00 · _Alimentos e bufê_  
+  Contratação de empresa especializada para fornecimento de refeições institucionais (almoços e ou jantares) prontas no tipo serviço empratado (pratos quentes e frios), destinadas ao atendimento de eventos protocolares e institucionais realizados pelo IMAP
+- **[MUNICIPIO DE ENTRE RIOS DO OESTE](https://pncp.gov.br/app/editais/95719449000110/2026/307)** (PR, Pregão - Eletrônico, PNCP) · R$ 9.163,92 · encerra 22/01/2027 08:29 · _Limpeza, uso pessoal e outros_  
+  Contratação de empresa para aquisição de relógios eletrônicos para registro de frequência dos servidores municipais, com identificação por reconhecimento facial e biometria digital, sem impressora física, com integração ao sistema de gerenciamento de frequência IPM Atende.Net e Software de tratament
+- **[INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL-FUNDEPAR](https://pncp.gov.br/app/editais/22112109000153/2026/433)** (PR, Pregão - Eletrônico, PNCP) · R$ 45.050.000,00 · encerra 22/01/2027 09:30 · _Alimentos e bufê_  
+  Registro de Preços, pelo período de um ano, podendo ser prorrogado por igual período, desde que comprovado o preço vantajoso, para futura e eventual aquisição do Grupo VIII Ovos ovo de galinha branco ou vermelho, destinados ao Programa de Alimentação Escolar.
+- **[INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL-FUNDEPAR](https://pncp.gov.br/app/editais/22112109000153/2026/434)** (PR, Pregão - Eletrônico, PNCP) · R$ 45.050.000,00 · encerra 22/01/2027 09:30 · _Alimentos e bufê_  
+  Registro de Preços, pelo período de 1 (um) ano, podendo ser prorrogado por igual período, desde que comprovado o preço vantajoso, para futura e eventual aquisição do Grupo VIII: Ovos - ovo de galinha branco ou vermelho, destinados ao Programa de Alimentação Escolar, Colégios Estaduais Agrícolas e Fl
+- **[INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL-FUNDEPAR](https://pncp.gov.br/app/editais/22112109000153/2026/435)** (PR, Pregão - Eletrônico, PNCP) · R$ 45.460.000,00 · encerra 25/01/2027 09:30 · _Alimentos e bufê_  
+  Registro de Preços, pelo período de 1 (um) ano, podendo ser prorrogado por igual período, desde
+que comprovado o preço vantajoso, para futura e eventual aquisição do Grupo XII: Pães – pão de
+milho fatiado, pão de leite fatiado, pão de forma fatiado, pão para lanche e pão bisnaguinha tradicional,
+des
+- **[INSTITUTO PARANAENSE DE DESENVOLVIMENTO EDUCACIONAL-FUNDEPAR](https://pncp.gov.br/app/editais/22112109000153/2026/436)** (PR, Pregão - Eletrônico, PNCP) · R$ 45.460.000,00 · encerra 25/01/2027 09:30 · _Alimentos e bufê_  
+  Registro de Preços, pelo período de um ano, podendo ser prorrogado por igual período, desde
+que comprovado o preço vantajoso, para futura e eventual aquisição do Grupo XII Pães, destinados ao Programa de Alimentação Escolar, Colégios Estaduais Agrícolas e Florestal e demais estabelecimentos de ensi
+- **[MUNICIPIO DE CRUZ MACHADO](https://pncp.gov.br/app/editais/76339688000109/2026/198)** (PR, Pregão - Eletrônico, PNCP) · R$ 178.705,91 · encerra 25/01/2027 13:00 · _Alimentos e bufê_  
+  Constitui objeto desta licitação o Registro de Preço objetivando a aquisição de gêneros alimentícios, para atender as necessidades de diversas Secretarias desta municipalidade, haja vista que os referidos itens foram desertos/fracassados no pregão nº 39/2026, conforme condições e exigências estabele
+- **[MUNICIPIO DE CAMPINA GRANDE DO SUL](https://pncp.gov.br/app/editais/76105600000186/2026/339)** (PR, Pregão - Eletrônico, PNCP) · R$ 1.147.818,30 · encerra 26/01/2027 08:59 · _Alimentos e bufê_  
+  SISTEMA DE REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PERECÍVEIS E NÃO PERECÍVEIS, DESTINADOS Á ALIMENTAÇÃO DOS ALUNOS DA REDE MUNICIPAL DE ENSINO CONFORME DESCRITIVOS E QUANTITATIVOS CONSTANTES NO EDITAL E SEUS ANEXOS.
+- **[MUNICIPIO DE GUARAPUAVA](https://pncp.gov.br/app/editais/76178037000176/2026/313)** (PR, Pregão - Eletrônico, PNCP) · R$ 988.158,32 · encerra 26/01/2027 09:00 · _Construção e material elétrico_  
+  REGISTRO DE PREÇO PARA EVENTUAL AQUISIÇÃO DE ESQUADRIAS, FERRAGENS E FERRAMENTAS PARA MANUTENÇÃO PREVENTIVA, CORRETIVA E CONSERVAÇÃO PREDIAL DAS UNIDADES ESCOLARES E ADMINISTRATIVAS DA SECRETARIA  MUNICIPAL DE EDUCAÇÃO
+- **[MUNICIPIO DE PINHAO](https://pncp.gov.br/app/editais/76178011000128/2026/140)** (PR, Dispensa, PNCP) · R$ 3.276.521,65 · encerra 26/01/2027 09:30 · _Alimentos e bufê_  
+  AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DA AGRICULTURA FAMILIAR E DO EMPREENDEDOR FAMILIAR RURAL, DESTINADOS À ALIMENTAÇÃO ESCOLAR DA REDE MUNICIPAL DE ENSINO DE PINHÃO/PR, PARA O EXERCÍCIO DE 2027, CONFORME ESPECIFICAÇÕES E QUANTITATIVOS CONSTANTES DOS DOCUMENTOS QUE INSTRUEM O PROCESSO, COM FUNDAMENTO N
+- **[MUNICIPIO DE CAMPINA GRANDE DO SUL](https://pncp.gov.br/app/editais/76105600000186/2026/341)** (PR, Pregão - Eletrônico, PNCP) · R$ 304.635,00 · encerra 27/01/2027 08:59 · _Veículos e autopeças_  
+  CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE BORRACHARIA, DESTINADOS AO CONSERTO E REPARO DE PNEUS DOS VEÍCULOS, MÁQUINAS E EQUIPAMENTOS DA FROTA MUNICIPAL.
+- **[MUNICIPIO DE FLORESTA](https://pncp.gov.br/app/editais/76282706000155/2026/97)** (PR, Concorrência - Eletrônica, PNCP) · R$ 1.502.866,62 · encerra 29/01/2027 08:00 · _Construção e material elétrico_  
+  Contratação de empresa especializada do ramo da construção civil para a execução integral da obra de construção da Clínica Municipal de Fisioterapia, com área total de 186,67 m², no Município de Floresta – PR, compreendendo o fornecimento de materiais, mão de obra, equipamentos, ferramentas e todos 
+- **[MUNICIPIO DE MUNHOZ DE MELLO](https://pncp.gov.br/app/editais/75352062000161/2026/191)** (PR, Dispensa, PNCP) · R$ 76.896,00 · encerra — · _Alimentos e bufê_  
+  Aquisição de cestas básicas destinadas à concessão do benefício eventual de vulnerabilidade temporária na modalidade alimentação foi regulamentada pelo Conselho Municipal de Assistência Social, por meio da Resolução nº 001/2024, tendo como referência o Decreto Municipal nº 413/2016.
+- **[MUNICIPIO DE ESPERANCA NOVA](https://pncp.gov.br/app/editais/01612269000191/2026/76)** (PR, Dispensa, PNCP) · R$ 42.341,90 · encerra — · _Alimentos e bufê_  
+  O objeto da presente Dispensa de Licitação de licitação é a aquisição de gêneros alimentícios da Agricultura Familiar e do Empreendedor Familiar Rural, ou de suas organizações Familiares, destinado ao atendimento do Programa Nacional de Alimentação Escolar/PNAE, durante o ano letivo de 2026/2027 par
+- **[MUNICIPIO DE NOVA OLIMPIA](https://pncp.gov.br/app/editais/75799577000104/2026/152)** (PR, Dispensa, PNCP) · R$ 32.572,80 · encerra — · _Limpeza, uso pessoal e outros_  
+  Contratação de empresa especializada para o fornecimento de relógios de ponto eletrônicos, destinados ao registro e controle da jornada de trabalho dos servidores públicos municipais, visando atender às necessidades de todas as Secretarias da Prefeitura Municipal de Nova Olímpia – PR.
+- **[ALVORADA DO SUL CAMARA MUNICIPAL](https://pncp.gov.br/app/editais/78009354000194/2026/8)** (PR, Dispensa, PNCP) · R$ 21.506,03 · encerra — · _Limpeza, uso pessoal e outros_  
+  Aquisição de materiais de copa, cozinha e limpeza, em 36 itens, conforme as especificações e quantidades do Termo de Referência (Anexo I).
+- **[MUNICIPIO DE PALOTINA](https://pncp.gov.br/app/editais/76208487000164/2026/415)** (PR, Dispensa, PNCP) · R$ 17.604,60 · encerra — · _Construção e material elétrico_  
+  AQUISIÇÃO EMERGENCIAL DE MATERIAIS ELÉTRICOS PARA REESTRUTURAÇÃO DO PADRÃO DE ENTRADA DE ENERGIA DO CMEI GIRASSOL, CONFORME CONDIÇÕES, QUANTIDADES E EXIGÊNCIAS ESTABELECIDAS NESTE INSTRUMENTO, A PEDIDO DA SECRETARIA MUNICIPAL DE EDUCAÇÃO E CULTURA. VALOR ESTIMADO: R$ 17.604,60 (DEZESSETE MIL, SEISCE
+- **[MUNICIPIO DE NOVA AURORA](https://pncp.gov.br/app/editais/76208859000152/2026/197)** (PR, Dispensa, PNCP) · R$ 13.811,51 · encerra — · _Alimentos e bufê_  
+  O Programa Nacional de Alimentação Escolar (PNAE) destinados à compra de alimentos diretamente da agricultura familiar e do empreendedor familiar rural. Determina a
+obrigação legal de realizar ao menos 45% das contratações de alimentos da agricultura familiar.
+- **[SERVICO AUTONOMO DE AGUA E ESGOTO](https://pncp.gov.br/app/editais/76878669000142/2026/89)** (PR, Dispensa, PNCP) · R$ 10.339,75 · encerra — · _Eletrônicos e eletrodomésticos_  
+  Contratação de empresa para fornecimento de capas e películas protetoras, com aplicação inclusa, destinadas aos aparelhos celulares corporativos utilizados pelo Serviço Autônomo de Água e Esgoto - SAAE.
+- **[MUNICIPIO DE NOVA AURORA](https://pncp.gov.br/app/editais/76208859000152/2026/196)** (PR, Dispensa, PNCP) · R$ 8.953,25 · encerra — · _Alimentos e bufê_  
+  O Programa Nacional de Alimentação Escolar (PNAE) destinados à compra de alimentos diretamente da agricultura familiar e do empreendedor familiar rural. Determina a
+obrigação legal de realizar ao menos 45% das contratações de alimentos da agricultura familiar.
+- **[MUNICIPIO DE RIO BRANCO DO SUL](https://pncp.gov.br/app/editais/76105576000185/2026/216)** (PR, Dispensa, PNCP) · R$ 7.980,00 · encerra — · _Limpeza, uso pessoal e outros_  
+  A presente contratação tem por finalidade a aquisição de Sistema de Monitoramento Contínuo de Glicose (CGM), composto por sensores descartáveis e leitor portátil compatível, destinado ao uso da adolescente acolhida na Unidade de Acolhimento Institucional - Lar Primavera, no município de Rio Branco d
+- **[MUNICIPIO DE CAMPO MOURAO](https://pncp.gov.br/app/editais/75904524000106/2026/502)** (PR, Dispensa, PNCP) · R$ 6.800,00 · encerra — · _Veículos e autopeças_  
+  AQUISIÇÃO DE PLACAS DE VEÍCULOS, MOTOCICLETAS E MOTONETAS E AFINS PARA ADEQUAÇÃO DE VEÍCULOS DAS SECRETARIAS MUNICIPAIS.
+- **[MUNICIPIO DE MANDAGUARI](https://pncp.gov.br/app/editais/76285345000109/2026/351)** (PR, Dispensa, PNCP) · R$ 1.341,76 · encerra — · _Construção e material elétrico_  
+  CONTRATAÇÃO DE PESSOA JURÍDICA PARA AQUISIÇÃO DE MATERIAIS ELETRICOS, CONTATOR E RELÉ DE SOBRECARGA PARA ATENDIMENTO DA SECRETARIA DE MEIO AMBIENTE
+- **[AGENCIA DE FOMENTO ECONOMICO DE PONTA GROSSA - AFEPON](https://pncp.gov.br/app/editais/03406339000180/2026/3)** (PR, Dispensa, PNCP) · R$ 1.095,30 · encerra — · _Eletrônicos e eletrodomésticos_  
+  Aquisição de cabos de áudio e vídeo (HDMI e P10/XLR), distribuidor de sinal (Splitter HDMI 1x4) e adaptadores/conectores diversos, destinados a atender às demandas de conexão, transmissão de som e imagem e adequação de infraestrutura audiovisual da Estação HUB de Inovação, vinculada à Agência de Ino
+- **[MUNICIPIO DE UMUARAMA](https://pncp.gov.br/app/editais/76247378000156/2026/240)** (PR, Dispensa, PNCP) · — · encerra — · _Alimentos e bufê_  
+  Contratação de empresa para fornecimento de 02 (dois), aparelhos de ar condicionado de 12000 Btus e serviço de instalação de sistema de ar condicionado nas Vans utilizadas para o transporte de produtos hortifrutigranjeiros destinados à alimentação escolar, no Município de Umuarama-PR.
+- **[MUNICIPIO DE UMUARAMA](https://pncp.gov.br/app/editais/76247378000156/2026/241)** (PR, Dispensa, PNCP) · — · encerra — · _Eletrônicos e eletrodomésticos_  
+  Aquisição de 06 (seis) aparelhos celulares do tipo smartphone, novos, de primeiro uso, acompanhados dos respectivos acessórios e garantia mínima de 12 (doze) meses, conforme especificações técnicas estabelecidas, destinados à utilização pelos operadores dos maquinários vinculados ao Programa Porteir
+- **[MUNICIPIO DE NOVO CABRAIS](https://pncp.gov.br/app/editais/01601856000185/2026/315)** (RS, Dispensa, PNCP) · R$ 4.600,00 · encerra 18/12/2026 23:59 · _Veículos e autopeças_  
+  Aquisicao de 04  quatro  pneus automotivos destinados a Camioneta Ford Ranger XLS CS2 25  placa IUV 6677  chassi n  8AFAR20F2DJ125987  ano modelo 2013  pertencente a frota da Secretaria Municipal de Agricultura  visando garantir as condicoes adequadas de seguranca  conservacao e funcionamento do vei
+- **[FUNDACAO DE PROTECAO ESPECIAL DO RIO GRANDE DO SUL](https://pncp.gov.br/app/editais/05110425000177/2026/69)** (RS, Dispensa, PNCP) · R$ 21.394,10 · encerra 21/12/2026 13:30 · _Construção e material elétrico_  
+  Contratação de empresa especializada para execução de serviços de
+manutenção corretiva no telhado do prédio da sede administrativa do
+NAR LESTE, situado na Rua Silveiro nº 572, Bairro Menino Deus,
+Porto Alegre/ RS, com fornecimento de materiais, mão de obra,
+equipamentos, ferramentas, transporte
+- **[FUNDACAO DE PROTECAO ESPECIAL DO RIO GRANDE DO SUL](https://pncp.gov.br/app/editais/05110425000177/2026/68)** (RS, Dispensa, PNCP) · R$ 10.587,00 · encerra 21/12/2026 13:30 · _Limpeza, uso pessoal e outros_  
+  AQUISIÇÃO DE BENS DA(S) FAMÍLIA(S):
+0360-UTENSILIOS E MATERIAIS DESCARTAVEIS P/COPA/COZINHA;0380-EQUIPAMENTOS/MATERIAIS P/LIMPEZA/HIGIENE (USO GERAL);0870-EQUIPAMENTOS/MATERIAIS MEDICO-HOSPITALARES/ENFERMAGEM;
+- **[MUNICIPIO DE CAPAO DA CANOA](https://pncp.gov.br/app/editais/90836693000140/2026/955)** (RS, Dispensa, PNCP) · R$ 28.160,00 · encerra 21/12/2026 17:00 · _Limpeza, uso pessoal e outros_  
+  Aquisição emergencial de copos descartáveis para a Secretaria de Saúde.
+- **[COMANDO DO EXERCITO](https://pncp.gov.br/app/editais/00394452000103/2026/24727)** (RS, Pregão - Eletrônico, PNCP) · R$ 14.431.801,87 · encerra 29/12/2026 10:00 · _Alimentos e bufê_  
+  Aquisição de hortifrutigranjeiros
+- **[MUNICIPIO DE TRES PASSOS](https://pncp.gov.br/app/editais/87613188000121/2026/384)** (RS, Pregão - Eletrônico, PNCP) · R$ 484.148,00 · encerra 30/12/2026 08:10 · _Alimentos e bufê_  
+  REGISTRO DE PREÇOS PARA EVENTUAL E FUTURA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA ATENDER A DEMANDA DA ALIMENTAÇÃO ESCOLAR OFERTADO AOS ALUNOS DA REDE MUNICIPAL DE ENSINO, BEM COMO CUMPRIMENTO DE CONVÊNIO COM AS ENTIDADES FILANTRÓPICAS DE ENSINO DO MUNICÍPIO E PARA AS DEMAIS SECRETARIAS, CONFORME NAT
+
+…e mais 846. Veja o CSV do dia na pasta resultados.
