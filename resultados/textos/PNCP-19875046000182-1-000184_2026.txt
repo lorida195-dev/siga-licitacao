@@ -1,0 +1,2787 @@
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+PREGÃO ELETRÔNICO N.º: 086/2026.
+REGISTRO DE PREÇOS N.º: 042/2026.
+PROCESSO DE COMPRA N.º: 305/2026.
+ÓRGÃOS REQUISITANTES: SECRETARIA DE GOVERNANÇA EDUCACIONAL E CULTURA; SECRETARIA DE
+GOVERNANÇA DE OBRAS E SERVIÇOS URBANOS; SECRETARIA DE GOVERANANÇA DE GESTÃO E
+TRANSPARÊNCIA; SECRETARIA DE GOVERNANÇA DE ASSISTÊNCIA SOCIAL; SECRETARIA DE
+GOVERNANÇA DA SÁUDE.
+
+AS PROPOSTAS DEVERÃO SER COTADAS EM CONFORMIDADE AO CONTIDO NO ANEXO II – ESPECIFICAÇÃO
+DO PEDIDO
+PREÂMBULO
+A Prefeitura Municipal de Coronel Fabriciano, inscrita no Cadastro Nacional de Pessoa Jurídica – CNPJ sob o n.º.
+19.875.046/0001-82, representado pelo Prefeito Municipal, Senhor SADI LUCCA, e através do Agente de Contratação
+Andreia Barros Pereira, designado pela Portaria 0.462 de 15 de Abril de 2025, levam ao conhecimento dos
+interessados que fará realizar licitação na modalidade PREGÃO, na forma ELETRÔNICA, ao critério de julgamento de
+MENOR PREÇO POR LOTE, ao modo de disputa ABERTO.
+O Procedimento Licitatório obedecerá às disposições finais: Lei nº 14.133, de 1º de abril de 2021, Lei Complementar nº
+123/2006, com as respectivas alterações posteriores, Lei Complementar 147, de 07 de agosto de 2014, Decreto Federal
+n° 11.462 de 31 de Março de 2023.
+LOCAL: AMM Licita - https://ammlicita.org.br/.
+AGENTE DE CONTRATAÇÃO: Andreia Barros Pereira.
+EQUIPE DE APOIO: Paulo Valadares, José Cláudio Madureira Lage.
+REFERÊNCIA DE TEMPO: Para todas as referências de tempo mencionadas neste Edital será observado o horário de
+Brasília (DF).
+DATA LIMITE DE ACOLHIMENTO DAS PROPOSTAS: 13/01/2027 até ás 12h59min.
+ABERTURA DA SESSÃO PÚBLICA: 13/01/2027 ás 13h00min.
+1 – OBJETO
+1.1. Registro de Preços para futura e eventual aquisição de uniformes institucionais destinados aos Vigilantes
+Patrimoniais e Auxiliares de Serviços da Educação, vinculados ao Departamento de Guarda e Vigilância
+Patrimonial da Prefeitura Municipal de Coronel Fabriciano/MG, tendo como fonte de receita, Recursos não
+Vinculados de Impostos.
+1.2. Constituem anexos deste instrumento convocatório:
+Anexo I – Termo de Referência;
+Anexo II – Planilha de Formação de Preços;
+Anexo III – Minuta de Ata de Registro de Preços.
+2 – DOS PEDIDOS DE ESCLARECIMENTOS E DA IMPUGNAÇÃO DO ATO CONVOCATÓRIO
+2.1. DOS PEDIDOS DE ESCLARECIMENTOS:
+2.1.1. Os pedidos de esclarecimentos referentes ao processo licitatório serão enviados ao Agente de Contratação, até
+três dias úteis anteriores à data fixada para abertura da sessão pública, ficando o Agente de Contratação responsável
+por disponibilizar resposta aos pedidos de esclarecimentos no prazo de dois dias úteis, contado da data de recebimento
+do pedido, podendo o mesmo requisitar subsídios formais aos responsáveis pela elaboração do edital e dos anexos.
+2.2. DA IMPUGNAÇÃO DO EDITAL:
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+1
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+2.2.1. Qualquer pessoa poderá impugnar os termos do edital do pregão, até três dias úteis anteriores à data fixada para
+abertura da sessão pública.
+2.2.2. A impugnação não possui efeito suspensivo e caberá ao Agente de Contratação, auxiliado pelos responsáveis
+pela elaboração do edital e dos anexos, decidir sobre a impugnação no prazo de dois dias úteis, contado da data de
+recebimento da impugnação.
+2.2.3. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pelo Agente de
+Contratação, nos autos do processo de licitação.
+2.2.4. Acolhida a impugnação contra o edital, será definida e publicada nova data para realização do certame.
+2.3. Os pedidos de esclarecimentos e as impugnações deverão ser enviados por meio da plataforma AMM Licita
+- https://ammlicita.org.br/. No site citado serão disponibilizadas, além das respostas, outras informações que
+o(a) Agente de Contratação julgar importantes, razão pela qual os interessados devem consultar o site com
+frequência.
+3 - DAS CONDIÇÕES DE PARTICIPAÇÃO
+3.1. Poderão participar desta licitação, pessoas jurídicas do ramo pertinente e compatível com o objeto licitado,
+previamente cadastradas na Plataforma de Licitações AMM Licita - https://ammlicita.org.br/.
+3.2. Não poderão participar deste Pregão:
+a) Empresa suspensa de participar de licitação e impedida de contratar com o município, durante o prazo da sanção
+aplicada;
+b) Empresa declarada inidônea para licitar ou contratar com a Administração Pública, enquanto perdurarem os motivos
+determinantes da punição ou até que seja promovida sua reabilitação;
+c) Empresa impedida de licitar e contratar com o município, durante o prazo da sanção aplicada;
+d) Quaisquer interessados enquadrados nas vedações previstas no art. 14º da Lei n.º 14.133/2021;
+e) Sociedade estrangeira não autorizada a funcionar no País;
+f) Empresa cujo estatuto ou contrato social não seja pertinente e compatível com o objeto deste Pregão;
+g) Sociedades integrantes de um mesmo grupo econômico, assim entendidas aquelas que tenham diretores, sócios ou
+representantes legais comuns, ou que utilizem recursos materiais, tecnológicos ou humanos em comum, exceto se
+demonstrado que não agem representando interesse econômico em comum.
+3.3. A observância das vedações supracitadas é de inteira responsabilidade da licitante que, pelo descumprimento, se
+sujeita às penalidades cabíveis.
+4 – DO CREDENCIAMENTO
+4.1. O Pregão Eletrônico será realizado em sessão pública, por meio da internet, mediante condições de segurança
+(criptografia e autenticação) em todas as suas fases.
+4.2 . Para acesso ao sistema eletrônico, os interessados na participação do Pregão Eletrônico deverão dispor de chave
+de identificação e senha pessoal (intransferíveis), obtidas através do sítio da Plataforma de Licitações AMM Licita https://ammlicita.org.br/.
+4.3 . É de exclusiva responsabilidade do usuário o sigilo da senha, bem como, seu uso em qualquer transação efetuada
+diretamente ou por seu representante, não cabendo ao provedor do sistema ou ao órgão promotor da licitação, a
+responsabilidade por eventuais danos decorrentes do uso indevido do acesso.
+4.4 . O credenciamento do licitante e de seu representante legal junto ao sistema eletrônico implica a responsabilidade
+legal pelos atos praticados e a presunção de capacidade técnica para a realização das transações inerentes ao pregão
+eletrônico.
+4.5 . A participação no Pregão Eletrônico se dará por meio da digitação da senha pessoal do credenciado e subsequente
+encaminhamento da proposta de preços e documentos de habilitação, exclusivamente por meio do sistema eletrônico,
+observando data e horário limite estabelecido.
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+2
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+4.6 . O encaminhamento da proposta pressupõe o pleno conhecimento e atendimento às exigências de habilitação
+previstas neste Edital.
+4.7 . O licitante declarará, em campo próprio do sistema, o cumprimento dos requisitos para a habilitação e a
+conformidade de sua proposta com as exigências do Edital e outras declarações.
+a) Declaro que não possuo, em minha cadeia produtiva, empregados executando trabalho degradante ou forçado,
+observando o disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal/88.
+b) Declaro para fins do disposto no inciso VI do art. 68, da Lei nº 14.133/21, que não emprego menor de 18 (dezoito)
+anos em trabalho noturno, perigoso ou insalubre e não emprego menor de 16 (dezesseis) anos, salvo menor, a partir
+dos 14 (quatorze) anos, na condição de aprendiz, nos termos do inciso XXXIII, do art. 7º, da Constituição Federal/88.
+c) Declaro que estou ciente do edital e concordo com as condições locais para o cumprimento das obrigações objeto da
+licitação, conforme o art. 67, inciso VI, da Lei Federal nº 14.133/21;
+d) Declaro que minha proposta econômica compreendem a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções
+coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega da proposta, conforme art.
+63, §1º, da Lei Federal nº 14.133/21.
+e) Declaro que a proposta apresentada para essa licitação está em conformidade com as exigências do instrumento
+convocatório e me responsabilizo pela veracidade e autenticidade dos documentos apresentados.
+f) Declaro que cumpro as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência
+Social, previstas em lei e em outras normas específicas, conforme art. 63, inciso IV, da Lei Federal nº 14.133/21.
+g) Declaro que atendo aos requisitos de habilitação, conforme disposto no art. 63, inciso I, da Lei Federal nº 14.133/21.
+h) Declaro que não incorro nas condições impeditivas do art. 14 da Lei Federal nº 14.133/21.
+f) Declaro que estou ciente e concordo com as condições contidas no edital e seus anexos, cumpro plenamente os
+requisitos de habilitação definidos no edital e que até a presente data inexistem fatos impeditivos para a minha
+habilitação, ciente da obrigatoriedade de declarar ocorrências posterior.
+4.8. A declaração falsa relativa ao cumprimento de qualquer condição sujeitará o licitante às sanções previstas em lei e
+neste Edital.
+5 - DO ENVIO DAS PROPOSTAS E DOCUMENTOS DE HABILITAÇÃO
+5.1. Após a divulgação do Edital, os licitantes encaminharão, exclusivamente por meio do sistema, a proposta
+de preço com a descrição do objeto ofertado e o preço, concomitantemente com os documentos de habilitação
+exigidos no Edital, até a data e o horário estabelecidos para o acolhimento das propostas.
+5.1.1. Cumpre informar que a verificação das condições de habilitação se dará sem prejuízo do disposto pelo art.
+63, II da Lei n.º 14.133/21.
+5.1.1. Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a proposta e os documentos de
+habilitação inseridos no sistema.
+5.1.1.1. Se houver necessidade de apresentação de documentos complementares após a abertura da sessão, o envio
+será feito em formato digital, via sistema, no prazo de 02 (duas) horas úteis, contados após solicitação, salvo fixação de
+prazo distinto dado pelo Agente de Contratação.
+5.1.2. As Microempresas e Empresas de Pequeno Porte deverão encaminhar a documentação de habilitação, ainda que
+haja alguma restrição de regularidade fiscal e trabalhista, nos termos do art. 43, § 1º da LC nº 123, de 2006.
+5.2. Os documentos que compõem a proposta e a habilitação do licitante melhor classificado somente serão
+disponibilizados para avaliação do (a) Agente de Contratação e para acesso público após o encerramento do envio de
+lances.
+5.3. Após a abertura da sessão pública não caberá desistência da proposta ofertada.
+5.3.1. As propostas de preços são irretratáveis, não se admitindo retificações ou alterações nos preços e nas condições
+estabelecidas.
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+3
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+5.4. A APRESENTAÇÃO DAS PROPOSTAS IMPLICA OBRIGATORIEDADE DO CUMPRIMENTO DAS
+DISPOSIÇÕES NELAS CONTIDAS, EM CONFORMIDADE COM O QUE DISPÕE A PLANILHA DE FORMAÇÃO DE
+PREÇOS – ANEXO II DESTE INSTRUMENTO CONVOCATÓRIO, ASSUMINDO O PROPONENTE O COMPROMISSO
+DE EXECUTAR O OBJETO LICITADO NOS SEUS TERMOS, BEM COMO DE FORNECER OS MATERIAIS,
+EQUIPAMENTOS, FERRAMENTAS E UTENSÍLIOS NECESSÁRIOS, EM QUANTIDADES E QUALIDADES
+ADEQUADAS À PERFEITA EXECUÇÃO CONTRATUAL, PROMOVENDO, QUANDO REQUERIDO, SUA
+SUBSTITUIÇÃO.
+6 – DA CONFORMIDADE DAS PROPOSTAS
+6.1. A licitante deverá consignar, na forma expressa no sistema eletrônico, o valor total ofertado para o item, já
+considerados e inclusos todos os tributos, fretes, tarifas e demais despesas decorrentes da execução do objeto.
+6.2. O licitante deverá promover no sistema o preenchimento dos seguintes campos:
+6.2.1. O valor unitário e total;
+6.2.2. O preço deverá ser expresso em moeda corrente nacional, admitindo-se após a vírgula somente 02 (duas) casas
+decimais, discriminado em algarismo arábico, considerando inclusos no preço os valores dos impostos, taxas,
+transporte, seguro, carga e descarga, encargos trabalhistas, sociais, sindicais, remunerações, e outras despesas, se
+houver.
+6.2.3. Descrição detalhada do objeto, conforme Anexo II – Planilha de Formação de Preços indicando no que for
+aplicável: marca e modelo, número de série, prazo de validade ou garantia, número de registro ou inscrição do bem no
+órgão competente.
+6.3. É expressamente vedada à identificação do proponente no registro das propostas, importando na desclassificação
+da proposta, sem prejuízo das sanções previstas nesse Edital, salvo quando se tratar de marca e fabricante, ocasião em
+que será divulgado pelo sistema somente após o encerramento da fase de lances.
+6.4. Qualquer elemento que possa identificar a licitante importa desclassificação da proposta, sem prejuízo das sanções
+previstas nesse Edital.
+6.5. As propostas terão validade mínima de 60 (sessenta) dias, contados da data de abertura da sessão pública
+estabelecida no preâmbulo deste Edital.
+6.6. O(a) Agente de Contratação verificará as propostas apresentadas e desclassificará aquelas que não estejam em
+conformidade com os requisitos estabelecidos no edital.
+6.6.1. A desclassificação da proposta será fundamentada e registrada no sistema, acompanhado em tempo real por
+todos os participantes.
+6.7. O sistema ordenará automaticamente as propostas classificadas pelo(a) Agente de Contratação.
+6.8. Somente as propostas classificadas pelo(a) Agente de Contratação participarão da etapa de envio de lances.
+7 – DA FASE COMPETITIVA
+Obs.: O critério de julgamento empregado na seleção da proposta mais vantajosa para a administração será o
+de MENOR PREÇO POR LOTE.
+7.1. Classificadas as propostas, o(a) Agente de Contratação dará início à fase competitiva, oportunidade em que os
+licitantes poderão encaminhar lances exclusivamente por meio do sistema eletrônico.
+7.1.1. O licitante será imediatamente informado do recebimento do lance e do valor consignado no registro.
+7.1.2. Os licitantes poderão oferecer lances sucessivos, observados o horário fixado para abertura da sessão pública e
+as regras estabelecidas neste Edital.
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+4
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+7.1.3. O licitante somente poderá oferecer valor inferior ao último lance por ele ofertado e registrado pelo sistema,
+observado, o intervalo mínimo de diferença de valor de R$ 50,00 (cinquenta) reais, que incidirá tanto em relação aos
+lances intermediários quanto em relação ao lance que cobrir a melhor oferta.
+7.1.4. Não serão aceitos dois ou mais lances iguais e prevalecerá aquele que for recebido e registrado primeiro.
+7.1.5. Durante a sessão pública, os licitantes serão informados, em tempo real, do valor do menor lance registrado,
+vedada a identificação do licitante.
+7.2. O sistema disponibilizará campo próprio para troca de mensagens entre a Agente de Contratação e os licitantes.
+7.3. Será adotado para o envio de lances no pregão eletrônico o modo de disputa ABERTO, em que os licitantes
+apresentarão lances públicos e sucessivos, com prorrogações.
+7.3.1. A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será prorrogada automaticamente
+pelo sistema quando houver lance ofertado nos últimos dois minutos do período de duração da sessão pública.
+7.3.2. A prorrogação automática da etapa de lances, de que trata o item anterior, será de dois minutos e ocorrerá
+sucessivamente sempre que houver lances enviados nesse período de prorrogação, inclusive no caso de lances
+intermediários.
+7.3.3. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública encerrar-se-á
+automaticamente.
+7.3.4. Encerrada a fase competitiva sem que haja a prorrogação automática pelo sistema, poderá a Agente de
+Contratação, assessorado pela equipe de apoio, justificadamente, admitir o reinício da sessão pública de lances, em prol
+da consecução do melhor preço.
+7.3.5. Na hipótese de o sistema eletrônico desconectar para a Agente de Contratação no decorrer da etapa de envio de
+lances da sessão pública e permanecer acessível aos licitantes, os lances continuarão sendo recebidos, sem prejuízo
+dos atos realizados.
+7.3.6. Quando a desconexão do sistema eletrônico para a Agente de Contratação persistir por tempo superior a dez
+minutos, a sessão pública será suspensa e reiniciada somente decorridas vinte e quatro horas após a comunicação do
+fato aos participantes, no sítio eletrônico utilizado para divulgação.
+7.4. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+7.5. Em relação a itens não exclusivos para participação de microempresas e empresas de pequeno porte, uma vez
+encerrada a etapa de lances, será efetivada a verificação automática, junto à Receita Federal, do porte da entidade
+empresarial. O sistema identificará em coluna própria as microempresas e empresas de pequeno porte participantes,
+procedendo à comparação com os valores da primeira colocada, se esta for empresa de maior porte, assim como das
+demais classificadas, para o fim de aplicar-se o disposto nos arts. 44 e 45 da LC nº 123, de 2006, regulamentada pelo
+Decreto nº 8.538, de 2015.
+7.5.1. Nessas condições, as propostas de microempresas e empresas de pequeno porte que se encontrarem na faixa de
+até 5% (cinco por cento) acima da melhor proposta, ou melhor, lance serão consideradas empatadas com a primeira
+colocada.
+7.5.2. A melhor classificada nos termos do item anterior terá o direito de encaminhar uma última oferta para desempate,
+obrigatoriamente em valor inferior ao da primeira colocada, no prazo de 5 (cinco) minutos controlados pelo sistema,
+contados após a comunicação automática para tanto.
+7.5.3. Caso a microempresa ou a empresa de pequeno porte melhor classificada desista ou não se manifeste no prazo
+estabelecido, serão convocadas as demais licitantes microempresa e empresa de pequeno porte que se encontrem
+naquele intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício do mesmo direito, no prazo
+estabelecido no subitem anterior.
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+5
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+7.5.4. No caso de equivalência dos valores apresentados pelas microempresas e empresas de pequeno porte que se
+encontrem nos intervalos estabelecidos nos subitens anteriores, será realizado sorteio entre elas para que se identifique
+aquela que primeiro poderá apresentar melhor oferta.
+7.5.5. Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre lances finais da fase fechada
+quando adotado o modo de disputa aberto e fechado.
+8 – DOS CRITÉRIOS DE DESEMPATE
+8.1. Após a etapa de envio de lances, haverá a aplicação dos critérios de desempate previstos nos art. 44 e art. 45 da
+Lei Complementar nº 123, de 14 de dezembro de 2006, seguido da aplicação do critério estabelecido do art. 60 da Lei nº
+14.133, de 2021, se não houver licitante que atenda à primeira hipótese.
+8.2. Os critérios de desempate serão aplicados nos termos do subitem 8.1., caso não haja envio de lances após o início
+da fase competitiva.
+8.3. Na hipótese de persistir o empate, a proposta vencedora será sorteada pelo sistema eletrônico dentre as propostas
+empatadas.
+9 – DA NEGOCIAÇÃO E DO JULGAMENTO DA PROPOSTA
+9.1. Encerrada a etapa de envio de lances da sessão pública, a Agente de Contratação encaminhará, pelo sistema
+eletrônico, contraproposta ao licitante que tenha apresentado o melhor preço, para que seja obtida melhor proposta,
+vedada a negociação em condições diferentes das previstas no edital.
+9.1.1. A negociação será realizada por meio do sistema e poderá ser acompanhada pelos demais licitantes.
+9.1.2. SE solicitado pelo Agente de Contratação, a Licitante Vencedora da Fase Competitiva que trata o item 7,
+deste edital, terá o prazo máximo de até 2 (duas) horas, para envio da proposta, via sistema em formato digital,
+adequada ao último lance ofertado após a negociação de que trata o subitem 9.1.
+9.1.3. A Proposta de Preços final adequada ao ultimo lance proposto, deverá ser apresentada conforme o Anexo II Planilha de Formação de Preços, deste Edital devidamente preenchido, datado e assinado na última folha por diretor,
+sócio ou representante legal da proponente.
+9.1.4. NA PLANILHA ADEQUADA AO ÚLTIMO LANCE OFERTADO, NÃO PODERÁ SER OFERTADO PREÇO
+SUPERIOR AO DA MÉDIA ESTIPULADA PELO MUNICÍPIO, CONSOANTE PREÇOS CONTIDOS EM CADA UM DOS
+ITENS QUE COMPÕEM OS LOTES DA PLANILHA DE FORMAÇÃO DE PREÇOS - ANEXO II, DO EDITAL DE
+CONVOCAÇÃO.
+9.2. Encerrada a etapa de negociação, a Agente de Contratação examinará a proposta classificada em primeiro lugar
+quanto à adequação ao objeto e à compatibilidade do preço e verificará a habilitação do licitante.
+10 - DA HABILITAÇÃO E DOS PROCEDIMENTOS DE VERIFICAÇÃO
+10.1.1. RELATIVOS À HABILITAÇÃO JURÍDICA:
+a) Cópia da cédula de identidade ou outro documento oficial de identificação com fotografia, do representante legal
+(diretor, sócio ou superintendente) da empresa ou firma licitante, caso não haja procurador legalmente constituído, nos
+termos do subitem seguinte;
+b) Instrumento público de procuração, emitido por Cartório competente, ou Instrumento de mandato particular, assinada
+pelo sócio, proprietário, dirigente ou assemelhado da empresa licitante, que comprovem poderes para que a pessoa
+credenciada possa manifestar-se em seu nome em qualquer fase desta licitação com firma reconhecida em cartório,
+acompanhado de cópia da cédula de identidade ou outro documento oficial de identificação com fotografia do outorgado.
+Neste ato, será examinado por meio do contrato/estatuto social ou procuração, se o outorgante tem poderes para fazêlo. O atendimento a este subitem suprime a exigência da alínea “a”, e vice-versa;
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+6
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+c) Registro Comercial no caso de empresa individual, Certificado de Condição de Microempreendedor Individual, no
+caso de MEI, Estatuto ou Contrato Social da Empresa e Última Alteração Contratual ou Contrato Consolidado, em se
+tratando de sociedades comerciais. No caso de sociedades por ações, acompanhado de documentos de eleição de seus
+administradores. O objetivo social tem que estar condizente com o objeto da licitação;
+d) no caso de sociedades civis, inscrição do ato constitutivo, acompanhada de prova de diretoria em exercício;
+e) decreto de autorização, em se tratando de empresa ou sociedade estrangeira em funcionamento no País, e ato de
+registro ou autorização para funcionamento expedido pelo Órgão competente, quando a atividade assim o exigir.
+10.1.2. RELATIVOS À REGULARIDADE FISCAL E TRABALHISTA:
+a) Prova de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ);
+b) Prova de regularidade relativa ao Fundo de Garantia por Tempo de Serviço - FGTS, emitida pela Caixa Econômica
+Federal;
+c) Prova de regularidade fiscal perante a Fazenda Nacional, expedida conjuntamente pela Secretaria da Receita Federal
+do Brasil (RFB) e pela Procuradoria Geral da Fazenda Nacional (PGFN), abrangendo inclusive as contribuições
+previdenciárias e de terceiros (Prova de regularidade relativa à seguridade social);
+d) Prova de Regularidade com a Fazenda Estadual;
+e) Prova de Regularidade com a Fazenda Municipal sede da empresa participante;
+f) Certidão Negativa de Débitos Trabalhistas (CNDT), emitida pela Justiça do Trabalho ou comprovação de regularidade
+perante a Justiça do Trabalho através da Certidão Positiva com efeitos de Negativa. A certidão deverá ser emitida em
+caráter Nacional;
+10.1.3. RELATIVA À QUALIFICAÇÃO ECONÔMICO-FINANCEIRA:
+a) Certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do licitante;
+ou
+a.1) admite-se a participação, de empresas em recuperação judicial, desde que amparadas em certidão emitida pela
+instância judicial competente afirmando que a interessada está apta econômica e financeiramente a participar de
+procedimento licitatório.
+10.2. Na hipótese da necessidade de envio de documentos complementares, os mesmos deverão ser apresentados em
+formato digital via sistema, no prazo de até 02 (duas) horas, após solicitação do(a) Agente de Contratação(a) no sistema
+eletrônico.
+OBS.: Todos os documentos apresentados para habilitação deverão estar: se a licitante for a matriz, todos os
+documentos deverão estar em nome e com CNPJ da matriz; se a licitante for a filial, todos os documentos
+deverão estar em nome e com CNPJ da filial, exceto aqueles documentos que, pela própria natureza,
+comprovadamente, forem emitidos somente em nome da matriz.
+10.2. Na hipótese da necessidade de envio de documentos complementares, os mesmos deverão ser apresentados em
+formato digital via sistema, no prazo de 02 (duas) horas, após solicitação no sistema eletrônico, salvo fixação de prazo
+distinto dado pelo Agente de Contratação.
+10.3. A verificação pelo órgão ou entidade promotora do certame nos sítios eletrônicos oficiais de órgãos e entidades
+emissores de certidões constitui meio legal de prova, para fins de habilitação.
+10.3.1. Cumpre informar que a verificação das condições de habilitação se dará sem prejuízo do disposto pelo
+art. 63, II da Lei n.º 14.133/21.
+10.4. Na hipótese de a proposta vencedora não for aceitável ou o licitante não atender às exigências para habilitação, a
+Agente de Contratação examinará a proposta subsequente e assim sucessivamente, na ordem de classificação, até a
+apuração de uma proposta que atenda ao edital.
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+7
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+10.4.1. A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte será
+exigida nos termos do disposto no art. 4º do Decreto nº 8.538, de 6 de outubro de 2015.
+10.5. Constatado o atendimento às exigências estabelecidas no edital, o licitante será declarado vencedor.
+10.6. Da sessão, o sistema gerará ata circunstanciada, na qual estarão registrados todos os atos do procedimento e as
+ocorrências relevantes.
+10.7. Após a habilitação, poderá o licitante ser desqualificado por motivo relacionado com a capacidade jurídica,
+regularidade fiscal, qualificação econômico-financeira, qualificação técnica e/ou inidoneidade, em razão de fatos
+supervenientes ou somente conhecidos após o julgamento.
+10.1.4. RELATIVA À QUALIFICAÇÃO TÉCNICA:
+a) Deverá apresentar documentação técnica em conformidade ao Item 7 do Termo de Referência, Anexo I deste Edital.
+10.2. Na hipótese da necessidade de envio de documentos complementares, os mesmos deverão ser apresentados em
+formato digital via sistema, no prazo de até 02 (duas) horas, após solicitação do(a) Agente de Contratação(a) no sistema
+eletrônico.
+10.3. A verificação pelo órgão ou entidade promotora do certame nos sítios eletrônicos oficiais de órgãos e entidades
+emissores de certidões constitui meio legal de prova, para fins de habilitação.
+10.3.1. Cumpre informar que a verificação das condições de habilitação se dará sem prejuízo do disposto pelo art. 63, II
+da Lei n.º 14.133/21.
+10.4. Na hipótese de a proposta vencedora não for aceitável ou o licitante não atender às exigências para habilitação, a
+Agente de Contratação examinará a proposta subsequente e assim sucessivamente, na ordem de classificação, até a
+apuração de uma proposta que atenda ao edital.
+10.4.1. A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno porte será
+exigida nos termos do disposto no art. 4º do Decreto nº 8.538, de 6 de outubro de 2015.
+10.5. Constatado o atendimento às exigências estabelecidas no edital, o licitante será declarado vencedor.
+10.6. Da sessão, o sistema gerará ata circunstanciada, na qual estarão registrados todos os atos do procedimento e as
+ocorrências relevantes.
+10.7. Após a habilitação, poderá o licitante ser desqualificado por motivo relacionado com a capacidade jurídica,
+regularidade fiscal, qualificação econômico-financeira, qualificação técnica e/ou inidoneidade, em razão de fatos
+supervenientes ou somente conhecidos após o julgamento.
+11 - DO RECURSO
+11.1. Declarado o vencedor e decorrida a fase de regularização fiscal e trabalhista da licitante qualificada como
+microempresa ou empresa de pequeno porte, se for o caso, será concedido o prazo de no mínimo trinta minutos, para
+que qualquer licitante manifeste a intenção de recorrer, de forma motivada, isto é, indicando contra qual(is) decisão(ões)
+pretende recorrer e por quais motivos, em campo próprio do sistema.
+11.1.1. Havendo quem se manifeste, caberá à Agente de Contratação verificar a tempestividade e a existência de
+motivação da intenção de recorrer, para decidir se admite ou não o recurso, fundamentadamente.
+11.1.2. Nesse momento a Agente de Contratação não adentrará no mérito recursal, mas apenas verificará as condições
+de admissibilidade do recurso.
+11.1.3. A falta de manifestação motivada do licitante quanto à intenção de recorrer importará a decadência desse direito.
+11.1.4. Uma vez admitido o recurso, o recorrente terá, a partir de então, o prazo de três dias para apresentar as razões,
+pelo sistema eletrônico, ficando os demais licitantes, desde logo, intimados para, querendo, apresentarem contrarrazões
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+8
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+também pelo sistema eletrônico, em outros três dias, que começarão a contar do término do prazo do recorrente, ficando
+os licitantes responsáveis pela contagem dos prazos acima mencionados, bem como pelo acompanhamento das
+publicações ocorridas no sistema e sítio eletrônico www.fabriciano.mg.gov.br, sendo-lhes assegurada vista imediata dos
+elementos indispensáveis à defesa de seus interesses.
+11.1.5. Em caso de impossibilidade do envio por sistema eletrônico, os recursos poderão ser encaminhados por e-mail:
+licitacao@fabriciano.mg.gov.br.
+11.2. O acolhimento do recurso importará na invalidação apenas dos atos que não podem ser aproveitados.
+12 - DA ADJUDICAÇÃO E HOMOLOGAÇÃO
+12.1. Decididos os recursos e constatada a regularidade dos atos praticados, a autoridade competente adjudicará o
+objeto e homologará o procedimento licitatório.
+12.2. Na ausência de recurso, caberá ao Agente de Contratação encaminhar o processo devidamente instruído à
+autoridade superior e propor a adjudicação e homologação à autoridade competente.
+13 - DO SANEAMENTO DA PROPOSTA E DA HABILITAÇÃO
+13.1. O Agente de Contratação poderá, no julgamento da habilitação e das propostas, sanar erros ou falhas que não
+alterem a substância das propostas, dos documentos e sua validade jurídica, mediante decisão fundamentada,
+registrada em ata e acessível aos licitantes, e lhes atribuirá validade e eficácia para fins de habilitação e classificação.
+13.2. Na hipótese de necessidade de suspensão da sessão pública para a realização de diligências, com vistas ao
+saneamento de que trata o subitem anterior, a sessão pública será reiniciada em 24 (vinte e quatro) horas após aviso
+prévio no sistema e sítio eletrônico www.fabriciano.mg.gov.br e a ocorrência será registrada em ata.
+14 – DA ATA DE REGISTRO DE PREÇOS
+14.1. Homologado o resultado da licitação, terá o adjudicatário o prazo de 03 (três) dias, contados a partir da data de
+sua convocação, para assinar a Ata de Registro de Preços, cujo prazo de validade encontra-se nela fixado, sob pena de
+decair do direito à contratação, sem prejuízo das sanções previstas neste Edital.
+14.1.1. Alternativamente à convocação para comparecer perante o órgão para a assinatura da Ata de Registro de
+Preços, a Administração poderá encaminhá-la para assinatura, mediante correspondência postal com aviso de
+recebimento (AR) ou meio eletrônico, para que seja assinada e devolvida no prazo de 03 (três) dias, a contar da data de
+seu recebimento.
+14.1.2. O prazo estabelecido no subitem anterior para assinatura da Ata de Registro de Preços poderá ser prorrogado
+uma única vez, por igual período, quando solicitado pelo(s) licitante(s) vencedor(s), durante o seu transcurso, e desde
+que devidamente aceito.
+14.1.3. Serão formalizadas tantas Atas de Registro de Preços quanto necessárias para o registro de todos os itens
+constantes no Termo de Referência, com a indicação do licitante vencedor, a descrição do(s) item(ns)/grupos, as
+respectivas quantidades, preços registrados e demais condições.
+14.1.4. Será incluído na ata, sob a forma de anexo, o registro dos licitantes que aceitarem cotar os bens ou serviços com
+preços iguais aos do licitante vencedor na sequência da classificação do certame.
+15 - DAS SANÇÕES
+15.1. As sanções aplicáveis encontram-se dispostas no item 13 do Anexo I – Termo de Referência, deste edital de
+convocação
+16 – DA REVOGAÇÃO E DA ANULAÇÃO
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+9
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+16.1. A autoridade competente para homologar o procedimento licitatório poderá revogá-lo somente em razão do
+interesse público, por motivo de fato superveniente devidamente comprovado, pertinente e suficiente para justificar a
+revogação, e deverá anulá-lo por ilegalidade, de ofício ou por provocação de qualquer pessoa, por meio de ato escrito e
+fundamentado.
+16.1.1. Os licitantes não terão direito à indenização em decorrência da anulação do procedimento licitatório, ressalvado
+o direito do contratado de boa-fé ao ressarcimento dos encargos que tiver suportado no cumprimento do contrato.
+16.1.2. Será assegurada a prévia manifestação dos interessados no prazo estabelecido no subitem 11.1.4 deste
+instrumento convocatório.
+17 – DISPOSIÇÕES FINAIS
+17.1. É facultada ao (à) Agente de Contratação ou à autoridade superior, em qualquer fase da licitação, a promoção de
+diligência destinada a esclarecer ou a complementar a instrução do processo, usando, sobretudo a razoabilidade e
+proporcionalidade nas decisões, desde que não frustre a essência da contratação, evitando justamente que formalismos
+desnecessários procrastinem os fins perseguidos pela Administração.
+17.2. Modificações no Aviso de Contratação Direta serão divulgadas pelo mesmo instrumento de publicação utilizado
+para divulgação do texto original e o prazo inicialmente estabelecido será reaberto, exceto se, inquestionavelmente, a
+alteração não afetar a formulação das propostas, resguardado o tratamento isonômico aos licitantes.
+17.3. Na contagem dos prazos estabelecidos neste Edital, excluir-se-á o dia do início e incluir-se-á o do vencimento. Só
+se iniciam e vencem os prazos em dias de expediente na Prefeitura Municipal de Coronel Fabriciano.
+17.4. A participação do licitante nesta licitação implica a aceitação de todos os termos deste Aviso de Contratação Direta
+e Anexos.
+17.5. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do certame na data
+marcada, a sessão será automaticamente transferida para o primeiro dia útil subsequente, no mesmo horário e local
+anteriormente estabelecidos, desde que não haja comunicação do (a) Agente de Contratação (a) em contrário.
+17.6. O orçamento estimado da contratação terá caráter sigiloso, na forma do art. 24 da Lei n° 14.133/21, até findar da
+fase competitiva disposta pelo item 7 deste instrumento convocatório, podendo ser disponibilizado estrita e
+permanentemente aos órgãos de controle externo e interno, com vistas a assegurar maior competitividade e eficiência,
+uma vez que a adoção abre a perspectiva de apresentação de preços diferenciados pelos licitantes, posto que não terão
+mais a referência do limite máximo aceito pela Administração.
+17.7. Caberá ao licitante acompanhar as operações no sistema eletrônico, ficando responsável pelo ônus decorrente da
+perda de negócios diante da inobservância de quaisquer mensagens emitidas pelo sistema ou de sua desconexão.
+16.8. As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da disputa entre os
+interessados, desde que não comprometam o interesse da Administração, o princípio da isonomia, a finalidade e a
+segurança da contratação.
+17.9. O desatendimento de exigências formais não essenciais não importará o afastamento do licitante, desde que seja
+possível o aproveitamento do ato, observados os princípios da isonomia e do interesse público.
+17.10. Aos casos omissos aplicar-se-ão as demais disposições constantes dos Decretos e Leis citados no preâmbulo
+deste edital.
+17.11. As questões decorrentes da execução deste Instrumento que não possam ser dirimidas administrativamente,
+serão processadas e julgadas no Foro da Comarca de Coronel Fabriciano, com exclusão de qualquer outro, por mais
+privilegiado que seja.
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+10
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+17.12. Quaisquer outras informações poderão ser obtidas pelos interessados, em dias úteis, no horário de 12h00min às
+17h30min, na Assessoria de Licitações, localizada na Praça Luís Ensch, 64, 2° Andar, Sala 219 – Centro – Coronel
+Fabriciano/ MG, pelos telefones (31) 3406-7540 / (31) 3406- 7452 e pelo e-mail licitacao@fabriciano.mg.gov.br.
+
+Coronel Fabriciano, 04 de dezembro de 2026.
+
+Elaborado por:
+
+PAULO VALADARES Assinado de forma digital por
+PAULO VALADARES DA
+DA
+SILVA:16488489828
+Dados: 2026.12.17 17:55:24 -03'00'
+SILVA:16488489828
+__________________________________________
+PAULO VALADARES DA SILVA
+Oficial de Administração II
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+11
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+i
+
+%
+c
+
+LrjaTTIimJlJ
+
+i/X
+)
+
+JEmO DE REFERÊNCIA
+1. INTRODUÇÃO
+O presente Termo de Referência foi precedido de Estudo Técnico Preliminar, elaborado em
+conformidade com os princípios e diretrizes estabelecidos pela Lei n° 14.133/2021 e demais
+legislações pertinentes, especialmente a Lei n° 14.967/2024, no que couber ao objeto proposto.
+Este Termo de Referência tem por finalidade estabelecer as condições, especificações técnicas,
+critérios e demais requisitos para a futura e eventual aquisição de uniformes institucionais destinados
+aos Vigilantes Patrimoniais e Auxiliares de Serviços da Educação, vinculados ao Departamento de
+Guarda e Vigilância Patrimonial da Prefeitura Municipal de Coronel Fabriciano/MG, por meio do
+Sistema de Registro de Preços, visando atender às necessidades da Administração Pública
+Municipal.
+A presente contratação visa assegurar a padronização da identificação funcional dos servidores,
+promover adequada apresentação institucional, proporcionar conforto e segurança durante a
+execução das atividades, bem como garantir a reposição e o fornecimento dos uniformes de acordo
+com a demanda da Administração, observando os princípios da legalidade, impessoalidade,
+moralidade, publicidade, eficiência, economicidade e interesse público.
+
+2. IDENTIFICAÇÃO DO ÓRGÃO REQUISITANTE
+
+2.1.
+2.2.
+2.3.
+
+Órgão Interessado: Prefeitura Municipal de Coronel Fabriciano.
+Área Interessada: Departamento de Guarda e Vigilância Patrimonial.
+Endereço: Praça Luís Ensch, 64. Centro- Coronel Fabriciano.
+
+3. OBJETO DA CONTRATAÇÃO
+3.1. Definição do objeto: O presente Termo de Referência tem como objeto o Registro de Preços
+para futura e eventual aquisição de uniformes institucionais destinados aos Vigilantes Patrimoniais e
+Auxiliares de Serviços da Educação, vinculados ao Departamento de Guarda e Vigilância Patrimonial
+da Prefeitura Municipal de Coronel Fabriciano/MG, conforme condições, quantidades, especificações
+técnicas e demais exigências estabelecidas neste Termo de Referência.
+3.2. Natureza do objeto: O objeto da presente licitação caracteriza-se como aquisição de bens
+comuns, com fornecimento parcelado, a ser realizada por meio do Sistema de Registro de Preços.
+3.3. Vigência da Ata de Registro de Preços: A Ata de Registro de Preços decorrente da presente
+licitação terá vigência de 12 (doze) meses, contados da data de sua assinatura, podendo ser
+prorrogada, uma única vez, por igual período, desde que comprovada a vantajosidade para a
+Administração e mantidas as condições que ensejaram o registro de preços, nos termos do art 84
+da Lei Federal n° 14.133/2021.
+
+1
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+J>3
+
+3.4. Vigência dos Contratos Decorrentes: Os contratos decorrentes da Ata de Registro de Preços
+serão celebrados durante a vigência da respectiva Ata e terão prazo de vigência definido no
+instrumento contratual, podendo ultrapassar a vigência da Ata, desde que observadas as disposições
+da Lei Federal n° 14.133/2021.
+3.5. Os quantitativos e respectivos códigos dos itens são os descriminados na tabela abaixo:
+3.5.1. Caso haja divergência entre as descrições e especificações constantes do CATMAT e deste
+Termo de Referência, prevalecem as descritas neste documento.
+
+ESPECIFICAÇÃO QUANTITATIVA DOS ITENS
+Lote Item
+
+1
+
+2
+
+Código CATMAT Unidade de Fornecimento
+
+Descrição
+
+Quantidade
+
+1
+
+Blusa Gola Polo de Manga Curta
+
+16428
+
+Unidade
+
+30
+
+2
+
+Camiseta de Manga Curta
+
+627833
+
+Unidade
+
+380
+
+3
+
+Calça Tática
+
+636930
+
+Unidade
+
+380
+
+4
+
+Cinto Tático Operacional
+
+614132
+
+Unidade
+
+190
+
+1
+
+Coturno Operacional
+
+614123
+
+Par
+
+190
+
+4.
+
+FUNDAMENTAÇÃO DA CONTRATAÇÃO
+
+A presente contratação fundamenta-se na necessidade de garantir o fornecimento de uniformes
+institucionais aos Vigilantes Patrimoniais e Auxiliares de Serviços da Educação, vinculados ao
+Departamento de Guarda e Vigilância Patrimonial da Prefeitura Municipal de Coronel Fabriciano/MG,
+assegurando a padronização da identificação funcional dos servidores, a adequada apresentação
+institucional e condições apropriadas para o desempenho de suas atividades.
+Os uniformes constituem importante instrumento de identificação visual dos servidores perante os
+usuários dos serviços públicos, contribuindo para o fortalecimento da imagem institucional, para a
+organização dos ambientes públicos e para a pronta identificação dos profissionais responsáveis
+pela segurança patrimonial dos bens públicos municipais.
+Considerando o desgaste natural das peças decorrente do uso contínuo, bem como a necessidade
+de reposição por danos, substituição de tamanhos, admissões de novos servidores e manutenção
+de estoque para atendimento das demandas da Administração, faz-se necessária a realização de
+procedimento licitatório visando ao fornecimento dos uniformes.
+A contratação será realizada por meio do Sistema de Registro de Preços, considerando que a
+demanda ocorrerá de forma parcelada ao longo da vigência da Ata de Registro de Preços, não sendo
+possível definir previamente o momento exato em que ocorrerão todas as reposições e necessidades
+de fornecimento. Tal modalidade possibilita maior eficiência administrativa, racionalização dos
+estoques, redução de desperdícios e melhor planejamento da utilização dos recursos públicos.
+
+2
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+c-
+
+hu
+
+L7
+A presente contratação observa os princípios da iegalidade, impessoaiidade, moralidade,
+publicidade, eficiência, economicidade, planejamento e interesse público, previstos na Constituição
+Federal e na Lei Federal n° 14.133/2021.
+
+4.1. Da Modalidade de Licitação e do Critério de Julgamento
+A contratação será realizada por meio da modalidade Pregão Eletrônico, na forma do Sistema de
+Registro de Preços, por se tratar de aquisição de bens comuns. A adoção da modalidade Pregão
+Eletrônico atende aos princípios da competitividade, isonomia, eficiência, economicidade e
+transparência, ampliando a participação de fornecedores e favorecendo a obtenção da proposta mais
+vantajosa para a Administração Pública.
+O critério de julgamento será o de menor preço por lote, considerando que o agrupamento dos
+itens foi definido em razão da similaridade entre os produtos, da compatibilidade de sua fabricação
+e comercialização e da busca por maior eficiência na gestão contratual.
+O agrupamento dos itens em lotes visa assegurar a padronização dos uniformes institucionais,
+otimizar a logística de fornecimento, facilitar a fiscalização contratual e promover ganhos de eficiência
+administrativa, sem restringir a competitividade, uma vez que os itens agrupados pertencem ao
+mesmo segmento de mercado e são normalmente fornecidos por empresas especializadas no ramo.
+
+5. REQUISITOS DA CONTRATAÇÃO
+5.1. Requisitos Gerais
+
+5.1.1. Os produtos deverão ser novos, de primeiro uso, sem qualquer defeito de fabricação,
+avarias, deformações, manchas ou imperfeições que comprometam sua qualidade,
+funcionalidade ou durabilidade:
+5.1.2. Os materiais empregados na fabricação dos uniformes deverão atender integralmente às
+especificações técnicas constantes neste Termo de Referência:
+5.1.3. Todos os itens deverão ser fornecidos em conformidade com as normas técnicas aplicáveis,
+observando padrões de qualidade, resistência e durabilidade compatíveis com sua utilização:
+5.1.4. As especificações técnicas de cada item estão detalhadas no Anexo I deste documento e
+devem ser integralmente atendidas pelas licitantes.
+5.1.5. As imagens dos itens constantes no Anexo II deste documento possuem caráter
+meramente ilustrativo, destinando-se exclusivamente à demonstração do modelo, corte e
+caimento geral do vestuário e do calçado. Fica ressaltado que, embora as imagens ilustrativas
+apresentem as peças de forma lisa, as blusas (Gola Polo e Camiseta) deverão ser
+obrigatoriamente entregues com os bordados, estampas e inscrições institucionais
+especificados textualmente nas tabelas descritivas deste termo.
+
+3
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+I
+
+5.1.6. Os produtos deverão possuir acabamento uniforme, costuras reforçadas, materiais de
+primeira qualidade e excelente padrão de fabricação.
+5.2. Requisitos de Fornecimento
+5.2.1. O fornecimento ocorrerá de forma parcelada, conforme a necessidade da Administração,
+mediante emissão de Autorização de Fornecimento ou instrumento equivalente;
+5.2.2. Os quantitativos serão solicitados conforme demanda, não havendo obrigação de
+contratação da totalidade dos itens registrados:
+5.2.3. O item 2 do 1° lote contemplará duas variações exclusivas de inscrição em bordado na
+parte das costas, a qual terá a quantidade de cada bordado informado posteriormente pela
+Administração.
+5.2.3. O prazo para entrega dos produtos será de até 30 (trinta) dias corridos, contados do
+recebimento da Autorização de Fornecimento ou instrumento equivalente, podendo ser
+prorrogado, excepcionalmente, mediante solicitação formal da contratada, devidamente
+justificada e aceita pela Administração, desde que não haja prejuízo ao interesse público;
+5.2.4. Afim de garantir o correto dimensionamento dos uniformes, assegurara perfeita confecção
+e mitigar o risco de trocas ou correções, a contratada deverá disponibilizar ao órgão uma grade
+completa de provador de todas as vestimentas (Blusas Gola Polo, Camisetas e Calças Táticas).
+A grade de provador deverá contemplar 01 (uma) unidade de cada tamanho especificado,
+abrangendo rigorosamente a escala de PP ao EXG para os itens de tronco e do 34 ao 60 para as
+calças táticas;
+5.2.5. A aprovação dos modelos será feita em 7 (sete) dias úteis, contados da confirmação do
+recebimento dos mesmos, e poderá ser feito por e-mail ou ofício detalhando as alterações, se
+houver;
+5.2.6. A contratada deverá entregar os uniformes devidamente separados por tipo de peça e
+por tamanho, de forma a facilitar a conferência, o recebimento, o armazenamento e a posterior
+distribuição pela Administração no caso das Blusa Gola Polo, Camiseta e Calças Táticas.
+Devendo cada tipo de peça ser organizado por tamanho. Dentro de cada grupo, as peças deverão
+ser embaladas individualmente em conjuntos de 02 (duas) unidades, conforme o tamanho
+informado pela Administração.
+5.2.7. Os itens deverão ser entregues, em dias úteis (segunda à sexta-feira) no horário de 8:00 às
+16:00, no seguinte endereço: Rua Platina, n°288. Bom Jesus, Coronel Fabriciano-MG.
+5.2.8. A contratada deverá arcar integralmente com os custos decorrentes dos transportes dos
+itens fornecidos.
+
+4
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+y
+5.3. Quanto a garantia
+5.3.1. Os produtos deverão possuir garantia mínima de 90 (noventa) dias, contados a partir do
+recebimento definitivo, contra defeitos de fabricação, falhas de costura, acabamento, materiais ou
+demais vícios que comprometam sua qualidade e utilização. Excepcionalmente, para o item
+Coturno Operacional, a garantia minima será de 06 (seis) meses, contados a partir do
+recebimento definitivo, contra defeitos de fabricação, falhas de costura, descolamento ou falhas
+de fixação do solado, defeitos nos materiais, componentes ou acabamento que comprometam
+sua qualidade e utilização regular, não abrangendo o desgaste natural decorrente do uso.
+5.3.2. Constatada qualquer desconformidade ou defeito de fabricação durante o período de
+garantia, a contratada deverá promover a substituição do produto, sem quaisquer custos
+adicionais para a Administração, no prazo estabelecido contratualmente.
+5.3.3. A contratada deverá arcar integralmente com os custos decorrentes dos transportes dos
+itens a serem substituídos.
+5.3.4. A contagem do prazo de garantia terá início na data do recebimento definitivo dos produtos.
+
+6. DAS AMOSTRAS
+6.1. Para fins de classificação da proposta, o licitante vencedor poderá ser solicitado a apresentar
+1 (uma) unidade de amostra do item ofertado, para análise, a fim de verificar a conformidade
+com as especificações técnicas descritas neste Termo de Referência. A avaliação
+compreenderá a análise do material, costura, acabamento, conforto, resistência do tecido,
+qualidade do forro, bordados e demais características exigidas, devendo o produto atender
+integralmente às condições estabelecidas no presente documento.
+6.2. O licitante vencedor que não apresentar a amostra solicitada até 5 dias úteis, ou apresentála em desacordo com as especificações técnicas deste Termo de Referência, poderá ser
+desclassificado do certame, nos termos do edital e da legislação vigente.
+6.3. Da entrega das amostras
+6.3.1. O licitante vencedor deverá entregar as amostras para avaliação técnica ao Departamento
+de Guarda e Vigilância Patrimonial, localizado na Rua Platina, 288, Bom Jesus, Coronel
+Fabriciano-MG, no horário de 08:00 as 16:00;
+6.3.2. Todas as despesas relacionadas ao envio das amostras para análise e posterior produção
+dos itens correrão por conta do licitante vencedor:
+6.3.3. A aprovação das amostras será realizada em até 7 (sete) dias úteis, contados a partir da
+confirmação do recebimento, podendo a Administração comunicar eventuais ajustes ou alterações
+necessárias por e-mail ou ofício, tal aprovação se dará pela Gestão e ou Fiscalização do Contrato,
+cujos dados se encontram no anexo III, deste documento:
+
+5
+
+k®
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+5?
+
+S
+
+primeira
+6.3.4. As amostras aprovadas deverão permanecer sob posse da Administração a
+entrega definitiva dos respectivos itens, servindo como parâmetro de referência para a
+conferência da conformidade dos produtos entregues com as especificações estabelecidas
+neste Termo de Referência e com a amostra aprovada.
+6.3.5. A Prefeitura Municipal não se responsabilizará por peças produzidas ou entregues sem
+avaliação e aprovação prévia.
+7. QUALIFICAÇÃO TÉCNICA
+7.1.1. A licitante deverá apresentar atestado de capacidade técnica, emitido por pessoa jurídica
+de direito público ou privado, que comprove o fornecimento anterior de produtos compatíveis com
+0 objeto da contratação, em características e complexidade tecnológica e operacional
+equivalentes ou superiores.
+7.1.2. Para fins de comprovação da capacidade técnica, será aceito atestado que demonstre
+experiência no fornecimento de uniformes profissionais, vestuário, acessórios de uniformização
+ou calçados profissionais, conforme o lote para o qual a licitante apresentar proposta.
+7.1.3. O atestado deverá conter informações que permitam identificar o emitente, a empresa
+fornecedora, o objeto fornecido e a comprovação da execução satisfatória do fornecimento.
+7.1.4 Responsável pela análise; Pâmela
+viqilanciapatrimonial@fabriciano.mq.qov.br.
+
+de
+
+Jesus
+
+Oliveira
+
+Ferreira
+
+Silva,
+
+E-mail:
+
+8. DA GESTÃO E FISCALIZAÇÃO DE EXECUÇÃO DO OBJETO
+8.1. A gestão e fiscalização do fornecimento do objeto serão exercidas por servidores nomeados
+pelas secretarias requisitantes, conforme Anexo III - Gestão e Fiscalização, deste termo de
+Referência.
+8.1.1. O objeto será acompanhado e fiscalizado pelos funcionários designados pelo Setor
+Requisitante, como fiscal e gestor do contrato, na condição de representantes da Prefeitura
+Municipal de Coronel Fabriciano, permitida a contratação de terceiros para assisti-la e subsidiá-la
+de informações pertinentes a essa atribuição.
+8.1.2. As decisões e providências que extrapolarem a competência dos fiscais designados
+deverão ser encaminhadas, tempestivamente, ao titular da Secretaria requisitante, para as
+deliberações cabíveis.
+8.1.3. A CONTRATADA deverá manter preposto, aceito pela Administração da Prefeitura
+Municipal de Coronel Fabriciano, durante o período de vigência de fornecimento dos itens, para
+representá-la administrativamente sempre que for necessário.
+8.1.4. A função de gestor e fiscal do contrato deve ser preventiva, rotineira e sistemática.
+
+6
+
+J
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+
+••
+
+j.
+
+Praça Luís Ensch, 64, 2® Andar - Centro - Coronel Fabriciano/ MG
+
+8.2. Caberá ao Gestor:
+
+x;-
+
+8.2.1. Conhecer todo o processo relativo ao fornecimento do objeto, bem como as normas
+aplicáveis:
+8.2.2. Realizar o acompanhamento dos prazos importantes para efetiva entrega do objeto, prazos
+de respostas, e os prazos de vigência de documentos e, principalmente de vigência do contrato,
+para realizações tempestivas de providências;
+8.2.3. Verificar junto ao Fiscal do contrato se os prazos de entrega, especificações e quantidades
+licitadas, bem como o fornecimento dos itens, encontram-se de acordo com o estabelecido no
+termo de referência;
+8.2.4. Receber e atestar as notas fiscais e encaminhá-las ao setor de contabilidade para
+pagamento;
+
+8.2.5. Zelar pela eficiência e regularidade na execução contratual, com foco na qualidade e
+economia dos serviços;
+8.2.6. Acompanhar o saldo financeiro do contrato e os processos de liquidação e pagamento:
+8.2.7. Receber e atestar as notas fiscais e encaminhá-las ao setor de contabilidade para
+pagamento:
+8.2.8. Tomar providências para penalizações e rescisões;
+8.2.9. Acolher os relatórios emitidos pelo fiscal, sobre descumprimento das obrigações préestabelecidas e remeter ao fornecedor NOTIFICAÇÃO POR DESCUMPRIMENTO, informando
+sobre possível aplicação de sanção administrativa, para fins de defesa prévia.
+8.3. Caberá ao Fiscal:
+8.3.1. Manter-se informado sobre as condições de fornecimento, de modo a fomentar o
+cumprimento do objeto;
+8.3.2. Realizar de toda comunicação com a Contratada e todas providências necessárias para o
+regular fornecimento do objeto;
+8.3.3. Avaliar os resultados/objetos entregues atestando o recebimento ou informando ao gestor
+do contrato sobre infrações ou discrepâncias que necessitem de ajustes no pacto para tomada de
+providências (quando o objeto não for cumprido ou não suprir a necessidade tendo como diapasão
+0 Termo de Referência);
+8.3.4. Zelar pela fiel entrega do objeto licitado, sobretudo no que se refere à qualidade, bem como
+acompanhar o cumprimento, pela contratada, do prazo de entrega;
+
+7
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2® Andar - Centro - Coronel Fabriciano/ MG
+
+39
+y
+8.3.5. Estabelecer junto a CONTRTADA prazo para correção de eventuais pendênt^^na entrega
+do objeto, bem como analisar os pedidos de modificações e substituições de materiais formulados;
+8.3.6. Confrontar os preços e quantidades constantes da nota fiscal com os estabelecidos
+previamente:
+8.3.7. Acompanhar o fornecimento e registrar todas as ocorrências, devendo encaminhar toda
+documentação ao Gestor de Contrato para que este possa notificar o fornecedor sobre possível
+aplicação de sanção administrativa, para fins de defesa prévia.
+
+9. DA DOTAÇÃO ORÇAMENTÁRIA
+9.1. As despesas decorrentes desta licitação correrão pelas seguintes DOTAÇÕES
+ORÇAMENTÁRIAS do orçamento vigente ou por outras dotações do mesmo programa para
+orçamento vindouro:
+GESTÃO E TRANSPARÊNCIA:
+01.05.01.04.122.0003.2764.3.3.90.30 - Ficha 271 - Fonte 500 - C.O 0000 -500.0100
+ASSITÊNCIA SOCIAL:
+
+01.19.01.08.245.0005.2005.3.3.90.30 - Ficha 1102 - Fonte 1.500 - C.O 0000 - 0404 - 370363
+01.19.01.08.245.0005.2006.3.3.90.30 - Ficha 1118 - Fonte 1.500 - C.O 0000 - 0405 - 370363
+01.08.01.08.306.0006.2033.3.3.90.30 - Ficha 570 - Fonte 1.500 - C.O 0000 - 0401 - 73.004-1
+EDUCAÇÃO:
+01.09.01.12.122.0009.2390.3.3.90.30 - Ficha 588 - Fonte 1.500 - C.O 1001 -500.0101 ■
+OBRAS:
+01.07.01.04.122.0003.2042.3.3.90.30 - Ficha 432- Fonte 500- C.O 0000-500.0100
+SAÚDE:
+01.09.01.12.122.0009.2390.3.3.90.30 - Ficha 811- Fonte 500 - C.O 1001 -500.0101
+10. DO PAGAMENTO
+10.1. O faturamento será efetuado em até 30 (trinta) dias após a apresentação e aceitação da Nota
+Fiscal pelo Setor Requisitante, transcorrido o prazo necessário para tramitação na Contabilidade do
+Município.
+
+8
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+GO
+
+(JiJlÇÍS-Iií
+
+a nota fiscal/fatura deverá estar acompanhaillPdã cópia das
+
+10.2. Para efeito de cada pagamento,
+guias de quitação de débitos relativos do Fundo de Garantia por Tempo de Serviço - FGTS, Prova
+de regularidade relativa à seguridade social - INSS e Certidão Negativa de Débitos TrabalhistasCNDT.
+10.3. O Município de Coronel Fabriciano reserva-se o direito de recusar o pagamento se, no ato da
+atestação, o objeto não estiver em perfeita condição ou em desacordo com as especificações
+apresentadas e aceitas.
+10.4. O Município de Coronel Fabriciano poderá deduzir do montante a pagar os valores
+correspondentes a multas ou indenizações devidas pela CONTRATADA, nos termos deste Pregão.
+10.5. Nenhum pagamento será efetuado à CONTRATADA enquanto pendente de liquidação
+qualquer obrigação financeira, sem que isso gere direito à alteração dos preços, ou de compensação
+financeira por atraso de pagamento.
+
+11. DO REAJUSTE E REALINHAMENTO DE PREÇOS EM CONTRATOS DECORRENTES DA ATA
+O valor referente à contratação para a aquisição das Jaquetas Modelo Corta Vento Forrada poderá
+ser reajustado ou realinhado, desde que previsto em cláusula contratual, mediante solicitação formal
+e tempestiva da CONTRATADA, utilizando como referência o índice Nacional de Preços ao
+Consumidor Amplo - IPCA.
+11.1. Os preços poderão ser realinhados nos termos dos Arts. 116 e 117 da Lei Federal r\°
+14.133/2021, mediante justificativa técnica e autorização da Administração, especialmente em
+situações extraordinárias que impactem significativamente os custos dos itens contratados.
+11.2. O requerimento de reequilíbrio econômico-financeiro deverá ser protocolado no endereço
+eletrônico https://wvwv.fabriciano.mq.qov.br/. sendo que o fornecedor deverá acompanhar o
+deferimento ou indeferimento através do protocolo fornecido após a conclusão do processo, sendo
+0 prazo máximo para deferimento ou indeferimento 30 (trinta) dias corridos. A solicitação de
+reequilíbrio econômico-financeiro do contrato ou da ata de registro de preços deverá conter:
+✓ Motivos que ensejaram o pedido de reequilíbrio econômico-financeiro;
+✓ Os custos dos itens constantes da proposta contratada, com as respectivas planilhas de
+composição de custos;
+✓ Documentos pertinentes que possam comprovar as situações de fato e de direito, conforme
+descrições abaixo:
+Carta de solicitação, contendo obrigatoriamente:
+
+9
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2® Andar - Centro - Coronel Fabriciano/ MG
+
+A.
+B.
+C.
+D.
+E.
+F.
+
+Data de emissão;
+Razão social, CNPJ, e-mail e telefone da empresa;
+Número do processo de compra e pregão correspondente ao assunto;
+Número da Ata de registro de Preços ou Contrato correspondente ao assunto;
+Assinatura do responsável pela empresa;
+3 (três) últimas notas ficais eletrônicas (grifar nas notas fiscais com marca texto os itens que
+a empresa solicitou o realinhamento) emitidas em relação ao objeto do pedido de reequilíbrio;
+G. Certidão de FGTS, dentro do prazo de validade;
+H. Certidão Conjunta Federal e INSS, dentro do prazo de validade;
+I. Certidão Trabalhista, dentro do prazo de validade;
+
+11.3. A empresa que receber Autorização de Fornecimento anterior ou na data que efetuou protocolo
+de Solicitação de Reequilíbrio Econômico e Financeiro, deverá cumprir com o prazo .de entrega
+estabelecido neste Termo de Referência, sem possibilidade de prorrogação do período, sem ônus
+ao Município, haja vista o período de dias necessários para os trâmites internos de deferimento ou
+indeferimento.
+
+12. DAS OBRIGAÇÕES DAS PARTES
+12.1.
+
+Caberá ao Município:
+
+12.1.1. Permitir acesso dos empregados da CONTRATADA às dependências da Prefeitura
+Municipal de Coronel Fabriciano para realizar a entrega do objeto;
+12.1.2. Impedir que terceiros forneçam o objeto;
+12.1.3. Fornecer à contratada, no momento da formalização da contratação ou em prazo hábil
+antes da entrega, a relação completa com os quantitativos por medida das jaquetas, bem como
+prestar os esclarecimentos necessários para a fiel execução do objeto.
+12.1.4. Rejeitar 0 objeto caso não apresentem condições adequadas;
+12.1.5. Solicitar a substituição do objeto, mediante comunicação a ser realizada pela Secretaria
+Requisitante;
+12.1.6. Comunicar à CONTRATADA, qualquer irregularidade no fornecimento do objeto, e
+interromper o mesmo se for o caso;
+12.1.7. Solicitar, por intermédio de Ordens de Compras expedida pela Gerência de Compras deste
+órgão, o fornecimento do objeto;
+12.2.
+
+Caberá à Contratada:
+
+12.2.1. Fornecer o objeto com características exigidas neste Termo de Referência e de acordo
+com a legislação vigente pertinente, sendo vedadas soluções alternativas para consecução do
+objeto, ressalvadas as hipóteses de expressa anuência por parte da Administração;
+
+10
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+y
+
+6.2
+
+\
+/
+
+12.2.2. Efetuar a entrega dos itens conforme as especificações técnicas, quantidades e condições
+estabelecidas na proposta vencedora e em total conformidade com este Termo de Referência,
+garantindo que os itens atendam aos padrões de qualidade e características descritas.
+12.2.3. Substituir, total ou parcialmente, qualquer item que apresente defeitos de fabricação, vícios
+ou não conformidade com as especificações técnicas descritas neste Termo de Referência, no
+prazo máximo de 5 (cinco) dias úteis após solicitação formal da CONTRATANTE, sem qualquer
+ônus adicional para a Administração.
+12.2.4. Responder por quaisquer danos causados diretamente à Prefeitura Municipal de Coronel
+Fabriciano, ao seu patrimônio ou a terceiros, decorrentes de culpa ou dolo de seus empregados,
+durante a entrega e manuseio dos itens, sem que a fiscalização ou acompanhamento pela
+Administração reduza ou exclua tal responsabilidade.
+13. SANÇÕES APLICÁVEIS
+
+13.1. O descumprimento total ou parcial das obrigações assumidas pela CONTRATADA no âmbito
+da presente Ata de Registro de Preços poderá ensejar a aplicação das sanções previstas neste item,
+com fundamento nos arts. 156 a 159 da Lei Federal n° 14.133/2021, garantido o direito à ampla
+defesa e ao contraditório no prazo de 15 (quinze) dias úteis.
+13.1.1. Advertência por escrito, nos casos de infrações de menor gravidade ou descumprimentos
+pontuais;
+13.1.2. Multa, calculada na forma deste edital, que não poderá ser inferior a 0,5% (cinco décimos
+por cento) nem superior a 30% (trinta por cento) do valor total estimado da Ata ou do respectivo
+Termo de Desembaraço/Nota de Empenho, aplicada da seguinte forma:
+Será de 0,5% (cinco décimos por cento) por dia, até o trigésimo dia de atraso, sobre o
+valor do fornecimento em atraso.
+✓ Será de 20% (vinte por cento) sobre o valor do fornecimento não realizado, no caso de atraso
+superior a 30 (trinta) dias, configurando a inexecução parcial;
+✓ Será de 10% (dez por cento) sobre o valor total registrado caso a empresa venha a desistir
+do fornecimento do objeto sem justa causa aceita pela Administração, sem prejuízo de outras
+cominações legais.
+13.1.3. Serão considerados fatos de força maior ou caso fortuito, para fins de exclusão de
+responsabilidade e isenção de multa, desde que devidamente comprovados e sem culpa da
+CONTRATADA;
+
+11
+
+m
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+Greve generalizada que afete diretamente as atividades ou a cadei
+CONTRATADA:
+
+suprimentos da
+
+Interrupção dos meios normais de transporte que impeça comprovadamente o fornecimento
+do objeto licitado;
+Acidentes graves ou eventos imprevisíveis que impliquem no retardamento do fornecimento
+do objeto:
+v' Calamidades públicas decretadas pelo poder público.
+13.1.4. Impedimento de licitar e contratar no âmbito da Administração Pública direta e indireta do
+Município de Coronel Fabriciano/MG, pelo prazo de até 3 (três) anos. nos termos do art. 156,
+inciso III e § 4° da Lei n° 14.133/2021:
+13.1.5. Declaração de inidoneidade para licitar ou contratar no âmbito da Administração Pública
+direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6
+(seis) anos, nos termos do art. 156, inciso IV e § 5° da Lei n° 14.133/2021.
+13.2. São consideradas situações caracterizadoras de descumprimento total ou parcial das
+obrigações contratuais:
+^ Inexecução, ainda que parcial, do objeto conforme as especificações previstas na Ata ou no
+Termo de Referência;
+V Retardamento imotivado do fornecimento:
+V Paralisação do fornecimento, sem justa causa ou prévia comunicação e anuência da
+Administração.
+13.3. A multa aplicada será retida e descontada dos pagamentos devidos à CONTRATADA pelo
+Município de Coronel FabrIciano/MG. Inexistindo créditos ou sendo estes insuficientes, a empresa
+será notificada para recolher o valor no prazo legal, sob pena de inscrição em dívida ativa e cobrança
+judicial.
+13.4. As penalidades previstas nesta cláusula também poderão ser aplicadas à CONTRATADA ou
+ao licitante que incorrer nas infrações administrativas tipificadas no art. 155 da Lei Federal n°
+14.133/2021.
+13.5. A sanção de multa poderá ser aplicada cumulativamente às demais sanções previstas nos
+subitens 13.1.1,13.1.4 e 13.1.5.
+13.6. As sanções aplicadas serão obrigatoriamente registradas no Cadastro de Fornecedores do
+Município de Coronel Fabriciano / MG.
+
+12
+
+Ka
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fobriciano/ MG
+
+') V
+
+14. DAS DISPOSIÇÕES FINAIS
+
+14.1. As especificações técnicas constantes neste Termo, definem os elementos necessários e
+suficientes para caracterização do objeto, em consonância às exigências legais e ao interesse
+público.
+14.2. Os casos omissos serão decididos pela Administração Contratante, aplicando-se o que dispõe
+a Lei n° 14.133/2021, suas alterações e demais preceitos de direito público.
+14.3. Fica eleito o foro desta Comarca de Coronel Fabriciano/MG para dirimir quaisquér questões
+decorrentes da utilização deste processo.
+
+Elaborado por:
+OocurT>i*nt,o assinado digttalmenli?
+PAMELA DE JESUS OLÍVEiRA FERREIRA SILVA
+Dala:03/l?/?026
+0300
+Verifique em httpst/A^alídar.íti.eov.br
+
+Pâmela de Jesus Oliveira Ferreira Silva
+Matrícula: 711196
+Unidade Administrativa: Departamento de Guarda e Vigilância Patrimonial
+
+13
+
+Ka
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+❖
+
+wmj
+Validação Institucional:
+Documento a&sinaüo digitatmente
+
+g'3v.b*
+
+RAYANI ALVES ROCHA
+Data: 14/10/2026 09:52;43-0300
+Verifique em https;//validar.iti.gov.br
+
+Rayani Alves Rocha
+Diretora De Monitoramento Integrado E Zeladoria
+Documento assinado digitalmente
+,
+"
+
+JOSE MÁRCIO OOMES PEREIRA
+Data: 09/10/2026 13:15:13-0300
+Verifique em https://vaiidar.iti.gov.br
+
+José Márcio Gomes Pereira
+Secretário de Governança de Gestão e Transparência.
+
+RICARDO CACAU
+MELO:67031374 melo:6703i374534
+Dados: 2026.10.08 10:09:41
+-03'00'
+
+634
+
+Ricardo Cacau Melo
+Secretário de Governança da Saúde.
+Documento assinado digiialmeitte
+
+gmbi‘
+
+CARLOS ALBERTO SERRA NEGRA
+Data: 14/10/2026 09:45:45-0300
+Verifique em https;//validar.ili.gov.br
+
+Carlos Alberto Serra Negra
+Secretário de Governança Educacional e Cultura
+Documento assinado digitalmente
+
+g ub
+
+KARLA MARTINS DE CARVALHO
+Data: 08/10/2026 19:57:24-0300
+Verifique em https://validar.iti.gov.br
+
+Karla Martins de Carvalho
+Secretária de Governança de Assistência Social.
+GERALDO
+
+MAGELA
+DO
+
+Assinado de forma
+digital por
+GERALDO MAGELA
+DO
+CARMO:974175056
+
+41 7505600 09 97:52 -0300'
+
+Geraldo Magela do Carmo
+Secretário de Governança de Obras e Serviços Urbanos
+
+14
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+ANEXO I
+ESPECIFICAÇÃO DOS ITENS
+1° LOTE
+ITEM 01 - Blusa Gola Polo de Manga Curta
+Descrição
+
+Especificação
+Nomenclatura do Item
+
+Blusa Gola Polo de Manga Curta para Vigilante Patrimonial.
+
+Unidade de Fornecimento
+
+Unidade
+
+Quantidade
+
+30
+
+Descrição Técnica
+
+Blusa gola polo de manga curta, destinada ao uso pelos Vigilantes Patrimoniais, confeccionada com excelente acabamento,
+resistência ao uso contínuo e às lavagens, isenta de defeitos de fabricação, manchas, fios soltos, costuras irregulares ou quaisquer
+imperfeições que comprometam sua utilização.
+
+Material/Tecido
+
+Malha P.V., composta por 67% poliéster e 33% viscose, de primeira qualidade, proporcionando conforto, respirabilidade, resistência
+ao desgaste e estabilidade dimensional.
+
+Gola
+
+Gola modelo polo confeccionada em malha ribana/retilínea, na cor preta, com composição mínima de 50% poliéster, podendo conter
+algodão, viscose e/ou elastano, com gramatura mínima de 250 g/m^ apresentando boa elasticidade, recuperação dimensional e
+resistência à deformação.
+
+Cor
+
+2^
+
+^ Ví
+
+Preta.
+
+■
+
+r ..
+
+Gramatura
+
+Mínima de 170g/m^ garantindo resistência, conforto e durabilidade.
+
+Costuras
+
+Costuras reforçadas em toda a peça, executadas em máquina overloque e galoneira (ou equivalente), com acabamento uniforme,
+sem fios aparentes, desfiamentos ou falhas. Barras, mangas e gola devidamente reforçadas para suportar o uso contínuo.
+
+15
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+nin
+
+Aviamentos
+
+Gola modelo polo confeccionada em malha ribana/retilínea, na cor preta. Fechamento frontal com 02 (dois) botões transparentes
+de alta resistência. Etiqueta interna contendo identificação do fabricante, composição do tecido, tamanho da peça e instruções de
+conservação. Cada peça deverá ser fornecida embalada individualmente em embalagem plástica transparente e lacrada.
+
+Bordados e Estampas
+
+Frente: Brasão oficial do Município de Coronel Fabriciano, bordado no lado esquerdo superior (altura do peito).
+Manga direita: Bordado na cor branca contendo a inscrição "VIGILÂNCIA PATRIMONIAL, sendo a palavra "VIGILÂNCIA" em formato
+arqueado e "PATRIMONIAL" centralizada logo abaixo. Todos os bordados deverão possuir excelente definição, resistência ao
+desgaste e às lavagens, sem desfiamentos ou desbotamentos.
+
+Tamanhos
+
+PP, P, M, G, GG, XG e EXG, a serem definidos posteriormente pela Administração, conforme levantamento das medidas dos servidores
+e tabela de tamanhos fornecida à contratada antes da confecção.
+
+Garantia Mínima
+
+90 (noventa) dias, contados do recebimento definitivo, contra defeitos de fabricação, costuras, bordados, aviamentos, deformações,
+desbotamento prematuro e demais vícios que comprometam a qualidade da peça.
+
+Referência de Qualidade
+
+Uniforme confeccionado com materiais novos, de primeira qualidade, acabamento profissional, conforto, resistência e durabilidade,
+equivalente ou superior aos utilizados por órgãos públicos e empresas especializadas em vigilância patrimonial, atendendo às normas
+técnicas aplicáveis.
+
+...
+
+16
+
+■/
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+LPHOSFefilTASj
+
+ITEM 02 - Camiseta de Manga Curta
+Descrição
+
+Especificação
+Nomenclatura do Item
+
+Camiseta de Manga Curta.
+
+Unidade de Fornecimento
+
+Unidade
+
+Quantidade
+
+380
+
+Descrição Técnica
+
+Camiseta de manga curta destinada ao uso profissional dos Vigilantes Patrimoniais e Porteiros, confeccionada com excelente
+acabamento, resistência ao uso contínuo e às lavagens, isenta de defeitos de fabricação, fios soltos, manchas, costuras
+irregulares ou quaisquer imperfeições que comprometam sua qualidade e durabilidade.
+
+Material/Tecído
+
+Confeccionada em malha P.V., composta por 67% poliéster e 33% viscose, de primeira qualidade, com gramatura mínima de
+170 g/m^ proporcionando conforto térmico, respirabilidade, resistência ao desgaste, estabilidade dimensional e excelente
+durabilidade.
+
+Cor
+
+Preta.
+
+Gramatura
+
+Mínima de 170 g/m*.
+
+Costuras
+
+Costuras reforçadas em toda a peça, executadas com acabamento uniforme, sem fios aparentes, desfiamentos ou falhas de
+fabricação, garantindo resistência ao uso contínuo e às lavagens.
+
+Aviamentos
+
+Gola redonda confeccionada em ribana, na cor preta, com excelente elasticidade e acabamento. Etiqueta interna contendo
+identificação do fabricante, composição do tecido, tamanho da peça e instruções de conservação. Cada peça deverá ser
+fornecida embalada individualmente em embalagem plástica transparente e lacrada.
+
+17
+
+A
+
+ííi-
+
+fSSí
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+Bordados e Estampas
+
+Frente: Brasão oficial do Município de Coronel Fabriciano, bordado no lado esquerdo superior (altura do peito).
+Costas: Bordado na cor branca contendo a inscrição "VIGILÂNCIA PATRIMONIAL", sendo a palavra "VIGILÂNCIA" disposta em
+formato arqueado na parte superior e a palavra "PATRIMONIAL" centralizada logo abaixo.
+Ou Costas: Bordado na cor branca contendo a inscrição "PORTARIA", centralizado na parte superior das costas. (Quantidade
+informada posteriormente pela Administração).
+Todos os bordados deverão apresentar excelente definição, resistência ao desgaste e às lavagens, sem desfiamentos, falhas ou
+desbotamentos.
+
+Tamanhos
+
+PP, P, M, G, GG, XG e EXG, a serem definidos posteriormente pela Administração, conforme levantamento das medidas dos
+servidores e tabela de tamanhos fornecida à contratada antes da confecção.
+
+Garantia Mínima
+
+Garantia mínima de 90 (noventa) dias, contados do recebimento definitivo, contra defeitos de fabricação, costuras, bordados,
+tecido, desbotamento prematuro, deformações ou quaisquer vícios que comprometam a qualidade e a utilização da peça.
+
+Referência de Qualidade
+
+Produto confeccionado com materiais novos, de primeira qualidade, destinado ao uso profissional contínuo, com padrão de
+qualidade equivalente ou superior ao utilizado por órgãos públicos e empresas especializadas em vigilância patrimonial,
+atendendo às normas técnicas aplicáveis.
+
+18
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, T Andar - Centro - Coronel Fabriciano/ MG
+
+ITEM 03 - Calça Tática
+Especificação
+
+Descrição
+
+Nomenclatura do Item
+
+Calça Tática.
+
+Unidade de Fornecimento
+
+Unidade
+
+Quantidade
+
+380
+
+Descrição Técnica
+
+Calça tática destinada ao uso profissional dos Vigilantes Patrimoniais, confeccionada com excelente acabamento, alta
+resistência ao desgaste e ao uso contínuo, proporcionando conforto, mobilidade e durabilidade. A peça deverá ser isenta de
+defeitos de fabricação, fios soltos, manchas, costuras irregulares ou quaisquer imperfeições que comprometam sua qualidade.
+
+Material/Tecido
+
+Confeccionada em tecido Polycotton (tela), composto por 67% poliéster e 33% algodão, com gramatura mínima de 230 g/m^
+proporcionando resistência mecânica, conforto térmico, respirabilidade, baixa retração e excelente durabilidade.
+
+Cor
+
+Preta.
+
+Gramatura
+
+Mínima de 230 g/m*.
+
+Costuras
+
+Costuras reforçadas, duplas ou triplas nas áreas de maior esforço, com acabamento uniforme, resistentes ao uso contínuo. A
+peça deverá possuir detalhes de costura na parte frontal e traseira, sem fios aparentes, desfiamentos ou falhas de fabricação.
+
+19
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+Aviamentos
+
+Fechamento frontal por zíper de alta resistência e botão. Passantes reforçados para utilização com cinto tático. Elástico na
+barra inferior da calça. Etiqueta interna contendo identificação do fabricante, composição do tecido, tamanho da peça e
+instruções de conservação. Cada peça deverá ser fornecida embalada individualmente em embalagem plástica transparente e
+lacrada.
+
+Bolsos
+
+A calça deverá possuir 06 (seis) bolsos, distribuídos da seguinte forma: 02 (dois) bolsos frontais superiores, tipo faca, embutidos
+nas laterais da cintura; 02 (dois) bolsos laterais tipo cargo, de grande capacidade, confeccionados no mesmo tecido da peça,
+com lapela e fechamento em velcro; e 02 (dois) bolsos traseiros, também confeccionados no mesmo tecido, com lapela e
+fechamento em velcro. Todos os bolsos deverão possuir costuras reforçadas, excelente acabamento e dimensões compatíveis
+com o uso profissional.
+
+Tamanhos
+
+Disponível nos tamanhos 34 ao 60, os quais serão definidos posteriormente pela Administração, conforme levantamento das
+medidas dos servidores e tabela de tamanhos fornecida pela contratada, devendo ser garantida a substituição das peças que
+apresentarem incompatibilidade de tamanho, sem ônus para a Administração.
+
+Garantia Mínima
+
+Garantia mínima de 90 (noventa) dias, contados do recebimento definitivo, contra defeitos de fabricação, costuras, tecido,
+aviamentos, desbotamento prematuro ou quaisquer vícios que comprometam a qualidade e a utilização da peça.
+
+Referência de Qualidade
+
+Produto confeccionado com materiais novos, de primeira qualidade, destinado ao uso profissional contínuo, com padrão de
+qualidade equivalente ou superior ao utilizado por órgãos públicos e empresas especializadas em vigilância patrimonial,
+atendendo às normas técnicas aplicáveis.
+
+.
+
+\
+\
+
+20
+
+Ks
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+
+1
+
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+*
+
+Item 04 - Cinto Tático Operacional
+Especificação
+
+Descrição
+
+Nome do Item
+
+Cinto Tático Operacional para Vigilante Patrimonial.
+
+Unidade de Fornecimento
+
+Unidade
+
+Quantidade
+
+190
+
+Descrição Técnica
+
+Cinto tático operacional destinado à composição do uniforme institucional dos Vigilantes Patrimoniais, confeccionado com
+excelente acabamento, alta resistência mecânica e durabilidade, adequado ao uso profissional contínuo. O produto deverá ser
+isento de defeitos de fabricação, rebarbas, desfiamentos ou quaisquer imperfeições que comprometam sua utilização.
+
+Material
+
+Confeccionado em fita de nylon de alta resistência, na cor preta, com espessura aproximada de 2,2 mm, resistente ao desgaste,
+à tração e ao uso contínuo.
+
+Cor
+
+Preta.
+
+Dimensões
+
+Largura aproximada de 34 mm e comprimento mínimo de 120 cm, permitindo ajuste conforme a necessidade do usuário.
+
+Fivela
+
+Fivela metálica na cor preta, modelo catraca automática, de alta resistência, com sistema de travamento seguro e ajuste preciso,
+proporcionando praticidade e firmeza durante o uso.
+
+Acabamento
+
+Bordas devidamente acabadas, sem rebarbas, fios aparentes ou desfiamentos. Todos os componentes deverão apresentar
+excelente acabamento e resistência ao uso contínuo.
+
+Tamanhos
+
+Comprimento mínimo de 120 cm, devendo permitir regulagem para adaptação às medidas dos servidores. Caso necessário,
+deverão ser fornecidos cintos em comprimentos superiores, conforme solicitação da Administração.
+
+Garantia Mínima
+
+Garantia mínima de 90 (noventa) dias, contados do recebimento definitivo, contra defeitos de fabricação, rompimento da fita,
+falhas no sistema de travamento da fivela ou quaisquer vícios que comprometam sua utilização.
+
+21
+
+T
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+LmmBnimJ
+
+Referência de Qualidade
+
+Produto confeccionado com materiais novos, de primeira qualidade, destinado ao uso profissional contínuo, apresentando
+padrão de qualidade equivalente ou superior aos cintos operacionais utilizados por órgãos públicos e empresas especializadas
+em vigilância patrimonial.
+
+22
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+2° LOTE
+Item 05 - Coturno Operacional
+Descrição
+
+Especificação
+Nomenclatura do Item
+
+Coturno Operacional para Vigilante Patrimonial.
+
+Unidade de Fornecimento
+
+Unidade
+
+Quantidade
+
+190
+
+Descrição Técnica
+
+Coturno operacional de cano médio, destinado a compor o uniforme institucional dos Vigilantes Patrimoniais,
+proporcionando conforto, estabilidade, resistência e durabilidade para uso contínuo durante a jornada de trabalho. O
+produto deverá apresentar excelente acabamento, ser isento de defeitos de fabricação, deformações, rebarbas,
+descolamentos ou quaisquer imperfeições que comprometam sua utilização.
+
+Material
+
+Confeccionado em couro bovino legítimo hidrofugado ou material sintético de alta resistência e qualidade equivalente, com
+forração interna em material têxtil respirável, proporcionando conforto térmico e resistência ao desgaste.
+
+Cor
+
+Preta.
+
+Solado
+
+Solado em borracha ou poliuretano (PU) bidensidade, antiderrapante, costurado e/ou colado, resistente ao desgaste e com
+desenho que proporcione aderência em diferentes tipos de piso.
+
+Palmilha
+
+Palmilha anatômica, removível, confeccionada em material de alta densidade, com absorção de impacto e umidade,
+proporcionando conforto durante o uso prolongado.
+
+Fechamento
+
+Sistema de fechamento por cadarço de alta resistência, na cor preta, com passadores metálicos ou em polímero de alta
+resistência, permitindo ajuste firme e seguro ao pé.
+
+Acabamento
+
+Cano acolchoado. Altura do cano: aproximadamente 15 cm a 18 cm, (medida a partir da base do solado, admitida variação
+de ± 1 cm). Costuras reforçadas, excelente acabamento interno e externo, sem rebarbas, falhas de costura, descolamentos
+ou imperfeições.
+
+\
+V
+
+23
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luis Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+Numeração
+
+Disponível nos tamanhos 35 ao 46, devendo a contratada fornecer, quando necessário, numeração inferior ou superior à
+especificada, desde que compatível com as medidas dos servidores e previamente solicitada pela Administração. Os
+quantitativos por numeração serão definidos posteriormente, conforme levantamento realizado pela Administração.
+
+Garantia Mínima
+
+Garantia mínima de 06 (seis) meses, contados do recebimento definitivo, contra defeitos de fabricação, descolamento do
+solado, rompimento de costuras, desgaste prematuro dos materiais ou quaisquer vícios que comprometam sua utilização.
+
+Referência de Qualidade
+
+Produto confeccionado com materiais novos, de primeira qualidade, destinado ao uso profissional contínuo, apresentando
+padrão de qualidade equivalente ou superior aos coturnos operacionais utilizados por órgãos públicos e empresas
+especializadas em vigilância patrimonial.
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+ANEXO II
+REFERÊNCIAS VISUAIS
+
+ITENS DO UNIFORME - VIGILÂNCIA PATRIMONIAL / PORTARIA
+1. BLUSA GOLA POLO
+
+2. CAMISETA MANGA CURTA
+
+4. COTURNO OPERACIONAL
+
+5. CINTO TÁTICO (CATRACA AUTOMÁTICA)
+
+3. CALÇA TÁTICA
+
+1
+I
+
+Imagem meramente Hustrath/a.
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Praça Luís Ensch, 64, 2° Andar - Centro - Coronel Fabriciano/ MG
+
+ANEXO III
+GESTÃO E FISCALIZAÇÃO
+A gestão e fiscalização do fornecimento do objeto serão exercidas peios servidores designados a
+seguir, nomeados peias secretarias requisitantes:
+
+SECRETARIA DE GOVERNANÇA DE GESTÃO E TRANSPARÊNCIA
+Gestora de fornecimento
+Nome: Rayani Alves Rocha
+Cargo: Diretora de Monitoramento Integrado e Zeladoria
+Documento assinado digitaimente
+Matrícula: 574557
+p
+^
+
+RAYANI ALVES ROCHA
+Data: 14/10/2026 09:53:55-0300
+Verifique em https://validar.iti.gov.br
+
+Rayani Alves Rocha
+Gestora
+Fiscal de fornecimento
+Nome: Pâmela de Jesus Oliveira Ferreira Silva
+Cargo: Vigilante Patrimonial
+Documento assinado digitaimente
+Matrícula: 711196
+'
+
+PAMEU DE JESUS OLIVEIRA FERREIRA SILVA
+Data: 14/10/2026 10:11:10-0300
+Verifique em https://validar.iti.gov.br
+
+Pâmela de Jesus Oliveira Ferreira Silva
+Fiscal
+
+26
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+ANEXO II – PLANILHA DE FORMAÇÃO DE PREÇOS
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Processo de Compra n.º 305/2026
+Razão Social: ____________________________________________________
+CNPJ: ____.______._____/________-____
+Tel / E-mail: _______________________________________________________
+Objeto: Registro de Preços para futura e eventual aquisição de uniformes institucionais destinados aos
+Vigilantes Patrimoniais e Auxiliares de Serviços da Educação, vinculados ao Departamento de Guarda e
+Vigilância Patrimonial da Prefeitura Municipal de Coronel Fabriciano/MG, tendo como fonte de receita,
+Recursos não Vinculados de Impostos.
+
+LOTE 01:
+ITEM
+
+01
+
+DESCRIÇÃO
+
+ESPECIFICAÇÃO
+
+UN
+
+QTD
+
+BLUSA GOLA POLO DE
+MANGA CURTA
+
+BLUSA GOLA POLO DE MANGA CURTA
+PARA VIGILANTE PATRIMONIAL.
+DESCRIÇÃO TÉCNICA: BLUSA GOLA POLO
+DE MANGA CURTA, DESTINADA AO
+USO PELOS VIGILANTES PATRIMONIAIS,
+CONFECCIONADA COM EXCELENTE
+ACABAMENTO, RESISTÊNCIA AO USO
+CONTÍNUO E ÀS LAVAGENS, ISENTA DE
+DEFEITOS DE FABRICAÇÃO, MANCHAS,
+FIOS SOLTOS, COSTURAS
+IRREGULARES
+OU
+QUAISQUER
+IMPERFEIÇÕES QUE COMPROMETAM SUA
+UTILIZAÇÃO.
+MATERIAL/TECIDO:
+MALHA
+P.V.,
+COMPOSTA POR 67% POLIÉSTER E 33%
+VISCOSE, DE PRIMEIRA QUALIDADE,
+PROPORCIONANDO CONFORTO,
+RESPIRABILIDADE,
+RESISTÊNCIA
+AO
+DESGASTE E ESTABILIDADE DIMENSIONAL
+GOLA: MODELO POLO CONFECCIONADA
+EM MALHA RIBANA/RETILÍNEA, NA
+COR PRETA, COM COMPOSIÇÃO MÍNIMA
+DE 50% POLIÉSTER, PODENDO CONTER
+ALGODÃO, VISCOSE E/OU ELASTANO, COM
+GRAMATURA MÍNIMA DE 250 G/M²,
+APRESENTANDO
+BOA
+ELASTICIDADE,
+RECUPERAÇÃO DIMENSIONAL E
+RESISTÊNCIA À DEFORMAÇÃO.
+COR: PRETA.
+GRAMATURA: MÍNIMA DE 170 G/M²,
+GARANTINDO RESISTÊNCIA, CONFORTO E
+DURABILIDADE.
+COSTURAS: COSTURAS REFORÇADAS EM
+TODA A PEÇA, EXECUTADAS EM
+MÁQUINA OVERLOQUE E GALONEIRA (OU
+EQUIVALENTE), COM ACABAMENTO
+UNIFORME,
+SEM
+FIOS
+APARENTES,
+DESFIAMENTOS OU FALHAS. BARRAS,
+MANGAS
+E
+GOLA
+DEVIDAMENTE
+REFORÇADAS PARA SUPORTAR O USO
+CONTÍNUO.
+AVIAMENTOS: GOLA MODELO POLO
+CONFECCIONADA EM MALHA
+RIBANA/RETILÍNEA,
+NA COR
+PRETA.
+FECHAMENTO FRONTAL COM 02 (DOIS)
+BOTÕES TRANSPARENTES DE ALTA
+RESISTÊNCIA. ETIQUETA INTERNA
+CONTENDO
+IDENTIFICAÇÃO
+DO
+FABRICANTE, COMPOSIÇÃO DO TECIDO,
+TAMANHO DA PEÇA E INSTRUÇÕES DE
+CONSERVAÇÃO. CADA PEÇA DEVERÁ
+SER
+FORNECIDA
+EMBALADA
+INDIVIDUALMENTE
+EM
+EMBALAGEM
+PLÁSTICA
+TRANSPARENTE E LACRADA.
+BORDADOS
+E
+ESTAMPAS
+FRENTE:
+BRASÃO OFICIAL DO MUNICÍPIO DE
+CORONEL FABRICIANO, BORDADO NO
+LADO ESQUERDO SUPERIOR (ALTURA
+DO PEITO).
+
+UN
+
+60,00
+
+MARCA
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+VALOR
+UNIT.
+
+VALOR
+GLOBAL
+
+R$ 53,94
+
+R$ 3.236,40
+
+1
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+03
+
+CAMISETA DE MANGA
+CURTA
+
+MANGA DIREITA: BORDADO NA COR
+BRANCA CONTENDO A INSCRIÇÃO
+"VIGILÂNCIA PATRIMONIAL, SENDO A
+PALAVRA "VIGILÂNCIA" EM FORMATO
+ARQUEADO
+E
+"PATRIMONIAL"
+CENTRALIZADA LOGO ABAIXO. TODOS OS
+BORDADOS
+DEVERÃO
+POSSUIR
+EXCELENTE DEFINIÇÃO, RESISTÊNCIA AO
+DESGASTE E ÀS LAVAGENS, SEM
+DESFIAMENTOS OU DESBOTAMENTOS.
+TAMANHOS: PP, P, M, G, GG, XG E EXG, A
+SEREM DEFINIDOS POSTERIORMENTE
+PELA
+ADMINISTRAÇÃO,
+CONFORME
+LEVANTAMENTO DAS MEDIDAS DOS
+SERVIDORES E TABELA DE TAMANHOS
+FORNECIDA À CONTRATADA ANTES
+DA CONFECÇÃO.
+GARANTIA MÍNIMA: 90 (NOVENTA) DIAS,
+CONTADOS DO RECEBIMENTO
+DEFINITIVO,
+CONTRA
+DEFEITOS
+DE
+FABRICAÇÃO, COSTURAS, BORDADOS,
+AVIAMENTOS,
+DEFORMAÇÕES,
+DESBOTAMENTO PREMATURO E DEMAIS
+VÍCIOS
+QUE
+COMPROMETAM
+A
+QUALIDADE DA PEÇA.
+REFERÊNCIA DE QUALIDADE: UNIFORME
+CONFECCIONADO COM MATERIAIS
+NOVOS,
+DE
+PRIMEIRA
+QUALIDADE,
+ACABAMENTO
+PROFISSIONAL,
+CONFORTO,
+RESISTÊNCIA
+E
+DURABILIDADE,
+EQUIVALENTE
+OU
+SUPERIOR
+AOS
+UTILIZADOS
+POR ÓRGÃOS PÚBLICOS E EMPRESAS
+ESPECIALIZADAS EM VIGILÂNCIA
+PATRIMONIAL, ATENDENDO ÀS NORMAS
+TÉCNICAS APLICÁVEIS.
+CAMISETA DE MANGA CURTA DESCRIÇÃO
+TÉCNICA: CAMISETA DE MANGA
+CURTA DESTINADA AO USO PROFISSIONAL
+DOS VIGILANTES PATRIMONIAIS E
+PORTEIROS,
+CONFECCIONADA
+COM
+EXCELENTE ACABAMENTO, RESISTÊNCIA
+AO USO CONTÍNUO E ÀS LAVAGENS,
+ISENTA DE DEFEITOS DE FABRICAÇÃO,
+FIOS
+SOLTOS,
+MANCHAS, COSTURAS
+IRREGULARES OU QUAISQUER
+IMPERFEIÇÕES QUE COMPROMETAM SUA
+QUALIDADE E DURABILIDADE.
+MATERIAL/TECIDO: CONFECCIONADA EM
+MALHA P.V., COMPOSTA POR 67%
+POLIÉSTER E 33% VISCOSE, DE PRIMEIRA
+QUALIDADE, COM GRAMATURA
+MÍNIMA DE 170 G/M², PROPORCIONANDO
+CONFORTO TÉRMICO,
+RESPIRABILIDADE,
+RESISTÊNCIA
+AO
+DESGASTE, ESTABILIDADE DIMENSIONAL E
+EXCELENTE DURABILIDADE.
+COR: PRETA.
+GRAMATURA: MÍNIMA DE 170 G/M².
+COSTURAS: COSTURAS REFORÇADAS EM
+TODA A PEÇA, EXECUTADAS COM
+ACABAMENTO UNIFORME, SEM FIOS
+APARENTES, DESFIAMENTOS OU FALHAS
+DE
+FABRICAÇÃO,
+GARANTINDO
+RESISTÊNCIA AO USO CONTÍNUO E ÀS
+LAVAGENS.
+AVIAMENTOS:
+GOLA
+REDONDA
+CONFECCIONADA EM RIBANA, NA COR
+PRETA,
+COM
+EXCELENTE
+ELASTICIDADE
+E
+ACABAMENTO. ETIQUETA INTERNA
+CONTENDO
+IDENTIFICAÇÃO
+DO
+FABRICANTE, COMPOSIÇÃO DO TECIDO,
+TAMANHO DA PEÇA E INSTRUÇÕES DE
+CONSERVAÇÃO. CADA PEÇA DEVERÁ
+SER
+FORNECIDA
+EMBALADA
+INDIVIDUALMENTE
+EM
+EMBALAGEM
+PLÁSTICA
+TRANSPARENTE E LACRADA.
+
+UN
+
+380,00
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+R$ 59,70
+
+R$22.693,60
+
+2
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+02
+
+CALÇA TATICA
+
+BORDADOS E ESTAMPAS FRENTE: BRASÃO
+OFICIAL DO MUNICÍPIO DE
+CORONEL FABRICIANO, BORDADO NO
+LADO ESQUERDO SUPERIOR (ALTURA
+DO PEITO).
+COSTAS: BORDADO NA COR BRANCA
+CONTENDO A INSCRIÇÃO "VIGILÂNCIA
+PATRIMONIAL",
+SENDO
+A
+PALAVRA
+"VIGILÂNCIA" DISPOSTA EM FORMATO
+ARQUEADO NA PARTE SUPERIOR E A
+PALAVRA "PATRIMONIAL"
+CENTRALIZADA LOGO ABAIXO.
+OU COSTAS: BORDADO NA COR BRANCA
+CONTENDO A INSCRIÇÃO
+"PORTARIA", CENTRALIZADO NA PARTE
+SUPERIOR DAS COSTAS.
+(QUANTIDADE
+INFORMADA
+POSTERIORMENTE PELA ADMINISTRAÇÃO).
+TODOS
+OS BORDADOS DEVERÃO APRESENTAR
+EXCELENTE DEFINIÇÃO, RESISTÊNCIA
+AO DESGASTE E ÀS LAVAGENS, SEM
+DESFIAMENTOS, FALHAS OU
+DESBOTAMENTOS.
+TAMANHOS: PP, P, M, G, GG, XG E EXG, A
+SEREM DEFINIDOS POSTERIORMENTE
+PELA
+ADMINISTRAÇÃO,
+CONFORME
+LEVANTAMENTO DAS MEDIDAS DOS
+SERVIDORES E TABELA DE TAMANHOS
+FORNECIDA À CONTRATADA ANTES
+DA CONFECÇÃO.
+GARANTIA MÍNIMA: GARANTIA MÍNIMA DE
+90 (NOVENTA) DIAS, CONTADOS DO
+RECEBIMENTO
+DEFINITIVO,
+CONTRA
+DEFEITOS DE FABRICAÇÃO, COSTURAS,
+BORDADOS,
+TECIDO,
+DESBOTAMENTO
+PREMATURO, DEFORMAÇÕES OU
+QUAISQUER VÍCIOS QUE COMPROMETAM A
+QUALIDADE E A UTILIZAÇÃO DA
+PEÇA.
+REFERÊNCIA DE QUALIDADE: PRODUTO
+CONFECCIONADO COM MATERIAIS
+NOVOS,
+DE
+PRIMEIRA
+QUALIDADE,
+DESTINADO AO USO PROFISSIONAL
+CONTÍNUO, COM PADRÃO DE QUALIDADE
+EQUIVALENTE OU SUPERIOR AO
+UTILIZADO POR ÓRGÃOS PÚBLICOS E
+EMPRESAS ESPECIALIZADAS EM
+VIGILÂNCIA PATRIMONIAL, ATENDENDO
+ÀS NORMAS TÉCNICAS APLICÁVEIS.
+CALÇA TATICA DESCRIÇÃO TÉCNICA:
+CALÇA TÁTICA DESTINADA AO USO
+PROFISSIONAL
+DOS
+VIGILANTES
+PATRIMONIAIS, CONFECCIONADA COM
+EXCELENTE
+ACABAMENTO,
+ALTA
+RESISTÊNCIA AO DESGASTE E AO USO
+CONTÍNUO, PROPORCIONANDO CONFORTO,
+MOBILIDADE E DURABILIDADE. A
+PEÇA DEVERÁ SER ISENTA DE DEFEITOS DE
+FABRICAÇÃO, FIOS SOLTOS,
+MANCHAS, COSTURAS IRREGULARES OU
+QUAISQUER IMPERFEIÇÕES QUE
+COMPROMETAM SUA QUALIDADE.
+MATERIAL/TECIDO: CONFECCIONADA EM
+TECIDO POLYCOTTON (TELA),
+COMPOSTO POR 67% POLIÉSTER E 33%
+ALGODÃO, COM GRAMATURA MÍNIMA
+DE
+230
+G/M²,
+PROPORCIONANDO
+RESISTÊNCIA MECÂNICA, CONFORTO
+TÉRMICO,
+RESPIRABILIDADE,
+BAIXA
+RETRAÇÃO E EXCELENTE DURABILIDADE.
+COR: PRETA.
+GRAMATURA: MÍNIMA DE 230 G/M².
+COSTURAS:
+COSTURAS
+REFORÇADAS,
+DUPLAS OU TRIPLAS NAS ÁREAS DE
+MAIOR ESFORÇO, COM ACABAMENTO
+UNIFORME, RESISTENTES AO USO
+CONTÍNUO. A PEÇA DEVERÁ POSSUIR
+DETALHES DE COSTURA NA PARTE
+FRONTAL
+E
+TRASEIRA,
+SEM
+FIOS
+
+UN
+
+380,00
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+R$ 260,53
+
+R$ 99.001,40
+
+3
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+04
+
+CINTO TATICO
+
+APARENTES, DESFIAMENTOS OU FALHAS
+DE
+FABRICAÇÃO.
+AVIAMENTOS: FECHAMENTO FRONTAL POR
+ZÍPER DE ALTA RESISTÊNCIA E
+BOTÃO. PASSANTES REFORÇADOS PARA
+UTILIZAÇÃO COM CINTO TÁTICO.
+ELÁSTICO NA BARRA INFERIOR DA CALÇA.
+ETIQUETA INTERNA CONTENDO
+IDENTIFICAÇÃO
+DO
+FABRICANTE,
+COMPOSIÇÃO DO TECIDO, TAMANHO DA
+PEÇA E INSTRUÇÕES DE CONSERVAÇÃO.
+CADA PEÇA DEVERÁ SER
+FORNECIDA
+EMBALADA
+INDIVIDUALMENTE
+EM
+EMBALAGEM
+PLÁSTICA
+TRANSPARENTE E LACRADA.
+BOLSOS: A CALÇA DEVERÁ POSSUIR 06
+(SEIS) BOLSOS, DISTRIBUÍDOS DA
+SEGUINTE FORMA: 02 (DOIS) BOLSOS
+FRONTAIS SUPERIORES, TIPO FACA,
+EMBUTIDOS NAS LATERAIS DA CINTURA; 02
+(DOIS) BOLSOS LATERAIS TIPO
+CARGO,
+DE
+GRANDE
+CAPACIDADE,
+CONFECCIONADOS NO MESMO TECIDO DA
+PEÇA, COM LAPELA E FECHAMENTO EM
+VELCRO; E 02 (DOIS) BOLSOS
+TRASEIROS, TAMBÉM CONFECCIONADOS
+NO MESMO TECIDO, COM LAPELA E
+FECHAMENTO EM VELCRO. TODOS OS
+BOLSOS DEVERÃO POSSUIR
+COSTURAS
+REFORÇADAS,
+EXCELENTE
+ACABAMENTO E DIMENSÕES
+COMPATÍVEIS COM O USO PROFISSIONAL.
+TAMANHOS: DISPONÍVEL NOS TAMANHOS
+34 AO 60, OS QUAIS SERÃO
+DEFINIDOS
+POSTERIORMENTE
+PELA
+ADMINISTRAÇÃO, CONFORME
+LEVANTAMENTO DAS MEDIDAS DOS
+SERVIDORES E TABELA DE TAMANHOS
+FORNECIDA PELA CONTRATADA, DEVENDO
+SER GARANTIDA A SUBSTITUIÇÃO
+DAS
+PEÇAS
+QUE
+APRESENTAREM
+INCOMPATIBILIDADE DE TAMANHO, SEM
+ÔNUS PARA A ADMINISTRAÇÃO.
+GARANTIA MÍNIMA: GARANTIA MÍNIMA DE
+90 (NOVENTA) DIAS, CONTADOS DO
+RECEBIMENTO
+DEFINITIVO,
+CONTRA
+DEFEITOS DE FABRICAÇÃO, COSTURAS,
+TECIDO, AVIAMENTOS, DESBOTAMENTO
+PREMATURO OU QUAISQUER VÍCIOS
+QUE COMPROMETAM A QUALIDADE E A
+UTILIZAÇÃO DA PEÇA.
+REFERÊNCIA DE QUALIDADE: PRODUTO
+CONFECCIONADO COM MATERIAIS
+NOVOS,
+DE
+PRIMEIRA
+QUALIDADE,
+DESTINADO AO USO PROFISSIONAL
+CONTÍNUO, COM PADRÃO DE QUALIDADE
+EQUIVALENTE OU SUPERIOR AO
+UTILIZADO POR ÓRGÃOS PÚBLICOS E
+EMPRESAS ESPECIALIZADAS EM
+VIGILÂNCIA PATRIMONIAL, ATENDENDO
+ÀS NORMAS TÉCNICAS APLICÁVEIS.
+CINTO
+TATICO
+OPERACIONAL
+PARA
+VIGILANTE PATRIMONIAL DESCRIÇÃO
+TÉCNICA: CINTO TÁTICO OPERACIONAL
+DESTINADO À COMPOSIÇÃO DO
+UNIFORME
+INSTITUCIONAL
+DOS
+VIGILANTES
+PATRIMONIAIS,
+CONFECCIONADO
+COM EXCELENTE ACABAMENTO, ALTA
+RESISTÊNCIA MECÂNICA E
+DURABILIDADE, ADEQUADO AO USO
+PROFISSIONAL CONTÍNUO. O PRODUTO
+DEVERÁ SER ISENTO DE DEFEITOS DE
+FABRICAÇÃO, REBARBAS,
+DESFIAMENTOS
+OU
+QUAISQUER
+IMPERFEIÇÕES QUE COMPROMETAM SUA
+UTILIZAÇÃO.
+MATERIAL: CONFECCIONADO EM FITA DE
+
+UN
+
+190,00
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+R$ 172,42
+
+R$ 32.759,80
+
+4
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+NYLON DE ALTA RESISTÊNCIA, NA
+COR PRETA, COM ESPESSURA APROXIMADA
+DE 2,2 MM, RESISTENTE AO
+DESGASTE, À TRAÇÃO E AO USO
+CONTÍNUO.
+COR: PRETA.
+DIMENSÕES: LARGURA APROXIMADA DE 34
+MM E COMPRIMENTO MÍNIMO DE
+120 CM, PERMITINDO AJUSTE CONFORME A
+NECESSIDADE DO USUÁRIO.
+FIVELA: FIVELA METÁLICA NA COR PRETA,
+MODELO CATRACA AUTOMÁTICA,
+DE ALTA RESISTÊNCIA, COM SISTEMA DE
+TRAVAMENTO SEGURO E AJUSTE
+PRECISO, PROPORCIONANDO PRATICIDADE
+E FIRMEZA DURANTE O USO.
+ACABAMENTO: BORDAS DEVIDAMENTE
+ACABADAS, SEM REBARBAS, FIOS
+APARENTES OU DESFIAMENTOS. TODOS OS
+COMPONENTES DEVERÃO
+APRESENTAR EXCELENTE ACABAMENTO E
+RESISTÊNCIA
+AO
+USO
+CONTÍNUO
+TAMANHOS: COMPRIMENTO MÍNIMO DE 120
+CM, DEVENDO PERMITIR
+REGULAGEM
+PARA
+ADAPTAÇÃO
+ÀS
+MEDIDAS DOS SERVIDORES. CASO
+NECESSÁRIO, DEVERÃO SER FORNECIDOS
+CINTOS EM COMPRIMENTOS
+SUPERIORES, CONFORME SOLICITAÇÃO DA
+ADMINISTRAÇÃO.
+GARANTIA MÍNIMA: GARANTIA MÍNIMA DE
+90 (NOVENTA) DIAS, CONTADOS DO
+RECEBIMENTO
+DEFINITIVO,
+CONTRA
+DEFEITOS DE FABRICAÇÃO, ROMPIMENTO
+DA FITA, FALHAS NO SISTEMA DE
+TRAVAMENTO DA FIVELA OU QUAISQUER
+VÍCIOS
+QUE
+COMPROMETAM
+SUA
+UTILIZAÇÃO.
+REFERÊNCIA DE QUALIDADE: PRODUTO
+CONFECCIONADO COM MATERIAIS
+NOVOS,
+DE
+PRIMEIRA
+QUALIDADE,
+DESTINADO AO USO PROFISSIONAL
+CONTÍNUO, APRESENTANDO PADRÃO DE
+QUALIDADE EQUIVALENTE OU
+SUPERIOR AOS CINTOS OPERACIONAIS
+UTILIZADOS POR ÓRGÃOS PÚBLICOS E
+EMPRESAS
+ESPECIALIZADAS
+EM
+VIGILÂNCIA PATRIMONIAL.
+
+LOTE 02:
+ITEM
+
+05
+
+DESCRIÇÃO
+
+ESPECIFICAÇÃO
+
+UN
+
+QTD
+
+COTURNO
+OPERACIONAL
+
+COTURNO OPERACIONAL PARA VIGILANTE
+PATRIMONIAL DESCRIÇÃO
+TÉCNICA: COTURNO OPERACIONAL DE
+CANO MÉDIO, DESTINADO A COMPOR O
+UNIFORME
+INSTITUCIONAL
+DOS
+VIGILANTES
+PATRIMONIAIS,
+PROPORCIONANDO
+CONFORTO, ESTABILIDADE, RESISTÊNCIA E
+DURABILIDADE PARA USO
+CONTÍNUO DURANTE A JORNADA DE
+TRABALHO. O PRODUTO DEVERÁ
+APRESENTAR EXCELENTE ACABAMENTO,
+SER ISENTO DE DEFEITOS DE
+FABRICAÇÃO, DEFORMAÇÕES, REBARBAS,
+DESCOLAMENTOS OU QUAISQUER
+IMPERFEIÇÕES QUE COMPROMETAM SUA
+UTILIZAÇÃO.
+MATERIAL: CONFECCIONADO EM COURO
+BOVINO LEGÍTIMO HIDROFUGADO OU
+MATERIAL
+SINTÉTICO
+DE
+ALTA
+RESISTÊNCIA E QUALIDADE EQUIVALENTE,
+COM
+FORRAÇÃO INTERNA EM MATERIAL TÊXTIL
+RESPIRÁVEL, PROPORCIONANDO
+CONFORTO TÉRMICO E RESISTÊNCIA AO
+DESGASTE.
+COR: PRETA.
+SOLADO: SOLADO EM BORRACHA OU
+
+PARES
+
+190,00
+
+MARCA
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+VALOR
+UNIT.
+
+VALOR
+GLOBAL
+
+R$ 354,33
+
+R$ 67.322,70
+
+5
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+POLIURETANO (PU) BIDENSIDADE,
+ANTIDERRAPANTE,
+COSTURADO
+E/OU
+COLADO, RESISTENTE AO DESGASTE E
+COM
+DESENHO
+QUE
+PROPORCIONE
+ADERÊNCIA EM DIFERENTES TIPOS DE PIS
+PALMILHA:
+PALMILHA
+ANATÔMICA,
+REMOVÍVEL, CONFECCIONADA EM
+MATERIAL DE ALTA DENSIDADE, COM
+ABSORÇÃO DE IMPACTO E UMIDADE,
+PROPORCIONANDO CONFORTO DURANTE O
+USO PROLONGADO.
+FECHAMENTO: SISTEMA DE FECHAMENTO
+POR CADARÇO DE ALTA
+RESISTÊNCIA, NA COR PRETA, COM
+PASSADORES METÁLICOS OU EM
+POLÍMERO
+DE
+ALTA
+RESISTÊNCIA,
+PERMITINDO AJUSTE FIRME E SEGURO AO
+PÉ.
+ACABAMENTO:
+CANO
+ACOLCHOADO,
+ALTURA DO CANO: APROXIMADAMENTE
+15 CM A 18 CM, (MEDIDA A PARTIR DA BASE
+DO SOLADO, ADMITIDA
+VARIAÇÃO DE ± 1 CM). COSTURAS
+REFORÇADAS, EXCELENTE ACABAMENTO
+INTERNO E EXTERNO, SEM REBARBAS,
+FALHAS DE COSTURA,
+DESCOLAMENTOS OU IMPERFEIÇÕES.
+NUMERAÇÃO: DISPONÍVEL NOS TAMANHOS
+35 AO 46, DEVENDO A
+CONTRATADA
+FORNECER,
+QUANDO
+NECESSÁRIO, NUMERAÇÃO INFERIOR OU
+SUPERIOR À ESPECIFICADA, DESDE QUE
+COMPATÍVEL COM AS MEDIDAS DOS
+SERVIDORES E PREVIAMENTE SOLICITADA
+PELA ADMINISTRAÇÃO. OS
+QUANTITATIVOS POR NUMERAÇÃO SERÃO
+DEFINIDOS POSTERIORMENTE,
+CONFORME LEVANTAMENTO REALIZADO
+PELA ADMINISTRAÇÃO.
+GARANTIA MÍNIMA: GARANTIA MÍNIMA DE
+06 (SEIS) MESES, CONTADOS DO
+RECEBIMENTO
+DEFINITIVO,
+CONTRA
+DEFEITOS DE FABRICAÇÃO,
+DESCOLAMENTO
+DO
+SOLADO,
+ROMPIMENTO DE COSTURAS, DESGASTE
+PREMATURO
+DOS
+MATERIAIS
+OU
+QUAISQUER VÍCIOS QUE COMPROMETAM
+SUA UTILIZAÇÃO.
+REFERÊNCIA DE QUALIDADE: PRODUTO
+CONFECCIONADO COM MATERIAIS
+NOVOS,
+DE
+PRIMEIRA
+QUALIDADE,
+DESTINADO AO USO PROFISSIONAL
+CONTÍNUO, APRESENTANDO PADRÃO DE
+QUALIDADE EQUIVALENTE OU
+SUPERIOR AOS COTURNOS OPERACIONAIS
+UTILIZADOS POR ÓRGÃOS
+PÚBLICOS E EMPRESAS ESPECIALIZADAS
+EM VIGILÂNCIA PATRIMONIAL.
+
+VALOR GLOBAL
+
+R$ 225.013,90
+
+Observações: Declaro expressamente que nos preços cotados estarão inclusos os impostos, taxas, fretes e as
+despesas decorrentes do fornecimento, deduzidos quaisquer descontos que venham a ser concedidos.
+Validade da proposta: 60(sessenta) dias.
+Dados para pagamentos:
+Código Bancário: ____________
+
+Agência: _______________
+
+Conta Corrente: ______________
+
+Data: _____/_____/_______
+_________________________________________________
+Assinatura Representante Legal
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+6
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+ANEXO III – MINUTA DE ATA DE REGISTRO DE PREÇOS
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Processo de Compra n.º 305/2026
+O Município de Coronel Fabriciano, com sede na Praça Dr. Louis Ensch n.º 64, Centro em Coronel Fabriciano/MG,
+inscrito no Cadastro Nacional de Pessoa Jurídica - CNPJ sob o nº 19.875.046/0001-82, representado pelo Prefeito
+Municipal, Senhor SADI LUCCA, considerando o julgamento do Pregão Eletrônico n.° 086/2026, Registro de Preços
+n.° 042/2026, publicado no ...... de ...../...../2026, Processo Licitatório n.º ___/2026, RESOLVE registrar os preços
+da(s) empresa(s) indicada(s) e qualificada(s) nesta ATA, de acordo com a classificação por ela(s) alcançada(s) e
+na(s) quantidade(s) cotada(s), atendendo as condições previstas no edital, sujeitando-se as partes às normas
+constantes Lei nº 14.133, de 1 de abril de 2021 e suas alterações, no Decreto n.º 11.462/23, e em conformidade com
+as disposições a seguir:
+CLÁUSULA PRIMEIRA - DO OBJETO
+1.1. A presente Ata tem por objeto a futura e eventual aquisição de uniformes, para os servidores públicos do
+Município de Coronel Fabriciano/MG, tendo como fonte de receita, Transferências Fundo a Fundo de Recursos do
+SUS Provenientes do Governo Estadual e Recursos não Vinculados de Impostos.
+1.2. Constitui anexo desta Ata:
+Anexo I – Proposta Readequada.
+CLÁUSULA SEGUNDA - DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+2.1. Os preços registrados, as especificações do objeto, as quantidades, fornecedor (es) e as demais condições
+ofertadas na(s) proposta(s) são as constantes do Anexo I – Proposta Readequada, desta Ata.
+CLÁUSULA TERCEIRA - DA ADESÃO À ATA DE REGISTRO DE PREÇOS
+3.1. A ata de registro de preços, durante sua validade, poderá ser utilizada por qualquer órgão ou entidade da
+administração pública que não tenha participado do certame licitatório, mediante anuência do órgão gerenciador,
+desde que devidamente justificada a vantagem e respeitadas, no que couber, as condições e as regras estabelecidas
+na Lei nº 14.133, de 2021 e no Decreto n.º 11.462/23.
+3.2. Caberá ao fornecedor beneficiário da Ata de Registro de Preços, observadas as condições nela estabelecidas,
+optar pela aceitação ou não do fornecimento, desde que este fornecimento não prejudique as obrigações
+anteriormente assumidas com o órgão gerenciador e órgãos participantes.
+3.3. As aquisições ou contratações adicionais a que se refere este item não poderão exceder, por órgão, a 50%
+(cinquenta) por cento dos quantitativos dos itens do instrumento convocatório e registrados na ata de registro de
+preços para o órgão gerenciador e órgãos participantes.
+3.4. As adesões à ata de registro de preços são limitadas, na totalidade, ao máximo dobro do quantitativo de cada
+item registrado na ata de registro de preços para o órgão gerenciador e órgãos participantes, independente do
+número de órgãos não participantes que eventualmente aderirem.
+3.4.1. Tratando-se de item exclusivo para microempresas e empresas de pequeno porte e cooperativas enquadradas
+no artigo 34 da Lei n° 11.488, de 2007, o órgão gerenciador somente autorizará a adesão caso o valor da contratação
+pretendida pelo aderente, somado aos valores das contratações já previstas para o órgão gerenciador e participantes
+ou já destinadas à aderentes anteriores, não ultrapasse o limite de R$ 80.000,00 (oitenta mil reais) (Acórdão TCU nº
+2957/2011 – P).
+3.5. Ao órgão não participante que aderir à ata competem os atos relativos à cobrança do cumprimento pelo
+fornecedor das obrigações contratualmente assumidas e a aplicação, observada a ampla defesa e o contraditório, de
+eventuais penalidades decorrentes do descumprimento de cláusulas contratuais, em relação as suas próprias
+contratações, informando as ocorrências ao órgão gerenciador.
+3.6. Após a autorização do órgão gerenciador, o órgão não participante deverá efetivar a contratação solicitada em
+até noventa dias, observado o prazo de validade da Ata de Registro de Preços.
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+7
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+3.6.1. Caberá ao órgão gerenciador autorizar, excepcional e justificadamente, a prorrogação do prazo para efetivação
+da contratação, respeitado o prazo de vigência da ata, desde que solicitada pelo órgão não participante.
+CLÁUSULA QUARTA – VALIDADE DA ATA
+4.1. A validade da Ata de Registro de Preços será de 12 meses, a partir da data de sua assinatura, podendo ser
+prorrogada na forma do art. 84 da Lei de Licitações n.º 14.133/21.
+CLÁUSULA QUINTA - REVISÃO E CANCELAMENTO
+5.1. A Administração realizará pesquisa de mercado periodicamente, em intervalos não superiores a 180 (cento e
+oitenta) dias, a fim de verificar a vantajosidade dos preços registrados nesta Ata.
+5.2. Os preços registrados poderão ser revistos em decorrência de eventual redução dos preços praticados no
+mercado ou de fato que eleve o custo do objeto registrado, cabendo à Administração promover as negociações junto
+ao(s) fornecedor(es).
+5.3. Quando o preço registrado tornar-se superior ao preço praticado no mercado por motivo superveniente, a
+Administração convocará o(s) fornecedor(es) para negociar(em) a redução dos preços aos valores praticados pelo
+mercado.
+5.4. O fornecedor que não aceitar reduzir seu preço ao valor praticado pelo mercado será liberado do compromisso
+assumido, sem aplicação de penalidade.
+5.4.1. A ordem de classificação dos fornecedores que aceitarem reduzir seus preços aos valores de mercado
+observará a classificação original.
+5.5. Quando o preço de mercado tornar-se superior aos preços registrados e o fornecedor não puder cumprir o
+compromisso, o órgão gerenciador poderá:
+5.5.1. Liberar o fornecedor do compromisso assumido, caso a comunicação ocorra antes do pedido de fornecimento,
+e sem aplicação da penalidade se confirmada a veracidade dos motivos e comprovantes apresentados; e
+5.5.2. Convocar os demais fornecedores para assegurar igual oportunidade de negociação.
+5.6. Não havendo êxito nas negociações, o órgão gerenciador deverá proceder à revogação desta ata de registro de
+preços, adotando as medidas cabíveis para obtenção da contratação mais vantajosa.
+5.7. O registro do fornecedor será cancelado quando:
+5.7.1. Descumprir as condições da ata de registro de preços;
+5.7.2. Não retirar a nota de empenho ou instrumento equivalente no prazo estabelecido pela Administração, sem
+justificativa aceitável;
+5.7.3. Não aceitar reduzir o seu preço registrado, na hipótese deste se tornar superior àqueles praticados no
+mercado; ou
+5.7.4. Sofrer sanção administrativa cujo efeito torne-o proibido de celebrar contrato administrativo, alcançando o
+órgão gerenciador e órgão(s) participante(s).
+5.8. O cancelamento de registros nas hipóteses previstas nos itens 5.7.1, 5.7.2 e 5.7.4 será formalizado por
+despacho do órgão gerenciador, assegurado o contraditório e a ampla defesa.
+5.9. O cancelamento do registro de preços poderá ocorrer por fato superveniente, decorrente de caso fortuito ou força
+maior, que prejudique o cumprimento da ata, devidamente comprovados e justificados:
+5.9.1. por razão de interesse público; ou
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+8
+
+Estado de Minas Gerais
+
+PREFEITURA MUNICIPAL DE CORONEL FABRICIANO
+Assessoria de Licitações
+Praça Louis Ensch, 64, 2° Andar – Sala 219 – Centro – Coronel Fabriciano/ MG
+Tel: (31) 3406-7540 / 3406-7452 - E-mail: licitacao@fabriciano.mg.gov.br
+
+5.9.2. a pedido do fornecedor.
+CLÁUSULA SEXTA – DAS PENALIDADES
+6.1. O descumprimento da Ata de Registro de Preços ensejará aplicação das penalidades estabelecidas no Edital.
+6.2. É da competência do órgão gerenciador a aplicação das penalidades decorrentes do descumprimento do
+pactuado nesta ata de registro de preço (Decreto n.º 11.462/23), exceto nas hipóteses em que o descumprimento
+disser respeito às contratações dos órgãos participantes, caso no qual caberá ao respectivo órgão participante a
+aplicação da penalidade (Decreto n.º 11.462/23).
+6.3. O órgão participante deverá comunicar ao órgão gerenciador qualquer das ocorrências previstas no art. 20 do
+Decreto nº 7.892/2013, dada a necessidade de instauração de procedimento para cancelamento do registro do
+fornecedor.
+CLÁUSULA SÉTIMA - CONDIÇÕES GERAIS
+7.1. As condições gerais do fornecimento, tais como os prazos para entrega e recebimento do objeto, as obrigações
+da Administração e do fornecedor registrado, penalidades e demais condições do ajuste, encontram-se definidos no
+Termo de Referência, ANEXO AO EDITAL.
+7.2. É vedado efetuar acréscimos nos quantitativos fixados nesta ata de registro de preços, inclusive o acréscimo de
+que trata o art. 125 da Lei nº 14.133/21, nos termos do art. 12, §1º do Decreto n.º 11.462/23.
+7.3. No caso de adjudicação por preço global de grupo de itens, só será admitida a contratação dos itens nas
+seguintes hipóteses.
+7.3.1. contratação da totalidade dos itens de grupo, respeitadas as proporções de quantitativos definidos no certame;
+ou
+7.3.2. contratação de item isolado para o qual o preço unitário adjudicado ao vencedor seja o menor preço válido
+ofertado para o mesmo item na fase de lances. Para firmeza e validade do pactuado, a presente Ata foi lavrada em
+02 (duas) vias de igual teor, que, depois de lida e achada em ordem, vai assinada pelas partes.
+
+Coronel Fabriciano/MG,.........de .............. de 2026.
+
+Sadi Lucca
+PREFEITO
+
+Ahirton Vitória dos Reis Filho
+Agente de Contratação
+
+Sr. (a) xxxxxxx – representante legal da NOME DA EMPRESA (RAZÃO SOCIAL) _____________________
+
+Pregão Eletrônico n.º 086/2026 - Registro de Preços n.º 042/2026 – Aquisição de Uniformes.
+
+9

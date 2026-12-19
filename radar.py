@@ -371,8 +371,9 @@ def extrair_textos(abertos, docs_p, pasta, perfil):
     pasta.mkdir(parents=True, exist_ok=True)
     for f in pasta.glob("*.txt.gz"):  # formato antigo
         f.unlink()
-    for f in pasta.glob("*.txt"):
-        if f.name[:-4] not in alvo:
+    vivos = {sid_texto(a["id"]) for a in abertos}
+    for f in pasta.glob("*.txt"):  # apaga só o texto de edital que saiu da lista (não o que ficou sem docs hoje)
+        if f.name[:-4] not in vivos:
             f.unlink()
     faltam = [(k, u) for k, u in alvo.items() if not (pasta / f"{k}.txt").exists()]
     def um(par):
