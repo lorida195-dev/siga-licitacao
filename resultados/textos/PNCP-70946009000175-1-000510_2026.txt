@@ -1,23 +1,0 @@
-Assinado por 2 pessoas: DAIANE CRISTINA DE MORAES e MARCOS ADRIANO CANTERO
-Para verificar a validade das assinaturas, acesse https://saoroque.1doc.com.br/verificacao/CA88-1737-E330-E756 e informe o código CA88-1737-E330-E756
-
-Assinado por 2 pessoas: DAIANE CRISTINA DE MORAES e MARCOS ADRIANO CANTERO
-Para verificar a validade das assinaturas, acesse https://saoroque.1doc.com.br/verificacao/CA88-1737-E330-E756 e informe o código CA88-1737-E330-E756
-
-VERIFICAÇÃO DAS
-ASSINATURAS
-
-Código para verificação: CA88-1737-E330-E756
-Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
-
-DAIANE CRISTINA DE MORAES (CPF 342.XXX.XXX-19) em 17/03/2026 15:57:43 GMT-03:00
-Papel: Parte
-Emitido por: Sub-Autoridade Certificadora 1Doc (Assinatura 1Doc)
-
-MARCOS ADRIANO CANTERO (CPF 272.XXX.XXX-26) em 17/03/2026 17:21:29 GMT-03:00
-Papel: Parte
-Emitido por: Sub-Autoridade Certificadora 1Doc (Assinatura 1Doc)
-
-Para verificar a validade das assinaturas, acesse a Central de Verificação por meio do link:
-
-https://saoroque.1doc.com.br/verificacao/CA88-1737-E330-E756
