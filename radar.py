@@ -308,11 +308,16 @@ def buscar_itens_pncp(abertos, caminho):
 
 def buscar_docs_pncp(abertos, caminho):
     """Lista de documentos (edital, anexos, termo de referência) de cada edital PNCP da lista do app.
-    API /pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos. Grava resultados/docs.json."""
+    API /pncp/v1/orgaos/{cnpj}/compras/{ano}/{seq}/arquivos. Grava resultados/docs.json.
+    Editais que já têm documentos guardados não são consultados de novo (o PNCP às vezes fica lento)."""
+    try:
+        antigo = json.loads(caminho.read_text(encoding="utf-8"))
+    except Exception:
+        antigo = {}
     alvos = []
     for a in abertos:
         m = re.search(r"/editais/(\d{14})/(\d{4})/(\d+)", a.get("link") or "")
-        if a.get("fonte") == "PNCP" and m:
+        if a.get("fonte") == "PNCP" and m and not antigo.get(a["id"]):
             alvos.append((a["id"], m.groups()))
     def um(par):
         ident, (cnpj, ano, seq) = par
@@ -329,7 +334,8 @@ def buscar_docs_pncp(abertos, caminho):
                 lista.append({"t": (d.get("titulo") or "").strip()[:200], "tipo": d.get("tipoDocumentoNome") or d.get("tipoDocumentoDescricao") or "", "url": url})
         return ident, lista
     t0 = time.time()
-    docs = {a["id"]: [{"t": "Publicação no DOM/SC", "tipo": "Aviso", "url": a["pdf"]}] for a in abertos if (a.get("pdf") or "").startswith("https://")}
+    docs = {a["id"]: antigo[a["id"]] for a in abertos if antigo.get(a["id"])}
+    docs.update({a["id"]: [{"t": "Publicação no DOM/SC", "tipo": "Aviso", "url": a["pdf"]}] for a in abertos if (a.get("pdf") or "").startswith("https://")})
     with ThreadPoolExecutor(max_workers=4) as ex:
         for ident, lista in ex.map(um, alvos):
             if lista:
