@@ -24,7 +24,7 @@ try:
     itens.update(json.loads((RES / "historico_itens_tce.json").read_text(encoding="utf-8")))
 except Exception:
     pass
-campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "homologado", "abertura",
+campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "uasg", "modalidade", "numero", "valor", "homologado", "abertura",
           "encerramento", "publicado", "situacao", "link", "compat", "tipo"]
 saida = []
 for h in hist["itens"]:

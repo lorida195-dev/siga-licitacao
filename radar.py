@@ -179,6 +179,7 @@ def buscar_pncp(perfil, hoje):
                     "orgao": org.get("razaoSocial") or uni.get("nomeUnidade") or "",
                     "uf": uni.get("ufSigla") or "",
                     "municipio": uni.get("municipioNome") or "",
+                    "uasg": str(uni.get("codigoUnidade") or ""),
                     "modalidade": it.get("modalidadeNome") or MODALIDADES_PNCP.get(mod, str(mod)),
                     "numero": f'{it.get("numeroCompra") or ""}/{ano or ""}',
                     "valor": float(it.get("valorTotalEstimado") or 0),
