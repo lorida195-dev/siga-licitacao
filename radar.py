@@ -821,7 +821,7 @@ def main(argv):
         anteriores = json.loads(abertos_p.read_text(encoding="utf-8")).get("itens", [])
     except Exception:
         anteriores = []
-    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa", "publicado", "pdf"]
+    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "uasg", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa", "publicado", "pdf"]
     junt = {}
     for a in anteriores:  # reclassifica com o perfil atual (palavras e exclusões podem ter mudado)
         c = cls.classificar(a.get("objeto", ""))
