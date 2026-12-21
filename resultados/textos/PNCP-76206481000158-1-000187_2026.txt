@@ -1,0 +1,4727 @@
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+OBJETO
+
+PREGÃO
+ELETRÔNICO
+058/2026
+
+VALOR TOTAL DA CONTRATAÇÃO
+R$ 174.500,04 (cento e setenta e quatro mil,
+quinhentos reais e quatro centavos).
+PLATAFORMA DE DISPUTA
+BLL COMPRAS
+https://bllcompras.com/Home/Login
+DATA DA SESSÃO PÚBLICA
+Dia 08/01/2027 às 09h00min (horário de Brasília)
+CRITÉRIO DE JULGAMENTO
+MENOR PREÇO por GRUPO
+DISPUTA SOBRE O VALOR: GLOBAL
+MODO DE DISPUTA
+ABERTO E FECHADO
+PARTICIPAÇÃO
+AMPLA CONCORRÊNCIA
+
+Acesso aos atos processuais
+
+Código externo: 301.817.976.121.043.197
+
+Página 1 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Contratação de empresa especializada para
+disponibilização de licença de uso (SaaS) de
+sistema informatizado em ambiente web destinado
+à gestão, operacionalização, rastreabilidade e
+prestação de contas da concessão de auxílio para
+aquisição de materiais escolares e uniformes
+escolares aos alunos da Rede Municipal de
+Ensino de Medianeira/PR.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+PREÂMBULO ............................................................................................................................... 3
+1.
+DO OBJETO........................................................................................................................ 3
+2.
+DA ABERTURA ................................................................................................................... 3
+3.
+DO CREDENCIAMENTO NA BOLSA DE LICITAÇÕES E LEILÕES DO BRASIL. .............. 4
+4.
+CONDIÇÕES PARA PARTICIPAÇÃO ................................................................................. 5
+5.
+REGULAMENTO OPERACIONAL DO CERTAME .............................................................. 6
+6.
+DA APRESENTAÇÃO DA PROPOSTA ............................................................................... 7
+7.
+ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DOS
+LANCES ....................................................................................................................................... 9
+8.
+DA FASE DE JULGAMENTO ............................................................................................ 12
+9.
+DA FASE DE HABILITAÇÃO ............................................................................................. 13
+10. DO RECURSO ADMINISTRATIVO ................................................................................... 16
+11. ADJUDICAÇÃO E DA HOMOLOGAÇÃO .......................................................................... 16
+12. DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES ....................................................... 17
+13. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO ......................... 19
+14. DA ADESÃO AO INSTRUMENTO CONTRATUAL ............................................................ 19
+15. DO PAGAMENTO ............................................................................................................. 20
+16. DAS DISPOSIÇÕES GERAIS ........................................................................................... 20
+17. ANEXOS DO EDITAL ........................................................................................................ 21
+ANEXO I – TERMO DE REFERÊNCIA....................................................................................... 23
+ANEXO II – MODELO DE DECLARAÇÃO DE QUE SE ENQUADRA NO CONCEITO LEGAL DE
+MICROEMPRESA OU EMPRESA DE PEQUENO PORTE ........................................................ 35
+ANEXO III – MODELO DE DECLARAÇÃO DE QUE ATENDE AOS REQUISITOS DE
+HABILITAÇÃO ............................................................................................................................ 36
+ANEXO IV – MODELO DE DECLARAÇÃO DE QUE ATENDE PLENAMENTO O OBJETO DA
+LICITAÇÃO ................................................................................................................................ 37
+ANEXO V – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DISPOSTO NO INCISO
+XXXIII DO ART. 7º DA CONSTITUIÇÃO FEDERAL. .................................................................. 38
+ANEXO VI – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DISPOSTO NO ART. 63,
+IV DA LEI 14.133 DE 2021. ........................................................................................................ 39
+ANEXO VII – MODELO DE DECLARAÇÃO DE IDONEIDADE .................................................. 40
+ANEXO VIII – MODELO DE DECLARAÇÃO DE NEPOTISMO .................................................. 41
+ANEXO IX – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DIPOSTO NO §1º DO
+ART. 63 DA LEI 14.133 DE 2021................................................................................................ 42
+ANEXO X – MODELO DE DECLARAÇÃO DE IDENTIFICAÇÃO DE RESPONSÁVEL .............. 43
+ANEXO XI – MODELO DE DECLARAÇÃO DE CONHECIMENTO AS NORMAS DE
+PREVENÇÃO À CORRUPÇÃO .................................................................................................. 44
+ANEXO XII – MODELO DE DECLARAÇÃO DE COMPROMETIMENTO ................................... 45
+ANEXO XIII – MINUTA CONTRATO .......................................................................................... 46
+ANEXO XIV – ANÁLISE DE RISCOS DA CONTRATAÇÃO – SISTEMA DE BENEFÍCIO
+ESCOLAR .................................................................................................................................. 58
+
+Código externo: 301.817.976.121.043.197
+
+Página 2 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+SUMÁRIO
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+PROCESSO ADMINISTRATIVO Nº 192/2026
+PREGÃO ELETRÔNICO Nº 058/2026
+
+Torna-se público, para conhecimento dos interessados, que o MUNICÍPIO DE MEDIANEIRA-PR,
+pessoa jurídica de direito público, inscrita no CNPJ sob o nº 76.206.481/0001-58 com sede a
+Avenida José Callegari, 647 - Bairro Ipê, por meio do Pregoeiro e equipe de apoio devidamente
+designados, realizará licitação, para contratação, na modalidade PREGÃO, na forma
+ELETRÔNICA, nos termos da Lei nº 14.133, de 01 de abril de 2021, da Lei Complementar n°
+123, de 14 de dezembro de 2006, INSTRUÇÃO NORMATIVA SEGES/ME Nº 73, DE 30 DE
+SETEMBRO DE 2022, e as exigências estabelecidas neste Edital.
+RECEBIMENTO DAS PROPOSTAS: Das 08h00min do dia 21/12/2026 às 08h30min do dia
+08/01/2027.
+INÍCIO DA SESSÃO DE LANCES: às 09h00min do dia 08/01/2027.
+REFERÊNCIA DE TEMPO: Horário de Brasília (DF).
+LOCAL: Portal: Bolsa de Licitações do Brasil – BLL https://bllcompras.com/Home/Login
+1.
+
+DO OBJETO
+
+1.1.
+O objeto da presente licitação é a escolha da proposta mais vantajosa para a
+Contratação de empresa especializada para disponibilização de licença de uso (SaaS) de
+sistema informatizado em ambiente web destinado à gestão, operacionalização, rastreabilidade
+e prestação de contas da concessão de auxílio para aquisição de materiais escolares e
+uniformes escolares aos alunos da Rede Municipal de Ensino de Medianeira/PR, conforme
+condições, quantidades e exigências estabelecidas neste Edital e seus anexos.
+1.2.
+A licitação será realizada em grupo único, composto por 02 (dois) itens, conforme tabela
+constante do Termo de Referência, devendo o licitante apresentar proposta para todos os itens
+que o integram.
+1.3.
+O critério de julgamento adotado será o MENOR PREÇO por GRUPO observadas as
+exigências contidas neste Edital e seus Anexos quanto às especificações do objeto.
+1.4.
+
+Disputa sobre o valor GLOBAL.
+
+2.
+
+DA ABERTURA
+
+2.1.
+O Pregão Eletrônico será realizado em sessão pública, por meio de sistema eletrônico
+que promova a comunicação via Internet, mediante condições de segurança, utilizando-se, para
+tanto, os recursos da criptografia e autenticação em todas as suas fases, através do site:
+https://bllcompras.com/Home/Login.
+Código externo: 301.817.976.121.043.197
+
+Página 3 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+PREÂMBULO
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+2.2.
+A abertura ocorrerá no dia, hora e local indicado e de acordo com a legislação
+mencionada no preâmbulo deste Edital.
+2.3.
+Na contagem de todos os prazos estabelecidos neste Edital, excluir-se-á o dia de início e
+incluir-se-á o do vencimento, e considerar-se-ão os dias úteis, exceto quando for explicitamente
+disposto em contrário.
+2.4.
+Ocorrendo à decretação de feriado ou qualquer fato superveniente que impeça a
+realização do certame na data marcada, todas as datas constantes deste Edital serão
+transferidas, automaticamente, para o primeiro dia útil, ou de expediente normal, subsequente ao
+ora fixado.
+2.5.
+Não será aceito protocolo de solicitação de expedição de documentos e certidões, para
+entrega em substituição aos documentos requeridos para a habilitação no presente Edital.
+2.6.
+Será comunicado, via Internet através de mensagens, e pelos meios de divulgação inicial,
+qualquer alteração no edital que importe em modificação de seus termos, que venha a ocorrer
+nele ou em seus anexos.
+2.7.
+Em nenhuma hipótese serão recebidas propostas e documentação fora do prazo
+estabelecido neste Edital, excetuadas as permissões legais.
+2.8.
+REFERÊNCIA DE TEMPO: Para todas as referências de tempo será observado o horário
+de Brasília-DF.
+3.
+
+DO CREDENCIAMENTO NA BOLSA DE LICITAÇÕES E LEILÕES DO BRASIL.
+
+3.1.
+Para participar do certame, o licitante deve providenciar o seu cadastro, com atribuição
+de
+chave
+e
+senha,
+diretamente
+junto
+ao
+provedor
+do
+sistema:
+https://bllcompras.com/Home/Register.
+3.2.
+A participação no pregão está condicionada obrigatoriamente a inscrição e
+credenciamento do licitante até o limite de horário previsto.
+3.3.
+O custo de operacionalização e uso do sistema, ficará a cargo do licitante vencedor do
+certame, que pagará a BLL conforme estabelecido no Regulamento Operacional da Bolsa de
+Licitações
+e
+Leilões,
+que
+pode
+ser
+verificado
+no
+site
+https://bll.org.br/wpcontent/uploads/2025/08/Regulamento-BLL-2025-.pdf a título de taxa pela utilização dos
+recursos de tecnologia da informação.
+3.4.
+As pessoas jurídicas interessadas deverão cadastrar operador devidamente credenciado
+junto ao sistema, atribuindo poderes para formular lances de preços e praticar todos os demais
+atos e operações no sistema de compras.
+3.5.
+A participação do licitante resulta no pleno conhecimento, aceitação e atendimento às
+exigências de habilitação previstas no Edital.
+3.6.
+O acesso do operador ao pregão, para efeito de encaminhamento de proposta de preço e
+lances sucessivos de preços, em nome do licitante, somente se dará mediante prévia definição
+de senha privativa.
+3.7.
+A chave de identificação e a senha dos operadores poderão ser utilizadas em qualquer
+pregão eletrônico, salvo quando canceladas por solicitação do credenciado ou por iniciativa do
+provedor do sistema.
+3.8.
+É de exclusiva responsabilidade do usuário o sigilo da senha, bem como seu uso em
+qualquer transação efetuada diretamente ou por seu representante, não cabendo a plataforma
+eletrônica a responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda
+que por terceiros.
+Código externo: 301.817.976.121.043.197
+
+Página 4 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+3.9.
+O credenciamento do fornecedor e de seu representante legal junto ao sistema eletrônico
+implica a responsabilidade legal pelos atos praticados e a presunção de capacidade técnica para
+realização das transações inerentes ao pregão eletrônico.
+CONDIÇÕES PARA PARTICIPAÇÃO
+
+4.1.
+Poderão participar deste Pregão interessados que estejam com Credenciamento regular
+no PORTAL BLL COMPRAS.
+4.2.
+O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em seu
+nome, assume como firmes e verdadeiras suas propostas e seus lances, inclusive os atos
+praticados diretamente ou por seu representante, excluída a responsabilidade do provedor do
+sistema ou do órgão ou entidade promotora da licitação por eventuais danos decorrentes de uso
+indevido das credenciais de acesso, ainda que por terceiros.
+4.3.
+É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais nos
+Sistemas relacionados no item anterior e mantê-los atualizados, devendo proceder,
+imediatamente, à correção ou à alteração dos registros tão logo identifique incorreção ou
+aqueles se tornem desatualizados.
+4.3.1. Em se tratando de microempresa ou empresa de pequeno porte, deverá manter a
+identificação desse enquadramento para fins de utilização do tratamento favorecido na Lei
+complementar nº 123 de 2006, sendo que a assinalação do campo “não” a impedirá o
+prosseguimento no certame, para os itens exclusivos ME/EPP bem como não terá direito ao
+tratamento favorecido, mesmo que seja microempresa ou empresa de pequeno porte;
+4.4.
+Será concedido tratamento favorecido para as microempresas e empresas de pequeno
+porte, para as sociedades cooperativas mencionadas no artigo 16 da Lei nº 14.133, de 2021,
+para o agricultor familiar, o produtor rural pessoa física e para o microempreendedor individual MEI, nos limites previstos da Lei Complementar nº 123, de 2006 e do Decreto n.º 8.538, de
+2015.
+4.5.
+Não poderão disputar esta licitação:
+4.5.1. aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+4.5.2. autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou
+jurídica, quando a licitação versar sobre serviços ou fornecimento de bens a ele relacionados;
+4.5.3. empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto
+básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente,
+controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a
+voto, responsável técnico ou subcontratado, quando a licitação versar sobre serviços ou
+fornecimento de bens a ela necessários;
+4.5.4.
+pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta;
+4.5.5.
+aquele que mantenha vínculo de natureza técnica, comercial, econômica,
+financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente
+público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato,
+ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade,
+até o terceiro grau;
+4.5.6.
+empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de
+15 de dezembro de 1976, concorrendo entre si;
+
+Código externo: 301.817.976.121.043.197
+
+Página 5 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+4.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+4.5.7.
+pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital,
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho
+infantil, por submissão de trabalhadores a condições análogas às de escravo ou por
+contratação de adolescentes nos casos vedados pela legislação trabalhista;
+4.5.8.
+agente público do órgão ou entidade licitante;
+4.5.9.
+Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa
+condição;
+4.5.10.
+Não poderá participar, direta ou indiretamente, da licitação ou da execução do
+contrato agente público do órgão ou entidade contratante, devendo ser observadas as
+situações que possam configurar conflito de interesses no exercício ou após o exercício do
+cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do art. 9º
+da Lei nº 14.133, de 2021.
+4.6.
+O impedimento de que trata o subitem 4.5.4 será também aplicado ao licitante que atue
+em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção
+a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante.
+4.7.
+A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a
+empresa a que se referem os itens 4.5.2 e 4.5.3 poderão participar no apoio das atividades de
+planejamento da contratação, de execução da licitação ou de gestão do contrato, desde que sob
+supervisão exclusiva de agentes públicos do órgão ou entidade.
+4.8.
+Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo
+econômico.
+4.9.
+O disposto nos itens 4.5.2 e 4.5.3 não impede a licitação ou a contratação de serviço que
+inclua como encargo do contratado a elaboração do projeto básico e do projeto executivo, nas
+contratações integradas, e do projeto executivo, nos demais regimes de execução.
+4.10. Em licitações e contratações realizadas no âmbito de projetos e programas parcialmente
+financiados por agência oficial de cooperação estrangeira ou por organismo financeiro
+internacional com recursos do financiamento ou da contrapartida nacional, não poderá participar
+pessoa física ou jurídica que integre o rol de pessoas sancionadas por essas entidades ou que
+seja declarada inidônea nos termos da Lei nº 14.133/2021.
+4.11. A vedação de que trata o item 4.5.8 estende-se a terceiro que auxilie a condução da
+contratação na qualidade de integrante de equipe de apoio, profissional especializado ou
+funcionário ou representante de empresa que preste assessoria técnica.
+5.
+
+REGULAMENTO OPERACIONAL DO CERTAME
+
+5.1.
+O certame será operado pelo Agente de Contratação denominado Pregoeiro, que terá,
+em especial, as seguintes atribuições:
+I - tomar decisões em prol da boa condução da licitação, dar impulso ao procedimento,
+inclusive por meio de demandas às áreas das unidades de contratações, descentralizadas ou
+não, para fins de saneamento da fase preparatória, caso necessário;
+II - acompanhar os trâmites da licitação e promover diligências, se for o caso.
+III - conduzir e coordenar a sessão pública da licitação e promover as seguintes ações:
+a) receber, examinar e decidir as impugnações e os pedidos de esclarecimentos ao edital
+e aos seus anexos e requisitar subsídios formais aos responsáveis pela elaboração desses
+documentos, caso necessário;
+Código externo: 301.817.976.121.043.197
+
+Página 6 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+b) verificar a conformidade da proposta mais bem classificada com os requisitos
+estabelecidos no edital;
+c) verificar e julgar as condições de habilitação;
+d) sanar erros ou falhas que não alterem a substância das propostas;
+e) encaminhar à comissão de contratação, quando for o caso:
+1. os documentos de habilitação, caso se verifique a possibilidade de saneamento de
+erros ou de falhas que não alterem a substância dos documentos e a sua validade jurídica,
+conforme o disposto no § 1º do art. 64 da Lei nº 14.133/ 2021; e
+2. os documentos relativos aos procedimentos auxiliares previstos no art. 78 da Lei nº
+14.133/ 2021;
+f) negociar, quando for o caso, condições mais vantajosas com o primeiro colocado;
+g) indicar o vencedor do certame;
+h) conduzir os trabalhos da equipe de apoio; e
+i) encaminhar o processo instruído, após encerradas as fases de julgamento e de
+habilitação e exauridos os recursos administrativos, à autoridade superior para adjudicação e
+para homologação.
+5.2.
+O agente de contratação será auxiliado, sempre que necessário, por equipe de apoio
+formada por servidores devidamente qualificados integrantes das secretarias municipais,
+respondendo individualmente pelos atos que praticar, salvo quando induzido a erro pela atuação
+da equipe.
+5.3.
+O pregoeiro poderá solicitar manifestação técnica da assessoria jurídica ou de outros
+setores do órgão ou da entidade, a fim de subsidiar sua decisão.
+6.
+
+DA APRESENTAÇÃO DA PROPOSTA
+
+6.1.
+Na presente licitação, a fase de habilitação ocorrerá após as etapas de apresentação de
+propostas e lances e de julgamento.
+6.2.
+Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a proposta
+com o preço ou o percentual de desconto, conforme o critério de julgamento adotado neste
+Edital, até a data e o horário estabelecidos para abertura da sessão pública.
+6.3. O preenchimento de proposta no sistema eletrônico pressupõe o pleno conhecimento e
+atendimento às exigências de habilitação previstas no Edital.
+6.4.
+Caso a fase de habilitação anteceda as fases de apresentação de propostas e lances, os
+licitantes encaminharão, na forma e no prazo estabelecidos no item anterior, simultaneamente os
+documentos de habilitação e a proposta com o preço ou o percentual de desconto, observado o
+disposto no item 9 deste Edital.
+6.5.
+Caberá ao interessado acompanhar as operações no sistema eletrônico durante a sessão
+pública do pregão, ficando responsável pelo ônus decorrente da perda de negócios diante da
+inobservância de quaisquer mensagens emitidas no sistema ou da desconexão do seu
+representante;
+6.6.
+Qualquer dúvida em relação ao acesso no sistema operacional, poderá ser esclarecida
+ou através de uma empresa associada ou pelos telefones: Curitiba-PR (41) 3097-4600, ou
+através da Bolsa de Licitações do Brasil ou pelo e-mail contato@bll.org.br.
+6.7.
+O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico,
+dos seguintes campos:
+Código externo: 301.817.976.121.043.197
+
+Página 7 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+6.7.1. Na hipótese do licitante ser ME/EPP será necessário a informação desse regime
+fiscal no campo próprio do sistema sob pena do licitante enquadrado nesta situação não
+utilizar do tratamento diferenciado, conforme estabelece a Lei Complementar 123/2006 e suas
+alterações.
+
+6.7.3. Descrição do objeto, contendo as informações de acordo com as especificações do
+Termo de Referência, anexo deste Edital;
+6.8.
+
+Todas as especificações do objeto contidas na proposta vinculam o licitante.
+
+6.8.1. O licitante NÃO poderá oferecer proposta em quantitativo inferior ao máximo previsto
+para contratação.
+6.9.
+Nos valores propostos estarão inclusos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou
+indiretamente na execução do objeto.
+6.10. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+6.10.1.
+Serão considerados, para fins de julgamento, os valores constantes no preço
+unitário e total até, no máximo, duas casas decimais após a vírgula, sendo desprezadas as
+demais, se houver, também em eventual contratação.
+6.11. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais
+variáveis, a cotação adequada será a que corresponde à média dos efetivos recolhimentos da
+empresa nos últimos doze meses.
+6.12. Independentemente do percentual de tributo inserido na planilha, no pagamento serão
+retidos na fonte os percentuais estabelecidos na legislação vigente.
+6.13. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições
+nelas contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o
+proponente o compromisso de executar o objeto licitado nos seus termos, bem como de fornecer
+os materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades
+adequadas à perfeita execução contratual, promovendo, quando requerido, sua substituição.
+6.13.1.
+O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar
+da data de sua apresentação.
+6.13.2.
+Os licitantes devem respeitar os preços máximos estabelecidos nas normas de
+regência de contratações públicas federais, quando participarem de licitações públicas;
+6.14. O descumprimento das regras supramencionadas pela Administração por parte dos
+contratados pode ensejar a responsabilização pelo Tribunal de Contas da União e, após o
+devido processo legal, gerar as seguintes consequências: assinatura de prazo para a adoção
+das medidas necessárias ao exato cumprimento da lei, nos termos do art. 71, inciso IX, da
+Constituição; ou condenação dos agentes públicos responsáveis e da empresa contratada ao
+
+Código externo: 301.817.976.121.043.197
+
+Página 8 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+6.7.2. Valor unitário ou percentual de desconto, conforme o critério de julgamento, onde
+deverão estar incluídas quaisquer vantagens, abatimentos, impostos, taxas e contribuições
+sociais, obrigações trabalhistas, previdenciárias, fiscais e comerciais, que eventualmente
+incidam sobre a operação ou ainda, despesas com transporte ou terceiros, para a perfeita
+entrega do objeto no Município de Medianeira/PR, que correrão por conta da licitante
+vencedora;
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+pagamento dos prejuízos ao erário, caso verificada a ocorrência de superfaturamento por
+sobrepreço na execução do contrato.
+
+7.1.
+A abertura da presente licitação dar-se-á em sessão pública, por meio de sistema
+eletrônico, na data, horário e local indicados neste Edital.
+7.2.
+O Licitante será responsável por todas as transações que forem efetuadas em seu nome
+no sistema eletrônico, assumindo como firmes e verdadeiras suas propostas e lances.
+7.3.
+Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de
+habilitação anteceder as fases de apresentação de propostas e lances e de julgamento, os
+documentos de habilitação anteriormente inseridos no sistema, até a abertura da sessão pública.
+7.4.
+Será desclassificada a proposta que identifique o licitante.
+7.4.1.
+A desclassificação será sempre fundamentada e registrada no sistema, com
+acompanhamento em tempo real por todos os participantes.
+7.5.
+A não desclassificação da proposta não impede o seu julgamento definitivo em sentido
+contrário, levado a efeito na fase de aceitação
+7.6.
+No caso de a marca ser de fabricação do licitante ou se tratando de licitação objetivando
+a prestação de serviços, este deverá informar Marca Própria, para que não incorra na
+desclassificação expressa no item 7.4.
+7.7.
+O sistema ordenará automaticamente as propostas classificadas, sendo que somente
+estas participarão da fase de lances.
+7.8.
+O sistema disponibilizará campo próprio para troca de mensagens entre o Pregoeiro e os
+licitantes.
+7.9.
+Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente por
+meio do sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor
+consignado no registro.
+7.9.1.
+O lance deverá ser ofertado pelo valor GLOBAL do GRUPO ou percentual de
+desconto conforme critério de julgamento previsto no edital.
+7.10. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+abertura da sessão e as regras estabelecidas no Edital.
+7.11. O licitante somente poderá oferecer lance de valor inferior ou percentual de desconto
+superior ao último por ele ofertado e registrado pelo sistema.
+7.12. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá
+tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor
+oferta deverá ser de no mínimo 0,01% (um centésimo por cento).
+7.13. O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de
+quinze segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+7.14. O procedimento seguirá de acordo com o modo de disputa adotado.
+7.15. Será adotado para o envio de lances no pregão eletrônico o modo de disputa “ABERTO
+E FECHADO”, em que os licitantes apresentarão lances públicos e sucessivos, com lance final e
+fechado.
+7.16. A etapa de lances da sessão pública terá duração inicial de quinze minutos. Após esse
+prazo, o sistema encaminhará aviso de fechamento iminente dos lances, após o que
+
+Código externo: 301.817.976.121.043.197
+
+Página 9 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+7.
+ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO
+DOS LANCES
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+transcorrerá o período de até 10 (dez) minutos, aleatoriamente determinado, findo o qual será
+automaticamente encerrada a recepção de lances.
+7.17. Encerrado o prazo previsto no subitem anterior, o sistema abrirá oportunidade para que o
+autor da oferta de valor mais baixo e os das ofertas com preços até 10% (dez por cento) superior
+àquela possam ofertar um lance final e fechado em até cinco minutos, o qual será sigiloso até o
+encerramento deste prazo.
+
+7.19. Não havendo pelo menos 3 (três) ofertas nas condições definidas neste item, poderão os
+autores dos melhores lances subsequentes, na ordem de classificação, até o máximo de três,
+oferecer um lance final e fechado em até cinco minutos, o qual será sigiloso até o encerramento
+deste prazo.
+7.20. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+recebido e registrado em primeiro lugar.
+7.21. Após o término dos prazos estabelecidos nos itens anteriores, o sistema ordenará e
+divulgará os lances segundo a ordem crescente de valores.
+7.22. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real,
+do valor do menor lance registrado, vedada a identificação do licitante.
+7.23. No caso de desconexão com o Pregoeiro/Agente de Contratação/Comissão, no decorrer
+da etapa competitiva da licitação, o sistema eletrônico poderá permanecer acessível aos
+licitantes para a recepção dos lances.
+7.24. Quando a desconexão do sistema eletrônico para o Pregoeiro/Agente de
+Contratação/Comissão persistir por tempo superior a dez minutos, a sessão pública será
+suspensa e reiniciada somente após decorridas vinte e quatro horas da comunicação do fato
+pelo Pregoeiro/Agente de Contratação/Comissão aos participantes, no sítio eletrônico utilizado
+para divulgação.
+7.25. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+7.26. Em relação a itens não exclusivos para participação de microempresas e empresas de
+pequeno porte, uma vez encerrada a etapa de lances, será efetivada a verificação automática,
+junto à Receita Federal, do porte da entidade empresarial, caso a contratação não se enquadre
+nas vedações dos §§1º e 2º do art. 4º da Lei nº 14.133, de 2021. O sistema identificará em
+coluna própria as microempresas e empresas de pequeno porte participantes, procedendo à
+comparação com os valores da primeira colocada, se esta for empresa de maior porte, assim
+como das demais classificadas, para o fim de aplicar-se o disposto nos arts. 44 e 45 da Lei
+Complementar nº 123, de 2006, regulamentada pelo Decreto nº 8.538, de 2015.
+7.26.1.
+Nessas condições, as propostas de microempresas e empresas de pequeno porte
+que se encontrarem na faixa de até 5% (cinco por cento) acima da melhor proposta ou melhor
+lance serão consideradas empatadas com a primeira colocada.
+7.26.2.
+A licitante mais bem classificada nos termos do subitem anterior terá o direito de
+encaminhar uma última oferta para desempate, obrigatoriamente em valor inferior ao da
+
+Código externo: 301.817.976.121.043.197
+
+Página 10 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+7.18. No procedimento de que trata o subitem supra, o licitante poderá optar por manter o seu
+último lance da etapa aberta, ou por ofertar melhor lance.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+primeira colocada, no prazo de 5 (cinco) minutos controlados pelo sistema, contados após a
+comunicação automática para tanto.
+
+7.26.4.
+No caso de equivalência dos valores apresentados pelas microempresas e
+empresas de pequeno porte que se encontrem nos intervalos estabelecidos nos subitens
+anteriores, será realizado sorteio entre elas para que se identifique aquela que primeiro
+poderá apresentar melhor oferta.
+7.26.5.
+A obtenção do benefício a que se refere o item anterior fica limitada às
+microempresas e às empresas de pequeno porte que, no ano-calendário de realização da
+licitação, ainda não tenham celebrado contratos com a Administração Pública cujos valores
+somados extrapolem a receita bruta máxima admitida para fins de enquadramento como
+empresa de pequeno porte.
+7.27. Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre
+lances finais da fase fechada do modo de disputa aberto e fechado.
+7.27.1.
+Havendo eventual empate entre propostas ou lances, o critério de desempate será
+aquele previsto no art. 60 da Lei nº 14.133, de 2021, assegurando-se a preferência,
+sucessivamente, estabelecida no §1° do mesmo artigo.
+7.27.2.
+Persistindo o empate, a proposta vencedora será sorteada pelo sistema eletrônico
+dentre as propostas ou os lances empatados.
+7.28. Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do
+primeiro colocado permanecer acima do preço máximo ou inferior ao desconto definido para a
+contratação, o pregoeiro poderá negociar condições mais vantajosas, após definido o resultado
+do julgamento.
+7.28.1. A negociação poderá ser feita com os demais licitantes, segundo a ordem de
+classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após a
+negociação, for desclassificado em razão de sua proposta permanecer acima do preço
+máximo definido pela Administração.
+7.28.2. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos
+demais licitantes.
+7.28.3. O resultado da negociação será divulgado a todos os licitantes e anexado aos autos
+do processo licitatório.
+7.28.4. O Pregoeiro/Agente de Contratação/Comissão solicitará ao licitante mais bem
+classificado que, no prazo mínimo de 2 (duas) horas, envie a proposta adequada ao último
+lance ofertado após a negociação realizada, acompanhada, se for o caso, dos documentos
+complementares, quando necessários à confirmação daqueles exigidos neste Edital e já
+apresentados.
+
+Código externo: 301.817.976.121.043.197
+
+Página 11 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+7.26.3.
+Caso a microempresa ou a empresa de pequeno porte melhor classificada desista
+ou não se manifeste no prazo estabelecido, serão convocadas as demais licitantes
+microempresa e empresa de pequeno porte que se encontrem naquele intervalo de até 5%
+(cinco por cento), na ordem de classificação, para o exercício do mesmo direito, no prazo
+estabelecido no subitem anterior.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+7.28.5. É facultado ao Pregoeiro/Agente de Contratação/Comissão prorrogar o prazo
+estabelecido, a partir de solicitação fundamentada feita no chat pelo licitante, antes de findo o
+prazo.
+7.29. Após a negociação do preço, o Pregoeiro/Agente de Contratação/Comissão iniciará a
+fase de aceitação e julgamento da proposta.
+DA FASE DE JULGAMENTO
+
+8.1.
+Encerrada a etapa de negociação, o pregoeiro verificará se o licitante provisoriamente
+classificado em primeiro lugar atende às condições de participação no certame, conforme
+previsto no art. 14 da Lei nº 14.133/2021, legislação correlata e no item 4.6 do edital,
+especialmente quanto à existência de sanção que impeça a participação no certame ou a futura
+contratação, mediante a Consulta Consolidada de Pessoa Jurídica (https://certidoesapf.apps.tcu.gov.br/).
+8.2.
+A consulta aos cadastros será realizada em nome da empresa licitante e também de seu
+sócio majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de 1992.
+8.3.
+Caso conste na Consulta de Situação do licitante a existência de Ocorrências Impeditivas
+Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por parte das empresas
+apontadas no Relatório de Ocorrências Impeditivas Indiretas.
+8.3.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas de
+fornecimento similares, dentre outros.
+8.3.2. O licitante será convocado para manifestação previamente a uma eventual
+desclassificação.
+8.3.3. Constatada a existência de sanção, o licitante será reputado inabilitado, por falta
+de condição de participação.
+8.4.
+Caso atendidas as condições de participação, será iniciado o procedimento de
+habilitação.
+8.5.
+Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de
+algum tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao benefício.
+8.6.
+Verificadas as condições de participação e de utilização do tratamento favorecido, o
+pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à
+compatibilidade do preço em relação ao máximo estipulado para contratação neste Edital e em
+seus anexos, observado o disposto no artigo 29 a 35 da IN SEGES nº 73, de 30 de setembro de
+2022.
+8.7.
+Será desclassificada a proposta vencedora que:
+8.7.1. contiver vícios insanáveis;
+8.7.2. não obedecer às especificações técnicas contidas no Termo de Referência;
+8.7.3. apresentar preços inexequíveis ou permanecerem acima do preço máximo
+definido para a contratação;
+8.7.4. não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+8.7.5. apresentar desconformidade com quaisquer outras exigências deste Edital ou
+seus anexos, desde que insanável.
+8.8.
+No caso de bens e serviços em geral, é indício de inexequibilidade das propostas valores
+inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+
+Código externo: 301.817.976.121.043.197
+
+Página 12 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+8.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+8.9.1.
+que o custo do licitante ultrapassa o valor da proposta; e
+8.9.2.
+inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+8.10. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da necessidade
+de esclarecimentos complementares, poderão ser efetuadas diligências, para que a empresa
+comprove a exequibilidade da proposta.
+8.11. Erros no preenchimento da planilha não constituem motivo para a desclassificação da
+proposta. A planilha poderá ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde
+que não haja majoração do preço e que se comprove que este é o bastante para arcar com
+todos os custos da contratação;
+8.11.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não
+alterem a substância das propostas;
+8.11.2. Considera-se erro no preenchimento da planilha passível de correção a indicação
+de recolhimento de impostos e contribuições na forma do Simples Nacional, quando não
+cabível esse regime.
+8.12. A aceitação definitiva da proposta ficará condicionada à aprovação da licitante
+provisoriamente classificada em primeiro lugar na Prova de Conceito, observados os
+procedimentos, requisitos e critérios objetivos estabelecidos no Termo de Referência e em sua
+matriz de avaliação.
+9.
+DA FASE DE HABILITAÇÃO
+9.1.
+Para habilitação dos licitantes, serão exigidos os documentos necessários e suficientes
+para demonstrar a capacidade do licitante de realizar o objeto da licitação, nos termos dos arts.
+62 a 70 da Lei nº 14.133, de 2021.
+9.1.1.
+A documentação de HABILITAÇÃO somente será exigida do licitante vencedor na
+forma do Art. 63, II da Lei 14.133, de 2021.
+9.2.
+Após a fase de julgamento, o licitante vencedor será convocado para apresentar os
+documentos relativos à HABILITAÇÃO, em formato digital, preferencialmente em .pdf para
+compor a sequência dos autos digitais, devendo ser anexados em campo próprio da plataforma
+de disputa BLL no prazo mínimo de 2 (duas) horas contados da solicitação do pregoeiro,
+podendo vir ser prorrogado a critério do pregoeiro em quanto tempo for necessário e durante o
+horário de expediente do órgão.
+
+9.3.
+DECLARAÇÕES
+9.3.1.
+Declaração de enquadramento microempresa, empresa de pequeno porte ou
+cooperativa (caso se enquadre na situação de microempresa, empresa de pequeno porte ou
+cooperativa) – conforme modelo do Anexo II.
+9.3.1.1. Declaração receita bruta máxima para enquadramento como empresa de
+pequeno porte (caso da indicação de enquadramento na condição de
+microempresa ou empresa de pequeno porte) – conforme segunda parte do
+modelo do Anexo II.
+9.3.2.
+Declaração de que cumpre os requisitos de habilitação (Art. 63, I da Lei
+14.133/2021) – conforme modelo do Anexo III.
+9.3.3.
+Declaração de atendimento ao objeto licitado – conforme modelo do Anexo IV.
+Código externo: 301.817.976.121.043.197
+
+Página 13 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+8.9.
+A inexequibilidade, na hipótese de que trata o item anterior, só será considerada após
+diligência do Pregoeiro/Agente de Contratação/Comissão, que comprove:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+9.3.4.
+Declaração de que cumpre com o disposto no INCISO XXXIII DO ART. 7º DA
+CONSTITUIÇÃO FEDERAL. – Conforme modelo Anexo V.
+9.3.5.
+Declaração de que cumpre as exigências de reserva de cargos para pessoa com
+deficiência e para reabilitado da Previdência Social, previstas em lei e em outras normas
+(ART. 63, IV DA LEI 14.133 DE 2021. ) – Conforme modelo Anexo VI.
+9.3.6.
+Declaração de idoneidade – Conforme modelo do Anexo VII.
+9.3.7.
+Declaração de nepotismo – Conforme modelo do Anexo VIII.
+9.3.8.
+Declaração de que suas propostas econômicas compreendem a integralidade dos
+custos para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas
+leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos
+de ajustamento de conduta vigentes na data de entrega das propostas (§1º DO ART. 63 DA
+LEI 14.133 DE 2021) – Conforme modelo do Anexo IX.
+9.3.9.
+Declaração contendo a identificação de responsável pela assinatura do contrato –
+Conforme modelo do Anexo X.
+9.3.10.
+Declaração de conhecimento as normas de prevenção à corrupção – Conforme
+modelo do Anexo XI.
+9.3.11.
+Declaração de comprometimento – Conforme modelo do Anexo XII.
+
+9.4.
+A documentação relativa à HABILITAÇÃO JURÍDICA consistirá em:
+9.4.1.
+Apresentação de Cópia do documento de identidade do sócio ou de seu
+representante legal.
+9.4.2.
+No caso de empresário individual: inscrição no Registro Público de Empresas
+Mercantis, a cargo da Junta Comercial da respectiva sede.
+9.4.3.
+Em se tratando de microempreendedor individual – MEI: Certificado da Condição
+de Microempreendedor Individual – CCMEI.
+9.4.4.
+No caso de sociedade empresária ou empresa individual de responsabilidade
+limitada - EIRELI: ato constitutivo, estatuto ou contrato social em vigor, devidamente
+registrado na Junta Comercial da respectiva sede, acompanhado de documento
+comprobatório de seus administradores.
+9.4.5.
+Inscrição no Registro Público de Empresas Mercantis onde opera, com averbação
+no Registro onde tem sede a matriz, no caso de ser o participante sucursal, filial ou agência.
+9.4.6.
+No caso de sociedade simples: inscrição do ato constitutivo no Registro Civil das
+Pessoas Jurídicas do local de sua sede, acompanhada de prova da indicação dos seus
+administradores.
+9.4.7.
+No caso de empresa ou sociedade estrangeira em funcionamento no País:
+decreto de autorização.
+9.5.
+A documentação relativa à QUALIFICAÇÃO TÉCNICA consistirá em:
+9.5.1. A proponente deverá apresentar Atestado de Capacidade Técnica, fornecido por
+Pessoa Jurídica de direito Público ou Privado, que comprove a aptidão da Empresa para a
+execução de Serviços compatíveis com o objeto da presente contratação, demonstrando
+experiência anterior ao objeto de licitação referente ao fornecimento, implantação ou
+operacionalização satisfatória de solução informatizada, sendo admitido o somatório de
+atestados.
+
+Código externo: 301.817.976.121.043.197
+
+Página 14 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+9.6.
+A documentação relativa à REGULARIDADE FISCAL, SOCIAL E TRABALHISTA
+consistirá em:
+9.6.1.
+Prova de inscrição no Cadastro Nacional da Pessoa Jurídica – Cartão CNPJ;
+9.6.2.
+Prova de Inscrição no Cadastro de Contribuintes Municipal, através da
+apresentação do Alvará, quando vencido, comprovado com a CND Municipal, relativo ao
+domicílio ou sede do licitante, pertinente ao seu ramo de atividade e compatível com o objeto
+da licitação;
+9.6.3.
+Prova de Inscrição no Cadastro de Contribuintes Estadual, se houver, quando
+vencido, comprovado com a CND Estadual, relativo ao domicílio ou sede do licitante,
+pertinente ao seu ramo de atividade e compatível com o objeto da licitação;
+9.6.4.
+Prova de regularidade para com a Fazenda Federal através da apresentação de
+Certidão de Débitos Relativos a Créditos Tributários Federais e à Dívida Ativa da União
+administrados pela Secretaria da Receita Federal e com validade na data da abertura da
+sessão pública;
+9.6.5.
+Prova de Regularidade para com a Fazenda Estadual através da apresentação
+de Certidão Negativa de Tributos Estaduais expedida pela Secretaria de Estado da
+Fazenda com validade na data da abertura da sessão pública;
+9.6.6.
+Prova de regularidade para com a Fazenda Municipal através da apresentação
+de Certidão Negativa de Tributos Municipais expedida pela Prefeitura Municipal da sede
+da Proponente, com validade na data de abertura da sessão pública;
+9.6.7.
+Prova de regularidade para com o FGTS através da apresentação de Certidão de
+Regularidade do FGTS (CRF) expedida pela Caixa Econômica Federal, com validade na
+data de abertura da sessão pública;
+9.6.8.
+Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho,
+mediante a apresentação da Certidão Negativa de Débitos Trabalhistas (CNDT), de acordo
+com a Lei Federal nº 12.440/2011.
+9.6.9.
+Declaração, sob pena da lei, que não mantém em seu quadro de pessoal menor
+de 18 (dezoito) anos em horário noturno de trabalho ou em serviços perigosos ou insalubres,
+não mantendo ainda em qualquer trabalho, menores de 16 (dezesseis) anos, salvo na
+condição de aprendiz, a partir de 14 (quatorze) anos (Art. 68, VI da Lei 14133/2021).
+9.7.
+A documentação relativa à QUALIFICAÇÃO ECONÔMICO-FINANCEIRA consistirá
+em:
+9.7.1. Certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do
+licitante;
+9.8.
+Na análise dos documentos de habilitação, a comissão de contratação poderá sanar
+erros ou falhas, que não alterem a substância dos documentos e sua validade jurídica, mediante
+decisão fundamentada, registrada em ata e acessível a todos, atribuindo-lhes eﬁcácia para fins
+de habilitação e classificação.
+Código externo: 301.817.976.121.043.197
+
+Página 15 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+9.5.2. Os atestados de Capacidade Técnica poderão ser apresentados em nome da matriz ou
+da filial do fornecedor.
+9.5.3. O fornecedor disponibilizará todas as informações necessárias à comprovação da
+legitimidade dos atestados, apresentando, quando solicitado pela Administração, cópia do
+contrato que deu suporte à contratação, endereço atual da contratante e local em que foi
+executado o objeto contratado, dentre outros documentos.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+9.9.
+Na hipótese de o licitante não atender às exigências para habilitação, o Pregoeiro/Agente
+de Contratação/Comissão examinará a proposta subsequente e assim sucessivamente, na
+ordem de classificação, até a apuração de uma proposta que atenda ao presente edital,
+observado o prazo disposto no subitem 9.2
+9.10. A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas
+de pequeno porte somente será exigida para efeito de contratação, e não como condição para
+participação na licitação.
+9.11. Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não
+caberá exclusão de licitante por motivo relacionado à habilitação, salvo em razão de fatos
+supervenientes ou só conhecidos após o julgamento.
+9.12. As Declarações constantes nos Anexos deste edital deverão ser assinadas por seu
+representante legal, sendo o sócio ou seu procurador.
+9.12.1.
+
+Admitir-se a assinatura eletrônica na forma do Art. 2º, II da Lei 14.063/2020.
+
+9.13. Os documentos não poderão apresentar emendas, rasuras ou ressalvas.
+9.14. As Certidões/documentos que não tiverem prazo de validade informado, terão como data
+de validade 90 (noventa) dias após a sua emissão.
+10.
+DO RECURSO ADMINISTRATIVO
+10.1. Declarado o vencedor, será concedido o prazo de 30 (trinta) minutos, para que qualquer
+licitante manifeste a intenção de recorrer, em campo próprio do sistema.
+10.1.1. A ausência do registro de intenção de recurso, no prazo estabelecido no item
+anterior, implica a preclusão da oportunidade de interposição de recurso.
+10.1.2. Registrada a intenção de recurso, o manifestante terá, a partir de então, o prazo
+de 3 (três) dias úteis para apresentar as razões recursais, exclusivamente em campo
+próprio do sistema, ficando os demais licitantes, desde logo, intimados para, querendo,
+apresentarem contrarrazões também em campo próprio do sistema eletrônico, em igual
+prazo, que começarão a contar do término do prazo do recorrente, sendo-lhes assegurada
+vista imediata dos elementos indispensáveis à defesa de seus interesses.
+10.2. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão
+recorrida, a qual poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse
+mesmo prazo, encaminhar recurso para a autoridade superior, a qual deverá proferir sua decisão
+no prazo de 10 (dez) dias úteis, contado do recebimento dos autos.
+10.3. Os recursos interpostos fora do prazo não serão conhecidos.
+10.4. O acolhimento do recurso invalida tão somente os atos insuscetíveis de aproveitamento.
+10.5. Os autos do processo permanecerão com vista franqueada aos interessados, no
+endereço constante neste Edital.
+11.
+
+ADJUDICAÇÃO E DA HOMOLOGAÇÃO
+
+11.1. Após encerradas as fases de julgamento e de habilitação e exauridos os recursos
+administrativos, caso da existência destes, caberá ao agente de contratação o encaminhamento
+do processo devidamente instruído à autoridade superior para adjudicação e homologação.
+11.2. A homologação do resultado desta licitação não implicará direito à contratação.
+
+Código externo: 301.817.976.121.043.197
+
+Página 16 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+12.
+
+DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+
+12.1. Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou culpa:
+12.1.1.
+deixar de entregar a documentação exigida para o certame ou não entregar
+qualquer documento que tenha sido solicitado pelo/a pregoeiro/a durante o certame;
+
+12.1.2.1.
+negociação;
+
+não enviar a proposta adequada ao último lance ofertado ou após a
+
+12.1.2.2.
+
+recusar-se a enviar o detalhamento da proposta quando exigível;
+
+12.1.2.3.
+
+pedir para ser desclassificado quando encerrada a etapa competitiva; ou
+
+12.1.2.4.
+
+deixar de apresentar amostra;
+
+12.1.2.5.
+edital;
+
+apresentar proposta ou amostra em desacordo com as especificações do
+
+12.1.3.
+não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta;
+12.1.4.
+recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de preço, ou
+a aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração;
+12.1.5.
+apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação;
+12.1.6.
+
+fraudar a licitação;
+
+12.1.7.
+comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em
+especial quando:
+12.1.7.1.
+
+agir em conluio ou em desconformidade com a lei;
+
+12.1.7.2.
+
+induzir deliberadamente a erro no julgamento;
+
+12.1.7.3.
+
+apresentar amostra falsificada ou deteriorada;
+
+12.1.8.
+
+praticar atos ilícitos com vistas a frustrar os objetivos da licitação
+
+12.1.9.
+
+praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 2013.
+
+12.2. Com fulcro na Lei nº 14.133, de 2021, a Administração poderá, garantida a prévia defesa,
+aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo das
+responsabilidades civil e criminal:
+12.2.1. advertência;
+12.2.2. multa;
+12.2.3. impedimento de licitar e contratar e
+12.2.4. declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os
+motivos determinantes da punição ou até que seja promovida sua reabilitação perante a
+própria autoridade que aplicou a penalidade.
+12.3. Na aplicação das sanções serão considerados:
+
+Código externo: 301.817.976.121.043.197
+
+Página 17 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+12.1.2.
+Salvo em decorrência de fato superveniente devidamente justificado, não mantiver
+a proposta em especial quando:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+12.3.1. a natureza e a gravidade da infração cometida.
+12.3.2. as peculiaridades do caso concreto
+12.3.3. as circunstâncias agravantes ou atenuantes
+12.3.4. os danos que dela provierem para a Administração Pública
+12.3.5. a implantação ou o aperfeiçoamento de programa de integridade, conforme
+normas e orientações dos órgãos de controle.
+
+12.4.1. Para as infrações previstas nos itens 12.1.1, 12.1.2, 12.1.3 e 12.1.4 a multa será
+de 5% do valor do contrato licitado.
+12.4.2. Para as infrações previstas nos itens 12.1.5, 12.1.6, 12.1.7, 12.1.8 e 12.1.9, a
+multa será de 15% do valor do contrato licitado.
+12.5. As sanções de advertência, impedimento de licitar e contratar e declaração de
+inidoneidade para licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à
+penalidade de multa.
+12.6. Na aplicação da sanção de multa será facultada a defesa do interessado no prazo de 15
+(quinze) dias úteis, contado da data de sua intimação.
+12.7. A sanção de impedimento de licitar e contratar será aplicada ao responsável em
+decorrência das infrações administrativas relacionadas nos itens 12.1.1, 12.1.2, 12.1.3 e 12.1.4,
+quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável de
+licitar e contratar no âmbito da Administração Pública direta e indireta do Município de
+Medianeira/PR, pelo prazo máximo de 3 (três) anos.
+12.8. Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para licitar
+ou contratar, em decorrência da prática das infrações dispostas nos itens 12.1.5, 12.1.6, 12.1.7,
+12.1.8 e 12.1.9, bem como pelas infrações administrativas previstas nos itens 12.1.1, 12.1.2,
+12.1.3 e 12.1.4 que justifiquem a imposição de penalidade mais grave que a sanção de
+impedimento de licitar e contratar, cuja duração observará o prazo previsto no art. 156, §5º, da
+Lei n.º 14.133/2021.
+12.9. A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de
+preço, ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela
+Administração, descrita no item 12.1.3, caracterizará o descumprimento total da obrigação
+assumida e o sujeitará às penalidades e à imediata perda da garantia de proposta em favor do
+órgão ou entidade promotora da licitação, nos termos do art. 45, §4º da IN SEGES/ME n.º 73, de
+2022.
+12.10. A apuração de responsabilidade relacionadas às sanções de impedimento de licitar e
+contratar e de declaração de inidoneidade para licitar ou contratar demandará a instauração de
+processo de responsabilização a ser conduzido por comissão composta por 2 (dois) ou mais
+servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o
+adjudicatário para, no prazo de 15 (quinze) dias úteis, contado da data de sua intimação,
+apresentar defesa escrita e especificar as provas que pretenda produzir.
+12.11. Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de
+advertência, multa e impedimento de licitar e contratar, contado da data da intimação, o qual
+Código externo: 301.817.976.121.043.197
+
+Página 18 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+12.4. A multa será recolhida em percentual incidente sobre o valor do contrato licitado,
+recolhida no prazo máximo de 15 (quinze) dias úteis, a contar da comunicação oficial.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+será dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a reconsiderar no
+prazo de 5 (cinco) dias úteis, encaminhará o recurso com sua motivação à autoridade superior,
+que deverá proferir sua decisão no prazo máximo de 20 (vinte) dias úteis, contado do
+recebimento dos autos.
+
+12.13. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+recorrida até que sobrevenha decisão final da autoridade competente.
+12.14. A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a
+obrigação de reparação integral dos danos causados ao Município de Medianeira/PR.
+12.15. Para a garantia da ampla defesa e contraditório dos licitantes, as notificações serão
+enviadas eletronicamente para os endereços de e-mail informados na proposta comercial.
+12.16. Os endereços de e-mail informados na proposta comercial serão considerados de uso
+contínuo da empresa, não cabendo alegação de desconhecimento das comunicações a eles
+comprovadamente enviadas
+13.
+DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+13.1. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na
+aplicação da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis antes da
+data da abertura do certame.
+13.2. A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio
+eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da
+abertura do certame.
+13.3. A impugnação e o pedido de esclarecimento serão realizados por forma eletrônica,
+diretamente na plataforma BLL Compras.
+13.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no
+certame.
+13.4.1.
+A concessão de efeito suspensivo à impugnação é medida excepcional e deverá
+ser motivada pelo agente de contratação, nos autos do processo de licitação.
+14.
+
+DA ADESÃO AO INSTRUMENTO CONTRATUAL
+
+14.1. Encerrado o procedimento licitatório, após a adjudicação e homologação o representante
+legal da proposta vencedora será convocado para firmar o termo de contrato ou instrumento
+equivalente, conforme ANEXO XIII – MINUTA CONTRATO e da proposta aceita.
+14.1.1. A convocação será efetuada via Ofício emitido por sistema de processo eletrônico
+e destinado ao endereço de e-mail indicado na proposta comercial com solicitação de
+assinatura digital, sendo disponibilizado acesso para que seja assinado digitalmente.
+14.1.1.1. Nos casos em que será exigido garantia de execução, em um primeiro
+momento será enviado o ofício com o arquivo da minuta do contrato para que o
+
+Código externo: 301.817.976.121.043.197
+
+Página 19 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+12.12. Caberá a apresentação de pedido de reconsideração da aplicação da sanção de
+declaração de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis, contado
+da data da intimação, e decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu
+recebimento.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+convocado providencie a garantia de execução mediante uma das opções expressas
+no Art. 96, §1º da lei 14.133/2021.
+14.2. O convocado terá o prazo de 5 (cinco) dias úteis, contados a partir da data de sua
+convocação, para assinar o termo de contrato ou instrumento equivalente, sob pena de decair o
+direito à contratação, sem prejuízo das sanções previstas neste Edital.
+
+14.3.1. Qualquer solicitação de prorrogação de prazo para assinatura do contrato ou
+instrumento equivalente, decorrente desta licitação, somente será analisada se apresentada
+antes do decurso do prazo inicialmente estabelecido.
+
+15.
+
+DO PAGAMENTO
+
+15.1. O pagamento será efetuado em moeda nacional corrente mediante apresentação da Nota
+Fiscal Eletrônica, conforme disposto em Termo de Referência (Anexo I).
+15.2. Constatando o recebedor qualquer divergência ou irregularidade na Nota Fiscal, esta
+será devolvida à licitante para as devidas correções.
+15.3. Para retenção de impostos deverá ser observado o disposto na Instrução Normativa RFB
+Nº 1234/2012, Instrução Normativa RFB Nº 2145/2023, bem como na Instrução Normativa RFB
+Nº 2110/2022 e Decreto Municipal 433/2023.
+15.4. A despesa decorrente desta licitação correrá por conta da seguinte dotação
+orçamentária:
+Reduzido
+169
+200
+
+Dotação
+0600112361000720273390400000 - SERVIÇOS DE
+TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PJ
+0600212365000820323390400000 - SERVIÇOS DE
+TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PJ
+
+Fonte Recurso
+0 - Recursos Ordinários (Livres)
+0 - Recursos Ordinários (Livres)
+
+15.5. A empresa deverá apresentar anexo a NOTA FISCAL os documentos elencados no item
+9.6.4, 9.6.5, 9.6.6, 9.6.7 e 9.6.8 deste edital.
+
+16.
+DAS DISPOSIÇÕES GERAIS
+16.1. O Pregoeiro e a Equipe de Apoio estarão à disposição dos interessados, por meio do
+telefone (45) 3264-8616, para prestar esclarecimentos sobre eventuais dúvidas de interpretação
+deste Edital.
+16.2. As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação
+da disputa entre os interessados, desde que não comprometam o interesse da Administração, o
+princípio da isonomia, a finalidade e a segurança da contratação.
+16.3. Os licitantes assumem todos os custos de preparação e apresentação de suas propostas
+e a Administração não será, em nenhum caso, responsável por esses custos,
+independentemente da condução ou do resultado do processo licitatório.
+
+Código externo: 301.817.976.121.043.197
+
+Página 20 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+14.3. Os prazos do item 14.2 poderá ser prorrogado, por igual período, por solicitação
+justificada do adjudicatário e aceita pela Administração.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+16.4. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia do
+início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de expediente
+na Administração.
+16.5. O desatendimento de exigências formais não essenciais não importará o afastamento do
+licitante, desde que seja possível o aproveitamento do ato, observados os princípios da isonomia
+e do interesse público.
+16.6. Em caso de divergência entre disposições deste Edital e de seus anexos ou demais
+peças que compõem o processo, prevalecerá as deste Edital.
+16.7. É facultado ao Pregoeiro ou à autoridade competente, em qualquer fase da licitação, a
+promoção de diligência destinada a esclarecer ou complementar a instrução do processo,
+vedada a inclusão posterior de documento ou informação que deveria constar desde a
+realização da sessão pública.
+16.8. A autoridade competente poderá anular ou revogar a licitação em conformidade com a
+Súmula 473 do STF.
+16.9. O proponente vencedor, após ser adjudicado, ficará obrigado a aceitar, nas mesmas
+condições, os acréscimos ou supressões que se fizerem necessário.
+16.10. Nenhuma indenização será devida às licitantes pela elaboração ou pela apresentação de
+documentação exigida pelo presente Edital, cujo desconhecimento não poderá alegar.
+16.11. A apresentação das propostas implicará na plena aceitação, por parte da licitante, das
+condições estabelecidas neste Edital e seus anexos.
+16.12. Aos casos omissos aplicar-se-ão as disposições constantes da Lei 14.133/21, com suas
+posteriores alterações.
+16.13. O foro designado para julgamento de quaisquer questões judiciais resultantes deste
+Edital, será o da Cidade de Medianeira – Paraná.
+16.14. O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de Contratações
+Públicas (PNCP) e endereço eletrônico mediante acesso por meio do código de acesso
+disponível no rodapé deste edital.
+
+17.
+ANEXOS DO EDITAL
+17.1. Integram este Edital, os seguintes anexos:
+a) ANEXO I – TERMO DE REFERÊNCIA.
+b) ANEXO II – MODELO DE DECLARAÇÃO DE QUE SE ENQUADRA NO CONCEITO
+LEGAL DE MICROEMPRESA OU EMPRESA DE PEQUENO PORTE.
+c) ANEXO III – MODELO DE DECLARAÇÃO DE QUE ATENDE AOS REQUISITOS
+DE HABILITAÇÃO.
+d) ANEXO IV – MODELO DE DECLARAÇÃO DE QUE ATENDE PLENAMENTO O
+OBJETO DA LICITAÇÃO.
+e) ANEXO V – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DISPOSTO
+
+NO INCISO XXXIII DO ART. 7º DA CONSTITUIÇÃO FEDERAL.
+f) ANEXO VI – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DISPOSTO
+NO ART. 63, IV DA LEI 14.133 DE 2021.
+g) ANEXO VII – MODELO DE DECLARAÇÃO DE IDONEIDADE.
+h) ANEXO VIII – MODELO DE DECLARAÇÃO DE NEPOTISMO.
+Código externo: 301.817.976.121.043.197
+
+Página 21 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO IX – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DIPOSTO
+NO §1º DO ART. 63 DA LEI 14.133 DE 2021.
+j) ANEXO X – MODELO DE DECLARAÇÃO DE IDENTIFICAÇÃO DE
+RESPONSÁVEL.
+k) ANEXO XI – MODELO DE DECLARAÇÃO DE CONHECIMENTO AS NORMAS DE
+PREVENÇÃO À CORRUPÇÃO.
+l) ANEXO XII – MODELO DE DECLARAÇÃO DE COMPROMETIMENTO.
+m) ANEXO XIII – MINUTA CONTRATO.
+n) ANEXO XIV – ANÁLISE DE RISCOS DA CONTRATAÇÃO – SISTEMA DE
+BENEFÍCIO ESCOLAR.
+NOTA: Os presentes Anexos são apenas modelos, no qual não deve ser apresentado com
+timbre do Município de Medianeira, este deve ser substituído por informações do fornecedor
+que pretende participar do certame.
+Medianeira/PR, 18 de dezembro de 2026. Assinado digitalmente.
+
+Rosiane Limberger dos Santos Tonelli
+Secretária Municipal de Educação e Cultura
+
+Código externo: 301.817.976.121.043.197
+
+Página 22 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+i)
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO I – TERMO DE REFERÊNCIA
+Secretaria Municipal de Educação e Cultura – SMEC
+CONDIÇÕES GERAIS DA CONTRATAÇÃO:
+
+Contratação de empresa especializada para disponibilização de licença de uso (SaaS) de
+sistema informatizado em ambiente web destinado à gestão, operacionalização, rastreabilidade
+e prestação de contas da concessão de auxílio para aquisição de materiais escolares e
+uniformes escolares aos alunos da Rede Municipal de Ensino de Medianeira/PR.
+VALOR
+VALOR
+LOTE ITEM
+DESCRIÇÃO
+UND.
+QUANT.
+UNITÁRIO
+TOTAL
+Licenciamento,
+suporte, manutenção e
+R$
+1
+1
+mês
+12
+R$ 9.716,67
+sustentação
+116.600,04
+operacional.
+1
+
+2
+
+Implementação,
+parametrização
+capacitação
+
+e
+
+1
+
+VALOR TOTAL
+
+1
+
+R$ 57.900,00
+
+R$ 57.900,00
+R$
+174.500,04
+
+1.1.
+O s e r v i ç o deverá atender aproximadamente 6.500 (seis mil e quinhentos) alunos
+beneficiários, além dos acessos necessários aos servidores da SMEC, escolas e CMEIs, aos
+pais ou responsáveis e aos estabelecimentos comerciais participantes.
+1.2.
+O serviço é caracterizado como comum, conforme justificativa constante do Estudo
+Técnico Preliminar, uma vez que seus padrões de desempenho e qualidade podem ser
+objetivamente definidos neste Termo de Referência.
+1.3.
+O prazo de vigência será de 12 (doze) meses, contado da assinatura do contrato,
+observadas as disposições dos artigos 105 a 107 da Lei nº 14.133/2021 e a justificativa de
+vantajosidade para eventual prorrogação
+1.4.
+O período de utilização dos benefícios pelo.s pais ou responsáveis está previsto até 30
+de agosto de 2027. Após essa data, a plataforma deverá permanecer disponível para consulta,
+extração de relatórios, conferência de documentos e encerramento do Programa, conforme
+cronograma definido pela SMEC.
+
+2.
+
+FUNDAMENTAÇÃO E DESCRIÇÃO DA NECESSIDADE DA CONTRATAÇÃO
+
+2.1.
+A contratação decorre da necessidade de aprimorar a gestão e a operacionalização da
+concessão de auxílio para aquisição de material escolar e uniforme escolar, proporcionando
+maior controle, transparência e eficiência na disponibilização dos benefícios aos alunos da
+Rede Municipal de Ensino.
+2.2.
+A solução deverá possibilitar o gerenciamento individualizado dos beneficiários e dos
+valores disponibilizados, o acompanhamento das aquisições realizadas e a emissão de
+relatórios que subsidiem a fiscalização, a conferência das despesas e a prestação de contas.
+Código externo: 301.817.976.121.043.197
+
+Página 23 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+1.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+2.3.
+A fundamentação da contratação e o dimensionamento da necessidade encontram-se
+detalhados no Estudo Técnico Preliminar que integra o processo administrativo.
+
+3.1.
+A solução contempla o ciclo completo de gestão do programa: parametrização de
+campanhas, importação da base de matrículas, habilitação de créditos por aluno/modalidade,
+credenciamento operacional de lojistas, autorização eletrônica de compras fracionadas sem
+cartão físico ou aplicativo obrigatório, registro detalhado dos itens comercializados, prestação
+de contas eletrônica com validação de notas fiscais (PDF e XML) e emissão de relatórios para
+pagamento direto pelo Município.
+3.2.
+O sistema deverá permitir o cadastro e a importação dos dados dos alunos, a
+vinculação dos responsáveis, a definição dos valores dos benefícios conforme a etapa de
+ensino e o controle das utilizações realizadas.
+3.3.
+A contratada atuará exclusivamente como fornecedora da tecnologia, sendo
+expressamente vedada a custódia, movimentação, retenção ou repasse de recursos financeiros
+destinados aos estabelecimentos comerciais, bem como a cobrança de taxas ou comissões
+sobre as vendas realizadas pelos lojistas.
+4. REQUISITOS DA CONTRATAÇÃO
+4.1. Os 10 requisitos técnicos e funcionais descritos no Anexo I são obrigatórios na execução
+contratual e constituem a matriz de avaliação da Prova de Conceito. A matriz integra as
+especificações do objeto e prevalece como detalhamento operacional dos grupos abaixo. As
+soluções poderão empregar fluxos e mecanismos equivalentes, desde que comprovem
+integralmente o resultado requerido.
+4.2.1. Gestão de campanhas e créditos: campanhas simultâneas ou sucessivas, limites
+financeiros, períodos, valores por modalidade e série, segregação de saldos, concessão
+individual, controle de utilização, movimentações, estornos e busca ativa.
+4.2.2. Beneficiários e responsáveis: cadastro escolar, importação de planilhas, validação de
+inconsistências, identificação sem CPF próprio, vínculos, atualização cadastral e transferências
+preservando o histórico.
+4.2.3. Catálogo e listas oficiais: itens, unidade de medida, classificação fiscal de referência,
+quantidades autorizadas por série/etapa e versionamento das listas.
+4.2.4. Estabelecimentos comerciais: cadastro de CNPJ, consulta a dados cadastrais públicos,
+registro do processo de credenciamento, segmentos, contatos, habilitação, operadores e
+histórico.
+4.2.5. Aquisições: consulta de saldo e itens, autorização segura pelo responsável, compras
+fracionadas, sem cartão físico ou aplicativo obrigatório, registro individualizado dos materiais e
+valores, pendências, conciliação, cancelamentos e estornos.
+4.2.6. Prestação de contas e gestão fiscal: seleção de vendas aptas, demonstrativos,
+prevenção de duplicidade, fluxo de análise e ajustes, documentos PDF e XML, conferência
+fiscal, acompanhamento e registro de pagamentos diretos.
+4.2.7. Famílias e comunicações: ambiente de consulta facultativo e acessível, saldos, extratos,
+listas e lojas habilitadas; comunicações automatizadas por canal eletrônico acessível, como
+WhatsApp, SMS ou outro meio equivalente que não imponha aplicativo obrigatório, com
+acompanhamento de falhas e reenvio.
+4.2.8. Indicadores e relatórios: cobertura, execução financeira, materiais adquiridos, busca
+ativa, situação das prestações, documentação fiscal e exportação de informações em PDF e
+planilha.
+Código externo: 301.817.976.121.043.197
+
+Página 24 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+3.
+DESCRIÇÃO DA SOLUÇÃO COMO UM TODO CONSIDERADO O CICLO DE VIDA
+DOOBJETO
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+4.2.9. Segurança, acesso e auditoria: ambiente web responsivo, autenticação individualizada e
+segundo fator nos perfis administrativos e comerciais, segregação por perfil, proteção de
+credenciais e sessões, criptografia em trânsito e em repouso, integridade transacional, trilhas de
+auditoria protegidas e portabilidade.
+4.3. Requisitos de segurança, continuidade e proteção de dados
+4.3.1. O sistema deverá dispor de mecanismos de prevenção de acesso indevido, controle de
+tentativas de autenticação, recuperação segura de credenciais, controle de sessões e proteção
+contra alterações ou exclusões não autorizadas dos registros financeiros e de auditoria.
+4.3.2. A contratada deverá realizar backups automatizados diários, com proteção e testes de
+recuperação; apresentar antes da entrada em produção plano de continuidade, recuperação de
+falhas, rotinas de cópia e restauração, capacidade e monitoramento compatíveis com a
+demanda, inclusive em períodos de pico. Esses aspectos serão validados na implantação e
+acompanhados durante a execução, independentemente da pontuação da PoC.
+4.3.3. O Município atuará como controlador dos dados tratados para o programa e a contratada,
+quando atuar em seu nome, como operadora, observadas as atribuições efetivamente
+desempenhadas e a Lei nº 13.709/2018. O tratamento limitar-se-á às instruções documentadas,
+finalidades públicas e dados necessários ao programa, resguardado o melhor interesse das
+crianças e adolescentes (art. 14). É vedado o uso para publicidade, comercialização ou
+finalidade própria incompatível.
+4.3.4. A contratada deverá manter registro das operações de tratamento, controlar acessos,
+assegurar confidencialidade, comunicar incidentes ao Município imediatamente após ciência,
+fornecer elementos para avaliação e comunicação legal, apoiar o atendimento de titulares e
+observar as regras de retenção, anonimização e eliminação definidas pelo controlador e pela
+legislação. Suboperadores necessários deverão ser identificados, sujeitos às mesmas
+obrigações e à autorização do Município nos termos do contrato.
+4.3.5. Deverão ser fornecidos manuais e tutoriais acessíveis, canais de suporte com protocolos,
+exportações estruturadas e recuperação integral dos dados e documentos ao término do
+contrato. A entrega e a restauração serão comprovadas na homologação e/ou no encerramento,
+conforme a natureza do requisito.
+5. PROVA DE CONCEITO (PoC)
+5.1. A Prova de Conceito (PoC) constitui etapa de avaliação da conformidade da proposta, nos
+termos do art. 17, § 3º, da Lei nº 14.133/2021, e será exigida exclusivamente da licitante
+provisoriamente classificada em primeiro lugar, após a verificação da proposta e antes de sua
+aceitação definitiva, conforme previsto no edital. Não constitui requisito de habilitação nem
+critério de classificação por pontuação técnica.
+5.2. A exigência justifica-se pela necessidade de comprovar, na prática, o funcionamento das
+funcionalidades essenciais da plataforma, especialmente aquelas relacionadas ao cadastro dos
+alunos e responsáveis, concessão e controle dos créditos, autorização de compras,
+credenciamento dos estabelecimentos comerciais, registro das vendas, prestação de contas,
+documentação fiscal, acompanhamento dos pagamentos e rastreabilidade das operações,
+aspectos que não podem ser suficientemente aferidos por catálogos ou declarações genéricas.
+5.3. A licitante será convocada com antecedência mínima de 2 (dois) dias úteis, sendo
+informados a data, o horário, a modalidade presencial ou remota e as condições de acesso. O
+edital disponibilizará integralmente o roteiro e os dados de teste ou seus parâmetros. A sessão
+terá duração de até 2 (dois) dias úteis, podendo ser interrompida ou prorrogada por decisão
+motivada da Administração, em razão de circunstâncias alheias à licitante, asseguradas
+condições isonômicas.
+5.4. A equipe técnica designada pela Administração, preferencialmente com representantes da
+Secretaria Municipal de Educação e Cultura, da área de tecnologia da informação e da área
+financeira, executará a avaliação. Será assegurada a publicidade da sessão e a possibilidade de
+acompanhamento pelos demais licitantes, resguardadas as credenciais de acesso, os segredos
+comerciais legalmente protegidos e as informações pessoais
+Código externo: 301.817.976.121.043.197
+
+Página 25 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+5.5. A licitante disponibilizará, sem ônus à Administração, ambiente de demonstração funcional
+da solução ofertada, com perfis de acesso, massa de dados sintéticos e recursos necessários à
+execução dos testes. Admite-se a parametrização regular e a simulação identificável de serviços
+externos, desde que a funcionalidade avaliada esteja efetivamente operacional. Não serão
+aceitos protótipos estáticos, vídeos ou promessas de implementação em substituição à
+demonstração prática.
+5.6. Os 10 (dez) requisitos essenciais constantes do Anexo I serão avaliados individualmente,
+mediante registro de ATENDE ou NÃO ATENDE, sem possibilidade de pontuação parcial. Para
+cada requisito, deverão ser demonstrados todos os resultados indicados na respectiva linha da
+matriz. A equipe avaliadora poderá solicitar a repetição de testes, esclarecimentos ou diligências
+para comprovar funcionalidade preexistente na solução apresentada, sem permitir a substituição
+do objeto ou o desenvolvimento de novas funcionalidades durante a PoC.
+5.7. A aprovação na Prova de Conceito estará condicionada ao atendimento de 100% (cem por
+cento) dos 10 (dez) requisitos essenciais constantes do Anexo I, ou seja, todos deverão ser
+demonstrados e apresentar os resultados esperados. O não atendimento de qualquer um dos
+requisitos implicará a reprovação da licitante, não sendo admitida compensação entre
+funcionalidades atendidas e não atendidas.
+5.8. Todas as linhas da matriz deverão ser avaliadas e registradas pela equipe técnica.
+Eventuais ocorrências atribuíveis à Administração ou a falhas externas devidamente
+comprovadas deverão ensejar a repetição isonômica do teste afetado, antes do encerramento da
+avaliação.
+5.9. A aprovação na PoC não dispensa o atendimento integral dos demais requisitos técnicos,
+funcionais, operacionais, de segurança da informação, proteção de dados e continuidade
+previstos no Termo de Referência e seus anexos. A licitante aprovada deverá disponibilizar
+todas as funcionalidades e atender integralmente às obrigações contratuais, sem custo adicional,
+nos prazos estabelecidos para implantação. A entrada em produção e o recebimento da
+implantação dependerão da comprovação do atendimento integral das exigências previstas no
+Termo de Referência.
+5.10. A equipe avaliadora registrará o resultado em ata e relatório técnico fundamentado,
+contendo as evidências apresentadas, o resultado individual de cada requisito, as eventuais
+ocorrências e a conclusão quanto à aprovação ou reprovação da solução. A Administração
+divulgará o resultado nos autos e no sistema do certame, observado o procedimento recursal
+previsto em lei e no edital.
+5.11. A reprovação ou o não comparecimento injustificado implicará a desclassificação motivada
+da proposta, sendo convocada a próxima licitante na ordem de classificação, com aplicação do
+mesmo roteiro, prazo e critérios de avaliação. A realização da PoC não gera direito à
+remuneração, contratação ou ressarcimento de despesas pela Administração.
+6. MODELO DE EXECUÇÃO DO OBJETO
+6.1. A contratada deverá entregar a plataforma integralmente implantada, parametrizada e
+homologada, com a base de referência de 6.500 alunos e 22 unidades habilitadas, no prazo
+máximo de 20 dias contados do recebimento da Ordem de Serviço e disponibilização, pelo
+Município, das bases cadastrais, regras de campanha e demais insumos indispensáveis.
+Impedimentos comprovadamente atribuíveis ao Município serão formalizados para ajuste do
+cronograma. A contratada deverá apresentar plano de implantação com responsáveis, etapas e
+evidências.
+6.2. A implantação compreenderá importação e validação de dados, perfis, regras de concessão,
+testes ponta a ponta, conferência da matriz completa, validação de segurança e continuidade e
+correção das pendências da PoC. A homologação será formalizada por termo detalhado, vedado
+o uso de dados reais ou a concessão de créditos em ambiente não autorizado.
+6.3. A contratada capacitará, presencialmente ou por treinamento remoto síncrono, gestores da
+SMEC, servidores das unidades e estabelecimentos credenciados, entregando manuais
+ilustrados e tutoriais aos usuários e famílias. As capacitações deverão ocorrer antes da operação
+dos respectivos perfis.
+Código externo: 301.817.976.121.043.197
+
+Página 26 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+6.4. Durante a vigência, serão mantidos canais de suporte técnico com protocolos, registro de
+abertura, classificação, acompanhamento e encerramento dos chamados, reforço nos períodos
+críticos e comunicação de incidentes. Hospedagem, armazenamento, monitoramento, backups,
+manutenção preventiva, corretiva e evolutiva necessária ao escopo, atualizações de segurança e
+comunicações previstas estão incluídos no valor mensal.
+6.5. Para acompanhamento do serviço, a contratada apresentará relatório mensal contendo
+disponibilidade, incidentes, chamados, tempos de resposta e solução, rotinas de backup,
+manutenção e pendências.
+6.6. Ao término, a contratada deverá entregar, sem custo adicional, exportação integral em
+formato aberto e estruturado, documentação fiscal e de prestação de contas em seus formatos
+originais, trilhas de auditoria, dicionário de dados e instruções para leitura, mantendo acesso
+durante a transição dentro da vigência e observando as determinações de retenção ou
+eliminação do Município.
+7. MODELO DE GESTÃO DO CONTRATO
+7.1. O contrato será executado de acordo com suas cláusulas e a Lei nº 14.133/2021,
+respondendo as partes pelas consequências de sua inexecução. Em caso de impedimento,
+ordem de paralisação ou suspensão, observar-se-á o art. 115, § 5º, da Lei nº 14.133/2021.
+7.2. As comunicações serão formalizadas por escrito, admitido meio eletrônico. A contratada
+manterá preposto aceito pela Administração, disponível presencial ou remotamente. A
+Administração poderá solicitar sua substituição motivada.
+7.3. O gestor e os fiscais serão formalmente designados, nos termos do art. 117 da Lei nº
+14.133/2021. Poderá ser realizada reunião inicial para definição de procedimentos de
+fiscalização, cronograma, evidências e canais de comunicação.
+7.4. O fiscal registrará ocorrências, conferirá a implantação e a disponibilidade das
+funcionalidades, analisará relatórios e evidências, notificará a contratada para saneamento e
+comunicará ao gestor situações que excedam sua competência. O gestor acompanhará a
+execução, instruirá alterações e prorrogações e adotará providências para eventual
+responsabilização, assegurados contraditório e ampla defesa.
+7.5. O gestor e o fiscal acompanharão habilitação, empenho, liquidação, pagamento, garantias
+quando previstas, glosas e alterações contratuais. A fiscalização não exclui nem reduz a
+responsabilidade da contratada.
+7.6. O fiscal comunicará tempestivamente o encerramento do contrato e elaborará relatório final
+de execução, a ser ratificado pelo gestor, incluindo o resultado da entrega e portabilidade dos
+dados.
+8. CRITÉRIOS DE MEDIÇÃO, RECEBIMENTO E PAGAMENTO
+8.1. A medição será mensal, considerando serviços efetivamente prestados, implantação
+homologada, disponibilização integral das funcionalidades, suporte, manutenção e atualizações.
+A primeira medição da licença dependerá da homologação da implantação; a remuneração será
+proporcional ao período de efetiva prestação, observado o contrato.
+8.2. A contratada apresentará relatório mensal de execução, acompanhado de evidências de
+disponibilidade, atendimento de chamados, incidentes, correções e demais entregas. O fiscal
+procederá ao recebimento provisório mediante termo detalhado, registrando as ocorrências e
+eventuais glosas, conforme critérios objetivos previstos no contrato.
+8.3. O recebimento definitivo ocorrerá em até 7 dias contados do recebimento provisório, por
+servidor ou comissão designada, mediante termo detalhado, nos termos do art. 140 da Lei nº
+14.133/2021. Os serviços poderão ser rejeitados no todo ou em parte quando em desacordo. O
+recebimento não exclui a responsabilidade pela execução.
+8.4. Havendo controvérsia quanto à execução, será observada a liberação da parcela
+incontroversa nos termos do art. 143 da Lei nº 14.133/2021. A nota fiscal corresponderá ao valor
+efetivamente dimensionado pela fiscalização, após as correções cabíveis.
+Código externo: 301.817.976.121.043.197
+
+Página 27 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+8.5. A liquidação ocorrerá em até 10 dias úteis do recebimento da nota fiscal ou documento
+equivalente, prorrogáveis por igual período mediante justificativa, conforme disciplina aplicável
+ao Município. Erros que impeçam a liquidação serão comunicados para regularização.
+8.6. A nota fiscal deverá identificar contrato, empenho, órgão, período, valores e retenções
+cabíveis. Será verificada a regularidade fiscal da contratada, observados os procedimentos
+legais aplicáveis, sem retenção indevida do pagamento por serviço efetivamente executado.
+8.7. O pagamento ocorrerá em até 10 dias úteis após a liquidação, via ordem bancária,
+observadas a ordem cronológica e as retenções tributárias aplicáveis. O tratamento tributário
+favorecido do Simples Nacional dependerá de comprovação, quando cabível.
+8.8. Os pagamentos devidos à fornecedora da plataforma não se confundem com os
+pagamentos dos créditos aos estabelecimentos credenciados, que serão instruídos e efetuados
+diretamente pelo Município no âmbito do programa.
+9. FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+9.1. A seleção será realizada mediante pregão eletrônico, pelo critério de menor preço global do
+lote, caso confirmada no ETP a natureza comum do serviço. A proposta deverá abranger todos
+os custos diretos e indiretos, implantação, suporte, infraestrutura, comunicações, manutenção,
+tributos e demais obrigações.
+9.2. A aceitação da proposta fica condicionada ao atendimento às condições do edital e à
+aprovação na PoC, conforme item 5, sem confusão entre julgamento da proposta e habilitação.
+9.3. A aplicação do tratamento favorecido a ME/EPP observará a Lei Complementar nº
+123/2006, a Lei Municipal nº 936/2021 e demais normas aplicáveis. Eventual prioridade local ou
+regional de até 10% deverá ser justificada no processo conforme pressupostos legais,
+levantamento de fornecedores aptos e vantajosidade, não sendo automaticamente estendida a
+empresas de qualquer porte.
+9.4. Poderão participar pessoas jurídicas com atividade compatível com o objeto. Serão
+observadas as vedações do art. 14 da Lei nº 14.133/2021 e demais impedimentos legalmente
+aplicáveis. A disciplina de consórcios deverá observar o art. 15 da Lei nº 14.133/2021, com
+motivação específica caso vedada.
+9.5. A habilitação jurídica, fiscal, social, trabalhista e econômico-financeira observará os arts. 62
+a 70 da Lei nº 14.133/2021 e os requisitos proporcionais previstos no edital, incluindo atos
+constitutivos, inscrições cadastrais pertinentes, regularidade tributária federal, estadual e
+municipal quando exigível, FGTS, regularidade trabalhista e documentação econômicofinanceira cabível.
+9.6. Qualificação técnica: apresentação de um ou mais atestados emitidos por pessoa jurídica de
+direito público ou privado que comprovem fornecimento, implantação ou operacionalização
+satisfatória de solução informatizada compatível com as parcelas de relevância do objeto,
+envolvendo gestão de créditos, benefícios ou programas equivalentes com controle de saldos e
+prestação de contas. Admite-se somatório de atestados para comprovação da experiência
+compatível, sem exigência de marca, cliente específico ou localização geográfica.
+10. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+10.1. O valor global estimado da contratação corresponde a R$ 174.500,04 (cento e setenta e
+quatro mil, quinhentos reais e quatro centavos), abrangendo os serviços de implementação,
+parametrização e capacitação, bem como o licenciamento, suporte, manutenção e sustentação
+operacional da solução pelo quantitativo estimado de 12 (doze) mensalidades.
+11. ADEQUAÇÃO ORÇAMENTÁRIA
+11.1. A despesa correrá por conta das dotações abaixo, reproduzidas do TR de origem, devendo
+a unidade contábil confirmar a classificação e a disponibilidade específicas para o serviço SaaS,
+distinguindo-as da despesa com os créditos do programa.
+
+Código externo: 301.817.976.121.043.197
+
+Página 28 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Reduzido
+169
+200
+
+Dotação
+0600112361000720273390400000 - SERVIÇOS DE
+TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PJ
+0600212365000820323390400000 - SERVIÇOS DE
+TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PJ
+
+Fonte Recurso
+0 - Recursos Ordinários (Livres)
+0 - Recursos Ordinários (Livres)
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+11.2. As dotações dos exercícios subsequentes serão indicadas após aprovação das respectivas
+leis orçamentárias e liberação dos créditos, mediante apostilamento, quando cabível.
+
+Código externo: 301.817.976.121.043.197
+
+Página 29 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO I – MATRIZ DE REQUISITOS E ROTEIRO DE PROVA DE CONCEITO
+1. Orientações gerais
+A Prova de Conceito será realizada mediante demonstração prática das funcionalidades essenciais da plataforma, conforme os critérios estabelecidos
+nesta matriz.
+A avaliação será realizada individualmente para cada requisito, mediante registro de uma das seguintes situações:
+ATENDE: quando a funcionalidade for demonstrada e apresentar o resultado esperado.
+NÃO ATENDE: quando a funcionalidade não estiver disponível ou não apresentar o resultado esperado.
+Para aprovação, a licitante deverá demonstrar o atendimento de todos os 10 (dez) requisitos essenciais.
+2. Cenário de referência para os testes
+Para realização da demonstração, deverão ser utilizados dados fictícios, contemplando, no mínimo:
+•
+Duas unidades escolares;
+•
+Dois estabelecimentos comerciais, sendo um habilitado e outro desabilitado;
+•
+Três alunos fictícios, incluindo aluno sem CPF próprio;
+•
+Responsáveis vinculados aos alunos;
+•
+Dois tipos de benefícios: material escolar e uniforme escolar;
+•
+Créditos com valores distintos;
+•
+Itens de material escolar e uniforme;
+•
+Compras realizadas em diferentes estabelecimentos e datas;
+•
+Documentos fiscais fictícios em PDF e XML;
+•
+Perfis de acesso de gestor, estabelecimento comercial e responsável.
+As datas e os valores poderão ser parametrizados para permitir a realização dos testes durante a sessão, sem necessidade de aguardar períodos reais.
+3. Matriz de avaliação da Prova de Conceito
+
+Código externo: 301.817.976.121.043.197
+
+Página 30 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Nº
+
+Requisito obrigatório
+
+Teste / resultado esperado
+
+Resultado /
+evidência
+
+Cadastro e importação dos alunos
+
+Realizar a importação de uma planilha contendo alunos
+fictícios, demonstrando a identificação de registros A ( )
+duplicados ou inconsistentes. Demonstrar também o N ( )
+cadastro e a identificação de aluno sem CPF próprio, ________
+permitindo sua vinculação ao respectivo responsável.
+
+02
+
+Concessão e controle dos créditos
+
+Cadastrar uma campanha e disponibilizar créditos A ( )
+individuais aos alunos, demonstrando a separação dos
+N()
+valores destinados à aquisição de material escolar e
+________
+uniforme escolar, com consulta dos respectivos saldos.
+
+03
+
+Vinculação e autorização dos
+responsáveis
+
+Demonstrar a vinculação do responsável ao aluno e o A ( )
+procedimento de autorização para utilização do benefício.
+N()
+Realizar uma tentativa de utilização por pessoa não
+________
+vinculada, demonstrando o bloqueio da operação.
+
+04
+
+Cadastro e habilitação dos
+estabelecimentos comerciais.
+
+Demonstrar o cadastro de estabelecimentos comerciais,
+com identificação do CNPJ e situação do credenciamento. A ( )
+Habilitar um estabelecimento e desabilitar outro, N ( )
+demonstrando que o estabelecimento desabilitado não ________
+consegue realizar novas operações.
+
+05
+
+Realização de compras em
+diferentes estabelecimentos e
+datas
+
+Demonstrar uma compra utilizando parte do crédito em um
+estabelecimento comercial e, posteriormente, outra compra A ( )
+em estabelecimento diferente, em data distinta, mantendo o N ( )
+controle do saldo remanescente. Demonstrar também a ________
+consulta dos itens autorizados para aquisição.
+
+01
+
+Código externo: 301.817.976.121.043.197
+
+Página 31 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Nº
+
+06
+
+07
+
+08
+
+Requisito obrigatório
+
+Teste / resultado esperado
+
+Resultado /
+evidência
+
+Controle de saldos e bloqueio de
+operações indevidas
+
+Realizar uma tentativa de compra em valor superior ao A ( )
+crédito disponível, demonstrando que o sistema impede a
+N()
+operação. Demonstrar também que não é possível utilizar
+________
+créditos já consumidos ou realizar cobranças duplicadas.
+
+Registro individualizado das
+vendas
+
+Demonstrar o registro de uma venda contendo a
+identificação dos materiais ou uniformes comercializados, A ( )
+respectivas quantidades e valores, permitindo consultar N ( )
+posteriormente as informações por aluno, estabelecimento e ________
+data.
+
+Prestação de contas e
+documentação fiscal
+
+Demonstrar o encaminhamento da prestação de contas pelo
+estabelecimento comercial, com anexação dos documentos
+fiscais correspondentes às vendas realizadas, em formato
+PDF e XML. Demonstrar o fluxo de análise pela A ( )
+Administração, incluindo a possibilidade de solicitar N ( )
+correções e posterior reenvio. O sistema deverá permitir o ________
+controle das notas fiscais apresentadas, sua vinculação às
+respectivas vendas e a identificação de eventuais
+pendências.
+
+Código externo: 301.817.976.121.043.197
+
+Página 32 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Nº
+
+09
+
+10
+
+Requisito obrigatório
+
+Teste / resultado esperado
+
+Controle dos valores e
+pagamentos aos estabelecimentos
+
+Relatórios e histórico das
+movimentações
+
+Resultado /
+evidência
+
+Demonstrar o procedimento de registro e controle das notas
+fiscais emitidas pelos estabelecimentos comerciais em favor
+do Município, para fins de pagamento dos valores
+correspondentes às vendas realizadas e devidamente
+aprovadas na prestação de contas. O sistema deverá
+permitir a vinculação das notas fiscais aos respectivos
+A()
+estabelecimentos, períodos e valores, bem como
+acompanhar a situação de cada documento, identificando N ( )
+________
+notas pendentes, aprovadas, rejeitadas e pagas.
+Deverá também demonstrar o acompanhamento dos
+pagamentos realizados diretamente pelo Município aos
+estabelecimentos
+comerciais,
+sem
+custódia
+ou
+movimentação de recursos financeiros pela contratada.
+Demonstrar a emissão de relatórios gerenciais e financeiros,
+contendo informações sobre créditos disponibilizados,
+utilizados
+e
+disponíveis,
+compras
+realizadas, A ( )
+estabelecimentos comerciais, prestações de contas e N ( )
+situação dos pagamentos. Demonstrar também a consulta ________
+do histórico das operações e a identificação dos usuários
+responsáveis pelos registros.
+
+4.Critério de aprovação
+A aprovação na Prova de Conceito estará condicionada ao atendimento de todos os 10 (dez) requisitos essenciais estabelecidos nesta matriz.
+Não será admitida aprovação mediante compensação de funcionalidades não atendidas por outras funcionalidades demonstradas.
+As funcionalidades deverão estar efetivamente disponíveis na solução apresentada, não sendo aceitos vídeos, apresentações comerciais, telas
+ilustrativas ou promessas de desenvolvimento futuro em substituição à demonstração prática.
+Código externo: 301.817.976.121.043.197
+
+Página 33 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+A equipe avaliadora poderá solicitar esclarecimentos e repetição de testes, desde que não impliquem desenvolvimento de novas funcionalidades durante
+a demonstração.
+5. Registro da avaliação
+Licitante: __________________________________________________________
+CNPJ: ______________________________________________________________
+Data da avaliação: ______/______/________
+Resultado: ( ) APROVADA ( ) REPROVADA
+Observações e eventuais intercorrências:
+____________________________________________________________________
+____________________________________________________________________
+____________________________________________________________________
+Equipe técnica responsável pela avaliação:
+____________________________________________________________________
+____________________________________________________________________
+Assinaturas dos avaliadores:
+____________________________________________________________________
+Ciência do representante da licitante (quando presente):
+_________________________________________________________
+
+Código externo: 301.817.976.121.043.197
+
+Página 34 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO II – MODELO DE DECLARAÇÃO DE QUE SE ENQUADRA NO CONCEITO
+LEGAL DE MICROEMPRESA OU EMPRESA DE PEQUENO PORTE
+(papel timbrado da licitante)
+
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado:
+DECLARA, sob as penas do artigo 299 do Código Penal, que se enquadra na situação de ( )
+MICROEMPRESA, ( ) EMPRESA DE PEQUENO PORTE ou ( ) COOPERATIVA, nos termos
+da Lei Complementar nº 123/06, alterada pela Lei Complementar nº 147/14, bem assim que
+inexistem fatos supervenientes que conduzam ao seu desenquadramento desta situação.
+(*Marcar este item caso se enquadre na situação de microempresa, empresa de pequeno porte
+ou cooperativa.)
+(
+) DECLARA, para fins de obtenção do benefício disposto nos arts. 42 a 49 da Lei
+Complementar nº 123, de 14 de dezembro de 2006. que no ano-calendário de realização da
+licitação, ainda não celebramos contratos com a Administração Pública cujos valores somados
+extrapolem a receita bruta máxima admitida para fins de enquadramento como empresa de
+pequeno porte (§2º do Art. 4º da Lei 14133/2021). (*Marcar este item caso se enquadre na
+situação de microempresa ou empresa de pequeno).
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 35 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Ao Pregoeiro e Equipe de Apoio
+Prefeitura Municipal de Medianeira, Estado do Paraná
+PREGÃO ELETRÔNICO Nº ___/2026
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO III – MODELO DE DECLARAÇÃO DE QUE ATENDE AOS REQUISITOS DE
+HABILITAÇÃO
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 36 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+(
+) que atende aos requisitos de habilitação, e que responderá pela veracidade das
+informações prestadas, na forma da lei (art. 63, I, da Lei nº 14.133/2021).
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO IV – MODELO DE DECLARAÇÃO DE QUE ATENDE PLENAMENTO O
+OBJETO DA LICITAÇÃO
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 37 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+( ) que está plenamente capacitado o objeto de acordo com o licitado, referente ao PREGÃO
+ELETRÔNICO Nº ___/2026, nas quantidades e nos prazos previstos e que está ciente e
+concorda com as condições contidas no Edital e seus anexos.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO V – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DISPOSTO
+NO INCISO XXXIII DO ART. 7º DA CONSTITUIÇÃO FEDERAL.
+
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 38 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+(
+) que não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz, nos
+termos do artigo 7°, XXXIII, da Constituição.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO VI – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DISPOSTO NO
+ART. 63, IV DA LEI 14.133 DE 2021.
+
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 39 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+(
+) que cumpre as exigências de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO VII – MODELO DE DECLARAÇÃO DE IDONEIDADE
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+( ) que a empresa não foi declarada inidônea por nenhum órgão público de qualquer esfera de
+governo, estando apta a contratar com o poder público.
+
+1.
+Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS,
+mantido
+pela
+Controladoria-Geral
+da
+União
+(https://portaldatransparencia.gov.br/sancoes/consulta?cadastro=2&orden
+arPor=nomeSancionado&direcao=asc); e
+2.
+Cadastro Nacional de Empresas Punidas – CNEP, mantido pela
+Controladoria-Geral
+da
+União
+(https://portaldatransparencia.gov.br/sancoes/consulta?cadastro=2&orden
+arPor=nomeSancionado&direcao=asc).
+3.
+Cadastro Nacional de Condenações Cíveis por Atos de
+Improbidade Administrativa, mantido pelo Conselho Nacional de Justiça
+(https://www.cnj.jus.br/improbidade_adm/consultar_requerido.php)
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 40 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+A idoneidade da empresa licitante poderá ser verifica ainda através dos seguintes meios:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO VIII – MODELO DE DECLARAÇÃO DE NEPOTISMO
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+( ) Possui em seu quadro societário componente, com o grau de parentesco e/ou vínculo por
+afinidade ou consanguinidade prescrito pela Súmula Vinculante 13/STF, em relação aos
+seguintes agentes públicos do ente licitante:
+1. Nome:_____________________________Ente:___________________
+2. Nome:_____________________________Ente:___________________
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 41 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+( ) que não possui em seu quadro societário, cônjuge, companheiro ou parente, em linha reta
+ou colateral, por consanguinidade ou por afinidade, até o terceiro grau, de servidor público
+Municipal do ente licitante, que nele exerça cargo em comissão ou função de confiança, seja
+membro da comissão de contratação, agente de contratação ou autoridade ligada à contratação.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO IX – MODELO DE DECLARAÇÃO DE QUE CUMPRE COM O DIPOSTO NO
+§1º DO ART. 63 DA LEI 14.133 DE 2021
+
+( ) que suas propostas econômicas compreendem a integralidade dos custos para atendimento
+dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de entrega das propostas.
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 42 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA, para
+os devidos fins de direito, na qualidade de Proponente dos procedimentos licitatórios,
+instaurados por este Município, que o(a) responsável legal da empresa é o(a)
+Sr.(a).............................................................,
+Portador(a)
+do
+RG
+sob
+nº
+................................................. e CPF nº ........................................................, cuja função/cargo
+é..................................................(sócio administrador/procurador/diretor/etc), responsável pela
+assinatura do contrato.
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 43 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+ANEXO X – MODELO DE DECLARAÇÃO DE IDENTIFICAÇÃO DE RESPONSÁVEL
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO XI – MODELO DE DECLARAÇÃO DE CONHECIMENTO AS NORMAS DE
+PREVENÇÃO À CORRUPÇÃO
+
+( ) conhecer as normas de prevenção à corrupção previstas na legislação brasileira, dentre
+elas, a Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992), a Lei Federal nº
+12.846/2013 e seus regulamentos, se comprometem que para a execução deste contrato
+nenhuma das partes poderá oferecer, dar ou se comprometer a dar, a quem quer que seja,
+aceitar ou se comprometer a aceitar, de quem quer que seja, tanto por conta própria quanto por
+intermédio de outrem, qualquer pagamento, doação, compensação, vantagens financeiras ou
+benefícios indevidos de qualquer espécie, de modo fraudulento que constituam prática ilegal ou
+de corrupção, bem como de manipular ou fraudar o equilíbrio econômico financeiro do presente
+contrato, seja de forma direta ou indireta quanto ao objeto deste contrato, devendo garantir,
+ainda que seus prepostos, administradores e colaboradores ajam da mesma forma.
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 44 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Pelo presente instrumento, a empresa ........................., CNPJ nº ......................, com sede na
+............................................, através de seu representante legal infra-assinado DECLARA:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO XII – MODELO DE DECLARAÇÃO DE COMPROMETIMENTO
+
+DECLARA, para os devidos fins que em caso de qualquer comunicação futura referente a este
+processo licitatório, bem como em caso de eventual contratação, concordo que o Contrato seja
+encaminhado para o seguinte endereço:
+
+Telefone: ( ) _____-____
+Caso altere o citado e-mail ou telefone comprometo-me em protocolizar pedido de alteração
+junto ao Sistema de Protocolo deste Município, sob pena de ser considerado como intimado nos
+dados anteriormente fornecidos.
+Comprometo-me a manter durante a execução do contrato, em compatibilidade com as
+obrigações assumidas, todas as condições de habilitação e qualificação exigidas na licitação.
+
+Local e data, _______________ , ___ de ____________de 2026.
+___________________________________
+(Identificação e Assinatura do Representante Legal)
+(Dados da empresa: Razão Social e CNPJ)
+
+Código externo: 301.817.976.121.043.197
+
+Página 45 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+E-mail:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO XIII – MINUTA CONTRATO
+CONTRATO DE PRESTAÇÃO DE SERVIÇOS QUE ENTRE SI CELEBRAM O MUNICÍPIO DE
+MEDIANEIRA/PR E .......
+
+CONTRATANTE:
+
+MUNICÍPIO DE MEDIANEIRA, Estado do Paraná, pessoa jurídica de
+direito público interno, com sede à Av. José Callegari, nº 647, Bairro Ipê –
+CEP 85720-052 – Medianeira - PR, inscrito no CNPJ nº 76.206.481/000158, neste ato devidamente representado pelo(a) Secretário(a) de .........,
+Sr(a). ........, conforme delegação de funções previstas no Decreto nº ....., e
+
+CONTRATADO(A): ........., pessoa jurídica de direito privado, com sede à ........., devidamente
+inscrita no CNPJ sob nº ........., neste ato representada pelo(a) Sr(a). .........,
+portador(a) do RG nº ......... e inscrito(a) no CPF/MF nº .........
+1.
+CLÁUSULA PRIMEIRA – DO OBJETO
+1.1.
+Contratação de empresa especializada para disponibilização de licença de uso (SaaS) de
+sistema informatizado em ambiente web destinado à gestão, operacionalização, rastreabilidade
+e prestação de contas da concessão de auxílio para aquisição de materiais escolares e
+uniformes escolares aos alunos da Rede Municipal de Ensino de Medianeira/PR, conforme
+segue:
+
+DESCRIÇÃO
+
+UND.
+
+QUANT.
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+1
+
+Licenciamento, suporte,
+manutenção
+e
+sustentação operacional.
+
+mês
+
+12
+
+R$ 9.716,67
+
+R$
+116.600,04
+
+2
+
+Implementação,
+parametrização
+capacitação
+
+1
+
+1
+
+R$ 57.900,00
+
+R$ 57.900,00
+
+LOTE ITEM
+
+1
+
+1
+
+e
+
+VALOR TOTAL
+
+R$
+174.500,04
+
+1.2.
+A CONTRATADA se declara em condições de fornecer o objeto deste contrato em estrita
+observância com o acordado em edital, e, na documentação levada a efeito pelo processo
+PREGÃO ELETRÔNICO Nº .../.....
+1.1.
+Vinculam esta contratação, independentemente de transcrição: o termo de referência; o
+edital da licitação, a proposta do contratado; e eventuais anexos dos documentos supracitados.
+
+Código externo: 301.817.976.121.043.197
+
+Página 46 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+CONTRATO Nº
+PROCESSO ADMINISTRATIVO N°
+MODALIDADE: PREGÃO ELETRÔNICO Nº
+HOMOLOGAÇÃO:
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+1.2.
+A assinatura do presente contrato indica à CONTRATADA possuir plena ciência de seu
+conteúdo, bem como dos demais documentos vinculados ao presente, sujeitando-se os mesmos
+às normas da Lei nº 14.133/21 e à totalidade das cláusulas contratuais aqui estabelecidas.
+
+2.1. O prazo de vigência da contratação é de 12 (doze) meses contados da data de assinatura,
+podendo ser prorrogado sucessivamente, respeitado a vigência decenal, na forma do artigo 107
+da Lei n° 14.133, de 2021.
+2.2. A prorrogação de que trata esse item é condicionada à avaliação, por parte do Gestor do
+Contrato, da vantajosidade da prorrogação, a qual deverá ser realizada motivadamente, com
+base no Histórico de Gestão do Contrato, nos princípios da manutenção da necessidade,
+economicidade e oportunidade da contratação, e nos demais aspectos que forem julgados
+relevantes.
+2.3.
+O contratado não tem direito subjetivo à prorrogação contratual.
+2.4.
+A prorrogação de contrato deverá ser promovida mediante celebração de termo aditivo.
+2.5.
+Nas eventuais prorrogações contratuais, os custos não renováveis já pagos ou
+amortizados ao longo do primeiro período de vigência da contratação deverão ser reduzidos ou
+eliminados como condição para a renovação.
+2.6.
+O contrato não poderá ser prorrogado quando o contratado tiver sido penalizado nas
+sanções de declaração de inidoneidade ou impedimento de licitar e contratar com poder público,
+observadas as abrangências de aplicação.
+3. CLÁUSULA TERCEIRA – MODELO DE EXECUÇÃO E GESTÃO CONTRATUAL
+3.1.
+O regime de execução contratual, os modelos de gestão e de execução, assim como os
+prazos e condições de conclusão, entrega, observação e recebimento do objeto constam no
+Termo de Referência (Anexo I do Edital).
+3.2.
+A fiscalização e o acompanhamento da execução do objeto deste instrumento serão de
+responsabilidade da CONTRATANTE, através de profissionais qualificados e devidamente
+credenciado pela Secretaria Municipal.
+4. CLÁUSULA QUARTA – DO VALOR
+4.1.
+O VALOR GLOBAL para a execução do objeto deste contrato será de: R$ ... (...), daqui
+por diante denominado “VALOR CONTRATUAL”, sendo que nos valores acima descritos já
+estão incluídas todas as despesas ordinárias diretas e indiretas decorrentes da execução do
+objeto, inclusive tributos e/ou impostos, encargos sociais, trabalhistas, previdenciários, fiscais e
+comerciais incidentes, taxa de administração, frete, seguro e outros necessários ao cumprimento
+integral do objeto da contratação.
+4.2.
+DOTAÇÃO ORÇAMENTÁRIA: O pagamento da importância contida nesta cláusula
+correrá à conta dos recursos provenientes da dotação orçamentária seguinte:
+Reduzido
+
+Dotação
+
+Fonte Recurso
+
+169
+
+0600112361000720273390400000 - SERVIÇOS DE
+TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PJ
+
+0 - Recursos Ordinários (Livres)
+
+Código externo: 301.817.976.121.043.197
+
+Página 47 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+2. CLÁUSULA SEGUNDA – DO PRAZO DE DURAÇÃO DO CONTRATO
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+200
+
+0600212365000820323390400000 - SERVIÇOS DE
+TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO - PJ
+
+0 - Recursos Ordinários (Livres)
+
+4.3.
+O valor acima é meramente estimativo, de forma que os pagamentos devidos ao
+contratado dependerão dos quantitativos efetivamente executados.
+5. CLÁUSULA QUINTA – DA FORMA DE PAGAMENTO
+
+6. CLÁUSULA SEXTA – DA EXECUÇÃO
+6.1.
+A execução do objeto deste contrato deverá ser realizada nos prazos estabelecidos no
+termo de referência, após ordem de serviço/nota de empenho emitido pela Secretaria
+responsável pela contratação.
+6.2.
+Ficando a CONTRATADA temporariamente impossibilitada, total ou parcialmente, de
+cumprir seus deveres e responsabilidades relativos à execução do objeto contratado, deverá
+esta comunicar e justificar o fato, por escrito, no prazo de 48 (quarenta e oito) horas, para que, a
+contratante tome as providências cabíveis, inclusive no que diz respeito à aceitação ou não do
+alegado.
+6.3.
+Enquanto perdurar o impedimento a CONTRATANTE se reserva o direito de contratar o
+fornecimento dos produtos com outro fornecedor, desde que respeitadas as condições desta
+licitação, não cabendo direito à CONTRATADA de formular qualquer reivindicação, pleito ou
+reclamação.
+7. CLÁUSULA SÉTIMA – REAJUSTE
+7.1.
+Os preços inicialmente contratados são fixos e irreajustáveis no prazo de um ano contado
+da data da proposta ofertada pela CONTRATADA.
+7.2.
+Após o interregno de um ano, o valor fixado sofrerá atualização monetária anualmente,
+com base no índice acumulado IPCA – Índice de preços ao Consumidor Amplo.
+7.3.
+A concessão de reajuste fica vinculado a disponibilidade orçamentária do exercício a que
+se referir.
+7.4.
+Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a
+partir dos efeitos financeiros do último reajuste.
+7.5.
+No caso de atraso ou não divulgação do índice de reajustamento, o contratante pagará
+ao contratado a importância calculada pela última variação conhecida, liquidando a diferença
+correspondente tão logo seja divulgado o índice definitivo.
+7.6.
+Nas aferições finais, o índice utilizado para reajuste será, obrigatoriamente, o definitivo.
+7.7.
+Caso o índice estabelecido para reajustamento venha a ser extinto ou de qualquer forma
+não possa mais ser utilizado, será adotado, em substituição, o que vier a ser determinado pela
+legislação então em vigor.
+7.8.
+Caso o índice estabelecido indique percentual inflacionário negativo, o valor contratual
+não sofrerá reajuste monetário.
+7.9.
+Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo índice
+oficial, para reajustamento do preço do valor remanescente, por meio de termo aditivo.
+8. CLÁUSULA OITAVA – OBRIGAÇÕES DA CONTRATANTE
+Código externo: 301.817.976.121.043.197
+
+Página 48 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+5.1.
+O prazo para pagamento ao contratado e demais condições a ele referentes encontramse definidos no Termo de Referência, Anexo I do Edital.
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+8.1.
+São obrigações do Contratante:
+8.2.
+Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com
+o contrato e seus anexos;
+8.3.
+Receber o objeto no prazo e condições estabelecidas no Termo de Referência;
+8.4.
+Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas no
+objeto fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou em parte,
+às suas expensas;
+8.5.
+Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pelo
+Contratado;
+8.6.
+Comunicar a empresa para emissão de Nota Fiscal no que pertine à parcela
+incontroversa da execução do objeto, para efeito de liquidação e pagamento, quando houver
+controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e quantidade, conforme
+o art. 143 da Lei nº 14.133, de 2021;
+8.7.
+Efetuar o pagamento ao Contratado do valor correspondente à execução do objeto, no
+prazo, forma e condições estabelecidos no presente Contrato e no Termo de Referência;
+8.8.
+Aplicar ao Contratado as sanções previstas na lei e neste Contrato;
+8.9.
+Cientificar o órgão de representação judicial do município para adoção das medidas
+cabíveis quando do descumprimento de obrigações pelo Contratado;
+8.10. Explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à
+execução do presente Contrato, ressalvados os requerimentos manifestamente impertinentes,
+meramente protelatórios ou de nenhum interesse para a boa execução do ajuste.
+8.11. A Administração terá o prazo de 30 (trinta) dias, a contar da data do protocolo do
+requerimento para decidir, admitida a prorrogação motivada, por igual período.
+8.12. Responder eventuais pedidos de reestabelecimento do equilíbrio econômico-financeiro
+feitos pelo contratado no prazo máximo de 30 (trinta) dias.
+8.13. Notificar os emitentes das garantias quanto ao início de processo administrativo para
+apuração de descumprimento de cláusulas contratuais.
+8.14. A Administração não responderá por quaisquer compromissos assumidos pelo
+Contratado com terceiros, ainda que vinculados à execução do contrato, bem como por qualquer
+dano causado a terceiros em decorrência de ato do Contratado, de seus empregados, prepostos
+ou subordinados.
+9. CLÁUSULA NONA – OBRIGAÇÕES DA CONTRATADA
+9.1.
+O Contratado deve cumprir todas as obrigações constantes deste Contrato e de seus
+anexos, assumindo como exclusivamente seus os riscos e as despesas decorrentes da boa e
+perfeita execução do objeto, observando, ainda, as obrigações a seguir dispostas:
+9.2.
+Manter preposto aceito pela Administração no local da obra ou do serviço para
+representá-lo na execução do contrato.
+9.2.1. A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo órgão
+ou entidade, desde que devidamente justificada, devendo a empresa designar outro para o
+exercício da atividade.
+9.3.
+Atender às determinações regulares emitidas pelo fiscal do contrato ou autoridade
+superior;
+9.4.
+Alocar os empregados necessários ao perfeito cumprimento das cláusulas deste contrato,
+com habilitação e conhecimento adequados, fornecendo os materiais, equipamentos,
+
+Código externo: 301.817.976.121.043.197
+
+Página 49 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+ferramentas e utensílios demandados, cuja quantidade, qualidade e tecnologia deverão atender
+às recomendações de boa técnica e a legislação de regência;
+9.5.
+Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em
+parte, no prazo fixado pelo fiscal do contrato, os serviços nos quais se verificarem vícios,
+defeitos ou incorreções resultantes da execução ou dos materiais empregados;
+9.6.
+Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, de acordo
+com o Código de Defesa do Consumidor (Lei nº 8.078, de 1990), bem como por todo e qualquer
+dano causado à Administração ou terceiros, não reduzindo essa responsabilidade a fiscalização
+ou o acompanhamento da execução contratual pelo Contratante, que ficará autorizado a
+descontar dos pagamentos devidos ou da garantia, caso exigida no edital, o valor
+correspondente aos danos sofridos;
+9.7.
+Não contratar, durante a vigência do contrato, cônjuge, companheiro ou parente em linha
+reta, colateral ou por afinidade, até o terceiro grau, de dirigente do contratante ou do fiscal ou
+gestor do contrato, nos termos do artigo 48, parágrafo único, da Lei nº 14.133, de 2021;
+9.8.
+Entregar ao setor responsável pela fiscalização do contrato, até o dia trinta do mês
+seguinte ao da prestação dos serviços, os seguintes documentos: 1) prova de regularidade
+relativa à Seguridade Social; 2) certidão conjunta relativa aos tributos federais e à Dívida Ativa
+da União; 3) certidões que comprovem a regularidade perante a Fazenda Municipal ou Distrital
+do domicílio ou sede do contratado; 4) Certidão de Regularidade do FGTS – CRF; e 5) Certidão
+Negativa de Débitos Trabalhistas – CNDT;
+9.9.
+Responsabilizar-se pelo cumprimento das obrigações previstas em Acordo, Convenção,
+Dissídio Coletivo de Trabalho ou equivalentes das categorias abrangidas pelo contrato, por todas
+as obrigações trabalhistas, sociais, previdenciárias, tributárias e as demais previstas em
+legislação específica, cuja inadimplência não transfere a responsabilidade ao Contratante;
+9.10. Comunicar ao Fiscal do contrato, no prazo de 24 (vinte e quatro) horas, qualquer
+ocorrência anormal ou acidente que se verifique no local dos serviços.
+9.11. Prestar todo esclarecimento ou informação solicitada pelo Contratante ou por seus
+prepostos, garantindo-lhes o acesso, a qualquer tempo, ao local dos trabalhos, bem como aos
+documentos relativos à execução do empreendimento.
+9.12. Paralisar, por determinação do Contratante, qualquer atividade que não esteja sendo
+executada de acordo com a boa técnica ou que ponha em risco a segurança de pessoas ou
+bens de terceiros.
+9.13. Promover a guarda, manutenção e vigilância de materiais, ferramentas, e tudo o que for
+necessário à execução do objeto, durante a vigência do contrato.
+9.14. Conduzir os trabalhos com estrita observância às normas da legislação pertinente,
+cumprindo as determinações dos Poderes Públicos, mantendo sempre limpo o local dos serviços
+e nas melhores condições de segurança, higiene e disciplina.
+9.15. Submeter previamente, por escrito, ao Contratante, para análise e aprovação, quaisquer
+mudanças nos métodos executivos que fujam às especificações do memorial descritivo ou
+instrumento congênere.
+9.16. Não permitir a utilização de qualquer trabalho do menor de dezesseis anos, exceto na
+condição de aprendiz para os maiores de quatorze anos, nem permitir a utilização do trabalho do
+menor de dezoito anos em trabalho noturno, perigoso ou insalubre;
+9.17. Manter durante toda a vigência do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições exigidas para habilitação na licitação;
+
+Código externo: 301.817.976.121.043.197
+
+Página 50 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+9.18. Cumprir, durante todo o período de execução do contrato, a reserva de cargos prevista
+em lei para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz,
+bem como as reservas de cargos previstas na legislação;
+9.19. Comprovar a reserva de cargos a que se refere a cláusula acima, no prazo fixado pelo
+fiscal do contrato, com a indicação dos empregados que preencheram as referidas vagas;
+9.20. Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento do
+contrato;
+9.21. Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos
+quantitativos de sua proposta, inclusive quanto aos custos variáveis decorrentes de fatores
+futuros e incertos, devendo complementá-los, caso o previsto inicialmente em sua proposta não
+seja satisfatório para o atendimento do objeto da contratação, exceto quando ocorrer algum dos
+eventos arrolados no art. 124, II, d, da Lei nº 14.133, de 2021;
+9.22. Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou municipal,
+as normas de segurança do Contratante;
+9.23. solicitar, com prazo mínimo de 48 horas, a realização de reunião com o contratante;
+9.24. observar os processos de trabalho, leis, políticas e normas internas do contratante;
+9.25. dar conhecimento a todos os profissionais que venham a prestar serviços relacionados
+ao objeto contratado, os processos de trabalho, políticas e normas internas do contratante, bem
+como zelar pela observância de tais instrumentos;
+9.26. Manter-se, durante o período de vigência do contrato, em compatibilidade com as
+condições de habilitação e qualificação exigidas na licitação;
+9.27. Planejar, desenvolver, implantar, executar e manter os serviços de acordo com os níveis
+de serviço estabelecidos no contrato;
+9.28. Reportar ao contratante imediatamente qualquer anormalidade, erro ou irregularidade
+que possa comprometer a execução dos serviços e o bom andamento das atividades do
+contratante;
+9.29. Permitir o acompanhamento, pelo contratante, de todas as atividades realizadas no
+escopo do serviço de implantação, de forma a absorver informações críticas de negócio e
+possibilitar a condução, de forma emergencial, dos serviços de manutenção evolutiva e
+sustentação da solução;
+9.30. A CONTRATADA deverá responsabilizar-se pela instalação, ativação, integração,
+configuração e testes de todos os módulos que compõem a solução contratada e compatibilizála com a infraestrutura definida pela administração municipal;
+9.31. A CONTRATADA deverá fornecer números telefônicos, de pagers ou outros meios
+igualmente eficazes, para contato dos servidores da secretaria de finanças com o Preposto,
+ainda que em finais de semana, feriados ou fora do horário normal de expediente, sem que isto
+gere qualquer custo adicional à CONTRATANTE;
+9.32. A CONTRATADA deverá comunicar formalmente quaisquer dificuldades encontradas
+pelos técnicos designados para a execução dos serviços na unidade da administração municipal,
+que possam prejudicar a execução dos trabalhos e para que as mesmas possam ser sanadas
+pela CONTRATANTE;
+
+Código externo: 301.817.976.121.043.197
+
+Página 51 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+9.33. A CONTRATADA deverá providenciar imediatamente a correção das deficiências
+apontadas pelos servidores da secretaria de finanças quanto à execução do objeto;
+9.34. A CONTRATADA deverá fornecer e manter atualizada, a “Documentação completa”
+referente aspectos técnicos do sistema;
+9.35. A CONTRATADA deverá realizar manutenção preventiva e corretiva sem ônus para a
+CONTRATANTE;
+
+9.37. A CONTRATADA deverá garantir treinamentos para permitir a compreensão das
+principais características dos sistemas integrados a todos os usuários;
+9.38. Ao término da vigência do Contrato fica a CONTRATADA obrigada a entregar à
+CONTRATANTE todos os seus dados e informações devidamente atualizados e documentados,
+com a possibilidade de chave de acesso para consultas.
+9.39. Realizar a transição contratual com transferência de conhecimento, tecnologia e técnicas
+empregadas, sem perda de informações, podendo exigir, inclusive, a capacitação dos técnicos
+do contratante ou da nova empresa que continuará a execução dos serviços;
+9.40. A propriedade intelectual da plataforma tecnológica permanecerá sob titularidade de seus
+respectivos detentores, não implicando a presente contratação cessão de direitos patrimoniais
+sobre o software ou transferência de seu código-fonte.
+9.41. Os dados, registros, documentos e informações produzidos ou tratados no âmbito da
+execução do programa permanecerão sob controle da Administração Municipal, devendo ser
+assegurada sua integral disponibilização, recuperação e portabilidade, nos termos do Termo de
+Referência, sem custos adicionais.
+10.
+
+CLÁUSULA DÉCIMA – GARANTIA DE EXECUÇÃO (art. 92, XII e XIII)
+
+10.1. Não haverá exigências de garantia contratual da execução nos termos dos Art. 96 e
+seguintes da Lei n⁰ 14.133/2021.
+11.
+CLÁUSULA DÉCIMA PRIMEIRA – INFRAÇÕES E SANÇÕES ADMINISTRATIVAS (art.
+92, XIV)
+11.1. Comete infração administrativa, nos termos da Lei nº 14.133, de 2021, o contratado que:
+a) der causa à inexecução parcial do contrato;
+b) der causa à inexecução parcial do contrato que cause grave dano à Administração ou
+ao funcionamento dos serviços públicos ou ao interesse coletivo;
+c) der causa à inexecução total do contrato;
+d) ensejar o retardamento da execução ou da entrega do objeto da contratação sem
+motivo justificado;
+e) apresentar documentação falsa ou prestar declaração falsa durante a execução do
+contrato;
+f) praticar ato fraudulento na execução do contrato;
+g) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+h) praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+Código externo: 301.817.976.121.043.197
+
+Página 52 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+9.36. A CONTRATADA deverá comunicar ao gestor do Contrato formalmente e por escrito,
+qualquer fato relacionado ao uso indevido dos sistemas, para que as providências por parte do
+CONTRATANTE sejam tomadas;
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+11.2. Serão aplicadas ao contratado que incorrer nas infrações acima descritas as seguintes
+sanções:
+i. Advertência, quando o contratado der causa à inexecução parcial do contrato, sempre
+que não se justificar a imposição de penalidade mais grave (art. 156, §2º, da Lei nº 14.133, de
+2021);
+ii. Impedimento de licitar e contratar, quando praticadas as condutas descritas nas
+alíneas “b”, “c” e “d” do subitem acima deste Contrato, sempre que não se justificar a imposição
+de penalidade mais grave (art. 156, § 4º, da Lei nº 14.133, de 2021);
+iii. Declaração de inidoneidade para licitar e contratar, quando praticadas as condutas
+descritas nas alíneas “e”, “f”, “g” e “h” do subitem acima deste Contrato, bem como nas alíneas
+“b”, “c” e “d”, que justifiquem a imposição de penalidade mais grave (art. 156, §5º, da Lei nº
+14.133, de 2021).
+iv. Multa:
+a) de 0,1% (um décimo por cento) do valor global do Contrato por dia consecutivo de
+atraso em relação ao prazo de prestação dos serviços;
+b) de 1% (um por cento) do valor contratual quando a CONTRATADA, por ação,
+omissão ou negligência, infringir qualquer das obrigações estipuladas neste
+instrumento;
+11.3. Quando da aplicação de multas, a CONTRATANTE notificará à CONTRATADA que terá
+prazo de 10 (dez) dias para recolher à Tesouraria da CONTRATANTE a importância
+correspondente, sob pena de incorrer em outras sanções cabíveis.
+11.4. A aplicação das sanções previstas neste Contrato não exclui, em hipótese alguma, a
+obrigação de reparação integral do dano causado ao Contratante (art. 156, §9º, da Lei nº 14.133,
+de 2021)
+11.5. Todas as sanções previstas neste Contrato poderão ser aplicadas cumulativamente com
+a multa (art. 156, §7º, da Lei nº 14.133, de 2021).
+11.5.1. Antes da aplicação da multa será facultada a defesa do interessado no prazo de 15
+(quinze) dias úteis, contado da data de sua intimação (art. 157, da Lei nº 14.133, de 2021)
+11.5.2. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do pagamento
+eventualmente devido pelo Contratante ao Contratado, além da perda desse valor, a diferença
+será descontada da garantia prestada ou será cobrada judicialmente (art. 156, §8º, da Lei nº
+14.133, de 2021).
+11.5.3. Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida
+administrativamente no prazo máximo de 30 (trinta) dias, a contar da data do recebimento da
+comunicação enviada pela autoridade competente.
+11.6. A aplicação das sanções realizar-se-á em processo administrativo que assegure o
+contraditório e a ampla defesa ao Contratado, observando-se o procedimento previsto no caput
+e parágrafos do art. 158 da Lei nº 14.133, de 2021, para as penalidades de impedimento de
+licitar e contratar e de declaração de inidoneidade para licitar ou contratar.
+11.7. Na aplicação das sanções serão considerados (art. 156, §1º, da Lei nº 14.133, de 2021):
+a) a natureza e a gravidade da infração cometida;
+b) as peculiaridades do caso concreto;
+c) as circunstâncias agravantes ou atenuantes;
+d) os danos que dela provierem para o Contratante;
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e
+orientações dos órgãos de controle.
+Código externo: 301.817.976.121.043.197
+
+Página 53 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+11.8. Os atos previstos como infrações administrativas na Lei nº 14.133, de 2021, ou em outras
+leis de licitações e contratos da Administração Pública que também sejam tipificados como atos
+lesivos na Lei nº 12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos
+autos, observados o rito procedimental e autoridade competente definidos na referida Lei (art.
+159).
+11.9. A personalidade jurídica do Contratado poderá ser desconsiderada sempre que utilizada
+com abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos
+neste Contrato ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das
+sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com
+poderes de administração, à pessoa jurídica sucessora ou à empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com o Contratado, observados, em todos
+os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia (art. 160,
+da Lei nº 14.133, de 2021).
+11.10. O Contratante deverá, no prazo máximo 15 (quinze) dias úteis, contado da data de
+aplicação da sanção, informar e manter atualizados os dados relativos às sanções por ela
+aplicadas, para fins de publicidade no Cadastro Nacional de Empresas Inidôneas e Suspensas
+(Ceis) e no Cadastro Nacional de Empresas Punidas (Cnep), instituídos no âmbito do Poder
+Executivo Federal. (Art. 161, da Lei nº 14.133, de 2021).
+11.11. As sanções de impedimento de licitar e contratar e declaração de inidoneidade para licitar
+ou contratar são passíveis de reabilitação na forma do art. 163 da Lei nº 14.133/21.
+11.12. Os débitos do contratado para com a Administração contratante, resultantes de multa
+administrativa e/ou indenizações, não inscritos em dívida ativa, poderão ser compensados, total
+ou parcialmente, com os créditos devidos pelo referido órgão decorrentes deste mesmo contrato
+ou de outros contratos administrativos que o contratado possua com o mesmo órgão ora
+contratante, na forma da Instrução Normativa SEGES/ME nº 26, de 13 de abril de 2022.
+12. CLÁUSULA DÉCIMA SEGUNDA – DA RESCISÃO
+12.1. O contrato pode ser extinto antes de cumpridas as obrigações nele estipuladas, ou antes
+do prazo nele fixado, por algum dos motivos previstos no artigo 137 da Lei nº 14.133/21, bem
+como amigavelmente, assegurados o contraditório e a ampla defesa.
+12.1.1. Nesta hipótese, aplicam-se também os artigos 138 e 139 da mesma Lei.
+12.1.2. A alteração social ou a modificação da finalidade ou da estrutura da empresa não
+ensejará a rescisão se não restringir sua capacidade de concluir o contrato.
+12.1.2.1.
+Se a operação implicar mudança da pessoa jurídica contratada, deverá ser
+formalizado termo aditivo para alteração subjetiva.
+12.2. O termo de rescisão, sempre que possível, será precedido:
+12.2.1. Balanço dos eventos contratuais já cumpridos ou parcialmente cumpridos;
+12.2.2. Relação dos pagamentos já efetuados e ainda devidos;
+12.2.3. Indenizações e multas.
+12.3. A extinção do contrato não configura óbice para o reconhecimento do desequilíbrio
+econômico-financeiro, hipótese em que será concedida indenização por meio de termo
+indenizatório (art. 131, caput, da Lei n.º 14.133, de 2021).
+13. CLÁUSULA DÉCIMA TERCEIRA – DA CESSÃO DO CONTRATO E SUBCONTRATAÇÃO
+
+Código externo: 301.817.976.121.043.197
+
+Página 54 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+13.1. A CONTRATADA não poderá ceder o presente Contrato a nenhuma pessoa física ou
+jurídica, sem autorização prévia, por escrito, da CONTRATANTE.
+13.2. A CONTRATADA deverá executar pessoalmente o objeto deste contrato, ficando
+impossibilitada de subempreitá-los por qualquer motivo, salvo termo de autorização
+expressamente firmado para esse fim e contendo as obrigações que a CONTRATADA e/ou
+subcontratada deverá respeitar, sob pena do mesmo ser rescindido de pleno direito, ficando a
+CONTRATADA sujeita a pagamento de multa equivalente a 10% (dez por cento) do valor do
+contrato.
+
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina dos arts. 124 e seguintes da
+Lei nº 14.133, de 2021.
+14.2. O contratado é obrigado a aceitar, nas mesmas condições contratuais, os acréscimos ou
+supressões que se fizerem necessários, até o limite de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato.
+14.3. Registros que não caracterizam alteração do contrato podem ser realizados por simples
+apostila, dispensada a celebração de termo aditivo, na forma do art. 136 da Lei nº 14.133, de
+2021.
+15. CLÁUSULA DÉCIMA QUINTA – DOS CASOS OMISSOS
+15.1.1. Os casos omissos serão decididos pelo contratante, segundo as disposições contidas na
+Lei nº 14.133, de 2021, e demais normas federais aplicáveis e, subsidiariamente, segundo as
+disposições contidas na Lei nº 8.078, de 1990 – Código de Defesa do Consumidor – e normas e
+princípios gerais dos contratos.
+16. CLÁUSULA DÉCIMA SEXTA – DO CONHECIMENTO DAS PARTES
+Ao firmar este instrumento, declara a CONTRATADA ter plena ciência de seu conteúdo, bem
+como dos demais documentos vinculados ao presente Contrato.
+17. CLÁUSULA DÉCIMA SÉTIMA – DA FRAUDE E DA CORRUPÇÃO
+I - Os licitantes devem observar e o contrato deve observar e fazer observar, por seus
+fornecedores e subcontratados, se admitia subcontratação, o mais alto padrão de ética durante
+todo o processo de licitação, de contratação e de execução do objeto contratual.
+Para os propósitos desta cláusula, definem-se as seguintes práticas:
+a) "prática corrupta": oferecer, dar, receber ou solicitar, direta ou indiretamente, qualquer
+vantagem com o objetivo de influenciar a ação de servidor público no processo de licitação ou na
+execução de contrato;
+b) "prática fraudulenta": a falsificação ou omissão dos fatos, com o objetivo de influenciar o
+processo de licitação ou de execução de contrato;
+c) "prática colusiva": esquematizar ou estabelecer um acordo entre dois ou mais licitantes, com
+ou sem o conhecimento de representantes ou prepostos do órgão licitador, visando estabelecer
+preços em níveis artificiais e não competitivos;
+d) "prática coercitiva": causar dano ou ameaçar causar dano, direta ou indiretamente, às
+pessoas ou sua propriedade, visando influenciar sua participação em um processo licitatório ou
+afetar a execução do contrato;
+Código externo: 301.817.976.121.043.197
+
+Página 55 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+14. CLÁUSULA DÉCIMA QUARTA – DAS ALTERAÇÕES
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+
+e) "prática obstrutiva": (i) destruir, falsificar, alterar ou ocultar provas em inspeções ou fazer
+declarações falsas aos representantes do organismo financeiro multilateral, com o objetivo de
+impedir materialmente a apuração de alegações de prática prevista, desde Edital; (ii) atos cuja
+intenção seja impedir materialmente o exercício do direito de o organismo financeiro multilateral
+promover inspeção.
+II - Na hipótese de financiamento, parcial ou integral, por organismo financeiro multilateral,
+mediante adiantamento ou reembolso, este organismo imporá sanção sobre uma empresa ou
+pessoa física, inclusive declarando-a inelegível, indefinidamente ou por prazo determinado, para
+a outorga de contratos financiados pelo organismo se, em qualquer momento, constatar o
+envolvimento da empresa, diretamente ou por meio de um agente, em práticas corruptas,
+fraudulentas, colusivas, coercitivas ou obstrutivas ao participar da licitação ou da execução um
+contrato financiado pelo organismo.
+III - Considerando os propósitos das cláusulas acima, o licitante vencedor, como condição para a
+contratação, deverá concordar e autorizar que, na hipótese de o contrato vir a ser financiado, em
+parte ou integralmente, por organismo financeiro multilateral, mediante adiantamento ou
+reembolso, permitirá que o organismo financeiro e/ou pessoas por ele formalmente indicadas
+possam inspecionar o local de execução do contrato e todos os documentos, contas e registros
+relacionados à licitação e à execução do contrato.
+18.
+
+CLÁUSULA DÉCIMA OITAVA – PUBLICAÇÃO
+
+18.1. Incumbirá ao contratante divulgar o presente instrumento no Portal Nacional de
+Contratações Públicas (PNCP), na forma prevista no art. 94 da Lei 14.133, de 2021, bem como
+no respectivo sítio oficial na Internet, em atenção ao art. 8º, §2º, da Lei n. 12.527, de 2011, c/c
+art. 7º, §3º, inciso V, do Decreto n. 7.724, de 2012.
+19. CLÁUSULA DÉCIMA NONA – DO FORO
+Para a solução de pendências oriundas deste instrumento contratual, não resolvidas pela via
+administrativa, elegem as partes, de comum acordo, o foro da Comarca de Medianeira, Estado
+do Paraná, com renúncia de outro por mais privilegiado que seja.
+E, para firmeza e como prova de assim haverem, entre si, ajustado e contratado, é lavrado o
+presente Contrato, de acordo com o artigo 90, da Lei nº 14.133/21, o qual, depois de lido e
+achado conforme, é assinado pelas partes contratantes, pelo fiscal de contrato e pelas
+testemunhas abaixo nomeadas, dele extraindo-se as cópias necessárias para sua aprovação e
+execução.
+Medianeira-PR, data. Assinado digitalmente.
+
+Município de Medianeira/PR
+Secretário
+Secretário(a) de ________
+Contratante
+
+Código externo: 301.817.976.121.043.197
+
+Página 56 de 65
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+MUNICÍPIO DE MEDIANEIRA
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Representante legal
+Razão social
+Contratado
+Fiscal de Contrato
+Nome:
+CPF nº
+
+Código externo: 301.817.976.121.043.197
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+Testemunha
+Nome:
+CPF nº:
+
+Página 57 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ANEXO XIV – ANÁLISE DE RISCOS DA CONTRATAÇÃO – SISTEMA DE BENEFÍCIO ESCOLAR
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+Processo Administrativo nº 192/2026 – Pregão Eletrônico nº 058/2026. Objeto: contratação de empresa especializada para disponibilização de
+licença de uso (SaaS) de sistema informatizado web destinado à gestão, operacionalização, rastreabilidade e prestação de contas do auxílio
+para aquisição de materiais escolares e uniformes escolares aos alunos da Rede Municipal de Ensino de Medianeira/PR. Referência: cerca de
+6.500 alunos, 22 unidades, 12 meses e implementação em até 20 dias, conforme minuta do TR. Valor constante da minuta: R$ 174.500,04,
+pendente de ratificação após a consolidação da pesquisa de preços.
+
+1. OBJETIVO E FUNDAMENTAÇÃO
+
+Identificar, avaliar e tratar eventos que possam comprometer o sucesso da licitação e a boa execução contratual, nos termos do art. 18, inciso
+X, da Lei nº 14.133/2021. Este instrumento de gestão de riscos da contratação não constitui, por si só, matriz contratual de alocação de riscos.
+Os responsáveis indicados orientam o tratamento; eventual alocação econômico-financeira vinculante, se adotada, deverá ser prevista
+expressamente no edital e contrato, nos termos dos arts. 22 e 103 da mesma Lei.
+
+2. METODOLOGIA DE AVALIAÇÃO – PROBABILIDADE × IMPACTO
+
+Nível de risco inerente = P × I. Escala qualitativa de 1 a 5. As referências percentuais são orientativas, não frequências estatísticas verificadas.
+Os descritores de impacto foram adaptados ao objeto desta contratação.
+P
+
+Probabilidade
+
+Referência
+
+I
+
+Impacto
+
+Referência aplicada ao objeto
+
+1
+
+Rara
+
+Até 10%
+
+1
+
+Insignificante
+
+Sem prejuízo relevante; correção rotineira.
+
+2
+
+Improvável
+
+Acima de 10% até 30%
+
+2
+
+Baixo
+
+Pequeno atraso, custo ou falha, com efeito localizado.
+
+3
+
+Possível
+
+Acima de 30% até 50%
+
+3
+
+Moderado
+
+Compromete etapa, funcionalidade ou indicador, mas é recuperável.
+
+4
+
+Provável
+
+Acima de 50% até 70%
+
+4
+
+Alto
+
+Compromete prazo, continuidade, integridade ou atendimento em escala.
+
+5
+
+Quase certa
+
+Acima de 70%
+
+5
+
+Crítico
+
+Pode inviabilizar a contratação, causar prejuízo grave ao erário, exposição de
+dados de menores ou violação de direitos.
+
+2.1. MAPA DE CALOR – PROBABILIDADE × IMPACTO
+Impacto ↓ / Probabilidade
+→
+
+1 – Rara
+
+2 – Improvável
+
+3 – Possível
+
+4 – Provável
+
+5 – Quase certa
+
+Prioridade por impacto
+
+5 – Crítico
+
+5 – Moderado
+
+10 – Alto
+
+15 – Crítico
+
+20 – Crítico
+
+25 – Crítico
+
+Imediata
+
+4 – Alto
+
+4 – Baixo
+
+8 – Moderado
+
+12 – Alto
+
+16 – Crítico
+
+20 – Crítico
+
+Alta
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 58 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Impacto ↓ / Probabilidade
+→
+
+1 – Rara
+
+2 – Improvável
+
+3 – Possível
+
+4 – Provável
+
+5 – Quase certa
+
+Prioridade por impacto
+
+3 – Moderado
+
+3 – Baixo
+
+6 – Moderado
+
+9 – Moderado
+
+12 – Alto
+
+15 – Crítico
+
+Programada
+
+2 – Baixo
+
+2 – Baixo
+
+4 – Baixo
+
+6 – Moderado
+
+8 – Moderado
+
+10 – Alto
+
+Rotineira
+
+1 – Insignificante
+
+1 – Baixo
+
+2 – Baixo
+
+3 – Baixo
+
+4 – Baixo
+
+5 – Moderado
+
+Monitoramento
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+Legenda: 1–4 Baixo | 5–9 Moderado | 10–14 Alto | 15–25 Crítico. As cores representam o risco inerente, antes da execução integral das
+medidas de tratamento. A prioridade observa P × I e a gravidade do evento; incidentes envolvendo dados de crianças, fraude, perda de
+registros ou indisponibilidade em período crítico exigem resposta imediata, independentemente da pontuação.
+Nível
+
+Resposta gerencial
+
+Baixo (1–4)
+
+Acompanhar controles rotineiros e registrar alterações.
+
+Moderado (5–9)
+
+Programar tratamento, definir responsável e monitorar.
+
+Alto (10–14)
+
+Priorizar ações preventivas, cobrar evidências e revisar o risco.
+
+Crítico (15–25)
+
+Tratar imediatamente; impedir publicação ou início quando houver pendência impeditiva; na execução, conter o evento e
+preservar a segurança.
+
+3. REGRAS GERAIS DE RESPONSABILIDADE E RESPOSTA
+
+Município: planejamento, validação da demanda, regras do benefício, credenciamento, seleção, orçamento, fiscalização, análise de prestações
+de contas e pagamentos diretos aos lojistas. Contratada: licenciamento, implantação, infraestrutura, segurança, continuidade, manutenção,
+suporte e registros, sem intermediação financeira. Compartilhado: coordenação de dependências, incidentes, alterações e transição, conforme
+causalidade e dever de mitigação; não implica divisão automática de custos.
+Os responsáveis são indicados por função, sujeitos à designação formal. As pendências impeditivas de planejamento, comparabilidade dos
+preços, nível de serviço ou coerência do edital devem ser saneadas antes de sua publicação. A matriz deverá ser reavaliada antes da ordem de
+serviço, da homologação e durante a execução.
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 59 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+4.1. FASE PREPARATÓRIA – PLANEJAMENTO E ESTIMATIVA
+ID
+
+Evento de risco e
+consequências
+
+R01
+
+Dimensionamento insuficiente de
+alunos, unidades, acessos ou
+volume operacional; restrição de
+atendimento ou sobrecusto.
+
+3
+
+R02
+
+Cotações divergentes do TR
+definitivo, sobretudo prazo de
+implantação e funcionalidades
+exigíveis na PoC; estimativa não
+comparável.
+
+R03
+
+Ausência de preços públicos
+comparáveis ou análise crítica
+insuficiente
+da
+dispersão;
+estimativa
+incompatível
+com
+mercado.
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+Nível
+
+Responsável pelo
+tratamento
+
+Medidas preventivas
+
+Resposta / contingência
+
+4
+
+12 – Alto
+
+Município – SMEC /
+TI
+
+Validar estimative de 6.500 alunos, 22
+unidades,
+perfis,
+lojistas
+aderentes,
+períodos de pico e ampliação da base;
+registrar premissas.
+
+Ajustar ETP e TR; reavaliar capacidade,
+quantitativos e preços antes da publicação.
+
+4
+
+5
+
+20 – Crítico
+
+Município – Compras
+/ SMEC
+
+Confirmar a manutenção dos preços, prazo
+de 20 dias e aderência ao escopo integral
+do TR, inclusive aos 10 testes da PoC.
+
+Diligenciar, renovar ou excluir justificadamente as
+referências incompatíveis; recompor a série de
+preços e o mapa.
+
+4
+
+4
+
+16 – Crítico
+
+Município – Compras
+
+Documentar consultas, datas e resultados;
+distinguir cartões/intermediação, outros
+SaaS e editais sem contratação; analisar
+preços por item.
+
+Complementar fontes e diligências; motivar
+descartes e método; recalcular e ratificar a
+estimativa conforme a IN 001/2022.
+
+P
+
+I
+
+4.2. FASE PREPARATÓRIA E EXTERNA – SELEÇÃO E CONTRATAÇÃO
+ID
+
+Evento de risco e
+consequências
+
+P
+
+I
+
+Nível
+
+Responsável pelo
+tratamento
+
+Medidas preventivas
+
+Resposta / contingência
+
+R04
+
+Insuficiência de dotação ou
+classificação
+inadequada;
+impossibilidade de contratar ou
+pagar.
+
+2
+
+5
+
+10 – Alto
+
+Município –
+Orçamento / SMEC
+
+Confirmar dotação para serviços de TI
+separada dos recursos dos benefícios;
+verificar saldo e disponibilidade por
+exercício.
+
+Readequar cronograma e despesa dentro da
+legalidade; não assumir obrigação sem cobertura
+orçamentária.
+
+R05
+
+Exigências
+restritivas
+ou
+desproporcionais; redução da
+competitividade e impugnações.
+
+3
+
+4
+
+12 – Alto
+
+Município –
+Planejamento /
+Compras
+
+Motivar prazo, requisitos essenciais,
+qualificação e tratamento a ME/EPP; admitir
+mecanismos funcionalmente equivalentes.
+
+Revisar condições, responder impugnações e
+retificar edital com reabertura de prazo, quando
+cabível.
+
+R06
+
+Certame deserto, fracassado ou
+atrasado; comprometimento do
+início do programa escolar.
+
+3
+
+5
+
+15 – Crítico
+
+Município – Compras
+/ SMEC
+
+Planejar cronograma reverso da campanha
+e implantação; acompanhar disputa,
+recursos e viabilidade do mercado.
+
+Apurar causas, sanear e republicar; avaliar
+alternativa transitória legalmente motivada, sem
+automatismo.
+
+R07
+
+Proposta inexequível por omissão
+de implantação, hospedagem,
+suporte ou adaptações; abandono
+ou qualidade inferior.
+
+3
+
+5
+
+15 – Crítico
+
+Município –
+Pregoeiro / equipe
+
+Verificar composição e exequibilidade
+concreta, inclusão dos custos do escopo,
+prazo de implantação e preço global do lote.
+
+Diligenciar
+sem
+alteração
+substancial;
+desclassificar
+motivadamente
+quando
+não
+demonstrada e convocar remanescente.
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 60 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ID
+
+Evento de risco e
+consequências
+
+R08
+
+PoC incompleta, subjetiva ou não
+isonômica; aceitação de solução
+incapaz
+de
+demonstrar
+os
+resultados essenciais.
+
+R09
+
+Habilitação
+ou
+formalização
+contratual
+inadequada;
+contratação de prestador impedido
+ou sem experiência compatível.
+
+P
+
+3
+
+2
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+Nível
+
+Responsável pelo
+tratamento
+
+Medidas preventivas
+
+Resposta / contingência
+
+5
+
+15 – Crítico
+
+Município –
+Pregoeiro / equipe
+técnica / Comissão
+de Avaliação
+
+Aplicar os 10 testes a 100%, com dados
+fictícios, roteiro uniforme e evidências;
+prever duas lojas habilitadas e uma
+bloqueada.
+
+Repetir teste por falha externa comprovada;
+rejeitar não atendimento e convocar próxima
+licitante nas mesmas condições.
+
+4
+
+8–
+Moderado
+
+Município –
+Pregoeiro / Compras
+
+Conferir
+impedimentos,
+atestados
+pertinentes, regularidade e proposta final;
+vincular o TR e condições aceitas ao
+contrato.
+
+Promover diligência legalmente admitida; inabilitar
+ou convocar remanescente conforme fase e
+fundamento.
+
+I
+
+4.3. EXECUÇÃO – IMPLANTAÇÃO, CAPACITAÇÃO E CONTINUIDADE
+ID
+
+Evento de risco e
+consequências
+
+P
+
+I
+
+Nível
+
+Responsável pelo
+tratamento
+
+Medidas preventivas
+
+Resposta / contingência
+
+R10
+
+Implantação, parametrização ou
+homologação não concluída em
+20 dias; atraso na disponibilização
+dos benefícios.
+
+3
+
+5
+
+15 – Crítico
+
+Contratada / SMEC –
+fiscal
+
+Exigir plano com etapas, responsáveis e
+evidências; contar prazo conforme TR a
+partir da OS e dos insumos indispensáveis.
+
+Registrar causas e notificar; exigir recuperação do
+cronograma, aplicar medidas cabíveis e não
+homologar entrega incompleta.
+
+R11
+
+Bases cadastrais, regras de
+campanha ou listas não fornecidas
+a tempo ou com inconsistências;
+implantação comprometida.
+
+3
+
+4
+
+12 – Alto
+
+Município – SMEC /
+TI
+
+Validar matrículas, vínculos, ausências de
+CPF
+próprio,
+regras,
+formatos
+e
+responsáveis;
+disponibilizar
+insumos
+controlados.
+
+Corrigir e reenviar bases, formalizar impedimentos
+atribuíveis
+ao
+Município
+e
+reprogramar
+cronograma conforme TR.
+
+R12
+
+Importação ou parametrização
+incorreta e falhas não detectadas
+na
+homologação;
+concessão
+indevida ou exclusão de alunos.
+
+3
+
+5
+
+15 – Crítico
+
+Compartilhado –
+SMEC / contratada
+
+Conciliar registros de origem e destino,
+testar duplicidades e integridade; conferir
+requisitos integrais e testes ponta a ponta.
+
+Suspender entrada em produção; corrigir dados e
+configurações, testar novamente e emitir termo
+somente após conformidade.
+
+R13
+
+Capacitação
+insuficiente
+ou
+comunicação
+inacessível
+a
+famílias, escolas e lojistas; baixa
+adesão
+e
+exclusão
+de
+beneficiários.
+
+12 – Alto
+
+Compartilhado –
+SMEC / contratada
+
+Capacitar perfis antes da operação;
+fornecer manuais e canais acessíveis, sem
+aplicativo obrigatório; orientar atendimento
+assistido.
+
+Reforçar treinamento e suporte; corrigir barreiras,
+orientar famílias por canais oficiais e realizar
+busca ativa.
+
+R14
+
+Indisponibilidade, lentidão ou falha
+de infraestrutura em períodos
+críticos;
+impossibilidade
+de
+autorizar compras e prestar
+contas.
+
+15 – Crítico
+
+Contratada / TI –
+fiscal
+
+Dimensionar hospedagem, monitorar carga
+e disponibilidade; validar capacidade e
+contingência antes do início; acompanhar
+indicadores.
+
+Acionar suporte e continuidade; restaurar serviço,
+preservar registros, comunicar SMEC e aplicar
+glosas cabíveis.
+
+3
+
+3
+
+4
+
+5
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 61 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ID
+
+Evento de risco e
+consequências
+
+P
+
+I
+
+Nível
+
+R15
+
+Perda,
+corrupção
+ou
+indisponibilidade
+de
+dados/documentos;
+comprometimento da integridade e
+prestação de contas.
+
+2
+
+5
+
+10 – Alto
+
+Responsável pelo
+tratamento
+
+Contratada / TI
+
+Medidas preventivas
+
+Resposta / contingência
+
+Executar backups diários protegidos, testar
+restauração e apresentar plano de
+recuperação; registrar testes e integridade.
+
+Conter falha, restaurar cópia íntegra, reconciliar
+operações e preservar evidências; comunicar
+gestor e fiscal.
+
+4.4. EXECUÇÃO – SEGURANÇA, BENEFICIÁRIOS E TRANSAÇÕES
+ID
+
+Evento de risco e
+consequências
+
+R16
+
+Acesso,
+exposição
+ou
+uso
+indevido de dados pessoais de
+crianças e adolescentes; violação
+da privacidade e da LGPD.
+
+R17
+
+Autenticação frágil, credencial
+compartilhada ou acesso de
+pessoa não autorizada; fraude e
+violação de dados.
+
+3
+
+R18
+
+Concessão, saldo ou vigência de
+créditos incorretos; distinção entre
+material e uniforme comprometida.
+
+R19
+
+Compra acima do saldo, duplicada
+ou sem autorização válida; uso
+indevido de recursos e prejuízo ao
+programa.
+
+R20
+
+Compra
+em
+comércio
+não
+habilitado ou de item não
+autorizado; gasto incompatível
+com o programa.
+
+3
+
+R21
+
+Registro
+individualizado
+incompleto, alterações indevidas
+ou estornos sem histórico; perda
+de rastreabilidade.
+
+3
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+Nível
+
+Responsável pelo
+tratamento
+
+Medidas preventivas
+
+Resposta / contingência
+
+15 – Crítico
+
+Compartilhado –
+Município controlador
+/ contratada
+operadora
+
+Limitar dados e finalidade, documentar
+instruções,
+controlar
+suboperadores,
+criptografar e observar melhor interesse dos
+alunos.
+
+Conter incidente, preservar evidências e
+comunicar imediatamente o controlador; avaliar
+comunicações legais e reparação.
+
+5
+
+15 – Crítico
+
+Contratada / SMEC –
+perfis
+
+Exigir
+credenciais
+individuais,
+perfis
+segregados, segundo fator nos perfis
+exigidos
+e
+autorização
+segura
+de
+responsável.
+
+Bloquear acessos comprometidos, renovar
+credenciais e apurar operações; restabelecer
+apenas após conferência.
+
+3
+
+5
+
+15 – Crítico
+
+Compartilhado –
+SMEC / contratada
+
+Validar regras por aluno, série e finalidade,
+tetos, segregação de saldos, histórico e
+bloqueio no fim do período autorizado.
+
+Bloquear créditos afetados, reconciliar saldos e
+corrigir concessões autorizadas, preservando
+histórico e direitos legítimos.
+
+3
+
+5
+
+15 – Crítico
+
+Contratada / SMEC –
+fiscal
+
+Testar autorização, bloqueios, integridade
+transacional, compras fracionadas e
+prevenção de duplicidade; manter trilhas.
+
+Bloquear operação irregular, reconciliar valores,
+estornar quando autorizado e apurar ocorrência
+com evidências.
+
+4
+
+12 – Alto
+
+Compartilhado –
+SMEC / contratada
+
+Atualizar credenciamento municipal e
+catálogo oficial por finalidade; testar
+desabilitação, consulta e validação das
+listas.
+
+Suspender novas operações do estabelecimento
+quando cabível; diligenciar registro, corrigir
+catálogo e tratar venda irregular.
+
+4
+
+12 – Alto
+
+Contratada / SMEC –
+fiscal
+
+Registrar aluno, lojista, data, itens,
+quantidades e valores; preservar versões,
+permissões e histórico de cancelamentos.
+
+Solicitar complementação e correção com trilha;
+bloquear prestação de contas inconsistente até
+saneamento.
+
+P
+
+3
+
+I
+
+5
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 62 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+4.5. EXECUÇÃO – PRESTAÇÃO DE CONTAS E FISCALIZAÇÃO
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+ID
+
+Evento de risco e
+consequências
+
+P
+
+I
+
+Nível
+
+Responsável pelo
+tratamento
+
+Medidas preventivas
+
+Resposta / contingência
+
+R22
+
+Documentação fiscal ausente,
+duplicada,
+incompatível
+com
+vendas ou pendente de análise;
+pagamento sem lastro.
+
+3
+
+5
+
+15 – Crítico
+
+Compartilhado –
+SMEC / financeiro /
+contratada
+
+Vincular PDF e XML às operações e notas;
+conferir valores, períodos, duplicidade e
+fluxo de correção/reenvio.
+
+Rejeitar ou devolver documentação inconsistente,
+impedir aprovação irregular, reconciliar e registrar
+providências.
+
+R23
+
+Cobrança de taxas sobre vendas
+ou
+intermediação
+financeira
+indevida pela contratada; desvio
+do modelo SaaS.
+
+2
+
+5
+
+10 – Alto
+
+Contratada /
+Município – fiscal
+
+Vedar custódia, movimentação, retenção,
+repasse e comissões; verificar fluxo de
+pagamento diretamente pelo Município a
+rede credenciada em procedimento próprio
+e apartado.
+
+Cessar cobrança ou fluxo irregular, apurar
+valores, exigir regularização e adotar medidas
+contratuais e legais.
+
+R24
+
+Conferência
+ou
+pagamento
+incorreto a lojistas, inclusive
+duplicado, sem venda aprovada
+ou fora do período; prejuízo ao
+erário.
+
+3
+
+5
+
+15 – Crítico
+
+Município – SMEC /
+financeiro
+
+Segregar aprovação e pagamento; conciliar
+vendas, documentos, valores e situação de
+cada nota; registrar pagamento realizado.
+
+Suspender
+parcela
+controvertida;
+corrigir
+registros, recuperar valores indevidos e apurar
+responsabilidades.
+
+R25
+
+Relatórios incompletos, trilhas de
+auditoria
+inconsistentes
+ou
+registros manipulados; dificuldade
+de fiscalização e controle.
+
+3
+
+5
+
+15 – Crítico
+
+Contratada / gestor e
+fiscal
+
+Validar relatórios por aluno, loja, período e
+situação; exportar dados e conferir logs com
+registros fiscais e financeiros.
+
+Preservar
+evidências,
+exigir
+correção
+e
+reprocessamento, reconciliar fontes e apurar
+irregularidades.
+
+R26
+
+Medição incorreta da licença ou
+pagamento de implantação sem
+homologação; remuneração por
+serviço não prestado.
+
+3
+
+4
+
+12 – Alto
+
+Município – gestor e
+fiscal
+
+Conferir termo de homologação, efetiva
+disponibilidade, relatório mensal, suporte e
+período de prestação; aplicar glosas
+previstas.
+
+Corrigir ateste, excluir parcelas não executadas
+ou não comprovadas e liberar a parcela
+incontroversa quando cabível.
+
+R27
+
+Suporte ineficaz ou incidentes
+recorrentes
+não
+tratados;
+degradação
+continuada
+do
+serviço.
+
+3
+
+4
+
+12 – Alto
+
+Contratada / gestor e
+fiscal
+
+Acompanhar protocolos, criticidade, prazos
+de solução, reincidências, disponibilidade e
+relatórios mensais.
+
+Escalonar incidentes, exigir plano corretivo,
+aplicar glosas e sanções cabíveis mediante
+apuração motivada.
+
+4.6. EXECUÇÃO – ECONÔMICO-FINANCEIRO E ENCERRAMENTO
+ID
+
+Evento de risco e
+consequências
+
+R28
+
+Aumento ordinário dos custos de
+infraestrutura,
+mensagens,
+manutenção e equipe; tentativa de
+cobrança adicional.
+
+P
+
+3
+
+I
+
+Nível
+
+3
+
+9–
+Moderado
+
+Responsável pelo
+tratamento
+Contratada
+
+Medidas preventivas
+
+Resposta / contingência
+
+Incluir no preço todos os custos ordinários
+do
+escopo,
+suporte,
+hospedagem,
+comunicações e atualizações; planejar
+capacidade.
+
+Exigir cumprimento sem taxas extras indevidas;
+observar reajuste legal/contratual e apurar
+inadimplemento.
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 63 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+ID
+
+Evento de risco e
+consequências
+
+P
+
+I
+
+Nível
+
+R29
+
+Evento
+superveniente
+extraordinário
+de
+impacto
+comprovável sobre a equação
+econômico-financeira.
+
+2
+
+4
+
+8–
+Moderado
+
+R30
+
+Alteração da base de alunos,
+lojas, calendário ou regras do
+programa; aumento de volume ou
+mudança de escopo.
+
+3
+
+4
+
+R31
+
+Inadimplemento fiscal ou atraso no
+pagamento à fornecedora SaaS;
+redução
+da
+capacidade
+de
+sustentação do serviço.
+
+2
+
+R32
+
+Abandono,
+incapacidade
+operacional, extinção ou término
+sem continuidade; interrupção do
+programa
+e
+consultas
+póscampanha.
+
+R33
+
+Dependência
+tecnológica
+e
+portabilidade insuficiente; perda de
+acesso aos dados e documentos
+no encerramento.
+
+Responsável pelo
+tratamento
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+Medidas preventivas
+
+Resposta / contingência
+
+Compartilhado –
+conforme nexo
+causal
+
+Registrar fatos, impactos, custos e medidas
+de mitigação; observar data-base e
+mecanismo contratual de reajuste.
+
+Instruir eventual pleito com evidências; analisar
+nos termos da lei, sem recomposição automática.
+
+12 – Alto
+
+Município – SMEC /
+contratada
+
+Monitorar demanda e capacidade; distinguir
+ajustes ordinários previstos de mudanças
+que alterem obrigações ou custos.
+
+Formalizar
+alterações
+cabíveis,
+avaliar
+repercussão comprovada e preservar integridade
+dos dados e histórico.
+
+4
+
+8–
+Moderado
+
+Contratada /
+Município – gestor e
+financeiro
+
+Verificar documentação pertinente; controlar
+medição, ateste, liquidação e pagamento da
+prestadora, distintos dos créditos.
+
+Sanear pendências; pagar parcela incontroversa
+quando cabível e adotar medidas legais por
+inadimplemento.
+
+3
+
+5
+
+15 – Crítico
+
+Compartilhado –
+Município /
+contratada
+
+Acompanhar sinais de incapacidade,
+vigência e plano de continuidade; assegurar
+consulta e fechamento após 30/08/2027.
+
+Acionar continuidade, proteger dados e registros,
+apurar responsabilidade e preparar solução
+sucessora tempestivamente.
+
+3
+
+5
+
+15 – Crítico
+
+Contratada / gestor e
+TI
+
+Exigir exportação integral aberta, dados
+estruturados, documentos originais, logs,
+dicionário e testes de recuperação (TR 6.6).
+
+Exigir entrega e validação da exportação, manter
+acesso durante a transição na vigência e tratar
+pendências antes do encerramento.
+
+5. MONITORAMENTO, REVISÃO E TRATAMENTO
+
+Foram identificados 33 riscos inerentes: 0 baixos, 4 moderados, 12 altos e 17 críticos. As notas são avaliações qualitativas iniciais, sujeitas à
+validação pela equipe competente e à revisão após o cumprimento das medidas de tratamento. A existência de risco não comprova
+irregularidade ou ocorrência do evento.
+Momento
+
+Providência
+
+Responsável
+
+Antes da publicação
+
+Sanear pendências de comparabilidade e pesquisa de preços, orçamento, escopo,
+propriedade intelectual, PoC e níveis de serviço; reavaliar riscos e registrar evidências.
+
+Planejamento / SMEC / TI /
+Compras
+
+Antes da ordem de serviço
+e homologação
+
+Validar insumos, plano de implantação, requisitos integrais, segurança, capacidade,
+continuidade, treinamento e evidências de testes; não autorizar produção sem
+conformidade.
+
+Gestor e fiscal / SMEC / TI, com a
+contratada
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 64 de 65
+
+ESTADO DO PARANÁ
+Avenida José Callegari, nº 647, bairro Ipê – CEP 85720-052 – Medianeira - PR
+Fone: (45) 3264-8617 - (45) 3264-8616 - Site: http://www.medianeira.pr.gov.br
+
+Momento
+
+Providência
+
+Responsável
+
+Durante a execução e no
+encerramento
+
+Acompanhar ocorrências, saldos e prestação de contas; verificar mensalmente
+indicadores, medição e suporte; testar exportação e preparar transição.
+
+Gestor e fiscal / SMEC / TI /
+financeiro
+
+Evento crítico ou incidente
+de segurança
+
+Comunicar imediatamente, conter o evento, preservar evidências, registrar causa,
+impacto e responsáveis; reavaliar controles e providências legais.
+
+Parte que identificar o evento /
+gestor e fiscal / controlador
+
+6. EFEITOS E VINCULAÇÃO
+
+Assinado por 1 pessoa: ROSIANE LIMBERGER DOS SANTOS TONELLI
+Para verificar a validade das assinaturas, acesse https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C e informe o código C1F2-04B2-3499-CC5C
+
+MUNICÍPIO DE MEDIANEIRA
+
+A análise integra a instrução preparatória e orienta o acompanhamento contratual. Não substitui a comprovação da compatibilidade das
+propostas, a análise crítica dos preços ou o saneamento do edital. A materialização de risco não suspende automaticamente obrigações nem
+autoriza pagamento, indenização ou reequilíbrio. Eventual alocação vinculante, se adotada, deverá constar expressamente do edital e do
+contrato, observados os arts. 22, 103 e 124 da Lei nº 14.133/2021. Glosas e sanções serão individualizadas e motivadas conforme a lei e o
+contrato.
+
+7. ELABORAÇÃO E VALIDAÇÃO
+Documentos de referência: Anexo – Pesquisa de Preços e Mapa Comparativo; propostas comerciais; apontamentos da Assessoria Jurídica; IN
+Municipal nº 001/2022 (Decreto nº 236/2022); art. 18, X, da Lei nº 14.133/2021; Lei nº 13.709/2018, especialmente arts. 14, 46 e 48.
+
+Análise de Riscos – Sistema de Benefício Escolar | Página 65 de 65
+
+VERIFICAÇÃO DAS
+ASSINATURAS
+
+Código para verificação: C1F2-04B2-3499-CC5C
+Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
+
+ROSIANE LIMBERGER DOS SANTOS TONELLI (CPF 048.XXX.XXX-07) em 18/12/2026 14:24:52
+GMT-03:00
+Papel: Parte
+Emitido por: Sub-Autoridade Certificadora 1Doc << Autoridade Certificadora Raíz da 1Doc (Assinatura ICP-Brasil)
+
+Para verificar a validade das assinaturas, acesse a Central de Verificação por meio do link:
+
+https://medianeira.1doc.com.br/verificacao/C1F2-04B2-3499-CC5C

@@ -1,0 +1,4262 @@
+PREGÃO ELETRÔNICO N.° 022/2026
+ÓRGÃO CONTRATANTE:
+MUNICÍPIO DE CHARQUEADAS – RS.
+UNIDADE COMPRADORA (UASG):
+988693 - PREFEITURA MUNICIPAL DE CHARQUEADAS - RS.
+OBJETO:
+SISTEMA DE REGISTRO DE PREÇOS (SRP), PARA CONTRATAÇÃO DE EMPRESA
+PARA FORNECIMENTO DE SERVIÇO DE MATERIAL GRÁFICO E VISUAL, DEVENDO
+FICAR À DISPOSIÇÃO A TODAS AS SECRETARIAS QUANDO HOUVER NECESSIDADE
+PELO PERÍODO 12 (DOZE) MESES, MEDIANTE CONDIÇÕES E ESPECIFICAÇÕES
+ESTABELECIDAS NO TERMO DE REFERÊNCIA.
+
+VALOR TOTAL DA CONTRATAÇÃO:
+ORÇAMENTO SIGILOSO.
+
+CRITÉRIO DE JULGAMENTO:
+MENOR PREÇO POR ITEM.
+
+MODO DE DISPUTA:
+ABERTO E FECHADO.
+
+EXCLUSIVO PARA ME/EPP/EQUIPARADAS:
+SIM. EXCETO O ITEM 0011.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 1 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+EDITAL DE PREGÃO ELETRÔNICO N.º 022/2026
+(LEI FEDERAL N.º 14.133/2021)
+SISTEMA DE REGISTRO DE PREÇOS (SRP)
+PROCESSO ADMINISTRATIVO N.º 4062/2026
+PROCESSO DE COMPRAS N.º 044805
+Pregão Eletrônico para Sistema de Registro de
+Preços (SRP), para contratação de empresa
+para fornecimento de serviço de material
+gráfico e visual, devendo ficar à disposição a
+todas as secretarias quando houver
+necessidade pelo período 12 (doze) meses,
+mediante
+condições
+e
+especificações
+estabelecidas no Termo de Referência.
+
+PREÂMBULO
+O MUNICÍPIO DE CHARQUEADAS, inscrito no CNPJ sob o nº 88.743.604/0001-79, por
+intermédio do seu Pregoeiro, Sr. John Clovis Gil Zeferino, e sua Equipe de Apoio,
+designados pela Portaria n.º 1033/2026, de 20 de julho de 2026, e por meio da utilização
+de recursos de tecnologia de informação – Internet, torna público que fará realizar licitação
+pública, exclusiva para empresas beneficiárias da Lei Complementar n.º 123/2006, exceto
+o
+
+item
+
+0011,
+
+(único
+
+item
+
+de
+
+ampla
+
+concorrência
+
+com
+
+preferência
+
+para
+
+ME/EPP/EQUIPARADAS), na modalidade PREGÃO, do tipo MENOR PREÇO POR ITEM,
+na forma ELETRÔNICA, nos termos da Lei Federal nº 14.133, de 1º de abril de 2021, do
+Decreto Municipal nº 3926/2023, do Decreto Municipal nº 3927/2023, do Decreto Municipal
+nº 3928/2023 e demais legislação aplicável e, ainda, de acordo com as condições
+estabelecidas neste Edital e seus Anexos.
+•
+
+PEDIDOS DE IMPUGNAÇÕES E DE ESCLARECIMENTOS ATÉ: 04/01/2027 – 23 h e 59 min.
+
+•
+
+CADASTRAMENTO DAS PROPOSTAS ATÉ: 07/01/2027 – 10h e 00 min.
+
+•
+
+ABERTURA DAS PROPOSTAS - DATA: 07/01/2027 | HORÁRIO: 10h e 01 min.
+
+•
+
+1ª SESSÃO (DO ITEM 0001 ATÉ O ITEM 0020) - DATA: 07/01/2027 | HORÁRIO: 10 h e 30 min.
+
+•
+
+2ª SESSÃO (DO ITEM 0021 ATÉ O ITEM 0032) - DATA: 07/01/2027 | HORÁRIO: 14 h.
+
+•
+
+LOCAL: PORTAL DE COMPRAS PÚBLICAS (www.portaldecompraspublicas.com.br).
+
+•
+
+CRITÉRIO DE JULGAMENTO: MENOR PREÇO POR ITEM.
+
+•
+
+MODO DE DISPUTA: ABERTO E FECHADO.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 2 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+•
+O orçamento da Administração é sigiloso, com fundamento no art. 24
+da Lei Federal nº 14.133/2021, sendo disponibilizado exclusiva e permanentemente aos
+órgãos de controle externo e interno, e será tornado público apenas e imediatamente após
+o encerramento do envio de lances, sem prejuízo da divulgação do detalhamento dos
+quantitativos e das demais informações necessárias à elaboração das propostas.
+Motivo do Orçamento Sigiloso
+Existem julgados do Tribunal de Contas da União (TCU) que estabelecem que a Administração não
+está obrigada a divulgar no edital ou em seus anexos o orçamento de referência da contratação; e
+que nos casos em que a divulgação do orçamento de referência da contratação puder ocasionar
+prejuízo na busca pela proposta mais vantajosa, a Administração deverá disponibilizar tal
+documento apenas ao fim da etapa de lances do pregão.
+A depender do mercado, a publicação do orçamento estimado da contratação ocasiona o chamado
+efeito âncora, elevando os preços das propostas ao mais próximo possível do valor de referência
+da Administração. Nessas situações, a consagração de princípios próprios da Administração
+Pública (interesse público e eficiência, sobretudo) recomendam que o preço orçado pela
+Administração seja mantido sob sigilo até o fim da disputa.
+Assim sendo, busca-se através do orçamento sigiloso a majoração da assertividade pela
+Administração, na escolha da contratada que sabendo dos riscos e complexidades dos serviços,
+apresente proposta dentro da sua realidade para que tenha capacidade de honrar os compromissos
+assumidos na fase licitatória.
+
+•
+O presente certame será realizado em sessão pública, por meio da
+Internet, mediante condições de segurança e criptografia e autenticação – em todas as suas
+fases através do sistema eletrônico do Portal de Compras Públicas.
+•
+Os trabalhos serão conduzidos por agente de contratação do Município
+de Charqueadas, denominado Pregoeiro, mediante inserção e monitoramento de dados
+gerados ou transferidos para o sítio www.portaldecompraspublicas.com.br.
+•
+O licitante deverá observar as datas e os horários limites previstos no
+presente Edital para o credenciamento junto ao provedor do sistema para participação da
+licitação, bem como cadastramento e abertura da(s) proposta(s), atentando inclusive, para
+a(s) data(s) e horário(s) para início da(s) disputa(s).
+1.
+
+DO OBJETO
+
+1.1. O objeto da presente licitação é o Sistema de Registro de Preços (SRP) para
+contratação de empresa para fornecimento de serviço de material gráfico e visual,
+devendo ficar à disposição a todas as secretarias quando houver necessidade pelo
+período 12 (doze) meses, mediante condições e especificações estabelecidas no
+Termo de Referência, conforme condições, quantidades e exigências estabelecidas neste
+Edital e seus anexos, baseado no Processo de Compras n.º 044805.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 3 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+1.2. Todos os equipamentos e materiais deverão atender as exigências mínimas de
+qualidade, observados a legislação vigente e os padrões das normas baixadas pelos órgãos
+competentes de controle de qualidade industrial – ABNT, NBR, INMETRO, etc., conforme
+o objeto contratado.
+2.
+
+DAS CONDIÇÕES PARA PARTICIPAÇÃO
+
+2.1. Poderão participar desta licitação, qualquer interessado regularmente estabelecido
+no País, que seja especializado no objeto deste certame e que satisfaça todas as
+exigências, especificações e normas contidas neste Edital e seus Anexos, e que estiver
+previamente credenciado no Portal de Compras Públicas.
+2.2. O licitante deverá promover a sua inscrição e credenciamento para participar do
+pregão eletrônico, diretamente no sítio do Portal de Compras Públicas, até o horário fixado
+no Edital para inscrição e credenciamento.
+2.3. A participação no pregão eletrônico está condicionada obrigatoriamente a inscrição
+e credenciamento do licitante até o limite de horário previsto neste Edital.
+2.4. As contratações poderão ser realizadas por meio de sistema eletrônico fornecido por
+pessoa jurídica de direito privado, devendo o custo de operacionalização e uso do sistema
+ficar a cargo do licitante.
+2.5. Além das vedações estabelecidas pelo art. 9°, § 1° e 2° da Lei Federal n.º
+14.133/2021, não será permitido, conforme previsto no art. 14 da mesma Lei, a participação
+de:
+2.5.1.
+
+Aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+
+2.5.2.
+Autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física
+ou jurídica, quando a licitação versar sobre serviços ou fornecimento de bens a ele
+relacionados;
+2.5.3.
+Empresa, isoladamente ou em consórcio, responsável pela elaboração do
+projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja
+dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do
+capital com direito a voto, responsável técnico ou subcontratado, quando a licitação
+versar sobre serviços ou fornecimento de bens a ela necessários;
+2.5.4.
+Pessoa física ou jurídica que se encontre, ao tempo da licitação,
+impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta;
+2.5.5.
+Aquele que mantenha vínculo de natureza técnica, comercial, econômica,
+financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com
+agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão
+do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral
+ou por afinidade, até o terceiro grau;
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 4 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+2.5.6.
+Empresas controladoras, controladas ou coligadas, nos termos da Lei nº
+6.404, de 15 de dezembro de 1976, concorrendo entre si;
+2.5.7.
+Pessoa física ou jurídica que, nos 05 (cinco) anos anteriores à divulgação do
+edital, tenha sido condenada judicialmente, com trânsito em julgado, por exploração de
+trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo
+ou por contratação de adolescentes nos casos vedados pela legislação trabalhista;
+2.5.8.
+
+Agente público do órgão ou entidade licitante.
+
+2.6. Não poderá participar, direta ou indiretamente, da licitação ou da execução do
+contrato agente público do órgão ou entidade contratante, devendo ser observadas as
+situações que possam configurar conflito de interesses no exercício ou após o exercício do
+cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do art.
+9º da Lei nº 14.133, de 2021.
+2.7. O impedimento de que trata o item 2.5.4 será2.5.3 também aplicado ao licitante que
+atue em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade
+da sanção a ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que
+devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do
+licitante.
+2.8. A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a
+empresa a que se referem os itens 2.5.2 e 2.5.32.5.12.5.3 poderão participar no apoio das
+atividades de planejamento da contratação, de execução da licitação ou de gestão do
+contrato, desde que sob supervisão exclusiva de agentes públicos do órgão ou entidade.
+2.9. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo
+econômico.
+2.10. O disposto nos itens 2.5.2 e 2.5.3 não impede2.5.12.5.3 a licitação ou a contratação
+de serviço que inclua como encargo do contratado a elaboração do projeto básico e do
+projeto executivo, nas contratações integradas, e do projeto executivo, nos demais regimes
+de execução.
+2.11. Em licitações e contratações realizadas no âmbito de projetos e programas
+parcialmente financiados por agência oficial de cooperação estrangeira ou por organismo
+financeiro internacional com recursos do financiamento ou da contrapartida nacional, não
+poderá participar pessoa física ou jurídica que integre o rol de pessoas sancionadas por
+essas entidades ou que seja declarada inidônea nos termos da Lei Federal nº 14.133/2021.
+2.12. As vedações de que tratam os itens 2.5.5 e 2.6 estendem-se, nos termos do art. 9º,
+§ 2º, da Lei Federal nº 14.133/2021, a terceiro2.5.7 que auxilie a condução da contratação
+na qualidade de integrante de equipe de apoio, profissional especializado ou funcionário ou
+representante de empresa que preste assessoria técnica.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 5 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+3.
+
+DA PARTICIPAÇÃO DE MICROEMPRESAS E DE EMPRESAS DE PEQUENO PORTE
+
+3.1. Para obter o tratamento diferenciado de que trata a Lei Complementar n.º 123/2006
+e suas alterações, as empresas interessadas declaradas como Microempresas (ME) ou
+Empresas de Pequeno Porte (EPP), deverão OBRIGATORIAMENTE apresentar,
+juntamente com os demais documentos de habilitação, a DECLARAÇÃO DO PORTE DA
+EMPRESA E EXCLUSÃO DAS VEDAÇÕES CONSTANTES DO ART. 3º, § 4, DA LEI
+COMPLEMENTAR Nº 123/2006 (Anexo II deste Edital) para fins de comprovação da
+condição de ME ou EPP pelo empresário ou sociedade.
+3.1.1.
+Nos casos em que empresas ME e EPP apresentarem corretamente a
+declaração arrolada nos itens 3.1 e 7.10.1 deste Edital, com alguma restrição na
+comprovação da regularidade fiscal e trabalhista (quando anexados juntos aos
+documentos de habilitação na plataforma), a empresa não será declarada inabilitada, e
+será assegurado o prazo de 05 (cinco) dias úteis cujo termo inicial corresponderá ao
+momento em que o proponente for declarado o vencedor do certame, prorrogáveis por
+igual período, a critério da Administração Pública.
+3.1.2.
+Nestes casos, ainda que com restrições, a empresa ME ou EPP deverá,
+OBRIGATORIAMENTE, apresentar toda a documentação de habilitação fiscal, ainda
+que com prazo de validade vencido, antes do término do prazo de envio dos documentos
+de habilitação.
+3.1.3.
+A falta da declaração solicitada nos itens 3.1 e 7.10.1 deste Edital não
+conduzirá ao seu afastamento da licitação, mas tão somente dos benefícios da Lei
+Complementar n.º 123/2006, exceto nos itens exclusivos para participação de
+microempresas ou empresas de pequeno porte, cuja falta do documento ou a
+omissão dos termos que devem constar na declaração acarretará a inabilitação da
+empresa.
+3.2. Aplica-se ao presente Edital, em virtude do estado de Calamidade Pública que se
+encontra o Município de Charqueadas, o disposto no Decreto Municipal n° 3927/2023:
+3.2.1.
+Poderá ser concedida prioridade de contratação às Microempresas e
+Empresas de Pequeno Porte sediadas no Município de Charqueadas, desde que as
+ofertas apresentadas por elas sejam iguais ou até 10 (dez) por cento superiores ao
+menor preço.
+3.2.2.
+A Microempresa ou Empresa de Pequeno Porte sediada no Município de
+Charqueadas melhor classificada poderá apresentar proposta de preço inferior àquela
+considerada vencedora da licitação, situação em que será adjudicado o objeto em seu
+favor.
+3.2.3.
+Na hipótese de não contratação da Microempresa ou Empresa de Pequeno
+Porte sediada no Município de Charqueadas, com base no item 3.2.2 serão convocadas
+as remanescentes que porventura se enquadrem na situação do item 3.2.1, na ordem
+classificatória para o exercício do mesmo direito.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 6 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+3.2.4.
+No caso de equivalência dos valores apresentados pelas Microempresas e
+Empresas de Pequeno Porte sediadas no Município de Charqueadas, será realizado
+sorteio entre elas para que se identifique aquela que primeiro poderá apresentar melhor
+oferta.
+3.2.5.
+Não se aplica o disposto no item 3.2 e subitens quando não houver o mínimo
+de 03 (três) fornecedores competitivos e enquadrados como Microempresas e Empresas
+de Pequeno Porte sediadas no Município de Charqueadas e capazes de cumprir com as
+exigências estabelecidas no instrumento convocatório.
+3.2.6.
+O Pregoeiro examinará a oferta subsequente, na ordem de classificação,
+verificando a sua aceitabilidade e procedendo a confirmação das condições habilitatórias
+da proponente, e assim sucessivamente, até a apuração de uma proposta que atenda
+ao especificado no Edital, sendo a respectiva licitante declarada vencedora e a ela
+adjudicado o objeto do certame.
+3.3. Não procedendo a contratação na forma do item 3.2, para todos os efeitos,
+consideram-se empatadas as propostas apresentadas pelas Microempresas e Empresas
+de Pequeno Porte que estiverem no limite de até 5% (cinco por cento) superiores à proposta
+melhor classificada, desde que esta não seja Microempresa ou Empresa de Pequeno Porte.
+3.4. Ocorrendo empate nos termos da Lei Complementar nº 123/2006, a Microempresa
+ou Empresa de Pequeno Porte, melhor classificada poderá apresentar proposta inferior à
+proposta de menor preço apurada no certame, no prazo máximo de 05 (cinco) minutos,
+após o encerramento dos lances, sob pena de preclusão.
+3.5. No caso de não contratação à Microempresa ou da Empresa de Pequeno Porte
+serão convocadas as remanescentes de mesmo enquadramento empresarial que se
+encontram na situação de empate, na ordem classificatória, para o exercício do direito.
+3.6. No caso de equivalência dos valores apresentados pelas Microempresas e
+Empresas de Pequeno Porte que se encontrem nos intervalos estabelecidos nos itens
+anteriores, será realizado sorteio entre elas para que se identifique aquela que primeiro
+poderá apresentar melhor oferta.
+3.7. Na hipótese de não haver mais empresas de mesmo enquadramento empresarial, o
+objeto da licitação será adjudicado para o licitante que originalmente apresentou o melhor
+lance.
+4.
+
+DO EDITAL
+
+4.1. O presente Edital é regido pela Lei Federal nº 14.133/2021 e se submete ao disposto
+na Lei Complementar nº 123/2006, atualizada pela Lei Complementar nº 147/2014,
+atendendo o direito de tratamento diferenciado e favorecido a ser dispensado às
+Microempresas e Empresas de Pequeno Porte e Microempreendedores Individuais no
+âmbito dos poderes da União, dos Estados, do Distrito Federal e dos Municípios.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 7 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+4.2. Para todos os efeitos, aplicam-se também os Decretos Municipais nº 3926/2023,
+3927/2023 e 3928/2023.
+5.
+
+DO CRITÉRIO DE JULGAMENTO
+
+5.1. Para Julgamento será adotado o critério de MENOR PREÇO POR ITEM, observado
+o prazo para aquisição e/ou fornecimento e/ou prestação de serviços, as especificações
+técnicas, parâmetros mínimos de desempenho e de qualidade e demais condições
+definidas neste Edital e seus Anexos.
+6.
+
+DO CREDENCIAMENTO NO SISTEMA DE LICITAÇÕES
+
+6.1. O credenciamento no PORTAL DE COMPRAS PÚBLICAS é condição para a
+participação dos interessados nesta licitação, na modalidade Pregão, em sua forma
+eletrônica.
+6.2. O cadastro deverá ser feito no Portal de Compras Públicas, no endereço eletrônico
+www.portaldecompraspublicas.com.br.
+6.3. O credenciamento junto ao provedor do sistema implica a responsabilidade do
+licitante ou de seu representante legal e a presunção de sua capacidade técnica para
+realização das transações inerentes a esta licitação.
+6.4. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em
+seu nome, assume como firmes e verdadeiras suas propostas e seus lances, inclusive os
+atos praticados diretamente ou por seu representante, excluída a responsabilidade do
+provedor do sistema ou do órgão ou entidade promotora da licitação por eventuais danos
+decorrentes de uso indevido das credenciais de acesso, ainda que por terceiros.
+6.5. É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais
+no PORTAL DE COMPRAS PÚBLICAS e mantê-los atualizados junto aos órgãos
+responsáveis pela informação, devendo proceder, imediatamente, à correção ou à
+alteração dos registros tão logo identifique incorreção ou aqueles se tornem desatualizados.
+6.5.1.
+A não observância do disposto no item anterior poderá ensejar a inabilitação
+do licitante.
+7.
+
+DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+
+7.1. Na presente licitação, a fase de habilitação sucederá as fases de apresentação de
+propostas e lances e de julgamento.
+7.2. Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a
+proposta com o preço ou o percentual de desconto, conforme o critério de julgamento
+adotado neste Edital, até a data e o horário estabelecidos para abertura da sessão pública.
+7.3.
+
+O cadastro da proposta, ocorrerá por meio de chave de acesso e senha.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 8 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+7.4. As Microempresas (ME) e Empresas de Pequeno Porte (EPP) deverão encaminhar
+a documentação de habilitação completa, ainda que haja alguma restrição de regularidade
+fiscal e trabalhista, nos termos do art. 43, § 1° da Lei Complementar 123/2006.
+7.5. Incumbirá ao licitante acompanhar as operações no sistema eletrônico durante a
+sessão pública do Pregão Eletrônico, ficando responsável pelo ônus decorrente da perda
+de negócios, diante da inobservância de quaisquer mensagens emitidas pelo sistema ou
+de sua desconexão.
+7.6. Os licitantes poderão retirar ou substituir a proposta inicial anteriormente inserida no
+sistema, até a data e horário de abertura das propostas, disposto no preâmbulo deste Edital.
+7.7. Não será estabelecida, nesta etapa do certame, ordem de classificação entre as
+propostas apresentadas, o que somente ocorrerá após a realização dos procedimentos de
+negociação e julgamento da proposta.
+7.8. Os documentos referentes à habilitação do licitante deverão estar válidos na data de
+apresentação das propostas.
+7.9. No cadastramento da proposta inicial, o licitante declarará, em campo próprio
+do sistema, que:
+a) Declaro que estou ciente e concordo com as condições contidas no edital
+e seus anexos, bem como de que cumpro plenamente os requisitos de
+habilitação definidos no edital;
+b) Declaro cumprir as exigências de reserva de cargos para pessoa com
+deficiência e para reabilitado da Previdência Social, previstas em lei e
+em outras normas específicas;
+c) Sob pena de desclassificação, declaro que minhas propostas
+econômicas compreendem a integralidade dos custos para atendimento
+dos direitos trabalhistas assegurados na Constituição Federal, nas leis
+trabalhistas, nas normas infralegais, nas convenções coletivas de
+trabalho e nos termos de ajustamento de conduta vigentes na data de
+entrega das propostas.
+d) Declaro, para fins do disposto no inciso XXXIII do art. 7º da Constituição
+Federal, que não emprego menores de 18 (dezoito) anos em trabalho
+noturno, perigoso ou insalubre e não emprego menores de 16
+(dezesseis) anos, salvo menor, a partir de 14 (quatorze) anos, na
+condição de aprendiz;
+e) Declaro não possuir em sua cadeia produtiva, empregados executando
+trabalho degradante ou forçado, nos termos do inciso III e IV do art.1º e
+no inciso III do art.5º da Constituição Federal.
+f)
+
+Declaro que, conforme disposto no art. 93 da Lei nº 8.213, de 24 de julho
+de 1991, estou ciente do cumprimento da reserva de cargos prevista em
+lei para pessoa com deficiência ou para reabilitado da Previdência Social
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 9 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+e que, se aplicado ao número de funcionários da minha empresa, atendo
+às regras de acessibilidade previstas na legislação.
+g) Declaro sob as penas da lei, que até a presente data inexistem fatos
+impeditivos para sua habilitação no presente processo licitatório, ciente
+da obrigatoriedade de declarar ocorrências posteriores.
+7.10. A empresa enquadrada como microempresa, empresa de pequeno porte ou
+sociedade cooperativa deverá declarar no sistema eletrônico, ainda, que cumpre os
+requisitos estabelecidos no artigo 3° da Lei Complementar nº 123, de 2006, estando
+apto a usufruir do tratamento favorecido estabelecido em seus artigos 42 a 49,
+observado o disposto nos §§ 1º ao 3º do art. 4º, da Lei n.º 14.133, de 2021.
+7.10.1.
+Além do aceite na plataforma eletrônica do Portal de Compras Públicas,
+as empresas enquadradas como microempresa, empresa de pequeno porte ou
+sociedade cooperativa, quando convocada para enviar os documentos de
+habilitação, deverão anexar no sistema, a Declaração de Porte da empresa e da
+exclusão das vedações constantes do art. 3°, § 4, da Lei Complementar n.°
+123/2006 (Anexo II), para fazer jus ao tratamento diferenciado de que trata o item 3
+do Edital.
+7.10.2.
+A apresentação de declaração de porte sem expressar a exclusão das
+vedações constantes do art. 3°, § 4, da Lei Complementar n.º 123/2006 não
+inabilitará o licitante, mas afastará o tratamento diferenciado, consoante o
+disposto no item 3.1.3 deste Edital, facultada ao Pregoeiro a diligência prevista no
+art. 64 da Lei Federal nº 14.133/2021.
+
+7.10.3.
+
+DOCUMENTOS DE HABILITAÇÃO:
+
+7.10.3.1.
+
+HABILITAÇÃO JURÍDICA:
+a) Cópia do registro comercial, no caso de empresa individual;
+b) Cópia do ato constitutivo, estatuto ou contrato social em vigor,
+devidamente registrado, em se tratando de sociedades comerciais, e, no
+caso de sociedade por ações, acompanhado de documentos de eleição
+de seus administradores;
+c) Cópia da inscrição do ato constitutivo, no caso de sociedades civis,
+acompanhada de prova de diretoria em exercício;
+d) Cópia do decreto de autorização, em se tratando de empresa ou
+sociedade estrangeira em funcionamento no País, e ato de registro ou
+autorização para funcionamento expedido pelo órgão competente,
+quando a atividade assim o exigir;
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 10 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+e) Cópia do certificado da Condição de Microempreendedor Individual
+(CCMEI), no caso de MEI – Microempreendedor Individual.
+
+7.10.3.2.
+
+HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA:
+
+a) Comprovante de Cadastro Nacional de Pessoas Jurídicas (CNPJ/MF),
+ou no Cadastro de Pessoas Físicas (CPF), no caso de pessoas naturais;
+b) Comprovante de inscrição no cadastro de contribuintes estadual e/ou
+municipal, se houver, relativo ao domicílio ou sede do licitante, pertinente
+ao seu ramo de atividade e compatível com o objeto contratual;
+c) Prova de regularidade fiscal perante a Fazenda Nacional (Certidão
+Conjunta da Secretaria da Receita Federal do Brasil - RFB e da
+Procuradoria-Geral da Fazenda Nacional – PGFN, conforme Portaria MF
+nº 358/14 e Portaria Conjunta RFB/PGFN nº 1.751/14), dentro de seu
+período de validade.
+d) Prova de regularidade para com a Fazenda Estadual, abrangendo todos
+os tributos de competência do Estado e relativa à sede ou domicílio do
+proponente, dentro de seu período de validade;
+e) Prova de regularidade para com a Fazenda Municipal, abrangendo todos
+os tributos de competência do Município e relativa à sede ou domicílio
+do proponente, dentro de seu período de validade;
+f)
+
+Prova de regularidade relativa ao Fundo de Garantia por Tempo de
+Serviço – FGTS, emitida pela Caixa Econômica Federal, dentro de seu
+período de validade; e
+
+g) Prova de inexistência de débitos inadimplidos perante a Justiça do
+Trabalho, mediante a apresentação da Certidão Negativa de Débitos
+Trabalhistas, dentro do seu período de validade.
+
+7.10.3.3.
+
+HABILITAÇÃO ECONÔMICO-FINANCEIRA:
+a) Certidão negativa de falência ou recuperação judicial expedida pelo
+distribuidor da sede da licitante, dentro do seu período de validade
+(quando constar no documento) ou expedida até 60 (sessenta) dias da
+data da solicitação dos referidos documentos pelo pregoeiro na fase de
+habilitação.
+a.1)
+
+No caso de certidão positiva de recuperação judicial ou
+extrajudicial, o licitante deverá apresentar a comprovação de
+que o respectivo plano de recuperação acolhido judicialmente,
+na forma do art. 58, da Lei Federal n.º 11.101, de 09 de fevereiro
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 11 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+de 2005, sob pena de inabilitação, devendo, ainda, comprovar
+os demais requisitos de habilitação.
+7.10.3.4.
+
+QUALIFICAÇÃO TÉCNICA:
+
+7.10.3.4.1. Consoante ao disposto no Termo de Referência, as interessadas em
+quaisquer dos itens deverão apresentar o(s) seguinte(s) documento(s) de
+qualificação técnica:
+7.10.3.4.1.1.
+Apresentação de no mínimo um 01 (um) Atestado de
+Capacidade Técnica da empresa, fornecido por pessoas jurídicas de
+direito público ou privado, com a comprovação de aptidão para
+desempenho de atividade compatível com o objeto licitado.
+a)
+
+8.
+
+DO PREENCHIMENTO DA PROPOSTA NO SISTEMA
+
+8.1. O licitante deverá enviar sua proposta mediante o preenchimento, no sistema
+eletrônico, dos seguintes campos:
+8.1.1.
+Valor unitário de cada item, contendo no máximo 02 (duas) casas decimais,
+expressos em moeda corrente nacional;
+8.1.2.
+
+Marca (aplicável a bens e produtos);
+
+8.1.3.
+
+Modelo (aplicável a bens produtos); e
+
+8.1.4.
+Descrição detalhada do objeto, contendo as informações similares à
+especificação do Termo de Referência.
+8.1.4.1. Quando a marca possui o nome da empresa participante do certame, sugerese o uso do termo “Marca Própria”.
+8.2. Todas as especificações do objeto contidas na proposta vinculam o licitante e a
+futura contratada.
+8.2.1.
+O licitante NÃO poderá oferecer proposta em quantitativo inferior ao
+previsto para contratação.
+8.3. Nos valores propostos estarão inclusos todos os custos operacionais, (de transporte,
+de seguro, entre outros), encargos previdenciários, trabalhistas, tributários, comerciais e
+quaisquer outros que incidam direta ou indiretamente no fornecimento ou execução do
+objeto.
+8.4. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto.
+8.5. Independentemente do percentual de tributo inserido na planilha, no pagamento
+serão retidos na fonte os percentuais estabelecidos na legislação vigente.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 12 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+8.6. A apresentação das propostas implica obrigatoriedade do cumprimento das
+disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência,
+assumindo o proponente o compromisso de executar o objeto licitado nos seus termos, bem
+como de fornecer os materiais, equipamentos, ferramentas e utensílios necessários, em
+quantidades e qualidades adequadas à perfeita execução contratual, promovendo, quando
+requerido, a sua substituição.
+8.6.1.
+As propostas encaminhadas terão prazo de validade mínima de 60
+(sessenta) dias consecutivos, contados da data da sessão de abertura desta
+licitação.
+8.6.2.
+As propostas que omitirem o prazo de validade ou que expressarem um
+período menor do que o estabelecido no item anterior serão entendidas como
+válidas pelo período de 60 (sessenta) dias.
+9.
+DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO
+DE LANCES
+9.1. A abertura da presente licitação dar-se-á automaticamente em sessão pública, por
+meio de sistema eletrônico, na data, horário e local indicados neste Edital.
+9.2. O Pregoeiro verificará as propostas apresentadas, desclassificando, desde logo,
+aquelas que não estejam em conformidade com os requisitos estabelecidos neste Edital,
+contenham vícios insanáveis ou não apresentem as especificações técnicas exigidas no
+Termo de Referência (TR), conforme art. 59 da Lei Federal n.º 14.133/2021.
+9.2.1.
+A desclassificação será sempre fundamentada e registrada no sistema, com
+acompanhamento em tempo real por todos os participantes.
+9.2.2.
+A Administração poderá realizar diligências para aferir exequibilidade
+das propostas ou exigir dos licitantes que ela seja demonstrada.
+9.3. A classificação da proposta não impede o seu julgamento definitivo, podendo a
+mesma ser desclassificada na fase de aceitação fundamentada e registrada no sistema
+eletrônico.
+9.4. O sistema ordenará automaticamente as propostas classificadas, sendo que
+somente estas participarão da fase de lances.
+9.5. O sistema disponibilizará campo próprio para troca de mensagens entre o Pregoeiro
+e os licitantes.
+9.6. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances
+exclusivamente por meio de sistema eletrônico, sendo imediatamente informados do seu
+recebimento e do valor consignado no registro.
+9.7.
+
+O lance deverá ser ofertado pelo VALOR UNITÁRIO DE CADA ITEM.
+
+9.8. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+abertura da sessão e as regras estabelecidas no Edital.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 13 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+9.9. O licitante somente poderá oferecer lance de valor inferior ao último por ele ofertado
+e registrado pelo sistema.
+9.10. O intervalo mínimo de diferença entre os lances, que incidirá tanto em relação aos
+lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá ser
+de R$ 0,01 (um centavo de real).
+9.11. O procedimento seguirá de acordo com o modo de disputa adotado.
+9.12. Será adotado para o envio de lances neste pregão eletrônico, o modo de disputa
+“ABERTO E FECHADO”, os licitantes apresentarão lances públicos e sucessivos, com
+lance final e fechado.
+9.12.1.
+A etapa de lances da sessão pública terá duração inicial de quinze minutos.
+Após esse prazo, o sistema encaminhará aviso de fechamento iminente dos lances, após
+o que transcorrerá o período de até dez minutos, aleatoriamente determinado, findo o
+qual será automaticamente encerrada a recepção de lances.
+9.12.2.
+Encerrado o prazo previsto no subitem anterior, o sistema abrirá oportunidade
+para que o autor da oferta de valor mais baixo e os das ofertas com preços até 10% (dez
+por cento) superiores àquela possam ofertar um lance final e fechado em até cinco
+minutos, o qual será sigiloso até o encerramento deste prazo.
+9.12.3.
+No procedimento de que trata o subitem supra, o licitante poderá optar por
+manter o seu último lance da etapa aberta, ou por ofertar melhor lance.
+9.12.4.
+Não havendo pelo menos três ofertas nas condições definidas neste item,
+poderão os autores dos melhores lances subsequentes, na ordem de classificação, até
+o máximo de três, oferecer um lance final e fechado em até cinco minutos, o qual será
+sigiloso até o encerramento deste prazo.
+9.12.5.
+Após o término dos prazos estabelecidos nos itens anteriores, o sistema
+ordenará e divulgará os lances segundo a ordem crescente de valores.
+9.13. Em caso de falha no sistema, os lances em desacordo com os subitens anteriores
+deverão ser desconsiderados pelo Pregoeiro.
+9.14. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que
+for recebido e registrado em primeiro lugar.
+9.15. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo
+real, do valor do menor lance registrado, vedada a identificação do licitante.
+9.16. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do
+Pregão Eletrônico, o sistema eletrônico poderá permanecer acessível aos licitantes para a
+recepção dos lances.
+9.17. Quando a desconexão do sistema eletrônico para o pregoeiro persistir por tempo
+superior a 10 (dez) minutos, a sessão pública será suspensa e terá reinício somente após
+a comunicação expressa do Pregoeiro aos participantes do certame publicada no Portal de
+Compras Públicas, quando serão divulgadas data e hora para reabertura.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 14 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+9.17.1.
+A sessão será reiniciada, somente, após decorridas 24 (vinte e quatro) horas
+da comunicação do fato pelo Pregoeiro, no sítio eletrônico utilizado para divulgação.
+9.18. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta inicial.
+9.19. Quando houver propostas beneficiadas com as margens de preferência em relação
+ao produto estrangeiro, o critério de desempate será aplicado exclusivamente entre as
+propostas que fizeram jus às margens de preferência, conforme regulamento.
+9.20. Havendo empate entre propostas iguais, não seguidas de lances, serão aplicados
+os critérios de desempate previstos no art. 60 da Lei Federal nº 14.133/2021, na forma do
+item 10.1, sem prejuízo do disposto na Lei Complementar nº 123/2006.
+10. DA FASE DE NEGOCIAÇÃO
+10.1. Encerrada a etapa de lances, havendo eventual empate entre propostas ou lances,
+o critério de desempate será aquele previsto no art. 60 da Lei Federal n.º 14.133, de 2021,
+nesta ordem:
+a) Disputa final, hipótese em que os licitantes empatados poderão
+apresentar nova proposta em ato contínuo à classificação;
+b) Avaliação do desempenho contratual prévio dos licitantes, para a qual
+deverão preferencialmente ser utilizados registros cadastrais para efeito
+de atesto de cumprimento de obrigações previstos nesta Lei;
+c) Desenvolvimento pelo licitante de ações de equidade entre homens e
+mulheres no ambiente de trabalho, conforme regulamento;
+d) Desenvolvimento pelo licitante de programa de integridade, conforme
+orientações dos órgãos de controle.
+10.2. Persistindo o empate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+a) Empresas estabelecidas no território do Estado ou do Distrito Federal do
+órgão ou entidade da Administração Pública estadual ou distrital licitante
+ou, no caso de licitação realizada por órgão ou entidade de Município,
+no território do Estado em que este se localize;
+b) Empresas brasileiras;
+c) Empresas que invistam em pesquisa e no desenvolvimento de
+tecnologia no País;
+d) Empresas que comprovem a prática de mitigação, nos termos da Lei nº
+12.187, de 29 de dezembro de 2009.
+10.3. Encerrada a etapa de envio de lances da sessão pública, o Pregoeiro poderá
+negociar condições mais vantajosas com o primeiro colocado, inclusive quando sua
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 15 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+proposta permanecer acima do preço máximo definido para a contratação, nos termos do
+art. 61 da Lei Federal nº 14.133/2021.
+10.3.1.
+A negociação será realizada por meio do sistema, podendo ser acompanhada
+pelos demais licitantes.
+10.3.2.
+
+Será desclassificada a proposta que após negociação:
+a) Contiver vícios insanáveis;
+b) Não obedecer às especificações técnicas no termo de referência;
+c) Apresentar preços acima do valor definido para a contratação; e
+d) Apresentar desconformidade com quaisquer outras exigências deste
+Edital e seus anexos, desde que insanável.
+
+10.3.3.
+A negociação poderá ser feita com os demais licitantes, segundo a ordem de
+classificação inicialmente estabelecida, quando o primeiro colocado mesmo após a
+negociação for desclassificado em razão de sua proposta permanecer acima do preço
+máximo definido pela Administração.
+10.3.4.
+O resultado da negociação será divulgado a todos os licitantes e anexado aos
+autos do processo licitatório.
+11. DO ENVIO DA PROPOSTA READEQUADA E A FASE DE JULGAMENTO
+11.1. O Pregoeiro solicitará ao licitante mais bem classificado que, no prazo
+estabelecido não inferior a 120 (cento e vinte) minutos, encaminhe, por meio
+eletrônico, a proposta readequada (final) ao último lance ofertado após a negociação
+realizada ou não, acompanhada, se for o caso, dos documentos complementares,
+quando necessários à confirmação daqueles exigidos neste Edital e já apresentados,
+quando for o caso.
+11.2. O Pregoeiro verificará a proposta apresentada, e a desclassificará, motivadamente,
+se não estiver em conformidade com os requisitos estabelecidos no Edital e no art. 59 da
+Lei Federal n° 14.133/2021.
+11.3. O licitante que abandonar o certame, deixando de enviar a documentação solicitada,
+será desclassificado e estará sujeito às sanções previstas neste Edital.
+11.4. O Pregoeiro poderá solicitar parecer de técnicos pertencentes ao quadro de pessoal
+ou órgão ou entidade contratante ou de terceiros, para orientar a sua decisão.
+11.4.1.
+O quadro de pessoal ou órgão ou entidade contratante ou de terceiros
+pode(m) requerer ao Pregoeiro que solicite ao licitante a apresentação de documentos
+complementares visando à melhor análise da proposta derradeira.
+11.5. É facultado ao Pregoeiro:
+11.5.1.
+Prorrogar o prazo estabelecido para envio da proposta readequada, a partir
+de solicitação fundamentada feita no chat pelo licitante, antes de findo o prazo;
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 16 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+11.5.2.
+Prorrogar o prazo para que o licitante promova a retificação da proposta que
+apresente erros sanáveis; e
+11.5.3.
+Realizar diligência junto ao licitante para que, no prazo mínimo de 120 (cento
+e vinte) minutos, encaminhe os documentos complementares, quando necessários à
+confirmação daqueles exigidos neste Edital e já apresentados.
+11.6. O setor demandante e/ou técnico pode(m) solicitar ao Pregoeiro que solicite ao
+licitante a apresentação de documentos complementares visando à melhor análise da
+proposta.
+11.7. A PROPOSTA READEQUADA (FINAL) deverá ser enviada, assinada,
+preferencialmente por meio de assinatura digital, pelo representante legal da
+empresa citado dos documentos de habilitação, em linguagem concisa, sem
+emendas, rasuras ou entrelinhas, contendo os seguintes elementos:
+11.7.1.
+Razão social da empresa, Cadastro Nacional de Pessoa Jurídica – CNPJ,
+inscrição estadual, endereço completo, número de telefone, nome da pessoa para
+contato, número da agência e conta bancária, além da indicação de e-mail para
+envio do Contrato e da Nota de Empenho (ou da Ordem de Compra, conforme o
+caso);
+11.7.2.
+Valor unitário de cada item, contendo no máximo 02 (duas) casas
+decimais, expressos em moeda corrente nacional;
+11.7.3.
+Valor total de cada item e da soma de todos os itens (quando for o caso),
+contendo no máximo 02 (duas) casas decimais, expressos em moeda nacional
+apurados à data de sua apresentação, devendo expressar no documento que sua
+proposta econômica compreende a integralidade dos custos para atendimento dos
+direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas,
+nas normas infralegais, nas convenções coletivas de trabalho e nos termos de
+ajustamento de conduta vigentes na data de sua entrega da proposta, sob pena de
+desclassificação.
+11.7.4.
+Descrição detalhada do objeto, contendo o texto completo (sem
+emendas, sem abreviações, mantendo o texto do descritivo do item disposto no
+Termo de Referência); e
+11.7.5.
+Marca,
+medicamentos).
+
+modelo
+
+e
+
+fabricante
+
+(aplicáveis
+
+a
+
+bens,
+
+produtos
+
+e
+
+11.8. No envio da proposta readequada (final) deverá ser apresentada a declaração
+expressa do licitante, de que sua proposta econômica compreende a integralidade
+dos custos para atendimento dos direitos trabalhistas assegurados na Constituição
+Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de
+trabalho e nos termos de ajustamento de conduta vigentes na data de sua entrega da
+proposta.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 17 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+11.9. A MARCA e o FABRICANTE de cada um dos ITENS cotados, que deve ser idêntica
+a cotada na proposta inicial;
+11.10. O não envio da proposta readequada no prazo estabelecido pelo Pregoeiro,
+será critério de desclassificação.
+11.11. Em caso de divergência entre os valores grafados em algarismos e por extenso,
+prevalecerá o valor por extenso.
+11.12. A classificação dos lances apresentados, a indicação da proposta vencedora e
+demais informações relativas à sessão pública contarão de ata divulgada no sistema
+eletrônico, sem prejuízo das demais formas de publicidade previstas na legislação
+pertinente.
+11.13. Em caso do licitante vencer mais de um item do certame, será permitido o envio de
+uma proposta readequada única com todos os itens ganhos devendo esta ser anexada em
+todos os itens solicitados no sistema eletrônico.
+11.13.1. Em caso de envio de proposta única, em item sem mencioná-lo no documento
+anexado na plataforma eletrônica, será considerado a renúncia de ofertar o objeto.
+11.14. Os arquivos encaminhados deverão estar em PDF do tipo pesquisável e assinados
+pelo representante legal da empresa.
+11.15. Os documentos eletrônicos produzidos com a utilização de processo de certificação
+disponibilizada pela ICP-Brasil, nos termos da Medida Provisória Nº 2200-2, de 24 de
+agosto de 2001, serão recebidos e presumir-se-ão verdadeiros em relação aos signatários,
+dispensando-se o envio de documentos originais e cópias autenticadas em papel.
+11.16. A empresa participante e seu representante legal são responsáveis pela
+autenticidade e veracidade dos documentos enviados eletronicamente.
+12. DA FASE DE HABILITAÇÃO
+12.1. Após a fase de aceitação e julgamento da proposta, o Pregoeiro solicitará do licitante
+classificado em primeiro lugar no item, no prazo mínimo de 120 (cento e vinte) minutos,
+que envie seus documentos de habilitação.
+12.2. O Pregoeiro verificará se o licitante provisoriamente classificado em primeiro lugar
+atende às condições de participação no certame, conforme previsto no art. 14 da Lei
+Federal n.º 14.133/2021, legislação correlata e no item 2.5 do Edital, especialmente quanto
+à existência de sanção que impeça a participação no certame ou a futura contratação;
+mediante consulta aos documentos inseridos no Portal de Compras Públicas e ainda aos
+seguintes cadastros:
+12.2.1.
+Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+Controladoria-Geral
+da
+União
+(https://portaldatransparencia.gov.br/sancoes/consulta?cadastro=1);
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 18 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+12.2.2.
+Cadastro Nacional de Empresas Punidas – CNEP, mantido pela
+Controladoria-Geral
+da
+União
+(https://portaldatransparencia.gov.br/sancoes/consulta?cadastro=2);
+12.2.3.
+Cadastro Nacional de Condenações Cíveis por Atos de Improbidade
+Administrativa,
+mantido
+pelo
+Conselho
+Nacional
+de
+Justiça
+(https://www.cnj.jus.br/improbidade_adm/consultar_requerido.php); e
+12.2.4.
+Lista de inidôneos, mantida pelo Tribunal de Contas da União – TCU
+(https://contas.tcu.gov.br/ords/f?p=INABILITADO:INIDONEOS).
+12.3. As consultas de licitantes pessoa jurídica indicadas nos itens 12.2.1, 12.2.2, 12.2.3
+e 12.2.4 poderão ser substituídas pela Consulta Consolidada de Pessoa Jurídica do TCU.
+12.4. Constatada a existência de sanção, o licitante será reputado inabilitado, por falta de
+condição de participação.
+12.5. Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de
+algum tratamento favorecido às ME/EPPs, o Pregoeiro verificará se faz jus ao benefício,
+em conformidade com os itens 3.1 e 7.10.1 deste Edital.
+12.6. O não cumprimento das condições de participação acarretará a inabilitação do
+licitante, sujeitando-o às sanções previstas neste Edital, podendo Pregoeiro convocar a
+empresa que apresentou a proposta ou o lance subsequente.
+12.7. Caso atendidas as condições de participação, será iniciado o procedimento de
+habilitação com a análise da documentação anexada pelo licitante na plataforma eletrônica.
+12.7.1.
+É dever do licitante atualizar previamente as comprovações constantes do
+Portal de Compras Públicas, para que estejam vigentes na data da solicitação dos
+documentos de habilitação pelo Pregoeiro.
+12.8. Havendo a necessidade de envio de documentos de habilitação complementares
+necessários à confirmação daqueles exigidos neste Edital e já apresentados, o licitante será
+convocado e encaminhá-los, em formato digital, via sistema, no prazo estabelecido pelo
+Pregoeiro.
+12.9. Somente haverá a necessidade de comprovação do preenchimento de requisitos
+mediante a apresentação dos documentos originais não digitais quando houver dúvida em
+relação à integridade do documento digital.
+12.10. Admite-se a apresentação do certificado de Registro Cadastral Unificado do Portal
+Nacional de Contratações Públicas (PNCP).
+12.10.1. A substituição referida no item 12.10 somente terá eficácia em relação aos
+documentos que tenham sido efetivamente apresentados para o cadastro e desde que
+estejam atualizados na data da solicitação dos documentos de habilitação pelo
+Pregoeiro.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 19 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+12.11. Eventual inabilitação do licitante será considerada para fins de apuração da
+veracidade das informações prestadas na declaração de cumprimento aos requisitos de
+habilitação, conforme o art. 63, I, da Lei Federal nº 14.133/2021.
+12.12. Após a vinculação dos documentos para habilitação na plataforma do Portal de
+Compras Públicas, não será permitida a substituição ou a apresentação de novos
+documentos, salvo em sede de diligência, para:
+12.12.1. Complementação de informações acerca dos documentos já apresentados
+pelos licitantes e desde que necessária para apurar fatos existentes à época da abertura
+do certame; e
+12.12.2. Atualização de documentos cuja validade tenha expirado após a data limite
+estabelecida neste Edital para recebimento das propostas1.
+12.13. Na hipótese de o licitante não atender às exigências para habilitação, o Pregoeiro
+examinará a proposta subsequente e assim sucessivamente, na ordem de classificação,
+até a apuração de uma proposta que atenda ao presente Edital.
+12.14. Verificada a conformidade dos documentos apresentados, o licitante será declarado
+VENCEDOR.
+13. DOS RECURSOS
+13.1. O Pregoeiro anunciará a abertura de prazo de envio para manifestação da intenção
+da interposição de RECURSO em campo próprio do sistema.
+13.2. O prazo para a manifestação da intenção de recorrer não será inferior a 30 (trinta)
+minutos.
+13.3. Encerrada a fase de recurso e, inexistindo a interposição deste, o processo será
+encaminhado à autoridade competente para ADJUDICAÇÃO e HOMOLOGAÇÃO, nos
+termos do art. 71 da Lei Federal nº 14.133/2021.
+13.4. Havendo a intenção de recurso, o Pregoeiro por mensagem lançada no sistema
+informará aos recorrentes que poderão apresentar com as razões no prazo de 03 (três) dias
+úteis após o encerramento da sessão pública, e aos demais licitantes que poderão
+apresentar contrarrazões, em igual número de dias, os quais começarão a correr do término
+do prazo recursal, sendo lhes assegurada vista imediata dos elementos indispensáveis à
+defesa de seus interesses.
+13.5. Os recursos e as contrarrazões serão oferecidos exclusivamente por meio eletrônico,
+na opção RECURSO e a apresentação de documentos relativos às peças antes indicadas,
+se houver, será efetuada exclusivamente no Portal de Compras Públicas, observados os
+prazos estabelecidos no subitem anterior.
+
+1
+
+Art. 64, I e II, da Lei Federal n.º 14.133/2021.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 20 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+13.6. Os recursos interpostos fora do prazo ou por outros meios não serão
+conhecidos.
+13.7. A falta de manifestação imediata da intenção de recorrer importará a preclusão do
+direito de recurso, e o Pregoeiro encaminhará o processo à autoridade competente para
+adjudicação do objeto e homologação do procedimento licitatório.
+13.8. Caberá ao Pregoeiro receber, examinar e decidir os recursos, no prazo de 03 (três)
+dias úteis, encaminhado à autoridade competente, devidamente informados, quando
+mantiver a sua decisão.
+13.9. Havendo dúvida quanto aos requisitos técnicos, e desde que motivado pelo
+Pregoeiro, poderá ser encaminhado ao setor requisitante para juntada das informações.
+13.10. A autoridade competente deverá proferir a sua decisão no prazo de até 10 (dez) dias
+úteis, contados dos recebimentos dos autos.
+13.11. O recurso contra decisão do Pregoeiro terá efeito suspensivo e o seu acolhimento
+resultará na invalidação apenas dos atos insuscetíveis de aproveitamento.
+13.12. Uma vez decididos os recursos administrativos eventualmente interpostos e
+constatada a regularidade dos atos praticados, a autoridade competente, no interesse
+público, adjudicará o objeto do certame à licitante vencedora e homologará o procedimento
+licitatório.
+13.13. Os autos do processo permanecerão com vista franqueada aos interessados, no
+endereço constante neste Edital.
+14. DO ENCERRAMENTO DA LICITAÇÃO
+14.1. Encerradas as fases de julgamento e habilitação, e exauridos os recursos
+administrativos, o processo licitatório será encaminhado à autoridade superior, que poderá2:
+14.1.1.
+
+Determinar o retorno dos autos para saneamento de irregularidades;
+
+14.1.2.
+
+Revogar a licitação por motivo de conveniência e oportunidade;
+
+14.1.3.
+Proceder a anulação da licitação, de ofício ou mediante provocação de
+terceiros, sempre que presente ilegalidade insanável;
+14.1.4.
+
+Adjudicar o objeto e homologar a licitação.
+
+15. DO SISTEMA DE REGISTRO DE PREÇOS (SRP)
+15.1. Decididos os recursos e constatada a regularidade nos atos praticados, a autoridade
+competente homologará o procedimento e determinará a convocação dos beneficiários
+para a assinatura da Ata de Registro de Preços (ARP).
+
+2
+
+Art. 71 da Lei Federal n.° 14.133/2021.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 21 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+15.2. A Ata de Registro de Preços será formalizada, com observância dos artigos 82 a 86
+da Lei Federal n.º 14.133/2021, e será subscrita pela autoridade competente.
+15.3. Será registrado o MENOR PREÇO POR ITEM.
+15.3.1.
+Será admitido o registro de mais de um fornecedor ou prestador de serviço,
+desde que aceitem cotar o objeto em preço igual ao do licitante vencedor, assegurada a
+preferência de contratação de acordo com a ordem de classificação.
+15.4. A licitante que convocada para assinar a ata deixar de fazê-lo no prazo fixado, dela
+será excluída, podendo ser aplicadas as penalidades cabíveis.
+15.5. É vedada à participação do órgão ou entidade em mais de uma Ata de Registro de
+Preços com o mesmo objeto no prazo de validade daquela de que já tiver participado, salvo
+na ocorrência de ata que tenha registrado quantitativo inferior ao máximo previsto no Edital.
+16. INEXECUÇÃO, EXTINÇÃO E CANCELAMENTO DA ATA
+16.1. A inexecução do objeto poderá ensejar o cancelamento do registro do fornecedor,
+nas hipóteses do item 16.7, e a extinção dos contratos decorrentes da Ata de Registro de
+Preços, nos termos dos arts. 137 a 139 da Lei Federal nº 14.133/2021, que poderá ser:
+16.1.1.
+Determinada por ato unilateral e escrito da Administração exceto no caso de
+descumprimento decorrente de sua própria conduta;
+16.1.2.
+Consensual, por acordo entre as partes, por conciliação, por mediação ou por
+comitê de resolução de disputas, desde que haja interesse da Administração;
+16.1.3.
+Determinada por decisão arbitral, em decorrência de cláusula compromissória
+ou compromisso arbitral, ou por decisão judicial.
+16.2. O descumprimento, por parte da DETENTORA DA ATA, de suas obrigações legais
+assegura a Prefeitura de Charqueadas o direito de cancelar a ata de registro de preços a
+qualquer tempo, independentemente de aviso, interpelação judicial e/ou extrajudicial.
+16.3. A extinção unilateral do contrato decorrente da Ata, com fundamento no inciso I do
+art. 138 e no art. 139 da Lei n° 14.133/2021, sujeitará a DETENTORA DA ATA à multa
+rescisória de até 10% (dez por cento) sobre o valor atualizado do item acerca do qual foi
+verificado o descumprimento por parte da DETENTORA DA ATA, independentemente de
+outras penalidades.
+16.4. Na aplicação das penalidades serão admitidos os recursos previstos em lei,
+observando-se o contraditório e a ampla defesa.
+16.5. No caso de desistência de fornecimento, ocorrerá o cancelamento da Ata de Registro
+de Preços, sujeitando-se a DETENTORA DA ATA às sanções administrativas pertinentes.
+16.6. Caracterizada a inexecução e constatado o prejuízo ao interesse público, a Prefeitura
+de Charqueadas poderá aplicar à DETENTORA DA ATA outras sanções e até mesmo
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 22 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+iniciar o processo de extinção do instrumento contratual e de cancelamento da Ata de
+Registro de Preços.
+16.7. O registro do fornecedor será cancelado quando:
+16.7.1.
+
+Descumprir as condições da Ata de Registro de Preços;
+
+16.7.2.
+Não retirar a nota de empenho ou instrumento equivalente no prazo
+estabelecido pela Administração sem justificativa aceitável;
+16.7.3.
+Não aceitar reduzir o preço da Ata, na hipótese deste se tornar superior
+aqueles praticados no mercado; ou
+16.7.4.
+Sofrer as sanções previstas nos incisos III ou IV do caput do art.156 da Lei nº
+14.133, de 1º de abril de 2021.
+16.7.4.1.
+O cancelamento de registros nas hipóteses previstas nos itens 16.7.1
+a 16.7.4 será formalizado por despacho fundamentado.
+16.8. O cancelamento do registro de preços também poderá ocorrer por fato
+superveniente, decorrente de caso fortuito ou força maior, que prejudique o cumprimento
+da Ata:
+16.8.1.
+
+Por razão de interesse público devidamente comprovado e justificado;
+
+16.8.2.
+
+A pedido do fornecedor.
+
+17. DO REEQUILÍBRIO ECONÔMICO-FINANCEIRO
+17.1. O pedido de reequilíbrio econômico-financeiro, devidamente instruído com provas
+que evidenciem a necessidade do realinhamento de preço, deverá ser protocolado junto ao
+fiscal do contrato, que o encaminhará ao Departamento Municipal de Licitações e
+Contratos, com identificação do instrumento a que se refere.
+17.2. Quaisquer tributos ou encargos legais criados, alterados ou extintos, bem como a
+superveniência de disposições legais, quando ocorridas após a data de apresentação da
+proposta, de comprovada repercussão nos preços contratados, implicarão a revisão destes
+para mais ou menos, conforme o caso. A alteração dos preços registrados retroagirá à data
+em que entrou em vigência a norma que criou, alterou ou extinguiu os tributos ou encargos
+legais.
+17.3. O prazo máximo de resposta da Administração Pública quanto ao pedido de
+reequilíbrio de preços será de 30 (trinta) dias, podendo ser prorrogado por igual período.
+17.4. De posse do pedido de realinhamento ou de alteração de preços registrados, o
+pedido será encaminhado ao Departamento de Compras que fará ampla pesquisa de
+mercado, para constatar a ocorrência dos fatores que afetaram a política dos preços
+registrados; e após, o Departamento de Licitações e Contratos consultará os demais
+fornecedores ou prestadores de serviços pela ordem de classificação, se aceitarão assumir
+a Ata de Registro de Preços pelas condições iniciais.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 23 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+17.5. Se os fornecedores ou prestadores de serviços remanescentes aceitarem as
+condições iniciais, o Departamento de Licitações e Contratos informará o detentor da ata e
+poderá decidir manter o vínculo ou pedir sua liberação.
+17.6. Na hipótese de o detentor da Ata pedir a liberação, o Departamento de Licitações e
+Contratos convocará os fornecedores ou prestadores de serviço remanescente para
+celebrarem a nova Ata de Registro de Preços.
+17.7. Se os fornecedores ou prestadores de serviços não aceitarem assumir a Ata de
+Registro de Preços nas condições iniciais e após pesquisa de mercado, o Prefeito
+Municipal, ouvida a Secretaria responsável pela contratação decidirá pela concessão ou
+não do realinhamento ou da alteração dos preços da ata, comunicando o detentor no prazo
+a que se refere o item 17.3.
+17.8. Havendo a negativa do realinhamento na hipótese do parágrafo anterior, o detentor
+poderá solicitar a sua liberação, com o cancelamento do respectivo registro na Ata de
+Registro de Preços.
+17.9. Os preços registrados também poderão ser revistos em decorrência de eventual
+redução dos preços praticados no mercado ou de fato que eleve o custo dos serviços ou
+bens registrados, cabendo ao Setor de Licitações promover as negociações junto aos
+fornecedores.
+17.10. Na hipótese de a DETENTORA DA ATA solicitar alteração de preço(s), terá que
+requerer justificadamente, apresentando documento(s) que comprove(m) sua procedência,
+tais como: lista de preços de fabricantes, matérias-primas, transporte, nota fiscal de
+compras ou documentos similares referentes à data da apresentação da proposta e à data
+em que ocorreu o desequilíbrio econômico-financeiro do pactuado.
+17.11. Ressalvada a revisão prevista no item 17.2, somente será concedido reequilíbrio
+econômico-financeiro do preço registrado se configurada e comprovada a hipótese prevista
+no art.124, II, “d”, da Lei n. 14.133/20213.
+17.12. Não será apreciado o pedido de realinhamento de preços que não vier
+acompanhado de provas do desequilíbrio sofrido com notas com preços da época
+do preço adjudicado e com as notas atuais.
+18. DA EXECUÇÃO DO OBJETO
+18.1. O fornecimento do objeto será executado conforme discriminado abaixo:
+
+Art. 124. Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes
+casos:
+II - por acordo entre as partes:
+(...)
+d) para restabelecer o equilíbrio econômico-financeiro inicial do contrato em caso de força maior, caso fortuito
+ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis,
+que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição
+objetiva de risco estabelecida no contrato.
+3
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 24 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+18.1.1.
+A contratação será efetuada de acordo com as necessidades de cada
+secretaria, de forma parcelada.
+18.1.1.1.
+A data de entrega será de 15 (quinze) dias após o recebimento da
+Ordem de compra ou nota de empenho.
+18.1.2.
+A empresa vencedora deverá entregar os itens na Rua Termoelétrica, n° 135,
+Centro, antiga usina, após o recebimento da Ordem de Compra / requerimento formal
+enviado pelo Município.
+19. DA ATA DE REGISTRO DE PREÇOS (ARP)
+19.1. A validade da Ata de Registro de Preços será de 12 (doze) meses, contado a partir
+da assinatura, sendo extinto ao final do prazo de validade do registro de preços, que é de
+12 (doze) meses, conforme Termo de Referência elaborada pela servidora Iana de Lima,
+Matrícula 38272, Assessor Executivo.
+19.2. Os contratos decorrentes da ata de registro de preços terão sua vigência
+estabelecida no próprio instrumento contratual e observará no momento da contratação e
+a cada exercício financeiro a disponibilidade de créditos orçamentários, bem como a
+previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.
+19.2.1.
+Na formalização do contrato ou do instrumento substituto deverá haver a
+indicação da disponibilidade dos créditos orçamentários respectivos.
+19.3. O licitante mais bem classificado terá o prazo de 05 (cinco) dias úteis, contados da
+data da sua convocação, para assinar eletronicamente a Ata de Registro de Preços, sob
+pena de decadência do direito, sem prejuízo das sanções previstas na Lei Federal nº
+14.133/2021.
+19.4. A Ata de Registro de Preços será enviada para o e-mail cadastrado pelo licitante,
+em nome de seu representante legal, na proposta readequada.
+20. DA GESTÃO DAS ATAS DE REGISTRO DE PREÇOS
+20.1. O modelo de gestão das Atas de Registro de Preços observará o disposto na Lei
+Federal n° 14.133/2021, nos Decretos Municipais nº 3926/2023, 3927/2023 e 3928/2023, e
+nos atos normativos expedidos pela Procuradoria Geral do Município (PGM) e pelo
+Gabinete do Prefeito.
+21. DAS CONDIÇÕES DE CONTRATAÇÃO
+21.1. Manifestada a necessidade da autoridade competente, será o licitante vencedor
+convocado para assinar o contrato, que deverá fazê-lo no prazo máximo de 05 (cinco) dias
+úteis da convocação.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 25 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+21.1.1.
+A convocação será enviada para o e-mail informado pelo licitante na proposta
+readequada.
+21.1.2.
+O prazo para assinatura do contrato poderá ser prorrogado 01 (uma) vez, por
+igual período, quando solicitado pela parte durante o seu transcurso e desde que ocorra
+motivo justificado e aceito pelo Departamento de Licitações e Contratos.
+21.1.3.
+A recusa injustificada do concorrente vencedor em assinar o Contrato ou
+retirar o instrumento equivalente, dentro do prazo estabelecido, o sujeitará à aplicação
+das penalidades previstas neste Edital e na legislação competente.
+21.2. Constituem motivos para a extinção do Contrato as situações referidas no artigo 137
+da Lei Federal n.º 14.133, de 01 de abril de 2021 e suas alterações.
+22. DA EXTINÇÃO CONTRATUAL
+22.1. A inexecução total ou parcial do contrato enseja a sua extinção, com as
+consequências contratuais e as previstas em lei, nos casos dos incisos I, II e III do artigo
+138 da Lei n° 14.133/2021:
+a) Por ato unilateral da CONTRATANTE;
+b) Amigavelmente, por acordo entre as partes, mediante formalização, não
+cabendo indenização de qualquer das partes, desde que haja
+conveniência do Município;
+c) Judicialmente, nos termos da legislação vigente.
+22.2. Quando der causa a extinção do contrato por inexecução total ou parcial, ou por
+imperícia técnica, a Contratada inadimplente, além de responder pelos danos decorrentes
+dos serviços, sem prejuízo da aplicação das demais sanções previstas neste instrumento,
+estará sujeita às seguintes penalidades:
+a) Multa no valor correspondente a 30% (trinta por cento), do valor
+atualizado do saldo dos serviços a serem executados;
+b) Impedimento de licitar e contratar no âmbito da Administração Pública
+direta e indireta do Município de Charqueadas, pelo prazo máximo de 03
+(três) anos, nos termos do art. 156, III e § 4º, da Lei Federal nº
+14.133/2021.
+23. DA GESTÃO DOS CONTRATOS
+23.1. O contrato será gerido pelo Secretário Municipal da Pasta responsável pela
+contratação, ou por servidor, por ele indicado e designado através de Portaria.
+23.1.1.
+
+A gestão contratual não se confunde com fiscalização contratual.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 26 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+23.2. O modelo de gestão do contrato observará o disposto na Lei Federal n° 14.133/2021,
+nos Decretos Municipais nº 3926/2023, 3927/2023 e 3928/2023, e nos atos normativos
+expedidos pela Procuradoria Geral do Município e Gabinete do Prefeito.
+24. DA FISCALIZAÇÃO
+24.1. A Prefeitura Municipal, através de servidor responsável, designado por Portaria,
+fiscalizará a execução dos serviços e/ou entrega de itens, solicitando à CONTRATADA,
+sempre que achar conveniente, informações do seu andamento.
+24.2. No desempenho de suas atividades, é assegurado ao órgão fiscalizador o direito de
+verificar a perfeita execução do presente ajuste em todos os termos e condições.
+24.3. A ação ou omissão total ou parcial do órgão fiscalizador não eximirá a
+CONTRATADA da responsabilidade de executar o serviço com toda cautela e boa técnica.
+24.4. Caberá à fiscalização exercer rigoroso controle do cumprimento de cada uma das
+obrigações contratuais em especial quanto à qualidade dos bens entregues, fazendo
+cumprir a lei e as disposições do presente Edital.
+24.5. Verificada a ocorrência de irregularidade no cumprimento do contrato, a fiscalização
+tomará as providências legais e contratuais cabíveis, inclusive quanto à aplicação das
+penalidades previstas no presente Edital e na Lei Federal n.º 14.133/2021 e posteriores
+alterações.
+25. DOS PEDIDOS E DO RECEBIMENTO DO OBJETO
+25.1. Os bens e/ou serviços serão recebidos:
+25.1.1.
+Provisoriamente, 07 (sete) dias após o recebimento, para efeito de verificação
+da conformidade com as especificações constantes do Edital e na proposta.
+25.1.2.
+Definitivamente, após a verificação da conformidade com as especificações
+constantes do Edital e da proposta, e sua consequente aceitação, que se dará de 10 dias
+do recebimento provisório.
+25.2.
+Na hipótese de a verificação a que se refere o subitem anterior não ser
+procedida dentro do prazo fixado, reputar-se-á como realizada, consumando-se o
+recebimento definitivo no dia do esgotamento do prazo.
+25.3.
+Os serviços poderão ser rejeitados, no todo ou em parte, quando em
+desacordo com as especificações contidas no Termo de Referência e na proposta.
+25.4. O recebimento provisório ou definitivo do objeto não exclui a responsabilidade da
+contratada pelos prejuízos decorrentes da incorreta execução do contrato.
+25.5. Havendo rejeição dos serviços, no todo ou em parte, a contratada deverá refazê-los
+no prazo estabelecido pela Administração, observando as condições estabelecidas para
+apresentação.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 27 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+25.6. Na impossibilidade de serem refeitos os serviços rejeitados, ou na hipótese de não
+serem os mesmos executados, o valor respectivo será descontado da importância devida
+à contratada, sem prejuízo da aplicação das sanções cabíveis.
+25.7. Em caso de irregularidade não sanada pela contratada, a contratante reduzirá a
+termo os fatos ocorridos para aplicação de sanções.
+26. DO PRAZO E DAS CONDIÇÕES DE PAGAMENTO
+26.1. O pagamento será realizado conforme a ordem cronológica de pagamentos do
+Município, em até 30 (trinta) dias contados após a emissão e protocolo da nota fiscal, com
+o aceite do fiscal, observadas as condições de recebimento provisório ou definitivo.
+26.2. Ocorrendo atraso no pagamento, os valores serão corrigidos monetariamente pelo
+índice IPCA-E 4 do período, ou outro índice que vier a substituí-lo, e a Administração
+compensará a contratada com juros de 0,5% ao mês, pro-rata.
+26.3. A Nota Fiscal deverá vir acompanhada de relatório dos serviços/produtos
+prestados/executados e fornecidos.
+26.4. Na emissão da Nota Fiscal deverá ser informado o número da Ordem de Compras
+e/ou Nota de Empenho e/ou Autorização de Fornecimento correspondente.
+26.5. Nenhum pagamento será efetuado à CONTRATADA enquanto pendente de
+liquidação, qualquer obrigação que lhe for imposta, em virtude de penalidade contratual
+(multa) ou em razão de inadimplência referente à execução do objeto contratual, sem que
+isso gere direito ao pleito de reajustamento de preços ou à correção monetária.
+26.6. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade
+e quantidade, a parcela incontroversa deverá ser liberada no prazo previsto para
+pagamento.
+26.7. Considera-se ocorrido o recebimento da nota fiscal ou fatura no momento em que o
+órgão contratante atestar a entrega do objeto.
+26.8. No dever de pagamento pela Administração, será observada a ordem cronológica
+para cada fonte diferenciada de recursos.
+26.9. A ordem cronológica referida somente poderá ser alterada, mediante prévia
+justificativa da autoridade competente e posterior comunicação ao órgão de controle interno
+da Administração e ao Tribunal de Contas competente, exclusivamente nas seguintes
+situações:
+a) Grave perturbação da ordem, situação de emergência ou calamidade
+pública;
+b) Pagamento a microempresa, empresa de pequeno porte, agricultor
+familiar, produtor rural pessoa física, microempreendedor individual e
+4
+
+Acórdão TCU n° 1.931/2004 - Plenário. Recurso Extraordinário (RE) 870947.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 28 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+sociedade cooperativa, desde que demonstrado
+descontinuidade do cumprimento do objeto do contrato;
+
+o
+
+risco
+
+de
+
+c) Pagamento de serviços necessários ao funcionamento dos sistemas
+estruturantes, desde que demonstrado o risco de descontinuidade do
+cumprimento do objeto do contrato;
+d) Pagamento de direitos oriundos de contratos em caso de falência,
+recuperação judicial ou dissolução da empresa contratada;
+e) Pagamento de contrato cujo objeto seja imprescindível para assegurar a
+integridade do patrimônio público ou para manter o funcionamento das
+atividades finalísticas do órgão ou entidade, quando demonstrado o risco
+de descontinuidade da prestação de serviço público de relevância ou o
+cumprimento da missão institucional.
+26.10. Não será permitido pagamento antecipado, parcial ou total, relativo a parcelas
+contratuais vinculadas ao fornecimento de bens, à execução de obras ou à prestação de
+serviços.
+26.11. O Fiscal do Contrato será o responsável pela certificação das Notas Fiscais, cabendo
+ao gestor do contrato liberá-las para pagamento, quando cumpridas, pela licitante
+vencedora, todas as condições pactuadas.
+26.12. A(s) despesa(s) correrá(ão) por conta das dotações orçamentárias e financeiras
+indicadas pela Secretaria Municipal no momento da contratação.
+27. DAS SANÇÕES ADMINISTRATIVAS
+27.1. O licitante ou o contratado será responsabilizado administrativamente pelas
+seguintes infrações:
+a) Dar causa à inexecução parcial do contrato;
+b) Dar causa à inexecução parcial do contrato que cause grave dano à
+Administração, ao funcionamento dos serviços públicos ou ao interesse
+coletivo;
+c) Dar causa à inexecução total do contrato;
+d) Deixar de entregar a documentação exigida para o certame;
+e) Não manter a proposta, salvo em decorrência de fato superveniente
+devidamente justificado;
+f)
+
+Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua
+proposta;
+
+g) Ensejar o retardamento da execução ou da entrega do objeto da licitação
+sem motivo justificado;
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 29 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+h) Apresentar declaração ou documentação falsa exigida para o certame
+ou prestar declaração falsa durante a licitação ou a execução do
+contrato;
+i)
+
+Fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+
+j)
+
+Comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+
+k) Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+l)
+
+Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto
+de 2013.
+
+27.2. Serão consideradas circunstâncias agravantes às previstas no artigo 106 do Decreto
+Municipal n.º 3926/2023.
+27.3. Serão aplicadas ao responsável pelas infrações administrativas previstas no item
+27.1 deste Edital as seguintes sanções:
+a) Advertência;
+b) Multa, de, no mínimo, 0,5% (cinco décimos por cento) e máximo de 30%
+(trinta por cento) do valor do objeto licitado ou contratado;
+c) Impedimento de licitar e contratar, no âmbito da Administração Pública
+direta e indireta do ente federativo que tiver aplicado a sanção, pelo
+prazo máximo de 03 (três) anos.
+d) Declaração de inidoneidade para licitar ou contratar no âmbito da
+Administração Pública direta e indireta de todos os entes federativos,
+pelo prazo mínimo de 03 (três) anos e máximo de 06 (seis) anos.
+27.4. A sanção de advertência será aplicada exclusivamente pela infração da alínea “a” do
+item 27.1, quando não se justificar a imposição de penalidade mais grave; o impedimento
+de licitar e contratar, pelas infrações das alíneas “b” a “g” do mesmo item, quando não se
+justificar a imposição de penalidade mais grave; e a declaração de inidoneidade, pelas
+infrações das alíneas “h” a “l”, bem como pelas das alíneas “b” a “g” que justifiquem
+penalidade mais grave, nos termos do art. 156, §§ 2º, 4º e 5º, da Lei Federal nº 14.133/2021.
+27.5. O atraso injustificado na execução do objeto sujeitará a CONTRATADA à multa de
+mora de 0,5% (cinco décimos por cento) por dia de atraso, calculada sobre o valor da
+parcela em atraso, limitada a 10% (dez por cento) desse valor, nos termos do art. 162 da
+Lei Federal nº 14.133/2021. Ultrapassado esse limite, a Administração poderá considerar
+caracterizada a inexecução parcial ou total, convertendo a multa de mora em
+compensatória e aplicando as demais sanções cabíveis.
+27.6. As sanções previstas nas alíneas “a”, “c” e “d” do item 27.3 do presente Edital
+poderão ser aplicadas cumulativamente com a prevista na alínea “b” do mesmo item.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 30 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+27.7. A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de
+outras sanções, conforme previsto no item 27.3 do presente Edital.
+27.8. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de
+pagamento eventualmente devido pela Administração ao contratado, além da perda desse
+valor, a diferença será descontada da garantia prestada ou será cobrada judicialmente.
+27.9. A aplicação das sanções previstas no item 27.3 deste Edital não exclui, em hipótese
+alguma, a obrigação de reparação integral do dano causado à Administração Pública.
+27.10. Na aplicação da sanção prevista no item 27.3, alínea “b”, do presente Edital, será
+facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de
+sua intimação.
+27.11. Para aplicação das sanções previstas nas alíneas “c” e “d” do item 27.3 do presente
+Edital o licitante ou o contratado será intimado para, no prazo de 15 (quinze) dias úteis,
+contado da data de intimação, apresentar defesa escrita e especificar as provas que
+pretenda produzir.
+27.12. Na hipótese de deferimento de pedido de produção de novas provas ou de juntada
+de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá
+apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da
+intimação.
+27.13. Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas,
+impertinentes, desnecessárias, protelatórias ou intempestivas.
+27.14. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso
+do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei
+ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções
+aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com
+poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em
+todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica
+prévia.
+27.15. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que
+aplicou a penalidade, exigidos, cumulativamente:
+a) Reparação integral do dano causado à Administração Pública;
+b) Pagamento da multa;
+c) Transcurso do prazo mínimo de 01 (um) ano da aplicação da penalidade,
+no caso de impedimento de licitar e contratar, ou de 03 (três) anos da
+aplicação da penalidade, no caso de declaração de inidoneidade;
+d) Cumprimento das condições de reabilitação definidas no ato punitivo;
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 31 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+e) Análise jurídica prévia, com posicionamento conclusivo quanto ao
+cumprimento dos requisitos definidos neste artigo.
+27.16. A sanção pelas infrações previstas nas alíneas “h” e “l” do item 27.1 do presente
+Edital exigirá como condição de reabilitação do licitante ou contratado, a implantação ou
+aperfeiçoamento de programa de integridade pelo responsável.
+28. DOS ESCLARECIMENTOS E IMPUGNAÇÕES AO EDITAL
+28.1. Qualquer pessoa é parte legítima para requerer maiores esclarecimentos e/ou
+impugnar este Edital por irregularidade na aplicação da Lei Federal nº 14.133, de 2021,
+devendo protocolar o pedido até 03 (três) dias úteis antes da data da abertura das
+propostas.
+28.2. Os pedidos de impugnação e de esclarecimentos deverão ser formalizados por meio
+do requerimento endereçado ao Pregoeiro, no prazo estabelecido no preâmbulo deste
+Edital, EXCLUSIVAMENTE por FORMA ELETRÔNICA, no sistema adotado pelo Município
+para realização do Pregão Eletrônico: PORTAL DE COMPRAS PÚBLICAS
+(http://www.portaldecompraspublicas.com.br).
+28.3. A resposta à impugnação ou ao pedido de esclarecimento será(ão) divulgado(s) na
+plataforma do PORTAL DE COMPRAS PÚBLICAS, no prazo de até 03 (três) dias úteis,
+limitado ao último dia útil anterior à data da abertura das propostas.
+28.3.1.
+Na elaboração da resposta, o Pregoeiro será auxiliado pela Equipe de Apoio,
+e quando necessário, pelo setor técnico competente e pelo setor jurídico.
+28.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos
+no certame, salvo quando se amolda ao art. 55, § 1°, da Lei Federal n.º 14.133/2021.
+28.4.1.
+A concessão de efeito suspensivo à impugnação é medida excepcional e
+deverá ser motivada pelo Pregoeiro, nos autos do processo de licitação.
+28.5. As dúvidas a serem esclarecidas por telefone serão somente aquelas de caráter
+estritamente informal, no telefone (51) 3958-8408 ou pessoalmente na Prefeitura Municipal
+de Charqueadas, sito à Avenida Doutor José Athanásio, n.º 460, bairro Centro, sala 56, no
+Departamento Jurídico de Licitações e Contratos, de segunda à quinta-feira, das 9h às 15h
+e na sexta-feira, das 12h às 15h.
+28.6. Quaisquer alterações no Edital serão divulgadas nos mesmos meios da divulgação
+original e seguirão os mesmos prazos estabelecidos para os atos e procedimentos originais,
+exceto quando a modificação não afetar a elaboração das propostas, de acordo com o
+disposto no § 1° do art., 55 da Lei Federal n° 14.133/2021.
+28.7. As respostas às impugnações e aos esclarecimentos solicitados serão respondidas
+pelo Pregoeiro e disponibilizados aos interessados no sistema do Portal de Compras
+Públicas, sendo de responsabilidade dos licitantes, seu acompanhamento.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 32 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+29. DAS DISPOSIÇÕES GERAIS
+29.1. As atas serão geradas eletronicamente após o encerramento da sessão pública pelo
+Pregoeiro.
+29.2. Nas atas da sessão pública, deverão constar os registros dos licitantes, das
+propostas apresentadas, da análise da documentação de habilitação, das manifestações
+de intenção de interposição de recursos, e se for o caso, do respectivo julgamento dos
+recursos e do(s) vencedor(es) da licitação.
+29.3. Os demais atos licitatórios serão registrados nos autos do processo da licitação.
+29.4. O licitante deverá examinar detidamente as disposições contidas neste Edital, pois
+a apresentação da proposta o vincula de modo incondicional ao competitório.
+29.5. No julgamento da habilitação e das propostas, o Pregoeiro poderá sanar erros ou
+falhas que não alterem a substância das propostas, dos documentos e sua validade jurídica,
+mediante despacho fundamentado, registrado em Ata e acessível a todos, atribuindo-lhes
+validade e eficácia para fins de habilitação e classificação5.
+29.6. É facultado ao Pregoeiro ou a autoridade a ele superior, em qualquer fase da
+licitação, promover diligências com vistas a esclarecer ou complementar a instrução do
+processo.
+29.7. As informações, atas e relatórios pertinentes à presente licitação serão
+disponibilizados no sítio do Portal de Compras Públicas, sem prejuízo as informações
+prestadas ao Portal Nacional de Contratações Públicas (PNCP).
+29.8. O contratado deverá conceder livre acesso aos seus documentos e registros
+contábeis, referentes ao objeto da licitação, para os servidores do órgão ou entidade
+contratante e dos órgãos de controle interno e externo.
+29.9. Os proponentes intimados a prestar quaisquer esclarecimentos adicionais deverão
+fazê-lo no prazo determinado pelo Pregoeiro, sob pena de desclassificação e/ou
+inabilitação.
+29.10. O desatendimento das exigências formais não essenciais não importará no
+afastamento do proponente, desde que seja possível a aferição da sua qualificação e a
+exata compreensão da proposta.
+29.11. O proponente é responsável pela fidelidade e legitimidade das informações
+prestadas e dos documentos apresentados em qualquer fase da licitação.
+29.12. A falsidade de qualquer documento apresentado ou a inverdade das informações
+nele contidas implicará a imediata desclassificação do proponente que o tiver apresentado
+ou, caso tenha sido o vencedor, a extinção do contrato ou o cancelamento do pedido de
+compra sem prejuízo das demais sanções cabíveis.
+
+5
+
+Art. 64, § 1°da Lei Federal n.º 14.133/2021.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 33 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+29.13. Será divulgada ata da sessão pública no sistema eletrônico.
+29.14. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a
+realização do certame na data marcada, a sessão será automaticamente transferida para
+o primeiro dia útil subsequente, no mesmo horário anteriormente estabelecido, desde que
+não haja comunicação em contrário, pelo Pregoeiro.
+29.15. Todas as referências de tempo no Edital, no aviso e durante a sessão pública
+observarão o horário de Brasília - DF.
+29.16. A presente licitação poderá ser revogada pela autoridade competente, por motivo de
+conveniência e oportunidade decorrente de fato superveniente devidamente comprovado,
+ou anulada, de ofício ou mediante provocação, em caso de ilegalidade insanável,
+assegurada a prévia manifestação dos interessados, nos termos do art. 71, §§ 2º e 3º, da
+Lei Federal nº 14.133/2021, observado o disposto no art. 149 da mesma Lei.
+29.17. A homologação do resultado desta licitação não implicará direito à contratação.
+29.18. As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o interesse da
+Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+29.19. As decisões e as notificações referentes a este processo licitatório poderão ser
+comunicadas aos proponentes por qualquer outro meio de comunicação que comprove o
+recebimento ou ainda, mediante publicação.
+29.20. Os casos omissos neste Edital serão resolvidos pelo Pregoeiro, nos termos da
+legislação pertinente.
+29.21. A participação do proponente nesta licitação implica em aceitação de todos os
+termos deste Edital.
+29.22. Os licitantes assumem todos os custos de preparação e apresentação de suas
+propostas e a Administração não será, em nenhum caso, responsável por esses custos,
+independentemente da condução ou do resultado do processo licitatório.
+29.23. Os documentos de habilitação serão anexados exclusivamente pelo licitante
+convocado, após a fase de julgamento das propostas, na forma do item 12.1, não havendo
+campo para seu envio juntamente com a proposta inicial.
+29.24. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o
+dia do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de
+expediente na Administração.
+29.25. O desatendimento de exigências formais não essenciais não importará o
+afastamento do licitante, desde que seja possível o aproveitamento do ato, observados os
+princípios da isonomia e do interesse público.
+29.26. Em caso de divergência entre disposições deste Edital e de seus anexos ou demais
+peças que compõem o processo, prevalecerá as deste Edital.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 34 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+29.27. O Edital e seus Anexos estarão disponíveis, na íntegra, nos endereços eletrônicos
+da Prefeitura Municipal de Charqueadas (https://www.charqueadas.rs.gov.br), do Portal de
+Compras Públicas (http://www.portaldecompraspublicas.com.br), do Portal Nacional de
+Contratações Públicas – PNCP (https://www.gov.br/pncp) e do Licitacon Cidadão, do
+Tribunal
+de
+Contas
+do
+Estado
+–
+TCE/RS
+(https://portal.tce.rs.gov.br/aplicprod/f?p=50500:4:::NO::F50500_CD_ORGAO:63500&cs=
+1iyxkFWdqkFmBZoyOF-8ewuyfwto).
+29.28. Fica eleito o Foro da Comarca de Charqueadas para dirimir quaisquer dúvidas ou
+questões relacionadas a este Edital e aos seus Anexos.
+29.29. Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+29.29.1. ANEXO I – Modelo da Proposta;
+29.29.2. ANEXO II – Modelo de Declaração de Porte da Empresa e exclusão das
+vedações constantes do Art. 3°, § 4, da Lei Complementar n.º 123/2006;
+
+29.29.3. ANEXO III - Minuta da Ata de Registro de Preços
+29.29.4. ANEXO IV – Minuta do Contrato;
+29.29.5. ANEXO V – Estudo Técnico Preliminar (ETP); e
+29.29.6. ANEXO VI – Termo de Referência (TR).
+
+Charqueadas, 18 de dezembro de 2026.
+
+RICARDO MACHADO VARGAS
+PREFEITO MUNICIPAL
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 35 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+ANEXO I – MODELO DE PROPOSTA
+
+À PREFEITURA MUNICIPAL DE CHARQUEADAS,
+PREGÃO ELETRÔNICO N.º 022/2026,
+PROCESSO ADMINISTRATIVO N° 4062/2026,
+PROCESSO DE COMPRAS N° 044805.
+
+IDENTIFICAÇÃO DO LICITANTE
+RAZÃO SOCIAL:
+ENDEREÇO:
+CIDADE:
+
+ESTADO:
+
+CEP:
+CNPJ:
+
+INSCRIÇÃO ESTADUAL:
+
+E-MAIL:
+
+CONTATO:
+
+A empresa acima identificada, interessada na participação da presente licitação, propõe a
+esse Município a execução do objeto deste ato convocatório, de acordo com a presente
+proposta:
+ITEM
+
+ESPECIFICAÇÃO
+
+CATMAT/
+CATSER
+
+UNIDADE
+
+QUANTIDADE
+
+0001
+
+CATSER
+18422
+GRÁFICO
+IMPRESSOS/PLASTIFICAÇÃO/ACABAMENTO. SERVIÇO
+DE CONFECÇÃO DE IMPRESSOS (FOLHAS) TAMANHO A4
+21 X 29,7CM, PAPEL OFFSET BRANCO 75G, IMPRESSÃO
+1X1 (FRENTE E VERSO) NA COR PRETA. VALOR UNITÁRIO
+= SERVIÇO DE 500 IMPRESSOS. COMPRA MÍNIMA: 1
+UNIDADE.
+
+18422
+
+UNIDADE
+
+45
+
+R$
+
+R$
+
+0002
+
+(...)
+
+[___]
+
+[UNIDADE]
+
+[QTD]
+
+R$
+
+R$
+
+TOTAL GERAL
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+R$
+
+Preço global (por extenso):________________________________________________
+Validade da proposta: _________ (__________________________________) dias.
+Observação: Validade mínima da proposta é de 60 (sessenta) dias.
+
+Na proposta de preço estão incluídos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na
+execução do objeto.
+A proposta de preço apresentada compreende a integralidade dos custos para atendimento
+dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas
+normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de
+conduta vigentes.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 36 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+Charqueadas, em ______ de __________________ de ________.
+
+________________________________________________________________
+Nome completo e assinatura do(s) representante(s) legal(is) da empresa
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 37 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+ANEXO II – MODELO DE DECLARAÇÃO PORTE DA EMPRESA E EXCLUSÃO DAS
+VEDAÇÕES CONSTANTES DO ART. 3º, § 4, DA LEI COMPLEMENTAR Nº 123/2006
+
+À PREFEITURA MUNICIPAL DE CHARQUEADAS,
+PREGÃO ELETRÔNICO N.º 022/2026,
+PROCESSO ADMINISTRATIVO N° 4062/2026,
+PROCESSO DE COMPRAS N° 044805.
+
+A empresa _____________________________________________, inscrita no CNPJ nº
+___________, por intermédio de seu representante legal, o (a) Sr (a).
+______________________________, portador (a) da Carteira de Identidade n. º
+________________ e do CPF n. º ______________, DECLARA, para todos os fins e efeitos
+da Lei Federal nº 14.133/2021, sob as penalidades cabíveis, responsabilizando-se pelo
+inteiro teor desta declara, para todos os fins legais, em especial em atendimento ao art. 4º
+da Lei Federal nº 14.133/2021, que cumpre os requisitos legais para o enquadramento
+como Microempresa ou Empresa de Pequeno Porte, estando apta a usufruir o tratamento
+favorecido assegurado em lei.
+
+Declara ainda que está excluída das vedações constantes do art. 3º, § 4, da Lei
+Complementar nº 123/2006, e que se compromete a promover a regularização de
+eventuais defeitos ou restrições existentes na documentação exigida para efeito de
+regularidade fiscal, caso seja declarada vencedora do certame.
+
+Declara, por fim, que está plenamente ciente do teor e da extensão desta Declaração, bem
+como detém plenos poderes e informações para firmá-la.
+
+Charqueadas, em ______ de __________________ de ________.
+
+________________________________________________________________
+Nome completo e assinatura do(s) representante(s) legal(is) da empresa
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 38 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+ANEXO III – MINUTA DA ATA DE REGISTRO DE PREÇOS
+
+ATA DE REGISTRO DE PREÇOS N.º ______/2026
+PREGÃO ELETRÔNICO N.º 022/2026
+PROCESSO ADMINISTRATIVO N.º 4062/2026
+
+ATA DE REGISTRO DE PREÇOS N° XXX/2026 QUE
+FAZEM ENTRE SI, O MUNICÍPIO DE CHARQUEADAS,
+E A EMPRESA XXXXXXX PARA O FORNECIMENTO DE
+MATERIAL GRÁFICO (IMPRESSOS EM GERAL).
+
+PREÂMBULO
+O MUNICÍPIO DE CHARQUEADAS, inscrito no CNPJ sob o n° 88.743.604/0001-79, com
+sede na Avenida Doutor José Athanásio, n.º 460, bairro Centro, no município de
+Charqueadas, no Estado do Rio Grande do Sul, CEP 96.745-000, neste ato representado
+pelo(a) Sr. Ricardo Machado Vargas, Prefeito Municipal, doravante denominado
+CONTRATANTE, e o(a) _____________________________, inscrita no CNPJ sob o n.º
+________________, com sede a ____________________, nº ___, no bairro
+________________, no município de __________, no Estado de ______________,
+doravante designado FORNECEDOR, em observância às disposições da Lei Federal nº
+14.133, de 1º de abril de 2021, e demais legislação aplicável, resolvem celebrar o presente
+Ata de Registro de Preços, decorrente do Pregão Eletrônico n.º 022/2026 para Sistema
+de Registro de Preços (SRP), mediante as cláusulas e condições a seguir enunciadas.
+1. CLÁUSULA PRIMEIRA - OBJETO
+1.1. O objeto do presente instrumento é a contratação de empresa para fornecimento
+de serviço de material gráfico e visual, mediante condições e especificações
+estabelecidas no Termo de Referência (TR), baseado no Processo de Compras n.º
+044805, bem como, a descrição, marcas e preços constantes na Proposta Readequada do
+FORNECEDOR, parte integrante do Pregão Eletrônico n° 022/2026 para Sistema de
+Registro de Preços (SRP).
+2. CLÁUSULA SEGUNDA – DO PREÇO REGISTRADO
+2.1. Pela execução dos serviços, objeto do presente, fica registrado, em moeda corrente
+nacional, o valor máximo de R$ XXX.XXX,XX (valor por extenso, em reais).
+2.1.1.
+O preço registrado, as especificações do objeto, a quantidade e as demais
+condições ofertadas na(s) proposta(s) são as que constam no Anexo Único desta Ata.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 39 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+2.1.2.
+Estão incluídos no valor todos os tributos (impostos, taxas, emolumentos,
+contribuições fiscais e parafiscais), fornecimento de mão de obra especializada, leis
+sociais, administração, lucros, equipamentos e ferramental, transporte de material e de
+pessoal e qualquer despesa, acessória e/ou necessária, não especificada no Edital.
+2.1.3.
+A existência de preços registrados implicará compromisso de fornecimento
+nas condições estabelecidas, mas não obrigará a Administração a contratar.
+3. CLÁUSULA TERCEIRA – ÓRGÃO GERENCIADOR DA PRESENTE ATA
+3.1. O gerenciamento deste instrumento caberá ao MUNICÍPIO DE CHARQUEADAS,
+por intermédio da Comissão de Contratação – Departamento Municipal de Licitações e
+Contratos.
+3.2. Poderão fazer uso da Ata de Registro de Preços, todos os Órgãos que compõem a
+estrutura administrativa do Município de Charqueadas.
+4. CLÁUSULA QUARTA – DA ADESÃO À ATA DE REGISTRO DE PREÇOS (ARP)
+4.1.
+
+Não será admitida a adesão a Ata de Registro de Preços decorrente desta licitação.
+5. CLÁUSULA QUINTA – VALIDADE E PRAZOS DA ATA
+
+5.1. A validade da Ata de Registro de Preços será de 12 (doze) meses, contado a partir
+da assinatura.
+5.2. Os contratos decorrentes da ata de registro de preços terão sua vigência
+estabelecida no próprio instrumento contratual e observará no momento da contratação e
+a cada exercício financeiro a disponibilidade de créditos orçamentários, bem como a
+previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro.
+5.3. Na formalização do contrato ou do instrumento substituto deverá haver a indicação
+da disponibilidade dos créditos orçamentários respectivos.
+5.4. O licitante mais bem classificado terá o prazo de 05 (cinco) dias úteis, contados da
+data da sua convocação, para assinar eletronicamente a Ata de Registro de Preços, sob
+pena de decadência do direito, sem prejuízo das sanções previstas na Lei Federal nº
+14.133/2021.
+5.5.
+A Ata de Registro de Preços será enviada para o e-mail cadastrado pelo licitante,
+em nome de seu representante legal, na proposta readequada.
+6. CLÁUSULA SEXTA – DA FORMALIZAÇÃO DA CONTRATAÇÃO
+6.1. A contratação será formalizada pelo órgão ou pela entidade interessada por
+intermédio de instrumento contratual, emissão de nota de empenho de despesa,
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 40 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+autorização de compra ou outro instrumento hábil, conforme o art. 95 da Lei Federal nº
+14.133/2021.
+6.1.1. O instrumento contratual deverá ser assinado no prazo de validade da Ata de
+Registro de Preços.
+6.1.1.1.
+O FORNECEDOR deverá assinar eletronicamente o contrato no
+prazo de 05 (cinco) dias úteis, a contar do recebimento da convocação, sob
+pena de aplicação das sanções pertinentes, podendo ser prorrogado, a critério
+da Administração, por igual período.
+6.1.2. A nota de empenho de despesa, a autorização de compra ou outro
+instrumento hábil, quando utilizado, deverá ser enviado ao FORNECEDOR, até o
+último dia de validade da Ata de Registro de Preços, para o e-mail informado pelo
+mesmo na sua proposta.
+6.1.2.1.
+A nota de empenho será enviada ao e-mail do FORNECEDOR
+que está cadastrado nos sistemas do Município de Charqueadas e o que foi
+informado na proposta da licitação.
+6.1.2.1.1.
+O FORNECEDOR é responsável por garantir as
+condições necessárias para recebimento por meio eletrônico da(s)
+Nota(s) de Empenho e documentos equivalentes, atualizando seu
+endereço eletrônico sempre que necessário junto ao Município de
+Charqueadas.
+6.1.3. O contrato decorrente da Ata de Registro de Preços terá sua vigência
+estabelecida no próprio instrumento contratual e observará no momento da
+contratação e a cada exercício financeiro a disponibilidade de créditos
+orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 01
+(um) exercício financeiro.
+6.1.4. Na formalização do contrato ou do instrumento substituto deverá haver a
+indicação da disponibilidade dos créditos orçamentários respectivos.
+6.1.5. Os contratos decorrentes do sistema de registro de preços poderão ser
+alterados, observado o art. 124 da Lei Federal nº 14.133/2021.
+7. CLÁUSULA SÉTIMA – DA SUBCONTRATAÇÃO
+7.1.
+
+Não será admitida a subcontratação do objeto contratual.
+8. CLÁUSULA OITAVA – DO REEQUILÍBRIO DE PREÇOS
+
+8.1. O pedido de reequilíbrio econômico-financeiro, devidamente instruído com provas
+que evidenciem a necessidade do realinhamento de preço, deverá ser protocolado junto ao
+fiscal do contrato, que o encaminhará ao Departamento Municipal de Licitações e
+Contratos, com identificação do instrumento a que se refere.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 41 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+8.2. Quaisquer tributos ou encargos legais criados, alterados ou extintos, bem como a
+superveniência de disposições legais, quando ocorridas após a data de apresentação da
+proposta, de comprovada repercussão nos preços contratados, implicarão a revisão destes
+para mais ou menos, conforme o caso. A alteração dos preços registrados retroagirá à data
+em que entrou em vigência a norma que criou, alterou ou extinguiu os tributos ou encargos
+legais.
+8.3. O prazo máximo de resposta da Administração Pública quanto ao pedido de
+reequilíbrio de preços será de 30 (trinta) dias, podendo ser prorrogado por igual período.
+8.4. De posse do pedido de realinhamento ou de alteração de preços registrados, o
+pedido será encaminhado ao Departamento de Compras que fará ampla pesquisa de
+mercado, para constatar a ocorrência dos fatores que afetaram a política dos preços
+registrados; e após, o Departamento de Licitações e Contratos consultará os demais
+fornecedores ou prestadores de serviços pela ordem de classificação, se aceitarão assumir
+a Ata de Registro de Preços pelas condições iniciais.
+8.5. Se os fornecedores ou prestadores de serviços remanescentes aceitarem as
+condições iniciais, o Departamento de Licitações e Contratos informará o detentor da ata e
+poderá decidir manter o vínculo ou pedir sua liberação.
+8.6. Na hipótese de o detentor da Ata pedir a liberação, o Departamento de Licitações e
+Contratos convocará os fornecedores ou prestadores de serviço remanescente para
+celebrarem a nova Ata de Registro de Preços.
+8.7. Se os fornecedores ou prestadores de serviços não aceitarem assumir a Ata de
+Registro de Preços nas condições iniciais e após pesquisa de mercado, o Prefeito
+Municipal, ouvida a Secretaria responsável pela contratação decidirá pela concessão ou
+não do realinhamento ou da alteração dos preços da ata, comunicando o detentor no prazo
+a que se refere o item 8.3.
+8.8. Havendo a negativa do realinhamento na hipótese do parágrafo anterior, o detentor
+poderá solicitar a sua liberação, com o cancelamento do respectivo registro na Ata de
+Registro de Preços.
+8.9. Os preços registrados também poderão ser revistos em decorrência de eventual
+redução dos preços praticados no mercado ou de fato que eleve o custo dos serviços ou
+bens registrados, cabendo ao Setor de Licitações promover as negociações junto aos
+fornecedores.
+8.10. Na hipótese de a DETENTORA DA ATA solicitar alteração de preço(s), terá que
+requerer justificadamente, apresentando documento(s) que comprove(m) sua procedência,
+tais como: lista de preços de fabricantes, matérias-primas, transporte, nota fiscal de
+compras ou documentos similares referentes à data da apresentação da proposta e à data
+em que ocorreu o desequilíbrio econômico-financeiro do pactuado.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 42 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+8.11. Ressalvada a revisão prevista no item 8.2, somente será concedido reequilíbrio
+econômico-financeiro do preço registrado se configurada e comprovada a hipótese prevista
+no art.124, II, “d”, da Lei n. 14.133/20216.
+8.12. Não será apreciado o pedido de realinhamento de preços que não vier
+acompanhado de provas do desequilíbrio sofrido com notas com preços da época
+do preço adjudicado e com as notas atuais.
+9. CLÁUSULA NONA – DA EXECUÇÃO DO OBJETO
+9.1. A CONTRATADA deverá executar o objeto contratado conforme solicitação da
+CONTRATANTE, nos termos prescritos no Termo de Referência, obedecendo-se ainda os
+seguintes preceitos:
+9.1.1.
+O responsável pelo recebimento do objeto deverá atestar a qualidade e
+quantidade dos produtos ou serviços, devendo rejeitar qualquer objeto que esteja em
+desacordo com o especificado no Termo de Referência.
+9.1.2.
+Os ensaios, os testes e as demais provas para aferição da boa execução do
+objeto, exigidos por normas técnicas oficiais correrão por conta do contratado.
+9.1.3.
+Os produtos ou serviços rejeitados, quando em desacordo com as
+especificações constantes no Termo de Referência e na proposta, deverão ser
+substituídos/refeitos no prazo estabelecido no próprio Termo de Referência, a contar da
+notificação da contratada, as suas custas, sem prejuízo da aplicação das penalidades.
+9.1.4.
+O fornecimento dos produtos inclui a entrega, carga e descarga dos materiais,
+com mão de obra compatível sob responsabilidade do fornecedor, bem como as demais
+despesas decorrentes como custos com tributos, encargos financeiros, entre outros que
+vierem a existir.
+9.2. Além das obrigações gerais acima descritas, o FORNECEDOR deverá observar as
+responsabilidades previstas no Termo de Referência.
+10. CLÁUSULA DÉCIMA – CONDIÇÕES DE PAGAMENTO
+10.1. O pagamento será realizado conforme ordem cronológica de pagamentos do
+Município em até 30 (trinta) dias contados após a emissão e protocolo da Nota Fiscal, com
+o aceite do fiscal, observadas as condições de recebimento provisório ou definitivo.
+
+Art. 124. Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes
+casos:
+II - por acordo entre as partes:
+(...)
+d) para restabelecer o equilíbrio econômico-financeiro inicial do contrato em caso de força maior, caso fortuito
+ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis,
+que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição
+objetiva de risco estabelecida no contrato.
+6
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 43 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+10.2. Ocorrendo atraso no pagamento, os valores serão corrigidos monetariamente pelo
+índice IPCA-E 7 do período, ou outro índice que vier a substituí-lo, e a Administração
+compensará a contratada com juros de 0,5% ao mês, pro-rata.
+10.3. A nota fiscal deverá vir acompanhada de relatório dos serviços/produtos
+prestados/executados e fornecidos.
+10.4. Na emissão da Nota Fiscal deverá ser informado o n° da Ordem de Compras (ou da
+Nota de Empenho) e a Autorização de Fornecimento correspondente.
+10.5. Nenhum pagamento será efetuado à CONTRATADA enquanto pendente de
+liquidação qualquer obrigação que lhe for imposta, em virtude de penalidade contratual
+(multa) ou em razão de inadimplência referente à execução do objeto contratual, sem que
+isso gere direito ao pleito de reajustamento de preços ou à correção monetária.
+10.6. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade
+e quantidade, a parcela incontroversa deverá ser liberada no prazo previsto para
+pagamento.
+10.7. Considera-se ocorrido o recebimento da Nota Fiscal ou Fatura no momento em que
+o órgão contratante atestar a entrega do objeto / ou a execução do serviço.
+10.8. No dever de pagamento pela Administração, será observada a ordem cronológica
+para cada fonte diferenciada de recursos.
+10.9. A ordem cronológica referida somente poderá ser alterada, mediante prévia
+justificativa da autoridade competente e posterior comunicação ao órgão de controle interno
+da Administração e ao Tribunal de Contas competente, exclusivamente nas seguintes
+situações:
+a) Grave perturbação da ordem, situação de emergência ou calamidade
+pública;
+b) Pagamento a microempresa, empresa de pequeno porte, agricultor
+familiar, produtor rural pessoa física, microempreendedor individual e
+sociedade cooperativa, desde que demonstrado o risco de
+descontinuidade do cumprimento do objeto do contrato;
+c) Pagamento de serviços necessários ao funcionamento dos sistemas
+estruturantes, desde que demonstrado o risco de descontinuidade do
+cumprimento do objeto do contrato;
+d) Pagamento de direitos oriundos de contratos em caso de falência,
+recuperação judicial ou dissolução da empresa contratada;
+e) Pagamento de contrato cujo objeto seja imprescindível para assegurar a
+integridade do patrimônio público ou para manter o funcionamento das
+atividades finalísticas do órgão ou entidade, quando demonstrado o risco
+
+7
+
+Acórdão TCU n° 1.931/2004 - Plenário. Recurso Extraordinário (RE) 870947
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 44 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+de descontinuidade da prestação de serviço público de relevância ou o
+cumprimento da missão institucional.
+10.10. Não será permitido pagamento antecipado, parcial, total, relativo a parcelas
+contratuais vinculadas ao fornecimento de bens, à execução de obras ou à prestação de
+serviços.
+10.11. O Fiscal do Contrato será o responsável pela certificação das Notas Fiscais, cabendo
+ao gestor do contrato liberá-las para pagamento, quando cumpridas, pela licitante
+vencedora, todas as condições pactuadas.
+11. CLÁUSULA DÉCIMA PRIMEIRA – DAS OBRIGAÇÕES DO CONTRATANTE
+11.1. O CONTRATANTE da Ata disponibilizará ao FORNECEDOR a Ata de Registro de
+Preços firmada pelas partes.
+11.2. São obrigações do órgão gerenciador:
+11.2.1. Atender às solicitações de esclarecimentos do FORNECEDOR;
+11.2.2. Cumprir e exigir o cumprimento das obrigações desta Ata de Registro de
+Preços, assim como das demais disposições pertinentes;
+11.2.3. Orientar as secretarias municipais e as entidades demandantes quanto às
+dúvidas encaminhadas;
+11.2.4. Instruir o processo para fins de aplicação das penalidades previstas nesta Ata
+de Registro de Preços ao FORNECEDOR.
+11.3. São obrigações das secretarias municipais ou da entidade demandante:
+11.3.1. Inspecionar a execução do fornecimento e a qualificação do objeto entregue,
+conforme especificações do instrumento convocatório;
+11.3.2. Inspecionar, periodicamente, os locais de acondicionamento do objeto
+fornecido para verificar, em especial, o cumprimento das rotinas estabelecidas e das
+solicitações de providências.
+11.3.3. Notificar o FORNECEDOR, por escrito, sobre imperfeições, falhas ou
+irregularidades constatadas no fornecimento do objeto, para que sejam adotadas as
+medidas corretivas necessárias;
+11.3.4. Inspecionar a execução do fornecimento e a qualificação do objeto entregue,
+conforme especificações do instrumento convocatório;
+11.3.5. Em caso de descumprimento por parte do FORNECEDOR, o órgão ou a
+entidade demandante deverá encaminhar ao órgão gerenciador, por meio de
+documento formal ou processo no sistema e-Cidade, relato das dificuldades
+enfrentadas, bem como cópia da notificação de que trata o item 11.3.3 e demais
+documentos pertinentes.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 45 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+11.4. Explicitamente emitir decisão sobre todas as solicitações e reclamações
+relacionadas à contratação, ressalvados os requerimentos manifestamente impertinentes,
+meramente protelatórios ou de nenhum interesse para a boa execução do ajuste.
+12. CLÁUSULA DÉCIMA SEGUNDA – DAS OBRIGAÇÕES DO FORNECEDOR
+12.1. São obrigações do ao FORNECEDOR:
+12.1.1. Fornecer e manter atualizado e-mail e telefone para
+encaminhamento da nota de empenho ou da autorização de compra.
+
+contato
+
+e
+
+12.1.2. Submeter-se à fiscalização do órgão responsável pelo recebimento do objeto
+registrado, acatando Ata de Registro de Preços prontamente as exigências e
+observações da fiscalização do órgão municipal competente.
+12.1.3. Cumprir os prazos e obrigações estabelecidos neste instrumento, no Edital e
+Termo de Referência.
+12.1.4. Assumir responsabilidades
+fornecimento dos materiais.
+
+legais,
+
+administrativas
+
+e
+
+técnicas
+
+pelo
+
+12.1.5. Pagar todos os tributos devidos, referentes à execução da Ata.
+12.1.6. Responsabilizar-se, civil e/ou criminalmente, por todos os atos e omissões
+que seus empregados, direta ou indiretamente, cometerem na área de fornecimento
+do objeto registrado, indenizando, se for o caso, a parte prejudicada.
+12.1.7. Providenciar as autorizações que se fizerem necessárias às atividades do
+fornecimento, junto aos órgãos competentes.
+12.1.8. Consultar o órgão fiscalizador, com antecedência, quando houver
+necessidade de verificação de qualquer situação, a fim de não causar transtorno ou
+atraso quando da entrega do objeto.
+12.1.9. Prestar toda assistência para o perfeito andamento do fornecimento do objeto.
+12.1.10.
+fornecido.
+
+Responsabilizar-se pela quantificação e qualificação do objeto a ser
+
+12.1.11.
+Observar o prazo de validade do produto a ser fornecido quando sua
+especificação assim o requerer.
+12.1.12.
+Fornecer o objeto dentro do melhor padrão técnico aplicável no intuito
+de sua perfeita execução e em atendimento às disposições deste instrumento, às
+especificações do CONTRATANTE, ao Edital e ao processo licitatório, documentos
+estes que integram o presente, desde que não conflitem com as suas disposições,
+sendo que as do CONTRATANTE prevalecerão sobre as do FORNECEDOR.
+12.1.13.
+Informar imediatamente ao Departamento Municipal de Licitações e
+Contratos, qualquer ocorrência relevante que implique em mudanças na Ata de
+Registro de Preços.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 46 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+12.1.14.
+Substituir, às suas expensas, no total ou em parte, o objeto em que se
+verificar vícios, defeitos ou incorreções que porventura não tenham sido identificados
+no período de testes.
+12.1.15.
+Responsabilizar-se pelos danos causados ao patrimônio que
+porventura venham a ser ocasionados pelo uso dos produtos fornecidos, confirmados
+por laudo técnico, assumindo integralmente o ônus pelo conserto do equipamento
+danificado ou a substituição por equipamento similar ou superior.
+12.1.16.
+A Nota Fiscal / Fatura deverá estar obrigatoriamente atestada pelo
+órgão demandante dos bens.
+12.1.17.
+Responsabilizar-se pelo cumprimento de todas as obrigações
+trabalhistas, previdenciárias, fiscais, comerciais e as demais previstas em legislação
+específica, cuja inadimplência não transfere a responsabilidade ao contratante e não
+poderá onerar o objeto do contrato.
+12.1.18.
+Guardar sigilo sobre todas as informações obtidas em decorrência do
+cumprimento do contrato.
+13. CLÁUSULA DÉCIMA TERCEIRA – DA FISCALIZAÇÃO DA ATA
+13.1. A fiscalização quanto à obediência à Ata de Registro de Preços, da entrega e do
+objeto será exercida através de responsável designado conforme Portaria específica.
+13.2. A fiscalização de que trata o item anterior não isenta o FORNECEDOR das
+responsabilidades estabelecidas na presente Ata.
+13.3. O fiscalizador deverá observar e fazer cumprir as legislações pertinentes e relativas
+à matéria.
+14. CLÁUSULA DÉCIMA QUARTA – DA AUTORIZAÇÃO PARA CONTRATAÇÃO DE
+BENS OU SERVIÇOS COM PREÇOS REGISTRADOS
+14.1. Os bens ou serviços da presente Ata de Sistema de Registro de Preços serão
+autorizados pelas secretarias municipais, sujeitando-se a análise da Secretaria Municipal
+da Fazenda e Gabinete do Prefeito.
+15. CLÁUSULA DÉCIMA QUINTA – DAS SANÇÕES ADMINISTRATIVAS
+15.1. O licitante ou o contratado será responsabilizado administrativamente pelas
+seguintes infrações:
+a) Dar causa à inexecução parcial do contrato;
+b) Dar causa à inexecução parcial do contrato que cause grave dano à
+Administração, ao funcionamento dos serviços públicos ou ao interesse
+coletivo;
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 47 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+c) Dar causa à inexecução total do contrato;
+d) Deixar de entregar a documentação exigida para o certame;
+e) Não manter a proposta, salvo em decorrência de fato superveniente
+devidamente justificado;
+f)
+
+Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua
+proposta;
+
+g) Ensejar o retardamento da execução ou da entrega do objeto da licitação
+sem motivo justificado;
+h) Apresentar declaração ou documentação falsa exigida para o certame
+ou prestar declaração falsa durante a licitação ou a execução do
+contrato;
+i)
+
+Fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+
+j)
+
+Comportar-se de modo inidôneo ou cometer fraude de qualquer
+natureza;
+
+k) Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+l)
+
+Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto
+de 2013.
+
+15.2. Serão consideradas circunstâncias agravantes às previstas no artigo 106 do Decreto
+Municipal n.º 3926/2023.
+15.3. Serão aplicadas ao responsável pelas infrações administrativas previstas no item
+15.1 desta Ata as seguintes sanções:
+a) Advertência;
+b) Multa de, no mínimo, 0,5% (cinco décimo por cento) e máximo de 30%
+(trinta por cento) do valor do objeto licitado ou contratado;
+c) Impedimento de licitar e contratar no âmbito da Administração Pública
+direta e indireta do ente federativo que tiver aplicado a sanção, pelo
+prazo máximo de 03 (três) anos;
+d) Declaração de inidoneidade para licitar ou contratar no âmbito da
+Administração Pública direta ou indireta de todos os entes federativos,
+pelo prazo mínimo de 03 (três) anos e máximo de 06 (seis) anos.
+15.4. A sanção de advertência será aplicada exclusivamente pela infração da alínea “a” do
+item 15.1, quando não se justificar a imposição de penalidade mais grave; o impedimento
+de licitar e contratar, pelas infrações das alíneas “b” a “g” do mesmo item, quando não se
+justificar a imposição de penalidade mais grave; e a declaração de inidoneidade, pelas
+infrações das alíneas “h” a “l”, bem como pelas das alíneas “b” a “g” que justifiquem
+penalidade mais grave, nos termos do art. 156, §§ 2º, 4º e 5º, da Lei Federal nº 14.133/2021.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 48 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+15.5. O atraso injustificado na execução do objeto sujeitará a CONTRATADA à multa de
+mora de 0,5% (cinco décimos por cento) por dia de atraso, calculada sobre o valor da
+parcela em atraso, limitada a 10% (dez por cento) desse valor, nos termos do art. 162 da
+Lei Federal nº 14.133/2021. Ultrapassado esse limite, a Administração poderá considerar
+caracterizada a inexecução parcial ou total, convertendo a multa de mora em
+compensatória e aplicando as demais sanções cabíveis.
+15.6. As sanções previstas nas alíneas “a”, “c” e “d” do item 15.3 da presente Ata poderão
+ser aplicadas cumulativamente com a prevista na alínea “b” do mesmo item.
+15.7. A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de
+outras sanções, conforme previsto no item 15.3 da presente Ata.
+15.8. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de
+pagamento eventualmente devido pela Administração ao contratado, além da perda desse
+valor, a diferença será descontada da garantia prestada ou será cobrada judicialmente.
+15.9. A aplicação das sanções previstas no item 15.3 da presente Ata não exclui, em
+hipótese alguma, a obrigação de reparação integral do dano causado à Administração
+Pública.
+15.10. Na aplicação da sanção prevista no item 15.3, alínea “b”, da presente Ata, será
+facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data de
+sua intimação.
+15.11. Para aplicação das sanções previstas nas alíneas “c” e “d” do item 15.3, da presente
+Ata, o licitante ou o contratado será intimado para, no prazo de 15 (quinze) dias úteis,
+contado da data de intimação, apresentar defesa escrita e especificar as provas que
+pretenda produzir.
+15.12. Na hipótese de deferimento de pedido de produção de novas provas ou de juntada
+de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá
+apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da
+intimação.
+15.13. Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas,
+impertinentes, desnecessárias, protelatórias ou intempestivas.
+15.14. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso
+do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei
+ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções
+aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com
+poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em
+todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica
+prévia.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 49 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+15.15. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que
+aplicou a penalidade, exigidos, cumulativamente:
+a) Reparação integral do dano causado à Administração Pública;
+b) Pagamento da multa;
+c) Transcurso do prazo mínimo de 01 (um) ano da aplicação da penalidade,
+no caso de impedimento de licitar e contratar, ou de 03 (três) anos da
+aplicação da penalidade, no caso de declaração de inidoneidade;
+d) Cumprimento das condições de reabilitação definidas no ato punitivo;
+e) Análise jurídica prévia, com posicionamento conclusivo quanto ao
+cumprimento dos requisitos definidos neste artigo.
+15.16. As penalidades pecuniárias serão aplicadas sem prejuízo das demais sanções
+previstas ou penais previstas na Lei Federal n° 14.133, de 2021.
+16. CLÁUSULA DÉCIMA SEXTA – DAS CONDIÇÕES GERAIS
+16.1. As condições gerais do fornecimento, tais como os prazos para entrega e
+recebimento do objeto, as obrigações da Administração e do fornecedor registrado,
+penalidades e demais condições do ajuste, encontram-se definidos no Edital e seus
+Anexos.
+16.2. Os contratos decorrentes desta Ata poderão ser alterados nos termos do art. 124 da
+Lei Federal nº 14.133, de 2021, observados os limites do art. 125, vedado o acréscimo dos
+quantitativos registrados nesta Ata.
+17. CLÁUSULA DÉCIMA SÉTIMA – DO FORO
+17.1. Fica eleito o Foro da cidade de Charqueadas, para dirimir eventuais dúvidas e/ou
+conflitos gerados pela presente Ata e pelo futuro Contrato, com renúncia a quaisquer outros
+por mais privilegiados que possam ser.
+17.2. Para firmeza e validade do pactuado, a presente Ata foi lavrada em 02 (duas) vias
+de igual teor, que depois de lida e achada em ordem, foi assinada pelas partes.
+Charqueadas, __ de ___________________ de 2026.
+
+RICARDO MACHADO VARGAS
+PREFEITO MUNICIPAL
+CONTRATANTE
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 50 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+NOME DA EMPRESA
+CNPJ: XX.XXX.XXX/XXXX-XX
+FORNECEDOR
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 51 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+ANEXO ÚNICO – MINUTA DA ATA DE REGISTRO DE PREÇOS N.º XXX/2026
+ITEM
+
+ESPECIFICAÇÃO
+
+CATMAT
+/CATSER
+
+UNIDADE
+
+QUANTIDADE
+
+VALOR
+UNITÁRIO
+
+0001
+
+CATSER
+18422
+GRÁFICO
+IMPRESSOS/PLASTIFICAÇÃO/ACABAMENTO. SERVIÇO DE
+CONFECÇÃO DE IMPRESSOS (FOLHAS) TAMANHO A4 21 X
+29,7CM, PAPEL OFFSET BRANCO 75G, IMPRESSÃO 1X1
+(FRENTE E VERSO) NA COR PRETA. VALOR UNITÁRIO =
+SERVIÇO DE 500 IMPRESSOS. COMPRA MÍNIMA: 1 UNIDADE.
+
+18422
+
+UNIDADE
+
+45
+
+R$
+
+R$
+
+0002
+
+CATSER 613051 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL OFFSET; TIPO: BLOCO 100 FOLHAS; GRAMATURA: 90
+G/M2; 297 X 420 MM; COR: 4/4; CONFORME MODELO DO
+ÓRGÃO; CAPA: PAPEL COUCHÊ LISO 230 G/M2;
+ACABAMENTO: COLADO. COMPRA MÍNIMA: 1 UNIDADE.
+
+613051
+
+UNIDADE
+
+1230
+
+R$
+
+R$
+
+0003
+
+CATSER 471784 - CARTÃO IDENTIFICAÇÃO. MATERIAL:
+PAPEL COUCHÊ FOSCO; 105 X 148 MM; IMPRESSÃO 4/0
+CORES; GRAMATURA: 250 G/M2; 2 FUROS SUPERIORES E
+CORDÃO DE NYLON. COMPRA MÍNIMA: 10 UNIDADES.
+
+471784
+
+UNIDADE
+
+3400
+
+R$
+
+R$
+
+0004
+
+CATSER 485751 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL COUCHÊ; TIPO: FOLDER; GRAMATURA: 180 G/M2; 297
+X 210 MM; 2 DOBRAS. COMPRA MÍNIMA: 1 UNIDADE.
+
+485751
+
+UNIDADE
+
+33057
+
+R$
+
+R$
+
+0005
+
+CATSER 471405 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL COUCHÊ; TIPO: FOLDER; GRAMATURA: 170 G/M2; 297
+X 210 MM; 1 DOBRA. COMPRA MÍNIMA: 1 UNIDADE.
+
+471405
+
+UNIDADE
+
+28280
+
+R$
+
+R$
+
+0006
+
+CATSER 471787 - FOLHETO NÃO TÉCNICO. MATERIAL:
+PAPEL COUCHÊ; TIPO: FLYER; MEDIDA: 15 X 21 CM;
+IMPRESSÃO 4/0; CONFORME MODELO DO ÓRGÃO. COMPRA
+MÍNIMA: 1 UNIDADE.
+
+471787
+
+UNIDADE
+
+6165
+
+R$
+
+R$
+
+0007
+
+CATSER 292063 - FOLHETO NÃO TÉCNICO. MATERIAL:
+PAPEL COUCHÊ LISO COM BRILHO; MEDIDA: 15 X 21 CM;
+GRAMATURA: 120 G/M2; IMPRESSÃO 4/4 CORES. COMPRA
+MÍNIMA: 1 UNIDADE.
+
+292063
+
+UNIDADE
+
+7165
+
+R$
+
+R$
+
+0008
+
+CATSER 18570 - CONFECÇÃO PASTA/ARQUIVO/PROCESSO.
+SERVIÇO DE CONFECÇÃO DE 2000 PASTAS PARA
+PROCESSOS EM PAPEL COUCHÊ FOSCO 250G, COM
+VERNIZ EM UM DOS LADOS OU PLASTIFICADO, ABERTA 54
+X 32,5CM, APÓS 4 DOBRAS 23 X 32,5CM; DOIS FUROS Ø
+0,5CM CENTRALIZADOS; JANELA FRONTAL 11 X 3,5CM
+CENTRALIZADA NA LARGURA A 21CM DO TOPO; COR 1X0
+(AZUL) COM PARTES MAIS ESCURAS E MAIS CLARAS,
+IMPRESSÃO FRONTAL EM BRANCO E AZUL MAIS ESCURO.
+VALOR UNITÁRIO = SERVIÇO DE 2000 PASTAS. COMPRA
+MÍNIMA: 1 UNIDADE.
+
+18570
+
+UNIDADE
+
+13
+
+R$
+
+R$
+
+0009
+
+CATSER 480457 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL COUCHÊ MATTE; TIPO: REVISTA; GRAMATURA: 90
+G/M2; 135 X 195 MM; COR: 4/4; DIVULGAÇÃO INSTITUCIONAL;
+12 PÁGINAS; CAPA: PAPEL COUCHÊ 90 G/M2 4/4 CORES.
+COMPRA MÍNIMA: 1 UNIDADE.
+
+480457
+
+UNIDADE
+
+3060
+
+R$
+
+R$
+
+0010
+
+CATSER 450740 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL OFSETE; TIPO: CARTILHA; 297 X 210 MM; COR: 4/4;
+CAPA 240G, MIOLO 150G, CONFORME MODELO; MATERIAL
+GRÁFICO PARA DIVULGAÇÃO; 16 PÁGINAS; ACABAMENTO:
+GRAMPEADO OU COLADO. COMPRA MÍNIMA: 1 UNIDADE.
+
+450740
+
+UNIDADE
+
+5160
+
+R$
+
+R$
+
+0011
+
+CATSER 480393 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL COUCHÊ; TIPO: REVISTA; GRAMATURA: 90 G/M2; 270
+X 195 MM; COR: 4/4; DIVULGAÇÃO INSTITUCIONAL; 24
+PÁGINAS; CAPA: PAPEL COUCHÊ 170 G/M2 4/4 CORES.
+COMPRA MÍNIMA: 1 UNIDADE.
+
+480393
+
+UNIDADE
+
+7060
+
+R$
+
+R$
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+VALOR
+TOTAL
+
+Página 52 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+0012
+
+CATSER 415854 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL COUCHÊ FOSCO; TIPO: BOLETIM INFORMATIVO;
+GRAMATURA: 90 G/M2; 210 X 197 MM; COR: 4/4; CONFORME
+MODELO DO ÓRGÃO; 8 PÁGINAS. COMPRA MÍNIMA: 1
+UNIDADE.
+
+415854
+
+UNIDADE
+
+7210
+
+R$
+
+R$
+
+0013
+
+CATSER 483958 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL OFSETE; TIPO: FOLDER; GRAMATURA: 90 G/M2; 210
+X 145 MM; COR: 4/4; IMPRESSÃO FRENTE/VERSO,
+CONFORME MODELO; APLICAÇÃO: SEÇÃO ELEITORAL.
+COMPRA MÍNIMA: 1 UNIDADE.
+
+483958
+
+UNIDADE
+
+3310
+
+R$
+
+R$
+
+0014
+
+CATSER 605448 - IMPRESSO PADRONIZADO. MATERIAL:
+FILIGRANADO; TIPO: CERTIFICADO; GRAMATURA: 120 G/M2;
+297 X 210 MM; APLICAÇÃO: EMISSÃO DE CERTIDÃO;
+IMPRESSÃO COLORIDA. COMPRA MÍNIMA: 10 UNIDADES.
+
+605448
+
+UNIDADE
+
+1602
+
+R$
+
+R$
+
+0015
+
+CATSER 307120 - FAIXA DIVULGAÇÃO DE EVENTOS.
+MATERIAL: LONA COM ACABAMENTO COM ILHÓS, BASTÃO
+E BAINHA; 2 M X 1 M; POLICROMIA; PARA DIVULGAÇÃO DE
+INFORMAÇÕES; IMPRESSÃO DIGITAL. VALOR MÍNIMO 1 M²
+DE FAIXA. COMPRA MÍNIMA: 1 UNIDADE.
+
+307120
+
+METRO
+QUADRADO
+
+1212
+
+R$
+
+R$
+
+0016
+
+CATSER
+5452
+CONFECÇÃO
+DE
+PLACAS/QUADROS/DISTINTIVOS/ARTEFATOS
+DE
+ACRÍLICO/METAL/LAMINADO/PVC.
+SERVIÇO
+DE
+CONFECÇÃO DE PLACAS DE IDENTIFICAÇÃO EM
+POLIESTIRENO 15X25, 2 MM, IMPRESSÃO EM DUAS CORES,
+INSTALAÇÃO INTERNA. VALOR UNITÁRIO = SERVIÇO DE 1
+M² DE PLACA. COMPRA MÍNIMA: 1 UNIDADE.
+
+5452
+
+METRO
+QUADRADO
+
+265
+
+R$
+
+R$
+
+0017
+
+CATSER 18961 - CONFECÇÃO/INSTALAÇÃO ETIQUETA
+PERSONALIZADA ADESIVA. SERVIÇO DE CONFECÇÃO DE
+20 ADESIVOS EM VINIL LEITOSO, IMPRESSÃO DIGITAL,
+APLICAÇÃO EM VIDROS E LATARIAS NO LADO EXTERNO DE
+AUTOMÓVEIS, 2 CORES, FORMATO REDONDO DIÂMETRO
+15CM. VALOR UNITÁRIO = SERVIÇO DE 20 ADESIVOS.
+ENTREGA EM CHARQUEADAS. COMPRA MÍNIMA: 1
+UNIDADE.
+
+18961
+
+UNIDADE
+
+325
+
+R$
+
+R$
+
+0018
+
+CATSERV
+18422
+GRÁFICO
+IMPRESSOS/PLASTIFICAÇÃO/ACABAMENTO. SERVIÇO DE
+CONFECÇÃO DE CARNÊS IPTU: BOLETO DE COTA ÚNICA,
+A4, PAPEL SULFITE 90 G/M2; IMPRESSÃO COLORIDA IP 5000
+4X4, PERSONALIZAÇÃO DUPLEX EM PRETO; ACABAMENTO
+AUTO ENVELOPADO; CONFORME ARQUIVO COM ARTE
+FINAL. VALOR UNITÁRIO = SERVIÇO DE 12.000 UNIDADES.
+COMPRA MÍNIMA: 1 UNIDADE.
+
+18422
+
+UNIDADE
+
+2
+
+R$
+
+R$
+
+0019
+
+CATSERV
+18422
+GRÁFICO
+IMPRESSOS/PLASTIFICAÇÃO/ACABAMENTO. CONFECÇÃO
+DE CUPONS PARA SORTEIO DA CAMPANHA IPTU: A4, 3
+CORTES, PAPEL SUPERBOND 75G, TAMANHO 6,6 X 20,32
+CM, IMPRESSÃO COLORIDA. VALOR UNITÁRIO = SERVIÇO
+DE 8.000 CUPONS. COMPRA MÍNIMA: 1 UNIDADE.
+
+18422
+
+UNIDADE
+
+2
+
+R$
+
+R$
+
+0020
+
+CATSER 448281 - BLOCOS NOTIFICAÇÃO. MATERIAL: PAPEL
+SUPER BOND; IMPRESSÃO 1/0; 210 X 75 MM; APLICAÇÃO:
+NOTIFICAÇÃO DE RECEITA "B"; NUMERADO, PICOTADO,
+IMPRESSÃO PRETA CONFORME MODELO; COR: AZUL
+(VALOR = 1 BLOCO DE 100 FOLHAS). COMPRA MÍNIMA: 1
+UNIDADE.
+
+448281
+
+UNIDADE
+
+1500
+
+R$
+
+R$
+
+0021
+
+CATSER 17906 - SERVIÇO DE CONFECÇÃO DE BANNER
+COM IMPRESSÃO DIGITAL EM VÁRIAS CORES: LONA COM
+IMPRESSÃO DIGITAL U.V., 3.000 X 4.000 MM, ACABAMENTO
+BASTÃO DE MADEIRA E CORDÃO, COM BAINHA,
+RESOLUÇÃO MÍNIMA 600 DPI, LONA 440G. MÍNIMO 1 M² POR
+COMPRA, ENTREGA EM CHARQUEADAS. COMPRA MÍNIMA:
+1 UNIDADE.
+
+17906
+
+METRO
+QUADRADO
+
+186
+
+R$
+
+R$
+
+0022
+
+CATSER 17906 - CONFECÇÃO DE FAIXAS. FAIXA EM LONA
+440G, IMPRESSÃO DIGITAL MULTICOLOR, BASTÃO NAS
+EXTREMIDADES, COM BAINHA E ARTE FINAL. MÍNIMO 1 M²
+POR COMPRA, ENTREGA EM CHARQUEADAS. COMPRA
+MÍNIMA: 1 UNIDADE.
+
+17906
+
+METRO
+QUADRADO
+
+182
+
+R$
+
+R$
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 53 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+0023
+
+CATSER 17906 - CONFECÇÃO DE FAIXA. SERVIÇO DE
+CONFECÇÃO DE BANNER COM IMPRESSÃO DIGITAL EM
+VÁRIAS CORES: LONA COM IMPRESSÃO DIGITAL U.V. COM
+BAINHA E ILHÓIS, ESTRUTURA 2.750 X 3.750 MM. MÍNIMO 1
+M² POR COMPRA, ENTREGA EM CHARQUEADAS. COMPRA
+MÍNIMA: 1 UNIDADE.
+
+17906
+
+METRO
+QUADRADO
+
+166
+
+R$
+
+R$
+
+0024
+
+CATSER 17353 - POLICROMIA - CONFECÇÃO DE CRACHÁS
+EM PVC 1 MM, IMPRESSÃO OFF-SET COLORIDA E
+LAMINADA, 55 X 85 MM, PELÍCULA PROTETORA,
+PERSONALIZAÇÃO DE DADOS VARIÁVEIS COM IMPRESSÃO
+TÉRMICA, FOTO NA FRENTE; CORDÃO 13 A 15MM EM FITA
+DE
+POLIÉSTER
+ACETINADO,
+PERSONALIZADO,
+SUBLIMAÇÃO FRENTE E VERSO, PRESILHA JACARÉ COM
+ARGOLA. DESENVOLVIMENTO ARTÍSTICO CONFORME A
+SECRETARIA. COMPRA MÍNIMA: 10 UNIDADES.
+
+17353
+
+UNIDADE
+
+200
+
+R$
+
+R$
+
+0025
+
+CATSER 10030 - CONFECÇÃO/BORDADO/AVIAMENTO DE
+ROUPA/FARDAMENTO/CAMISETA.
+ROUPAS,
+FARDAMENTOS E CAMISETAS PERSONALIZADAS, COR E
+ARTE A DEFINIR NO ATO DA COMPRA; TECIDO, BORDADO E
+AVIAMENTOS CONFORME ESPECIFICAÇÃO (MALHA PV,
+ALGODÃO, DRY FIT, BRIM, OXFORD ETC.). COMPRA MÍNIMA:
+10 UNIDADES.
+
+10030
+
+UNIDADE
+
+450
+
+R$
+
+R$
+
+0026
+
+CATSER 10111 - CONFECÇÃO DE CRACHÁS. MATERIAL: PVC
+0,76 MM; 5,5 X 8,5 CM, CANTOS ARREDONDADOS, COR 4X4;
+ARTE ENVIADA PELO CONTRATANTE. COMPRA MÍNIMA: 10
+UNIDADES.
+
+10111
+
+UNIDADE
+
+20
+
+R$
+
+R$
+
+0027
+
+CATSER 22810 - CONFECÇÃO DE CORDÃO PARA CRACHÁ
+EM POLIÉSTER ACETINADO, 20MM DE LARGURA,
+IMPRESSÃO SEM LIMITE DE CORES E IMAGENS,
+ACABAMENTO ARGOLA E TERMINAL JACARÉ (MEDIDA
+PADRÃO). COMPRA MÍNIMA: 10 UNIDADES.
+
+22810
+
+UNIDADE
+
+20
+
+R$
+
+R$
+
+0028
+
+CATSER 351818 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL OFSETE; TIPO: CARTILHA; GRAMATURA: 90 G/M2; 210
+X 150 MM; COR: 4/4; INFORMATIVO; ACABAMENTO CANOA/2
+GRAMPOS; CAPA PAPEL COUCHÊ 170G; CONFORME
+MODELO DO MINISTÉRIO DA SAÚDE/INSTITUIÇÃO (CARTÃO
+DA GESTANTE). COMPRA MÍNIMA: 10 UNIDADES.
+
+351818
+
+UNIDADE
+
+500
+
+R$
+
+R$
+
+0029
+
+CATSER 625896 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL APERGAMINHADO; TIPO: BLOCO 50 FOLHAS;
+GRAMATURA: 75 G/M2; 210 X 150 MM; COR: BRANCA;
+IMPRESSÃO 1X0 CONFORME MODELO (FICHA DE
+ATENDIMENTO AMBULATORIAL). COMPRA MÍNIMA: 1
+UNIDADE.
+
+625896
+
+UNIDADE
+
+500
+
+R$
+
+R$
+
+0030
+
+CATSER 625861 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL AUTOCOPIATIVO; TIPO: BLOCO 100 FOLHAS;
+GRAMATURA: 63 G/M2; 150 X 210 MM; COR: 1/0; IMPRESSÃO
+FRENTE CONFORME MODELO DO ÓRGÃO; RECEITUÁRIO
+BRANCO - MEDICAMENTOS CONTROLADOS. COMPRA
+MÍNIMA: 1 UNIDADE.
+
+625861
+
+UNIDADE
+
+10000
+
+R$
+
+R$
+
+0031
+
+CATSER 627846 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL SULFITE; TIPO: BLOCO 100 PÁGINAS; GRAMATURA:
+75 G/M2; 210 X 150 MM; COR: BRANCA; IMPRESSÃO
+FRENTE/VERSO CONFORME MODELO (DIÁRIO DE BORDO).
+COMPRA MÍNIMA: 1 UNIDADE.
+
+627846
+
+UNIDADE
+
+1500
+
+R$
+
+R$
+
+0032
+
+CATSER 625852 - IMPRESSO PADRONIZADO. MATERIAL:
+PAPEL AUTOCOPIATIVO; TIPO: BLOCO 150 FOLHAS;
+GRAMATURA: 63 G/M2; 297 X 210 MM; COR: 1/0; CONFORME
+MODELO DO ÓRGÃO; BLOCO DE VISTORIA SANITÁRIA/AUTO
+DE INFRAÇÃO. COMPRA MÍNIMA: 1 UNIDADE.
+
+625852
+
+UNIDADE
+
+60
+
+R$
+
+R$
+
+TOTAL GERAL
+
+R$
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 54 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+ANEXO IV – MINUTA DO CONTRATO
+
+CONTRATO Nº XXX/2026
+PREGÃO ELETRÔNICO Nº 022/2026
+PROCESSO ADMINISTRATIVO Nº 4062/2026
+
+CONTRATO ADMINISTRATIVO N° XXX/2026 QUE
+FAZEM ENTRE SI, O MUNICÍPIO DE CHARQUEADAS,
+POR INTERMÉDIO DA SECRETARIA MUNICIPAL DE
+[________] E A EMPRESA XXXXXXXX PARA
+FORNECIMENTO
+DE
+MATERIAL
+GRÁFICO
+(IMPRESSOS EM GERAL).
+
+PREÂMBULO
+O MUNICÍPIO DE CHARQUEADAS, por intermédio da Secretaria Municipal de [________],
+com sede na Avenida Doutor José Athanásio, n° 460, bairro Centro, na cidade de
+Charqueadas, neste Estado, CEP 96745-000, inscrito no CNPJ sob o nº 88.743.604/000179, neste ato representado pelo(a) Secretário(a) Municipal de [________], Sr(a). [NOME
+DO(A) SECRETÁRIO(A)], nomeado(a) pela Portaria nº [____/____], de [__/__/____],
+publicada no Mural da Entidade de [__/__/____], portador(a) da Matrícula Funcional n°
+[_____], doravante denominado CONTRATANTE, e a empresa XXXXX, inscrita no
+CNPJ/MF sob o nº XX.XXX.XXX/XXXX-XX, sediada na XXXXXXX, na cidade de XXXXX,
+no Estado de XXXXX, doravante designado CONTRATADO, neste ato representado(a) por
+[nome e função no CONTRATADO], conforme [atos constitutivos da empresa] OU
+[procuração apresentada nos autos], tendo em vista o que consta no Processo nº
+[____]/2026 e em observância às disposições da Lei nº 14.133, de 1º de abril de 2021, e
+demais legislação aplicável, resolvem celebrar o presente Termo de Contrato, decorrente
+do Pregão Eletrônico n° 022/2026, mediante as cláusulas e condições a seguir
+enunciadas:
+CLÁUSULA PRIMEIRA - OBJETO
+1.1. O objeto do presente instrumento é a contratação de empresa para fornecimento
+de serviço de material gráfico e visual, conforme condições, quantidades e exigências
+estabelecidas no Edital e seus anexos, bem como, a descrição, marcas e preços constantes
+na Proposta Readequada da CONTRATADA, parte integrante do Pregão Eletrônico n°
+022/2026 para Sistema de Registro de Preços (SRP).
+1.2.
+
+Vinculam esta contratação, independentemente de transcrição:
+a) O Termo de Referência;
+b) O Edital da Licitação;
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 55 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+c) A Proposta do contratado;
+d) Eventuais anexos dos documentos supracitados.
+2.
+
+CLÁUSULA SEGUNDA – VIGÊNCIA
+
+2.1. O prazo de vigência da contratação é de xx (xxxxx) meses, contados da data de
+assinatura do contrato.
+3.
+
+CLÁUSULA TERCEIRA – MODELO DE EXECUÇÃO, GESTÃO CONTRATUAIS E
+FISCALIZAÇÃO
+
+3.1. O regime de execução contratual, os modelos de gestão e de execução, assim como
+os prazos e condições de conclusão, entrega, observação e recebimento do objeto constam
+no Termo de Referência, anexo a este Contrato.
+3.2. A gestão do contrato será exercida por servidor designado pelo(a) Secretário(a)
+Municipal da Pasta requisitante, por meio de Portaria específica, distinto do fiscal do
+contrato, em observância ao princípio da segregação de funções (art. 7º, § 1º, da Lei nº
+14.133, de 2021).
+3.3. A fiscalização do contrato será exercida pelo(a) servidor(a) [NOME DO(A) FISCAL],
+portador(a) da Matrícula Funcional n° [_____], designada conforme Portaria específica, que
+cuidará pontualmente do contrato, visando o acompanhamento e fiscalização do objeto.
+3.4. O gestor e os fiscais do contrato poderão ser substituídos, a qualquer tempo, por ato
+formal da Administração, sem que isso implique alteração contratual ou gere ônus às
+partes. A substituição será comunicada à contratada, passando o novo Gestor ou Fiscal a
+exercer, de imediato, todas as atribuições previstas na Lei nº 14.133/2021 e neste contrato.
+3.5. O preposto é o representante do contratado, que deverá ser formalmente designado
+para servir como interlocutor junto à Administração na execução do contrato.
+4.
+4.1.
+
+CLÁUSULA QUARTA - SUBCONTRATAÇÃO
+
+Não será admitida a subcontratação do objeto contratual.
+5.
+
+CLÁUSULA QUINTA - PREÇO
+
+5.1. O valor total da contratação é de R$ ____________________ (valor por extenso,
+em reais).
+5.1.1. Os valores unitários são os especificados no quadro a seguir:
+ITEM
+
+ESPECIFICAÇÃO
+
+CATSER
+
+UNIDADE
+
+QUANTIDADE
+
+MARCA
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+Página 56 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+0001
+
+[DESCRIÇÃO DO ITEM CONFORME
+TERMO DE REFERÊNCIA]
+
+[___]
+
+[UNIDADE]
+
+NOME DA
+MARCA
+
+TOTAL GERAL
+
+R$
+
+R$
+
+R$
+
+5.2. No valor acima estão incluídas todas as despesas ordinárias diretas e indiretas
+decorrentes da execução do objeto, inclusive tributos e/ou impostos, encargos sociais,
+trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa de administração, frete,
+seguro e outros necessários ao cumprimento integral do objeto da contratação.
+5.3. As quantidades requisitadas atendem a necessidade manifestada pela(s)
+Secretaria(s) Municipal(is) requisitante(s), conforme Memorando n° XXXX/202X,
+Solicitação de Compras n° XXXXX e Processo de Compras n° XXXXX.
+6.
+
+CLÁUSULA SEXTA - PAGAMENTO
+
+6.1. O pagamento será realizado conforme ordem cronológica de pagamentos do
+Município em até 30 (trinta) dias contados após a emissão e protocolo da Nota Fiscal, com
+o aceite do fiscal, observadas as condições de recebimento provisório ou definitivo.
+6.2. Ocorrendo atraso no pagamento, os valores serão corrigidos monetariamente pelo
+índice IPCA-E 8 do período, ou outro índice que vier a substituí-lo, e a Administração
+compensará a contratada com juros de 0,5% ao mês, pro-rata.
+6.3. A nota fiscal deverá vir acompanhada de relatório dos serviços/produtos
+prestados/executados e fornecidos.
+6.4. Na emissão da Nota Fiscal deverá ser informado o n° da Ordem de Compras (ou da
+Nota de Empenho) e a Autorização de Fornecimento correspondente.
+6.5. Nenhum pagamento será efetuado à CONTRATADA enquanto pendente de
+liquidação qualquer obrigação que lhe for imposta, em virtude de penalidade contratual
+(multa) ou em razão de inadimplência referente à execução do objeto contratual, sem que
+isso gere direito ao pleito de reajustamento de preços ou à correção monetária.
+6.6. No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade
+e quantidade, a parcela incontroversa deverá ser liberada no prazo previsto para
+pagamento.
+6.7. Considera-se ocorrido o recebimento da Nota Fiscal ou Fatura no momento em que
+o órgão contratante atestar a entrega do objeto / ou a execução do serviço.
+6.8. No dever de pagamento pela Administração, será observada a ordem cronológica
+para cada fonte diferenciada de recursos.
+6.9. A ordem cronológica referida somente poderá ser alterada, mediante prévia
+justificativa da autoridade competente e posterior comunicação ao órgão de controle interno
+8
+
+Acórdão TCU n° 1.931/2004 - Plenário. Recurso Extraordinário (RE) 870947
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 57 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+da Administração e ao Tribunal de Contas competente, exclusivamente nas seguintes
+situações:
+a) Grave perturbação da ordem, situação de emergência ou calamidade
+pública;
+b) Pagamento a microempresa, empresa de pequeno porte, agricultor
+familiar, produtor rural pessoa física, microempreendedor individual e
+sociedade cooperativa, desde que demonstrado o risco de
+descontinuidade do cumprimento do objeto do contrato;
+c) Pagamento de serviços necessários ao funcionamento dos sistemas
+estruturantes, desde que demonstrado o risco de descontinuidade do
+cumprimento do objeto do contrato;
+d) Pagamento de direitos oriundos de contratos em caso de falência,
+recuperação judicial ou dissolução da empresa contratada;
+e) Pagamento de contrato cujo objeto seja imprescindível para assegurar a
+integridade do patrimônio público ou para manter o funcionamento das
+atividades finalísticas do órgão ou entidade, quando demonstrado o risco
+de descontinuidade da prestação de serviço público de relevância ou o
+cumprimento da missão institucional.
+6.10. Não será permitido pagamento antecipado, parcial ou total, relativo a parcelas
+contratuais vinculadas ao fornecimento de bens, à execução de obras ou à prestação de
+serviços.
+6.11. O Secretário Municipal da Pasta e o Fiscal de Contrato será(ão) o(s) responsável(is)
+pela certificação das Notas Fiscais, bem como liberará(ão) a Nota Fiscal para pagamento,
+quando cumpridas, pela licitante vencedora, todas as condições pactuadas.
+7.
+7.1.
+
+CLÁUSULA SÉTIMA – OBRIGAÇÕES DO CONTRATANTE
+
+São obrigações do CONTRATANTE:
+a) Exigir o cumprimento de todas as obrigações assumidas pela
+CONTRATADA, de acordo com o contrato e seus anexos;
+b) Receber o objeto no prazo e condições estabelecidas no Termo de
+Referência;
+c) Notificar a CONTRATADA, por escrito, sobre vícios, defeitos ou
+incorreções verificadas nos serviços prestados, para que seja por ele
+substituído, reparado ou corrigido, no total ou em parte, às suas
+expensas;
+d) Acompanhar e fiscalizar a execução do contrato e o cumprimento das
+obrigações pela CONTRATADA;
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 58 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+e) Comunicar a empresa para emissão de Nota Fiscal no que pertine à
+parcela incontroversa da execução do objeto, para efeito de liquidação
+e pagamento, quando houver controvérsia sobre a execução do objeto,
+quanto à dimensão, qualidade e quantidade, conforme o art. 143 da Lei
+nº 14.133, de 2021;
+f)
+
+Efetuar o pagamento à CONTRATADA do valor correspondente à
+execução do objeto, no prazo, forma e condições estabelecidos no
+presente Contrato e no Termo de Referência;
+
+g) Aplicar ao Contratado as sanções previstas na lei e neste Contrato;
+h) Cientificar o órgão de representação judicial para adoção das medidas
+cabíveis quando do descumprimento de obrigações pelo Contratado;
+i)
+
+Explicitamente emitir decisão sobre todas as solicitações e reclamações
+relacionadas à execução do presente Contrato, ressalvados os
+requerimentos manifestamente impertinentes, meramente protelatórios
+ou de nenhum interesse para a boa execução do ajuste.
+
+j)
+
+A Administração terá o prazo de 01 (um) mês, a contar da data do
+protocolo do requerimento para decidir, admitida a prorrogação
+motivada, por igual período.
+
+k) Responder eventuais pedidos de reestabelecimento do equilíbrio
+econômico-financeiro feitos pelo contratado no prazo máximo de 01 (um)
+mês.
+l)
+
+Notificar os emitentes das garantias quanto ao início de processo
+administrativo para apuração de descumprimento de cláusulas
+contratuais.
+
+7.2. A Administração não responderá por quaisquer compromissos assumidos pelo
+CONTRATADA com terceiros, ainda que vinculados à execução do contrato, bem como por
+qualquer dano causado a terceiros em decorrência de ato da CONTRATADA, de seus
+empregados, prepostos ou subordinados.
+8.
+
+CLÁUSULA OITAVA – OBRIGAÇÕES DA CONTRATADA
+
+8.1. A CONTRATADA deve cumprir todas as obrigações constantes deste Contrato e de
+seus anexos, assumindo como exclusivamente seus os riscos e as despesas decorrentes
+da boa e perfeita execução do objeto, observando, ainda, as obrigações a seguir dispostas:
+8.2. Manter preposto aceito pela Administração para representá-lo na execução do
+contrato.
+8.3. A indicação ou a manutenção do preposto da empresa poderá ser recusada pelo
+órgão ou entidade, desde que devidamente justificada, devendo a empresa designar outro
+para o exercício da atividade.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 59 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+8.4. Atender às determinações regulares emitidas pelo fiscal do contrato e/ou gestor do
+contrato ou autoridade superior (art. 137, II);
+8.5. Alocar os empregados necessários ao perfeito cumprimento das cláusulas deste
+contrato, com habilitação e conhecimento adequados, fornecendo os materiais,
+equipamentos, ferramentas e utensílios demandados, cuja quantidade, qualidade e
+tecnologia deverão atender às recomendações de boa técnica e a legislação de regência.
+8.6. Reparar, corrigir, remover, reconstruir e substituir, às suas expensas, no total ou em
+parte, no prazo fixado pelo fiscal do contrato, os serviços nos quais se verificarem vícios,
+defeitos e/ou incorreções resultantes da execução ou dos materiais empregados.
+8.7. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, de
+acordo com o Código de Defesa do Consumidor (Lei nº 8.078, de 1990), bem como por
+todo e qualquer dano causado à Administração ou terceiros, não reduzindo essa
+responsabilidade a fiscalização ou o acompanhamento da execução contratual pelo
+Contratante, que ficará autorizado a descontar dos pagamentos devidos ou da garantia,
+caso exigida no edital, o valor correspondente aos danos sofridos;
+8.8. Não contratar, durante a vigência do contrato, cônjuge, companheiro ou parente em
+linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente do contratante ou do
+fiscal ou gestor do contrato, nos termos do art. 48, parágrafo único, da Lei nº 14.133, de
+2021;
+8.9. Prestar todo esclarecimento ou informação solicitada pelo Contratante ou por seus
+prepostos, garantindo-lhes o acesso, a qualquer tempo, às informações necessárias ao
+cumprimento do contrato.
+8.10. Paralisar, por determinação do Contratante, qualquer atividade que não esteja sendo
+executada de acordo com a boa técnica ou que ponha em risco a segurança de pessoas
+ou bens de terceiros.
+8.11. Conduzir os trabalhos com estrita observância às normas da legislação pertinente,
+cumprindo as determinações dos Poderes Públicos, mantendo condições de segurança,
+higiene e disciplina;
+8.12. Não permitir a utilização de qualquer trabalho do menor de dezesseis anos, exceto
+na condição de aprendiz para os maiores de quatorze anos, nem permitir a utilização do
+trabalho do menor de dezoito anos em trabalho noturno, perigoso ou insalubre;
+8.13. Manter durante toda a vigência do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições exigidas para habilitação na licitação;
+8.14. Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento
+do contrato;
+8.15. Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos
+quantitativos de sua proposta, inclusive quanto aos custos variáveis decorrentes de fatores
+futuros e incertos, devendo complementá-los, caso o previsto inicialmente em sua proposta
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 60 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+não seja satisfatório para o atendimento do objeto da contratação, exceto quando ocorrer
+algum dos eventos arrolados no art. 124, II, d, da Lei nº 14.133, de 2021;
+8.16. Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou
+municipal, as normas de segurança do CONTRATANTE.
+9.
+9.1.
+
+CLÁUSULA NONA – GARANTIA DE EXECUÇÃO DO CONTRATO
+
+Não haverá exigência de garantia de execução do contrato.
+10. CLÁUSULA DÉCIMA – SANÇÕES À CONTRATADA
+
+10.1. A licitante ou a CONTRATADA será responsabilizada administrativamente pelas
+seguintes infrações:
+a) Dar causa à inexecução parcial do contrato que cause grave dano à
+Administração, ao funcionamento dos serviços públicos ou ao interesse
+coletivo - sanção base: 06 (seis) meses de impedimento de licitar e
+contratar;
+b) Dar causa à inexecução total do contrato - sanção base: 12 (doze)
+meses de impedimento de licitar e contratar;
+c) Deixar de entregar a documentação exigida para o certame - sanção
+base: 06 (seis) meses de impedimento de licitar e contratar;
+d) Não manter a proposta, salvo em decorrência de fato superveniente
+devidamente justificado - sanção base: 06 (seis) meses de impedimento
+de licitar e contratar;
+e) Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua
+proposta - sanção base: 12 (doze) meses de impedimento de licitar e
+contratar;
+f)
+
+Ensejar o retardamento da execução ou da entrega do objeto da licitação
+sem motivo justificado - sanção base: 06 (seis) meses de impedimento
+de licitar e contratar;
+
+g) Apresentar declaração ou documentação falsa exigida para o certame
+ou prestar declaração falsa durante a licitação ou a execução do contrato
+- sanção base: 36 (trinta e seis) meses de declaração de inidoneidade
+para licitar e contratar;
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 61 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+h) Fraudar a licitação ou praticar ato fraudulento na execução do contrato sanção base: 48 (quarenta e oito) meses de declaração de inidoneidade
+para licitar e contratar;
+i)
+
+Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza
+– sanção base: 36 (trinta e seis) meses de declaração de inidoneidade
+para licitar e contratar;
+
+j)
+
+Praticar atos ilícitos com vistas a frustrar os objetivos da licitação –
+sanção base: 48 (quarenta e oito) meses de declaração de inidoneidade
+para licitar e contratar; e
+
+k) Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto
+de 2013 – sanção base: 36 (trinta e seis) meses de declaração de
+inidoneidade para licitar e contratar.
+10.2. Serão consideradas circunstâncias agravantes às previstas no artigo 106 do Decreto
+Municipal n.º 3926/2023.
+10.3. Serão aplicadas ao responsável pelas infrações administrativas previstas no item
+10.1 deste Contrato, as seguintes sanções:
+a) Advertência;
+b) Multa, de, no mínimo, 0,5% (cinco décimos por cento) e máximo de 30%
+(trinta por cento) do valor do objeto licitado ou contratado;
+c) Impedimento de licitar e contratar, no âmbito da Administração Pública
+direta e indireta do ente federativo que tiver aplicado a sanção, pelo
+prazo máximo de 03 (três) anos.
+d) Declaração de inidoneidade para licitar ou contratar no âmbito da
+Administração Pública direta e indireta de todos os entes federativos,
+pelo prazo mínimo de 03 (três) anos e máximo de 06 (seis) anos.
+10.4. O atraso injustificado na execução do objeto sujeitará a CONTRATADA à multa de
+mora de 0,5% (cinco décimos por cento) por dia de atraso, calculada sobre o valor da
+parcela em atraso, limitada a 10% (dez por cento) desse valor, nos termos do art. 162 da
+Lei Federal nº 14.133/2021. Ultrapassado esse limite, a Administração poderá considerar
+caracterizada a inexecução parcial ou total, convertendo a multa de mora em
+compensatória e aplicando as demais sanções cabíveis.
+10.5. As sanções previstas nas alíneas “a”, “c” e “d” do item 11.3 deste Contrato poderão
+ser aplicadas cumulativamente com a prevista na alínea “b” do mesmo item.
+10.6. A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de
+outras sanções, conforme previsto no item 11.3 deste Contrato.
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 62 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+10.7. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de
+pagamento eventualmente devido pela Administração ao contratado, além da perda desse
+valor, a diferença será descontada da garantia prestada ou será cobrada judicialmente.
+10.8. A aplicação das sanções previstas no item 11.3 deste Contrato não exclui, em
+hipótese alguma, a obrigação de reparação integral do dano causado à Administração
+Pública.
+10.9. Na aplicação da sanção prevista no item 11.3 deste Contrato, alínea “b”, do presente
+Contrato, será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado
+da data de sua intimação.
+10.10. Para aplicação das sanções previstas nas alíneas “c” e “d” do item 11.3 deste
+Contrato, o licitante ou o contratado será intimado para, no prazo de 15 (quinze) dias úteis,
+contado da data de intimação, apresentar defesa escrita e especificar as provas que
+pretenda produzir.
+10.11. Na hipótese de deferimento de pedido de produção de novas provas ou de juntada
+de provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá
+apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da
+intimação.
+10.12. Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas,
+impertinentes, desnecessárias, protelatórias ou intempestivas.
+10.13. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso
+do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos nesta Lei
+ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções
+aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com
+poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em
+todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica
+prévia.
+10.14. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que
+aplicou a penalidade, exigidos, cumulativamente:
+a) Reparação integral do dano causado à Administração Pública;
+b) Pagamento da multa;
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 63 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+c) Transcurso do prazo mínimo de 01 (um) ano da aplicação da penalidade,
+no caso de impedimento de licitar e contratar, ou de 03 (três) anos da
+aplicação da penalidade, no caso de declaração de inidoneidade;
+d) Cumprimento das condições de reabilitação definidas no ato punitivo;
+e) Análise jurídica prévia, com posicionamento conclusivo quanto ao
+cumprimento dos requisitos definidos neste artigo.
+10.15. A sanção pelas infrações previstas nas alíneas “g” e “k” do item 11.1 do presente
+Contrato exigirá como condição de reabilitação do licitante ou contratado, a implantação ou
+aperfeiçoamento de programa de integridade pelo responsável.
+11. CLÁUSULA DÉCIMA PRIMEIRA – DA EXTINÇÃO CONTRATUAL
+11.1. O contrato pode ser extinto antes de cumpridas as obrigações nele estipuladas, ou
+antes, do prazo nele fixado, por algum dos motivos previstos no artigo 137 da Lei nº
+14.133/2021, bem como amigavelmente, assegurados o contraditório e a ampla defesa.
+11.1.1.
+
+Nesta hipótese, aplicam-se também os artigos 138 e 139 da mesma Lei.
+
+11.1.2.
+A alteração social ou a modificação da finalidade ou da estrutura da empresa
+não ensejará a rescisão se não restringir sua capacidade de concluir o contrato.
+11.1.2.1.
+Se operação implicar mudança da pessoa jurídica contratada, deverá
+ser formalizado termo aditivo para alteração subjetiva.
+11.2. O termo de rescisão, sempre que possível, será procedido de:
+11.2.1.
+
+Balanço de eventos contratuais já cumpridos ou parcialmente cumpridos;
+
+11.2.2.
+
+Relação dos pagamentos já efetuados e ainda devidos;
+
+11.2.3.
+
+Indenizações e multas.
+12. CLÁUSULA DÉCIMA SEGUNDA – DOTAÇÃO ORÇAMENTÁRIA
+
+12.1. As despesas decorrentes da presente contratação correrão à conta de recursos
+específicos consignados no Orçamento Geral do Município deste exercício, na dotação
+abaixo discriminada:
+DOTAÇÃO ORÇAMENTÁRIA
+ÓRGÃO:
+UNIDADE:
+FUNÇÃO:
+SUB - FUNÇÃO:
+PROGRAMA:
+PROJ/ ATIVIDADE:
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 64 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+ELEMENTO:
+
+12.2. A dotação relativa aos exercícios financeiros subsequentes será indicada após
+aprovação da Lei Orçamentária respectiva e liberação dos créditos correspondentes,
+mediante apostilamento.
+13. CLÁUSULA DÉCIMA TERCEIRA – DOS CASOS OMISSOS
+13.1. Os casos omissos serão decididos pelo contratante, segundo as disposições
+contidas na Lei Federal nº 14.133, de 2021, e demais normas federais aplicáveis e,
+subsidiariamente, segundo as disposições contidas na Lei nº 8.078, de 1990 – Código de
+Defesa do Consumidor – e normas e princípios gerais dos contratos.
+14. CLÁUSULA DÉCIMA QUARTA - ALTERAÇÕES
+14.1. Eventuais alterações contratuais reger-se-ão pela disciplina dos artigos 124 e
+seguintes da Lei nº 14.133, de 2021.
+14.2. O contratado é obrigado a aceitar, nas mesmas condições contratuais, os
+acréscimos ou supressões que se fizerem necessários, até o limite de 25% (vinte e cinco
+por cento) do valor inicial atualizado do contrato.
+14.3. Registros que não caracterizam alteração do contrato podem ser realizados por
+simples apostila, dispensada a celebração de termo aditivo, na forma do art. 136 da Lei nº
+14.133, de 2021.
+15. CLÁUSULA DÉCIMA QUINTA - PUBLICAÇÃO
+15.1. Incumbirá ao contratante divulgar o presente instrumento no Portal Nacional de
+Contratações Públicas (PNCP), na forma prevista no art. 94 da Lei 14.133, de 2021, bem
+como no respectivo sítio oficial na Internet, em atenção ao art. 8º, §2º, da Lei n. 12.527, de
+2011, c/c o art. 7º, §3º, inciso V, do Decreto n. 7.724, de 2012 e art. 109 do Decreto
+Municipal n. 3.926/2023.
+16. CLÁUSULA DÉCIMA SEXTA - FORO
+16.1. Fica eleito o Foro de Charqueadas, para dirimir os litígios que decorrerem da
+execução deste Termo de Contrato que não puderem ser compostos pela conciliação,
+conforme art. 92, §1°, da Lei Federal 14.133/2021.
+Charqueadas, XX de XXXXXXXXX de 202X.
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 65 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
+
+ESTADO DO RIO GRANDE DO SUL
+
+PREFEITURA MUNICIPAL DE CHARQUEADAS
+PROCURADORIA GERAL DO MUNICÍPIO
+DEPARTAMENTO DE LICITAÇÕES E CONTRATOS
+
+[NOME DO(A) SECRETÁRIO(A)]
+[SECRETÁRIO(A) MUNICIPAL DE ________]
+CONTRATANTE
+
+NOME DA EMPRESA
+CNPJ: XX.XXX.XXX/XXXX-XX
+CONTRATADO
+
+DEPARTAMENTO JURÍDICO DE LICITAÇÕES E CONTRATOS
+Avenida Doutor José Athanásio, 460 – Centro - Fone: (51) 3958-8408
+Visite o nosso site: www.charqueadas.rs.gov.br
+E-mail: pregoes@charqueadas.rs.gov.br
+
+Página 66 de 66
+Pregão Eletrônico: 022/2026
+Processo Administrativo: 4062/2026
