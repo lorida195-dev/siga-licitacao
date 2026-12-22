@@ -1,0 +1,2658 @@
+EDITAL
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+O Município de Imbituba/SC, pessoa jurídica de direito público interno, inscrito no CNPJ sob o nº
+82.909.409/0001-90, por meio da Secretaria Municipal de Educação, Esporte e Juventude – SEDEJ, torna pública
+a realização de licitação na modalidade PREGÃO, na forma ELETRÔNICA, com critério de julgamento MENOR
+PREÇO GLOBAL POR LOTE e modo de disputa ABERTO, visando ao REGISTRO DE PREÇOS para a eventual
+“CONTRATAÇÃO DE EMPRESAS ESPECIALIZADAS PARA PRESTAÇÃO DE SERVIÇOS DE DECORAÇÃO E DE
+COFFEE BREAK COM DISPONIBILIZAÇÃO DE ESPAÇO PARA A FORMAÇÃO DOS PROFESSORES DA REDE
+MUNICIPAL DE ENSINO DE IMBITUBA – 2027”, com participação exclusiva de microempresas e empresas de
+pequeno porte, nos termos da Lei Federal nº 14.133/2021, da Lei Complementar nº 123/2006, do Decreto
+Municipal nº 114/2024, das demais legislações aplicáveis e de acordo com as condições fixadas neste
+instrumento e seus anexos, sendo conduzido pelo(a) Pregoeiro(a) Oficial e Equipe de Apoio, conforme Decreto
+Municipal nº 271, de 27 de novembro de 2025.
+RECEBIMENTO E ABERTURA DAS PROPOSTAS E DATA DO PREGÃO
+O Pregão, na forma eletrônica, será conduzido pelo pregoeiro oficial do Município de Imbituba, em sessão
+pública, por meio da INTERNET, mediante condições de segurança – criptografia e autenticação – em todas as
+suas fases, por meio de sistema eletrônico no endereço www.portaldecompraspublicas.com.br, conforme
+datas e horários a seguir:
+Recebimento das Propostas: das 09h59min do dia 23/12/2026 às 09h59min do dia 15/01/2027.
+Início da Sessão de Disputa de Preços: às 10h00min do dia 15/01/2027.
+Impugnações e Esclarecimentos: até às 23h59min do dia 12/01/2027 (3 dias úteis antes da abertura).
+Modo de Disputa: Aberto.
+Critério de Julgamento: Menor preço global por lote
+Valor Estimado Total: R$ 70.200,20 (setenta mil, duzentos reais e vinte centavos), sendo R$ 8.008,20 no Lote
+1 e R$ 62.192,00 no Lote 2.
+Intervalo Mínimo de Lances: R$ 1,00 (um real), aplicado sobre o valor global do lote.
+Participação: Lotes 1 e 2 de participação exclusiva de ME/EPP (art. 48, I, da LC nº 123/2006).
+
+Data do evento: 1 (um) dia entre 10 e 16 de fevereiro de 2027, a ser definido pela SEDEJ e comunicado com
+antecedência mínima de 15 (quinze) dias (item 18.1).
+O fornecedor deverá observar as datas e os horários limites previstos para a abertura das propostas, atentando
+também para a data e o horário de início da disputa.
+Maiores informações: no endereço fixado no rodapé, das 13h00min às 19h15min, pelo telefone (48) 3355-8100,
+pelo e-mail licitacao@imbituba.sc.gov.br ou no site https://imbituba.atende.net/.
+O suporte aos fornecedores na plataforma Portal de Compras Públicas poderá ser obtido pelo telefone 30035455 ou pelo e-mail fornecedor@portaldecompraspublicas.com.br.
+1. DO OBJETO
+1.1. Constitui objeto da presente licitação o registro de preços para eventual CONTRATAÇÃO DE EMPRESAS
+ESPECIALIZADAS PARA PRESTAÇÃO DE SERVIÇOS DE DECORAÇÃO E DE COFFEE BREAK COM
+DISPONIBILIZAÇÃO DE ESPAÇO PARA A FORMAÇÃO DOS PROFESSORES DA REDE MUNICIPAL DE ENSINO DE
+IMBITUBA – 2027, de acordo com as especificações, quantitativos, cardápio e condições estabelecidos neste
+Edital, no Termo de Referência e no Estudo Técnico Preliminar (Anexo I) e no Quadro de Lotes, Itens, Preços
+Máximos e Cardápio (Anexo I-A).
+1.2. O objeto caracteriza-se como serviço comum, cujos padrões de desempenho e qualidade podem ser
+objetivamente definidos por meio de especificações usuais de mercado (art. 6º, XIII, da Lei nº 14.133/2021), e
+destina-se à Formação dos Professores da Rede Municipal de Ensino, evento institucional e pedagógico do início
+do ano letivo de 2027, com público estimado de 700 (setecentos) participantes por período, em dois períodos.
+1.3. O objeto está dividido em 2 (dois) lotes, por segmento de mercado (art. 47, II, da Lei nº 14.133/2021):
+a) Lote 1 – Decoração e ambientação: 11 (onze) itens, compreendendo mesa de autoridades, toalha, arranjos,
+700 (setecentas) cadeiras para o público, malhas decorativas, biombos, aparador, cortinas de LED, tapete e o
+serviço de mobilização, montagem, manutenção, desmontagem, retirada e limpeza, com valor estimado de R$
+8.008,20 (oito mil e oito reais e vinte centavos);
+b) Lote 2 – Coffee break com disponibilização de espaço: 2 (dois) itens, sendo o Item 01 a disponibilização do
+espaço do evento (01 evento) e o Item 02 o coffee break por atendimento por pessoa por período, totalizando
+1.400 (mil e quatrocentos) atendimentos, 700 (setecentos) no período matutino e 700 (setecentos) no
+vespertino, com valor estimado de R$ 62.192,00 (sessenta e dois mil, cento e noventa e dois reais).
+1.4. O julgamento e a adjudicação serão realizados por lote, pelo menor preço global, não se admitindo a
+adjudicação de itens isolados de um mesmo lote a fornecedores distintos, conforme justificado no Estudo
+
+Técnico Preliminar e no item 3.3 do Termo de Referência (art. 82, § 1º, da Lei nº 14.133/2021). Os preços
+unitários de cada item constantes do Anexo I-A são os preços máximos aceitáveis.
+1.5. Os itens do Lote 1 e o Item 01 do Lote 2 serão contratados em quantidade única, correspondente ao evento,
+e o Item 02 do Lote 2 será contratado conforme o número de participantes confirmado pela SEDEJ, sem
+obrigação de contratar a totalidade registrada (art. 83 da Lei nº 14.133/2021). A Ata de Registro de Preços
+destina-se exclusivamente à Formação dos Professores da Rede Municipal de Ensino, não sendo utilizada para
+outras ações.
+1.6. Os serviços serão prestados em 1 (um) dia, entre 10 e 16 de fevereiro de 2027, em data a ser definida pela
+SEDEJ e comunicada às contratadas com antecedência mínima de 15 (quinze) dias, nos períodos matutino e
+vespertino, observadas as condições do item 18.
+1.7. Em caso de divergência entre a descrição dos itens cadastrada no sistema eletrônico e as especificações
+constantes deste Edital e de seus anexos, prevalecerão estas últimas.
+2. DA DISPONIBILIZAÇÃO DO EDITAL E INFORMAÇÕES
+2.1. O Edital estará disponível no site da Prefeitura de Imbituba (https://imbituba.atende.net/), no Portal de
+Compras Públicas (www.portaldecompraspublicas.com.br) e no Portal Nacional de Contratações Públicas –
+PNCP.
+2.2. As empresas interessadas em participar do certame deverão acompanhar as informações disponibilizadas
+pelo Setor de Licitações e Contratos da Prefeitura Municipal de Imbituba (https://imbituba.atende.net/) e no
+Portal de Compras Públicas, a qualquer momento, em virtude de esclarecimentos, erratas ou outras
+informações relevantes acerca do processo licitatório em curso.
+2.3. A Prefeitura Municipal não se responsabilizará pelos editais, planilhas, formulários e demais informações
+obtidas ou conhecidos de forma ou em local diverso do disposto acima.
+2.4. Toda e qualquer alteração deste Edital, tais como errata, adendo, suspensão ou revogação, deverá ser
+consultada pelos interessados nos endereços eletrônicos indicados no item 2.1. Eventual modificação do Edital
+implicará nova divulgação, na mesma forma da divulgação inicial, com reabertura dos prazos, exceto quando a
+alteração não comprometer a formulação das propostas (art. 55, § 1º, da Lei nº 14.133/2021).
+3. DOS PEDIDOS DE ESCLARECIMENTOS E DAS IMPUGNAÇÕES
+3.1. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na aplicação da Lei nº
+14.133/2021 ou para solicitar esclarecimento sobre os seus termos, devendo protocolar o pedido até 03 (três)
+dias úteis antes da data fixada para abertura do certame (art. 164 da Lei nº 14.133/2021), exclusivamente por
+
+meio do sistema provedor, no endereço www.portaldecompraspublicas.com.br, ou por meio do Protocolo
+Online (https://imbituba.atende.net/).
+3.2. Não serão conhecidas as impugnações apresentadas fora do prazo legal, subscritas por representante não
+habilitado legalmente ou não identificado no processo para responder pelo licitante, ou não motivadas.
+3.3. Não serão conhecidas as impugnações e os pedidos de esclarecimento apresentados por meio diverso do
+estabelecido no item 3.1.
+3.4. A resposta à impugnação ou ao pedido de esclarecimento será divulgada em sítio eletrônico oficial no prazo
+de até 03 (três) dias úteis, limitado ao último dia útil anterior à data da abertura do certame, e vinculará os
+participantes e a Administração (art. 164, parágrafo único, da Lei nº 14.133/2021).
+3.5. As impugnações e os pedidos de esclarecimento não suspendem os prazos previstos no certame. O
+pregoeiro poderá, em caráter excepcional e mediante justificativa nos autos, atribuir efeito suspensivo à
+impugnação.
+3.6. Acolhida a impugnação contra o instrumento convocatório, será definida e publicada nova data para a
+realização do certame, quando a alteração afetar a formulação das propostas.
+3.7. O pregoeiro poderá requisitar subsídios formais aos responsáveis pela elaboração do Termo de Referência
+e do orçamento estimado, para fins de resposta aos questionamentos apresentados.
+4. DO CREDENCIAMENTO
+4.1. O Pregão será realizado em sessão pública, por meio da internet, mediante condições de segurança
+(criptografia e autenticação) em todas as suas fases. O credenciamento dar-se-á pela atribuição de chave de
+identificação e de senha, pessoal e intransferível, para acesso ao Portal de Compras Públicas
+(www.portaldecompraspublicas.com.br).
+4.2. Para ter acesso ao sistema eletrônico, os interessados deverão dispor de chave de identificação e senha
+pessoal, obtidas no Portal, e deverão informar-se a respeito do seu funcionamento e regulamento, recebendo
+instruções detalhadas para sua correta utilização.
+4.3. O credenciamento no provedor do sistema implica a responsabilidade legal do licitante e a presunção de
+sua capacidade técnica para realização das transações inerentes ao certame na forma eletrônica.
+4.4. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em seu nome e assume
+como firmes e verdadeiros suas propostas e seus lances, inclusive os atos praticados diretamente ou por seu
+representante, excluída a responsabilidade do provedor do sistema ou do Município por eventuais danos
+decorrentes do uso indevido das credenciais de acesso, ainda que por terceiros.
+
+4.5. É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais no Portal de Compras
+Públicas e mantê-los atualizados, devendo proceder imediatamente à correção ou alteração dos registros tão
+logo identifique incorreção ou desatualização.
+4.6. A não observância do disposto no subitem anterior poderá ensejar a desclassificação ou inabilitação, no
+momento oportuno.
+4.7. O licitante ficará responsável pelo ônus decorrente da perda de negócios diante da inobservância de
+quaisquer mensagens divulgadas via chat ou emitidas pelo sistema para o seu endereço eletrônico.
+4.8. A perda da senha ou a quebra de sigilo deverá ser comunicada imediatamente ao provedor do sistema,
+para imediato bloqueio de acesso.
+5. DAS CONDIÇÕES PARA PARTICIPAÇÃO
+5.1. Poderá participar desta licitação qualquer pessoa jurídica legalmente estabelecida no País, cujo objeto
+social seja compatível com o objeto do certame, que esteja devidamente credenciada no Portal de Compras
+Públicas e que atenda às exigências deste Edital e de seus anexos, observado o disposto no item 5.2.
+5.2. Da participação exclusiva de ME/EPP:
+5.2.1. Os Lotes 1 e 2 são destinados à participação exclusiva de microempresas (ME), empresas de pequeno
+porte (EPP), microempreendedores individuais (MEI) e sociedades cooperativas enquadradas no art. 34 da Lei
+nº 11.488/2007, que atendam ao disposto no art. 3º da Lei Complementar nº 123/2006 e no art. 4º, § 2º, da Lei
+nº 14.133/2021, considerando que o valor estimado de cada lote (Lote 1: R$ 8.008,20; Lote 2: R$ 62.192,00) é
+inferior ao limite do art. 48, I, da Lei Complementar nº 123/2006 (item 1.7 do Termo de Referência). Caso este
+Edital seja publicado a partir de 1º de janeiro de 2027, observar-se-á a redação conferida pela Lei Complementar
+nº 238/2026.
+5.2.2. A condição de ME/EPP ou equiparada será declarada em campo próprio do sistema, na forma do item
+7.4, e confirmada na forma do item 5.3.4.
+5.2.3. Na hipótese de lote restar deserto ou fracassado, a Administração poderá repetir o certame, avaliar a
+contratação na forma do art. 75, III, da Lei nº 14.133/2021, mantidas as condições deste Edital, ou redefinir a
+data do evento, considerando os calendários escolar e administrativo (item 5.9 do Termo de Referência),
+observado o art. 49 da Lei Complementar nº 123/2006.
+5.3. Do tratamento favorecido às ME/EPP:
+5.3.1. O tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte será regido
+pelos arts. 42 a 49 da Lei Complementar nº 123/2006 e pelo art. 4º da Lei nº 14.133/2021.
+
+5.3.2. Não poderão se beneficiar do tratamento jurídico diferenciado as empresas que se enquadrem em
+qualquer das exclusões previstas no art. 3º, § 4º, da Lei Complementar nº 123/2006.
+5.3.3. A obtenção dos benefícios fica limitada às microempresas e às empresas de pequeno porte que, no anocalendário de realização da licitação, ainda não tenham celebrado contratos com a Administração Pública cujos
+valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento como empresa de
+pequeno porte (art. 4º, § 2º, da Lei nº 14.133/2021).
+5.3.4. Para usufruir dos benefícios, o licitante deverá declarar, em campo próprio do sistema, que cumpre os
+requisitos legais para a qualificação como ME/EPP ou equiparada, podendo a condição ser confirmada por meio
+da declaração do Anexo IV, do Certificado da Condição de Microempreendedor Individual (CCMEI), quando for
+o caso, e de diligências junto aos cadastros oficiais.
+5.3.5. As ME/EPP deverão apresentar toda a documentação exigida para comprovação de regularidade fiscal e
+trabalhista, mesmo que apresente alguma restrição. Havendo restrição, será assegurado o prazo de 05 (cinco)
+dias úteis, cujo termo inicial corresponderá ao momento em que o proponente for declarado vencedor do lote,
+prorrogável por igual período a critério da Administração, para a regularização da documentação, o pagamento
+ou parcelamento do débito e a emissão de eventuais certidões negativas ou positivas com efeito de negativa
+(art. 43, § 1º, da Lei Complementar nº 123/2006).
+5.3.6. A não regularização da documentação no prazo previsto no subitem anterior implicará decadência do
+direito à contratação, sem prejuízo das sanções previstas neste Edital, facultada a convocação dos licitantes
+remanescentes, na ordem de classificação.
+5.3.7. A constatação de possível falsidade na declaração de enquadramento ou a utilização indevida do
+tratamento favorecido será objeto de apuração em processo administrativo próprio, assegurados o
+contraditório e a ampla defesa, sem prejuízo das responsabilidades administrativa, civil e penal cabíveis.
+5.4. Da participação em consórcio:
+5.4.1. Será admitida a participação de pessoas jurídicas reunidas em consórcio, observadas as regras do art. 15
+da Lei nº 14.133/2021, desde que o consórcio seja integralmente composto por microempresas e empresas de
+pequeno porte, em razão da participação exclusiva prevista no item 5.2.
+5.4.2. O consórcio deverá apresentar compromisso público ou particular de constituição, subscrito pelos
+consorciados, com indicação da empresa líder, responsável por sua representação perante a Administração, e
+com previsão de responsabilidade solidária dos integrantes pelos atos praticados em consórcio, tanto na fase
+de licitação quanto na de execução do contrato (art. 15, I, II e V, da Lei nº 14.133/2021).
+
+5.4.3. É vedada a participação de empresa consorciada, na mesma licitação, por meio de mais de um consórcio
+ou isoladamente (art. 15, IV, da Lei nº 14.133/2021).
+5.4.4. Cada consorciado deverá apresentar, individualmente, os documentos de habilitação jurídica, fiscal, social
+e trabalhista, a certidão do item 11.10 e as declarações exigidas neste Edital, admitindo-se, para fins de
+qualificação técnica, a apresentação de atestado por qualquer dos consorciados (art. 15, III, da Lei nº
+14.133/2021).
+5.4.5. O licitante vencedor fica obrigado a promover, antes da celebração do contrato, a constituição e o registro
+do consórcio, nos termos do compromisso apresentado (art. 15, § 3º, da Lei nº 14.133/2021), e a substituição
+de consorciado dependerá de expressa autorização da Administração (art. 15, § 5º).
+5.5. Das vedações. Não poderão participar, direta ou indiretamente, desta licitação:
+a) os interessados que não atendam às condições deste Edital e de seus anexos;
+b) os interessados que se enquadrem nas vedações dos arts. 9º, § 1º, e 14 da Lei nº 14.133/2021;
+c) a pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar em decorrência
+de sanção que lhe foi imposta;
+d) aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com
+dirigente do órgão contratante ou com agente público que desempenhe função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta,
+colateral ou por afinidade, até o terceiro grau;
+e) empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404/1976, concorrendo entre si no
+mesmo lote;
+f) a pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do Edital, tenha sido condenada
+judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a
+condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação
+trabalhista;
+g) estrangeiros que não tenham representação legal no Brasil com poderes expressos para receber citação e
+responder administrativa ou judicialmente;
+h) sociedades sob falência, concurso de credores, insolvência civil ou em processo de dissolução ou liquidação;
+i) Organizações da Sociedade Civil de Interesse Público – OSCIP, atuando nessa condição (Acórdão nº 746/2014TCU-Plenário);
+j) empresas que não explorem ramo de atividade compatível com o objeto desta licitação.
+
+5.6. A participação na presente licitação implica a aceitação plena e irrevogável de todos os termos, cláusulas e
+condições deste Edital e de seus anexos, a observância dos preceitos legais e regulamentares em vigor e a
+responsabilidade pela fidelidade e legitimidade das informações e dos documentos apresentados em qualquer
+fase do processo.
+5.7. Todos os prazos serão contados a partir das publicações no Portal de Compras Públicas, que se destina à
+realização de todo o procedimento licitatório, desde a publicação do Edital até a homologação do resultado.
+6. DA DISPUTA E DA CONDUÇÃO DO CERTAME
+6.1. Os trabalhos serão conduzidos pelo pregoeiro, auxiliado pela equipe de apoio, mediante a inserção e o
+monitoramento
+
+de
+
+dados
+
+gerados
+
+ou
+
+transferidos
+
+no
+
+endereço
+
+eletrônico
+
+www.portaldecompraspublicas.com.br.
+6.2. Todas as referências de tempo do Edital, do aviso e da sessão pública observarão, obrigatoriamente, o
+horário de Brasília – DF, e dessa forma serão registradas no sistema eletrônico e na documentação relativa ao
+certame.
+6.3. A fase externa da licitação será iniciada com a divulgação do Edital e de seus anexos no PNCP e a publicação
+de seu extrato nos meios exigidos pelo art. 54 da Lei nº 14.133/2021, além da disponibilização no sítio oficial do
+Município e no Portal de Compras Públicas.
+6.4. A participação na licitação se dará por meio da digitação da senha pessoal e intransferível do representante
+credenciado e do subsequente encaminhamento da proposta, exclusivamente por meio do sistema eletrônico,
+observados a data e o horário estabelecidos neste Edital.
+6.5. Caberá ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública, ficando
+responsável pelo ônus decorrente da perda de negócios diante da inobservância de qualquer mensagem
+emitida pelo sistema ou de sua desconexão.
+6.6. Se ocorrer a desconexão do pregoeiro no decorrer da etapa de lances e o sistema eletrônico permanecer
+acessível aos licitantes, os lances continuarão sendo recebidos, sem prejuízo dos atos realizados.
+6.7. Quando a desconexão do pregoeiro persistir por tempo superior a 10 (dez) minutos, a sessão pública será
+suspensa e reiniciada somente após comunicação expressa aos participantes, no sítio eletrônico utilizado para
+divulgação, com antecedência mínima de 24 (vinte e quatro) horas, com o aproveitamento dos atos
+anteriormente praticados.
+6.8. Quando a desconexão representar efetiva e irreparável ruptura no certame, a sessão será definitivamente
+interrompida, com a consequente renovação do procedimento, inclusive com nova publicação do aviso.
+
+6.9. Durante a sessão pública, a comunicação entre o pregoeiro e os licitantes ocorrerá exclusivamente
+mediante troca de mensagens, via chat, em campo próprio do sistema eletrônico. Não será aceito nenhum outro
+tipo de contato, como telefone ou e-mail.
+7. DO ENVIO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+7.1. Após a divulgação do Edital, o licitante deverá encaminhar, exclusivamente por meio do sistema, proposta
+inicial para o(s) lote(s) de seu interesse, com a indicação do valor global do lote e dos preços unitários de cada
+item que o compõe, até a data e o horário estabelecidos para a abertura da sessão, quando se encerrará
+automaticamente a fase de recebimento de propostas.
+7.2. Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a proposta anteriormente
+inserida no sistema. Após o início da sessão pública não caberá desistência da proposta ou do lance, salvo por
+motivo justo decorrente de fato superveniente e aceito pelo pregoeiro.
+7.3. Para inserção da proposta, o licitante deverá observar rigorosamente a descrição, a unidade e o quantitativo
+de cada item do lote, constantes do Anexo I-A, cotando todos os itens e a totalidade dos quantitativos do lote
+(art. 82, II, da Lei nº 14.133/2021).
+7.3.1. No campo “MARCA”, por se tratar de prestação de serviços, deverá ser informada a expressão “serviço
+próprio”.
+7.4. Considerando a participação exclusiva prevista no item 5.2, somente serão aceitas propostas de licitantes
+que tenham declarado, em campo próprio do sistema, o enquadramento como ME/EPP ou equiparada.
+7.5. No ato de envio da proposta, o licitante declarará, em campo próprio do sistema, que cumpre os requisitos
+de habilitação, que sua proposta está em conformidade com as exigências do Edital e que compreende a
+integralidade dos custos para atendimento dos direitos trabalhistas (art. 63, I e § 1º, da Lei nº 14.133/2021),
+sem prejuízo da apresentação da Declaração Unificada (Anexo III).
+7.6. Os documentos de habilitação serão exigidos apenas do licitante provisoriamente vencedor de cada lote,
+após o julgamento das propostas, na forma do item 8.13 (art. 63, II, da Lei nº 14.133/2021).
+7.7. Os documentos de habilitação e as propostas deverão ser enviados preferencialmente em formato PDF.
+Caso não seja possível abrir o arquivo por questões técnicas, o pregoeiro promoverá diligência para sanar o
+vício.
+7.8. Em sede de diligência, será admitida a apresentação de documento novo, ainda que emitido após a abertura
+da sessão pública, destinado a comprovar condição preexistente à data de abertura do certame (art. 64 da Lei
+nº 14.133/2021).
+
+8. DOS PROCEDIMENTOS DA SESSÃO PÚBLICA
+8.1. Aberta a sessão, o pregoeiro verificará as propostas apresentadas e desclassificará, motivadamente,
+aquelas que não estejam em conformidade com os requisitos estabelecidos neste Edital. A desclassificação será
+sempre fundamentada e registrada no sistema, com acompanhamento em tempo real pelos licitantes.
+8.2. O sistema ordenará automaticamente as propostas classificadas, e somente estas participarão da fase de
+lances.
+8.3. A disputa ocorrerá por lote, sobre o valor global do lote, correspondente à soma dos produtos dos preços
+unitários pelas quantidades de cada item constantes do Anexo I-A.
+8.4. Aberta a etapa competitiva, os licitantes poderão encaminhar lances sucessivos exclusivamente por meio
+do sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no registro.
+Durante a sessão, o licitante será informado em tempo real do valor do menor lance registrado, vedada a
+identificação do seu detentor.
+8.5. O licitante somente poderá oferecer valor inferior ao último lance por ele ofertado e registrado pelo
+sistema, observado o intervalo mínimo de diferença de R$ 1,00 (um real) sobre o valor global do lote, que
+incidirá tanto em relação aos lances intermediários quanto em relação ao lance que cobrir a melhor oferta (art.
+57 da Lei nº 14.133/2021).
+8.6. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido e registrado
+em primeiro lugar.
+8.7. O lance que se mostre manifestamente inexequível ou em desacordo com as regras deste Edital poderá ser
+excluído pelo pregoeiro, mediante registro no sistema.
+8.8. A etapa de lances observará o MODO DE DISPUTA ABERTO (art. 56, I, da Lei nº 14.133/2021):
+8.8.1. A etapa de envio de lances durará 10 (dez) minutos e será prorrogada automaticamente pelo sistema
+quando houver lance ofertado nos últimos 2 (dois) minutos do período de duração;
+8.8.2. A prorrogação automática será de 2 (dois) minutos e ocorrerá sucessivamente sempre que houver lances
+enviados nesse período, inclusive quando se tratar de lances intermediários;
+8.8.3. Não havendo novos lances, a etapa será encerrada automaticamente;
+8.8.4. Encerrada a etapa sem prorrogação automática, o pregoeiro poderá, assessorado pela equipe de apoio e
+mediante justificativa, admitir o reinício da etapa de envio de lances, em prol da consecução do melhor preço.
+8.9. Não havendo lances para determinado lote, valerão os preços obtidos na etapa de propostas.
+8.10. Por se tratar de lotes de participação exclusiva de ME/EPP, não se aplica o direito de preferência por
+
+empate ficto previsto nos arts. 44 e 45 da Lei Complementar nº 123/2006.
+8.11. Havendo empate entre propostas, serão utilizados os critérios de desempate do art. 60 da Lei nº
+14.133/2021, na ordem ali estabelecida, e, persistindo o empate, a proposta vencedora será sorteada pelo
+sistema eletrônico dentre as propostas empatadas.
+8.12. Definido o resultado do julgamento do lote, o pregoeiro poderá negociar condições mais vantajosas com
+o primeiro colocado, por meio do chat. A negociação poderá ser feita com os demais licitantes, segundo a ordem
+de classificação, quando o primeiro colocado, mesmo após a negociação, for desclassificado por permanecer
+com preço acima do máximo aceitável (art. 61 da Lei nº 14.133/2021).
+8.13. Concluída a negociação, o licitante melhor classificado deverá encaminhar via sistema, em campo
+próprio do Portal de Compras Públicas, no prazo de 2 (duas) horas, a proposta readequada ao último lance
+ou valor negociado, com os preços unitários de cada item (item 9.6), a planilha de composição do preço do
+Item 02, no caso do Lote 2 (item 9.7), e os documentos de habilitação (item 11), prazo esse prorrogável por
+igual período:
+8.13.1. por solicitação do licitante, mediante justificativa aceita pelo pregoeiro; ou
+8.13.2. de ofício, a critério do pregoeiro, quando constatado que o prazo não é suficiente para o envio dos
+documentos exigidos.
+8.14. O pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à
+compatibilidade do preço em relação ao máximo estipulado e, em seguida, verificará a habilitação do licitante,
+conforme disposições deste Edital.
+8.15. O pregoeiro poderá, no julgamento das propostas e da habilitação, sanar erros ou falhas que não alterem
+a substância das propostas, dos documentos e sua validade jurídica, mediante decisão fundamentada,
+registrada em ata e acessível a todos, atribuindo-lhes validade e eficácia para fins de classificação e habilitação
+(art. 64, § 1º, da Lei nº 14.133/2021).
+8.16. Na hipótese de necessidade de suspensão da sessão pública para a realização de diligências, a sessão será
+reiniciada mediante aviso prévio no sistema com, no mínimo, 24 (vinte e quatro) horas de antecedência, e a
+ocorrência será registrada em ata.
+8.17. Se a proposta vencedora não for aceitável ou se o licitante não atender às exigências de habilitação, o
+pregoeiro examinará a proposta subsequente e assim sucessivamente, na ordem de classificação, até a
+apuração de uma proposta que atenda ao Edital.
+8.18. Constatado o atendimento às exigências estabelecidas no Edital, o licitante será declarado vencedor do
+
+lote.
+8.19. O pregoeiro poderá suspender ou reabrir a sessão pública a qualquer momento, justificadamente.
+8.20. Somente serão disponibilizados para acesso público os documentos de habilitação do licitante cuja
+proposta atenda ao Edital, após concluídos os procedimentos de julgamento e habilitação.
+8.21. O licitante que deixar de apresentar a documentação exigida, inclusive em sede de diligência, que
+apresentar documentação falsa ou que não mantiver a sua proposta será desclassificado ou inabilitado,
+conforme o caso, e ficará sujeito às sanções previstas no item 24 deste Edital.
+8.22. O sistema eletrônico disponibilizará as atas e os relatórios da sessão, que poderão ser visualizados e
+impressos pelos interessados.
+9. DA PROPOSTA DE PREÇOS
+9.1. A proposta eletrônica deverá ser apresentada com base no VALOR GLOBAL DO LOTE, exclusivamente
+mediante cadastramento no sistema, no prazo estipulado no preâmbulo, com a discriminação do preço unitário
+e total de cada item, conforme as unidades e quantidades do Anexo I-A.
+9.2. O licitante deverá cotar todos os itens e a totalidade dos quantitativos estimados do lote para o qual
+apresentar proposta (art. 82, II, da Lei nº 14.133/2021), não sendo admitida proposta parcial.
+9.3. Os preços deverão ser expressos em reais, com no máximo 2 (duas) casas decimais. Havendo divergência
+entre o preço unitário e o total, prevalecerá o preço unitário.
+9.4. Deverão estar incluídas no preço todas as despesas necessárias à execução integral do objeto, tais como
+tributos, encargos sociais, trabalhistas e previdenciários, mão de obra, uniformes, materiais, equipamentos,
+utensílios, transporte, montagem, manutenção, desmontagem, retirada, limpeza e seguros e, no Lote 2, os
+alimentos e as bebidas, a equipe de garçons e o custo do espaço do evento, inclusive o pagamento ao
+proprietário, locador ou responsável pelo local, sem qualquer ônus adicional para o Município (item 6.2, “i” e
+“j”, do Termo de Referência).
+9.5. A PROPOSTA READEQUADA deverá ser apresentada preferencialmente em formato PDF, em papel
+timbrado da empresa, assinada pelo representante legal, conforme o modelo do Anexo VII, contendo:
+a) Razão social, CNPJ, endereço completo, telefone e e-mail para contato e, preferencialmente, banco, agência
+e conta para pagamento;
+b) Lote, número e descrição de cada item, conforme o Anexo I-A, unidade e quantidade;
+c) Preço unitário e total de cada item, ajustados ao último lance ou ao valor negociado, sem que nenhum preço
+
+unitário ultrapasse o máximo aceitável, e valor global do lote em algarismos e por extenso;
+d) Prazo de validade da proposta não inferior a 90 (noventa) dias, contados da data de sua apresentação;
+e) Declaração de que o preço contempla todos os custos indicados no item 9.4.
+9.6.1. No Lote 2, o local do evento não será indicado na proposta, sendo definido pela contratada e comprovado
+após a comunicação da data do evento, nos termos do item 10.4 (item 8.6, “b”, do Termo de Referência).
+9.7. PLANILHA DE COMPOSIÇÃO DO PREÇO (LOTE 2). O licitante classificado em primeiro lugar no Lote 2 deverá
+apresentar, juntamente com a proposta readequada, planilha de composição do preço unitário do Item 02
+(coffee break por atendimento), discriminando os custos dos itens do cardápio, da equipe de garçons e dos
+utensílios e demais insumos (item 8.6, “b”, do Termo de Referência), conforme o modelo constante do Anexo
+VII.
+9.7.1. A planilha destina-se à verificação da compatibilidade e da exequibilidade do preço ofertado e da
+observância das quantidades mínimas por pessoa do Anexo I-A. Erros ou omissões no seu preenchimento
+poderão ser corrigidos em diligência, sem majoração do preço ofertado.
+9.8. O pregoeiro poderá realizar diligências para aferir a exequibilidade da proposta mais bem classificada ou
+exigir do licitante que ela seja demonstrada (art. 59, § 2º, da Lei nº 14.133/2021).
+9.8.1. Considera-se indício de inexequibilidade a proposta com valor inferior a 50% (cinquenta por cento) do
+valor orçado pela Administração para o lote.
+9.8.2. A inexequibilidade somente será considerada após diligência que comprove que o custo do licitante
+ultrapassa o valor da proposta e que inexistem custos de oportunidade capazes de justificar o vulto da oferta.
+9.9. Erros no preenchimento da proposta readequada não constituem motivo para desclassificação quando
+puderem ser corrigidos sem majoração do preço ofertado e sem alteração do objeto ofertado.
+9.10. Decorrido o prazo de validade da proposta sem convocação para a assinatura da Ata de Registro de Preços,
+ficarão os licitantes liberados dos compromissos assumidos (art. 90, § 3º, da Lei nº 14.133/2021).
+10. DO ESPAÇO DO EVENTO E DA SUBCONTRATAÇÃO PARCIAL (LOTE 2)
+10.1. A disponibilização do espaço do evento integra a prestação do serviço do Lote 2 (Item 01) e será realizada
+pela contratada em espaço situado no Município de Imbituba, próprio ou de terceiro, mediante locação, cessão
+ou outro instrumento jurídico válido, sem exigência de propriedade do imóvel pela licitante e sem configurar
+locação de imóvel pelo Município (itens 3.4 e 4.2, “a”, do Termo de Referência).
+10.2. O espaço deverá atender aos seguintes requisitos (item 4.2 do Termo de Referência):
+
+a) capacidade mínima para 700 (setecentas) pessoas sentadas no ambiente principal, com área separada para
+o coffee break, e layout compatível com a acomodação do público, a decoração do Lote 1, a circulação, as rotas
+de saída e a área de alimentação, observada a lotação total autorizada pelo Corpo de Bombeiros Militar,
+incluídas as equipes de trabalho e as demais pessoas presentes;
+b) Atestado de Vistoria para Funcionamento do Corpo de Bombeiros Militar vigente;
+c) ambiente obrigatoriamente climatizado, com iluminação, energia elétrica, cozinha ou copa apta ao serviço e
+limpeza antes, durante e após o evento;
+d) acessibilidade, nos termos da Lei nº 13.146/2015, e sanitários masculino, feminino e acessível em número
+compatível com o público;
+e) liberação do espaço à contratada do Lote 1 para montagem e desmontagem da decoração, nos prazos do
+item 18.5.
+10.3. As cadeiras destinadas ao público serão fornecidas pela contratada do Lote 1, não cabendo à contratada
+do Lote 2 seu fornecimento ou cobrança (item 4.2, “f”, do Termo de Referência).
+10.4. Comprovação do espaço. O local do evento não será indicado na proposta e será definido pela contratada.
+Após a comunicação da data do evento, a contratada apresentará, no prazo de até 5 (cinco) dias úteis,
+declaração do responsável pelo espaço confirmando a reserva para a data do evento e para os períodos de
+montagem e desmontagem, acompanhada da identificação do responsável pelo espaço, do endereço, do
+Atestado de Vistoria do Corpo de Bombeiros vigente e do layout do local. Não será exigida reserva antecipada
+do espaço na fase de licitação (item 4.2.1 do Termo de Referência).
+10.5. A fiscal do contrato poderá realizar vistoria no local para verificar o atendimento aos requisitos deste item.
+10.6. Subcontratação parcial. Nos termos do art. 122 da Lei nº 14.133/2021, é admitida no Lote 2 a utilização
+de espaço de terceiro e a subcontratação parcial, limitada à disponibilização e operação da infraestrutura do
+local, observadas as seguintes condições (item 4.4 do Termo de Referência):
+a) autorização prévia e expressa da Administração para a efetiva subcontratação da parcela permitida;
+b) identificação do responsável pelo espaço e comprovação de sua disponibilidade para a data do evento e para
+os períodos de montagem e desmontagem;
+c) comprovação dos requisitos técnicos, de capacidade, acessibilidade, segurança e regularidade documental
+exigidos para o local no item 10.2;
+d) apresentação de documentação relativa à capacidade do subcontratado, limitada à parcela efetivamente
+executada, sem exigir do mero proprietário ou locador habilitação própria de prestador de bufê;
+
+e) manutenção da responsabilidade integral da contratada pela qualidade, segurança, pontualidade e
+cumprimento das obrigações assumidas;
+f) inclusão de todos os custos no preço contratado, cabendo à contratada o pagamento ao proprietário, locador
+ou subcontratado, sem pagamento direto pelo Município;
+g) vedação à transferência integral do objeto e à subcontratação dos serviços de preparo, fornecimento e
+atendimento do coffee break;
+h) observância das vedações do art. 122, § 3º, da Lei nº 14.133/2021;
+i) autorização prévia da Administração para a substituição do espaço ou do subcontratado, mediante
+comprovação do atendimento integral às condições contratadas.
+10.7. A simples locação ou cessão do imóvel como meio de execução não se confunde com a atribuição de
+serviços a terceiro. Haverá subcontratação apenas quando a operação da infraestrutura do local (por exemplo,
+limpeza, climatização ou apoio técnico do espaço) for executada pelo terceiro, aplicando-se, nesse caso, as
+condições do item 10.6 (item 4.4.1 do Termo de Referência).
+10.8. No Lote 1 é vedada a subcontratação.
+10.9. O pagamento ao proprietário, locador ou responsável pelo espaço é de responsabilidade exclusiva da
+contratada do Lote 2, e seu custo integra o Item 01, não havendo pagamento direto pelo Município ao
+responsável pelo espaço nem contratação do imóvel em separado (item 6.2, “j”, do Termo de Referência).
+11. DA DOCUMENTAÇÃO DE HABILITAÇÃO
+11.1. Os documentos de habilitação deverão estar em nome e com o CNPJ do licitante e em plena validade na
+data de sua apresentação.
+11.1.1. Se a matriz for executar o contrato, toda a documentação deverá ser relativa a ela; se a filial for executar
+o contrato, deverão ser apresentados os documentos da filial, dispensados aqueles que, na forma da lei, forem
+emitidos somente em nome da matriz.
+11.2. Não serão aceitos protocolos nem documentos com prazo de validade vencido. Os documentos expedidos
+pela internet estarão sujeitos à verificação de sua autenticidade pelo pregoeiro, e o Município poderá solicitar,
+a qualquer tempo, a apresentação dos originais.
+11.3. Como condição prévia ao exame da documentação de habilitação, o pregoeiro verificará o eventual
+descumprimento das condições de participação, especialmente quanto à existência de sanção que impeça a
+participação no certame ou a futura contratação, mediante consulta ao Cadastro Nacional de Empresas
+Inidôneas
+
+e
+
+Suspensas
+
+–
+
+CEIS,
+
+ao
+
+Cadastro
+
+Nacional
+
+de
+
+Empresas
+
+Punidas
+
+–
+
+CNEP
+
+(www.portaltransparencia.gov.br) e ao Cadastro Nacional de Condenações Cíveis por Ato de Improbidade
+Administrativa e Inelegibilidade, do Conselho Nacional de Justiça.
+11.4. As declarações e as propostas deverão estar assinadas pelo sócio-administrador do licitante ou por seu
+representante legal. Em caso de representante, deverá ser apresentado instrumento público ou particular de
+procuração, com poderes para a prática dos atos inerentes ao certame, admitida a exigência de reconhecimento
+de firma somente em caso de dúvida de autenticidade (art. 12, V, da Lei nº 14.133/2021).
+11.5. Após a entrega dos documentos de habilitação, não será permitida a substituição ou a apresentação de
+novos documentos, salvo em sede de diligência, para complementação de informações acerca dos documentos
+já apresentados, desde que necessária para apurar fatos existentes à época da abertura do certame, ou para
+atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas (art. 64 da
+Lei nº 14.133/2021).
+11.6. Para as certidões que não apresentarem prazo de validade, considerar-se-á o prazo de 90 (noventa) dias
+a partir da data de emissão.
+11.7. Para habilitação serão exigidos, exclusivamente, os seguintes documentos:
+11.8. HABILITAÇÃO JURÍDICA:
+a) Registro comercial, no caso de empresa individual;
+b) Ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado, em se tratando de sociedades
+empresárias, e, no caso de sociedades por ações, acompanhado de documentos de eleição de seus
+administradores;
+c) Inscrição do ato constitutivo, no caso de sociedades simples, acompanhada de prova da diretoria em
+exercício;
+d) Certificado da Condição de Microempreendedor Individual (CCMEI), no caso de MEI;
+e) Ata de fundação, estatuto social e respectivo registro, no caso de sociedade cooperativa;
+f) Decreto de autorização, em se tratando de empresa ou sociedade estrangeira em funcionamento no País, e
+ato de registro ou autorização para funcionamento expedido pelo órgão competente, quando a atividade assim
+o exigir;
+g) compromisso de constituição do consórcio, se for o caso.
+11.8.1. O objeto social deverá ser compatível com o lote: no Lote 1, serviços de decoração ou ornamentação de
+eventos; no Lote 2, serviços de alimentação para eventos (bufê ou coffee break), não sendo exigida atividade
+de locação ou de exploração de imóveis (item 8.7 do Termo de Referência).
+
+11.9. REGULARIDADE FISCAL, SOCIAL E TRABALHISTA:
+a) Prova de inscrição no Cadastro Nacional da Pessoa Jurídica (CNPJ);
+b) Prova de inscrição no cadastro de contribuintes estadual e/ou municipal, se houver, relativo ao domicílio ou
+sede do licitante, pertinente ao seu ramo de atividade e compatível com o objeto contratual;
+c) Prova de regularidade perante a Fazenda Federal e a Dívida Ativa da União (certidão conjunta RFB/PGFN, que
+abrange as contribuições sociais previdenciárias);
+d) Prova de regularidade perante a Fazenda Estadual do domicílio ou sede do licitante;
+e) Prova de regularidade perante a Fazenda Municipal do domicílio ou sede do licitante;
+f) Prova de regularidade relativa ao Fundo de Garantia por Tempo de Serviço (FGTS);
+g) Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho (Certidão Negativa de Débitos
+Trabalhistas – CNDT), nos termos da Lei nº 12.440/2011;
+h) declaração de cumprimento do disposto no art. 7º, XXXIII, da Constituição Federal (Anexo III).
+11.10. QUALIFICAÇÃO ECONÔMICO-FINANCEIRA:
+a) Certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do licitante. Caso o licitante se
+encontre em recuperação judicial, deverá apresentar, junto com a certidão positiva, o plano de recuperação
+judicial homologado pelo juízo competente e em vigor, ou outro documento emitido pela instância judicial
+competente que certifique a sua aptidão econômica e financeira para participar do certame;
+11.11. QUALIFICAÇÃO TÉCNICA:
+a) Lote 1: no mínimo 1 (um) atestado de capacidade técnica, emitido por pessoa jurídica de direito público ou
+privado, que comprove a prestação de serviços de decoração ou ambientação de eventos;
+b) Lote 2: no mínimo 1 (um) atestado de capacidade técnica, emitido por pessoa jurídica de direito público ou
+privado, que comprove a prestação de serviços de coffee break, sem exigência de quantitativo mínimo de
+pessoas atendidas;
+c) Lote 2: alvará sanitário vigente, emitido pelo órgão de vigilância sanitária competente;
+d) os atestados deverão conter informações suficientes para identificação do emitente e do serviço prestado
+(razão social, CNPJ, descrição dos serviços e identificação do responsável), podendo a Administração promover
+diligência para esclarecê-los ou complementá-los, inclusive com a solicitação de contratos, notas fiscais ou
+termos de recebimento (art. 64 da Lei nº 14.133/2021 e item 8.11 do Termo de Referência).
+11.12. Declarações:
+
+a) Declaração de assinatura do contrato e da Ata de Registro de Preços (Anexo II);
+b) Declaração Unificada (Anexo III);
+c) Declaração de condição de ME/EPP (Anexo IV), quando for o caso.
+12. DOS RECURSOS
+12.1. Caberá recurso, no prazo de 03 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em
+face do julgamento das propostas, do ato de habilitação ou inabilitação de licitante e dos demais atos previstos
+no art. 165, I, da Lei nº 14.133/2021.
+12.2. A intenção de recorrer deverá ser manifestada imediatamente, em campo próprio do sistema, no prazo
+de até 10 (dez) minutos após a declaração do vencedor do lote, sob pena de preclusão, e o prazo para
+apresentação das razões recursais será iniciado na data de intimação ou de lavratura da ata de habilitação ou
+inabilitação (art. 165, § 1º, I, da Lei nº 14.133/2021).
+12.2.1. A falta de manifestação imediata e motivada importará a decadência do direito de recorrer, ficando o
+pregoeiro autorizado a encaminhar o processo para adjudicação e homologação.
+12.2.2. Na análise da intenção de recorrer, o pregoeiro não adentrará no mérito recursal, limitando-se a verificar
+as condições de admissibilidade do recurso.
+12.3. Os demais licitantes ficarão, desde logo, intimados para apresentar contrarrazões no prazo de 03 (três)
+dias úteis, contado da data de intimação pessoal ou de divulgação da interposição do recurso (art. 165, § 4º, da
+Lei nº 14.133/2021).
+12.4. Será assegurada ao licitante vista dos elementos indispensáveis à defesa de seus interesses (art. 165, § 5º,
+da Lei nº 14.133/2021), disponíveis no Portal de Compras Públicas www.portaldecompraspublicas.com.br)
+12.5. Os recursos e as contrarrazões deverão ser apresentados exclusivamente por meio do sistema provedor
+www.portaldecompraspublicas.com.br) acompanhados de documentos que comprovem a habilitação do
+subscritor para agir em nome do licitante. Não serão conhecidos os recursos apresentados por meio diverso,
+fora do prazo legal ou sem a prévia manifestação da intenção de recorrer.
+12.6. O recurso será dirigido à autoridade que praticou o ato recorrido, que poderá reconsiderá-lo no prazo de
+3 (três) dias úteis; não o fazendo, encaminhará o recurso com a sua motivação à autoridade superior, que deverá
+proferir sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos (art. 165, § 2º,
+da Lei nº 14.133/2021).
+12.7. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que
+sobrevenha decisão final da autoridade competente (art. 168 da Lei nº 14.133/2021).
+
+12.8. O acolhimento do recurso implicará a invalidação apenas dos atos insuscetíveis de aproveitamento (art.
+165, § 3º, da Lei nº 14.133/2021).
+12.9. Na contagem dos prazos estabelecidos neste Edital, excluir-se-á o dia do começo e incluir-se-á o do
+vencimento, e os prazos somente se iniciam e vencem em dia de expediente no âmbito do Município (art. 183
+da Lei nº 14.133/2021).
+13. DA ADJUDICAÇÃO E HOMOLOGAÇÃO
+13.1. Encerradas as fases de julgamento e habilitação e decididos os recursos, o processo será encaminhado à
+autoridade superior para adjudicação e homologação, nos termos do art. 71 da Lei nº 14.133/2021.
+13.2. A adjudicação será realizada por lote, podendo um mesmo licitante ser vencedor de um ou de ambos os
+lotes.
+14. DA ATA DE REGISTRO DE PREÇOS
+14.1. Homologada a licitação, o(s) licitante(s) vencedor(es) será(ão) convocado(s) para assinar a Ata de Registro
+de Preços (Anexo V) no prazo de até 05 (cinco) dias úteis, contados do recebimento da convocação, sob pena
+de decair do direito à contratação, sem prejuízo das sanções previstas neste Edital (art. 90 da Lei nº
+14.133/2021).
+14.2. O prazo para assinatura poderá ser prorrogado uma única vez, por igual período, mediante solicitação
+justificada do licitante durante o seu transcurso, aceita pela Administração (art. 90, § 1º, da Lei nº 14.133/2021).
+14.3. Na hipótese de o vencedor não assinar a ata no prazo e nas condições estabelecidos, será facultado à
+Administração convocar os licitantes remanescentes, na ordem de classificação, para fazê-lo em igual prazo e
+nas condições propostas pelo primeiro classificado, observado o art. 90, §§ 2º e 4º, da Lei nº 14.133/2021.
+14.4. A Ata de Registro de Preços terá vigência de 1 (um) ano, contado da data de sua assinatura, e poderá ser
+prorrogada por igual período, desde que comprovado que o preço é vantajoso (art. 84 da Lei nº 14.133/2021).
+A prorrogação somente poderá ocorrer para a realização da Formação dos Professores de 2028, com a mesma
+finalidade, mediante comprovação da demanda e da vantajosidade, e será formalizada por termo aditivo
+durante a vigência da ata, com a anuência do fornecedor, com eventual renovação dos quantitativos na forma
+do art. 78 do Decreto Municipal nº 114/2024, vedadas a prorrogação e a renovação automáticas (item 5.6 do
+Termo de Referência).
+14.5. Condições específicas do registro de preços (art. 82 da Lei nº 14.133/2021):
+a) a quantidade máxima de cada item que poderá ser contratada em cada período de vigência da ata é a
+
+constante do Anexo I-A, observado o item 14.4;
+b) a quantidade mínima a ser cotada corresponde a todos os itens e à totalidade dos quantitativos do lote, não
+se admitindo proposta parcial;
+c) não serão admitidos preços diferentes em razão do local do evento, uma vez que a execução ocorrerá no
+território do Município de Imbituba;
+d) o critério de julgamento é o de menor preço global por lote, observados os preços unitários máximos de cada
+item;
+e) as condições para alteração dos preços registrados constam do item 16;
+f) é admitido o registro de mais de um fornecedor, por meio do cadastro de reserva (item 15);
+g) é vedada a participação do órgão ou entidade em mais de uma ata de registro de preços com o mesmo objeto
+no prazo de validade daquela de que já tiver participado, salvo na ocorrência de ata que tenha registrado
+quantitativo inferior ao máximo previsto no edital (art. 82, VIII);
+h) as hipóteses de cancelamento da ata constam do item 17.
+i) a Ata destina-se exclusivamente à Formação dos Professores da Rede Municipal de Ensino, não sendo utilizada
+para outras ações (item 3.5 do Termo de Referência).
+14.6. A existência de preços registrados não obriga a Administração a contratar, facultada a realização de
+licitação específica para a contratação pretendida, desde que devidamente motivada (art. 83 da Lei nº
+14.133/2021).
+14.7. Fica dispensado o procedimento de Intenção de Registro de Preços, nos termos do art. 86, § 1º, da Lei nº
+14.133/2021, uma vez que a SEDEJ, na condição de órgão gerenciador, é a única contratante (item 3.6 do Termo
+de Referência). Considerando que a Ata se destina exclusivamente a evento próprio da SEDEJ, não será admitida
+a adesão por órgãos ou entidades não participantes.
+14.8. As contratações decorrentes da Ata de Registro de Preços serão formalizadas por termo de contrato
+(Anexo VI), nos termos do art. 95 da Lei nº 14.133/2021, assinado antes do início da execução, com vigência de
+12 (doze) meses contados da data de sua assinatura, podendo ser prorrogada para o mesmo fim, na forma da
+Lei nº 14.133/2021. A vigência do contrato não se confunde com a vigência da Ata nem com os prazos de
+execução e abrange a preparação, a montagem, a realização do evento, a desmontagem, o recebimento e o
+pagamento (itens 5.7 e 5.8 do Termo de Referência).
+14.9. O gerenciamento da Ata de Registro de Preços caberá à Secretaria Municipal de Educação, Esporte e
+Juventude – SEDEJ, que promoverá pesquisa de mercado periódica para verificar a compatibilidade dos preços
+
+registrados com os praticados no mercado.
+14.10. Não será exigida garantia contratual (art. 96 da Lei nº 14.133/2021), considerando que a execução ocorre
+em data única e que o pagamento somente é efetuado após a liquidação da despesa, com o serviço já prestado
+e aceito (item 3.8 do Termo de Referência).
+15. DA FORMAÇÃO DO CADASTRO DE RESERVA
+15.1. Após o encerramento da etapa competitiva, os licitantes poderão reduzir seus preços ao valor da proposta
+do licitante mais bem classificado no lote.
+15.2. A apresentação de novas propostas na forma deste item não prejudicará o resultado do certame em
+relação ao licitante mais bem classificado.
+15.3. Havendo um ou mais licitantes que aceitem cotar suas propostas em valor igual ao do licitante vencedor,
+estes serão classificados segundo a ordem da última proposta individual apresentada durante a fase
+competitiva.
+15.4. A ordem de classificação dos licitantes registrados será respeitada nas contratações e somente será
+utilizada se o melhor colocado não assinar a ata ou tiver seu registro cancelado nas hipóteses previstas neste
+Edital, hipótese em que a habilitação do convocado será verificada no momento da convocação.
+16. DA ALTERAÇÃO DOS PREÇOS REGISTRADOS E DO REAJUSTE
+16.1. Os preços registrados poderão ser alterados ou atualizados em decorrência de eventual redução dos
+preços praticados no mercado ou de fato que eleve o custo dos serviços registrados, nas hipóteses de força
+maior, caso fortuito, fato do príncipe ou fatos imprevisíveis ou previsíveis de consequências incalculáveis,
+mediante instrução documental e análise da Administração. Os preços registrados não serão objeto de reajuste
+inflacionário, supressão ou acréscimo quantitativo durante a vigência da ata, sem prejuízo da incidência desses
+institutos nos contratos dela decorrentes, nos termos do Decreto Municipal nº 114/2024.
+16.2. Quando o preço registrado se tornar superior ao praticado no mercado, a Administração convocará o
+fornecedor para negociar a redução do preço. Não havendo acordo, o fornecedor será liberado do
+compromisso, sem aplicação de penalidade, e a Administração convocará os integrantes do cadastro de reserva,
+na ordem de classificação, para negociação.
+16.3. Quando o preço de mercado se tornar superior ao preço registrado e o fornecedor não puder cumprir o
+compromisso, poderá requerer a revisão do preço, mediante comprovação documental do fato superveniente
+e de seu impacto sobre os custos. Indeferido o pedido, o fornecedor poderá ser liberado do compromisso,
+observado o item 17.
+
+16.4. Os preços serão fixos e irreajustáveis pelo prazo de 1 (um) ano, contado da data de consolidação do
+orçamento estimado (data-base), fixada em 11 de dezembro de 2026. Após esse prazo, os preços dos contratos
+decorrentes da Ata poderão ser reajustados, mediante requerimento da contratada, pela variação acumulada
+do Índice Nacional de Preços ao Consumidor Amplo – IPCA, calculado pelo IBGE, ou de outro índice que
+oficialmente venha a substituí-lo (arts. 25, § 7º, e 92, V e § 3º, da Lei nº 14.133/2021), observadas as orientações
+do Prejulgado nº 2049 do TCE/SC (itens 7.8 e 9.3.1 do Termo de Referência).
+16.5. O reajustamento não se confunde com a revisão destinada ao restabelecimento do equilíbrio econômicofinanceiro, que poderá ser requerida nas hipóteses legalmente admitidas, mediante demonstração analítica dos
+fatos e de seus efeitos sobre os encargos contratuais.
+17. DO CANCELAMENTO DA ATA DE REGISTRO DE PREÇOS
+17.1. O registro do fornecedor será cancelado pelo Município de Imbituba quando o fornecedor:
+a) descumprir as condições da Ata de Registro de Preços;
+b) não retirar a nota de empenho ou instrumento equivalente, ou não assinar o contrato, no prazo estabelecido
+pela Administração, sem justificativa aceitável;
+c) não aceitar reduzir o preço registrado, na hipótese de este se tornar superior ao praticado no mercado;
+d) sofrer as sanções previstas nos incisos III ou IV do caput do art. 156 da Lei nº 14.133/2021;
+e) não assinar a Ata de Registro de Preços no prazo estabelecido.
+17.2. O registro também poderá ser cancelado por razões de interesse público devidamente demonstradas e
+justificadas pelo Município de Imbituba.
+17.3. O fornecedor poderá solicitar o cancelamento do seu registro: (a) por escrito, antes da emissão da ordem
+de serviço, comprovando estar impossibilitado de cumprir as exigências da ata; ou (b) por escrito, na ocorrência
+de fato superveniente decorrente de caso fortuito ou força maior, devidamente comprovado.
+17.4. A solicitação do fornecedor poderá não ser aceita pelo Município, facultando-se a este a aplicação das
+sanções previstas neste Edital.
+17.5. O cancelamento será formalizado em processo próprio, assegurados o contraditório e a ampla defesa, e
+comunicado ao fornecedor por meio que assegure a certeza da ciência, juntando-se o comprovante ao processo.
+17.6. Cancelado o registro, cessarão as atividades do fornecedor relativas aos itens correspondentes, sem
+prejuízo do cumprimento das ordens de serviço já emitidas.
+
+18. DAS CONDIÇÕES DE EXECUÇÃO DOS SERVIÇOS E DO RECEBIMENTO
+18.1. Data e períodos. Os serviços serão prestados em 1 (um) dia, entre 10 e 16 de fevereiro de 2027, em data
+a ser definida pela SEDEJ e comunicada às contratadas com antecedência mínima de 15 (quinze) dias, nos
+períodos matutino e vespertino (item 1.8 do Termo de Referência). A execução terá início com a emissão da
+nota de empenho e da ordem de serviço pela SEDEJ (item 5.3 do Termo de Referência).
+18.2. Condições gerais. As contratadas deverão (item 5.1 do Termo de Referência):
+a) executar integralmente os serviços conforme as especificações do Termo de Referência, a proposta
+apresentada e as condições contratuais;
+b) participar de reunião de alinhamento com a SEDEJ, com antecedência mínima de 10 (dez) dias da data do
+evento, para definição do cronograma, do layout, dos horários de serviço e dos demais detalhes da execução;
+c) submeter previamente à SEDEJ qualquer alteração necessária na execução;
+d) atuar de forma coordenada entre os lotes, especialmente quanto aos horários de acesso ao espaço;
+e) reparar, corrigir ou refazer imediatamente, sem ônus, os serviços que apresentem vícios ou
+desconformidades;
+f) apresentar a equipe identificada e uniformizada e, no Lote 2, com uso obrigatório de touca, luvas e demais
+itens exigidos para o manuseio de alimentos.
+18.3. Requisitos do Lote 1 – Decoração e ambientação (item 4.1 do Termo de Referência):
+a) fornecimento de todos os materiais descritos no Anexo I-A, inclusive as 700 (setecentas) cadeiras destinadas
+ao público, limpos, em bom estado de conservação e sem riscos aos participantes;
+b) instalações elétricas seguras para a cortina de LED e demais itens iluminados, com cabos protegidos e fixados
+de modo a evitar acidentes;
+c) cores, modelos e disposição da decoração definidos previamente com a SEDEJ, mediante apresentação de
+proposta de layout pela contratada;
+d) montagem concluída antes do início do evento, manutenção e ajustes durante sua realização, e
+desmontagem, retirada e limpeza após o encerramento, conforme os prazos do item 18.5;
+e) equipe própria, identificada e em número suficiente para a execução dos serviços.
+18.4. Requisitos do Lote 2 – Coffee break (itens 1.11 e 4.2 do Termo de Referência), além dos requisitos do
+espaço previstos no item 10:
+a) coffee break conforme o cardápio, as quantidades mínimas por pessoa e as gramaturas constantes do Anexo
+
+I-A, com alimentos preparados no dia do evento, transportados e mantidos em temperatura adequada;
+b) os 8 (oito) mini salgados convencionais por pessoa serão distribuídos em quantidades aproximadamente
+iguais entre as variedades previstas no cardápio de cada período, e o bolo convencional será dividido igualmente
+entre os sabores previstos para o período;
+c) os itens sem glúten deverão ser identificados e servidos em mesa própria, com utensílios exclusivos, evitando
+contaminação cruzada;
+d) equipe mínima de 06 (seis) garçons uniformizados por período, além de açúcar, adoçante, mesas e toalhas
+para o buffet, réchauds, bandejas, garrafas térmicas, jarras, copos, xícaras, pratos, talheres e guardanapos, sem
+custo adicional;
+e) reposição de alimentos e bebidas durante todo o período de serviço de cada turno, até o atendimento das
+quantidades mínimas por pessoa, não caracterizando fornecimento ilimitado, além do recolhimento de
+utensílios e da limpeza da área de serviço;
+f) as quantidades mínimas servirão de parâmetro para a fiscalização e serão ajustadas proporcionalmente ao
+número de atendimentos efetivamente contratado;
+g) alvará sanitário vigente e cumprimento das boas práticas de manipulação de alimentos (RDC Anvisa nº
+216/2004).
+18.5. Prazos de execução (item 5.2 do Termo de Referência):
+a) comunicação da data do evento: a SEDEJ comunicará às contratadas a data do evento com antecedência
+mínima de 15 (quinze) dias;
+b) comprovação do espaço (Lote 2): até 5 (cinco) dias úteis contados da comunicação da data, nos termos do
+item 10.4;
+c) confirmação do número de participantes: a SEDEJ informará à contratada do Lote 2 o número de
+atendimentos de cada período, na ordem de serviço ou com antecedência mínima de 5 (cinco) dias úteis da
+data do evento;
+d) liberação do espaço para a decoração: a contratada do Lote 2 deverá disponibilizar o espaço à contratada
+do Lote 1 a partir das 14h do dia anterior ao evento, ou em outro horário acordado entre as partes e aprovado
+pela SEDEJ;
+e) montagem da decoração (Lote 1): concluída com antecedência mínima de 2 (duas) horas do início do evento;
+f) montagem do coffee break (Lote 2): concluída com antecedência mínima de 1 (uma) hora do horário de
+serviço de cada período;
+
+g) desmontagem, retirada e limpeza (Lote 1): após o encerramento do evento, até as 12h do dia seguinte, ou
+em outro horário acordado com a contratada do Lote 2.
+18.6. O descumprimento dos prazos caracteriza infração contratual, sujeita às sanções do item 24.
+Considerando que o evento ocorre em data única, o atraso superior a 1 (uma) hora no início do serviço do
+evento ou a não disponibilização do espaço na data definida caracteriza inadimplemento definitivo, nos termos
+do item 24.5.
+18.7. Recebimento. O objeto será recebido, nos termos do art. 140 da Lei nº 14.133/2021 (item 5.4 do Termo
+de Referência):
+a) provisoriamente, pela fiscal do contrato, mediante registro das ocorrências e verificação da conformidade
+com as especificações: no Lote 1, após a conclusão da desmontagem, retirada dos materiais e limpeza; no Lote
+2, após o término do evento e a limpeza da área de serviço;
+b) definitivamente, pela gestora do contrato, em até 5 (cinco) dias úteis após o recebimento provisório,
+mediante termo circunstanciado.
+18.8. Os materiais, alimentos ou serviços em desacordo com as especificações deverão ser substituídos ou
+refeitos imediatamente após a notificação, às expensas da contratada (item 6.2, “c”, do Termo de Referência),
+sem prejuízo da glosa e das sanções cabíveis.
+18.9. O recebimento definitivo não exclui a responsabilidade civil da contratada pela qualidade e segurança dos
+serviços prestados, nos limites estabelecidos pela lei e pelo contrato (item 5.5 do Termo de Referência).
+18.10. Sustentabilidade. As contratadas observarão o uso racional de água, energia e materiais, a preferência
+por utensílios reutilizáveis e a redução de descartáveis, a separação de recicláveis e a destinação adequada dos
+resíduos, inclusive orgânicos (item 4.3 do Termo de Referência).
+18.11. Em caso de cancelamento ou adiamento do evento, a SEDEJ comunicará imediatamente as contratadas,
+aplicando-se as regras de pagamento do item 20.2.
+18.12. Demais informações sobre a execução constam do Termo de Referência e do Estudo Técnico Preliminar.
+19. DA GESTÃO E DA FISCALIZAÇÃO
+19.1. A execução da Ata de Registro de Preços e dos contratos dela decorrentes será acompanhada e fiscalizada
+por representantes da Administração especialmente designados, nos termos dos arts. 7º e 117 da Lei nº
+14.133/2021 e do Decreto Municipal nº 114/2024, ficando indicadas para cada lote, mediante formalização do
+ato de designação pela autoridade competente (item 6.7 do Termo de Referência): Karolayne Marques Cascaes,
+Chefe de Serviços de Apoio Administrativo, matrícula nº 119.671-9, como gestora; Gabriela Miranda Floriano,
+
+Chefe de Serviço do Ensino Fundamental – Anos Finais, matrícula nº 5778, como fiscal; e Vanusa Machado de
+Moraes Silva, Chefe de Serviço da Educação Infantil, matrícula nº 6034, como fiscal suplente.
+19.2. Compete à gestora realizar reunião inicial com a contratada; acompanhar o cumprimento das cláusulas
+contratuais; analisar os relatórios da fiscalização; propor a aplicação de sanções; efetuar o recebimento
+definitivo; atestar as notas fiscais e controlar os pagamentos, observando que o valor contratado não seja
+ultrapassado (item 6.8 do Termo de Referência).
+19.3. Compete à fiscal conhecer integralmente o contrato e o Edital; verificar a comprovação do espaço e,
+quando necessário, vistoriar o local; acompanhar a montagem e a execução dos serviços no dia do evento;
+verificar as quantidades e a qualidade dos alimentos, bebidas e materiais; registrar por escrito as falhas e exigir
+sua correção imediata; efetuar o recebimento provisório; e comunicar à gestora as irregularidades passíveis de
+penalidade (item 6.9 do Termo de Referência).
+19.4. A fiscal suplente atuará nas ausências e nos impedimentos da fiscal titular, com as mesmas atribuições.
+19.5. O fiscal anotará em registro próprio todas as ocorrências relacionadas à execução, determinando o que
+for necessário à regularização das faltas ou dos defeitos observados, e informará a seus superiores, em tempo
+hábil, as situações que demandarem decisão ou providência que ultrapasse sua competência, sendo auxiliado
+pelos órgãos de assessoramento jurídico e de controle interno (art. 117, §§ 1º a 3º, da Lei nº 14.133/2021).
+19.6. A fiscalização não exclui nem reduz a responsabilidade da contratada pelos danos causados à
+Administração ou a terceiros (art. 120 da Lei nº 14.133/2021).
+20. DO PAGAMENTO
+20.1. Medição (item 7.1 do Termo de Referência):
+a) Lote 1: pelos itens efetivamente fornecidos e instalados, conforme a ordem de serviço, após o recebimento
+definitivo;
+b) Lote 2 – Item 01: 01 (um) evento, mediante comprovação e aceite da disponibilização do espaço nas
+condições do item 10, após o recebimento definitivo;
+c) Lote 2 – Item 02: pelo número de atendimentos por pessoa por período confirmado à contratada nos termos
+do item 18.5, “c”, multiplicado pelo preço unitário, mediante comprovação e aceite do fornecimento
+correspondente, após o recebimento definitivo.
+20.2. Regras de redução, insuficiência e cancelamento (Lote 2) (item 7.2 do Termo de Referência):
+a) reduções do número de participantes comunicadas após o prazo de confirmação do item 18.5, “c”, não
+reduzirão o pagamento do quantitativo confirmado;
+
+b) a insuficiência de fornecimento em relação ao cardápio e às quantidades mínimas confirmadas implicará
+glosa proporcional do valor correspondente, sem prejuízo das sanções;
+c) em caso de cancelamento do evento pela Administração após a comunicação da data, serão pagos o Item 01
+(espaço) e os custos do Item 02 comprovadamente incorridos pela contratada até a data do cancelamento,
+mediante apresentação de documentos comprobatórios;
+d) não haverá pagamento quando o cancelamento ou a não realização decorrer de culpa da contratada.
+20.3. Nota fiscal. Será aceita nota fiscal única por lote, com a discriminação dos itens e respectivos valores, que
+deverá identificar o processo, a Ata de Registro de Preços, o contrato e a nota de empenho. No Lote 2, a
+disponibilização do espaço (Item 01) integra a prestação do serviço e será discriminada na mesma nota fiscal do
+coffee break (Item 02), observadas a legislação tributária e as retenções previstas na legislação municipal (item
+7.3 do Termo de Referência).
+20.4. Liquidação. A liquidação da despesa ocorrerá em até 10 (dez) dias úteis, contados do recebimento
+definitivo, mediante apresentação de nota fiscal atestada pela fiscal e pela gestora do contrato, das certidões
+de regularidade fiscal e trabalhista (Fazenda Federal e Dívida Ativa da União, Fazenda Estadual, Fazenda
+Municipal, FGTS e CNDT), do termo de recebimento definitivo e dos documentos comprobatórios da execução,
+incluindo registro fotográfico, no que couber, em atendimento ao art. 63 da Lei Federal nº 4.320/1964 e à
+Instrução Normativa nº TC-0020/2015 do Tribunal de Contas do Estado de Santa Catarina (item 7.4 do Termo
+de Referência).
+20.5. O pagamento será efetuado no prazo de até 30 (trinta) dias, contados da liquidação da despesa, por
+depósito em conta bancária da contratada, mediante nota fiscal assinada pelo Secretário da pasta, observada a
+ordem cronológica de pagamentos do art. 141 da Lei nº 14.133/2021, considerando como marco inicial a data
+da liquidação da despesa, conforme orientação do Prejulgado nº 2539/2025 do TCE/SC (item 7.5 do Termo de
+Referência).
+20.6. Constatada irregularidade na nota fiscal, esta será devolvida à contratada para correção, com as
+informações que motivaram a rejeição, contando-se o prazo para pagamento a partir da data de sua
+reapresentação, sem qualquer ônus para o Município.
+20.7. Havendo pendência ou controvérsia relativa à execução, será retido somente o valor correspondente à
+parcela controversa ou à obrigação descumprida, sendo paga a parcela incontroversa no prazo previsto, nos
+termos do art. 143 da Lei nº 14.133/2021 (item 7.6 do Termo de Referência).
+20.8. Nenhum pagamento implicará aceitação de vício oculto. A Administração poderá glosar valores,
+compensar prejuízos nos limites legais e exigir a restituição de pagamento indevido, mediante processo regular,
+
+além de proceder às retenções tributárias previstas na legislação.
+20.9. Não haverá, sob hipótese alguma, pagamento antecipado.
+20.10. Em caso de atraso no pagamento imputável à Administração, o valor devido será atualizado
+monetariamente pela variação do IPCA/IBGE, pro rata die, desde a data do vencimento até a data do efetivo
+pagamento (item 7.7 do Termo de Referência).
+21. DOS RECURSOS ORÇAMENTÁRIOS
+21.1. Por se tratar de Sistema de Registro de Preços, a indicação da dotação orçamentária somente será exigida
+no momento da formalização de cada contratação. As despesas correrão por conta das dotações orçamentárias
+próprias da Secretaria Municipal de Educação, Esporte e Juventude – SEDEJ para o exercício de 2027 (item 10.2
+do Termo de Referência).
+22. DAS OBRIGAÇÕES DA CONTRATADA
+22.1. Constituem obrigações da contratada, além das demais previstas neste Edital, na Ata de Registro de
+Preços, no contrato e no Termo de Referência (itens 5.1 e 6.2):
+a) atender às solicitações de contratação efetuadas durante a vigência da Ata, limitadas ao quantitativo
+registrado;
+b) prestar os serviços de acordo com as especificações do Termo de Referência, a proposta apresentada e a
+legislação vigente, observados os prazos do item 18.5;
+c) substituir ou refazer, às suas expensas, materiais, alimentos ou serviços em desacordo com as especificações,
+imediatamente após a notificação;
+d) comunicar à SEDEJ qualquer irregularidade verificada durante a execução;
+e) manter, durante a vigência da Ata e do contrato, todas as condições de habilitação e qualificação exigidas na
+licitação, inclusive o alvará sanitário, no Lote 2;
+f) incluir no preço todos os custos diretos e indiretos, inclusive transporte, mão de obra, materiais e
+equipamentos, e arcar com as despesas de deslocamento, transporte, alimentação e demais custos de seus
+colaboradores relacionados à execução;
+g) no Lote 2, arcar integralmente com o pagamento ao proprietário, locador ou responsável pelo espaço do
+evento, cujo custo integra o Item 01, e comprovar a disponibilidade e as condições do espaço nos termos dos
+itens 10.4 e 18.5;
+h) manter preposto e contato operacional (telefone e e-mail) para atendimento das demandas da SEDEJ (art.
+
+118 da Lei nº 14.133/2021);
+i) cumprir a legislação trabalhista, previdenciária, fiscal, ambiental e de segurança alimentar, bem como a
+reserva de cargos para pessoa com deficiência, reabilitado da Previdência Social e aprendiz (art. 116 da Lei nº
+14.133/2021);
+j) responder pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução, cuja
+inadimplência não transfere à Administração a responsabilidade pelo seu pagamento (art. 121 da Lei nº
+14.133/2021);
+k) responsabilizar-se pelos danos causados diretamente à Administração ou a terceiros em razão da execução,
+não excluindo nem reduzindo essa responsabilidade a fiscalização ou o acompanhamento pelo Município (art.
+120 da Lei nº 14.133/2021);
+l) não transferir a terceiros a execução do objeto, ressalvada a subcontratação parcial admitida no Lote 2, nos
+termos do item 10.6;
+m) manter endereço eletrônico válido para comunicação com a Administração durante toda a vigência,
+comunicando imediatamente qualquer alteração;
+n) tratar os dados pessoais a que tiver acesso em razão da execução em conformidade com a Lei nº 13.709/2018
+(LGPD);
+o) assinar digitalmente, com certificação ICP-Brasil ou gov.br, todos os documentos decorrentes do processo
+licitatório (Lei nº 14.063/2020).
+23. DAS OBRIGAÇÕES DO MUNICÍPIO DE IMBITUBA
+23.1. Constituem obrigações do Município:
+a) comunicar às contratadas a data do evento e informar à contratada do Lote 2 o número de participantes de
+cada período, nos prazos do item 18.5;
+b) emitir as notas de empenho e as ordens de serviço;
+c) comunicar às contratadas as ocorrências relacionadas à execução do objeto;
+d) acompanhar e fiscalizar a execução dos serviços, registrando as falhas e solicitando as medidas corretivas;
+e) rejeitar, no todo ou em parte, os serviços executados em desacordo com o contrato;
+f) efetuar o pagamento nas condições estabelecidas neste Edital;
+g) aplicar as sanções administrativas cabíveis, assegurados o contraditório e a ampla defesa;
+h) prestar as informações e os esclarecimentos solicitados pelas contratadas;
+
+i) divulgar a ata e os contratos no PNCP e publicar os respectivos extratos, na forma da lei.
+24. DAS INFRAÇÕES ADMINISTRATIVAS E DAS SANÇÕES
+24.1. Comete infração administrativa, nos termos do art. 155 da Lei nº 14.133/2021, o licitante ou o contratado
+que:
+I – der causa à inexecução parcial do contrato ou da Ata de Registro de Preços;
+II – der causa à inexecução parcial que cause grave dano à Administração, ao funcionamento dos serviços
+públicos ou ao interesse coletivo, a exemplo da não realização ou do comprometimento do evento;
+III – der causa à inexecução total do contrato ou da Ata de Registro de Preços;
+IV – deixar de entregar a documentação exigida para o certame ou qualquer documento solicitado pelo
+pregoeiro durante o certame;
+V – não mantiver a proposta, salvo em decorrência de fato superveniente devidamente justificado, em especial
+quando não enviar a proposta readequada ao último lance ou após a negociação, recusar-se a enviar o
+detalhamento da proposta quando exigível, pedir para ser desclassificado quando encerrada a etapa
+competitiva ou deixar de apresentar a planilha de composição do preço exigida no item 9.7;
+VI – não celebrar o contrato ou não assinar a Ata de Registro de Preços, ou não entregar a documentação exigida
+para a contratação, quando convocado dentro do prazo de validade de sua proposta;
+VII – ensejar o retardamento da execução ou da entrega do objeto sem motivo justificado;
+VIII – apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante
+a licitação ou a execução do contrato;
+IX – fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+X – comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em especial agir em conluio ou
+induzir deliberadamente a erro no julgamento;
+XI – praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+XII – praticar ato lesivo previsto no art. 5º da Lei nº 12.846/2013.
+24.2. Serão aplicadas ao responsável pelas infrações administrativas, garantida a prévia defesa e sem prejuízo
+das responsabilidades civil e criminal, as seguintes sanções (art. 156 da Lei nº 14.133/2021):
+a) advertência, aplicada exclusivamente pela infração do inciso I do item 24.1, quando não se justificar a
+imposição de penalidade mais grave;
+b) multa, nos termos do item 24.4;
+
+c) impedimento de licitar e contratar no âmbito da Administração Pública direta e indireta do Município de
+Imbituba, pelo prazo máximo de 3 (três) anos, pelas infrações dos incisos II a VII do item 24.1, quando não se
+justificar a imposição de penalidade mais grave;
+d) declaração de inidoneidade para licitar ou contratar no âmbito da Administração Pública direta e indireta de
+todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos, pelas infrações dos
+incisos VIII a XII do item 24.1, bem como pelas infrações dos incisos II a VII que justifiquem a imposição de
+penalidade mais grave.
+24.3. Na aplicação das sanções serão considerados a natureza e a gravidade da infração cometida, as
+peculiaridades do caso concreto, as circunstâncias agravantes ou atenuantes, os danos que dela provierem para
+a Administração Pública e a implantação ou o aperfeiçoamento de programa de integridade (art. 156, § 1º, da
+Lei nº 14.133/2021).
+24.4. A multa, que não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por
+cento) do valor do contrato licitado ou celebrado (art. 156, § 3º, da Lei nº 14.133/2021), observará os seguintes
+parâmetros (item 6.4 do Termo de Referência):
+a) multa moratória de 2% (dois por cento) por hora ou fração de atraso em relação aos prazos do item 18.5
+(montagem, liberação do espaço e início do serviço), calculada sobre o valor do respectivo lote, observado o
+item 24.5;
+b) multa compensatória de 20% (vinte por cento) sobre o valor correspondente à parcela não fornecida ou
+executada em desacordo, em caso de inexecução parcial, como falta de itens ou de quantidades, sem prejuízo
+da glosa prevista no item 20.2, “b”;
+c) multa compensatória de 20% (vinte por cento) sobre o valor do respectivo lote, em caso de inexecução total;
+d) na fase licitatória, multa de 0,5% (cinco décimos por cento) a 15% (quinze por cento) pelas infrações dos
+incisos IV, V e VI do item 24.1, e de 15% (quinze por cento) a 30% (trinta por cento) pelas infrações dos incisos
+VIII a XII, calculada sobre o valor estimado do lote em que o licitante tenha cometido a infração.
+24.5. Considerando que o evento ocorre em data única, o atraso superior a 1 (uma) hora no início do serviço do
+evento, ou a não disponibilização do espaço na data definida, caracteriza inadimplemento definitivo, pela perda
+da utilidade do serviço, ensejando a inexecução total do contrato, apurada a responsabilidade da contratada
+em processo administrativo (item 6.5 do Termo de Referência).
+24.6. A multa poderá ser aplicada cumulativamente com as demais sanções (art. 156, § 7º, da Lei nº
+14.133/2021) e será descontada dos pagamentos eventualmente devidos ou cobrada judicialmente, devendo
+
+ser recolhida no prazo de 15 (quinze) dias úteis a contar da comunicação oficial.
+24.7. Na aplicação da multa será facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado
+da data de sua intimação (art. 157). A aplicação das sanções de impedimento de licitar e contratar e de
+declaração de inidoneidade dependerá de processo de responsabilização conduzido por comissão composta de
+2 (dois) ou mais servidores estáveis, com prazo de 15 (quinze) dias úteis para defesa (art. 158 da Lei nº
+14.133/2021).
+24.8. As sanções aplicadas serão registradas no Cadastro Nacional de Empresas Inidôneas e Suspensas – CEIS e
+no Cadastro Nacional de Empresas Punidas – CNEP, no prazo de 15 (quinze) dias úteis contado da data de sua
+aplicação (art. 161 da Lei nº 14.133/2021), admitida a reabilitação nos termos do art. 163.
+24.9. Os atos previstos como infrações administrativas na Lei nº 14.133/2021 que também sejam tipificados
+como atos lesivos na Lei nº 12.846/2013 serão apurados e julgados conjuntamente, nos mesmos autos (art. 159
+da Lei nº 14.133/2021).
+24.10. O fornecedor aceita receber citações e intimações referentes a processos administrativos no e-mail
+informado no sistema ou na proposta, devendo qualquer modificação ser comunicada com antecedência, sob
+pena de se reputarem válidas as intimações enviadas, iniciando-se a contagem do prazo após 5 (cinco) dias
+corridos do encaminhamento do e-mail.
+24.11. Aplicam-se subsidiariamente as disposições do Decreto Municipal nº 114.
+25. DO PREGÃO
+25.1. A critério do Município de Imbituba, este Pregão poderá:
+a) ser anulado, de ofício ou por provocação de terceiros, se houver ilegalidade insanável, mediante parecer
+escrito e devidamente fundamentado;
+b) ser revogado, por motivo de conveniência e oportunidade, em razão de fato superveniente devidamente
+comprovado (art. 71, II e III, e § 2º, da Lei nº 14.133/2021); ou
+c) ter sua data de abertura transferida e as condições do Edital alteradas, observado o art. 55, § 1º, da Lei nº
+14.133/2021.
+25.2. A anulação do procedimento licitatório por motivo de ilegalidade não gera obrigação de indenizar,
+ressalvado o disposto no art. 149 da Lei nº 14.133/2021, e a nulidade do procedimento induz à das contratações
+dele decorrentes.
+25.3. Nos casos de anulação e revogação, será assegurada a prévia manifestação dos interessados (art. 71, § 3º,
+da Lei nº 14.133/2021).
+
+26. DAS DISPOSIÇÕES FINAIS
+26.1. É facultado ao pregoeiro, auxiliado pela equipe de apoio, proceder, em qualquer fase da licitação, a
+diligências destinadas a esclarecer ou a complementar a instrução do processo.
+26.2. O pregoeiro e a equipe de apoio, no interesse público, poderão relevar omissões puramente formais,
+desde que não reste infringido o princípio da vinculação ao instrumento convocatório.
+26.3. A simples apresentação de proposta implica a aceitação das condições estabelecidas neste Edital.
+26.4. É proibido a qualquer licitante tentar impedir o curso normal do processo licitatório mediante a utilização
+de recursos ou meios meramente protelatórios, sujeitando-se o autor às sanções legais e administrativas,
+inclusive às previstas nos arts. 337-E a 337-P do Código Penal (Capítulo II-B do Título XI da Parte Especial, incluído
+pela Lei nº 14.133/2021).
+26.5. O contratado deverá, obrigatoriamente, assinar digitalmente, com certificação ICP-Brasil ou gov.br
+(https://www.gov.br/governodigital/pt-br/assinatura-eletronica), todos os documentos decorrentes do
+processo licitatório, tais como Atas de Registro de Preços, contratos e termos aditivos (Lei nº 14.063/2020).
+26.6. Os casos omissos serão resolvidos pelo pregoeiro ou pela autoridade competente, com base na Lei nº
+14.133/2021, na Lei Complementar nº 123/2006, no Decreto Municipal nº 114/2024 e nas demais normas
+aplicáveis.
+26.7. Integram este Edital os seguintes anexos:
+ANEXO I – Termo de Referência e Estudo Técnico Preliminar;
+ANEXO I-A – Quadro de Lotes, Itens, Preços Unitários Máximos Aceitáveis e Cardápio;
+ANEXO II – Declaração de Assinatura do Contrato e da Ata de Registro de Preços;
+ANEXO III – Modelo de Declaração Unificada;
+ANEXO IV – Modelo de Declaração de Condição de ME/EPP;
+ANEXO V – Minuta da Ata de Registro de Preços;
+ANEXO VI – Minuta do Contrato;
+ANEXO VII – Modelo de Proposta e de Planilha de Composição do Preço do Item 02 do Lote 2.
+27. DO FORO
+27.1. Para dirimir as questões oriundas deste Edital e das contratações dele decorrentes, será competente o
+Foro da Comarca de Imbituba/SC, com renúncia a qualquer outro, por mais privilegiado que seja (art. 92, § 1º,
+da Lei nº 14.133/2021).
+
+Imbituba, 21 de dezembro de 2026.
+
+Josué Bilherva Soares Espezim
+Secretário Municipal de Educação, Esporte e Juventude – SEDEJ
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+
+ANEXO I
+TERMO DE REFERÊNCIA E ESTUDO TÉCNICO PRELIMINAR
+(Anexo ao Portal Nacional de Contratações Públicas – PNCP)
+O Termo de Referência e o Estudo Técnico Preliminar integram este Edital e encontram-se disponibilizados na
+íntegra no PNCP, no Portal de Compras Públicas e no site https://imbituba.atende.net/.
+(A proposta eletrônica deverá ser inserida por meio do endereço www.portaldecompraspublicas.com.br)
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+ANEXO I-A
+QUADRO DE LOTES, ITENS, PREÇOS UNITÁRIOS MÁXIMOS ACEITÁVEIS E CARDÁPIO
+As especificações, unidades, quantidades, cardápio e gramaturas abaixo reproduzem o Termo de Referência
+(itens 1.10, 1.11 e 9.4). Os preços unitários correspondem à média das cotações cadastradas no sistema IPM,
+conforme a pesquisa de preços consolidada no Estudo Técnico Preliminar em 11/12/2026, e constituem os
+preços unitários máximos aceitáveis de cada item (item 9.5 do Edital). Ambos os lotes são de participação
+exclusiva de ME/EPP (EXCL. – art. 48, I, da LC nº 123/2006).
+Quadro 1 – Lote 1 – Decoração e ambientação
+Item
+01
+02
+03
+04
+05
+06
+07
+08
+09
+10
+11
+
+Descrição (Termo de Referência)
+Mesa em madeira rústica, dimensões mínimas de
+2,50 m x 1,50 m
+Toalha para mesa, dimensões mínimas de 3,50 m x
+2,50 m, cor a combinar
+Arranjo de flores e folhas naturais para centro de
+mesa de autoridades, cor a combinar
+Cadeira plástica branca, sem braço, resistente,
+limpa e em bom estado
+Malha decorativa de aproximadamente 3,00 m x
+3,00 m, cor a combinar
+Arranjo de pé com flores e folhas artificiais, altura
+entre 1,50 m e 2,00 m
+Biombo estável, com acabamento adequado,
+dimensões mínimas de 2,00 m x 1,50 m
+Aparador rústico, medidas mínimas de 90 cm de
+largura, 34,7 cm de altura e 34,7 cm de
+profundidade
+Cortina de LED, mínimo 3,00 m x 2,00 m, lâmpadas
+branco quente, instalada e em funcionamento
+Tapete de 2,00 m x 2,00 m, cor a combinar
+Mobilização, transporte, mão de obra, montagem,
+manutenção/ajustes durante o evento,
+desmontagem, retirada e limpeza
+
+Preço unit.
+Valor total (R$)
+máx. (R$)
+
+Unid.
+
+Qtd.
+
+Un.
+
+1
+
+197,74
+
+197,74
+
+EXCL.
+
+Un.
+
+1
+
+19,35
+
+19,35
+
+EXCL.
+
+Un.
+
+1
+
+200,75
+
+200,75
+
+EXCL.
+
+Un.
+
+700
+
+3,42
+
+2.394,00
+
+EXCL.
+
+Un.
+
+10
+
+30,51
+
+305,10
+
+EXCL.
+
+Un.
+
+4
+
+346,83
+
+1.387,32
+
+EXCL.
+
+Un.
+
+4
+
+133,32
+
+533,28
+
+EXCL.
+
+Un.
+
+1
+
+145,16
+
+145,16
+
+EXCL.
+
+Un.
+
+2
+
+107,03
+
+214,06
+
+EXCL.
+
+Un.
+
+1
+
+118,29
+
+118,29
+
+EXCL.
+
+Serviço
+
+1
+
+2.493,15
+
+2.493,15
+
+EXCL.
+
+VALOR GLOBAL ESTIMADO DO LOTE 1
+
+Participação
+
+R$ 8.008,20
+
+Quadro 2 – Lote 2 – Coffee break com disponibilização de espaço
+Item
+
+01
+
+02
+
+Descrição (Termo de Referência)
+Disponibilização do espaço do evento, pela
+contratada, conforme requisitos do item 4.2 do
+Termo de Referência e do item 10 do Edital
+(capacidade para 700 pessoas sentadas,
+climatização, acessibilidade, sanitários, cozinha ou
+copa, limpeza e liberação para montagem e
+desmontagem), para a data do evento, nos períodos
+matutino e vespertino
+Coffee break nos períodos matutino e vespertino,
+conforme cardápio, quantidades mínimas e
+gramaturas dos Quadros 3 a 5 deste Anexo,
+incluindo 06 (seis) garçons por período, utensílios,
+montagem, reposição, recolhimento e limpeza – por
+atendimento por pessoa por período (700 por
+período)
+
+Unid.
+
+Qtd.
+
+Preço unit.
+Valor total (R$)
+máx. (R$)
+
+Evento
+
+1
+
+6.500,00
+
+6.500,00
+
+EXCL.
+
+Atend.
+
+1.400
+
+39,78
+
+55.692,00
+
+EXCL.
+
+VALOR GLOBAL ESTIMADO DO LOTE 2
+
+Participação
+
+R$ 62.192,00
+
+Quadro-resumo por lote
+Lote
+Lote 1 – Decoração e ambientação – participação exclusiva ME/EPP
+(art. 48, I, LC nº 123/2006)
+Lote 2 – Coffee break com disponibilização de espaço – participação
+exclusiva ME/EPP (art. 48, I, LC nº 123/2006)
+TOTAL
+
+Nº de itens
+
+Valor estimado (R$)
+
+11
+
+8.008,20
+
+2
+
+62.192,00
+
+13
+
+70.200,20
+
+Quadro 3 – Cardápio e quantidades mínimas do Lote 2 – Item 02 – período matutino (até 700 pessoas)
+Composição
+
+Por pessoa
+
+Qtde. no período
+(700 pessoas)
+
+Fritos: coxinha, risoles de frango, pastel de carne,
+pastel de banana, bolinha de queijo; mini pizzas de
+frango, margherita e brócolis; mini pastel de forno de
+presunto e queijo e de palmito; mini esfirra de carne;
+barquete; mini sanduíche natural de creme de frango
+com queijo
+
+8 unidades
+
+56 centos
+
+Pão de queijo
+
+2 unidades
+
+14 centos
+
+Mini salgado assado com recheio de frango
+
+1 unidade
+
+7 centos
+
+Chocolate com calda; banana caramelizada; mesclado
+Bolo de limão
+Café coado, sem açúcar (açúcar e adoçante à parte)
+Leite integral, quente, para acompanhar o café
+
+120 g
+30 g
+50 ml
+20 ml
+
+84 kg
+21 kg
+35 litros
+14 litros
+
+Suco de laranja integral, gelado
+
+150 ml
+
+105 litros
+
+Item
+
+Mini salgados
+convencionais
+
+Pão de queijo (sem
+glúten)
+Mini salgado assado
+sem glúten
+Bolos convencionais
+Bolo sem glúten
+Café
+Leite
+Suco de laranja
+integral
+
+Item
+Refrigerante original
+Refrigerante zero
+açúcar
+
+Composição
+Refrigerante sabores cola e guaraná, gelado
+Refrigerante zero açúcar sabores cola e guaraná,
+gelado
+
+110 ml
+
+Qtde. no período
+(700 pessoas)
+78 litros
+
+70 ml
+
+50 litros
+
+Por pessoa
+
+Quadro 4 – Cardápio e quantidades mínimas do Lote 2 – Item 02 – período vespertino (até 700 pessoas)
+Composição
+
+Por pessoa
+
+Qtde. no período
+(700 pessoas)
+
+Fritos: coxinha, risoles de presunto e queijo, pastel de
+carne, pastel romeu e julieta, croquete, salsichinha;
+mini pizzas de calabresa, margherita e brócolis; mini
+pastel de forno de frango e de palmito; mini esfirra de
+calabresa; barquete; mini sanduíche natural de creme,
+presunto e queijo
+
+8 unidades
+
+56 centos
+
+Pão de queijo
+
+2 unidades
+
+14 centos
+
+Mini salgado assado com recheio de palmito
+
+1 unidade
+
+7 centos
+
+Cenoura com calda; toalha felpuda; laranja
+Bolo de laranja
+Café coado, sem açúcar (açúcar e adoçante à parte)
+Leite integral, quente, para acompanhar o café
+
+120 g
+30 g
+50 ml
+20 ml
+
+84 kg
+21 kg
+35 litros
+14 litros
+
+Suco de laranja integral, gelado
+
+150 ml
+
+105 litros
+
+Refrigerante sabores cola e guaraná, gelado
+Refrigerante zero açúcar sabores cola e guaraná,
+gelado
+
+110 ml
+
+78 litros
+
+70 ml
+
+50 litros
+
+Item
+
+Mini salgados
+convencionais
+
+Pão de queijo (sem
+glúten)
+Mini salgado assado
+sem glúten
+Bolos convencionais
+Bolo sem glúten
+Café
+Leite
+Suco de laranja
+integral
+Refrigerante original
+Refrigerante zero
+açúcar
+
+Total do evento (1.400 atendimentos): 112 centos de mini salgados convencionais, 28 centos de pão de queijo,
+14 centos de mini salgado assado sem glúten, 168 kg de bolos convencionais, 42 kg de bolo sem glúten, 70 litros
+de café, 28 litros de leite, 210 litros de suco de laranja integral, 156 litros de refrigerante original e 100 litros de
+refrigerante zero açúcar. As quantidades de refrigerante por período (78 e 50 litros) foram arredondadas a partir
+do consumo calculado (77 e 49 litros) para corresponder a número inteiro de embalagens de 2 litros (39 e 25
+garrafas por período) (itens 1.11.2 e 1.11.3 do Termo de Referência).
+Quadro 5 – Peso mínimo por unidade
+Produto
+Mini salgados fritos
+Mini pizza
+Mini pastel de forno
+Mini esfirra
+Barquete
+
+Peso mínimo por unidade
+20 g
+25 g
+25 g
+25 g
+20 g
+
+Produto
+Mini sanduíche natural
+Pão de queijo (sem glúten)
+Mini salgado assado sem glúten
+
+Peso mínimo por unidade
+35 g
+20 g
+25 g
+
+As quantidades por pessoa servirão de parâmetro para a fiscalização e serão ajustadas proporcionalmente ao
+número de atendimentos efetivamente contratado. Os 8 (oito) mini salgados convencionais por pessoa serão
+distribuídos em quantidades aproximadamente iguais entre as variedades de cada período, e o bolo
+convencional será dividido igualmente entre os sabores previstos para o período. Os itens sem glúten serão
+identificados e servidos em mesa própria, com utensílios exclusivos (itens 1.11.1 e 1.11.5 a 1.11.7 do Termo de
+Referência).
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+
+ANEXO II
+DECLARAÇÃO DE ASSINATURA DO CONTRATO E DA ATA DE REGISTRO DE PREÇOS
+(A ser apresentada na habilitação)
+A empresa ____________________________________, inscrita no CNPJ sob o nº ______________________,
+DECLARA, para fim específico de futura contratação com o MUNICÍPIO DE IMBITUBA/SC, considerando o
+PROCESSO LICITATÓRIO Nº 241/2026 – PREGÃO ELETRÔNICO Nº 71/2026, que a Ata de Registro de Preços e os
+instrumentos
+
+contratuais
+
+dela
+
+decorrentes
+
+serão
+
+assinados
+
+pelo(a)
+
+Sr.(a)
+
+____________________________________, (qualificação) ______________________, portador(a) da Carteira
+de Identidade nº ______________ e do CPF nº ______________, residente e domiciliado(a) na Rua
+______________________, nº _____, bairro ______________, CEP ____________, cidade de ______________,
+Estado de ______.
+DADOS DA EMPRESA:
+RAZÃO SOCIAL: ____________________________________________________________
+NOME FANTASIA: ___________________________________________________________
+CNPJ: ______________________________ E-MAIL: _________________________________
+ENDEREÇO: ______________________________, Nº ______, BAIRRO: ________________
+CIDADE: ______________________________ CEP: _________________________________
+BANCO: ______________ AGÊNCIA: ______________ CONTA CORRENTE: ______________
+
+______________________________________________________________
+Nome e assinatura do representante legal e carimbo da empresa
+Local/Data
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+
+ANEXO III
+DECLARAÇÃO UNIFICADA
+(A ser apresentada na habilitação)
+A empresa ____________________________________, inscrita no CNPJ sob o nº ______________________,
+por intermédio de seu representante legal, o(a) Sr.(a) ____________________________________, portador(a)
+da Carteira de Identidade nº ______________ e do CPF nº ______________, DECLARA, sob as penas da lei, que:
+➢ ☒ Não possui proprietário ou sócio que mantenha vínculo de natureza técnica, comercial, econômica,
+financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público
+que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja
+cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau.
+➢ ☒ Cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, previstas em lei e em outras normas específicas (art. 63, IV, da Lei nº 14.133/2021).
+➢ ☒ Suas propostas econômicas compreendem a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas
+convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega
+das propostas (art. 63, § 1º, da Lei nº 14.133/2021).
+➢ ☒ Cumpre plenamente os requisitos de habilitação e encontra-se em situação regular perante as
+Fazendas Nacional, Estadual e Municipal, a Seguridade Social e o FGTS, bem como atende a todas as
+demais exigências de habilitação constantes do Edital.
+➢ ☒ Cumpre integralmente o disposto no art. 7º, XXXIII, da Constituição Federal, não possuindo em seu
+quadro de pessoal empregado(s) menor(es) de 18 (dezoito) anos em trabalho noturno, perigoso ou
+insalubre, nem menor(es) de 16 (dezesseis) anos em qualquer trabalho, salvo na condição de aprendiz,
+a partir de 14 (quatorze) anos (art. 68, VI, da Lei nº 14.133/2021).
+➢ ☒ Até a presente data inexistem fatos impeditivos para a sua habilitação no presente processo
+licitatório, e está ciente da obrigatoriedade de declarar ocorrências posteriores.
+
+➢ ☒ Não foi declarada inidônea para licitar ou contratar com a Administração Pública, nem está impedida
+de licitar e contratar com o Município de Imbituba.
+➢ ☒ No caso do Lote 2, disporá, na data do evento, de espaço que atenda aos requisitos de capacidade,
+climatização, acessibilidade, sanitários e cozinha ou copa, com Atestado de Vistoria para
+Funcionamento do Corpo de Bombeiros Militar vigente, nos termos do item 10 do Edital, e cumpre as
+boas práticas de manipulação de alimentos (RDC Anvisa nº 216/2004).
+➢ ☒ Os serviços ofertados atendem integralmente às especificações do Termo de Referência, inclusive,
+no Lote 1, quanto aos materiais e à equipe e, no Lote 2, quanto ao cardápio, às quantidades mínimas
+por pessoa, às gramaturas e à equipe de garçons.
+➢ ☒ Tem ciência da Lei Geral de Proteção de Dados (Lei nº 13.709/2018) e se compromete a adequar seus
+procedimentos internos à legislação, comunicando ao Município de Imbituba, em até 24 (vinte e quatro)
+horas, qualquer incidente de acesso não autorizado, destruição, perda, alteração, comunicação ou
+tratamento inadequado ou ilícito de dados pessoais a que tenha acesso em razão da execução, e
+adotando as providências do art. 48 da LGPD.
+
+______________________________________________________________
+Nome e assinatura do representante legal e carimbo da empresa
+Local/Data
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+
+ANEXO IV
+MODELO DE DECLARAÇÃO DE CONDIÇÃO DE ME/EPP
+PAPEL TIMBRADO DA LICITANTE
+A empresa ____________________________________, inscrita no CNPJ sob o nº ______________________,
+por intermédio de seu representante legal, o(a) Sr.(a) ____________________________________, portador(a)
+do Documento de Identidade nº ______________ e inscrito(a) no CPF sob o nº ______________, DECLARA, sob
+as penas da lei, que cumpre os requisitos legais para qualificação como ____________ (ME, EPP, MEI ou
+cooperativa equiparada), na forma prevista no art. 3º da Lei Complementar nº 123/2006 (ou no art. 34 da Lei
+nº 11.488/2007), e que não está sujeita a quaisquer dos impedimentos do § 4º do art. 3º da referida Lei
+Complementar, estando apta a usufruir do tratamento favorecido estabelecido nos arts. 42 a 49 da citada Lei.
+Declara, ainda, que no ano-calendário de realização da licitação não celebrou contratos com a Administração
+Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento como
+empresa de pequeno porte (art. 4º, § 2º, da Lei nº 14.133/2021).
+______________________, ____ de ______________ de 2026.
+
+______________________________________________________________
+Assinatura do representante da empresa
+CPF: ____________________ CARGO: ____________________
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+ANEXO V
+MINUTA DA ATA DE REGISTRO DE PREÇOS Nº XX/2026
+Aos ____ dias do mês de ______________ do ano de dois mil e vinte e ______, o MUNICÍPIO DE IMBITUBA, por
+meio da SECRETARIA MUNICIPAL DE EDUCAÇÃO, ESPORTE E JUVENTUDE – SEDEJ, pessoa jurídica de direito
+público, inscrito no CNPJ sob o nº 82.909.409/0001-90, com sede na Rua Ernani Cotrin, nº 601, Centro,
+Imbituba/SC, neste ato representado por seu(sua) Secretário(a), XXXXXX, nos termos da Lei nº 14.133/2021, da
+Lei Complementar nº 123/2006, do Decreto Municipal nº 114/2024 e das demais disposições legais aplicáveis,
+em face da classificação das propostas apresentadas no PREGÃO ELETRÔNICO Nº 71/2026 – PROCESSO
+LICITATÓRIO Nº 241/2026, homologado em ____/____/______, RESOLVE registrar os preços ofertados pelo(s)
+fornecedor(es) abaixo, pelo período de 1 (um) ano, conforme as condições do Edital e de seu Anexo I – Termo
+de Referência, que passam a fazer parte desta Ata:
+Fornecedor
+
+CNPJ
+
+Representante legal
+
+E-mail
+
+CLÁUSULA PRIMEIRA – DO OBJETO E DO PREÇO
+1.1. A presente Ata tem por objeto o registro de preços para eventual “CONTRATAÇÃO DE EMPRESAS
+ESPECIALIZADAS PARA PRESTAÇÃO DE SERVIÇOS DE DECORAÇÃO E DE COFFEE BREAK COM
+DISPONIBILIZAÇÃO DE ESPAÇO PARA A FORMAÇÃO DOS PROFESSORES DA REDE MUNICIPAL DE ENSINO DE
+IMBITUBA – 2027, de acordo com as especificações, os quantitativos máximos e os preços registrados abaixo,
+por lote:
+Lote 1 – Decoração e ambientação
+Item
+01
+02
+03
+04
+
+Descrição (Termo de Referência)
+Mesa em madeira rústica, dimensões mínimas de
+2,50 m x 1,50 m
+Toalha para mesa, dimensões mínimas de 3,50 m x
+2,50 m, cor a combinar
+Arranjo de flores e folhas naturais para centro de
+mesa de autoridades, cor a combinar
+Cadeira plástica branca, sem braço, resistente, limpa
+e em bom estado
+
+Unid.
+
+Qtd.
+
+Preço unit. (R$) Valor total (R$)
+
+Un.
+
+1
+
+R$
+
+R$
+
+Un.
+
+1
+
+R$
+
+R$
+
+Un.
+
+1
+
+R$
+
+R$
+
+Un.
+
+700
+
+R$
+
+R$
+
+Item
+05
+06
+07
+08
+09
+10
+11
+
+Descrição (Termo de Referência)
+Malha decorativa de aproximadamente 3,00 m x
+3,00 m, cor a combinar
+Arranjo de pé com flores e folhas artificiais, altura
+entre 1,50 m e 2,00 m
+Biombo estável, com acabamento adequado,
+dimensões mínimas de 2,00 m x 1,50 m
+Aparador rústico, medidas mínimas de 90 cm de
+largura, 34,7 cm de altura e 34,7 cm de
+profundidade
+Cortina de LED, mínimo 3,00 m x 2,00 m, lâmpadas
+branco quente, instalada e em funcionamento
+Tapete de 2,00 m x 2,00 m, cor a combinar
+Mobilização, transporte, mão de obra, montagem,
+manutenção/ajustes
+durante
+o
+evento,
+desmontagem, retirada e limpeza
+
+Unid.
+
+Qtd.
+
+Preço unit. (R$) Valor total (R$)
+
+Un.
+
+10
+
+R$
+
+R$
+
+Un.
+
+4
+
+R$
+
+R$
+
+Un.
+
+4
+
+R$
+
+R$
+
+Un.
+
+1
+
+R$
+
+R$
+
+Un.
+
+2
+
+R$
+
+R$
+
+Un.
+
+1
+
+R$
+
+R$
+
+Serviço
+
+1
+
+R$
+
+R$
+
+VALOR GLOBAL ESTIMADO DO LOTE 1
+
+R$
+
+Lote 2 – Coffee break com disponibilização de espaço
+Item
+
+01
+
+02
+
+Descrição (Termo de Referência)
+Unid.
+Disponibilização do espaço do evento, pela contratada,
+conforme requisitos do item 4.2 do Termo de Referência
+e do item 10 do Edital (capacidade para 700 pessoas
+sentadas, climatização, acessibilidade, sanitários, cozinha Evento
+ou copa, limpeza e liberação para montagem e
+desmontagem), para a data do evento, nos períodos
+matutino e vespertino
+Coffee break nos períodos matutino e vespertino,
+conforme cardápio, quantidades mínimas e gramaturas
+dos Quadros 3 a 5 deste Anexo, incluindo 06 (seis) garçons
+Atend.
+por período, utensílios, montagem, reposição,
+recolhimento e limpeza – por atendimento por pessoa
+por período (700 por período)
+
+Qtd.
+
+Preço unit. (R$) Valor total (R$)
+
+1
+
+R$
+
+R$
+
+1.400
+
+R$
+
+R$
+
+VALOR GLOBAL ESTIMADO DO LOTE 2
+
+R$
+
+1.2. O valor total registrado nesta Ata é de R$ XXXXXXX (XXXXXXX).
+1.3. Os quantitativos registrados são estimativas máximas. Os itens do Lote 1 e o Item 01 do Lote 2 serão
+contratados em quantidade única, correspondente ao evento, e o Item 02 do Lote 2 conforme o número de
+participantes confirmado, sem obrigação de contratar a totalidade registrada (art. 83 da Lei nº 14.133/2021).
+1.4. Os preços registrados e as especificações encontram-se na proposta readequada do fornecedor, que, no
+caso do Lote 2, inclui a planilha de composição do preço do Item 02 e integra a presente Ata.
+CLÁUSULA SEGUNDA – DA VIGÊNCIA E DA UTILIZAÇÃO DA ATA
+2.1. A presente Ata terá vigência de 1 (um) ano, contado da data de sua assinatura, podendo ser prorrogada
+
+por igual período, desde que comprovado o preço vantajoso (art. 84 da Lei nº 14.133/2021), exclusivamente
+para a realização da Formação dos Professores de 2028, com a mesma finalidade, mediante comprovação da
+demanda e da vantajosidade, por termo aditivo firmado durante a sua vigência, com a anuência do fornecedor,
+com eventual renovação dos quantitativos na forma do art. 78 do Decreto Municipal nº 114/2024, vedadas a
+prorrogação e a renovação automáticas (item 14.4 do Edital).
+2.2. A presente Ata destina-se exclusivamente à Formação dos Professores da Rede Municipal de Ensino, não
+sendo utilizada para outras ações nem admitida a adesão por órgãos ou entidades não participantes (item 14.7
+do Edital).
+2.3. Durante a vigência da Ata, o Município não será obrigado a contratar exclusivamente pelo Sistema de
+Registro de Preços, podendo realizar licitação específica, desde que motivada, sem que caiba recurso ou
+indenização de qualquer espécie ao fornecedor.
+CLÁUSULA TERCEIRA – DO GERENCIAMENTO DA ATA
+3.1. O gerenciamento desta Ata caberá à Secretaria Municipal de Educação, Esporte e Juventude – SEDEJ, por
+meio do Setor Pedagógico.
+3.2. Caberá ao órgão gerenciador promover pesquisa de mercado periódica, de forma a comprovar que os
+preços registrados permanecem compatíveis com os praticados no mercado.
+CLÁUSULA QUARTA – DAS CONDIÇÕES DE EXECUÇÃO DOS SERVIÇOS
+4.1. A execução terá início com a emissão da nota de empenho e da ordem de serviço pela SEDEJ e ocorrerá em
+1 (um) dia, entre 10 e 16 de fevereiro de 2027, em data comunicada ao fornecedor com antecedência mínima
+de 15 (quinze) dias, nos períodos matutino e vespertino.
+4.2. Os serviços observarão os requisitos, o cardápio, as quantidades mínimas, os prazos de execução e as
+condições de recebimento previstos nos itens 10 e 18 do Edital e nos itens 1.10, 1.11, 4 e 5 do Termo de
+Referência.
+4.3. No Lote 2, o fornecedor comprovará a disponibilidade e as condições do espaço do evento em até 5 (cinco)
+dias úteis contados da comunicação da data, nos termos do item 10.4 do Edital, admitida a subcontratação
+parcial somente nas condições do item 10.6 do Edital.
+4.4. Toda execução será acompanhada de nota fiscal que especifique os itens, as quantidades e os valores
+unitários e totais.
+
+CLÁUSULA QUINTA – DAS OBRIGAÇÕES DO FORNECEDOR
+5.1. Como condição para a emissão da nota de empenho ou a assinatura de contrato, o fornecedor deverá
+manter válidas as certidões de regularidade fiscal e trabalhista (Fazenda Federal e Dívida Ativa da União,
+Fazenda Estadual, Fazenda Municipal, FGTS e CNDT) e, no Lote 2, o alvará sanitário exigido na habilitação.
+5.2. São obrigações do fornecedor, além das previstas no item 22 do Edital e no item 6.2 do Termo de
+Referência:
+a) executar os serviços de acordo com o especificado nesta Ata e no Termo de Referência, responsabilizandose por eventuais prejuízos decorrentes do descumprimento de qualquer cláusula ou condição aqui estabelecida;
+b) cumprir os prazos de execução, não sendo aceitos serviços em desacordo com as especificações nem pleitos
+de faturamento extraordinário;
+c) prestar os esclarecimentos solicitados e dar ciência à SEDEJ, imediatamente e por escrito, de qualquer
+anormalidade verificada na execução;
+d) sujeitar-se à fiscalização do Município quanto à execução e à qualidade dos serviços;
+e) prover todos os meios necessários à realização dos serviços na data do evento;
+f) comunicar imediatamente qualquer alteração de endereço, conta bancária ou outros dados necessários ao
+recebimento de correspondência;
+g) manter a proposta ofertada durante toda a vigência da Ata, salvo fato superveniente devidamente
+comprovado;
+h) responder pela qualidade e segurança dos alimentos, bebidas e materiais fornecidos, substituindo-os às suas
+expensas, imediatamente, quando em desacordo com as especificações;
+i) no Lote 2, arcar com o pagamento ao responsável pelo espaço do evento e manter as condições do local
+previstas no item 10 do Edital;
+j) manter, durante toda a vigência da Ata, todas as condições de habilitação e qualificação exigidas na licitação;
+k) arcar com todos os tributos, encargos sociais, trabalhistas, previdenciários, comerciais e demais despesas
+decorrentes do execução, sem qualquer solidariedade ou subsidiariedade do Município;
+l) não transferir a terceiros a execução do objeto, ressalvada a subcontratação parcial admitida no item 10.6 do
+Edital, mantida a integral responsabilidade do fornecedor;
+m) manter endereço eletrônico válido para comunicação com o Município durante toda a vigência;
+n) atender a todas as solicitações efetuadas durante a vigência da Ata, limitadas ao quantitativo registrado de
+
+cada item.
+CLÁUSULA SEXTA – DAS RESPONSABILIDADES DO FORNECEDOR
+6.1. São responsabilidades do fornecedor:
+a) todo e qualquer dano que causar ao Município ou a terceiros, ainda que culposo, praticado por seus
+prepostos, empregados ou mandatários, não excluindo nem reduzindo essa responsabilidade a fiscalização ou
+o acompanhamento pelo Município;
+b) todo e qualquer tipo de autuação ou ação que venha a sofrer em decorrência do execução dos serviços, bem
+como pelos contratos de trabalho de seus empregados, eximindo o Município de qualquer solidariedade ou
+responsabilidade;
+c) todas as multas, indenizações ou despesas impostas ao Município por autoridade competente em decorrência
+do descumprimento de lei ou regulamento a ser observado na execução da Ata, que serão reembolsadas ao
+Município;
+d) a execução dos serviços no local, na data e nos horários definidos pela SEDEJ.
+6.2. O fornecedor autoriza o Município a descontar dos pagamentos que lhe forem devidos o valor
+correspondente aos danos ou prejuízos referidos nesta cláusula, assegurada a prévia defesa.
+CLÁUSULA SÉTIMA – DAS OBRIGAÇÕES DO MUNICÍPIO E DA GESTÃO DA ATA
+7.1. O Município obriga-se a cumprir as obrigações previstas no item 23 do Edital e no item 6.3 do Termo de
+Referência, em especial comunicar a data do evento e o número de participantes nos prazos do item 18.5 do
+Edital, acompanhar e fiscalizar a execução e efetuar o pagamento na forma e no prazo estabelecidos.
+7.2. O Município não será responsável por quaisquer ônus, direitos ou obrigações vinculadas à legislação
+trabalhista, tributária ou securitária decorrentes da execução desta Ata, cujo cumprimento e responsabilidade
+caberão exclusivamente ao fornecedor.
+7.3. A gestão e a fiscalização desta Ata serão exercidas pelos servidores abaixo, mediante formalização do ato
+de designação pela autoridade competente, com as atribuições previstas no item 19 do Edital e nos itens 6.7 a
+6.9 do Termo de Referência:
+Órgão
+
+Função
+
+Servidor(a)
+
+SEDEJ
+
+Gestora
+
+Karolayne Marques Cascaes
+
+SEDEJ
+
+Fiscal titular
+
+Gabriela Miranda Floriano
+
+Cargo / Matrícula
+Chefe de Serviços de Apoio
+Administrativo – matrícula 119.671-9
+Chefe de Serviço do Ensino
+Fundamental – Anos Finais – matrícula
+5778
+
+Órgão
+SEDEJ
+
+Função
+Fiscal suplente
+
+Servidor(a)
+Vanusa Machado de Moraes
+Silva
+
+Cargo / Matrícula
+Chefe de Serviço da Educação Infantil
+– matrícula 6034
+
+CLÁUSULA OITAVA – DO PAGAMENTO
+8.1. O pagamento observará os critérios de medição, as regras de redução, insuficiência e cancelamento e os
+prazos de liquidação e pagamento previstos no item 20 do Edital e no item 7 do Termo de Referência, sendo
+efetuado em até 30 (trinta) dias contados da liquidação da despesa, observada a ordem cronológica do art. 141
+da Lei nº 14.133/2021, conforme o Prejulgado nº 2539/2025 do TCE/SC.
+8.2. Será aceita nota fiscal única por lote, com a discriminação dos itens e respectivos valores, que deverá
+identificar o processo, a Ata, o contrato e a nota de empenho.
+8.3. Constatada irregularidade na nota fiscal, esta será devolvida para correção, contando-se o prazo de
+pagamento a partir de sua reapresentação, sem ônus para o Município. Por ocasião do pagamento, será
+verificada a regularidade fiscal e trabalhista do fornecedor.
+8.4. Nenhum pagamento isentará o fornecedor de suas responsabilidades nem implicará aceitação definitiva
+dos serviços. Não haverá pagamento antecipado.
+CLÁUSULA NONA – DA ALTERAÇÃO DOS PREÇOS REGISTRADOS E DO REAJUSTE
+9.1. Os preços registrados observarão a disciplina do Decreto Municipal nº 114/2024, não sendo objeto de
+reajuste inflacionário durante a vigência da Ata, sem prejuízo da revisão dos preços registrados nas hipóteses
+legal e regulamentarmente admitidas, na forma do item 16 do Edital.
+9.2. Os preços serão fixos e irreajustáveis pelo prazo de 1 (um) ano, contado da data-base do orçamento
+estimado, fixada em 11 de dezembro de 2026, e, após esse prazo, os contratos decorrentes desta Ata poderão
+ser reajustados pela variação do IPCA, calculado pelo IBGE, mediante requerimento do fornecedor (arts. 25, §
+7º, e 92, V e § 3º, da Lei nº 14.133/2021 e Prejulgado nº 2049 do TCE/SC).
+CLÁUSULA DÉCIMA – DO CANCELAMENTO DO REGISTRO
+10.1. O registro do fornecedor será cancelado nas hipóteses previstas no item 17 do Edital, assegurados o
+contraditório e a ampla defesa.
+10.2. Cancelado o registro, cessarão as atividades do fornecedor relativas aos itens correspondentes, sem
+prejuízo do cumprimento das ordens de serviço já emitidas.
+
+CLÁUSULA DÉCIMA PRIMEIRA – DAS INCIDÊNCIAS FISCAIS E ENCARGOS
+11.1. Correrão por conta exclusiva do fornecedor todos os impostos, taxas, contribuições previdenciárias,
+encargos trabalhistas, prêmios de seguro, emolumentos e demais despesas que se façam necessárias à
+execução do objeto.
+CLÁUSULA DÉCIMA SEGUNDA – DAS PENALIDADES
+12.1. O fornecedor que cometer qualquer das infrações previstas no art. 155 da Lei nº 14.133/2021 ficará
+sujeito, sem prejuízo da responsabilidade civil e criminal, às sanções de advertência, multa, impedimento de
+licitar e contratar e declaração de inidoneidade, na forma, nos percentuais e no procedimento previstos no item
+24 do Edital, que integra esta Ata.
+12.2. Em qualquer hipótese de aplicação de sanções será assegurado ao fornecedor o contraditório e a ampla
+defesa.
+12.3. O fornecedor aceita receber citações e intimações referentes a processos administrativos no e-mail
+informado na proposta, devendo qualquer modificação ser comunicada com antecedência, sob pena de se
+reputarem válidas as intimações enviadas, iniciando-se a contagem do prazo após 5 (cinco) dias corridos do
+encaminhamento do e-mail.
+CLÁUSULA DÉCIMA TERCEIRA – DOS RECURSOS ORÇAMENTÁRIOS
+13.1. Por se tratar de Sistema de Registro de Preços, a indicação da dotação orçamentária somente será exigida
+para a formalização de cada contratação, correndo as despesas à conta das dotações orçamentárias próprias da
+SEDEJ consignadas no orçamento do exercício de 2027.
+CLÁUSULA DÉCIMA QUARTA – DAS DISPOSIÇÕES FINAIS
+14.1. As partes ficam, ainda, adstritas às seguintes disposições:
+I – todas as alterações que se fizerem necessárias serão registradas por meio de termo aditivo a esta Ata;
+II – integram esta Ata o Edital do PREGÃO ELETRÔNICO Nº 71/2026 e seus anexos e as propostas dos
+fornecedores classificados;
+III – as partes admitem como válida a assinatura deste instrumento em forma eletrônica, por sistema capaz de
+comprovar a autoria e a integridade do documento, na forma do § 2º do art. 10 da Medida Provisória nº 2.2002/2001;
+IV – o fornecedor deverá, obrigatoriamente, assinar digitalmente com certificação ICP-Brasil ou gov.br todos os
+documentos decorrentes do processo licitatório (Lei nº 14.063/2020).
+
+CLÁUSULA DÉCIMA QUINTA – DO FORO
+15.1. As partes elegem o foro da Comarca de Imbituba/SC, com expressa renúncia a qualquer outro, por mais
+privilegiado que seja, para dirimir as controvérsias oriundas da execução do presente instrumento.
+E, por estarem de acordo, as partes firmam a presente Ata, que será divulgada no PNCP e cujo extrato será
+publicado no Diário Oficial dos Municípios (DOM/SC).
+Imbituba, ____ de ______________ de ______.
+
+______________________________
+
+Secretário(a) Municipal de Educação, Esporte e
+Juventude
+ÓRGÃO GERENCIADOR
+
+______________________________
+
+Representante legal
+FORNECEDOR REGISTRADO
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+ANEXO VI
+MINUTA DE CONTRATO ADMINISTRATIVO Nº XX/20XX
+CONTRATO ADMINISTRATIVO QUE ENTRE SI CELEBRAM O MUNICÍPIO DE IMBITUBA, POR MEIO DA
+SECRETARIA MUNICIPAL DE EDUCAÇÃO, ESPORTE E JUVENTUDE – SEDEJ, E A EMPRESA XXXXXXXXX, PARA A
+PRESTAÇÃO DE SERVIÇOS DE DECORAÇÃO E AMBIENTAÇÃO (LOTE 1) / COFFEE BREAK COM DISPONIBILIZAÇÃO
+DE ESPAÇO (LOTE 2) PARA A FORMAÇÃO DOS PROFESSORES DA REDE MUNICIPAL DE ENSINO DE IMBITUBA –
+2027.
+PROCESSO LICITATÓRIO Nº 241/2026 – PREGÃO ELETRÔNICO Nº 71/2026 – ATA DE REGISTRO DE PREÇOS Nº
+XX/2026 – HOMOLOGADO EM ____/____/______
+O MUNICÍPIO DE IMBITUBA/SC, por meio da SECRETARIA MUNICIPAL DE EDUCAÇÃO, ESPORTE E JUVENTUDE
+– SEDEJ, pessoa jurídica de direito público, inscrito no CNPJ sob o nº 82.909.409/0001-90, com sede na Rua
+Ernani Cotrin, nº 601, Centro, Imbituba/SC, neste ato representado pelo Secretário(a) XXXXXXXXX, doravante
+denominado simplesmente CONTRATANTE, e a empresa ____________________________________, inscrita
+no CNPJ sob o nº ______________________, com sede na ______________________, Município de
+______________, Estado de ______, neste ato representada por ____________________________________,
+doravante denominada simplesmente CONTRATADA, têm entre si ajustado o presente contrato, regido pela Lei
+nº 14.133/2021, mediante as cláusulas e condições a seguir:
+CLÁUSULA PRIMEIRA – DO OBJETO
+1.1. O presente contrato, decorrente do PROCESSO LICITATÓRIO Nº 241/2026, PREGÃO ELETRÔNICO Nº
+71/2026, e da Ata de Registro de Preços nº XX/2026, tem por objeto a prestação de serviços de decoração e
+ambientação (Lote 1) / coffee break com disponibilização de espaço (Lote 2) para a Formação dos Professores
+da Rede Municipal de Ensino de Imbituba – 2027, de acordo com as especificações do Termo de Referência e
+da proposta da CONTRATADA:
+Item
+
+Especificação (conforme Anexo I-A)
+
+Unid.
+
+Qtd.
+
+Lote
+
+Valor unit.
+(R$)
+
+Valor total (R$)
+
+Item
+
+Especificação (conforme Anexo I-A)
+
+Unid.
+
+Qtd.
+
+Lote
+
+Valor unit.
+(R$)
+
+Valor total (R$)
+
+CLÁUSULA SEGUNDA – DOS DOCUMENTOS VINCULADOS E DO REGIME DE EXECUÇÃO
+2.1. Integram o presente contrato, independentemente de transcrição, o Edital do PREGÃO ELETRÔNICO Nº
+71/2026 e seus anexos, em especial o Termo de Referência e o Estudo Técnico Preliminar, a Ata de Registro de
+Preços nº XX/2026 e a proposta da CONTRATADA.
+2.2. O regime de execução é o de empreitada por preço unitário, e os serviços serão executados em data única,
+conforme a ordem de serviço emitida pela SEDEJ.
+CLÁUSULA TERCEIRA – DO PREÇO, DO PAGAMENTO, DO REAJUSTE E DA DOTAÇÃO ORÇAMENTÁRIA
+3.1. O valor global do presente contrato é de R$ ____________ (_________________________),
+correspondente aos quantitativos e preços unitários da Cláusula Primeira.
+3.2. A medição observará os critérios do item 20.1 do Edital: no Lote 1, pelos itens efetivamente fornecidos e
+instalados; no Lote 2, pelo Item 01 (01 evento), mediante comprovação e aceite da disponibilização do espaço,
+e pelo Item 02, pelo número de atendimentos por pessoa por período confirmado à CONTRATADA, multiplicado
+pelo preço unitário, aplicando-se as regras de redução, insuficiência e cancelamento do item 20.2 do Edital.
+3.3. Será aceita nota fiscal única por lote, com a discriminação dos itens e respectivos valores. A liquidação
+ocorrerá em até 10 (dez) dias úteis contados do recebimento definitivo, e o pagamento será efetuado em até
+30 (trinta) dias contados da liquidação da despesa, observada a ordem cronológica do art. 141 da Lei nº
+14.133/2021, conforme o Prejulgado nº 2539/2025 do TCE/SC.
+3.4. O pagamento fica condicionado ao atesto da fiscalização e à anuência da gestora, à apresentação dos
+documentos comprobatórios da execução, incluindo registro fotográfico, no que couber, em atendimento ao
+art. 63 da Lei nº 4.320/1964 e à Instrução Normativa nº TC-0020/2015 do TCE/SC, e à comprovação da
+regularidade perante a Fazenda Federal e a Dívida Ativa da União, a Fazenda Estadual e a Fazenda Municipal da
+sede da CONTRATADA, o FGTS e a Justiça do Trabalho (CNDT). Havendo incorreção na nota fiscal, esta será
+devolvida para correção, contando-se o prazo de pagamento a partir de sua reapresentação, sem ônus para a
+CONTRATANTE.
+3.5. Nenhum pagamento implicará aceitação de vício oculto. A CONTRATANTE poderá glosar valores,
+compensar prejuízos nos limites legais, exigir a restituição de pagamento indevido, mediante processo regular,
+e efetuar as retenções tributárias legais. A parcela incontroversa poderá ser liberada nos termos do art. 143 da
+
+Lei nº 14.133/2021.
+3.6. Em caso de atraso no pagamento imputável exclusivamente à CONTRATANTE, o valor devido será
+atualizado monetariamente pela variação do IPCA, pro rata die, entre a data do vencimento e a do efetivo
+pagamento.
+3.7. Os preços serão fixos e irreajustáveis pelo prazo de 1 (um) ano, contado da data-base do orçamento
+estimado, fixada em 11 de dezembro de 2026, e, após esse prazo, poderão ser reajustados pela variação
+acumulada do IPCA, calculado pelo IBGE, ou por índice que oficialmente venha a substituí-lo, mediante
+requerimento da CONTRATADA (arts. 25, § 7º, e 92, V e § 3º, da Lei nº 14.133/2021 e Prejulgado nº 2049 do
+TCE/SC).
+3.8. O reajuste não se confunde com a revisão para restabelecimento do equilíbrio econômico-financeiro,
+admitida nas hipóteses do art. 124, II, “d”, da Lei nº 14.133/2021.
+3.9. As despesas decorrentes deste contrato correrão à conta da seguinte dotação orçamentária do exercício
+de 2027: Órgão/Unidade: XXXX – Projeto/Atividade: XXXX – Elemento: 3.3.90.39 – Fonte de Recursos: XXXX.
+CLÁUSULA QUARTA – DAS CONDIÇÕES DE EXECUÇÃO
+4.1. A nota de empenho e a ordem de serviço serão encaminhadas à CONTRATADA, que deverá confirmar o seu
+recebimento.
+4.2. A CONTRATADA deverá obedecer integralmente às especificações técnicas deste contrato, do Termo de
+Referência, do Edital e de seus anexos, inclusive, no Lote 2, ao cardápio, às quantidades mínimas por pessoa e
+às gramaturas do Anexo I-A do Edital.
+4.3. Os serviços serão prestados em 1 (um) dia, entre 10 e 16 de fevereiro de 2027, em data comunicada pela
+CONTRATANTE com antecedência mínima de 15 (quinze) dias, nos períodos matutino e vespertino, observados
+os prazos de execução do item 18.5 do Edital (comprovação do espaço, confirmação do número de
+participantes, liberação do espaço, montagem, desmontagem e limpeza).
+4.4. No Lote 2, a CONTRATADA disponibilizará o espaço do evento, próprio ou de terceiro, com os requisitos do
+item 10 do Edital, e comprovará sua disponibilidade em até 5 (cinco) dias úteis contados da comunicação da
+data, cabendo-lhe exclusivamente o pagamento ao responsável pelo espaço.
+4.5. O objeto será recebido provisoriamente pela fiscal, após a desmontagem, a retirada dos materiais e a
+limpeza (Lote 1) ou após o término do evento e a limpeza da área de serviço (Lote 2), e definitivamente pela
+gestora, em até 5 (cinco) dias úteis após o recebimento provisório, mediante termo circunstanciado (art. 140
+da Lei nº 14.133/2021).
+
+4.6. Os materiais, alimentos ou serviços em desconformidade deverão ser substituídos ou refeitos
+imediatamente após a notificação, sem ônus para a CONTRATANTE, sem prejuízo da glosa e das sanções
+cabíveis.
+4.7. Na impossibilidade de cumprimento dos prazos, a CONTRATADA deverá apresentar justificativa por escrito,
+em tempo hábil, sem prejuízo da apuração de responsabilidade.
+4.8. No Lote 1 é vedada a subcontratação. No Lote 2, admite-se a utilização de espaço de terceiro e a
+subcontratação parcial limitada à disponibilização e operação da infraestrutura do local, mediante autorização
+prévia e expressa da CONTRATANTE, nas condições do item 10.6 do Edital, vedada a subcontratação dos serviços
+de preparo, fornecimento e atendimento do coffee break e mantida a responsabilidade integral da
+CONTRATADA.
+4.9. Demais condições de execução constam dos itens 10 e 18 do Edital e dos itens 4 e 5 do Termo de Referência.
+CLÁUSULA QUINTA – DAS OBRIGAÇÕES DA CONTRATADA
+5.1. Constituem obrigações da CONTRATADA, além das previstas no item 22 do Edital e no item 6.2 do Termo
+de Referência:
+a) prestar os serviços de acordo com as especificações do Termo de Referência, em consonância com a proposta
+apresentada e com a legislação vigente, inclusive sanitária;
+b) arcar com todas as despesas de tributos, encargos sociais, trabalhistas, previdenciários e comerciais, mão de
+obra, transporte, materiais, equipamentos, utensílios e, no Lote 2, com o custo do espaço do evento;
+c) responder pelos danos causados diretamente à CONTRATANTE ou a terceiros em razão da execução do
+contrato, não excluindo ou reduzindo essa responsabilidade a fiscalização ou o acompanhamento pela
+CONTRATANTE;
+d) manter, durante toda a execução do contrato, todas as condições de habilitação e qualificação exigidas na
+licitação, inclusive, no Lote 2, o alvará sanitário;
+e) refazer ou substituir, às suas expensas, os serviços, materiais ou alimentos em que se verificarem vícios,
+defeitos, incorreções ou desconformidades;
+f) manter preposto e contato operacional para atendimento das demandas da SEDEJ e comunicar prontamente
+qualquer risco à realização do evento;
+g) manter endereço eletrônico válido para comunicação com a CONTRATANTE, comunicando imediatamente
+qualquer alteração;
+
+h) cumprir a reserva de cargos prevista em lei para pessoa com deficiência, para reabilitado da Previdência
+Social ou para aprendiz (art. 116 da Lei nº 14.133/2021);
+i) apresentar, sempre que solicitado, documentos que comprovem o cumprimento das obrigações trabalhistas,
+previdenciárias e fiscais;
+j) apresentar a equipe identificada e uniformizada e, no Lote 2, com touca, luvas e demais itens exigidos para o
+manuseio de alimentos.
+CLÁUSULA SEXTA – DAS OBRIGAÇÕES DA CONTRATANTE
+6.1. Constituem obrigações da CONTRATANTE:
+a) comunicar à CONTRATADA a data do evento e, no Lote 2, o número de participantes de cada período, nos
+prazos do item 18.5 do Edital;
+b) fornecer à CONTRATADA os dados e elementos necessários à perfeita execução dos serviços;
+c) acompanhar e fiscalizar a execução, registrar as falhas detectadas e rejeitar, no todo ou em parte, os serviços
+executados em desacordo com o contrato;
+d) liquidar e pagar os documentos de cobrança na forma da Cláusula Terceira;
+e) comunicar à CONTRATADA as ocorrências relacionadas à execução e prestar os esclarecimentos solicitados;
+f) aplicar as sanções administrativas cabíveis, assegurados o contraditório e a ampla defesa;
+g) divulgar o contrato no PNCP e publicar o seu extrato, na forma da lei.
+CLÁUSULA SÉTIMA – DAS OBRIGAÇÕES SOCIAIS, COMERCIAIS E FISCAIS
+7.1. À CONTRATADA caberá assumir a responsabilidade por todos os encargos previdenciários e obrigações
+sociais previstos na legislação trabalhista, uma vez que os seus empregados não manterão nenhum vínculo
+empregatício com o Município de Imbituba; por todas as providências e obrigações relativas a acidentes do
+trabalho; por eventuais demandas trabalhistas, cíveis ou penais relacionadas ao contrato; e pelos tributos e
+demais despesas não especificadas neste contrato.
+7.2. A inadimplência da CONTRATADA com referência aos encargos estabelecidos nesta cláusula não transfere
+a responsabilidade por seu pagamento à CONTRATANTE nem poderá onerar o objeto do contrato (art. 121, §
+1º, da Lei nº 14.133/2021).
+CLÁUSULA OITAVA – DA GESTÃO E DA FISCALIZAÇÃO
+8.1. A gestão e a fiscalização do contrato ficarão a cargo da SEDEJ, por meio dos servidores abaixo, formalmente
+
+designados, com as atribuições previstas no item 19 do Edital e nos itens 6.7 a 6.9 do Termo de Referência (arts.
+7º e 117 da Lei nº 14.133/2021):
+Órgão
+
+Função
+
+Servidor(a)
+
+SEDEJ
+
+Gestora
+
+Karolayne Marques Cascaes
+
+SEDEJ
+
+Fiscal titular
+
+Gabriela Miranda Floriano
+
+SEDEJ
+
+Fiscal suplente
+
+Vanusa Machado de Moraes
+Silva
+
+Cargo / Matrícula
+Chefe de Serviços de Apoio
+Administrativo – matrícula 119.671-9
+Chefe de Serviço do Ensino
+Fundamental – Anos Finais – matrícula
+5778
+Chefe de Serviço da Educação Infantil
+– matrícula 6034
+
+8.2. A fiscalização manterá registro de todas as ocorrências relacionadas à execução, determinará o que for
+necessário à regularização das faltas ou dos defeitos observados e verificará e atestará os serviços para fins de
+pagamento.
+8.3. A atuação ou a eventual omissão da fiscalização não poderá ser invocada para eximir a CONTRATADA da
+responsabilidade pela execução do contrato.
+CLÁUSULA NONA – DA VIGÊNCIA
+9.1. O prazo de vigência do contrato será de 12 (doze) meses, contados da data de sua assinatura, podendo ser
+prorrogado para o mesmo fim, na forma da Lei nº 14.133/2021. A vigência abrange a preparação, a montagem,
+a realização do evento, a desmontagem, o recebimento e o pagamento, e não se confunde com a vigência da
+Ata nem com os prazos de execução (item 5.8 do Termo de Referência).
+9.2. Não será exigida garantia contratual (art. 96 da Lei nº 14.133/2021).
+CLÁUSULA DÉCIMA – DAS INFRAÇÕES E DAS SANÇÕES
+10.1. Comete infração administrativa a CONTRATADA que incorrer em qualquer das condutas previstas no art.
+155 da Lei nº 14.133/2021, ficando sujeita às sanções de advertência, multa, impedimento de licitar e contratar
+e declaração de inidoneidade, previstas no art. 156 da mesma Lei, na forma, nos percentuais e no procedimento
+estabelecidos no item 24 do Edital, no Decreto Municipal nº 616/2023 e nas demais disposições da legislação
+vigente.
+10.2. A multa moratória será de 2% (dois por cento) por hora ou fração de atraso em relação aos prazos de
+montagem, liberação do espaço e início do serviço, calculada sobre o valor do respectivo lote; a multa
+compensatória será de 20% (vinte por cento) sobre o valor da parcela não fornecida ou executada em
+desacordo, em caso de inexecução parcial, sem prejuízo da glosa, e de 20% (vinte por cento) sobre o valor do
+lote, em caso de inexecução total (item 24.4 do Edital).
+
+10.3. Considerando que o evento ocorre em data única, o atraso superior a 1 (uma) hora no início do serviço ou
+a não disponibilização do espaço na data definida caracteriza inadimplemento definitivo, ensejando a
+inexecução total do contrato, apurada a responsabilidade da CONTRATADA em processo administrativo (item
+24.5 do Edital).
+10.4. Em qualquer hipótese de aplicação de sanções será assegurado à CONTRATADA o contraditório e a ampla
+defesa.
+CLÁUSULA DÉCIMA PRIMEIRA – DA ALTERAÇÃO CONTRATUAL
+11.1. Este contrato poderá ser alterado, com as devidas justificativas, nas hipóteses do art. 124 da Lei nº
+14.133/2021:
+I – unilateralmente pela CONTRATANTE: a) quando houver modificação das especificações, para melhor
+adequação técnica aos seus objetivos; b) quando necessária a modificação do valor contratual em decorrência
+de acréscimo ou diminuição quantitativa de seu objeto, nos limites de 25% (vinte e cinco por cento) do valor
+inicial atualizado do contrato (art. 125);
+II – por acordo entre as partes: a) quando necessária a modificação do modo de execução, em face de verificação
+técnica da inaplicabilidade dos termos contratuais originários; b) quando necessária a modificação da forma de
+pagamento por imposição de circunstâncias supervenientes, mantido o valor inicial atualizado e vedada a
+antecipação do pagamento sem a correspondente contraprestação; c) para restabelecer o equilíbrio
+econômico-financeiro inicial do contrato em caso de força maior, caso fortuito ou fato do príncipe ou em
+decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução
+tal como pactuada.
+CLÁUSULA DÉCIMA SEGUNDA – DA EXTINÇÃO DO CONTRATO
+12.1. Constituem motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do
+processo, assegurados o contraditório e a ampla defesa, as situações previstas no art. 137 da Lei nº
+14.133/2021, em especial:
+I – o não cumprimento ou o cumprimento irregular de normas editalícias ou de cláusulas contratuais, de
+especificações ou de prazos;
+II – o desatendimento das determinações regulares emitidas pela autoridade designada para acompanhar e
+fiscalizar sua execução ou por autoridade superior;
+III – a alteração social ou a modificação da finalidade ou da estrutura da empresa que restrinja sua capacidade
+de concluir o contrato;
+
+IV – a decretação de falência ou de insolvência civil, a dissolução da sociedade ou o falecimento do contratado;
+V – caso fortuito ou força maior, regularmente comprovados, impeditivos da execução do contrato;
+VI – razões de interesse público, justificadas pela autoridade máxima do órgão contratante;
+VII – o não cumprimento das obrigações relativas à reserva de cargos prevista em lei para pessoa com
+deficiência, para reabilitado da Previdência Social ou para aprendiz.
+12.2. A CONTRATADA terá direito à extinção do contrato nas hipóteses do art. 137, § 2º, da Lei nº 14.133/2021.
+12.3. A extinção do contrato poderá ser determinada por ato unilateral e escrito da Administração, exceto no
+caso de descumprimento decorrente de sua própria conduta; consensual, por acordo entre as partes, desde
+que haja interesse da Administração; ou determinada por decisão arbitral ou judicial (art. 138 da Lei nº
+14.133/2021), observadas as consequências do art. 139.
+CLÁUSULA DÉCIMA TERCEIRA – DAS NORMAS GERAIS
+13.1. A CONTRATADA não poderá transferir, delegar ou ceder a terceiros as atribuições, responsabilidades ou
+obrigações constantes deste instrumento sem prévio consentimento por escrito da CONTRATANTE, ressalvado
+o disposto no item 4.8.
+13.2. A CONTRATADA prestará única e exclusivamente o objeto deste instrumento, não havendo qualquer tipo
+de subordinação ou vínculo empregatício entre ela e a CONTRATANTE.
+13.3. A CONTRATADA deverá tratar os dados pessoais a que tiver acesso em razão da execução em
+conformidade com a Lei nº 13.709/2018 (LGPD).
+CLÁUSULA DÉCIMA QUARTA – DAS DISPOSIÇÕES FINAIS
+14.1. Todas as alterações que se fizerem necessárias serão registradas por meio de termo aditivo ao presente
+contrato.
+14.2. Os casos omissos serão resolvidos segundo as disposições da Lei nº 14.133/2021 e das demais normas
+aplicáveis.
+14.3. As partes admitem como válida a assinatura deste instrumento em forma eletrônica, na forma do § 2º do
+art. 10 da Medida Provisória nº 2.200-2/2001, devendo a CONTRATADA assinar digitalmente com certificação
+ICP-Brasil ou gov.br (Lei nº 14.063/2020).
+CLÁUSULA DÉCIMA QUINTA – DO FORO
+15.1. As partes elegem o foro da Comarca de Imbituba/SC, com expressa renúncia a qualquer outro, por mais
+
+privilegiado que seja, para dirimir as controvérsias oriundas da execução do presente instrumento (art. 92, § 1º,
+da Lei nº 14.133/2021).
+E, por estarem justas e contratadas, as partes assinam o presente instrumento, que será divulgado no PNCP e
+cujo extrato será publicado no Diário Oficial dos Municípios (DOM/SC).
+Imbituba, ____ de ______________ de ______.
+
+______________________________
+CONTRATANTE
+
+______________________________
+Representante legal
+CONTRATADA
+
+PROCESSO LICITATÓRIO Nº 241/2026
+PREGÃO ELETRÔNICO Nº 71/2026
+SISTEMA DE REGISTRO DE PREÇOS
+ANEXO VII
+MODELO DE PROPOSTA
+SESSÃO PÚBLICA: 15/01/2027, ÀS 10HMIN.
+LOCAL: Portal de Compras Públicas – www.portaldecompraspublicas.com.br
+NOME FANTASIA:
+RAZÃO SOCIAL:
+CNPJ:
+INSCRIÇÃO ESTADUAL:
+OPTANTE PELO SIMPLES? ( ) SIM ( ) NÃO
+ME/EPP/EQUIPARADA? ( ) SIM ( ) NÃO
+ENDEREÇO:
+BAIRRO / CIDADE / CEP:
+E-MAIL:
+TELEFONE:
+CONTATO DA LICITANTE:
+BANCO / AGÊNCIA / CONTA:
+LOTE 1 – DECORAÇÃO E AMBIENTAÇÃO
+Item
+01
+02
+03
+04
+05
+06
+07
+
+08
+
+Descrição (especificação completa
+no Anexo I-A)
+Mesa em madeira rústica, dimensões
+mínimas de 2,50 m x 1,50 m
+Toalha para mesa, dimensões mínimas
+de 3,50 m x 2,50 m, cor a combinar
+Arranjo de flores e folhas naturais para
+centro de mesa de autoridades, cor a
+combinar
+Cadeira plástica branca, sem braço,
+resistente, limpa e em bom estado
+Malha
+decorativa
+de
+aproximadamente 3,00 m x 3,00 m, cor
+a combinar
+Arranjo de pé com flores e folhas
+artificiais, altura entre 1,50 m e 2,00 m
+Biombo estável, com acabamento
+adequado, dimensões mínimas de
+2,00 m x 1,50 m
+Aparador rústico, medidas mínimas de
+90 cm de largura, 34,7 cm de altura e
+34,7 cm de profundidade
+
+Preço unit.
+ofertado
+(R$)
+
+Preço total
+(R$)
+
+Unid.
+
+Qtd.
+
+Preço unit
+Max.(R$)
+
+Un.
+
+1
+
+197,74
+
+R$
+
+R$
+
+Un.
+
+1
+
+19,35
+
+R$
+
+R$
+
+Un.
+
+1
+
+200,75
+
+R$
+
+R$
+
+Un.
+
+700
+
+3,42
+
+R$
+
+R$
+
+Un.
+
+10
+
+30,51
+
+R$
+
+R$
+
+Un.
+
+4
+
+346,83
+
+R$
+
+R$
+
+Un.
+
+4
+
+133,32
+
+R$
+
+R$
+
+Un.
+
+1
+
+145,16
+
+R$
+
+R$
+
+09
+10
+
+11
+
+01
+02
+
+Cortina de LED, mínimo 3,00 m x 2,00
+m, lâmpadas branco quente, instalada
+Un.
+2
+e em funcionamento
+Tapete de 2,00 m x 2,00 m, cor a
+Un.
+1
+combinar
+Mobilização, transporte, mão de obra,
+montagem,
+manutenção/ajustes
+Serv.
+1
+durante o evento, desmontagem,
+retirada e limpeza
+VALOR GLOBAL DO LOTE 1
+
+107,03
+
+R$
+
+R$
+
+118,29
+
+R$
+
+R$
+
+2.493,15
+
+R$
+
+R$
+R$
+
+LOTE 02 – COFFE BREAK COM DISPONIBILIZAÇÃO DE ESPAÇO
+Disponibilização do espaço do evento Evento
+1
+6.500,00
+R$
+Coffee break (por pessoa por período) Atend.
+1.400
+39,78
+R$
+VALOR GLOBAL DO LOTE 2
+
+R$
+R$
+R$
+
+Planilha de composição do preço do Item 02 do Lote 2 – coffee break por atendimento por pessoa por período
+(item 9.7 do Edital)
+Componente do custo
+Mini salgados convencionais
+Pão de queijo (sem glúten)
+Mini salgado assado sem glúten
+Bolos convencionais
+Bolo sem glúten
+Café
+Leite
+Suco de laranja integral
+Refrigerante original
+Refrigerante zero açúcar
+Açúcar, adoçante, guardanapos e demais
+insumos
+Equipe de garçons (6 por período)
+Utensílios, mesas, toalhas, réchauds e
+bandejas
+Transporte,
+montagem,
+reposição,
+recolhimento e limpeza
+Tributos, despesas indiretas e lucro
+PREÇO UNITÁRIO DO ITEM 02 (máximo
+R$ 39,78)
+
+Quantidade por
+pessoa
+8 unidades
+2 unidades
+1 unidade
+120 g
+30 g
+50 ml
+20 ml
+150 ml
+110 ml
+70 ml
+
+Custo unitário (R$)
+
+Custo por
+atendimento (R$)
+
+—
+—
+—
+—
+—
+R$
+
+NOTA: este documento constitui modelo de proposta, cabendo à empresa decidir se o utilizará ou se adotará
+outro formato que considere mais adequado, desde que contenha as informações exigidas nos itens 9.6 e 9.7
+do Edital. A empresa não está obrigada a apresentar proposta para os dois lotes, mas deverá cotar todos os
+
+itens e a totalidade dos quantitativos do lote para o qual apresentar proposta. Ambos os lotes são de
+participação exclusiva de ME/EPP e equiparadas.
+A empresa declara que:
+a) estão incluídas no valor cotado todas as despesas com tributos e encargos fiscais, sociais, trabalhistas,
+previdenciários e comerciais, mão de obra, materiais, equipamentos, utensílios, transporte, montagem,
+desmontagem, limpeza e, no Lote 2, alimentos, bebidas, garçons e o custo do espaço do evento;
+b) os serviços ofertados atendem integralmente às especificações do Termo de Referência e, no Lote 2, ao
+cardápio, às quantidades mínimas por pessoa e às gramaturas do Anexo I-A;
+c) no Lote 2, a planilha de composição do preço do Item 02 segue anexa a esta proposta, e o local do evento
+será indicado e comprovado após a comunicação da data, nos termos do item 10.4 do Edital;
+d) a validade da proposta é de 90 (noventa) dias;
+e) os prazos de execução observarão o item 18 do Edital, a contar do recebimento da ordem de serviço;
+f) não incide nas vedações previstas na Lei nº 14.133/2021.
+
+______________________________________________________________
+Local e data – Assinatura e carimbo do representante legal
