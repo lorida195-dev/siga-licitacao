@@ -1,0 +1,152 @@
+Documento assinado digitalmente por VALDIR MACHADO DA SILVEIRA. Chave para verificação: yl6r2x1Ay2X3A8
+MUNICÍPIO DE FLORES DA CUNHA
+CNPJ: 87.843.819/0001-07
+Solicitação de Compra de
+Material/Serviços n° 2026/6303
+
+Centro de Custo:
+Usuário Solicitante:
+Usuário Tramitador:
+Entidade:
+
+500 - SECRETARIA DE OBRAS.***************
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+Município de Flores da Cunha
+
+Data de Cadastro: 07/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+Rec. Cat. Desp.
+1
+
+339030990100000
+339030000000000
+
+Despesa
+
+Cód Total por Despesa
+
+Mat.p/Manut.Maquinas e Equipam.
+MATERIAL DE CONSUMO
+
+55515
+6043
+
+R$450,00
+
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+
+Valores do tipo referência
+Item
+1
+
+Despesa
+55515
+
+2
+
+55515
+
+3
+
+55515
+
+Produto
+6454 - LÂMPADA 1 POLO 24 VOLTS TIPO. COMPLEMENTO: lampada
+h3 24v
+5157 - PEÇAS REVISÃO DE MÁQUINAS. COMPLEMENTO: tensor
+correia
+5870 - CONECTOR TIPO. COMPLEMENTO: conector 4283
+
+Totalizador do tipo referência
+
+Un. Medida
+PÇ
+
+Quantidade
+4,0000
+
+Val.Unitário
+40,0000
+
+Val.Total
+160,00
+
+PÇ
+
+1,0000
+
+210,0000
+
+210,00
+
+PÇ
+
+2,0000
+
+40,0000
+
+80,00
+
+7,0000
+
+290,0000
+
+450,00
+
+Complemento e Assinaturas
+Descrição Referente à aquisição de peças para Escavadeira Hidráulica Komatsu , NP34166, lotado na Secretaria de Obras e Serviços Públicos. Processo de
+dispensa de licitação em conformidade com o art. 75, § 7º da Lei 14.133/2021. Secretaria de Obras e Serviços Públicos.
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 07/12/2026, Hora da emissão 14:48:38
+
+Emitido por PAULO ROBERTO DA SILVEIRA
+ALMEIDA
+Página 1 de 1
+
+Verificação de assinaturas digitais
+Chave para verificação:
+
+yl6r2x1Ay2X3A8
+Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
+
+VALDIR MACHADO DA SILVEIRA (CPF/CNPJ: ***.***.830-91) em 07/12/2026 17:53:34
+Certificado ICP Brasil: Não
+Assinado
+
+Para verificar a validade das assinaturas, leia o Qrcode com um aplicativo do seu celular ou acesse a Central de Verificação
+por meio do link abaixo:
+https://pmfloresdacunha.multi24h.com.br/multi24/sistemas/multi24/app/ged/verificacao/yl6r2x1Ay2X3A8
+
+Powered by TCPDF (www.tcpdf.org)

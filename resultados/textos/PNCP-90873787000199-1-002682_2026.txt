@@ -1,0 +1,125 @@
+MUNICÍPIO DE BOM PRINCÍPIO
+CNPJ: 90.873.787/0001-99
+Solicitação de Compra de
+Material/Serviços n° 2026/4776
+
+Centro de Custo:
+Usuário Tramitador:
+Entidade:
+
+5 - SECRETARIA MUNICIPAL DA SAÚDE E ASSIST SOCIAL
+NOERI EMMERICH JUWER (Usuário: 00153685050)
+Município de Bom Princípio
+
+Data de Cadastro: 10/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+Rec. Cat. Desp.
+
+Despesa
+
+Cód Total por Despesa
+
+2026
+
+7
+
+2
+
+10
+
+301
+
+5
+
+2031
+
+40
+
+MATERIAL PARA MANUTENCAO
+DE VEICULOS
+MATERIAL DE CONSUMO
+
+7124
+
+339030390000000
+339030000000000
+
+R$4.980,00
+
+712
+
+Projeto: MANUT.SEC.MUN.SAUDE E ASSIST. SOCIAL
+Órgão: 7 - SEC. MUN. DA SAÚDE E ASSISTÊNCIA SOCIAL
+Fonte de Recurso: ASPS
+
+Valores do tipo menor cotação
+Item
+1
+
+Despesa
+
+Produto
+
+7124
+26731 - TURBO. COMPLEMENTO: ALIMENTADOR A654 090 9300
+Fornecedor
+65927 - ST COMERCIO DE TURBOS LTDA
+Totalizador do tipo menor cotação
+
+Un. Medida
+UN
+
+Quantidade
+
+Val.Unitário
+
+Val.Total
+
+1,0000
+
+4.980,0000
+
+4.980,00
+
+4.980,0000
+
+4.980,00
+
+4.980,0000
+
+4.980,00
+
+1,0000
+
+Complemento e Assinaturas
+Descrição AQUISIÇÃO DE TURBO ALIMENTADOR A654 090 9300 PARA O VEICULO DA SAÚDE VAN M. BENZ SPRINTER 517 DE PLACA JCJ6B62
+
+REJANE MARIA SCHLINDWEIN EGLIOR
+Secretária da Saúde
+Saúde - Secretária da Saúde
+
+Assinado digitalmente por:
+REJANE MARIA
+SCHLINDWEIN EGLIOR
+Secretária da Saúde
+10/12/2026 11:10:09 -03:00
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 10/12/2026, Hora da emissão 09:32:49
+
+Emitido por NOERI EMMERICH JUWER
+Página 1 de 1

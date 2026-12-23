@@ -1,0 +1,181 @@
+Documento assinado digitalmente por VALDIR MACHADO DA SILVEIRA. Chave para verificação: ktQxHXscQ31qA9
+MUNICÍPIO DE FLORES DA CUNHA
+CNPJ: 87.843.819/0001-07
+Solicitação de Compra de
+Material/Serviços n° 2026/6315
+
+Centro de Custo:
+Usuário Solicitante:
+Usuário Tramitador:
+Entidade:
+
+500 - SECRETARIA DE OBRAS.***************
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+Município de Flores da Cunha
+
+Data de Cadastro: 07/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+Rec. Cat. Desp.
+1
+
+339030990100000
+339030000000000
+
+Despesa
+
+Cód Total por Despesa
+
+Mat.p/Manut.Maquinas e Equipam.
+MATERIAL DE CONSUMO
+
+55515
+6043
+
+R$135,00
+
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+1
+
+339039170000000
+
+MANUT. E CONSEV. MAQ. E
+55519
+EQUIPAMENTOS
+339039000000000
+OUTROS SERVIÇOS TERCEIROS6045
+PJ
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+
+R$180,00
+
+Valores do tipo referência
+Item
+1
+2
+
+Despesa
+55515
+55515
+
+3
+4
+
+55515
+55519
+
+Produto
+6454 - LÂMPADA 1 POLO 24 VOLTS TIPO
+508 - SOQUETE P/LÂMPADA DE VEÍCULO MOD.. COMPLEMENTO:
+soquete 0768
+6287 - RELÉ P/VEÍCULO TIPO. COMPLEMENTO: Rele 4387
+952 - SERVIÇO CONSERTO P/VEÍCULO ELÉTRICA TIPO.
+COMPLEMENTO: serviço elétrico
+
+Totalizador do tipo referência
+
+Un. Medida
+PÇ
+PÇ
+PÇ
+SERV
+
+Quantidade
+6,0000
+2,0000
+
+Val.Unitário
+10,0000
+15,0000
+
+Val.Total
+60,00
+30,00
+
+1,0000
+1,0000
+
+45,0000
+180,0000
+
+45,00
+180,00
+
+10,0000
+
+250,0000
+
+315,00
+
+Complemento e Assinaturas
+Descrição Referente à aquisição de peças e serviço a ser realizado Na Retro JCB placas ITH7207, NP27946, lotado na Secretaria de Obras e Serviços Públicos.
+Processo de dispensa de licitação em conformidade com o art. 75, § 7º da Lei 14.133/2021. Secretaria de Obras e Serviços Públicos.
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 07/12/2026, Hora da emissão 15:57:31
+
+Emitido por PAULO ROBERTO DA SILVEIRA
+ALMEIDA
+Página 1 de 1
+
+Verificação de assinaturas digitais
+Chave para verificação:
+
+ktQxHXscQ31qA9
+Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
+
+VALDIR MACHADO DA SILVEIRA (CPF/CNPJ: ***.***.830-91) em 07/12/2026 17:53:42
+Certificado ICP Brasil: Não
+Assinado
+
+Para verificar a validade das assinaturas, leia o Qrcode com um aplicativo do seu celular ou acesse a Central de Verificação
+por meio do link abaixo:
+https://pmfloresdacunha.multi24h.com.br/multi24/sistemas/multi24/app/ged/verificacao/ktQxHXscQ31qA9
+
+Powered by TCPDF (www.tcpdf.org)

@@ -1,0 +1,168 @@
+Documento assinado digitalmente por VALDIR MACHADO DA SILVEIRA. Chave para verificação: QCc6W4NYr4bSxU
+MUNICÍPIO DE FLORES DA CUNHA
+CNPJ: 87.843.819/0001-07
+Solicitação de Compra de
+Material/Serviços n° 2026/6296
+
+Centro de Custo:
+Usuário Solicitante:
+Usuário Tramitador:
+Entidade:
+
+500 - SECRETARIA DE OBRAS.***************
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+Município de Flores da Cunha
+
+Data de Cadastro: 07/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+Rec. Cat. Desp.
+1
+
+339030990100000
+339030000000000
+
+Despesa
+
+Cód Total por Despesa
+
+Mat.p/Manut.Maquinas e Equipam.
+MATERIAL DE CONSUMO
+
+55515
+6043
+
+R$796,00
+
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+1
+
+339039170000000
+
+MANUT. E CONSEV. MAQ. E
+55519
+EQUIPAMENTOS
+339039000000000
+OUTROS SERVIÇOS TERCEIROS6045
+PJ
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+
+R$770,00
+
+Valores do tipo referência
+Item
+1
+2
+3
+
+Despesa
+55515
+55515
+55519
+
+Produto
+5185 - ROLAMENTO P/MÁQUINA TIPO. COMPLEMENTO: rolamento 01
+3968 - RETENTOR P/MÁQUINAS TIPO. COMPLEMENTO: retentor 02
+5843 - SERVIÇO TORNO P/. COMPLEMENTO: serviço de torno para
+recuperação de eixo.
+
+Totalizador do tipo referência
+
+Un. Medida
+PÇ
+PÇ
+SERV
+
+Quantidade
+1,0000
+1,0000
+1,0000
+
+Val.Unitário
+386,0000
+410,0000
+770,0000
+
+Val.Total
+386,00
+410,00
+770,00
+
+3,0000
+
+1.566,0000
+
+1.566,00
+
+Complemento e Assinaturas
+Descrição Referente à aquisição de peças e serviço a ser realizado no Caminhão Iveco placas JAZ1E32, NP37476, lotado na Secretaria de Obras e Serviços
+Públicos. Processo de dispensa de licitação em conformidade com o art. 75, § 7º da Lei 14.133/2021. Secretaria de Obras e Serviços Públicos.
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 07/12/2026, Hora da emissão 14:02:28
+
+Emitido por PAULO ROBERTO DA SILVEIRA
+ALMEIDA
+Página 1 de 1
+
+Verificação de assinaturas digitais
+Chave para verificação:
+
+QCc6W4NYr4bSxU
+Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
+
+VALDIR MACHADO DA SILVEIRA (CPF/CNPJ: ***.***.830-91) em 07/12/2026 17:53:29
+Certificado ICP Brasil: Não
+Assinado
+
+Para verificar a validade das assinaturas, leia o Qrcode com um aplicativo do seu celular ou acesse a Central de Verificação
+por meio do link abaixo:
+https://pmfloresdacunha.multi24h.com.br/multi24/sistemas/multi24/app/ged/verificacao/QCc6W4NYr4bSxU
+
+Powered by TCPDF (www.tcpdf.org)

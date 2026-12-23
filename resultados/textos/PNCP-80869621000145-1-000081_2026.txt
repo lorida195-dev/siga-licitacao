@@ -1,0 +1,1546 @@
+ANEXO I - TERMO DE REFERÊNCIA
+Dispensa de Licitação nº 12/2026
+Processo Administrativo nº 85/2026
+Unidade responsável: Secretaria Municipal de Saúde
+1
+
+CONDIÇÕES GERAIS DA CONTRATAÇÃO
+
+1.1
+
+Objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE LICENÇA
+
+DE USO DE SOFTWARE DE GESTÃO DE ENDEMIAS, compreendendo plataforma web e aplicativo
+móvel, destinados à informatização, ao gerenciamento e ao acompanhamento das atividades dos
+Agentes de Combate às Endemias (ACE) do Município de Campo Bonito–PR, conforme especificações
+e condições estabelecidas neste Termo de Referência.
+ESPECIFICAÇÕES TÉCNICAS
+
+2
+
+LOTE ITEM CATSER
+
+1
+
+1
+
+1
+
+2
+
+DESCRIÇÃO DOS SERVIÇOS
+
+UNID. QTDE.
+
+R$
+UNITÁRIO
+
+R$ TOTAL
+
+161
+
+Implantação, configuração, validação e
+treinamento presencial de sistema informatizado
+Serviço
+de gestão de endemias, com carga horária mínima
+de 8 horas.
+
+1
+
+R$ 2.000,00 R$ 2.000,00
+
+131
+
+Licença temporária de uso de plataforma web e
+aplicativo móvel para gestão de endemias,
+incluindo hospedagem, suporte técnico,
+manutenção e atualizações.
+
+12
+
+R$ 880,00
+
+Mês
+
+R$
+10.560,00
+
+R$ 12.560,00
+
+2.1.1 O valor global da contratação será de R$ 12.560,00 (doze mil quinhentos e sessenta reais),
+
+conforme proposta comercial apresentada pela empresa SISGESP – Sistema de Gestão de Serviços
+Públicos Ltda., composta por R$ 2.000,00 referentes à implantação e R$ 880,00 mensais durante 12
+(doze) meses de utilização. A contratação fica condicionada à confirmação da conformidade integral
+da proposta com este Termo de Referência, à habilitação da empresa e à justificativa do preço nos
+autos.
+2.2
+
+Divergência entre Descrição e Cadastro na Plataforma
+
+2.2.1 Havendo divergência entre a descrição, especificação, unidade de medida ou qualquer
+
+informação cadastrada na plataforma utilizada para formalização da contratação e aquelas
+constantes neste Termo de Referência e nos demais documentos que integram o processo,
+prevalecerão, para fins de definição e execução do objeto, as especificações estabelecidas
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+neste Termo de Referência e no instrumento contratual, observada a legislação aplicável,
+devendo eventuais inconsistências relevantes ser corrigidas antes da formalização da contratação.
+2.3
+
+Identificação e Delimitação do Objeto:
+
+2.3.1 A presente contratação tem por objeto a contratação de empresa especializada para
+
+disponibilização de sistema informatizado de gestão de endemias, composto por plataforma
+web e aplicativo móvel, em ambiente de nuvem (SaaS), destinado ao gerenciamento das
+atividades dos Agentes de Combate às Endemias (ACE) do Município de Campo Bonito – PR, incluindo
+implantação, configuração, treinamento presencial, hospedagem, suporte técnico, manutenção e
+atualizações.
+2.3.2 A contratação compreende implantação inicial em até 15 (quinze) dias, com treinamento
+
+presencial mínimo de 8 (oito) horas, seguida de 12 (doze) meses de utilização do sistema, atendendo
+aos oito agentes municipais e aos servidores responsáveis pela coordenação e supervisão.
+2.3.3 A solução deverá contemplar as funcionalidades de registro eletrônico de visitas,
+
+gerenciamento territorial, inspeções, controle de focos e armadilhas, geolocalização, operação offline,
+sincronização de dados e emissão de relatórios relacionados ao Programa Nacional de Controle da
+Dengue (PNCD), conforme especificações deste Termo de Referência.
+2.3.4 As especificações técnicas e condições estabelecidas neste documento constituirão os
+
+parâmetros para verificação da conformidade, acompanhamento, fiscalização, recebimento e
+pagamento dos serviços contratados.
+2.4
+
+Natureza e Características do Serviço
+
+2.4.1 A contratação caracteriza-se como prestação de serviço comum, nos termos do artigo 6º,
+
+inciso XIII, da Lei Federal nº 14.133/2021, considerando que seus padrões de desempenho e
+qualidade podem ser objetivamente definidos mediante especificações técnicas usuais de mercado.
+2.4.2 O licenciamento e a disponibilização da solução possuem natureza de serviço continuado,
+
+nos termos do artigo 6º, inciso XV, da Lei Federal nº 14.133/2021, em razão da necessidade de acesso
+permanente à plataforma, hospedagem, manutenção, suporte técnico e atualizações durante os 12
+(doze) meses de utilização contratada.
+2.4.3 A execução deverá contemplar, no mínimo:
+
+a) Disponibilização de licença temporária de uso de plataforma web e aplicativo móvel para
+gestão de endemias;
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+b) Implantação inicial, configuração, parametrização, cadastramento de usuários e validação do
+sistema;
+c) Disponibilização de acesso aos oito Agentes de Combate às Endemias, além dos responsáveis
+pela coordenação e supervisão;
+d) Compatibilidade do aplicativo com os tablets existentes no Município;
+e) Cadastramento e gerenciamento de bairros, localidades, quarteirões, imóveis e informações
+territoriais;
+f) Registro eletrônico de visitas domiciliares, inspeções, depósitos, focos, armadilhas e ações
+de controle de vetores;
+g) Funcionamento offline, permitindo o registro das atividades sem conexão com a internet e a
+sincronização posterior das informações;
+h) Disponibilização de geolocalização, registros fotográficos, identificação das atividades e
+acompanhamento dos serviços realizados;
+i) Emissão de relatórios operacionais e gerenciais, incluindo os relacionados ao PNCD;
+j) Disponibilização dos mecanismos de interoperabilidade exigidos, observadas as condições
+técnicas de integração com plataformas externas;
+k) Gerenciamento de usuários, perfis de acesso, permissões e registros de atividades;
+l) Realização de treinamento presencial, com carga horária mínima de 8 (oito) horas;
+m)
+
+Prestação de suporte técnico, manutenção preventiva e corretiva, atualizações e
+
+orientações operacionais durante o período contratado;
+n) Hospedagem em nuvem, armazenamento seguro, cópias de segurança, recuperação e
+exportação dos dados;
+o) Demais funcionalidades e obrigações expressamente previstas neste Termo de Referência.
+2.4.4 A contratada será responsável pela implantação, funcionamento, manutenção e suporte da
+
+solução, não podendo transferir suas obrigações a terceiros sem observância das condições
+contratuais e do artigo 122 da Lei Federal nº 14.133/2021.
+2.4.5 A utilização de serviços auxiliares, provedores de nuvem ou infraestrutura tecnológica de
+
+terceiros não afastará a responsabilidade da contratada pela execução integral do objeto, inclusive
+quanto à segurança e proteção das informações.
+2.4.6 A execução deverá observar a Lei Federal nº 14.133/2021, a Lei Federal nº 13.709/2018
+
+(LGPD) e demais normas aplicáveis, assegurando legalidade, eficiência, economicidade e proteção
+dos dados tratados.
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+2.4.7 A contratada deverá adotar mecanismos de segurança que assegurem confidencialidade,
+
+integridade, disponibilidade e rastreabilidade das informações, incluindo autenticação, controle de
+acesso, backup, recuperação de dados e proteção contra acessos não autorizados.
+2.5
+
+Documentação Empresarial e Comprovação dos Requisitos da Contratação
+
+2.5.1 Previamente à formalização da contratação, a empresa selecionada deverá apresentar
+
+documentação suficiente para comprovar sua regularidade jurídica, fiscal, social e trabalhista, bem
+como capacidade técnica e operacional compatível com a execução do objeto, observadas as
+disposições da Lei Federal nº 14.133/2021.
+2.5.2 Deverão ser apresentados, conforme aplicável:
+
+a) Ato constitutivo, contrato social ou documento equivalente, atualizado e devidamente
+registrado;
+b) Comprovante de inscrição e situação cadastral no Cadastro Nacional da Pessoa Jurídica
+(CNPJ);
+c) Comprovação de atividade empresarial compatível com a disponibilização, implantação e
+manutenção de sistemas informatizados;
+d) Documentação comprobatória da regularidade fiscal, social e trabalhista;
+e) Documentação de qualificação econômico-financeira, quando exigida de forma justificada e
+proporcional;
+f) Comprovação de capacidade técnica para execução de serviços similares, mediante
+atestados ou outros documentos legalmente admitidos;
+g) Documentação técnica da solução, demonstrando as funcionalidades disponíveis,
+compatibilidade com dispositivos móveis, funcionamento offline e condições de licenciamento;
+h) Documentação ou declaração técnica relativa aos mecanismos de segurança da informação,
+proteção de dados, backup e recuperação das informações;
+i) Comprovação de legitimidade para disponibilização ou comercialização das licenças do
+sistema, quando aplicável;
+j) Proposta comercial atualizada, contendo descrição dos serviços, valores de implantação e
+mensalidades, funcionalidades incluídas, prazos e condições de execução;
+k) Demais documentos pertinentes e legalmente exigíveis para comprovação das condições de
+habilitação e execução contratual.
+2.5.3 A Administração poderá realizar diligências para esclarecimento de informações e verificação
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+da conformidade técnica da solução, inclusive mediante solicitação de demonstrações e testes das
+funcionalidades exigidas, observadas as disposições legais aplicáveis.
+2.5.4 A apresentação da documentação não implicará habilitação automática, cabendo à
+
+Administração Municipal verificar sua regularidade, suficiência e compatibilidade com as exigências
+deste Termo de Referência.
+2.6
+
+Comprovação da Capacidade Técnica e Operacional
+
+2.6.1 A empresa deverá comprovar capacidade técnica e operacional compatível com a
+
+implantação, disponibilização, manutenção e suporte de sistemas informatizados de gestão de
+endemias ou soluções tecnológicas de natureza e complexidade semelhantes ao objeto da
+contratação.
+2.6.2 Para fins de comprovação da qualificação técnica, será obrigatória a apresentação de, no
+
+mínimo, 1 (um) atestado de capacidade técnica, emitido por pessoa jurídica de direito público ou
+privado, que comprove a execução satisfatória de serviços similares aos pretendidos pela
+Administração Municipal.
+2.6.3 O atestado deverá conter, no mínimo:
+
+a) Identificação da pessoa jurídica emitente;
+b) Identificação da empresa que executou os serviços;
+c) Descrição dos serviços prestados, permitindo verificar sua compatibilidade com o objeto da
+contratação;
+d) Informação que demonstre a execução satisfatória dos serviços;
+e) Identificação e assinatura do responsável pela emissão, com informações que possibilitem
+sua verificação.
+2.6.4 A comprovação deverá demonstrar experiência compatível com a disponibilização e operação
+
+de sistemas informatizados, preferencialmente envolvendo plataformas web, aplicativos móveis,
+gerenciamento de informações, implantação e suporte técnico, não sendo exigida identidade
+absoluta entre os serviços anteriormente executados e o objeto pretendido, de modo a
+preservar a competitividade.
+2.6.5 A Administração Municipal poderá realizar diligências para verificar a autenticidade e a
+
+veracidade das informações apresentadas, inclusive mediante contato com a entidade emitente do
+atestado, consulta a contratos anteriores ou solicitação de esclarecimentos, observadas as
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+disposições legais aplicáveis.
+2.6.6 A apresentação de atestado de capacidade técnica válido e compatível com o objeto constituirá
+
+requisito obrigatório de qualificação técnica, devendo sua análise observar os princípios da
+razoabilidade, proporcionalidade e competitividade, conforme as disposições da Lei Federal nº
+14.133/2021.
+3
+
+FUNDAMENTAÇÃO E JUSTIFICATIVA
+
+3.1
+
+A presente contratação atende à necessidade da Secretaria Municipal de Saúde de Campo
+
+Bonito – PR de modernizar e informatizar as atividades dos Agentes de Combate às Endemias (ACE),
+substituindo os registros iniciais em formulários físicos por procedimentos digitais, visando reduzir
+o retrabalho, aprimorar o gerenciamento das informações e fortalecer as ações de vigilância em
+saúde, conforme necessidade demonstrada no Documento de Formalização da Demanda (DFD) e no
+Estudo Técnico Preliminar (ETP).
+3.2
+
+A solução consiste na contratação de empresa especializada para disponibilização de sistema
+
+informatizado de gestão de endemias, composto por plataforma web e aplicativo móvel, em ambiente
+de nuvem (SaaS), contemplando implantação, configuração, treinamento presencial mínimo de 8
+(oito) horas, hospedagem, suporte técnico, manutenção e atualizações, com implantação inicial em
+até 15 (quinze) dias e posterior utilização pelo período de 12 (doze) meses.
+3.3
+
+A contratação possibilitará o atendimento aos oito Agentes de Combate às Endemias, mediante
+
+utilização dos tablets já disponíveis no Município, permitindo o registro eletrônico de visitas,
+inspeções, imóveis, focos e armadilhas, inclusive em locais sem conexão com a internet, com
+sincronização posterior das informações, além da emissão de relatórios operacionais e gerenciais
+relacionados ao Programa Nacional de Controle da Dengue (PNCD).
+3.4
+
+A contratação direta será processada por dispensa de licitação, com fundamento no artigo 75,
+
+inciso II, da Lei Federal nº 14.133/2021, condicionada à verificação do limite legal vigente, ao
+somatório das despesas de mesma natureza e ao cumprimento dos requisitos do artigo 72 da referida
+Lei.
+3.5
+
+A escolha da empresa contratada deverá ser devidamente fundamentada, mediante
+
+comprovação da regularidade documental, apresentação de no mínimo 1 (um) atestado de
+capacidade técnica compatível com o objeto, atendimento às especificações estabelecidas neste
+Termo de Referência e demonstração da vantajosidade econômica, observados os procedimentos
+aplicáveis à dispensa de licitação.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+3.6
+
+A contratação deverá assegurar a compatibilidade do sistema com os equipamentos municipais,
+
+o funcionamento adequado das funcionalidades exigidas, a proteção dos dados pessoais e a
+continuidade dos serviços. O valor contratado deverá ser compatível com os preços praticados no
+mercado, conforme pesquisa e justificativa de preços integrantes do processo, observados os
+princípios da eficiência, economicidade e interesse público.
+4
+
+FORMA DE CONTRATAÇÃO, CRITÉRIO DE SELEÇÃO E REGIME DE EXECUÇÃO
+
+4.1
+
+Forma de Contratação
+
+4.1.1 A contratação será realizada mediante dispensa de licitação em razão do valor, com
+
+fundamento no artigo 75, inciso II, da Lei Federal nº 14.133/2021, mediante procedimento
+presencial/físico, observados o limite legal vigente, o somatório das despesas de mesma natureza, a
+regulamentação municipal e os requisitos da contratação direta.
+4.1.2 O processo deverá ser instruído nos termos do artigo 72 da Lei nº 14.133/2021, incluindo
+
+estimativa da despesa, demonstração da disponibilidade orçamentária, comprovação da habilitação,
+razão da escolha do contratado, justificativa do preço e autorização da autoridade competente, além
+da divulgação e dos procedimentos de seleção aplicáveis.
+4.2
+
+Critério para Escolha da Empresa
+
+4.2.1 A seleção observará o critério de menor preço global do lote, desde que a proposta atenda
+
+integralmente às especificações técnicas e às condições de execução deste Termo de Referência e que
+o proponente comprove os requisitos de habilitação exigíveis.
+4.2.2 A avaliação deverá considerar:
+
+a) Regularidade jurídica, fiscal, social e trabalhista;
+b) Apresentação obrigatória de, no mínimo, 1 (um) atestado de capacidade técnica compatível
+com o objeto;
+c) Atendimento às funcionalidades exigidas para gestão de endemias;
+d) Compatibilidade do aplicativo com os tablets existentes no Município;
+e) Funcionamento offline, sincronização posterior e emissão dos relatórios exigidos;
+f) Capacidade para implantação em até 15 (quinze) dias e realização de treinamento presencial
+mínimo de 8 (oito) horas;
+g) Disponibilização de hospedagem, suporte técnico, manutenção e atualizações;
+h) Atendimento aos requisitos de segurança da informação e proteção de dados;
+i) Compatibilidade do preço com os valores praticados no mercado.
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+4.2.3 A razão da escolha da empresa SISGESP e a justificativa do preço deverão ser formalizadas nos
+
+autos, com demonstração de que a proposta de R$ 12.560,00 atende integralmente às especificações,
+é compatível com o mercado e apresenta vantajosidade para a Administração.
+4.3
+
+Regime de Execução
+
+4.3.1 A execução ocorrerá de forma indireta, mediante contratação de solução tecnológica em
+
+ambiente de nuvem (SaaS), abrangendo implantação inicial e prestação continuada dos serviços de
+licenciamento, hospedagem, manutenção, atualizações e suporte técnico.
+4.3.2 A contratação será realizada em lote único, compreendendo dois componentes
+
+remuneratórios:
+a) Implantação, configuração, validação e treinamento, com pagamento único após a conclusão
+e o aceite dos serviços;
+b) Licenciamento e disponibilização do sistema por 12 (doze) meses, com pagamento mensal
+condicionado à efetiva prestação e ao ateste da fiscalização.
+4.3.3 A contratada deverá manter estrutura técnica e operacional compatível com o objeto,
+
+responsabilizando-se pelo funcionamento da plataforma e pelo cumprimento das obrigações
+estabelecidas neste Termo de Referência.
+4.4
+
+Enquadramento do Objeto
+
+4.4.1 O objeto caracteriza-se como serviço comum de natureza continuada, nos termos do artigo 6º,
+
+incisos XIII e XV, da Lei Federal nº 14.133/2021. A necessidade é permanente, pois a interrupção do
+licenciamento, hospedagem, suporte, manutenção e atualização poderá prejudicar os registros e o
+acompanhamento das ações dos Agentes de Combate às Endemias e da Vigilância em Saúde.
+4.4.2 A contratação compreende licença temporária de uso de sistema informatizado, não
+
+implicando aquisição definitiva do software ou transferência de sua propriedade intelectual ao
+Município, permanecendo assegurado à Administração o acesso, a recuperação e a exportação dos
+dados produzidos durante a execução contratual.
+4.5
+
+Vigência Contratual
+
+4.5.1 A vigência inicial será de 13 (treze) meses, contados da assinatura do contrato, abrangendo o
+
+prazo de até 15 (quinze) dias corridos para implantação e os 12 (doze) meses de utilização efetiva
+do sistema. O cronograma deverá assegurar a integralidade dos 12 (doze) meses de licenciamento.
+4.5.2 A implantação inicial deverá ocorrer em até 15 (quinze) dias corridos, contados da emissão
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+da ordem de serviço, contemplando configuração, cadastramento de usuários, treinamento
+presencial, testes operacionais e validação das funcionalidades.
+4.5.3 O período de 12 (doze) meses de licenciamento e utilização terá início somente após a
+
+implantação, validação e aceite formal pela Administração Municipal, não sendo computado o
+período de implantação como mensalidade de utilização.
+4.5.4 Por se tratar de serviço contínuo, o contrato poderá ser prorrogado sucessivamente,
+
+observado o limite máximo de 10 (dez) anos de vigência total e as condições dos artigos 106 e 107
+da Lei nº 14.133/2021, desde que a possibilidade esteja prevista no edital/aviso e no contrato, haja
+previsão de recursos orçamentários, demonstração de que as condições e os preços permanecem
+vantajosos, avaliação da execução e autorização da autoridade competente. A prorrogação não será
+automática e deverá ser formalizada antes do término da vigência.
+4.6
+
+Forma de Execução
+
+4.6.1 A execução compreenderá a implantação de sistema informatizado de gestão de endemias,
+
+composto por plataforma web e aplicativo móvel, destinado ao atendimento dos oito Agentes de
+Combate às Endemias (ACE) e dos servidores responsáveis pela coordenação e supervisão.
+4.6.2 A solução deverá contemplar:
+
+a) Disponibilização de plataforma web e aplicativo móvel compatível com os tablets existentes
+no Município;
+b) Implantação, configuração, parametrização e cadastramento dos usuários;
+c) Gerenciamento de bairros, localidades, quarteirões, imóveis e demais informações
+territoriais;
+d) Registro eletrônico de visitas domiciliares, inspeções, depósitos, focos, armadilhas e ações
+de controle de vetores;
+e) Funcionamento offline, com armazenamento local e sincronização posterior dos registros;
+f) Recursos de geolocalização, registros fotográficos e identificação das atividades realizadas;
+g) Emissão de relatórios operacionais e gerenciais, incluindo os relacionados ao Programa
+Nacional de Controle da Dengue (PNCD);
+h) Disponibilização dos recursos de interoperabilidade expressamente exigidos, observada a
+viabilidade técnica das integrações com plataformas externas;
+i) Gerenciamento de usuários, perfis de acesso e permissões;
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+j) Treinamento presencial mínimo de 8 (oito) horas, com orientações práticas aos agentes e
+responsáveis pela supervisão;
+k) Hospedagem, suporte técnico, manutenção preventiva e corretiva e atualizações durante o
+período contratado;
+l) Mecanismos de segurança da informação, backup, recuperação e exportação dos dados.
+4.6.3 A contratada deverá manter comunicação com a Secretaria Municipal de Saúde, informando o
+
+andamento da implantação, as atividades de manutenção, as ocorrências técnicas e as providências
+necessárias ao funcionamento adequado da solução.
+4.7
+
+Requisitos de Qualidade e Conformidade Técnica:
+
+4.7.1 A solução deverá apresentar padrões adequados de desempenho, disponibilidade, segurança,
+
+confiabilidade e facilidade de utilização, compatíveis com as necessidades operacionais da Vigilância
+em Saúde.
+4.7.2 O aplicativo deverá funcionar nos tablets existentes no Município, permitindo registros sem
+
+conexão com a internet e posterior sincronização, preservando a integridade das informações.
+4.7.3 A contratada deverá assegurar o funcionamento das funcionalidades exigidas, especialmente
+
+registros de visitas, gerenciamento territorial, controle de focos e armadilhas, geolocalização e
+emissão dos relatórios previstos.
+4.7.4 Antes do aceite da implantação, deverão ser realizados testes operacionais, acompanhados
+
+pela fiscalização contratual, contemplando, no mínimo:
+a) Acesso à plataforma web e ao aplicativo móvel;
+b) Compatibilidade com os tablets municipais;
+c) Registro de visita e inspeção sem conexão com a internet;
+d) Sincronização posterior, com verificação da integridade dos dados;
+e) Cadastramento e consulta de imóveis, localidades e atividades;
+f) Emissão dos relatórios exigidos;
+g) Funcionamento dos perfis de acesso e permissões.
+4.7.5 A contratada deverá adotar mecanismos de autenticação, controle de acesso, proteção de
+
+dados pessoais, armazenamento seguro, backup e recuperação de informações, observada a Lei
+Federal nº 13.709/2018 (LGPD).
+4.7.6 As falhas ou inconsistências atribuíveis à contratada deverão ser corrigidas sem ônus
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+adicional para o Município, nos prazos e condições estabelecidos contratualmente, sem prejuízo das
+medidas administrativas cabíveis.
+4.8
+
+Qualificação Técnica e Operacional:
+
+4.8.1 A empresa deverá comprovar experiência e capacidade técnica compatíveis com a
+
+implantação, disponibilização, manutenção e suporte de sistemas informatizados de gestão de
+endemias ou soluções tecnológicas de natureza e complexidade semelhantes.
+4.8.2 Será exigida a apresentação de, no mínimo, 1 (um) atestado de capacidade técnica, emitido
+
+por pessoa jurídica de direito público ou privado, que comprove a execução satisfatória de serviço
+similar, admitida experiência em soluções tecnológicas de natureza e complexidade compatíveis, sem
+exigir identidade absoluta com o objeto.
+4.8.3 O atestado deverá identificar a empresa executora, a entidade emitente e os serviços
+
+realizados, com informações suficientes para verificar a compatibilidade e a execução satisfatória.
+4.8.4 A análise da qualificação técnica observará a pertinência e a compatibilidade dos serviços
+
+comprovados, sem exigência de identidade absoluta com o objeto, respeitados os princípios da
+proporcionalidade e da competitividade e as disposições do artigo 67 da Lei Federal nº 14.133/2021.
+4.9
+
+Vistoria Técnica
+
+4.9.1 Não será exigida vistoria técnica presencial prévia, considerando que o objeto consiste na
+
+disponibilização de sistema informatizado em ambiente de nuvem, sem necessidade de intervenção
+física nas instalações municipais.
+4.9.2 A inexistência de vistoria prévia não afasta a necessidade de verificação da compatibilidade
+
+do aplicativo com os tablets existentes, nem impede a realização de reuniões técnicas, testes
+operacionais e levantamentos necessários à implantação.
+4.10 Subcontratação e Responsabilidade pela Execução
+4.10.1 Fica vedada a subcontratação integral do objeto, permanecendo a empresa contratada
+
+responsável pela disponibilização, implantação, manutenção, suporte técnico e cumprimento das
+obrigações previstas neste Termo de Referência.
+4.10.2 Poderá ser admitida a utilização de terceiros para atividades acessórias, especialmente
+
+hospedagem em nuvem, armazenamento e infraestrutura tecnológica, observadas as condições
+contratuais e o artigo 122 da Lei Federal nº 14.133/2021.
+4.10.3 A utilização de terceiros não afastará a responsabilidade da contratada pela qualidade,
+
+disponibilidade, segurança e continuidade da solução, inclusive quanto ao tratamento e à proteção
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+dos dados municipais.
+4.10.4 Eventual subcontratação dependerá do atendimento às condições estabelecidas no
+
+instrumento contratual e, quando exigível, de autorização da Administração Municipal, sendo vedada
+a transferência de responsabilidades sem observância da legislação aplicável.
+4.11 Garantia Contratual
+4.11.1 Não será exigida garantia contratual prevista no artigo 96 da Lei Federal nº 14.133/2021,
+
+considerando a natureza e o valor do objeto, a remuneração vinculada à efetiva prestação dos
+serviços e os mecanismos de acompanhamento, fiscalização e aplicação de sanções contratuais.
+4.11.2 A dispensa de garantia não afasta a responsabilidade da contratada pelo cumprimento
+
+integral das obrigações assumidas, especialmente quanto ao funcionamento da solução, segurança
+da informação, manutenção, suporte técnico, correção de falhas e preservação dos dados municipais.
+5
+
+ENTREGA E RECEBIMENTO
+
+5.1
+
+Prazo de Execução
+
+5.1.1 A execução do objeto compreenderá a implantação inicial do sistema informatizado de gestão
+
+de endemias, seguida de 12 (doze) meses de disponibilização e utilização da plataforma web e do
+aplicativo móvel, incluindo hospedagem, suporte técnico, manutenção e atualizações.
+5.1.2 O prazo para implantação será de até 15 (quinze) dias corridos, contados da emissão da
+
+ordem de serviço, contemplando configuração, cadastramento dos usuários, treinamento presencial,
+testes operacionais e validação das funcionalidades contratadas.
+5.1.3 A implantação deverá compreender, no mínimo:
+
+a) Reunião inicial de alinhamento com a Secretaria Municipal de Saúde;
+b) Configuração e disponibilização da plataforma web e do aplicativo móvel;
+c) Cadastramento dos oito Agentes de Combate às Endemias (ACE), supervisores e
+administradores;
+d) Configuração dos cadastros territoriais e demais parâmetros necessários à operação;
+e) Verificação da compatibilidade do aplicativo com os tablets municipais;
+f) Treinamento presencial com carga horária mínima de 8 (oito) horas;
+g) Realização de testes de funcionamento offline, sincronização e emissão de relatórios;
+h) Validação e disponibilização da solução para utilização.
+5.1.4 O período de 12 (doze) meses de utilização terá início somente após a conclusão da
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+implantação e o aceite formal pela Administração Municipal, assegurando a integralidade do período
+de licenciamento contratado.
+5.1.5 Eventual prorrogação do prazo de implantação dependerá de justificativa fundamentada da
+
+contratada e autorização da Administração Municipal, observadas as condições contratuais.
+5.1.6 Ocorrências que possam comprometer os prazos deverão ser comunicadas à fiscalização
+
+contratual, acompanhadas das justificativas e providências corretivas necessárias.
+5.2
+
+Local e Condições de Execução:
+
+5.2.1 A plataforma web será disponibilizada em ambiente de nuvem (SaaS), com acesso pela
+
+internet, enquanto o aplicativo móvel deverá permitir a realização de atividades em campo, inclusive
+sem conexão, mediante sincronização posterior dos dados.
+5.2.2 Os serviços de configuração, manutenção, atualização e suporte técnico poderão ser
+
+realizados remotamente, observadas as condições contratuais e as necessidades operacionais da
+Secretaria Municipal de Saúde.
+5.2.3 O treinamento inicial deverá ocorrer presencialmente no Município de Campo Bonito –
+
+PR, em local indicado pela Secretaria Municipal de Saúde, com carga horária mínima de 8 (oito)
+horas, sem custos adicionais para a Administração.
+5.2.4 A contratada deverá assegurar a compatibilidade da solução com os tablets existentes no
+
+Município, utilizando os equipamentos disponibilizados pela Administração para os testes e a
+validação das funcionalidades.
+5.2.5 Eventuais integrações com plataformas externas deverão observar os requisitos
+
+expressamente estabelecidos neste Termo de Referência e as condições técnicas de
+interoperabilidade, não sendo presumida integração automática com o sistema utilizado pela 10ª
+Regional de Saúde.
+5.2.6 A contratada deverá disponibilizar os recursos tecnológicos, profissionais e demais meios
+
+necessários à execução dos serviços, responsabilizando-se pelo funcionamento, segurança,
+manutenção e suporte da solução.
+5.3
+
+Acompanhamento e Recebimento das Etapas:
+
+5.3.1 O acompanhamento e o recebimento dos serviços ocorrerão em duas etapas: implantação
+
+inicial da solução e prestação continuada dos serviços durante os 12 (doze) meses de utilização.
+5.3.2 O gestor e o fiscal do contrato acompanharão a execução, verificando o cumprimento dos
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+prazos, a realização do treinamento, a conformidade das funcionalidades e a efetiva disponibilização
+mensal dos serviços.
+5.3.3 A fiscalização poderá solicitar registros de implantação, comprovantes de treinamento,
+
+demonstrações técnicas, relatórios de funcionamento e informações relacionadas aos atendimentos
+de suporte.
+5.3.4 A contratada deverá fornecer as informações necessárias à fiscalização e corrigir eventuais
+
+inconsistências identificadas, observados os prazos e as condições estabelecidos contratualmente.
+5.4
+
+Recebimento Provisório:
+
+5.4.1 O recebimento provisório será realizado pelo fiscal do contrato, mediante verificação da
+
+execução dos serviços correspondentes à implantação ou ao período mensal de competência, nos
+termos do artigo 140, inciso I, alínea "a", da Lei Federal nº 14.133/2021.
+5.4.2 Para o recebimento provisório da implantação, deverão ser verificados, no mínimo:
+
+a) Disponibilização e funcionamento da plataforma web;
+b) Instalação e funcionamento do aplicativo nos tablets municipais;
+c) Cadastramento dos usuários e configuração dos respectivos perfis de acesso;
+d) Cadastramento e consulta de localidades, quarteirões e imóveis;
+e) Registro eletrônico de visitas e inspeções;
+f) Funcionamento offline, com armazenamento dos registros sem conexão com a internet;
+g) Sincronização posterior dos dados, sem perda ou duplicidade indevida das informações;
+h) Funcionamento dos recursos de geolocalização, registros fotográficos e controle de focos e
+armadilhas;
+i) Emissão dos relatórios operacionais e gerenciais exigidos, incluindo os relacionados ao
+PNCD;
+j) Realização do treinamento presencial mínimo de 8 (oito) horas;
+k) Funcionamento dos mecanismos de autenticação, controle de acesso e segurança das
+informações.
+5.4.3 Durante os 12 (doze) meses de utilização, o recebimento provisório mensal considerará a
+
+efetiva disponibilização da solução, seu funcionamento regular e o cumprimento das obrigações de
+hospedagem, manutenção, atualização e suporte técnico.
+5.4.4 O recebimento provisório não afastará a responsabilidade da contratada por falhas ou
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+irregularidades posteriormente identificadas.
+5.5
+
+Recebimento Definitivo:
+
+5.5.1 O recebimento definitivo será realizado por servidor ou comissão designada pela autoridade
+
+competente, após a verificação da conformidade dos serviços, mediante termo formal, conforme o
+artigo 140, inciso I, alínea "b", da Lei Federal nº 14.133/2021.
+5.5.2 O recebimento definitivo da implantação dependerá da comprovação de:
+
+a) Cumprimento das atividades de implantação e configuração;
+b) Atendimento integral às funcionalidades exigidas neste Termo de Referência;
+c) Compatibilidade do aplicativo com os tablets municipais;
+d) Funcionamento adequado dos registros offline e da sincronização posterior;
+e) Emissão dos relatórios e funcionamento dos recursos de gerenciamento previstos;
+f) Realização do treinamento presencial mínimo de 8 (oito) horas;
+g) Correção das inconsistências identificadas durante os testes;
+h) Disponibilização da solução em condições adequadas para utilização pelos agentes e
+supervisores.
+5.5.3 O recebimento definitivo da implantação constituirá condição para autorização do pagamento
+
+correspondente e início da contagem dos 12 (doze) meses de utilização do sistema.
+5.5.4 O recebimento definitivo dos serviços continuados ocorrerá mensalmente, após verificação
+
+do cumprimento das obrigações contratuais no respectivo período, constituindo condição para o
+pagamento das mensalidades.
+5.5.5 O recebimento definitivo não excluirá a responsabilidade da contratada por falhas, defeitos,
+
+incidentes de segurança ou outras irregularidades identificadas posteriormente, observadas as
+disposições legais e contratuais aplicáveis.
+5.5.6 Ao término da contratação, deverá ser assegurada a recuperação e exportação dos dados
+
+municipais em formatos adequados, preservando sua integridade e possibilitando a continuidade das
+atividades de vigilância em saúde.
+5.6
+
+Recusa, Inconformidades e Correções
+
+5.6.1 A Administração Municipal poderá rejeitar, total ou parcialmente, os serviços ou
+
+funcionalidades executados em desacordo com as especificações deste Termo de Referência e do
+instrumento contratual.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+5.6.2 Constituem situações passíveis de rejeição, correção ou aplicação das medidas contratuais
+
+cabíveis:
+a) Descumprimento injustificado do prazo de implantação;
+b) Incompatibilidade do aplicativo com os tablets municipais;
+c) Falhas no funcionamento offline ou na sincronização dos registros;
+d) Ausência ou funcionamento inadequado das funcionalidades exigidas;
+e) Inconsistências nos cadastros, registros de visitas ou relatórios do PNCD;
+f) Não realização ou insuficiência do treinamento presencial contratado;
+g) Falhas recorrentes de funcionamento, instabilidade ou indisponibilidade da plataforma;
+h) Deficiência no suporte técnico, manutenção ou atualização;
+i) Falhas de segurança da informação, proteção, recuperação ou exportação dos dados;
+j) Descumprimento das demais obrigações essenciais previstas contratualmente.
+5.6.3 Identificada irregularidade, a contratada deverá adotar, às suas expensas, as providências
+
+necessárias à correção, dentro do prazo estabelecido pela fiscalização, considerando a gravidade da
+ocorrência e as condições contratuais.
+5.6.4 Quando a irregularidade comprometer a integridade dos registros, a segurança das
+
+informações ou a continuidade das atividades de campo, deverão ser adotadas imediatamente as
+medidas de contenção e contingência necessárias, sem ônus adicional para o Município quando a
+falha for imputável à contratada.
+5.6.5 A existência de pendências que comprometam o atendimento das especificações impedirá o
+
+aceite definitivo dos serviços afetados, observados os procedimentos de apuração, as condições de
+pagamento e as medidas administrativas cabíveis.
+5.6.6 A correção das irregularidades não afastará eventual responsabilização da contratada,
+
+aplicação das sanções previstas na Lei Federal nº 14.133/2021 ou obrigação de reparar danos
+decorrentes do descumprimento contratual.
+6
+
+GARANTIA DA EXECUÇÃO, ASSISTÊNCIA TÉCNICA, CORREÇÕES E RESPONSABILIDADES
+
+6.1
+
+Garantia da Adequada Execução
+
+6.1.1 A empresa contratada deverá assegurar o adequado funcionamento do sistema informatizado
+
+de gestão de endemias durante os 12 (doze) meses de utilização, garantindo a disponibilização da
+plataforma web e do aplicativo móvel, hospedagem, suporte técnico, manutenção e atualizações.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+6.1.2 A contratada será responsável pela qualidade, segurança, disponibilidade e confiabilidade da
+
+solução, incluindo o funcionamento offline, a sincronização dos registros e as funcionalidades
+estabelecidas neste Termo de Referência.
+6.1.3 Deverá manter equipe técnica e infraestrutura tecnológica suficientes para assegurar a
+
+continuidade dos serviços, adotando medidas preventivas e corretivas para evitar interrupções ou
+comprometimento das informações.
+6.1.4 Falhas, defeitos ou inconsistências comprovadamente atribuíveis à contratada deverão ser
+
+corrigidos sem custos adicionais para o Município, observados os prazos e condições contratuais.
+6.2
+
+Correção e Restabelecimento dos Serviços
+
+6.2.1 Identificada falha no funcionamento da plataforma web, aplicativo móvel ou demais
+
+funcionalidades contratadas, a empresa deverá adotar as providências necessárias à correção,
+conforme a gravidade da ocorrência e os prazos estabelecidos neste Termo de Referência.
+6.2.2 As correções deverão abranger, quando necessário:
+
+a) Restabelecimento do acesso à plataforma web e ao aplicativo móvel;
+b) Correção de falhas no registro eletrônico de visitas e inspeções;
+c) Recuperação do funcionamento offline e da sincronização dos dados;
+d) Correção de inconsistências nos cadastros, relatórios e informações gerenciais;
+e) Recuperação de dados e registros comprometidos por falhas atribuíveis à contratada;
+f) Correção de problemas de segurança, autenticação e controle de acesso.
+6.2.3 Os serviços de correção, recuperação e restabelecimento decorrentes de falhas imputáveis à
+
+contratada deverão ocorrer sem ônus adicional para a Administração Municipal.
+6.2.4 Quando a ocorrência decorrer de problemas nos equipamentos municipais, conectividade
+
+local ou fatores externos não atribuíveis à contratada, as responsabilidades e providências deverão
+ser avaliadas conforme as condições contratuais.
+6.2.5 A contratada deverá comunicar tempestivamente à fiscalização as ocorrências relevantes,
+
+informando seus impactos, as medidas adotadas e a previsão de restabelecimento dos serviços.
+6.3
+
+Responsabilidade pela Segurança e Confidencialidade das Informações
+
+6.3.1 A contratada deverá adotar medidas técnicas e administrativas destinadas à proteção,
+
+confidencialidade, integridade e disponibilidade das informações coletadas e armazenadas no
+sistema, observadas as disposições da Lei Federal nº 13.709/2018 (LGPD).
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+6.3.2 A solução deverá contemplar mecanismos de autenticação individual, controle de acesso,
+
+definição de permissões, registro das operações realizadas, armazenamento seguro, cópias de
+segurança e recuperação dos dados.
+6.3.3 Eventuais incidentes de segurança, suspeitas de acesso indevido, perda ou vazamento de
+
+informações deverão ser comunicados à Administração Municipal sem demora injustificada,
+acompanhados das medidas de contenção, recuperação e prevenção adotadas, observados os prazos
+legais aplicáveis.
+6.3.4 A contratada deverá assegurar que o tratamento das informações seja realizado
+
+exclusivamente para as finalidades relacionadas à execução contratual, respeitando as orientações
+legítimas da Administração Municipal e a legislação de proteção de dados pessoais.
+6.4
+
+Responsabilidade pela Plataforma, Sistemas e Dados
+
+6.4.1 A empresa contratada será responsável pelo funcionamento da plataforma web e do aplicativo
+
+móvel, incluindo registros de visitas, gerenciamento territorial, controle de focos e armadilhas,
+geolocalização, operação offline, sincronização e emissão dos relatórios exigidos.
+6.4.2 A contratada deverá manter mecanismos de proteção, armazenamento, backup e recuperação
+
+das informações, assegurando a integridade dos registros e a continuidade das atividades de
+vigilância em saúde.
+6.4.3 Os dados produzidos ou inseridos no sistema durante a execução contratual permanecerão
+
+sob controle da Administração Municipal, devendo ser assegurada sua consulta, recuperação e
+exportação em formatos adequados.
+6.4.4 A utilização de infraestrutura tecnológica ou serviços de terceiros não afastará a
+
+responsabilidade da contratada pela segurança, disponibilidade, manutenção e adequado
+funcionamento da solução.
+6.4.5 A contratada deverá comunicar à fiscalização eventuais indisponibilidades, falhas relevantes
+
+ou incidentes que comprometam a integridade, transmissão, armazenamento ou recuperação dos
+registros dos agentes.
+6.5
+
+Responsabilidade Legal e Contratual
+
+6.5.1 A contratada deverá cumprir integralmente as especificações técnicas, os prazos, os requisitos
+
+de segurança e as demais obrigações estabelecidas neste Termo de Referência e no instrumento
+contratual, observadas as disposições da Lei Federal nº 14.133/2021 e da Lei Federal nº
+13.709/2018.
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+6.5.2 O acompanhamento e a fiscalização realizados pela Administração Municipal não afastarão a
+
+responsabilidade da contratada pela adequada execução dos serviços.
+6.5.3 A contratada responderá pelos danos causados à Administração Municipal ou a terceiros em
+
+decorrência de sua atuação na execução contratual, observadas as disposições do artigo 120 da Lei
+Federal nº 14.133/2021.
+6.5.4 A empresa deverá manter a fiscalização informada sobre fatos relevantes que possam
+
+comprometer os prazos, a disponibilidade do sistema, a segurança das informações ou o
+cumprimento das obrigações contratuais.
+6.6
+
+Responsabilidades Posteriores ao Encerramento Contratual
+
+6.6.1 O encerramento contratual não afastará a responsabilidade da contratada por falhas,
+
+irregularidades ou danos relacionados aos serviços executados durante a vigência do contrato,
+quando comprovadamente atribuíveis à sua atuação, observadas as disposições legais aplicáveis.
+6.6.2 A contratada deverá prestar os esclarecimentos técnicos necessários à apuração de
+
+ocorrências relacionadas à execução contratual, quando formalmente solicitados pela Administração
+Municipal, nos limites legais e contratuais.
+6.6.3 Ao término da contratação, deverá assegurar a disponibilização e exportação dos cadastros,
+
+registros de visitas, inspeções, imóveis, focos, armadilhas, relatórios e demais informações
+municipais armazenadas no sistema, em formatos adequados à recuperação e eventual migração
+para outra solução.
+6.6.4 A contratada deverá colaborar com os procedimentos de transição, de modo a preservar a
+
+continuidade das atividades de vigilância em saúde, sendo vedada a retenção indevida dos dados
+municipais.
+6.6.5 Após a conclusão da transferência das informações, a conservação ou eliminação dos dados
+
+eventualmente mantidos pela contratada deverá observar as instruções documentadas da
+Administração Municipal, a LGPD e as demais obrigações legais aplicáveis.
+6.7
+
+Sanções e Medidas Administrativas
+
+6.7.1 O descumprimento das obrigações previstas neste Termo de Referência ou no instrumento
+
+contratual sujeitará a contratada às medidas administrativas e sanções previstas nos artigos 155 e
+156 da Lei Federal nº 14.133/2021, assegurados o contraditório e a ampla defesa.
+6.7.2 A aplicação das sanções considerará a natureza e a gravidade da infração, os prejuízos
+
+causados à Administração Municipal e as circunstâncias do caso concreto, sem prejuízo da obrigação
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+de corrigir irregularidades, restabelecer os serviços e reparar eventuais danos, quando cabível.
+7
+
+DAS OBRIGAÇÕES DAS PARTES
+
+7.1
+
+Obrigações da Contratada
+
+7.1.1 Executar integralmente o objeto contratado, observando as especificações deste Termo de
+
+Referência, o instrumento contratual, os prazos estabelecidos e a legislação aplicável.
+7.1.2 Disponibilizar sistema informatizado de gestão de endemias, composto por plataforma web e
+
+aplicativo móvel, em ambiente de nuvem (SaaS), incluindo implantação, configuração, treinamento,
+hospedagem, suporte técnico, manutenção e atualizações.
+7.1.3 Realizar a implantação inicial em até 15 (quinze) dias corridos, contados da emissão da
+
+Ordem de Serviço, contemplando configuração, cadastramento de usuários, treinamento, testes
+operacionais e validação das funcionalidades.
+7.1.4 Assegurar a compatibilidade do aplicativo móvel com os tablets existentes no Município,
+
+permitindo sua utilização pelos oito Agentes de Combate às Endemias (ACE).
+7.1.5 Disponibilizar os acessos necessários aos agentes, supervisores e administradores
+
+autorizados pela Secretaria Municipal de Saúde, mediante identificação individual e definição dos
+respectivos perfis de acesso.
+7.1.6 Disponibilizar as funcionalidades de cadastramento e gerenciamento de bairros, localidades,
+
+quarteirões, imóveis e demais informações territoriais necessárias às atividades de vigilância em
+saúde.
+7.1.7 Permitir o registro eletrônico de visitas domiciliares, inspeções, depósitos, focos, armadilhas
+
+e demais ações relacionadas à prevenção e ao controle de endemias.
+7.1.8 Assegurar o funcionamento do aplicativo sem conexão com a internet (offline), permitindo
+
+o armazenamento temporário dos registros e sua posterior sincronização, preservando a integridade
+das informações e evitando perdas ou duplicidades indevidas.
+7.1.9 Disponibilizar recursos de geolocalização, registros fotográficos, acompanhamento das
+
+atividades dos agentes e emissão de relatórios operacionais e gerenciais, incluindo aqueles
+relacionados ao Programa Nacional de Controle da Dengue (PNCD).
+7.1.10 Disponibilizar os mecanismos de interoperabilidade expressamente previstos neste Termo de
+
+Referência, observadas as condições de compatibilidade técnica, disponibilidade de interfaces e
+responsabilidades dos sistemas externos envolvidos.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+7.1.11 Realizar treinamento presencial com carga horária mínima de 8 (oito) horas, em local
+
+indicado pela Secretaria Municipal de Saúde, contemplando orientações práticas sobre utilização da
+plataforma web, aplicativo móvel, registros de campo, sincronização e emissão de relatórios.
+7.1.12 Disponibilizar orientações operacionais, materiais de apoio e canais adequados de suporte
+
+técnico, observados os horários e prazos de atendimento estabelecidos contratualmente.
+7.1.13 Assegurar o funcionamento contínuo da solução durante os 12 (doze) meses de utilização,
+
+contados após a implantação, validação e aceite formal, incluindo hospedagem, manutenção
+preventiva e corretiva e atualizações necessárias.
+7.1.14 Manter equipe técnica e infraestrutura tecnológica compatíveis com a execução dos serviços,
+
+responsabilizando-se pela qualidade, desempenho, disponibilidade e segurança da solução.
+7.1.15 Realizar, sem ônus adicional para o Município, as correções de falhas, defeitos ou
+
+inconsistências comprovadamente atribuíveis à contratada, observados os prazos e condições
+estabelecidos no contrato.
+7.1.16 Adotar mecanismos de autenticação, controle de acesso, registro das operações, proteção das
+
+informações, cópias de segurança, recuperação dos dados e continuidade operacional, em
+conformidade com a Lei Federal nº 13.709/2018 (LGPD).
+7.1.17 Comunicar tempestivamente à fiscalização contratual quaisquer falhas relevantes,
+
+indisponibilidades, incidentes de segurança ou ocorrências que possam comprometer a execução dos
+serviços, informando as medidas adotadas para sua correção.
+7.1.18 Fornecer ao gestor e ao fiscal do contrato as informações necessárias ao acompanhamento da
+
+execução, incluindo registros de implantação, comprovantes de treinamento, relatórios de suporte e
+esclarecimentos técnicos solicitados.
+7.1.19 Manter, durante toda a execução contratual, as condições de habilitação e qualificação
+
+exigidas, responsabilizando-se pelos encargos trabalhistas, previdenciários, fiscais, comerciais e
+demais despesas decorrentes da prestação dos serviços.
+7.1.20 Responsabilizar-se pelos custos de implantação, deslocamento para treinamento presencial,
+
+licenciamento, hospedagem, suporte, manutenção, atualizações e demais atividades compreendidas
+no objeto, vedada a cobrança adicional por obrigações já contratadas.
+7.1.21 Emitir os documentos fiscais correspondentes aos serviços efetivamente executados,
+
+observados os procedimentos de recebimento, fiscalização e pagamento previstos contratualmente.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+7.1.22 Cumprir as determinações do gestor e do fiscal do contrato, prestando os esclarecimentos e
+
+adotando as providências corretivas necessárias, nos limites das obrigações assumidas.
+7.1.23 Assegurar que os dados produzidos e armazenados na plataforma permaneçam sob controle
+
+da Administração Municipal, permitindo sua consulta, recuperação e exportação em formatos
+adequados.
+7.1.24 Ao término da contratação, disponibilizar os cadastros, registros de visitas, inspeções,
+
+imóveis, focos, armadilhas, relatórios e demais informações municipais, colaborando com os
+procedimentos de transição e preservação da continuidade dos serviços.
+7.1.25 Observar as condições legais e contratuais relativas à utilização de terceiros, permanecendo
+
+integralmente responsável pelos serviços prestados sob sua responsabilidade, inclusive quanto à
+segurança e proteção dos dados.
+7.1.26 Responder pelos danos causados à Administração Municipal ou a terceiros em decorrência da
+
+execução contratual, quando atribuíveis à sua atuação, observadas as disposições da Lei Federal nº
+14.133/2021.
+7.1.27 Cumprir as demais obrigações previstas neste Termo de Referência e no instrumento
+
+contratual, sujeitando-se às medidas administrativas e sanções legalmente cabíveis em caso de
+descumprimento.
+7.2
+
+Obrigações da Contratante
+
+7.2.1 Emitir a Ordem de Serviço necessária ao início da execução contratual, observados os prazos
+
+e condições estabelecidos no instrumento contratual.
+7.2.2 Disponibilizar à contratada as informações necessárias à implantação e configuração do
+
+sistema, especialmente quanto à estrutura da Vigilância em Saúde, aos agentes, supervisores,
+localidades, quarteirões, imóveis e demais cadastros pertinentes.
+7.2.3 Fornecer a relação dos oito Agentes de Combate às Endemias e dos servidores autorizados a
+
+utilizar a plataforma, definindo os respectivos perfis de acesso e permissões.
+7.2.4 Disponibilizar os tablets existentes no Município para instalação, configuração e testes do
+
+aplicativo móvel, responsabilizando-se pelas condições de conservação e utilização dos
+equipamentos sob sua guarda.
+7.2.5 Assegurar as condições administrativas e operacionais necessárias à implantação, incluindo
+
+acesso às informações autorizadas, conectividade disponível e participação dos servidores
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+envolvidos.
+7.2.6 Organizar a participação dos agentes e responsáveis pela supervisão no treinamento
+
+presencial mínimo de 8 (oito) horas, em local indicado pela Secretaria Municipal de Saúde.
+7.2.7 Designar os servidores responsáveis pelo acompanhamento da implantação, bem como o
+
+gestor e o fiscal do contrato, nos termos do artigo 117 da Lei Federal nº 14.133/2021.
+7.2.8 Acompanhar a implantação do sistema, verificando o cumprimento do prazo de 15 (quinze)
+
+dias, a realização do treinamento e a disponibilização das funcionalidades contratadas.
+7.2.9 Realizar os testes operacionais necessários à validação da solução, especialmente quanto à
+
+compatibilidade com os tablets, funcionamento offline, sincronização posterior, registros de visitas e
+emissão dos relatórios exigidos.
+7.2.10 Realizar o recebimento provisório e definitivo da implantação, conforme os critérios
+
+estabelecidos neste Termo de Referência e no artigo 140 da Lei Federal nº 14.133/2021,
+formalizando o aceite somente após a verificação da conformidade dos serviços.
+7.2.11 Acompanhar e fiscalizar a execução durante os 12 (doze) meses de utilização, verificando a
+
+disponibilidade do sistema, o funcionamento das funcionalidades e o cumprimento das obrigações
+de suporte técnico, manutenção e atualização.
+7.2.12 Registrar as ocorrências identificadas e comunicar formalmente à contratada eventuais falhas,
+
+inconsistências ou descumprimentos contratuais, estabelecendo prazos para correção conforme a
+gravidade e as condições contratadas.
+7.2.13 Prestar à contratada os esclarecimentos necessários à execução dos serviços e avaliar as
+
+solicitações de ajustes ou providências relacionadas às necessidades operacionais da Secretaria
+Municipal de Saúde.
+7.2.14 Definir e supervisionar os perfis de acesso, as autorizações dos usuários e as regras de
+
+utilização das informações municipais, observadas as disposições da Lei Federal nº 13.709/2018
+(LGPD).
+7.2.15 Articular, quando necessário, a comunicação com os responsáveis pelos sistemas externos
+
+utilizados nas atividades de vigilância em saúde, visando à avaliação das condições de
+interoperabilidade expressamente previstas na contratação.
+7.2.16 Receber, analisar e atestar os documentos fiscais correspondentes aos serviços efetivamente
+
+prestados, observados os critérios de recebimento, conformidade técnica e demais condições
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+contratuais.
+7.2.17 Efetuar os pagamentos devidos à contratada nos prazos e condições estabelecidos, sendo o
+
+pagamento da implantação condicionado ao aceite e as mensalidades à efetiva disponibilização dos
+serviços.
+7.2.18 Apurar eventuais descumprimentos contratuais e adotar as providências administrativas
+
+cabíveis, inclusive aplicação de sanções, quando pertinentes, assegurados o contraditório e a ampla
+defesa.
+7.2.19 Providenciar, previamente ao encerramento contratual, a solicitação e conferência da
+
+exportação dos dados municipais, adotando as medidas necessárias à preservação das informações
+e à continuidade das atividades de vigilância em saúde.
+7.2.20 Cumprir as demais obrigações estabelecidas neste Termo de Referência, no instrumento
+
+contratual e na legislação aplicável, assegurando as condições administrativas necessárias à
+adequada execução e fiscalização dos serviços.
+8
+
+GESTÃO E FISCALIZAÇÃO DO CONTRATO
+
+8.1 Designação de Gestor e Fiscal do Contrato:
+8.1.1 Para a gestão e fiscalização do contrato decorrente desta contratação, ficam designados:
+COMPETÊNCIA
+GESTOR
+
+NOME
+
+CARGO / FUNÇÃO
+
+MATRÍCULA
+
+FISCAL TÉCNICO
+
+Eliane Aparecida Rocha
+Vanderleia Luiza Piacentini Costa
+
+Secretário de Saúde
+Agente de Combate Endemias
+
+00055026 / 1
+00005541 / 1
+
+FISCAL ADMINISTRATIVO
+
+Mariana Cristina da Cunha
+
+Auxiliar Administrativo I
+
+00056081 / 1
+
+8.1.2 A gestão e a fiscalização do contrato observarão as disposições contidas nos arts. 117 e 120
+
+da Lei Federal nº 14.133/2021, no Decreto Municipal nº 36.11/2024 e, subsidiariamente, no que
+for compatível, no Decreto Federal nº 10.663/2022.
+8.2 Competências do Gestor do Contrato
+8.2.1 Compete ao Gestor do Contrato:
+
+a) Acompanhar e controlar a execução administrativa do contrato, especialmente quanto ao
+cumprimento das obrigações, prazos, vigência e aspectos financeiros e documentais;
+b) Controlar o prazo de implantação de até 15 (quinze) dias e a disponibilização do sistema
+durante os 12 (doze) meses de utilização, contados após o aceite formal da implantação;
+c) Realizar a interlocução administrativa com a contratada, promovendo os encaminhamentos
+necessários à adequada execução dos serviços;
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+d) Acompanhar as condições de pagamento, verificando a existência dos respectivos registros
+de fiscalização, recebimento e ateste dos serviços;
+e) Verificar a manutenção das condições de habilitação e regularidade exigidas durante a
+execução contratual;
+f) Analisar solicitações relacionadas à execução, alterações contratuais, prorrogações,
+reajustes e demais providências administrativas, encaminhando-as à autoridade competente
+quando necessário;
+g) Consolidar as informações e relatórios apresentados pelo Fiscal Técnico, mantendo o
+histórico das ocorrências e providências adotadas;
+h) Adotar ou propor medidas administrativas diante de atrasos, irregularidades, falhas
+recorrentes ou descumprimentos contratuais;
+i) Comunicar à autoridade competente situações que possam ensejar aplicação de sanções,
+responsabilização da contratada ou extinção contratual;
+j) Manter o processo administrativo devidamente instruído com relatórios, notificações,
+termos de recebimento, documentos fiscais e demais registros pertinentes;
+k) Acompanhar as providências relacionadas ao encerramento contratual, especialmente
+quanto à recuperação e exportação dos dados municipais;
+l) Desempenhar as demais atribuições previstas na legislação, nos regulamentos municipais e
+no instrumento contratual.
+8.3 Competências do Fiscal Técnico
+8.3.1 Compete ao Fiscal Técnico:
+
+a) Acompanhar tecnicamente a execução contratual, verificando a conformidade dos serviços
+com as especificações deste Termo de Referência e do instrumento contratual;
+b) Fiscalizar o cumprimento do prazo de implantação de até 15 (quinze) dias, incluindo
+configuração, cadastramento de usuários, treinamento e disponibilização das funcionalidades;
+c) Verificar a compatibilidade do aplicativo móvel com os tablets existentes no Município e seu
+funcionamento pelos oito Agentes de Combate às Endemias (ACE);
+d) Acompanhar e validar as funcionalidades de cadastramento territorial, registro de visitas,
+inspeções, focos, armadilhas, geolocalização e emissão de relatórios relacionados ao Programa
+Nacional de Controle da Dengue (PNCD);
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+e) Realizar ou acompanhar testes práticos de funcionamento offline e sincronização posterior
+dos dados, verificando a integridade dos registros e a ausência de perdas ou duplicidades
+indevidas;
+f) Verificar a realização do treinamento presencial com carga horária mínima de 8 (oito) horas,
+avaliando sua conformidade com as condições contratadas;
+g) Acompanhar a disponibilidade, o desempenho e o funcionamento da plataforma web e do
+aplicativo móvel durante os 12 (doze) meses de utilização;
+h) Fiscalizar a prestação dos serviços de suporte técnico, manutenção e atualizações,
+verificando os chamados registrados, prazos de atendimento e correção das falhas;
+i) Verificar, nos limites de suas atribuições, o cumprimento dos requisitos de segurança da
+informação, controle de acesso, proteção de dados pessoais, backup e recuperação das
+informações;
+j) Registrar as ocorrências identificadas, comunicando ao Gestor do Contrato as
+irregularidades que demandem providências administrativas;
+k) Solicitar a correção de falhas, defeitos ou inconsistências relacionadas à execução,
+observados os prazos e condições contratuais;
+l) Comunicar imediatamente ao Gestor do Contrato ocorrências que comprometam a
+disponibilidade do sistema, a integridade dos registros, a segurança das informações ou a
+continuidade das atividades de vigilância em saúde;
+m)
+
+Verificar mensalmente a efetiva disponibilização da solução e o cumprimento das
+
+obrigações de hospedagem, suporte e manutenção, subsidiando o ateste dos serviços;
+n) Realizar o recebimento provisório da implantação e dos serviços mensais, subsidiando o
+recebimento definitivo pelo servidor ou comissão designada, conforme o artigo 140 da Lei
+Federal nº 14.133/2021;
+o) Emitir relatórios técnicos, registros de fiscalização, termos de recebimento provisório e
+demais documentos necessários à comprovação da execução contratual;
+p) Manter histórico das ocorrências, chamados técnicos, indisponibilidades, correções
+realizadas e demais informações relevantes ao acompanhamento dos serviços;
+q) Desempenhar as demais atribuições de fiscalização técnica previstas na legislação, nos
+regulamentos municipais e no instrumento contratual.
+8.4
+
+Limites da Atuação da Gestão e Fiscalização
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+8.4.1 A atuação do Gestor e do Fiscal Técnico deverá respeitar as responsabilidades atribuídas à
+
+contratada, especialmente quanto à administração da infraestrutura tecnológica, funcionamento da
+plataforma, manutenção, atualizações, suporte especializado e segurança dos sistemas.
+8.4.2 A fiscalização não autoriza intervenções indevidas na infraestrutura tecnológica da
+
+contratada, devendo concentrar-se na verificação do cumprimento das especificações, dos prazos,
+dos níveis de serviço e das obrigações contratuais, preservados os direitos de acesso e auditoria
+legalmente assegurados ao Município.
+8.4.3 O acompanhamento da Administração não substitui a responsabilidade técnica da contratada
+
+pela execução do objeto, cabendo ao Gestor e ao Fiscal registrar as ocorrências, exigir as providências
+cabíveis e encaminhar as situações que ultrapassem suas competências.
+8.5 Responsabilidade da Contratada
+8.5.1 A gestão e a fiscalização exercidas pela Administração Municipal não excluirão nem
+
+reduzirão a responsabilidade da contratada pela adequada execução dos serviços, inclusive
+quanto a erros, falhas, omissões, indisponibilidades ou irregularidades comprovadamente
+atribuíveis à sua atuação.
+8.5.2 A contratada permanecerá responsável pela qualidade, segurança, disponibilidade,
+
+manutenção e funcionamento da plataforma web e do aplicativo móvel, incluindo a proteção,
+integridade, armazenamento, sincronização e recuperação dos dados municipais.
+8.5.3 O recebimento ou aceite de determinada etapa ou período de prestação dos serviços não
+
+afastará a responsabilidade da contratada por falhas ou irregularidades posteriormente identificadas
+e relacionadas à execução contratual, observados os limites legais aplicáveis.
+8.5.4 Constatada irregularidade imputável à contratada, esta deverá promover, às suas expensas, a
+
+correção, recuperação ou restabelecimento dos serviços, observados os prazos contratuais, sem
+prejuízo da apuração de responsabilidades e da aplicação das medidas administrativas cabíveis.
+DAS CONDIÇÕES DE PAGAMENTO
+9.1 O pagamento será efetuado em até 30 (trinta) dias após a liquidação da despesa, mediante
+9
+
+apresentação de documento fiscal válido e ateste da efetiva execução, observados os artigos 141 e
+145 da Lei nº 14.133/2021 e as normas municipais aplicáveis.
+9.2
+
+O pagamento será realizado por meio de transferência bancária, para a conta corrente
+
+informada na proposta comercial e vinculada obrigatoriamente ao CNPJ da contratada constante
+na nota fiscal, sendo vedado pagamento a terceiros.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+9.2.1 A nota fiscal deverá conter a descrição dos serviços efetivamente executados, o período
+
+de referência, os valores correspondentes e os dados necessários à identificação do processo
+e do empenho.
+9.2.2 Cópia da Nota de Empenho ou documento equivalente de autorização de fornecimento;
+9.2.3 Comprovação de regularidade fiscal, previdenciária e trabalhista, válida na data da
+
+liquidação, mediante apresentação das certidões:
+• Receita Federal (inclusive INSS);
+• Receita Estadual e Receita Municipal;
+• FGTS (via Caixa Econômica Federal);
+• CNDT – Certidão Negativa de Débitos Trabalhistas, expedida pela Justiça do Trabalho.
+9.3
+
+Serão efetuadas, quando cabíveis, as retenções de tributos e contribuições previstas na
+
+legislação vigente, tais como IR, INSS, ISS, PIS, COFINS e CSLL, devendo a contratada considerar tais
+retenções na formação do preço proposto.
+10 DAS PENALIDADES E SANÇÕES ADMINISTRATIVAS
+10.1 Infrações Administrativas
+10.1.1 A empresa contratada será responsabilizada administrativamente pelas infrações previstas
+
+no artigo 155 da Lei Federal nº 14.133/2021, quando caracterizadas durante a execução contratual,
+assegurados o contraditório e a ampla defesa.
+10.1.2 Sem prejuízo das demais hipóteses legais, poderão configurar infrações relacionadas à
+
+presente contratação:
+a) Dar causa à inexecução parcial ou total do contrato;
+b) Dar causa à inexecução parcial que provoque grave dano à Administração Municipal ou
+comprometa as atividades de vigilância em saúde;
+c) Retardar injustificadamente a implantação do sistema, descumprindo o prazo contratual de
+15 (quinze) dias;
+d) Deixar de disponibilizar funcionalidades essenciais previstas neste Termo de Referência;
+e) Não assegurar a compatibilidade do aplicativo com os tablets municipais, quando essa
+obrigação lhe for imputável;
+f) Descumprir as condições contratadas de funcionamento offline, sincronização e preservação
+dos registros;
+g) Deixar de realizar o treinamento presencial mínimo de 8 (oito) horas;
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+h) Comprometer injustificadamente a disponibilidade da plataforma ou deixar de prestar os
+serviços de suporte e manutenção contratados;
+i) Deixar de corrigir falhas ou irregularidades de sua responsabilidade dentro dos prazos
+estabelecidos;
+j) Comprometer, por ação ou omissão imputável à contratada, a segurança, integridade ou
+confidencialidade dos dados municipais;
+k) Apresentar declaração ou documentação falsa, praticar ato fraudulento ou comportar-se de
+modo inidôneo;
+l) Praticar ato lesivo previsto no artigo 5º da Lei Federal nº 12.846/2013.
+10.2 Sanções Administrativas
+10.2.1 Pela prática das infrações administrativas previstas na legislação e no instrumento contratual,
+
+poderão ser aplicadas à contratada, conforme a natureza e a gravidade da conduta, as seguintes
+sanções:
+a)
+
+advertência;
+
+b)
+
+multa;
+
+c)
+
+impedimento de licitar e contratar; e
+
+d)
+
+declaração de inidoneidade para licitar ou contratar.
+
+10.3 Advertência
+10.3.1 A sanção de advertência será aplicada exclusivamente quando caracterizada inexecução
+
+parcial do contrato e não se justificar a imposição de penalidade mais grave, observadas as
+circunstâncias do caso concreto.
+10.4 Multas
+10.4.1 Sem prejuízo das demais sanções cabíveis, poderão ser aplicadas multas à contratada,
+
+observada a gravidade da infração, a extensão do prejuízo causado e os limites estabelecidos pela Lei
+Federal nº 14.133/2021.
+10.5 Multa Moratória
+10.5.1 Pelo atraso injustificado no cumprimento de etapa, obrigação ou prazo estabelecido no
+
+cronograma contratual, poderá ser aplicada multa de 0,5% (meio por cento) por dia de atraso,
+calculada sobre o valor correspondente à etapa ou obrigação afetada, limitada a 20 (vinte) dias, sem
+prejuízo da possibilidade de caracterização da inexecução parcial ou total quando o atraso
+comprometer a finalidade da contratação.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+10.6 Multa por Inexecução Parcial
+10.6.1 Pela inexecução parcial do objeto, poderá ser aplicada multa de 5% (cinco por cento) sobre
+
+o valor correspondente à etapa, obrigação ou parcela contratual não executada ou executada
+irregularmente.
+10.7 Multa por Inexecução Total
+10.7.1 Pela inexecução total do objeto, poderá ser aplicada multa de 10% (dez por cento) sobre o
+
+valor total atualizado da contratação.
+10.8 Multa por Descumprimento de Obrigação Contratual
+10.8.1 Pelo descumprimento injustificado de obrigação contratual que não configure hipótese
+
+específica prevista nos itens anteriores, poderá ser aplicada multa de 2% (dois por cento) sobre o
+valor correspondente à etapa ou obrigação afetada, observado o valor e a repercussão da obrigação
+descumprida.
+10.9 Multa por Violação de Sigilo ou Comprometimento da Segurança dos Dados
+10.9.1 Quando ação ou omissão comprovadamente imputável à contratada resultar em violação
+
+grave de sigilo, vazamento de dados pessoais, acesso indevido ou comprometimento relevante da
+segurança das informações municipais, poderá ser aplicada multa de 20% (vinte por cento) sobre
+o valor total atualizado da contratação, observados a gravidade da ocorrência, a extensão dos danos
+e a proporcionalidade da sanção.
+10.9.2 As multas previstas neste Termo de Referência deverão observar os limites estabelecidos no
+
+artigo 156, § 3º, da Lei Federal nº 14.133/2021, inclusive quanto ao percentual mínimo e máximo
+legalmente admitido em relação ao valor do contrato.
+10.9.3 A aplicação de multa não afastará a obrigação da contratada de corrigir irregularidades,
+
+recuperar informações, restabelecer funcionalidades ou reparar integralmente os danos causados à
+Administração Municipal, quando cabível.
+10.9.4 A multa poderá ser aplicada cumulativamente com outras sanções administrativas, quando
+
+juridicamente admitido, observados a proporcionalidade e o impedimento de dupla penalização pelo
+mesmo fato sob idêntico fundamento.
+10.10Impedimento de Licitar e Contratar
+10.10.1 A sanção de impedimento de licitar e contratar será aplicada nas hipóteses previstas na
+
+Lei Federal nº 14.133/2021, quando a gravidade da conduta não justificar a imposição de sanção
+mais grave.
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+10.10.2 A sanção impedirá o responsável de licitar ou contratar no âmbito da Administração Pública
+
+direta e indireta do Município de Campo Bonito – PR, pelo prazo máximo de 03 (três) anos,
+observada a dosimetria estabelecida no processo administrativo.
+10.11Declaração de Inidoneidade para Licitar ou Contratar
+10.11.1 A declaração de inidoneidade para licitar ou contratar será aplicada nas hipóteses previstas
+
+na Lei Federal nº 14.133/2021 que, em razão de sua gravidade, justifiquem a imposição da sanção.
+10.11.2 A declaração de inidoneidade impedirá o responsável de licitar ou contratar no âmbito da
+
+Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 03 (três)
+anos e máximo de 06 (seis) anos, observados os requisitos, a competência e o procedimento
+estabelecidos na legislação.
+10.12Dosimetria das Sanções
+10.12.1 Na aplicação das sanções administrativas, serão considerados:
+
+a) A natureza e a gravidade da infração;
+b) As peculiaridades do caso concreto;
+c) As circunstâncias agravantes ou atenuantes;
+d) Os danos causados à Administração Municipal, às atividades de vigilância em saúde ou aos
+titulares dos dados pessoais tratados;
+e) A implantação ou o aperfeiçoamento de programa de integridade, quando aplicável.
+10.12.2 A sanção deverá guardar proporcionalidade com a gravidade da conduta e seus efeitos,
+
+especialmente quanto ao comprometimento da implantação, disponibilidade do sistema, integridade
+dos registros, segurança das informações e continuidade dos serviços contratados.
+10.13Procedimento para Aplicação das Sanções
+10.13.1 A aplicação das sanções administrativas será precedida de processo administrativo próprio,
+
+observados os procedimentos, competências e prazos estabelecidos na Lei Federal nº 14.133/2021
+e nos regulamentos municipais aplicáveis, assegurados à contratada o contraditório e a ampla defesa.
+10.13.2 A aplicação de sanção administrativa deverá ser devidamente motivada, com identificação
+
+da conduta, das obrigações descumpridas, dos elementos de prova, das circunstâncias consideradas
+na dosimetria e da respectiva fundamentação legal.
+10.13.3 Serão assegurados os recursos administrativos ou pedidos de reconsideração cabíveis,
+
+conforme a natureza da sanção aplicada e as disposições da Lei Federal nº 14.133/2021.
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+10.14Reparação dos Danos
+10.14.1 A aplicação das sanções previstas neste Termo de Referência não excluirá a obrigação de
+
+reparação integral dos danos comprovadamente causados à Administração Pública por conduta
+imputável à contratada.
+10.14.2 Quando falhas atribuíveis à contratada ocasionarem perda de registros, comprometimento
+
+de informações, indisponibilidade prolongada ou necessidade de repetição de serviços, a empresa
+deverá adotar as providências necessárias à correção, recuperação ou restabelecimento das
+condições contratadas, assumindo os custos decorrentes de sua responsabilidade, sem prejuízo das
+sanções administrativas cabíveis.
+11
+
+FONTE DE RECURSOS E DOTAÇÃO ORÇAMENTÁRIA
+
+11.1 Origem dos Recursos:
+11.1.1 A presente contratação será custeada com recursos financeiros provenientes de:
+
+☒ Recurso Municipal - Recursos próprios do Município de Campo Bonito – PR.
+11.2 Dotações Orçamentárias:
+11.2.1 As despesas decorrentes da presente contratação correrão à conta das dotações
+
+orçamentárias previstas no orçamento anual do Município de Campo Bonito - PR, sob
+responsabilidade das respectivas secretarias demandantes, conforme a seguir:
+CONTA
+
+ÔRGÃO
+
+UNIDADE
+
+FUNCIONAL
+
+PROJETO
+
+NATUREZA DA DESPESA
+
+FONTE
+
+556
+
+08
+
+08.02
+
+103010006
+
+2007000
+
+3.3.90.40.57.00.00
+
+303
+
+11.2.2 As dotações específicas de cada secretaria serão indicadas no momento da emissão da
+
+respectiva Autorização de Fornecimento (AF) e da Nota de Empenho, conforme vinculação com a
+natureza da despesa e o centro de custo apropriado.
+11.3 Exercícios Financeiros Subsequentes:
+11.3.1 Caso a execução da contratação ultrapasse o exercício financeiro vigente, as dotações
+
+orçamentárias relativas aos exercícios seguintes serão indicadas após a aprovação da respectiva Lei
+Orçamentária Anual (LOA) e a liberação dos créditos correspondentes, mediante apostilamento
+administrativo, conforme permissivo da Lei Federal nº 14.133/2021 e legislação municipal
+vigente.
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
+
+12 DAS DISPOSIÇÕES FINAIS
+12.1 Integração dos Documentos:
+12.1.1 O presente Termo de Referência integra o processo administrativo de contratação direta e
+
+deverá ser observado em conjunto com o ETP, o aviso de contratação direta, a proposta da empresa
+SISGESP e o instrumento contratual ou equivalente.
+12.2 Prevalência das Condições
+12.2.1 Em caso de divergência entre as especificações deste Termo de Referência e aquelas
+
+constantes da proposta apresentada, prevalecerão as disposições estabelecidas neste Termo de
+Referência.
+12.3 Casos omissos
+12.3.1 Os casos omissos ou situações não previstas neste Termo de Referência serão solucionados
+
+com base na legislação aplicável, em especial na Lei Federal nº 14.133/2021, no Decreto Municipal
+nº 3611/2024, no Decreto Municipal nº 3.750/2025, na Lei nº 12.846/2013 (Lei Anticorrupção
+Empresarial) e demais normativos correlatos expedidos pelos órgãos de controle e regulação.
+12.4 Responsabilidade pelas informações
+12.4.1 A contratada é responsável pela veracidade das informações prestadas e dos documentos
+
+apresentados.
+12.5 Da Prevenção à Fraude e à Corrupção
+12.5.1 A contratação observará as disposições da Lei nº 12.846/2013 e da Lei nº 14.133/2021, sendo
+
+vedada a prática de atos que atentem contra a Administração Pública.
+12.6 Adequação à LGPD
+12.6.1 A contratada deverá observar a Lei nº 13.709/2018 (LGPD), responsabilizando-se pelo
+
+tratamento adequado dos dados eventualmente acessados.
+Campo Bonito,10 de dezembro de 2026.
+
+ELIANE APARECIDA ROCHA
+Secretária Municipal de Saúde
+Município de Campo Bonito - PR
+
+Rua Prefeito Darcísio Roberto Grassi, 252 - Centro - 85.450-000 - CNPJ 80.869.621/0001-45 - (45) 3233-1282
