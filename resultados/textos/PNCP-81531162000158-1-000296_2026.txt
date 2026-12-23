@@ -1,0 +1,52 @@
+Quantid
+ade
+Unid/
+ano/mé
+medida
+dia de
+cestas
+
+Item
+
+Especificação
+
+1
+
+Serviço de implementação,
+gerenciamento, administração,
+fiscalização, supervisão, emissão e
+fornecimento de cartão magnético
+com chip de identificação e/ou tarja
+magnética, munidos de senha de
+acesso, para aquisição de gêneros
+alimentícios humanos, produtos de
+higiene pessoal e de limpeza
+doméstica em estabelecimentos
+UN
+comerciais do município
+(supermercados, padarias,
+armazéns, açougues e similares),
+com bloqueio para a compra de
+bebidas alcoólicas, cigarros, ração
+para animais e outros produtos que
+tenham a finalidade distinta da
+natureza própria desse benefício,
+destinados as pessoas em situação
+de vulnerabilidade e risco social.
+
+2.587
+
+Taxa de Valor Unitário
+adm.
+por cesta
+máxima básica
+mensal
+
+0%
+
+R$ 150,00
+
+Valor anual de
+cestas básicas
+
+R$ 338.050,00

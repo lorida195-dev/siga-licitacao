@@ -1,0 +1,1710 @@
+EDITAL DE PREGÃO ELETRÔNICO
+PREÂMBULO
+Processo Licitatório n° 092/2026
+Pregão Eletrônico n° 050/2026 – SISTEMA DE REGISTRO DE PREÇOS
+O MUNICÍPIO DE MAJOR VIEIRA – SC, pessoa jurídica de direito público, com inscrição no CNPJ n°
+83.102.392/0001-27, torna público e para conhecimento dos interessados que fará realizar licitação, na
+modalidade de Pregão Eletrônico, do Tipo MENOR PREÇO - POR ITENS regime de execução parcelada
+para aquisição de ÁGUA MINERAL (GALÃO DE 20 LITROS COM TROCA DO CASCO, COPO DE 200 ML E
+GARRAFAS DE 500 ML COM E SEM GÁS) DESTINADA AO ATENDIMENTO DAS SECRETARIAS E FUNDOS
+DO MUNICÍPIO DE MAJOR VIEIRA/SC com as condições do presente EDITAL, em especial ao ANEXO I
+(TERMO DE REFERÊNCIA), e demais anexos. De acordo com o Decreto Municipal Nº 3078 de 08 de março de
+2024 com fundamento na Lei Federal 14.133/21, de 01 de abril de 2021.
+Tipo de Licitação: MENOR PREÇO POR ITEM
+
+DATAS
+Início de recebimento das propostas: 16 DE DEZEMBRO DE 2026, A PARTIR DAS 08H00MIN
+Cadastro de propostas no site: ATÉ ÀS 08H00MIN DO DIA 20 DE JANEIRO DE 2027
+Abertura das propostas: DIA 20 DE JANEIRO DE 2027, ÀS 08H00MIN
+Início da disputa de Preços: DIA 20 DE JANEIRO DE 2027, ÀS 08H30MIN
+Cadastro de propostas iniciais e Disputa: www.bll.org.br (acesso identificado)
+
+1. DO OBJETO
+1.1. A presente licitação tem como objeto REGISTRO DE PREÇOS PARA AQUISIÇÃO PARCELADA DE ÁGUA
+MINERAL (GALÃO DE 20 LITROS COM TROCA DO CASCO, COPO DE 200 ML E GARRAFAS DE 500 ML
+COM E SEM GÁS) DESTINADA AO ATENDIMENTO DAS SECRETARIAS E FUNDOS DO MUNICÍPIO DE
+MAJOR VIEIRA/SC, conforme as especificações do TERMO DE REFERENCIA anexo I do presente edital.
+1.2. A existência de preços registrados não obriga a Administração a contratar (art. 83 da Lei nº 14.133/2021).
+Em observância ao art. 82, VIII, da mesma Lei, a homologação do certame e a assinatura da Ata de Registro de
+Preços ficam condicionadas: a) quanto aos itens 3 e 4, ao prévio cancelamento da Ata de Registro de Preços
+nº 121/2025, formalizado e publicado; b) quanto ao item 1, ao prévio encerramento da Ata de Registro de
+Preços nº 120/2025, por esgotamento do quantitativo registrado, certificado pelo gestor e formalizado por
+termo publicado, vedada a coexistência das duas atas.
+1.2.1. Não ocorrendo o encerramento previsto na alínea “b” do subitem 1.2 dentro do prazo de validade das
+propostas, a licitação será revogada quanto ao item 1, sem direito a indenização aos licitantes, prosseguindose a homologação dos demais itens.
+2. DISPOSIÇÕES PRELIMINARES
+2.1. O Pregão, na forma Eletrônica será realizado em sessão pública, por meio da INTERNET, mediante
+condições de segurança - criptografia e autenticação - em todas as suas fases através do Sistema de Pregão,
+na Forma Eletrônica (licitações) da Bolsa de Licitações e Leilões do Brasil Ltda. www.bll.org.br, conforme
+Licença de uso de Software celebrado entre o Município de Major Vieira e a Bolsa de Licitações e Leilões do
+Brasil – BLL.
+
+Página 1 de 32
+
+2.2. Os trabalhos serão conduzidos por servidor do Município de Major Vieira, denominado Pregoeiro,
+mediante a inserção e monitoramento de dados gerados ou transferidos para o aplicativo “Licitações”
+constante da página eletrônica da Bolsa de Licitações e Leilões do Brasil Ltda. www.bll.org.br.
+3. FORMALIZAÇÃO DE CONSULTAS
+3.1. Os pedidos de esclarecimentos referentes a este processo licitatório deverão ser enviados ao Pregoeiro
+(a), até 03 (três) dias úteis anteriores à data designada para abertura da sessão pública exclusivamente por
+meio eletrônico, via internet, endereçados exclusivamente ao e-mail: licitacao.majorvieira@yahoo.com.br.
+3.1.1. As informações administrativas relativas a este Edital poderão ser obtidas junto ao Setor de Licitações
+pelo telefone nº (47) 3655-1111.
+3.1.2. As questões estritamente técnicas referentes ao objeto licitado serão prestadas pela Secretaria Municipal
+de Administração e Gestão pelo telefone nº (47) 3655-1111.
+3.2. Nos termos do Art. 164 da Lei 14.133/21, qualquer pessoa é parte legítima para impugnar edital de
+licitação por irregularidade na aplicação desta Lei ou para solicitar esclarecimento sobre os seus termos,
+devendo protocolar o pedido até 3 (três) dias úteis antes da data de abertura do certame.
+3.2.1. As impugnações ao Edital poderão ser dirigidas ao Pregoeiro(a) de forma eletrônica, diretamente na
+plataforma: https://bllcompras.com/ por questões de transparência ou protocolizadas em dias úteis, das 08h00
+às 17h00, na Travessa Otacílio Florentino de Souza nº 210, Centro, Major Vieira, Setor de Licitações e Contratos,
+do Município, poderá ser encaminhar via Correios, endereçado ao Setor de Licitações do Município ou ainda
+encaminha via E-mail para o seguinte endereço eletrônico licitacao.majorvieira@yahoo.com.br.
+3.2.2. A impugnação deverá, obrigatoriamente, estar acompanhada de CPF ou RG, em se tratando de pessoa
+física, e de CNPJ, em se tratando de pessoa jurídica (por documento original ou cópia autenticada), bem como
+do respectivo ato constitutivo e procuração, na hipótese de procurador, que comprove que o signatário,
+efetivamente, representa e possui poderes de representação da impugnante.
+3.2.3. Não serão conhecidas as impugnações e os recursos apresentados fora do prazo legal e/ou subscritos
+por representante não habilitado legalmente ou não identificado no processo para responder pelo
+proponente.
+3.3. Caberá ao Pregoeiro (a), auxiliado pelos responsáveis requisitantes e pela elaboração deste Edital e seus
+anexos, decidir sobre a impugnação no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à
+data da abertura do certame (art. 164, parágrafo único, da Lei nº 14.133/2021).
+3.3.1. No uso de suas atribuições o Pregoeiro (a) poderá solicitar manifestação técnica da assessoria jurídica
+ou de outros setores do órgão, a fim de subsidiar a sua decisão.
+3.4. Acolhida a impugnação, será definida e publicada nova data para a realização do certame.
+3.5. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no certame.
+3.5.1. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pelo o
+Pregoeiro (a), nos autos do processo de licitação.
+3.6. Se das consultas ou impugnações resultar a necessidade de modificar o edital, a alteração será divulgada
+pela mesma forma em que se deu o texto original do instrumento convocatório.
+3.7. A entrega das propostas sem que tenha sido tempestivamente impugnado o edital, implicará na plena
+aceitação, por parte dos interessados, das condições nele estabelecidas.
+3.8. Dúvidas em relação à operacionalização do sistema, como forma de anexar documentos ou operar durante
+a fase de disputa, por exemplo, devem ser direcionadas diretamente ao suporte da plataforma, não havendo
+conhecimento técnico dos servidores para prestar tais informações.
+3.9. Em caso de divergência existente entre o detalhamento dos descritivos dos itens registrados na
+página eletrônica da Bolsa de Licitações e Leilões do Brasil Ltda. www.bll.org.br e as especificações
+constantes no Termo de Referência, PARA EFEITO DE PROPOSTA, ENTREGA E RECEBIMENTO DO
+OBJETO prevalecerão às últimas.
+4. REFERÊNCIAS DE TEMPO
+4.1. Todas as referências de tempo no Edital, no Aviso e durante a Sessão Pública observarão obrigatoriamente
+o horário de Brasília – DF e, dessa forma, serão registradas no sistema eletrônico e na documentação relativa
+ao certame.
+
+Página 2 de 32
+
+5. CONDIÇÕES PARA PARTICIPAÇÃO
+5.1. A participação neste Pregão é EXCLUSIVA a microempresas, empresas de pequeno porte e
+microempreendedores individuais, em todos os itens, com fundamento no art. 48, I, da Lei
+Complementar nº 123/2006, c/c o art. 4º da Lei nº 14.133/2021, uma vez que todos os itens possuem
+valor estimado inferior a R$ 80.000,00, ressalvadas as hipóteses do art. 49 da mesma Lei Complementar,
+que, se ocorrerem, serão justificadas nos autos, que atendam às condições deste Edital e seus Anexos,
+inclusive quanto à documentação exigida para habilitação, constante do item 11, para o respectivo
+cadastramento junto à Bolsa de Licitações e Leilões do Brasil Ltda e que desempenhem atividade
+compatível com o objeto desta Licitação.
+5.1.1. Para efeitos de participação das Microempresas ou Empresas de Pequeno Porte nesta licitação,
+nos Termos do art. 3º, inciso I, da Lei Complementar nº 123/2006, são considerados:
+a) Microempresa – O empresário, a pessoa jurídica, ou a ela equiparada, que aufira, em cada ano calendário,
+receita bruta igual ou inferior a R$ 360.000,00 (trezentos sessenta mil reais).
+b) Empresa de Pequeno Porte – O empresário, a pessoa jurídica, ou a ela equiparada, que aufira, em cada ano
+calendário, receita bruta superior a R$ 360.000,00 (trezentos sessenta mil reais) e igual ou inferior a R$
+4.800.000,00 (quatro milhões e oitocentos mil reais).
+5.1.2. Não fará jus ao regime diferenciado e favorecido nas licitações públicas previsto na Lei
+Complementar nº 123/2006 a Microempresa ou Empresa de Pequeno Porte:
+a) de cujo capital participe outra pessoa jurídica;
+b) que seja filial, sucursal, agência ou representação, no País, de pessoa jurídica com sede no exterior;
+c) de cujo capital participe pessoa física que seja inscrita como empresário ou seja sócia de outra empresa que
+receba tratamento jurídico diferenciado, nos termos da referida Lei Complementar, desde que a receita bruta
+global ultrapasse o limite de que trata o art. 3º, inciso II, da Lei Complementar nº 123/2006;
+d) cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada
+por esta Lei Complementar, desde que a receita bruta global ultrapasse o limite de que trata o art. 3º, inciso II,
+da Lei Complementar nº 123, de 14 de dezembro de 2006;
+e) cujo sócio ou titular seja administrador ou equiparado de outra pessoa jurídica com fins lucrativos, desde
+que a receita bruta global ultrapasse o limite de que trata o inciso II do caput do art. 3º da Lei Complementar
+nº 123, de 14 de dezembro de 2006;
+f) constituída sob a forma de cooperativa, salvo as de consumo;
+g) que participe do capital de outra pessoa jurídica;
+h) que exerça atividade de banco comercial, de investimentos e de desenvolvimento, de caixa econômica, de
+sociedade de crédito, financiamento e investimento ou de crédito imobiliário, de corretora ou de distribuidora
+de títulos, valores mobiliários e câmbio, de empresa de arrendamento mercantil, de seguros privados e de
+capitalização ou de previdência complementar;
+i) resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que
+tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
+j) constituída sob a forma de sociedade por ações.
+5.1.3. Os benefícios previstos para micro e pequenas empresas não são aplicadas:
+a) no caso de licitação para aquisição de bens ou contratação de serviços em geral, ao item cujo valor estimado
+for superior à receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte;
+b) no caso de contratação de obras e serviços de engenharia, às licitações cujo valor estimado for superior à
+receita bruta máxima admitida para fins de enquadramento como empresa de pequeno porte.
+5.1.4. A obtenção de benefícios a que se refere o item 5.1.1 fica limitada às microempresas e às empresas de
+pequeno porte que, no ano-calendário de realização da licitação, ainda não tenham celebrado contratos com
+a Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de
+enquadramento como empresa de pequeno porte.
+5.1.5. Nas contratações com prazo de vigência superior a 1 (um) ano, será considerado o valor anual do
+contrato na aplicação dos limites previstos nos §§ 1º e 2º do artigo 4º da Lei 14.133/21.
+5.2. O licitante deverá promover a sua inscrição e credenciamento para participar do pregão diretamente ou
+através de empresas associadas à Bolsa de Licitações e Leilões do Brasil Ltda. por ele indicada, até o horário
+
+Página 3 de 32
+
+fixado no edital para inscrição e cadastramento, que poderá ser feito através do telefone (41) 3097-4600 ou
+através do site www.bll.org.br no link CADASTRAMENTO.
+5.3. Os licitantes deverão responsabilizar-se formalmente pelas transações efetuadas em seu nome, assumindo
+como firmes e verdadeiras suas propostas e lances, inclusive os atos praticados diretamente ou por seu
+representante, não cabendo ao provedor do sistema ou ao Município de Major Vieira a responsabilidade por
+eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros;
+5.4. O uso da plataforma eletrônica observará o Regulamento da BLL, cujas tarifas, a cargo do licitante
+vencedor, possuem valor fixo e módico, destinado exclusivamente ao ressarcimento dos custos de
+desenvolvimento e manutenção do sistema, conforme motivação constante do processo (TCE/SC, Nota Técnica
+N.TC-5/2023).
+5.5. O Licitante arcará integralmente com todos os custos de preparação e apresentação de sua proposta de
+preços, independente do resultado do procedimento licitatório.
+5.6. Pessoa jurídica poderá participar da licitação em consórcio, observadas as seguintes normas:
+I - Comprovação de compromisso público ou particular de constituição de consórcio, subscrito pelos
+consorciados;
+II - Indicação da empresa líder do consórcio, que será responsável por sua representação perante a
+Administração;
+III – Será admitido, para efeito de habilitação técnica, o somatório dos quantitativos de cada consorciado e,
+para efeito de habilitação econômico-financeira, do somatório dos valores de cada consorciado;
+IV – Fica impedida a empresa consorciada participar, na mesma licitação, de mais de um consórcio ou de forma
+isolada;
+V - Responsabilidade solidária dos integrantes pelos atos praticados em consórcio, tanto na fase de licitação
+quanto na de execução do contrato.
+5.6.1. O licitante vencedor é obrigado a promover, antes da celebração do contrato, a constituição e o registro
+do consórcio, nos termos do compromisso referido no item 5.6, inciso I.
+5.6.2. A substituição de consorciado deverá ser expressamente autorizada pelo órgão ou entidade contratante
+e condicionada à comprovação de que a nova empresa do consórcio possui, no mínimo, os mesmos
+quantitativos para efeito de habilitação técnica e os mesmos valores para efeito de qualificação econômicofinanceira apresentados pela empresa substituída para fins de habilitação do consórcio no processo licitatório
+que originou o contrato.
+5.6.3. Por se tratar de licitação exclusiva, o consórcio somente poderá participar se todas as consorciadas forem
+microempresas, empresas de pequeno porte ou microempreendedores individuais, observado o limite de
+receita bruta da empresa de pequeno porte para o somatório das consorciadas.
+5.7. Às cooperativas aplica-se o disposto no art. 34 da Lei nº 11.488/2007, observada a vedação da alínea “f”
+do subitem 5.1.2 deste Edital, por se tratar de licitação de participação exclusiva de ME/EPP.
+5.8. Não poderão participar deste Pregão ou participar da execução do contrato, direta ou
+indiretamente:
+5.8.1. Pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação
+em decorrência de sanção que lhe foi imposta.
+5.8.2. O impedimento de que trata o item 5.8.1 será também aplicado ao licitante que atue em substituição a
+outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a sua
+controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta
+da personalidade jurídica do licitante.
+5.8.3. Aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil
+com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação
+ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha
+reta, colateral ou por afinidade, até o terceiro grau.
+5.8.4. Empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de
+1976, concorrendo entre si;
+5.8.5. Pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha sido condenada
+judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a
+
+Página 4 de 32
+
+condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação
+Trabalhista.
+6. CREDENCIAMENTOS NO APLICATIVO LICITAÇÕES
+6.1. As pessoas jurídicas ou firmas individuais interessadas deverão nomear operador devidamente
+credenciado em qualquer empresa associada à Bolsa de Licitações e Leilões, atribuindo poderes para formular
+lances de preços e praticar todos os demais atos e operações no site: https://bllcompras.com/.
+6.2. A participação do licitante no pregão eletrônico se dará por meio de participação direta ou através de
+empresas associadas à BLL – Bolsa de Licitações e Leilões, a qual deverá manifestar, por meio de seu operador
+designado, em campo próprio do sistema, pleno conhecimento, aceitação e atendimento às exigências de
+habilitação previstas no Edital;
+6.3. O acesso do operador ao pregão, para efeito de encaminhamento da documentação de habilitação,
+proposta de preços e lances sucessivos de preços, em nome do licitante, somente se dará mediante prévia
+definição de senha privativa;
+6.4. A chave de identificação e a senha dos operadores poderão ser utilizadas em qualquer pregão eletrônico,
+salvo quando canceladas por solicitação do credenciado ou por iniciativa da Bolsa de Licitações e Leilões do
+Brasil -BLL;
+6.5. É de exclusiva responsabilidade do usuário o sigilo da senha, bem como seu uso em qualquer transação
+efetuada diretamente ou por seu representante, não cabendo a BLL - Bolsa de Licitações e Leilões do Brasil a
+responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros;
+6.6. O credenciamento do fornecedor e de seu representante legal junto ao sistema eletrônico implica a
+responsabilidade legal pelos atos praticados e a presunção de capacidade técnica para realização das
+transações inerentes ao pregão eletrônico;
+6.7. Qualquer dúvida em relação ao acesso no sistema operacional poderá ser esclarecida através de uma
+empresa associada ou pelos telefones: Curitiba-PR (41) 6042-9909 e 3097-4600 ou através da Bolsa de
+Licitações e Leilões, pelo site: https://bllcompras.com/ ou pelo e-mail contato@bll.org.br.
+7. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+7.1. Os licitantes encaminharão, exclusivamente por meio do sistema (enviar anexo), proposta com a descrição
+do objeto ofertado e o preço, até a data e o horário estabelecidos para abertura da sessão pública, quando,
+então, encerrar-se-á automaticamente a etapa de recebimento de propostas.
+7.2. Conforme previsão do artigo 63, inciso II da Lei 14.133/21, será exigida a apresentação dos
+documentos de habilitação apenas do licitante vencedor.
+a) Os licitantes poderão deixar de apresentar os documentos de habilitação que constem do SICAF, assegurado
+aos demais licitantes o direito de acesso aos dados constantes dos sistemas.
+b) A falta de documento exigido em edital e não cadastrado na plataforma BLL, mas, que esteja disponível no
+cadastro SICAF, estando dentro do prazo de validade, atenderá as exigências de habilitação deste edital.
+7.2.1. A microempresa ou empresa de pequeno porte vencedora, quando convocada nos termos do subitem
+12.8.1, deverá encaminhar toda a documentação de habilitação, ainda que haja alguma restrição de
+regularidade fiscal e trabalhista, nos termos do art. 43, § 1º, da LC nº 123/2006.
+7.3. Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a proposta e os documentos
+de habilitação anteriormente inseridos no sistema;
+7.3.1. Após a abertura da sessão pública, a proposta apresentada será irretratável e irrenunciável e não poderá
+ser alterada, seja com relação a prazo e especificações, seja com relação a qualquer condição que importe
+modificação dos seus termos originais, bem como, não serão admitidos quaisquer acréscimos, supressões,
+retificações ou desistência de propostas, salvo por motivo justo decorrente de fato superveniente e aceito pelo
+Pregoeiro para revelação de erros ou omissões formais, de que não resultem prejuízo para o entendimento
+das propostas;
+7.3.2. Cada licitante poderá apresentar apenas uma proposta de preço.
+7.4. Não será estabelecida, nessa etapa do certame, ordem de classificação entre as propostas apresentadas,
+o que somente ocorrerá após a realização dos procedimentos de negociação e julgamento da proposta.
+
+Página 5 de 32
+
+7.5. Os documentos que compõem a proposta e a habilitação do licitante melhor classificado somente serão
+disponibilizados para avaliação do pregoeiro e para acesso público após o encerramento do envio de lances.
+7.6. Caso esteja enquadrada como entidade preferencial, o licitante deverá declarar, em campo próprio do
+sistema, que atende aos requisitos do art. 3º da LC nº 123/2006 para fazer jus aos benefícios previstos nessa
+lei.
+a) A declaração falsa relativa ao enquadramento como microempresa ou empresa de pequeno porte sujeitará
+o licitante às sanções previstas neste Edital.
+7.7. A sessão poderá ser suspensa pelo pregoeiro a qualquer momento para análise e conformidade das
+propostas e de documentação.
+a) Após a suspensão da sessão pública, o Pregoeiro enviará, via chat, mensagem às licitantes informando a
+data e o horário previstos para o início da oferta de lances.
+7.8. Incumbirá ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública do Pregão,
+ficando responsável pelo ônus decorrente da perda de negócios, diante da inobservância de quaisquer
+mensagens emitidas pelo sistema ou de sua desconexão.
+8. DO PREENCHIMENTO DA PROPOSTA
+8.1. O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico, dos seguintes
+campos:
+8.1.1. Valor unitário e total dos ITENS;
+8.1.2. Marca e fonte (nome da fonte de água mineral) do produto ofertado;
+8.1.3. Fabricante (envasadora);
+8.1.4. Descrição detalhada do objeto, contendo as informações similares à especificação do Termo de
+Referência: indicando, no que for aplicável, o modelo, prazo de validade ou de garantia, número do registro
+ou inscrição do bem no órgão competente, quando for o caso;
+8.2. Todas as especificações do objeto contidas na proposta vinculam a Contratada.
+8.3. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente no fornecimento
+dos bens, inclusive frete, carga e descarga nos locais de entrega indicados pelas secretarias e fundos, no
+perímetro urbano e no interior do Município.
+8.4. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro,
+omissão ou qualquer outro pretexto.
+8.5. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data de sua
+apresentação.
+8.6. Os licitantes devem respeitar os valores unitários máximos estimados constantes do Termo de Referência
+(Anexo I), sob pena de desclassificação (art. 59, III, da Lei nº 14.133/2021);
+9. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES
+9.1. A abertura da presente licitação dar-se-á em sessão pública, por meio de sistema eletrônico, na data,
+horário e local indicados neste Edital.
+9.2. O Pregoeiro verificará as propostas apresentadas, desclassificando desde logo aquelas que não estejam
+em conformidade com os requisitos estabelecidos neste Edital, contenham vícios insanáveis ou não
+apresentem as especificações técnicas exigidas no Termo de Referência.
+9.2.1. Também será desclassificada a proposta que identifique o licitante.
+9.2.2. A desclassificação será sempre fundamentada e registrada no sistema, com acompanhamento em tempo
+real por todos os participantes.
+9.2.3. A não desclassificação da proposta não impede o seu julgamento definitivo em sentido contrário, levado
+a efeito na fase de aceitação.
+9.3. O sistema ordenará automaticamente as propostas classificadas, sendo que somente estas participarão da
+fase de lances.
+9.4. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente por meio do sistema
+eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no registro.
+
+Página 6 de 32
+
+9.4.1. O lance deverá ser ofertado pelo valor unitário dos ITENS.
+9.5. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para abertura da sessão e
+as regras estabelecidas no Edital.
+9.6. O licitante somente poderá oferecer lance de valor inferior ou percentual de desconto superior ao último
+por ele ofertado e registrado pelo sistema.
+9.7. Fica previsto o intervalo mínimo de diferença de valor de R$ 0,01 (um centavo) entre os lances, que incidirá
+tanto em relação aos lances intermediários quanto em relação ao lance que cobrir a melhor oferta.
+9.8. Será adotado para o envio de lances no presente Pregão Eletrônico o MODO DE DISPUTA “ABERTO”,
+onde os licitantes apresentarão lances públicos e sucessivos, com prorrogações, conforme o critério de
+julgamento adotado neste edital.
+9.8.1. Neste modo de disputa, a etapa de envio de lances na sessão pública durará dez minutos e, após isso,
+será prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos do
+período de duração da sessão pública.
+9.8.2. A prorrogação automática da etapa de envio de lances, de que trata o item anterior será de dois minutos
+e ocorrerá sucessivamente sempre que houver lances enviados nesse período de prorrogação, inclusive
+quando se tratar de lances intermediários.
+9.8.3. Na hipótese de não haver novos lances na forma estabelecida neste edital, a sessão pública será
+encerrada automaticamente.
+9.9. Encerrada a etapa de envio de lances, o reinício da disputa somente será admitido nas hipóteses e
+condições do art. 20, § 3º, do Decreto Municipal nº 3.078/2024, mediante justificativa registrada no sistema.
+9.10. Em caso de falha no sistema, os lances em desacordo com os subitens anteriores deverão ser
+desconsiderados pelo pregoeiro;
+9.10.1. Na hipótese do subitem anterior, a ocorrência será registrada em campo próprio do sistema.
+9.11. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido e
+registrado em primeiro lugar.
+9.12. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real, do valor do menor
+lance registrado, vedada a identificação do licitante.
+9.13. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do Pregão, o sistema
+eletrônico poderá permanecer acessível aos licitantes para a recepção dos lances.
+9.14. Quando a desconexão do sistema eletrônico para o pregoeiro persistir por tempo superior a 10 (dez)
+minutos, a sessão pública será suspensa e reiniciada somente decorridas 24 (vinte e quatro) horas após a
+comunicação do fato aos participantes, no sítio eletrônico utilizado para a sua divulgação (art. 24 do Decreto
+Municipal nº 3.078/2024).
+9.15. O Critério de julgamento adotado será o menor preço do item, conforme definido neste Edital e seus
+anexos.
+9.16. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+9.17. Por se tratar de licitação exclusiva para microempresas, empresas de pequeno porte e
+microempreendedores individuais, não se aplica o critério de desempate ficto previsto nos arts. 44 e 45 da Lei
+Complementar nº 123/2006, uma vez que todos os participantes possuem o mesmo enquadramento.
+9.17.1. Dos critérios gerais para desempate entre propostas:
+9.17.1.1. Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes critérios de
+desempate, nesta ordem (art. 60 da Lei nº 14.133/2021):
+I – Disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo
+à classificação;
+II – Avaliação do desempenho contratual prévio dos licitantes, para a qual serão preferencialmente utilizados
+registros cadastrais para efeito de atesto de cumprimento de obrigações previstos na Lei 14.133/21;
+III – Desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho,
+conforme regulamento;
+IV – Desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
+9.17.2. Em igualdade de condições, se não houver desempate, será assegurada preferência, sucessivamente,
+aos bens e serviços produzidos ou prestados por:
+
+Página 7 de 32
+
+I – Empresas estabelecidas no território do Estado ou do Distrito Federal do órgão ou entidade da
+Administração Pública estadual ou distrital licitante ou, no caso de licitação realizada por órgão ou entidade
+de Município, no território do Estado em que este se localize;
+II – Empresas brasileiras;
+III – Empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+IV – Empresas que comprovem a prática de mitigação, nos termos da Lei nº 12.187, de 29 de dezembro de
+2009.
+9.18. Após o encerramento da etapa de lances, o pregoeiro poderá encaminhar, pelo sistema eletrônico,
+contraproposta diretamente à licitante que tenha apresentado o lance mais vantajoso, para que seja obtida
+melhor proposta, observado o critério de julgamento, não se admitindo negociar condições diferentes
+daquelas previstas neste Edital;
+9.19. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais licitantes.
+9.20. É vedada a desistência dos lances já ofertados sujeitando-se o proponente às sanções previstas nas leis
+pertinentes.
+10. DA ACEITABILIDADE DA PROPOSTA VENCEDORA
+10.1. Encerrada a etapa de negociação, o pregoeiro examinará a proposta classificada em primeiro lugar
+quanto à adequação ao objeto e à compatibilidade do preço em relação ao máximo estipulado para
+contratação neste Edital e em seus anexos.
+10.2. Serão desclassificadas as propostas que:
+a) - Contiverem vícios insanáveis;
+b) - Não obedecerem às especificações técnicas pormenorizadas no edital;
+c) - Apresentarem preços inexequíveis ou permanecerem acima do orçamento estimado para a contratação;
+d) - Não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+e) - Apresentarem desconformidade com quaisquer outras exigências do edital, desde que insanável.
+10.2.1. Considera-se inexequível a proposta que apresente preços globais ou unitários simbólicos, irrisórios
+ou de valor zero, incompatíveis com os preços dos insumos e salários de mercado, acrescidos dos respectivos
+encargos, ainda que o ato convocatório da licitação não tenha estabelecido limites mínimos, exceto quando
+se referirem a materiais e instalações de propriedade do próprio licitante, para os quais ele renuncie a parcela
+ou à totalidade da remuneração.
+10.3. Qualquer interessado poderá requerer que se realizem diligências para aferir a exequibilidade e a
+legalidade das propostas, devendo apresentar as provas ou os indícios que fundamentam a suspeita;
+10.4. Na hipótese de necessidade de suspensão da sessão pública para a realização de diligências, com vistas
+ao saneamento das propostas, a sessão pública somente poderá ser reiniciada mediante aviso prévio no
+sistema com, no mínimo, vinte e quatro horas de antecedência, e a ocorrência será registrada em ata;
+10.5. O Pregoeiro poderá convocar o licitante para enviar documento digital complementar, por meio de
+funcionalidade disponível no sistema, no prazo de 2 (duas) horas, sob pena de não aceitação da proposta.
+10.5.1. O prazo estabelecido poderá ser prorrogado pelo Pregoeiro por solicitação escrita e justificada do
+licitante, formulada antes de findo o prazo, e formalmente aceita pelo Pregoeiro.
+10.5.2. Dentre os documentos passíveis de solicitação pelo Pregoeiro, destacam-se os que contenham as
+características do material ofertado, tais como marca, fonte, rótulo, número de registro/concessão de lavra
+junto à Agência Nacional de Mineração (ANM), fabricante e procedência, além de outras informações
+pertinentes, a exemplo de catálogos, folhetos ou propostas, encaminhados por meio eletrônico, ou, se for o
+caso, por outro meio e prazo indicados pelo Pregoeiro, sem prejuízo do seu ulterior envio pelo sistema
+eletrônico, sob pena de não aceitação da proposta.
+10.6. Se a proposta ou lance vencedor for desclassificado, o Pregoeiro examinará a proposta ou lance
+subsequente, e, assim sucessivamente, na ordem de classificação.
+10.7. Havendo necessidade, o Pregoeiro suspenderá a sessão, informando no “chat” a nova data e horário para
+a sua continuidade.
+10.8. O Pregoeiro poderá encaminhar, por meio do sistema eletrônico, contraproposta ao licitante que
+apresentou o lance mais vantajoso, com o fim de negociar a obtenção de melhor preço, vedada a negociação
+em condições diversas das previstas neste Edital.
+
+Página 8 de 32
+
+10.8.1. Também nas hipóteses em que o Pregoeiro não aceitar a proposta e passar à subsequente, poderá
+negociar com o licitante para que seja obtido preço melhor.
+10.8.2. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais licitantes.
+10.8.3. A proposta de preços atualizada com o último lance deverá ser enviada no prazo de 2 (duas) horas,
+digitalizada para o e-mail: licitacao.majorvieira@yahoo.com.br, juntamente com a descrição das especificações
+técnicas dos produtos.
+10.9. Encerrada a análise quanto à aceitação da proposta, o pregoeiro verificará a habilitação do licitante,
+observado o disposto neste Edital.
+11. HABILITAÇÃO
+11.1. O licitante vencedor, quando convocado nos termos do subitem 12.8.1, deverá anexar na plataforma da
+BLL os documentos necessários e suficientes para demonstrar a sua capacidade de realizar o objeto da licitação,
+nos termos dos arts. 62 a 70 da Lei nº 14.133/2021.
+11.1.1. A documentação exigida para fins de habilitação jurídica, fiscal, social e trabalhista, poderá ser
+substituída pelo registro cadastral no SICAF.
+11.2. Os documentos de habilitação serão apresentados em formato digital, por meio da plataforma eletrônica,
+dispensada a autenticação de cópias, podendo o Pregoeiro, em caso de dúvida fundada sobre a autenticidade,
+realizar diligência ou consulta aos sítios eletrônicos oficiais emissores (art. 12, IV, da Lei nº 14.133/2021).
+11.3. Será verificado se o licitante apresentou declaração de que atende aos requisitos de habilitação, e o
+declarante responderá pela veracidade das informações prestadas, na forma da lei (art. 63, I, da Lei nº
+14.133/2021).
+11.4. Será verificado se o licitante apresentou no sistema, sob pena de inabilitação, a declaração de que cumpre
+as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência Social,
+previstas em lei e em outras normas específicas.
+11.5. O licitante deverá apresentar, sob pena de desclassificação, declaração de que suas propostas
+econômicas compreendem a integralidade dos custos para atendimento dos direitos trabalhistas assegurados
+na Constituição Federal, nas leis trabalhistas, nas normas infra legais, nas convenções coletivas de trabalho e
+nos termos de ajustamento de conduta vigentes na data de entrega das propostas.
+11.6. A verificação pelo pregoeiro, em sítios eletrônicos oficiais de órgãos e entidades emissores de certidões
+constitui meio legal de prova, para fins de habilitação.
+11.7. A verificação no SICAF ou a exigência dos documentos nele não contidos somente será feita em relação
+ao licitante vencedor.
+11.8. Após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação
+de novos documentos, salvo em sede de diligência, para (art. 64 da Lei nº 14.133/2021):
+11.8.1. Complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que
+necessária para apurar fatos existentes à época da abertura do certame; e
+11.8.2. Atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas;
+11.9. Na análise dos documentos de habilitação, o Pregoeiro poderá sanar erros ou falhas, que não alterem a
+substância dos documentos e sua validade jurídica, mediante decisão fundamentada, registrada em ata e
+acessível a todos, atribuindo-lhes eficácia para fins de habilitação e classificação.
+11.10. Na hipótese de o licitante não atender às exigências para habilitação, o pregoeiro examinará a proposta
+subsequente e assim sucessivamente, na ordem de classificação, até a apuração de uma proposta que atenda
+ao presente edital.
+11.11. Como condição prévia ao exame da documentação de habilitação da licitante detentora da proposta
+classificada em primeiro lugar, o Pregoeiro verificará o eventual descumprimento das condições de
+participação, especialmente quanto à existência de sanção que impeça a sua participação no certame ou a
+futura contratação, mediante a consulta aos seguintes cadastros:
+I - Cadastro Nacional de Empresas Inidôneas e Suspensas – CEIS, mantido pela Controladoria-Geral da União
+(http://www.portaltransparencia.gov.br/sancoes/ceis);
+II - Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral da União (art. 91, § 4º,
+da Lei nº 14.133/2021).
+
+Página 9 de 32
+
+11.11.1. A consulta ao Cadastro acima será realizada em nome da empresa licitante e também de seu sócio
+majoritário, por força do art. 12 da Lei n. 8.429/1992 que prevê, dentre as sanções impostas ao responsável
+pela prática de ato de improbidade administrativa, a proibição de contratar com o Poder Público, inclusive por
+intermédio de pessoa jurídica da qual seja sócio majoritário.
+11.12. Habilitação Jurídica
+a) Ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado, em se tratando de
+sociedades comerciais, e no caso de sociedades por ações, acompanhado de documentos de eleição de seus
+administradores.
+b) Inscrição do ato constitutivo, no caso de sociedades simples, acompanhada de prova de diretoria em
+exercício;
+c) Requerimento de empresário no caso de empresário individual;
+d) Para Microempreendedor Individual: Certificado da Condição de Microempreendedor Individual.
+11.13. Regularidades Fiscais e Trabalhista
+a) Prova de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ);
+b) Prova de regularidade para com a União, Fazenda Federal, Estadual e Municipal da sede do licitante, através
+de certidões expedidas pelos órgãos competentes, que estejam dentro do prazo de validade, expresso na
+própria certidão ou, na hipótese de as certidões não trazerem o prazo de validade, que elas tenham sido
+expedidas há, no máximo, 90 (noventa) dias, composta de:
+b.1) Certidão conjunta negativa de tributos da Fazenda Federal Dívida ativa da União e de Débitos
+Previdenciários (certidão unificada federal instituída 03/11/2014);
+b.2) Certidão Negativa de Débitos Estaduais;
+b.3) Certidão Negativa de Débitos Municipais;
+c) Prova de regularidade com o Fundo de Garantia por Tempo de Serviço (FGTS);
+d) Certidão Negativa de Débitos Trabalhistas;
+11.14. Qualificação Técnica
+a) Atestado de capacidade técnica, fornecido por Pessoa Jurídica de Direito Público ou Privado, em nome da
+licitante, que comprove o fornecimento satisfatório de água mineral, bastando a comprovação do
+fornecimento de água mineral em geral, não sendo exigida a comprovação de cada um dos itens nem de
+quantidades mínimas, para não restringir indevidamente a competição (art. 67, II, da Lei nº 14.133/2021).
+b) O atestado deverá conter identificação da empresa emitente, descrição dos produtos fornecidos e assinatura
+do responsável pela emissão.
+c) A Administração poderá realizar diligências para verificar a autenticidade e a veracidade das informações
+apresentadas.
+11.15. DECLARAÇÕES
+a) Declaração Unificada conforme modelo. (ANEXO III).
+11.16. Os licitantes enquadrados na categoria de microempresa, empresa de pequeno porte ou
+microempreendedor individual deverão apresentar toda a documentação requerida, mesmo que apresente
+qualquer restrição quanto à sua regularidade fiscal (alíneas b.1, b.2, b.3, c e d do item 11.13), a fim de que
+possa ser aplicado o disposto do art. 43 da Lei Complementar 123/2006, alterada pelas Leis Complementares
+n° 128/2008 e 147/2014.
+11.17. Havendo restrição na regularidade fiscal (alíneas b.1, b.2, b.3, c e d do item 11.13) da microempresa,
+empresa de pequeno porte ou microempreendedor individual, será assegurado o prazo de 5 (cinco) dias úteis,
+cujo termo inicial corresponderá ao momento em que o proponente for declarado o vencedor do certame,
+prorrogáveis por igual período, a critério da Administração Pública, para a regularização da documentação,
+pagamento ou parcelamento do débito, e emissão de eventuais certidões negativas ou positivas com efeito
+de certidão negativa, conforme o art. 43, §1° da Lei Complementar 123/06.
+11.18. A não regularização da documentação, no prazo fixado acima, implicará decadência do direito de
+contratação, sem prejuízo das sanções previstas no art. 155 da Lei n.º 14.133/21, sendo facultado à
+
+Página 10 de 32
+
+Administração convocar os licitantes remanescentes, na ordem de classificação, para a assinatura da ata ou
+revogar a licitação.
+11.19. Para comprovarem que se enquadram na condição de ME/EPP e ter tratamento diferenciado, as
+empresas deverão apresentar juntamente com os documentos de habilitação, os documentos abaixo:
+11.19.1. Declaração demonstrando estar apta a receber tratamento diferenciado e afirmando estar na
+condição de ME/EPP, conforme modelo constante no anexo IV deste edital;
+11.19.2. Certidão simplificada da Junta Comercial, emitida há menos de 12 meses da data prevista para
+abertura das propostas, na qual deverá ser comprovada esta condição.
+11.20. O Pregoeiro fará consulta ao serviço de verificação de autenticidade das certidões emitidas pela
+INTERNET, ficando a licitante dispensada de autenticá-la.
+11.21. A declaração falsa relativa ao enquadramento na condição de ME ou EPP para fins de fruição dos
+benefícios da Lei Complementar nº. 123/2006 sujeitará o licitante, nos termos do art. 155 da Lei nº 14.133/2021,
+bem como caracteriza o crime previsto no art. 299 do Código Penal, sem prejuízo das demais sanções cabíveis.
+11.22. Em caso de divergência existente entre o rol de documentos exigidos neste Edital, para
+habilitação das Licitantes participantes do Certame, com o rol constante na página eletrônica da BLL,
+prevalecerá o primeiro, sendo motivo de inabilitação a ausência de qualquer documento solicitado neste
+Edital, mesmo que não haja campo especifico na página da BLL.
+12. DO ENCAMINHAMENTO DA PROPOSTA VENCEDORA
+12.1. Encerrada a fase de lances, a proposta final do licitante declarado vencedor deverá ser encaminhada no
+prazo máximo de 02 (duas) horas contar da solicitação do Pregoeiro no sistema eletrônico, através do sistema
+eletrônico ou para o e-mail: licitacao.majorvieira@yahoo.com.br e deverá:
+12.1.1. Ser redigida em língua portuguesa, digitada e digitalizada, em uma via, sem emendas, rasuras,
+entrelinhas ou ressalvas, devendo a última folha ser assinada e as demais rubricadas pelo licitante ou seu
+representante legal.
+12.1.2. Conter a indicação do banco, número da conta e agência do licitante vencedor, para fins de pagamento.
+12.1.3. Conter a indicação da marca e da fonte do produto ofertado em cada item.
+12.2. A proposta final deverá ser documentada nos autos e será levada em consideração no decorrer da
+execução do contrato e aplicação de eventual sanção à Contratada, se for o caso.
+12.2.1. Todas as especificações do objeto contidas na proposta vinculam a Contratada.
+12.3. Os preços deverão ser expressos em moeda corrente nacional, o valor unitário em algarismos e o valor
+global em algarismos e por extenso.
+12.3.1. Ocorrendo divergência entre os preços unitários e o preço global, prevalecerão os primeiros, no caso
+de divergência entre os valores numéricos e os valores expressos por extenso, prevalecerão estes últimos.
+12.4. A oferta deverá ser firme e precisa, limitada, rigorosamente, ao objeto deste Edital, sem conter
+alternativas de preço ou de qualquer outra condição que induza o julgamento a mais de um resultado, sob
+pena de desclassificação.
+12.5. A proposta deverá obedecer aos termos deste Edital e seus Anexos, não sendo considerada aquela que
+não corresponda às especificações ali contidas ou que estabeleça vínculo à proposta de outro licitante.
+12.6. As propostas que contenham a descrição do objeto, o valor e os documentos complementares estarão
+disponíveis na internet, após a homologação.
+12.7. O Município poderá solicitar ao licitante a prorrogação do prazo de validade da PROPOSTA por até 30
+(trinta) dias. Neste caso, tanto a solicitação quanto a aceitação serão formuladas por escrito, sendo facultado
+ao licitante recusar ou aceitar o pedido; entretanto, no caso de concordância, a PROPOSTA não poderá ser
+modificada.
+12.8. DO ENCAMINHAMENTO DA DOCUMENTAÇÃO.
+12.8.1. Será convocado a apresentar a documentação de habilitação apenas o licitante vencedor, no prazo de
+duas horas.
+12.8.1.1. Caso o licitante não apresente os documentos de habilitação no prazo citado no item anterior, será
+considerado inabilitado.
+
+Página 11 de 32
+
+12.8.1.2. Concomitante à análise dos documentos enviados na plataforma BLL, o pregoeiro poderá utilizar o
+cadastro nacional SICAF para analisar a documentação da empresa melhor colocada, sendo esta
+documentação acessível aos demais participantes.
+12.9. A convocação ocorrerá exclusivamente pelo sistema, devendo a licitante encaminhar, de forma digital,
+todos os documentos elencados no item 11 deste edital.
+12.10. Consideradas cumpridas todas as exigências do edital quanto à apresentação da documentação de
+habilitação e proposta final pelo licitante classificado em primeiro lugar, o pregoeiro o declarará vencedor.
+12.11. Ocorrendo a inabilitação, o pregoeiro convocará o autor do segundo menor lance para apresentar sua
+documentação de habilitação e, se necessário, observada a ordem crescente de preço, os autores dos demais
+lances, desde que atendam ao critério de aceitabilidade estabelecido pelo instrumento convocatório, ou
+poderá revogar a licitação.
+13. DA MANIFESTAÇÃO DOS RECURSOS DO PROCESSO
+13.1. Ao final da sessão, na fase de habilitação, o pregoeiro verificará a conformidade dos documentos e
+proposta adequada e, caso toda documentação e proposta estejam conforme o edital, o pregoeiro comunicará
+através de mensagem no sistema da BLL que irá adiantar a fase do processo no sistema, de habilitação para
+em adjudicação, sendo facultada a qualquer licitante a possibilidade de manifestação de intenção de recorrer
+de forma motivada, isto é, indicando contra quais decisões pretende recorrer e por quais motivos, em campo
+próprio do sistema, da BLL, no prazo de 01 (uma) hora.
+13.1.1. A interposição de recurso referente ao julgamento das propostas, à habilitação ou inabilitação de
+licitantes, à anulação ou revogação da licitação, observará o disposto no art. 165 da Lei nº 14.133, de 2021.
+13.1.2. O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de lavratura da ata.
+13.1.3. Quando o recurso apresentado impugnar o julgamento das propostas ou o ato de habilitação ou
+inabilitação do licitante:
+13.1.3.1. A intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão;
+13.1.3.2. O prazo para apresentação das razões recursais será iniciado na data de intimação ou de lavratura
+da ata de habilitação ou inabilitação;
+13.1.4. Os recursos deverão ser encaminhados em campo próprio do sistema.
+13.1.5. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, a qual
+poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse mesmo prazo, encaminhar recurso
+para a autoridade superior, a qual deverá proferir sua decisão no prazo de 10 (dez) dias úteis, contado do
+recebimento dos autos.
+13.1.6. Os recursos interpostos fora do prazo não serão conhecidos.
+13.1.7. O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será de 3 (três) dias
+úteis, contados da data da intimação pessoal ou da divulgação da interposição do recurso, assegurada a vista
+imediata dos elementos indispensáveis à defesa de seus interesses.
+13.1.8. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que
+sobrevenha decisão final da autoridade competente.
+13.1.9. O acolhimento do recurso invalida tão somente os atos insuscetíveis de aproveitamento.
+13.1.10. Os autos do processo permanecerão com vista franqueada aos interessados no sítio eletrônico da
+Bolsa de Licitações e Leilões, pelo site: https://bllcompras.com/.
+13.1.11. Os autos do processo permanecerão com vista franqueada aos interessados, no Departamento de
+Licitações e contratos, da Prefeitura Municipal de Major Vieira SC, sito à Travessa Otacílio Florentino de Souza,
+n° 210, Centro, Major Vieira - SC.
+13.1.12. Os memoriais dos recursos e contrarrazões também serão aceitos e recebidos quando enviados ao
+endereço eletrônico licitacao.majorvieira@yahoo.com.br, devendo ser juntados todos os documentos que
+fundamentam tais recursos, caso a licitante tenha problemas em apresenta-lo no sistema eletrônico.
+14. DO REGISTRO DE PREÇOS
+14.1. Decididos os recursos e constatada a regularidade dos atos praticados, a autoridade competente
+homologará o procedimento e determinará a convocação dos beneficiários para a assinatura da Ata de
+Registro de Preços, no prazo de até 5 (cinco) dias úteis contados da convocação, prorrogável uma vez, por
+
+Página 12 de 32
+
+igual período, mediante solicitação justificada aceita pela Administração (art. 90, caput e § 1º, da Lei nº
+14.133/2021).
+14.2. A ata de registro de preços será formalizada, com observância dos artigos 82 a 86 da Lei 14.133/21, e
+será subscrita pela autoridade competente.
+14.3. Será registrado o menor preço por ITENS.
+14.3.1. Será admitido o registro de mais de um fornecedor ou prestador de serviço, desde que aceitem cotar
+o objeto em preço igual ao do licitante vencedor, assegurada a preferência de contratação de acordo com a
+ordem de classificação, formando-se cadastro de reserva (art. 82, VII, e § 5º, VI, da Lei nº 14.133/2021).
+14.4. A licitante que convocada para assinar a ata deixar de fazê-lo no prazo fixado, dela será excluída, sem
+prejuízo da aplicação das penalidades cabíveis.
+14.5. É vedada à participação do órgão ou entidade em mais de uma ata de registro de preços com o mesmo
+objeto no prazo de validade daquela de que já tiver participado, salvo na ocorrência de ata que tenha
+registrado quantitativo inferior ao máximo previsto no edital.
+14.6. A quantidade mínima a ser cotada por item corresponde à totalidade do quantitativo estimado no Termo
+de Referência, não sendo admitida proposta em quantitativo inferior (art. 82, II e IV, da Lei nº 14.133/2021).
+14.7. Os quantitativos constantes do Termo de Referência correspondem à quantidade máxima de cada item
+que poderá ser adquirida durante a vigência da ata (art. 82, I, da Lei nº 14.133/2021).
+14.8. O Município de Major Vieira é o órgão gerenciador e único contratante, razão pela qual não foi realizado
+procedimento de intenção de registro de preços (art. 86, § 1º, da Lei nº 14.133/2021), não sendo admitida
+adesão à ata por órgãos ou entidades não participantes.
+14.9. Não serão admitidos preços diferentes por local de entrega, forma de acondicionamento ou tamanho
+do lote (art. 82, III, da Lei nº 14.133/2021), devendo o preço registrado abranger a entrega em qualquer unidade
+indicada pelas secretarias e fundos.
+15. DO LOCAL E PRAZO DOS ITENS LICITADOS
+15.1. Os itens licitados deverão ser entregues pela vencedora, conforme descrito no Anexo I.
+16. CONDIÇÕES DE PAGAMENTO
+16.1. O pagamento pelo fornecimento realizado pela contratada será efetuado em até 30 (trinta) dias após a
+apresentação da Nota Fiscal, que deverá ser emitida após o fornecimento dos produtos, acompanhada da
+Solicitação de Fornecimento e Empenho.
+16.2. Considera-se ocorrido o recebimento da nota fiscal ou fatura no momento em que o órgão contratante
+atestar a execução do objeto.
+16.3. A Nota Fiscal ou Fatura deverá ser obrigatoriamente acompanhada da comprovação da regularidade
+fiscal, constatada por meio de consulta on-line ao SICAF ou, na impossibilidade de acesso ao referido Sistema,
+mediante consulta aos sítios eletrônicos oficiais.
+16.4. Havendo erro na apresentação da Nota Fiscal ou dos documentos pertinentes à contratação, ou, ainda,
+circunstância que impeça a liquidação da despesa, como, por exemplo, obrigação financeira pendente,
+decorrente de penalidade imposta ou inadimplência, o pagamento ficará sobrestado até que a Contratada
+providencie as medidas saneadoras. Nesta hipótese, o prazo para pagamento iniciar-se-á após a comprovação
+da regularização da situação, não acarretando qualquer ônus para a Contratante.
+16.5. A Fiscalização do Município de Major Vieira, somente atestará a entrega dos produtos e liberará a Nota
+Fiscal para pagamento, quando cumpridas, pela CONTRATADA, todas as condições pactuadas.
+16.6. Será considerada data do pagamento o dia em que constar como emitida a ordem bancária para
+pagamento.
+16.7. Antes de cada pagamento à contratada, será realizada consulta ao SICAF para verificar a manutenção das
+condições de habilitação exigidas no Termo de Referência.
+16.8. Constatando-se, junto ao SICAF, a situação de irregularidade da contratada, será providenciada sua
+notificação, por escrito, para que, no prazo de 5 (cinco) dias úteis, regularize sua situação ou, no mesmo prazo,
+apresente sua defesa. O prazo poderá ser prorrogado uma vez, por igual período, a critério da contratante.
+16.9. Não havendo regularização ou sendo a defesa considerada improcedente, a contratante deverá
+comunicar aos órgãos responsáveis pela fiscalização da regularidade fiscal quanto à inadimplência da
+
+Página 13 de 32
+
+contratada, bem como quanto à existência de pagamento a ser efetuado, para que sejam acionados os meios
+pertinentes e necessários para garantir o recebimento de seus créditos.
+16.10. Persistindo a irregularidade, a contratante deverá adotar as medidas necessárias ao cancelamento do
+registro e à extinção da contratação, assegurada à contratada a ampla defesa.
+16.11. Quando do pagamento, será efetuada a retenção tributária prevista na legislação aplicável.
+16.12. A Contratada regularmente optante pelo Simples Nacional, nos termos da Lei Complementar nº 123,
+de 2006, não sofrerá a retenção tributária quanto aos impostos e contribuições abrangidos por aquele regime.
+No entanto, o pagamento ficará condicionado à apresentação de comprovação, por meio de documento
+oficial, de que faz jus ao tratamento tributário favorecido previsto na referida Lei Complementar.
+16.13. Na emissão da nota fiscal deverá ser informado o número do empenho correspondente.
+16.14. Os pagamentos serão realizados preferencialmente mediante crédito em conta na instituição
+depositária dos recursos vinculados à despesa.
+16.15. Optando o fornecedor por conta em outra instituição bancária, arcará com as tarifas das transferências.
+16.16. Em caso de atraso no pagamento por parte da Prefeitura de Major Vieira, o valor do montante será
+atualizado financeiramente, de acordo com o Índice Nacional de Preços ao Consumidor – INPC (IBGE), desde
+a data do seu vencimento até o dia do efetivo pagamento, bem como incidirá multa de 2% (dois por cento)
+sobre o valor da fatura e juros de mora de 0,033% (trinta e três milésimos por cento) ao dia de atraso.
+16.17. As empresas contratadas deverão emitir as notas fiscais, faturas ou recibos com observância às regras
+de retenção dispostas na Instrução Normativa RFB nº 1.234/2012, em especial às disposições que se referem
+às retenções na fonte de IR, sob pena de não aceitação por parte dos órgãos contratantes.
+17. RECUSA DA CONTRATAÇÃO
+17.1. Consideram-se motivos justificados para recusa da contratação:
+a) a alteração social, a modificação da finalidade ou da estrutura da empresa que prejudique as contratações
+decorrentes do registro;
+b) a ocorrência de caso fortuito ou força maior, regularmente comprovada, impeditiva da execução do objeto
+da licitação.
+c) a decretação de falência ou a instauração de insolvência civil, salvo se decorrente de procedimento
+fraudulento, devidamente comprovado;
+d) a dissolução da sociedade ou o falecimento do fornecedor;
+17.2. O Município, diante da recusa, apurará as razões do interessado no próprio processo que deu origem à
+contratação, de que poderá resultar a liberação do compromisso por ele assumido, ou a rejeição da recusa e
+consequente aplicação das penalidades cabíveis, previstas neste edital, sem embargo de lhe ser franqueado o
+contraditório e a ampla defesa.
+17.3. Na hipótese de ocorrência de caso fortuito ou de força maior que tenha o condão de motivar o atraso
+na entrega do objeto no prazo previsto neste Edital, deve (m), o (s) adjudicatário (s) submeter (em) os fatos,
+por escrito o Município, com as justificativas correspondentes, acompanhadas da comprovação devida, para
+análise e decisão, desde que dentro do prazo estabelecido para a entrega do material.
+17.4. A alegação de dificuldade logística para a entrega no Município não constitui motivo justificado para
+recusa ou desistência, uma vez que os locais, o prazo e as condições de entrega estão definidos neste Edital e
+no Termo de Referência e o frete integra o preço proposto.
+18. INEXECUÇÃO, EXTINÇÃO E/OU CANCELAMENTO DA ATA.
+18.1. A inexecução contratual ensejará a extinção do instrumento contratual e/ou o cancelamento da ata de
+registro de preços, nos termos da Capítulo VIII, da Lei n. 14.133/2021, nos seguintes modos:
+18.1.1. Determinada por ato unilateral e escrito da Administração exceto no caso de descumprimento
+decorrente de sua própria conduta;
+18.1.2. Consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de
+disputas, desde que haja interesse da Administração;
+18.1.3. Determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral,
+ou por decisão judicial.
+
+Página 14 de 32
+
+18.2. O descumprimento, por parte da DETENTORA DA ATA, de suas obrigações legais e/ou contratuais
+assegura a Prefeitura de Major Vieira o direito de extinguir o instrumento contratual e de cancelar a ata de
+registro de preços, mediante processo administrativo em que sejam assegurados o contraditório e a ampla
+defesa.
+18.3. O cancelamento unilateral, com fundamento no inciso I do art. 138 e art. 139 da Lei n. 14.133/2021,
+sujeitará a DETENTORA DA ATA à multa rescisória de até 10% (dez por cento) sobre o valor atualizado do item
+acerca do qual foi verificado o descumprimento por parte da DETENTORA DA ATA, independentemente de
+outras penalidades.
+18.4. Na aplicação das penalidades serão admitidos os recursos previstos em lei, observando-se o contraditório
+e a ampla defesa.
+18.5. No caso de desistência de fornecimento, ocorrerá o cancelamento da Ata de Registro de Preços,
+sujeitando-se a DETENTORA DA ATA às sanções administrativas pertinentes, com convocação dos
+fornecedores do cadastro de reserva, na ordem de classificação.
+18.6. Caracterizada a inexecução e constatado o prejuízo ao interesse público, a Prefeitura de Major Vieira
+poderá aplicar à DETENTORA DA ATA outras sanções e até mesmo iniciar o processo de extinção do
+instrumento contratual e de cancelamento da ata de registro de preços.
+18.7. O registro do fornecedor será cancelado quando:
+18.7.1. Descumprir as condições da ata de registro de preços;
+18.7.2. Não retirar a nota de empenho ou instrumento equivalente no prazo estabelecido pela Administração,
+sem justificativa aceitável;
+18.7.3. Não aceitar reduzir o preço de contrato decorrente da ata, na hipótese deste se tornar superior àqueles
+praticados no mercado; ou
+18.7.4. Sofrer as sanções previstas nos incisos III ou IV do caput do art. 156 da Lei nº 14.133, de 1º de abril de
+2021.
+18.8. O cancelamento de registros nas hipóteses previstas nos subitens 18.7.1 a 18.7.4 será formalizado por
+despacho fundamentado da autoridade competente, assegurados o contraditório e a ampla defesa.
+19. DA REVISÃO DE PREÇOS
+19.1. A ata não será objeto de acréscimo quantitativo. Os preços registrados poderão ser revistos, a
+qualquer tempo, na hipótese do art. 124, II, “d”, da Lei nº 14.133/2021, e reajustados nos termos do
+item 20.3.
+19.2. O pedido de revisão dos preços poderá ocorrer a qualquer tempo.
+19.3. O pedido, devidamente instruído com provas que evidenciem a necessidade da revisão de preço, deverá
+ser endereçado ao Gestor da Ata, com identificação do instrumento a que se refere.
+19.4. Quaisquer tributos ou encargos legais criados, alterados ou extintos, bem como a superveniência de
+disposições legais, quando ocorridas após a data de apresentação da proposta, de comprovada repercussão
+nos preços contratados, implicarão a revisão destes para mais ou menos, conforme o caso.
+19.5. Na hipótese de a DETENTORA DA ATA solicitar alteração de preço (s), terá que requerer justificadamente,
+apresentando documento (s) que comprove (m) sua procedência, tais como: lista de preços de fabricantes,
+matérias-primas, transporte, nota fiscal de compras ou documentos similares referentes à data da apresentação
+da proposta e à data em que ocorreu o desequilíbrio econômico-financeiro do pactuado.
+19.6. Somente será concedido reequilíbrio econômico-financeiro do preço registrado se configurada e
+comprovada a hipótese prevista no art.124, II, “d”, da Lei n. 14.133/2021.
+19.7. Não será apreciado o pedido de revisão de preços que não vier acompanhado de provas do desequilíbrio
+sofrido.
+19.8. Quando o preço registrado se tornar superior ao praticado no mercado, o gestor convocará a detentora
+para negociar sua redução; frustrada a negociação, o registro será cancelado e serão convocados os
+fornecedores do cadastro de reserva, na ordem de classificação.
+20. DA ATA DE REGISTRO DE PREÇOS
+
+Página 15 de 32
+
+20.1. O prazo de vigência da ata de registro de preços será de 01 (um) ano, contado de sua assinatura, e
+poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso, observados o valor
+estimado e sua eventual atualização nos termos do edital (art. 84 da Lei nº 14.133/2021).
+20.2. Os valores registrados serão fixos e irreajustáveis pelo período de 12 (doze) meses.
+20.3. Prorrogada a ata, os preços poderão ser reajustados pelo INPC/IBGE, com data-base na data do
+orçamento estimado, observado o interregno de 1 (um) ano (art. 25, § 7º, da Lei nº 14.133/2021).
+20.4. A prorrogação da ata não renova os quantitativos registrados, permanecendo apenas o saldo
+remanescente.
+20.5. É vedada a transferência total ou parcial para terceiros do objeto desta licitação.
+21. DA ALTERAÇÃO DO CONTRATO – AUMENTO E SUPRESSÃO
+21.1. Os contratos ou instrumentos equivalentes (nota de empenho) decorrentes da ata podem ser alterados
+nos casos previstos no art. 124 da Lei Federal n° 14.133 de 2021, desde que haja interesse da Administração,
+com a apresentação das devidas justificativas, vedado o acréscimo dos quantitativos registrados na ata.
+21.2. A empresa vencedora obriga-se a aceitar, nas mesmas condições contratuais, os acréscimos ou
+supressões até o limite de 25% (vinte e cinco por cento) do valor inicial do contrato, que, a critério da
+Administração, se façam necessários, ou a supressão além desse limite, mediante acordo entre as partes,
+conforme o artigo 125 da Lei n° 14.133 de 2021.
+21.3. Nenhum acréscimo ou supressão poderá exceder o limite estabelecido neste item, exceto as supressões
+resultantes de acordo entre as partes.
+22. DA FISCALIZAÇÃO DO OBJETO
+22.1. A gestão da ata será exercida pela servidora ALINE KRISAN, Secretária Municipal de Administração
+e Gestão, a ser designada por portaria específica, distinta da autoridade homologadora, observada a
+segregação de funções (arts. 5º, 7º e 117 da Lei nº 14.133/2021).
+22.2. Serão designados como fiscais da Ata, responsáveis pela fiscalização das entregas dos produtos objeto
+deste Edital, em cada secretaria e fundo, os servidores abaixo relacionados, a serem designados formalmente
+por portaria antes da emissão da primeira Solicitação de Fornecimento, informando ao gestor as ocorrências
+que possam prejudicar o bom andamento do contrato e ainda:
+SECRETARIA / FUNDO
+FISCAL
+Secretaria Municipal de Administração e Gestão
+Secretaria Municipal de Educação
+Secretaria Municipal de Obras e Viação
+Secretaria Municipal de Agricultura, Fomento
+Agropecuário e Meio Ambiente
+Fundo Municipal de Assistência Social
+Fundo Municipal de Saúde
+Fundação Municipal de Esportes
+
+ELISIANE SOARES FRAGOSO DE CARVALHO
+MARISA FERRAZ RIBEIRO
+ESTEFFANY BORECK
+ANA LETICIA WEIMER
+CAUAN FELIPE SOUPINSKI
+IVONETE MOREIRA LEITE
+ERITON JOSÉ BOSSE
+
+I - Acompanhamento da execução do objeto da presente contratação, informando ao gestor as ocorrências
+que possam prejudicar o bom andamento do contrato;
+II - Atestar, em documento hábil, o fornecimento e após conferência prévia do objeto contratado encaminhar
+os documentos pertinentes ao gestor para certificação;
+III - Confrontar os preços e quantidades constantes da nota fiscal com os estabelecidos no contrato;
+IV - Comunicar ao gestor eventuais atrasos nos prazos de entrega e/ou execução do objeto, bem como os
+pedidos de prorrogação, se for o caso;
+V - Conferir, no recebimento, o rótulo, o lacre, o prazo de validade dos produtos e do vasilhame e o
+recolhimento dos galões vazios na mesma quantidade dos galões cheios entregues;
+VI - Informar, em prazo hábil no caso de haver necessidade de acréscimos ou supressões no objeto do contrato
+ao gestor do contrato;
+
+Página 16 de 32
+
+22.2.1. Os suplentes indicados no Estudo Técnico Preliminar serão designados na mesma portaria e
+substituirão os respectivos fiscais em suas ausências e impedimentos, não figurando como signatários da Ata.
+22.3. A fiscalização de que trata esta cláusula não exclui nem reduz a responsabilidade da empresa vencedora
+do certame, pelos danos causados a Administração ou a terceiros, resultantes de ação ou omissão culposa ou
+dolosa de quaisquer de seus empregados ou prepostos.
+22.4. A ação ou omissão, total ou parcial, da fiscalização da Administração, não elide nem diminui a
+responsabilidade da empresa quanto ao cumprimento das obrigações pactuadas entre as partes,
+responsabilizando esta quanto a quaisquer irregularidades resultantes de imperfeições técnicas, emprego de
+material inadequado ou de qualidade inferior, que não implicarão corresponsabilidade da Administração ou
+do servidor designado para a fiscalização;
+22.5. À Administração não caberá qualquer ônus pela rejeição dos produtos considerados inadequados.
+22.6. Ao preposto da empresa vencedora competirá, entre outras atribuições:
+- Representar os interesses da empresa perante a Administração;
+- Realizar os procedimentos administrativos junto a Administração;
+- Manter a Administração informada sobre o andamento e a qualidade dos produtos fornecidos;
+- Comunicar eventuais irregularidades de caráter urgente, por escrito, ao fiscal do contrato com os
+esclarecimentos julgados necessários.
+23. DAS PENALIDADES E MULTAS
+23.1. Comete infração administrativa, nos termos do art. 155 da Lei nº 14.133/2021, o licitante ou a detentora
+da ata que:
+I – Der causa à inexecução parcial do contrato;
+II – Der causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos
+serviços públicos ou ao interesse coletivo;
+III – Der causa à inexecução total do contrato;
+IV – Deixar de entregar a documentação exigida para o certame;
+V – Não mantiver a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+VI – Não celebrar o contrato, não assinar a ata de registro de preços ou não entregar a documentação exigida
+para a contratação, quando convocado dentro do prazo de validade de sua proposta;
+VII – Ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+VIII – Apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante
+a licitação ou a execução do contrato;
+IX – Fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+X – Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+XI – Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+XII – Praticar ato lesivo previsto no art. 5º da Lei nº 12.846/2013.
+23.2. Pela inexecução total ou parcial do fornecimento, a Administração pode aplicar à CONTRATADA as
+seguintes sanções:
+23.2.1. Advertência, aplicada exclusivamente pela infração do inciso I do subitem 23.1, quando não se justificar
+a imposição de penalidade mais grave (art. 156, § 2º, da Lei nº 14.133/2021);
+23.2.2. Multa moratória de 1% (um por cento) por dia de atraso injustificado sobre o valor da parcela
+inadimplida, até o limite de 30 (trinta) dias;
+23.2.3. Multa compensatória de 10% (dez por cento) sobre o valor total do fornecimento, no caso de
+inexecução total do objeto;
+23.2.4. Em caso de inexecução parcial, a multa compensatória, no mesmo percentual do subitem acima, será
+aplicada de forma proporcional à obrigação inadimplida;
+23.2.5. Impedimento de licitar e contratar no âmbito do Município de Major Vieira, por até 3 (três) anos,
+aplicável às infrações do art. 155, II a VII, da Lei nº 14.133/2021, quando não se justificar penalidade
+mais grave (art. 156, § 4º).
+23.2.6. A multa não poderá ser inferior a 0,5% (cinco décimos por cento) nem superior a 30% (trinta por cento)
+do valor do contrato (art. 156, § 3º, da Lei nº 14.133/2021);
+
+Página 17 de 32
+
+23.2.7. Declaração de inidoneidade para licitar ou contratar no âmbito da Administração Pública direta e
+indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) e máximo de 6 (seis) anos (art. 156, IV e
+§ 5º, da Lei nº 14.133/2021), admitida a reabilitação nos termos do art. 163;
+23.3. As sanções previstas nos subitens 23.2.1, 23.2.5 e 23.2.7 poderão ser aplicadas à CONTRATADA
+cumulativamente com as de multa, descontando-a dos pagamentos a serem efetuados (art. 156, § 7º, da Lei
+nº 14.133/2021).
+23.4. Também ficam sujeitas às penalidades, as empresas ou profissionais que:
+23.4.1. Tenham sofrido condenação definitiva por praticar, por meio dolosos, fraude fiscal no recolhimento de
+quaisquer tributos;
+23.4.2. Tenham praticado atos ilícitos visando a frustrar os objetivos da licitação;
+23.4.3. Demonstrem não possuir idoneidade para contratar com a Administração em virtude de atos ilícitos
+praticados.
+23.5. A aplicação de qualquer das penalidades previstas realizar-se-á em processo administrativo que
+assegurará o contraditório e a ampla defesa à Contratada. As sanções de impedimento e de
+inidoneidade dependerão de processo de responsabilização conduzido por comissão de 2 (dois) ou mais
+servidores estáveis, com prazo de defesa de 15 (quinze) dias úteis (art. 158 da Lei nº 14.133/2021),
+aplicando-se subsidiariamente a Lei nº 9.784, de 1999.
+23.6. As multas devidas e/ou prejuízos causados à Contratante serão deduzidos dos valores a serem pagos,
+ou recolhidos em favor do Município de Major Vieira, ou ainda, quando for o caso, serão inscritos na Dívida
+Ativa do Município e cobrados judicialmente.
+23.7. Caso o valor da multa não seja suficiente para cobrir os prejuízos causados pela conduta do licitante, o
+Município poderá cobrar o valor remanescente judicialmente, conforme artigo 419 do Código Civil.
+23.8. A autoridade competente, na aplicação das sanções, levará em consideração a gravidade da conduta do
+infrator, o caráter educativo da pena, bem como o dano causado à Administração, observado o princípio da
+proporcionalidade. Se, durante o processo de aplicação de penalidade, se houver indícios de prática de infração
+administrativa tipificada pela Lei nº 12.846, de 1º de agosto de 2013, como ato lesivo à administração pública
+nacional ou estrangeira, cópias dos processos administrativos necessários à apuração da responsabilidade da
+empresa deverão ser remetidas à autoridade competente, com despacho fundamentado, para ciência e decisão
+sobre a eventual instauração de investigação preliminar ou Processo Administrativo de Responsabilização –
+PAR.
+23.9. A apuração e o julgamento das demais infrações administrativas não consideradas como ato lesivo à
+Administração Pública nacional ou estrangeira nos termos da Lei nº 12.846, de 1º de agosto de 2013, seguirão
+seu rito normal na unidade administrativa.
+23.10. As sanções aplicadas serão registradas no Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS)
+e no Cadastro Nacional de Empresas Punidas (CNEP), no prazo de 15 (quinze) dias úteis contados da aplicação
+(art. 161 da Lei nº 14.133/2021), bem como no cadastro de fornecedores do Município, com publicação no
+Diário Oficial dos Municípios de Santa Catarina (art. 43, parágrafo único, do Decreto Municipal nº 3.078/2024).
+24. DA REVOGAÇÃO E ANULAÇÃO
+24.1. Fica assegurado ao Município de Major Vieira o direito de revogar a licitação por razões de interesse
+público decorrentes de fato superveniente devidamente comprovado, ou anulá-la em virtude de vício
+insanável.
+24.2. A declaração de nulidade de algum ato do procedimento somente resultará na nulidade dos atos que
+diretamente dele dependam.
+24.3. Quando da declaração de nulidade de algum ato do procedimento, a autoridade competente indicará
+expressamente os atos a que ela se estende.
+24.4. Nenhum ato será declarado nulo se do vício não resultar prejuízo ao interesse público ou aos demais
+interessados.
+24.5. A revogação ou anulação será precedida de manifestação dos interessados, assegurados o contraditório
+e a ampla defesa (art. 71, § 3º, da Lei nº 14.133/2021), e formalizada mediante parecer escrito e devidamente
+fundamentado.
+24.6. A autoridade competente para anular ou revogar a licitação é a Prefeita Municipal de Major Vieira.
+
+Página 18 de 32
+
+25. RECURSOS ORÇAMENTÁRIOS / PREÇO MÁXIMO
+25.1 O valor total estimado desta licitação é de R$ 55.889,00 (cinquenta e cinco mil, oitocentos e oitenta
+e nove reais), que correrá pela dotação orçamentária própria do exercício em que ocorrer cada aquisição,
+sendo a disponibilidade orçamentária verificada previamente a cada Solicitação de Fornecimento e empenho,
+uma vez que a existência de preços registrados não obriga a Administração a contratar (art. 83 da Lei nº
+14.133/2021), conforme segue:
+02.01 – Governo Municipal - 2002 – Manut. do Gabinete do Prefeito - 339000 – Aplicações Diretas
+03.01 – Sec. Mun. de Administração e Gestão - 2003 – Manut. da Sec. Mun. de Adm. - 339000 – Aplicações Diretas
+04.01 – Sec. Mun. de Educação - 2005 – Manut. da Secretaria de Educação - 339000 – Aplicações Diretas
+04.01 – Sec. Mun. de Educação - 2006 – Manut. e Desenv. do Ensino Fundamental - 339000 – Aplicações Diretas
+04.01 – Sec. Mun. de Educação - 2009 – Manut. e Desenv. do Ensino Infantil - 339000 – Aplicações Diretas
+05.01 – Sec. Mun. Viação e Obras - 2017 – Man. da Secretaria Municipal de Obras e Serviços - 339000 – Aplicações
+Diretas
+06.01 – Sec. Mun. de Agricultura, Fomento Agrop. e Meio Ambiente - 2013 – Manut. Sec. Mun. Agric., Fomento
+Agrop. e Meio Ambiente - 339000 – Aplicações Diretas
+17.01 – Fundo Municipal de Saúde - 2023 – Man. do Fundo Municipal de Saúde - 339000 – Aplicações Diretas
+17.01 – Fundo Municipal de Saúde - 2024 – Ações de Atenção Básica - 339000 – Aplicações Diretas
+14.01 – Fundo Municipal de Assistência Social - 2029 – Manut. e Ações do Fundo Municipal de Assistência Social
+- 339000 – Aplicações Diretas
+14.01 – Fundo Municipal de Assistência Social - 2047 – Manutenção do CRAS - 339000 – Aplicações Diretas
+Fundação Municipal de Esportes - 339000 – Aplicações Diretas
+25.2. O prazo de vigência da ata de registro de preços será de 01 (um) ano e poderá ser prorrogado, por igual
+período, desde que comprovado o preço vantajoso, observados o valor estimado e sua eventual atualização
+nos termos do edital.
+26. DA FRAUDE E DA CORRUPÇÃO
+26.1. As partes declaram conhecer as normas de prevenção à corrupção previstas na legislação brasileira,
+dentre elas, a Lei de Improbidade Administrativa (Lei Federal nº 8.429/1992), a Lei Federal nº 12.846/2013 e
+seus regulamentos, se comprometem que para a execução deste contrato nenhuma das partes poderá
+oferecer, dar ou se comprometer a dar, a quem quer que seja, aceitar ou se comprometer a aceitar, de quem
+quer que seja, tanto por conta própria quanto por intermédio de outrem, qualquer pagamento, doação,
+compensação, vantagens financeiras ou benefícios indevidos de qualquer espécie, de modo fraudulento que
+constituam prática ilegal ou de corrupção, bem como de manipular ou fraudar o equilíbrio econômico
+financeiro do presente contrato, seja de forma direta ou indireta quanto ao objeto deste contrato, devendo
+garantir, ainda que seus prepostos, administradores e colaboradores ajam da mesma forma.
+27. DAS DISPOSIÇÕES GERAIS
+27.1. Será divulgada ata da sessão pública no sistema eletrônico.
+27.2. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do certame
+na data marcada, a sessão será automaticamente transferida para o primeiro dia útil subsequente, no mesmo
+horário anteriormente estabelecido, desde que não haja comunicação em contrário, pelo Pregoeiro.
+27.3. Todas as referências de tempo no Edital, no aviso e durante a sessão pública observarão o horário de
+Brasília - DF.
+27.4. A homologação do resultado desta licitação não implicará direito à contratação.
+27.5. As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da disputa
+entre os interessados, desde que não comprometam o interesse da Administração, o princípio da isonomia, a
+finalidade e a segurança da contratação.
+
+Página 19 de 32
+
+27.6. Os licitantes assumem todos os custos de preparação e apresentação de suas propostas e a
+Administração não será, em nenhum caso, responsável por esses custos, independentemente da condução ou
+do resultado do processo licitatório.
+27.7. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia do início e incluirse-á o do vencimento. Só se iniciam e vencem os prazos em dias de expediente na Administração.
+27.8. O desatendimento de exigências formais não essenciais não importará o afastamento do licitante, desde
+que seja possível o aproveitamento do ato, observados os princípios da isonomia e do interesse público.
+27.9. Em caso de divergência entre disposições deste Edital e de seus anexos ou demais peças que compõem
+o processo, prevalecerá as deste Edital.
+27.10. O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de Contratações Públicas (PNCP)
+e endereço eletrônico https://www.majorvieira.sc.gov.br e/ou no Diário Oficial dos Municípios de Santa
+Catarina no endereço eletrônico: www.diariomunicipal.sc.gov.br.
+27.11. ANEXOS
+27.11.1. São partes integrantes deste Edital:
+Anexo I – Termo de Referência;
+Anexo II – Modelo de Apresentação de Propostas;
+Anexo III – Modelo Declaração Unificada;
+Anexo IV – Modelo Declaração Tratamento Diferenciado Lei 123/2006;
+Anexo V – Minuta da Ata de Registro de Preços.
+28. DO FORO
+28.1. As questões decorrentes da execução deste instrumento, que não possam ser dirimidas
+administrativamente, serão processadas e julgadas pela Justiça, no foro competente da Comarca de Canoinhas.
+Major Vieira, 15 de dezembro de 2026.
+ALINE DAIANE RUTHES
+IARENHUK DA
+SILVA:00391205978
+
+Assinado de forma digital por
+ALINE DAIANE RUTHES IARENHUK
+DA SILVA:00391205978
+Dados: 2026.12.15 11:38:10 -03'00'
+
+_____________________________________________________
+ALINE DAIANE RUTHES IARENHUK DA SILVA
+Prefeita Municipal
+
+Página 20 de 32
+
+PREGÃO ELETRÔNICO N° 050/2026
+ANEXO I
+TERMO DE REFERÊNCIA
+1. OBJETO:
+1.1. O presente Termo de Referência tem por objetivo definir o conjunto de elementos que norteiam o
+REGISTRO DE PREÇOS PARA AQUISIÇÃO PARCELADA DE ÁGUA MINERAL (GALÃO DE 20 LITROS COM
+TROCA DO CASCO, COPO DE 200 ML E GARRAFAS DE 500 ML COM E SEM GÁS) DESTINADA AO
+ATENDIMENTO DAS SECRETARIAS E FUNDOS DO MUNICÍPIO DE MAJOR VIEIRA/SC.
+2. JUSTIFICATIVA DA NECESSIDADE DA CONTRATAÇÃO
+2.1. A presente contratação justifica-se pela necessidade de garantir o fornecimento contínuo de água mineral
+potável aos servidores e ao público atendido nas unidades administrativas, escolas, unidades de saúde, centros
+de assistência social e demais repartições das Secretarias e Fundos do Município de Major Vieira. O galão de
+20 litros abastece os bebedouros das unidades; os copos de 200 ml e as garrafas de 500 ml atendem reuniões,
+eventos oficiais, capacitações, atividades externas e situações em que não há bebedouro disponível. A falta do
+produto compromete o bem-estar e a saúde de servidores e usuários dos serviços públicos e o regular
+funcionamento das unidades, especialmente nos meses de calor.
+2.2. A adoção do Sistema de Registro de Preços é adequada porque a demanda é frequente e de quantitativa
+variável ao longo do ano, permitindo aquisições parceladas conforme a necessidade de cada secretaria, sem
+obrigação de aquisição do quantitativo total e sem formação de estoques, nos termos do art. 82 e seguintes
+da Lei nº 14.133/2021, em observância aos princípios do planejamento, da eficiência e da economicidade (art.
+5º).
+2.3. Situação das atas anteriores (PE nº 059/2025 – Processo Administrativo nº 095/2025): a Ata nº 121/2025
+(fardos de 500 ml, NSC Comércio de Alimentos Ltda) será cancelada em razão do pedido de desistência da
+detentora, que alegou inviabilidade logística para as entregas, com juntada aos autos do pedido da empresa
+e do ato de cancelamento antes da assinatura da nova ata; o copo de 200 ml restou deserto, sem nenhum
+fornecedor interessado; e a Ata nº 120/2025 (galão de 20 litros, Augustin Comércio de Gás Ltda), embora
+prorrogada, não terá saldo suficiente para o exercício de 2027, pois a prorrogação não renova o quantitativo
+registrado. Enquanto houver saldo na Ata nº 120/2025, os galões serão adquiridos prioritariamente por ela,
+utilizando-se a nova ata somente após o seu esgotamento ou o término de sua vigência, certificado pelo gestor
+nos autos, de modo a não haver aquisição em duplicidade.
+2.4. O objeto é parcelado em 4 (quatro) itens, com julgamento por menor preço por item, por se tratar de
+produtos divisíveis, de ampla oferta no mercado, que podem ser fornecidos por empresas diferentes sem
+prejuízo ao conjunto (art. 40, V, “b”, e § 2º, e art. 47, II, da Lei nº 14.133/2021).
+3. DESCRIÇÃO DO OBJETO
+ITEM
+
+1
+
+2
+
+DESCRIÇÃO
+ÁGUA MINERAL NATURAL SEM
+GÁS – GALÃO DE 20 LITROS,
+COM
+SUBSTITUIÇÃO
+DO
+CASCO (TROCA DO GALÃO
+VAZIO POR GALÃO CHEIO),
+VASILHAME RETORNÁVEL NÃO
+INCLUSO.
+ÁGUA MINERAL NATURAL SEM
+GÁS – COPO DE 200 ML,
+EMBALAGEM PRIMÁRIA COPO
+
+UNIDADE
+
+QUANTIDADE
+
+PREÇO
+UNIT/R$
+
+PREÇO
+TOTAL/R$
+
+UND
+
+2.500
+
+R$ 16,33
+
+R$ 40.825,00
+
+CAIXA C/ 48
+UNID.
+
+150
+
+R$ 29,92
+
+R$ 4.488,00
+
+Página 21 de 32
+
+3
+
+4
+
+DE POLIETILENO LACRADO
+COM TAMPA ALUMINIZADA.
+ÁGUA MINERAL COM GÁS,
+GARRAFA DE 500 ML, FARDO
+CONTENDO 12 UNIDADES.
+ÁGUA MINERAL NATURAL SEM
+GÁS, GARRAFA DE 500 ML,
+FARDO
+CONTENDO
+12
+UNIDADES.
+
+FARDO C/ 12
+UNID.
+
+400
+
+R$ 13,05
+
+R$ 5.220,00
+
+FARDO C/ 12
+UNID.
+
+400
+
+R$ 13,39
+
+R$ 5.356,00
+
+VALOR TOTAL ESTIMADO: R$ 55.889,00 (cinquenta e cinco mil, oitocentos e oitenta e nove reais)
+3.1. Os valores unitários estimados correspondem à média aritmética de 3 (três) referências de preços
+homologados em pregões eletrônicos de órgãos de Santa Catarina, obtidas no Portal Nacional de Contratações
+Públicas (PNCP), com data-base de 12/11/2026, conforme mapa de preços juntado aos autos (art. 23, § 1º, I e
+II, da Lei nº 14.133/2021), e constituem os valores máximos aceitáveis.
+4. DA FORMA E PRAZO DE FORNECIMENTO.
+4.1. Os quantitativos são estimados, não estando o Município de Major Vieira obrigado a retirada total da
+quantidade;
+4.2. O objeto deverá ser entregue pela licitante vencedora no prazo máximo de 2 (dois) dias úteis,
+contados do recebimento da Solicitação de Fornecimento (SF) e da Nota de Empenho pela fornecedora,
+conforme a necessidade da Secretaria ou Fundo solicitante.
+4.2.1. As entregas serão realizadas no endereço da unidade indicada na Solicitação de Fornecimento
+emitida por cada secretaria ou fundo, no perímetro urbano e no interior do Município de Major
+Vieira/SC, em dias úteis, das 8h às 11h30 e das 13h às 17h, sem custo adicional de frete, carga ou
+descarga.
+4.2.2. No item 1, o fornecimento ocorre no sistema de troca: a fornecedora entrega o galão cheio e recolhe,
+no ato de cada entrega, os galões vazios na mesma quantidade dos galões cheios entregues, pagando o
+Município somente a água, sem aquisição de vasilhame.
+4.3. Os produtos deverão atender à legislação sanitária aplicável a águas minerais e embaladas, em especial a
+RDC ANVISA nº 717/2022, e apresentar rótulo com nome da fonte, número de registro/concessão de lavra
+junto à Agência Nacional de Mineração (ANM), composição química, data de envase e prazo de validade.
+4.3.1. No momento da entrega, os produtos deverão ter, no mínimo, 2/3 (dois terços) do prazo de validade
+remanescente; os galões de 20 litros deverão estar dentro do prazo de validade do vasilhame (máximo de 3
+anos de fabricação), lacrados, limpos e sem amassados, rachaduras ou sinais de violação.
+4.3.2. A fornecedora deverá apresentar, quando solicitado pela fiscalização ou pelo gestor, laudo de análise
+físico-química e microbiológica da água fornecida, emitido há no máximo 12 (doze) meses, podendo ser
+exigida nova análise em caso de suspeita sobre a qualidade do produto.
+4.4. O produto poderá ser rejeitado, no todo ou em parte, quando em desacordo com as especificações
+constantes neste Termo de Referência e na proposta, devendo ser substituído no prazo de 24 (vinte e quatro)
+horas, a contar da notificação da contratada, as suas custas, sem prejuízo da aplicação das penalidades.
+4.5. Constatadas irregularidades no objeto, esta Municipalidade, sem prejuízo das penalidades cabíveis,
+poderá:
+a) rejeitá-lo no todo ou em parte se não corresponder às especificações deste Termo de Referência,
+determinando sua substituição;
+b) determinar sua complementação se houver diferença de quantidades ou de partes.
+4.6. As irregularidades deverão ser sanadas no prazo do subitem 4.4, mantido o preço inicialmente ofertado.
+4.7. Caso a licitante se recuse a entregar o bem proposto ou venha a fazê-lo fora das orientações ou
+especificação, a contratante poderá convocar os demais licitantes do cadastro de reserva, na ordem de
+
+Página 22 de 32
+
+classificação, ficando a fornecedora sujeita às penalidades previstas no art. 156 da Lei Federal n. 14.133 de
+2021, após regular processo administrativo.
+4.8. O objeto será recebido provisoriamente no ato da entrega e definitivamente em até 2 (dois) dias
+úteis após a entrega, mediante conferência das quantidades e verificação da conformidade dos produtos
+com as especificações exigidas, por termo detalhado (art. 140, II, da Lei nº 14.133/2021).
+5. DAS OBRIGAÇÕES DA CONTRATADA E CONTRATANTE.
+5.1. DA CONTRATADA:
+5.1.1. A Contratada deve cumprir todas as obrigações constantes no Edital, seus anexos e sua proposta,
+assumindo como exclusivamente seus os riscos e as despesas decorrentes da boa e perfeita execução do objeto
+e, ainda:
+5.1.1.1. A Contratada deverá efetuar a entrega dos produtos, em perfeitas condições, conforme especificações,
+prazo e local constantes no Edital e seus anexos, acompanhado da respectiva nota fiscal, na qual constarão as
+indicações referentes aos produtos, número da SF e número do empenho;
+5.1.1.2. Substituir, às suas exclusivas expensas e responsabilidades, no todo ou em parte, o objeto contratado,
+se forem verificados vícios, defeitos ou incorreções, resultantes da qualidade dos produtos no prazo máximo
+de 24 (vinte e quatro) horas;
+5.1.1.3. A Contratada deverá comunicar à Contratante, antes do vencimento do prazo de entrega, os motivos
+que impossibilitem o cumprimento do prazo previsto, com a devida comprovação;
+5.1.1.4. A Contratada deverá manter, durante toda a execução do contrato, em compatibilidade com as
+obrigações assumidas, todas as condições de habilitação e qualificação exigidas na licitação, devendo
+comunicar ao Município de Major Vieira/SC, imediatamente, qualquer alteração que possa comprometer a
+manutenção do contrato;
+5.1.1.5. Deverá entregar, durante a vigência do contrato ou instrumento equivalente, a mesma marca e fonte
+dos produtos apresentados em sua proposta;
+5.1.1.6. O Município de Major Vieira não aceitará, sob nenhum pretexto, a transferência de responsabilidade
+da CONTRATADA para outras entidades, sejam fabricantes, fornecedores ou quaisquer outros;
+5.1.1.7. No item 1, recolher os galões vazios no ato de cada entrega, na mesma quantidade dos galões cheios
+entregues, responsabilizando-se pela higienização e reutilização do vasilhame retornável.
+5.2. DO CONTRATANTE:
+5.2.1. Receber o objeto no prazo e condições estabelecidas no Edital e seus anexos;
+5.2.2. Verificar minuciosamente, no prazo fixado, a conformidade dos bens recebidos provisoriamente com as
+especificações constantes no Edital e da proposta, para fins de aceitação e recebimento definitivo;
+5.2.3. Comunicar a Contratada, por escrito, sobre imperfeições, falhas ou irregularidades verificadas no objeto
+fornecido, para que seja substituído, reparado ou corrigido;
+5.2.4. Acompanhar e fiscalizar o cumprimento das obrigações da Contratada, através de servidor especialmente
+designado;
+5.2.5. Efetuar o pagamento à Contratada no valor correspondente ao fornecimento do objeto, no prazo e
+forma estabelecidos no Edital e seus anexos;
+5.2.6. Disponibilizar os galões vazios para recolhimento no ato de cada entrega e destinar os resíduos plásticos
+(copos e garrafas) à coleta seletiva, conforme a Lei nº 12.305/2010.
+5.2.7. A administração do Município de Major Vieira não responderá por quaisquer compromissos assumidos
+pela Contratada com terceiros, ainda que vinculados à execução do presente objeto, bem como por qualquer
+dano causado a terceiros em decorrência de ato da Contratada, de seus empregados, prepostos ou
+subordinados.
+6. DAS DISPOSIÇÕES FINAIS
+6.1. As empresas/licitantes deverão examinar cuidadosamente o presente Edital e seus Anexos, antes da
+apresentação da proposta de preços, pois alegações de desconhecimento das disposições contidas nos
+aludidos documentos não serão aceitas como razões válidas para justificar quaisquer erros ou divergências
+severas encontradas em seus documentos de Habilitação ou na correspondente Proposta de Preços.
+
+Página 23 de 32
+
+6.2. O Pregoeiro solicita a leitura do Edital e seus Anexos na íntegra, pois quaisquer alegações de
+desconhecimento posterior não serão consideradas.
+6.3. Dúvidas na interpretação deste TERMO DE REFERÊNCIA e demais esclarecimentos poderão ser esclarecidas
+pelo correio eletrônico licitacao.majorvieira@yahoo.com.br.
+6.4. Os esclarecimentos de dúvidas e decisões de recursos e/ou impugnações a respeito de condições do edital
+e de outros assuntos relacionados a presente licitação estão disponíveis, no Portal Nacional de Contratações
+Públicas (PNCP) e, no endereço http://www.majorvieira.sc.gov.br, ficando as licitantes obrigadas a acessá‐los
+para a obtenção das informações prestadas pelo Pregoeiro.
+Major Vieira/SC, 15 de dezembro de 2026.
+ALINE DAIANE RUTHES
+IARENHUK DA
+SILVA:00391205978
+
+Assinado de forma digital por ALINE
+DAIANE RUTHES IARENHUK DA
+SILVA:00391205978
+Dados: 2026.12.15 11:38:33 -03'00'
+
+_________________________________________________
+ALINE DAIANE RUTHES IARENHUK DA SILVA
+Prefeita Municipal
+
+Página 24 de 32
+
+PREGÃO ELETRÔNICO N° 050/2026
+ANEXO II
+MODELO DE APRESENTAÇÃO DE PROPOSTA
+Ao Município de Major Vieira/SC
+PROCESSO Nº 092/2026 - PREGÃO ELETRÔNICO Nº 050/2026
+Objeto: REGISTRO DE PREÇOS PARA AQUISIÇÃO PARCELADA DE ÁGUA MINERAL (GALÃO DE 20 LITROS
+COM TROCA DO CASCO, COPO DE 200 ML E GARRAFAS DE 500 ML COM E SEM GÁS) DESTINADA AO
+ATENDIMENTO DAS SECRETARIAS E FUNDOS DO MUNICÍPIO DE MAJOR VIEIRA/SC.
+Nome/Razão:
+Endereço:
+
+Bairro:
+
+CEP:
+
+CNPJ:
+
+Fone/Fax:
+
+Email:
+
+Banco:
+
+Agencia:
+
+c/c:
+
+Responsável:
+
+Item
+
+ESPECIFICAÇÃO
+
+CPF:
+Marca /
+Fonte
+
+Qtde.
+
+Unidade/
+embalagem
+
+Vl. Unit.
+
+Vl. Total
+
+1
+...
+TOTAL DA PROPOSTA R$.......(....)
+Nota: Quando a marca do produto identificar o Licitante, poderá o mesmo usar a indicação de: “Marca Própria”
+DECLARAMOS:
+1. Que o prazo de validade da proposta é de 60 (sessenta) dias a contar da entrega da mesma;
+2. Forma de pagamento conforme Edital;
+3. Que conhecemos e aceitamos todas as condições estipuladas no Edital de Pregão Eletrônico N.º 050/2026
+em especial ao ANEXO I;
+4. Que no preço proposto estão inclusas todas as despesas que influam nos custos, tais como: transporte, frete
+(CIF), carga e descarga nos locais indicados pelas secretarias e fundos, tributos (impostos, taxas, contribuições
+fiscais, sindicais, lucros e para fiscais), serviços, salários, obrigações sociais, trabalhistas, fiscais, encargos
+comerciais ou de qualquer natureza, seguro, garantia e todos os demais ônus necessários a perfeita satisfação
+do objeto deste Edital e ANEXO I - TERMO DE REFERÊNCIA;
+5. Que está plenamente ciente do teor e da extensão destas declarações aqui constantes e que detém plenos
+poderes e informações reais para firmá-la, e caso nos seja adjudicado o objeto da presente licitação, nos
+comprometemos a assinar a Ata de Registro de Preços no prazo determinado no documento de convocação,
+indicando para esse fim o Sr(a). _____________________, ocupante do cargo de _________________; CPF nº
+____________________, residente___________________________ como representante legal desta empresa.
+LOCAL E DATA: ________________________________________________
+Atenciosamente, Representante legal da Empresa / Nome e assinatura / Carimbo
+
+Página 25 de 32
+
+PREGÃO ELETRÔNICO N° 050/2026
+ANEXO III
+MODELO DE DECLARAÇÃO UNIFICADA
+Ao pregoeiro e equipe de apoio
+Município de Major Vieira, Estado de Santa Catarina
+PREGÃO ELETRÔNICO Nº 050/2026
+Pelo presente instrumento, a empresa xxxxxxxxxxxxxxxxxxx, CNPJ nº xxxxxxxxxxxxxxxxxxxx, com sede na
+xxxxxxxxxxxxxxxxxxxxxxx, através de seu representante legal infra-assinado, que:
+1. Declaramos, para os fins do disposto no inciso VI do art. 68 da Lei n.º 14.133/21, que não empregamos
+menores de 18 (dezoito) anos em trabalho noturno, perigoso ou insalubre e não empregamos menores de 16
+(dezesseis) anos. Ressalva ainda, que, caso empregue menores na condição de aprendiz (a partir de 14 anos,
+deverá informar tal situação no mesmo documento).
+2. Declaramos, sob as penas da lei, que a empresa não foi declarada inidônea para licitar ou contratar com a
+Administração Pública e que até a presente data inexistem fatos impeditivos para sua habilitação no presente
+processo, ciente da obrigatoriedade de declarar ocorrências posteriores.
+3. Declaramos para todos os fins de direito, que conhecemos as especificações do objeto e os termos
+constantes neste Edital e seu (s) ANEXOS, e que, concordamos com todos os termos constantes no mesmo e
+ainda, que possuímos todas as condições para atender e cumprir todas as exigências de fornecimento ali
+contidas, inclusive com relação a documentação, que está sendo apresentada para fins de habilitação.
+4. Declaramos não possuir vínculo técnico, comercial, econômico, financeiro, trabalhista ou civil com dirigente
+do órgão ou com agente público que atue na licitação, na fiscalização ou na gestão do contrato, nem ser seu
+cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau (arts. 9º, § 1º, e
+14, IV, da Lei nº 14.133/2021).
+5. Declaramos cumprir as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, previstas em lei e em outras normas específicas (art. 63, IV, da Lei nº 14.133/2021).
+6. Declaramos para os devidos fins de direito, na qualidade de Proponente dos procedimentos licitatórios,
+instaurados por este Município, que o (a) responsável legal da empresa é o (a) Sr. (a) xxxxxxxxxxxxxxxxxxxxxx,
+Portador (a) do RG sob nº xxxxxxxxxxx e CPF nº xxxxxxxxxxxxxx, cuja função/cargo é xxxxxxxxxxxxxxxxxxx (sócio
+administrador/procurador/diretor/etc), responsável pela assinatura da Ata de Registro de Preços/contrato.
+7. Declaramos que a proposta econômica compreende a integralidade dos custos para atendimento dos
+direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas
+convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega da
+proposta (art. 63, § 1º, da Lei nº 14.133/2021).
+.............................................................................., ........, ................................... de 2026.
+Assinatura do Responsável pela Empresa (Nome Legível/Cargo)
+
+Página 26 de 32
+
+PREGÃO ELETRÔNICO N° 050/2026
+ANEXO IV
+DECLARAÇÃO TRATAMENTO DIFERENCIADO LEI 123/2006.
+Ao pregoeiro e equipe de apoio
+Município de Major Vieira, Estado de Santa Catarina
+PREGÃO ELETRÔNICO Nº 050/2026
+A empresa ___________________________________, inscrita no CNPJ sob o nº _______________, por intermédio de seu
+representante legal, o (a) Sr. (a.) ______________________, portador (a) da Carteira de Identidade nº _______________,
+do CPF nº _______________, DECLARA, para fins do disposto no edital supracitado, sob as sanções administrativas
+cabíveis e sob as penas da lei, que esta empresa, na presente data, é considerada:
+( ) MICROEMPRESA, conforme inciso I do art. 3º da Lei Complementar nº 123, de 14/12/2006.
+( ) EMPRESA DE PEQUENO PORTE, conforme inciso II do art. 3º da Lei Complementar nº 123, de 14/12/2006.
+( ) MICROEMPREENDEDOR INDIVIDUAL, conforme art. 1º do Decreto nº 8.538/2015.
+Declara também que, no ano-calendário de realização da licitação, ainda não celebrou contratos com a
+Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para fins de
+enquadramento como empresa de pequeno porte.
+Afirma ainda que quer participar da referida licitação com tratamento diferenciado, conforme previsto na Lei
+Complementar 123/2006 e que a empresa está excluída das vedações constantes do § 4º do art. 3º da Lei
+Complementar nº 123, de 14 de dezembro de 2006.
+............................................................................
+Local e data.
+NOME E CPF DO DECLARANTE
+...........................................................................................................
+(Assinatura do representante legal)
+
+Página 27 de 32
+
+PREGÃO ELETRÔNICO N° 050/2026
+ANEXO V
+MINUTA ATA DE REGISTRO DE PREÇOS N°___/___
+Aos xx dias do mês de xxxxxxxxxx do ano de 2026, compareceram, de um lado O MUNICÍPIO DE MAJOR VIEIRA,
+ESTADO DE SANTA CATARINA, Pessoa Jurídica de Direito Público, inscrita no CNPJ Sob n.º 83.102.392/000127, com sede na Travessa Otacílio Florentino de Souza, 210, Centro, neste ato representada pela Prefeita
+Municipal, Sra. ALINE DAIANE RUTHES IARENHUK DA SILVA, brasileira, residente e domiciliada no município
+de Major Vieira/SC, portadora do CPF n.º 003.912.059-78 e RG n.º 3.753.928 SSP/SC, no final assinada,
+doravante denominada ADMINISTRAÇÃO, e a EMPRESA: ..................................................... Inscrita no Cadastro
+Nacional da pessoa Jurídica CNPJ sob o nº ..............................., com sede na cidade de ...................................., Estado
+de (o) ....................., à (Rua, Avenida) ........................................., nº ....................., representada neste ato pelo (a) Senhor
+(a) ............, CPF nº ..............................., doravante denominadas DETENTORAS DA ATA, que firmam a presente ATA
+DE REGISTRO DE PREÇOS de acordo com o resultado do julgamento da licitação na modalidade PREGÃO
+ELETRONICO nº. 050/2026, que selecionou a proposta mais vantajosa para a Administração Pública. Nos termos
+da Lei 14.133/2021 e Decreto Municipal Nº 3078 de 08 de março de 2024, e ainda, do edital do Pregão
+Eletrônico em epígrafe e da legislação aplicável, ao Registro de Preço referente ao item abaixo discriminado,
+com seu respectivo preço unitário.
+1. DO OBJETO
+1.1. A presente ata tem por objeto o REGISTRO DE PREÇOS PARA AQUISIÇÃO PARCELADA DE ÁGUA
+MINERAL (GALÃO DE 20 LITROS COM TROCA DO CASCO, COPO DE 200 ML E GARRAFAS DE 500 ML
+COM E SEM GÁS) DESTINADA AO ATENDIMENTO DAS SECRETARIAS E FUNDOS DO MUNICÍPIO DE
+MAJOR VIEIRA/SC, conforme especificações do Termo de Referência e estabelecidas na tabela abaixo.
+ITEM
+
+1
+
+2
+
+3
+
+4
+
+DESCRIÇÃO
+ÁGUA MINERAL NATURAL SEM
+GÁS – GALÃO DE 20 LITROS,
+COM
+SUBSTITUIÇÃO
+DO
+CASCO (TROCA DO GALÃO
+VAZIO POR GALÃO CHEIO),
+VASILHAME RETORNÁVEL NÃO
+INCLUSO.
+ÁGUA MINERAL NATURAL SEM
+GÁS – COPO DE 200 ML,
+EMBALAGEM PRIMÁRIA COPO
+DE POLIETILENO LACRADO
+COM TAMPA ALUMINIZADA.
+ÁGUA MINERAL COM GÁS,
+GARRAFA DE 500 ML, FARDO
+CONTENDO 12 UNIDADES.
+ÁGUA MINERAL NATURAL SEM
+GÁS, GARRAFA DE 500 ML,
+FARDO
+CONTENDO
+12
+UNIDADES.
+
+UNIDADE
+
+QUANTID
+ADE
+
+UND
+
+2.500
+
+CAIXA C/ 48
+UNID.
+
+150
+
+FARDO C/ 12
+UNID.
+
+400
+
+FARDO C/ 12
+UNID.
+
+400
+
+PREÇO UNIT/R$
+
+PREÇO TOTAL/R$
+
+1.2. Os quantitativos acima correspondem à quantidade máxima que poderá ser adquirida durante a vigência
+desta ata, não sendo admitida adesão por órgãos ou entidades não participantes (art. 82, I, e art. 86, § 1º, da
+
+Página 28 de 32
+
+Lei nº 14.133/2021). A ata não será objeto de acréscimo quantitativo e sua prorrogação não renova os
+quantitativos registrados.
+1.3. A presente ata é firmada após o cancelamento da Ata de Registro de Preços nº 121/2025 (itens 3 e 4) e o
+encerramento da Ata de Registro de Preços nº 120/2025 (item 1), conforme atos juntados ao Processo
+Administrativo nº 092/2026 (art. 82, VIII, da Lei nº 14.133/2021).
+2. DOS DOCUMENTOS INTEGRANTES
+Para todos os efeitos legais, para melhor caracterização do fornecimento, bem como para definir
+procedimentos e normas decorrentes das obrigações ora contraídas, integram esta Ata de Registro de Preços,
+como se nela estivessem transcritas, o Edital do Pregão Eletrônico nº 050/2026, e seus anexos, os documentos
+relacionados com a fase de Habilitação, a proposta apresentada pela Fornecedora, as Especificações do Objeto
+e demais documentos que integram o Processo Administrativo nº 092/2026.
+3. DO PRAZO DA VIGÊNCIA DA CONTRATAÇÃO
+3.1. O prazo de vigência da ata de registro de preços será de 01 (UM) ANO, contado de sua assinatura, e
+poderá ser prorrogado, por igual período, desde que comprovado o preço vantajoso, observados o valor
+estimado e sua eventual atualização nos termos do edital.
+3.2. Conforme art. 83. da Lei 14.133/21, a existência de preços registrados implicará compromisso de
+fornecimento nas condições estabelecidas, mas não obrigará a Administração a contratar, facultada a realização
+de licitação específica para a aquisição pretendida, desde que devidamente motivada.
+4. DO FORNECIMENTO
+4.1. A Secretaria ou Fundo solicitante comunicará a fornecedora da necessidade de aquisição do objeto, através
+da Solicitação de Fornecimento e da Nota de Empenho, devendo a fornecedora realizar a entrega no prazo de
+2 (dois) dias úteis, no local indicado.
+4.2. As condições gerais para fornecimento, tais como os prazos para entrega e recebimento do objeto,
+são aqueles definidos no Termo de Referência anexo I do Edital de Pregão Eletrônico 050/2026.
+5. DOS PREÇOS
+5.1. Os preços serão fixos e irreajustáveis pelo período de 12 (doze) meses, equivalentes aos de mercado na
+data da apresentação da proposta e do oferecimento de lances, admitida a revisão na hipótese do art. 124, II,
+“d”, e, prorrogada a ata, o reajuste pelo INPC/IBGE, nos termos dos itens 19 e 20 do Edital;
+5.2. Deverão estar inclusos no preço todos os custos e despesas necessárias ao cumprimento do objeto desta
+licitação, tais como e sem se limitar a: custos diretos e indiretos, tributos incidentes, taxas de administração,
+mão de obra, encargos sociais, trabalhistas, fretes, carga e descarga, seguros, lucros e outros necessários ao
+cumprimento integral do objeto deste edital e seus anexos;
+5.3. Quaisquer tributos, custos e despesas diretos ou indiretos omitidos da proposta ou incorretamente
+cotados, serão considerados como incluso nos preços, não sendo considerados pleitos de acréscimos, a esse
+ou qualquer título.
+6. DAS DOTAÇÕES ORÇAMENTÁRIAS
+6.1. Para cobrir as despesas decorrentes da execução do objeto desta ata, serão empregadas as seguintes
+dotações orçamentárias, do exercício em que ocorrer cada aquisição:
+02.01 – Governo Municipal - 2002 – Manut. do Gabinete do Prefeito - 339000 – Aplicações Diretas
+03.01 – Sec. Mun. de Administração e Gestão - 2003 – Manut. da Sec. Mun. de Adm. - 339000 – Aplicações
+Diretas
+04.01 – Sec. Mun. de Educação - 2005 – Manut. da Secretaria de Educação - 339000 – Aplicações Diretas
+04.01 – Sec. Mun. de Educação - 2006 – Manut. e Desenv. do Ensino Fundamental - 339000 – Aplicações Diretas
+04.01 – Sec. Mun. de Educação - 2009 – Manut. e Desenv. do Ensino Infantil - 339000 – Aplicações Diretas
+05.01 – Sec. Mun. Viação e Obras - 2017 – Man. da Secretaria Municipal de Obras e Serviços - 339000 –
+Aplicações Diretas
+
+Página 29 de 32
+
+06.01 – Sec. Mun. de Agricultura, Fomento Agrop. e Meio Ambiente - 2013 – Manut. Sec. Mun. Agric., Fomento
+Agrop. e Meio Ambiente - 339000 – Aplicações Diretas
+17.01 – Fundo Municipal de Saúde - 2023 – Man. do Fundo Municipal de Saúde - 339000 – Aplicações Diretas
+17.01 – Fundo Municipal de Saúde - 2024 – Ações de Atenção Básica - 339000 – Aplicações Diretas
+14.01 – Fundo Municipal de Assistência Social - 2029 – Manut. e Ações do Fundo Municipal de Assistência
+Social - 339000 – Aplicações Diretas
+14.01 – Fundo Municipal de Assistência Social - 2047 – Manutenção do CRAS - 339000 – Aplicações Diretas
+Fundação Municipal de Esportes - 339000 – Aplicações Diretas
+7. DA LIBERAÇÃO E PAGAMENTO
+7.1. O pagamento pelo fornecimento pela contratada será efetuado em até 30 (trinta) dias após a apresentação
+da Nota Fiscal, que deverá ser emitida após a execução do fornecimento, acompanhada da Solicitação de
+Fornecimento e Empenho.
+7.2. A CONTRATANTE pagará a Nota Fiscal/Fatura somente à CONTRATADA, vedada sua negociação com
+terceiros ou sua colocação em cobrança bancária.
+7.3. Os pagamentos serão realizados preferencialmente mediante crédito em conta na instituição depositária
+dos recursos vinculados à despesa.
+7.4. Em caso de a conta corrente ser de outro banco, o fornecedor arcará com o pagamento das despesas de
+tarifas bancarias das transações que ocorrerem.
+7.5. A CONTRATADA deverá fazer constar na Nota Fiscal/Fatura correspondente, emitida sem rasura, e em letra
+bem legível, o número da SF, o número do Empenho e o número de sua conta corrente, o nome do Banco e a
+respectiva Agência.
+7.6. A Fiscalização do Município de Major Vieira, somente atestará a entrega do objeto e liberará a Nota Fiscal
+para pagamento, quando cumpridas, pela CONTRATADA, todas as condições pactuadas.
+7.7. Havendo erro na Nota Fiscal ou circunstâncias que impeçam a liquidação da despesa, a mesma será
+devolvida e o pagamento ficará pendente até que a CONTRATADA providencie as medidas saneadoras. Nesta
+hipótese, o prazo para pagamento iniciar-se-á após a regularização da situação ou reapresentação de novo
+documento fiscal, não acarretando qualquer ônus ao Município de Major Vieira.
+8. DAS OBRIGAÇÕES E RESPONSABILIDADE DA EMPRESA FORNECEDORA
+8.1. A Contratada deve cumprir todas as obrigações constantes no Edital de Pregão eletrônico nº 050/2026,
+seus anexos em especial ao anexo I – Termo de Referência e sua proposta, assumindo como exclusivamente
+seus os riscos e as despesas decorrentes da boa e perfeita execução do objeto.
+9. DA GESTÃO E FISCALIZAÇÃO
+9.1. A gestão desta ata será exercida pela servidora ALINE KRISAN, Secretária Municipal de Administração e
+Gestão, designada por portaria.
+9.2. Serão responsáveis pela fiscalização das entregas dos produtos objeto desta ata, em cada secretaria e
+fundo, os servidores relacionados no item 22.2 do Edital, designados por portaria, informando ao gestor as
+ocorrências que possam prejudicar o bom andamento do contrato e ainda:
+I - Acompanhamento da execução do objeto da presente contratação, informando ao gestor as ocorrências
+que possam prejudicar o bom andamento do contrato;
+II - Atestar, em documento hábil, o fornecimento e após conferência prévia do objeto contratado encaminhar
+os documentos pertinentes ao gestor para certificação;
+III - Confrontar os preços e quantidades constantes da nota fiscal com os estabelecidos no contrato;
+IV - Comunicar ao gestor eventuais atrasos nos prazos de entrega e/ou execução do objeto, bem como os
+pedidos de prorrogação, se for o caso;
+V - Conferir, no recebimento, o rótulo, o lacre, o prazo de validade dos produtos e do vasilhame e o
+recolhimento dos galões vazios na mesma quantidade dos galões cheios entregues;
+VI - Informar, em prazo hábil no caso de haver necessidade de acréscimos ou supressões no objeto do contrato
+ao gestor do contrato;
+
+Página 30 de 32
+
+9.3. A fiscalização de que trata esta cláusula não exclui nem reduz a responsabilidade da empresa vencedora
+do certame, pelos danos causados a Administração ou a terceiros, resultantes de ação ou omissão culposa ou
+dolosa de quaisquer de seus empregados ou prepostos.
+9.4. A ação ou omissão, total ou parcial, da fiscalização da Administração, não elide nem diminui a
+responsabilidade da empresa quanto ao cumprimento das obrigações pactuadas entre as partes,
+responsabilizando esta quanto a quaisquer irregularidades resultantes de imperfeições técnicas, emprego de
+material inadequado ou de qualidade inferior, que não implicarão corresponsabilidade da Administração ou
+do servidor designado para a fiscalização;
+9.5. À Administração não caberá qualquer ônus pela rejeição dos produtos considerados inadequados.
+10. DO CANCELAMENTO DA ATA DE REGISTRO DE PREÇOS
+10.1.A inexecução contratual ensejará a extinção do instrumento contratual e/ou o cancelamento da ata de
+registro de preços, nos termos da Capítulo VIII, da Lei n. 14.133/2021, nos seguintes modos:
+10.1.1. Determinada por ato unilateral e escrito da Administração exceto no caso de descumprimento
+decorrente de sua própria conduta;
+10.1.2. Consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de
+disputas, desde que haja interesse da Administração;
+10.1.3. Determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral,
+ou por decisão judicial.
+10.2. O descumprimento, por parte da DETENTORA DA ATA, de suas obrigações legais e/ou contratuais
+assegura a Prefeitura de Major Vieira o direito de extinguir o instrumento contratual e de cancelar a ata de
+registro de preços, mediante processo administrativo em que sejam assegurados o contraditório e a ampla
+defesa.
+10.3.O cancelamento unilateral, com fundamento no inciso I do art. 138 e art. 139 da Lei n. 14.133/2021,
+sujeitará a DETENTORA DA ATA à multa rescisória de até 10% (dez por cento) sobre o valor atualizado do item
+acerca do qual foi verificado o descumprimento por parte da DETENTORA DA ATA, independentemente de
+outras penalidades.
+10.4. Na aplicação das penalidades serão admitidos os recursos previstos em lei, observando-se o contraditório
+e a ampla defesa.
+10.5. No caso de desistência de fornecimento, ocorrerá o cancelamento da Ata de Registro de Preços,
+sujeitando-se a DETENTORA DA ATA às sanções administrativas pertinentes, com convocação dos
+fornecedores do cadastro de reserva, na ordem de classificação.
+10.6. Caracterizada a inexecução e constatado o prejuízo ao interesse público, a Prefeitura de Major Vieira
+poderá aplicar à DETENTORA DA ATA outras sanções e até mesmo iniciar o processo de extinção do
+instrumento contratual e de cancelamento da ata de registro de preços.
+10.7.O registro do fornecedor será cancelado quando:
+10.7.1. Descumprir as condições da ata de registro de preços;
+10.7.2. Não retirar a nota de empenho ou instrumento equivalente no prazo estabelecido pela Administração,
+sem justificativa aceitável;
+10.7.3. Não aceitar reduzir o preço de contrato decorrente da ata, na hipótese deste se tornar superior àqueles
+praticados no mercado; ou
+10.7.4. Sofrer as sanções previstas nos incisos III ou IV do caput do art. 156 da Lei nº 14.133, de 1º de abril de
+2021.
+10.8.O cancelamento de registros nas hipóteses previstas nos subitens 10.7.1 a 10.7.4 será formalizado por
+despacho fundamentado da autoridade competente, assegurados o contraditório e a ampla defesa.
+11. DAS DISPOSIÇÕES GERAIS
+11.1. As condições gerais para o fornecimento, tais como os prazos para entrega e recebimento do objeto, as
+obrigações da Detentora/Contratada e do Órgão Gerenciador/Contratante, penalidades e demais condições
+do ajuste, encontram-se definidos no Termo de Referência e no Edital.
+
+Página 31 de 32
+
+11.2. Fica eleito o Foro da Comarca de Canoinhas - SC, para dirimir questões decorrentes desta Ata, com
+renúncia expressa aos demais, sem prejuízo do inciso X do artigo 29 da Constituição Federal, com a redação
+introduzida pela Emenda Constitucional n. 19/98.
+Assinam esta Ata, os Signatários relacionados e qualificados a seguir, os quais firmam o compromisso de zelar
+pelo fiel cumprimento das suas cláusulas e condições.
+Major Vieira (SC),........... de .............. de 20___
+
+____________________________________________________
+Prefeita Municipal
+ALINE DAIANE RUTHES IARENHUK DA SILVA
+Órgão Gerenciador
+
+____________________________________________________
+XXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXX
+Detentora
+
+TESTEMUNHAS:
+_____________________________________________
+NOME:
+CPF:
+
+_____________________________________________
+NOME:
+CPF:
+
+_______________________________________________
+ALINE KRISAN
+Secretária Municipal de Administração e Gestão
+GESTORA DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+ELISIANE SOARES FRAGOSO DE CARVALHO
+Secretaria Municipal de Administração e Gestão
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+MARISA FERRAZ RIBEIRO
+Secretaria Municipal de Educação
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+ESTEFFANY BORECK
+Secretaria Municipal de Obras e Viação
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+ANA LETICIA WEIMER
+Secretaria Municipal de Agricultura, Fomento
+Agropecuário e Meio Ambiente
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+CAUAN FELIPE SOUPINSKI
+Fundo Municipal de Assistência Social
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+IVONETE MOREIRA LEITE
+Fundo Municipal de Saúde
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+_______________________________________________
+ERITON JOSÉ BOSSE
+Fundação Municipal de Esportes
+FISCAL DA ATA DE REGISTRO DE PREÇOS
+
+Página 32 de 32

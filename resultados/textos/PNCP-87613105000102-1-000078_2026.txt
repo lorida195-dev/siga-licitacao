@@ -1,0 +1,2148 @@
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+PREGÃO ELETRÔNICO Nº 071/2026
+SISTEMA DE REGISTRO DE PREÇOS-SRP
+Processo Licitatório Nº 293/2026
+O MUNICÍPIO DE SANTO AUGUSTO, com sede na Rua Coronel Júlio Pereira dos Santos, n° 465, Bairro Centro, Santo
+Augusto-RS, inscrito no CNPJ sob o nº 87.613.105/0001-02, por sua Prefeita Municipal, Lilian Fontoura Depiere, no uso
+de suas atribuições legais, torna público, para conhecimento dos interessados, que realizará licitação, na modalidade
+PREGÃO, na forma ELETRÔNICA, do tipo MENOR PREÇO GLOBAL POR LOTE, pelo método de disputa ABERTO,
+através do SISTEMA DE REGISTRO DE PREÇOS, em conformidade com a Lei Federal nº 14.133/2021, Lei Complementar
+nº 123/2006, Decretos Municipais nºs 3.980/2018, 4.113/2020, 4.345/2022, 4.510/2024 e 4.868/2026 e suas alterações
+e demais legislações aplicáveis e, ainda, de acordo com as condições estabelecidas nesse Edital e seus anexos.
+A sessão virtual do pregão eletrônico será realizada no sistema PREGÃO ONLINE BANRISUL, no endereço eletrônico
+www.pregaobanrisul.com.br, nas datas e horários que seguem:
+Evento
+Publicação Edital
+Data/hora limite para recebimento de propostas
+Data/hora da abertura das propostas
+Data/hora início da disputa
+
+Data
+22/12/2026
+14/01/2026, às 9h
+14/01/2026, às 09h01min.
+14/01/2026, às 09h02min.
+
+Obs.: Todas as referências de tempo deste certame observarão obrigatoriamente o horário de Brasília-DF. Não havendo expediente ou ocorrendo qualquer fato
+superveniente que impeça a abertura do certame na data marcada, a sessão será automaticamente transferida para o primeiro dia útil subsequente, no mesmo
+horário e local estabelecidos no preâmbulo deste Edital, desde que não haja comunicação do Pregoeiro em contrário.
+
+1 DO OBJETO:
+1.1 Registro de Preços para futura e eventual aquisição de sistema para monitoramento contínuo de glicose em líquido
+intersticial, composto por sensores descartáveis e leitores/receptores compatíveis, destinado ao acompanhamento de
+crianças e adolescentes, com idade entre 02 (dois) anos completos e 18 (dezoito) anos incompletos, diagnosticados com
+Diabetes Mellitus Tipo 1 e atendidos pela Rede Municipal de Saúde de Santo Augusto/RS, conforme especificações,
+condições e exigências estabelecidas no Termo de Referência (ANEXO II).
+1.2 A contratação será estruturada em lote único (LOTE 01), composto por 02 (dois) itens tecnicamente interdependentes
+– Item 01 (sensor) e Item 02 (leitor/receptor) –, em razão da necessidade de plena compatibilidade entre os componentes,
+mantendo-se individualizados os quantitativos e os preços unitários de cada item para fins de registro, execução e
+fornecimento parcelado, conforme Termo de Referência (ANEXO II).
+
+Lote
+
+Item
+
+01
+LOTE 01
+
+Qnt.
+estima
+da
+
+594
+
+Un.
+
+UNIDADE
+
+Especificações
+
+Sensor para sistema de monitoramento contínuo de glicose em líquido
+intersticial, destinado ao acompanhamento de pacientes com Diabetes Mellitus Tipo 1, com indicação de uso para pacientes pediátricos a
+partir de 2 (dois) anos de idade, conforme registro e instruções de
+uso aprovadas para o produto. Deverá ser de uso individual e descartável, possuir sistema/aplicador próprio que possibilite sua instalação
+de forma simples e segura; ser calibrado de fábrica, dispensando calibrações rotineiras por glicemia capilar durante o período normal de
+utilização, ressalvadas as situações expressamente previstas pelo fabricante; realizar medições automáticas e frequentes da glicose no
+líquido intersticial; apresentar o valor atual da glicose e a respectiva
+tendência de variação; e possibilitar alertas/alarmes de glicose baixa
+e alta, por meio de leitor/receptor ou outro dispositivo compatível integrante do sistema ofertado. Deverá possuir tempo de utilização contínua de, no mínimo, 14 (quatorze) dias, resistência à submersão por,
+no mínimo, 30 minutos a 1 metro de profundidade e em nível compatível com atividades habituais de higiene e vida diária e permitir o
+armazenamento, transmissão e/ou disponibilização do histórico de
+dados glicêmicos para acompanhamento do paciente e avaliação pelos
+profissionais de saúde. O sensor deverá possibilitar utilização com o
+leitor ofertado no Item 02, garantindo plena compatibilidade e funcionamento entre os componentes durante todo o período de utilização.
+Deverá ser fornecido em embalagem original, individual, íntegra e devidamente identificada, acompanhado de aplicador e demais componentes necessários à sua correta instalação e utilização, possuir prazo
+de validade adequado na data da entrega e registro vigente na ANVISA. O produto ofertado deverá possuir indicação, conforme registro
+e instruções do fabricante, que contemple a utilização em pacientes a
+partir de 2 (dois) anos de idade.
+Dispositivo leitor/receptor portátil destinado à utilização em sistema
+de monitoramento contínuo de glicose em líquido intersticial,
+integralmente compatível com os sensores ofertados no Item 01,
+destinado ao acompanhamento de pacientes com Diabetes Mellitus
+Tipo 1, inclusive pacientes pediátricos a partir de 2 (dois) anos de
+idade, conforme indicação do fabricante e regularização do sistema
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+1
+
+P. Referência
+Unitário (R$)
+
+P. Referência
+Total (R$)
+
+333,10
+
+197.861,40
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+Lote
+
+Item
+
+Qnt.
+estima
+da
+
+02
+
+20
+
+Un.
+
+UNIDADE
+
+Especificações
+
+P. Referência
+Unitário (R$)
+
+ofertado. Deverá permitir a recepção e visualização das informações
+328,90
+provenientes do sensor compatível, incluindo, no mínimo, valor atual
+da glicose, indicação da tendência de elevação ou redução dos níveis
+glicêmicos e histórico das medições. Deverá permitir a emissão,
+apresentação e/ou gerenciamento dos alertas/alarmes de glicose
+baixa e alta disponibilizados pelo sistema; possuir capacidade de
+armazenamento e consulta das informações necessárias ao
+acompanhamento do controle glicêmico; possuir tela de fácil
+visualização e interface adequada ao uso domiciliar; ser portátil e
+possuir bateria recarregável ou outro sistema de alimentação
+compatível com sua finalidade. Deverá possibilitar a visualização e/ou
+transferência dos dados armazenados para acompanhamento do
+paciente e avaliação pelos profissionais de saúde, conforme os
+recursos disponibilizados pelo sistema ofertado. O equipamento
+deverá ser fornecido novo, de primeiro uso, acompanhado de cabo,
+carregador/fonte de alimentação e demais acessórios indispensáveis
+ao seu pleno funcionamento, bem como manual ou instruções de uso
+em língua portuguesa. Deverá possuir registro vigente na ANVISA e
+indicação de uso compatível com a faixa etária objeto da contratação,
+incluindo pacientes a partir de 2 (dois) anos de idade. Compatibilidade
+obrigatória: o leitor/receptor do Item 02 deverá ser plenamente
+compatível com o sensor fornecido no Item 01, de forma a constituir
+um sistema completo e funcional de monitoramento contínuo de
+glicose.
+VALOR GLOBAL ESTIMADO DO LOTE 01
+
+P. Referência
+Total (R$)
+
+6.578,00
+
+204.439,40
+
+1.3 O valor global estimado da contratação é de R$ 204.439,40 (duzentos e quatro mil, quatrocentos e trinta e nove
+reais, e quarenta centavos), correspondente aos quantitativos máximos a serem registrados, não constituindo obrigação
+de aquisição integral pela Administração.
+1.4 Os preços de referência unitários e global indicados no quadro acima constituem os valores máximos aceitáveis,
+devendo a licitante, obrigatoriamente, indicar o preço unitário de cada item integrante do LOTE 01, nos termos do item
+VIII do Termo de Referência (ANEXO II).
+1.5 Não será exigida marca ou fabricante específico, sendo admitidos produtos de qualquer fabricante que
+comprovadamente atendam, de forma integral, às características técnicas, sanitárias, funcionais e de faixa etária
+estabelecidas neste Edital e no Termo de Referência (ANEXO II).
+
+2 DA PARTICIPAÇÃO E CREDENCIAMENTO:
+2.1 Poderão participar desta licitação as empresas interessadas cujo ramo de atividade seja compatível com o objeto
+desta licitação e que preencham as demais exigências deste Edital e seus anexos e legislação pertinente à matéria. Para
+participar do certame, os interessados deverão providenciar o seu credenciamento junto ao provedor do sistema PREGÃO
+ONLINE BANRISUL, no https://pregaobanrisul.com.br, na seção do Portal do Fornecedor do RS, devendo informar-se a
+respeito do seu funcionamento, regulamento e instruções para a sua correta utilização.
+2.2 Além da obrigação de credenciamento prévio no sistema eletrônico utilizado no certame e de cumprir as regras do
+presente Edital e seus anexos, é de responsabilidade exclusiva do licitante as transações efetuadas em seu nome,
+assumindo como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados diretamente ou por seu
+representante, excluída a responsabilidade do provedor do sistema e/ou do Município de Santo Augusto-RS.
+2.3 Será concedido tratamento favorecido para as microempresas e empresas de pequeno porte, nos termos da Lei
+Complementar nº 123/2006.
+2.3.1 A obtenção do tratamento favorecido para as microempresas e empresas de pequeno porte fica limitada
+às microempresas e às empresas de pequeno porte que, no ano-calendário de realização da licitação, ainda não tenham
+celebrado contratos com a Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para
+fins de enquadramento como empresa de pequeno porte, nos termos da Lei Complementar nº 123/2006.
+3 DAS VEDAÇÕES:
+3.1 Não poderão disputar licitação ou participar da licitação, direta ou indiretamente:
+a) pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação em decorrência
+de sanção que lhe foi imposta;
+b) aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente
+do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou
+na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até
+o terceiro grau;
+c) empresas controladoras, controladas ou coligadas, nos termos da Lei Federal nº 6.404/1976, concorrendo entre si;
+d) pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do Edital, tenha sido condenada judicialmente,
+com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de
+escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista;
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+2
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+e) agente público do órgão licitante, devendo ser observadas as situações que possam configurar conflito de interesses
+no exercício ou após o exercício do cargo ou emprego, nos termos da legislação que disciplina a matéria.
+3.2 O impedimento de que trata a alínea “a” do item 3.1, supra, será também aplicado ao licitante que atue em
+substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a
+sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização fraudulenta da
+personalidade jurídica do licitante.
+3.3 Durante a vigência da ARP, é vedado ao contratado contratar cônjuge, companheiro ou parente em linha reta, colateral
+ou por afinidade, até o terceiro grau, de dirigente do órgão contratante ou de agente público que desempenhe função na
+licitação ou atue na fiscalização ou na gestão da ARP.
+4 DO ENVIO DAS PROPOSTAS:
+4.1 As propostas deverão ser enviadas exclusivamente por meio do sistema eletrônico, até a data e horário estabelecidos
+no preâmbulo deste Edital, observando o item 5 deste Edital, e poderá ser retirada ou substituída até a abertura da sessão
+pública.
+4.2 A licitante deverá declarar, em campo próprio do sistema, sendo que a falsidade da declaração sujeitará a licitante às
+sanções legais:
+4.2.1 que está enquadrada como ME/EPP e não possui contratos celebrados com a Administração Pública cujos
+valores somados extrapolem a receita bruta máxima admitida para fins de enquadramento como Empresa de Pequeno
+Porte, no ano-calendário de realização desta licitação sob as penas da lei (se for o caso);
+4.2.2 que a licitante tem conhecimento e atende a todas as exigências de habilitação e especificações técnicas
+previstas no Edital;
+4.2.3 que a licitante assume o compromisso de guardar todos os documentos originais/autenticados, anexados
+eletronicamente pelo prazo de 10 (dez) anos, e apresentá-los quando requeridos pela Administração Pública;
+4.2.4 que os documentos anexados eletronicamente ou apresentados para digitalização no ato da assinatura do
+contrato, se for o caso, são fiéis aos originais e válidos para todos os efeitos legais, incorrendo nas sanções previstas na
+Lei Federal nº 14.133/2021, conforme a legislação aplicável, em caso de declaração falsa, sem prejuízo da
+responsabilização civil e criminal;
+4.2.5 que a licitante não emprega menor de dezoito anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos, conforme previsto no inciso
+VI do art. 68 da Lei Federal nº 14.133/2021(inciso XXXIII, do art. 7º, da Constituição Federal);
+4.2.6 que a licitante tem conhecimento acerca das condutas passíveis de penalidades elencadas no Edital, de
+acordo com a modalidade, e aquelas previstas no art. 156 da Lei Federal nº 14.133/2021, conforme legislação aplicável;
+4.2.7 que até presente data inexistem fatos impeditivos à sua participação, salvo disposição extraordinária
+prevista em lei específica;
+4.2.8 que a licitante cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado
+da Previdência Social, previstas em lei e em outras normas específicas;
+4.2.9 que a proposta econômica compreende a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas
+de trabalho e nos termos de ajustamento de conduta vigentes na data de entrega das propostas.
+4.3 Nos termos do art. 63, II, da Lei nº 14.133/2021 será exigida a apresentação dos documentos de habilitação apenas
+da licitante vencedor.
+4.4 O licitante não poderá oferecer proposta em quantitativo inferior ao máximo previsto no edital, devendo,
+obrigatoriamente, cotar todos os itens integrantes do LOTE 01, sob pena de desclassificação.
+5 DA PROPOSTA:
+5.1 O licitante deverá enviar sua proposta mediante o preenchimento dos preços, no sistema eletrônico, englobando todos
+os custos, bem como a tributação e quaisquer outras despesas incidentes para o cumprimento das obrigações assumidas,
+e apresentação do seguinte:
+5.1.1 A descrição completa dos itens cotados, que deverá corresponder, no mínimo, ao solicitado no Termo de
+Referência (ANEXO II), com indicação da MARCA, DO MODELO, do FABRICANTE e do número de registro na ANVISA
+de cada item ofertado, bem como o preço unitário e o preço total de cada item e o valor global do LOTE 01, em moeda
+corrente nacional;
+
+Obs. 1 Nos preços cotados deverão estar incluídos custos operacionais, encargos previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que
+incidam direta ou indiretamente no fornecimento do objeto e todos os insumos que os compõem, tais como despesas com impostos, taxas, fretes, seguros e
+quaisquer outros que incidam na contratação do objeto.
+Obs. 2 Para composição dos preços deverão ser considerados os custos inerentes ao fornecimento dos produtos, incluindo aplicadores, cabos,
+carregadores/fontes e demais acessórios indispensáveis ao funcionamento, a orientação técnica inicial, a garantia, o transporte em condições
+adequadas de conservação e a entrega na Secretaria Municipal de Saúde, situada na Rua Floresta, nº 1187, Centro, Santo Augusto/RS.
+Obs. 3 No caso de discordância entre valores numéricos e por extenso prevalecerão estes últimos.
+Obs. 4 Serão considerados, para fins de julgamento, os valores constantes no preço até, no máximo, duas casas decimais após a vírgula, sendo
+desprezadas as demais, se houver.
+
+5.1.2 Indicar os dados do responsável pela proposta (nome completo, telefone e e-mail para contato);
+5.1.3 Indicar o banco, agência e conta em que deverá ser depositado o pagamento, em sendo vencedora no
+certame;
+5.1.4 Indicar o prazo de validade da proposta que não poderá ser inferior a 60 (sessenta) dias, a contar da
+data de abertura da sessão eletrônica, estabelecida no preâmbulo desse Edital. Na ausência de indicação expressa do
+prazo de validade, considerar-se-á tacitamente indicado o prazo de 60(sessenta) dias.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+3
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+5.1.5 Declarar que os sensores (Item 01) e os leitores/receptores (Item 02) ofertados são plenamente
+compatíveis entre si, constituindo sistema único e funcional de monitoramento contínuo de glicose, e que o sistema
+ofertado possui indicação de uso que contempla pacientes a partir de 02 (dois) anos de idade.
+5.2 Todas as especificações do objeto contidas na proposta vinculam o licitante.
+5.3 Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva responsabilidade do
+licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro, omissão ou qualquer outro
+pretexto.
+5.4 Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a cotação adequada
+será a que corresponde à média dos efetivos recolhimentos da empresa nos últimos doze meses.
+5.5 Independentemente do percentual de tributo inserido na planilha, no pagamento serão retidos na fonte os percentuais
+estabelecidos na legislação vigente.
+5.6 A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas contidas, em
+conformidade com o que dispõe o Termo de Referência, assumindo o proponente o compromisso de executar o objeto
+licitado nos seus termos.
+6 DA ABERTURA DA SESSÃO PÚBLICA:
+6.1 No dia e hora indicados no preâmbulo, o Pregoeiro abrirá a sessão pública, mediante a utilização de sua chave e
+senha.
+6.2 Para participar o licitante utilizará sua chave de acesso e senha, e deverá acompanhar o andamento do certame e as
+operações realizadas no sistema eletrônico durante toda a sessão pública, ficando responsável pela perda de negócios
+diante da inobservância de mensagens emitidas pelo sistema ou de sua desconexão.
+6.3 A comunicação entre o Pregoeiro e os licitantes ocorrerá mediante troca de mensagens em campo próprio do sistema
+eletrônico.
+7 DA CLASSIFICAÇÃO INICIAL DAS PROPOSTAS E FORMULAÇÃO DE LANCES:
+7.1 O Pregoeiro verificará as propostas apresentadas e desclassificará fundamentadamente aquelas que não estejam em
+conformidade com os requisitos estabelecidos no Edital.
+7.2 Serão desclassificadas as propostas que:
+a) contiverem vícios insanáveis;
+b) não obedecerem às especificações técnicas pormenorizadas no Edital;
+c) apresentarem preços inexequíveis ou permanecerem acima do orçamento estimado para a contratação;
+d) não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+e) apresentarem desconformidade com quaisquer outras exigências do Edital, desde que insanável;
+f) ofertarem produto que não atenda às especificações mínimas do Termo de Referência (ANEXO II), que não possua
+indicação de uso que contemple pacientes a partir de 02 (dois) anos de idade ou que não possua registro vigente na
+ANVISA;
+g) não comprovarem a compatibilidade entre os sensores e os leitores/receptores ofertados, ou cuja documentação técnica
+não permita demonstrar o atendimento aos requisitos da contratação, nos termos do item 10.6 deste Edital;
+h) não contemplarem todos os itens integrantes do LOTE 01.
+7.3 A verificação da conformidade das propostas poderá ser feita exclusivamente em relação à proposta mais bem
+classificada.
+7.4 Quaisquer inserções na proposta que visem modificar, extinguir ou criar direitos, sem previsão no Edital, serão tidas
+como inexistentes, aproveitando-se a proposta no que não for conflitante com o instrumento convocatório.
+7.5 As propostas classificadas serão ordenadas pelo sistema e o Pregoeiro dará início à fase competitiva, oportunidade
+em que os licitantes poderão encaminhar lances exclusivamente por meio do sistema eletrônico.
+7.6 Somente poderão participar da fase competitiva os autores das propostas classificadas.
+7.7 Os licitantes poderão oferecer lances sucessivos e serão informados, em tempo real, do valor do menor lance
+registrado, vedada a identificação do seu autor, observando o horário fixado para duração da etapa competitiva, e as
+seguintes regras:
+7.7.1 O licitante será imediatamente informado do recebimento do lance e do valor consignado no registro;
+7.7.2 O licitante somente poderá oferecer valor inferior ao último lance por ele ofertado e registrado pelo sistema;
+7.7.3 Não serão aceitos dois ou mais lances iguais e prevalecerá aquele que for recebido e registrado primeiro;
+7.7.4 O intervalo mínimo de diferença de valores entre os lances será de R$ 1,00 (um real), que incidirá tanto
+em relação aos lances intermediários, quanto em relação do lance que cobrir a melhor oferta.
+7.7.5 Serão considerados intermediários os lances iguais ou superiores ao menor já ofertado;
+7.7.6 Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar
+for de pelo menos 5% (cinco por cento), a Administração poderá admitir o reinício da disputa aberta, para a definição das
+demais colocações.
+7.7.7 Os lances serão ofertados pelo valor global do LOTE 01, observado o disposto no item 10.5 deste Edital
+quanto à readequação dos preços unitários.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+4
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+7.8 A Administração poderá realizar diligências para aferir a exequibilidade das propostas ou exigir dos licitantes que ela
+seja demonstrada.
+8 DO MODO DE DISPUTA:
+8.1 Será adotado o modo de disputa aberto, em que os licitantes apresentarão lances públicos e sucessivos, observando
+as regras constantes neste Edital.
+8.2 A etapa competitiva, de envio de lances na sessão pública, durará 10 (dez) minutos e, após isso, será prorrogada
+automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos do período de duração da sessão
+pública.
+8.3 A prorrogação automática da etapa de envio de lances será de 02 (dois) minutos e ocorrerá sucessivamente sempre
+que houver lances enviados nesse período de prorrogação, inclusive quando se tratar de lances intermediários.
+8.4 Na hipótese de não haver novos lances, a sessão pública será encerrada automaticamente.
+8.5 Encerrada a sessão pública sem prorrogação automática pelo sistema, o Pregoeiro poderá, assessorado pela equipe
+de apoio, admitir o reinício da etapa de envio de lances, em prol da consecução do melhor preço, mediante justificativa.
+8.6 Na hipótese de o sistema eletrônico desconectar para o Pregoeiro no decorrer da etapa de envio de lances da sessão
+pública e permanecer acessível aos licitantes, os lances continuarão sendo recebidos, sem prejuízo dos atos realizados.
+8.7 Quando a desconexão do sistema eletrônico para o Pregoeiro persistir por tempo superior a 10 (dez) minutos, a sessão
+pública será suspensa e reiniciada somente decorridas 24 (vinte e quatro horas) após a comunicação do fato aos
+participantes, no sistema Pregão Online Banrisul.
+9 DOS CRITÉRIOS DE DESEMPATE:
+9.1 Encerrada etapa de envio de lances, será apurada a ocorrência de empate, nos termos dos arts. 44 e 45 da Lei
+Complementar nº 123/2006, sendo assegurada, como critério do desempate, preferência de contratação para as
+beneficiárias que tiverem apresentado a declaração que trata o item 4.2.1 deste Edital;
+9.1.1 Entende-se como empate, para fins da Lei Complementar nº 123/2006, aquelas situações em que as
+propostas apresentadas pelas beneficiárias sejam iguais ou superiores em até 5% (cinco por cento) à proposta de menor
+valor;
+9.1.2 Ocorrendo o empate, na forma do subitem anterior, proceder-se-á da seguinte forma:
+a) A beneficiária detentora da proposta de menor valor será convocada via sistema para apresentar, no prazo de
+5 (cinco) minutos, nova proposta, inferior àquela considerada, até então, de menor preço, situação em que será declarada
+vencedora do certame;
+b) Se a beneficiária, convocada na forma da alínea anterior, não apresentar nova proposta, inferior à de menor
+preço, será facultada, pela ordem de classificação, às demais microempresas, empresas de pequeno porte ou cooperativas
+remanescentes, que se enquadrarem na hipótese do item 9.1 deste Edital, a apresentação de nova proposta, no prazo
+previsto na alínea a deste item.
+9.1.3 O disposto no item 9.1.1 não se aplica às hipóteses em que a proposta de menor valor inicial tiver sido
+apresentado por beneficiária da Lei Complementar nº 123/2006.
+9.2 Se não houver licitante que atenda ao item 9.1 e seus subitens, serão utilizados os seguintes critérios de desempate,
+nesta ordem:
+a) disputa final, hipótese em que os licitantes empatados poderão apresentar nova proposta em ato contínuo à
+classificação;
+b) avaliação do desempenho contratual prévio dos licitantes, para a qual serão ser utilizados registros cadastrais para
+efeito de atesto de cumprimento de obrigações decorrentes de outras contratações;
+c) desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no ambiente de trabalho, no caso de
+existir regulamento;
+d) desenvolvimento pelo licitante de programa de integridade, conforme orientações dos órgãos de controle.
+9.3 Em igualdade de condições, se não houver desempate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+a) empresas estabelecidas no território do Estado do Rio Grande do Sul;
+b) empresas brasileiras;
+c) empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+d) empresas que comprovem a prática de mitigação, nos termos da Lei Federal nº 12.187/2009.
+10 DA NEGOCIAÇÃO E JULGAMENTO:
+10.1 Encerrada a etapa de envio de lances da sessão pública, inclusive com a realização do desempate, se for o caso, o
+Pregoeiro deverá encaminhar, pelo sistema eletrônico, contraproposta ao licitante que tenha apresentado o melhor preço,
+para que seja obtida melhor proposta.
+10.2 A resposta à contraproposta e o envio de documentos complementares, necessários ao julgamento da aceitabilidade
+da proposta, inclusive a sua adequação ao último lance ofertado após a negociação realizada, que sejam solicitados pelo
+Pregoeiro, deverão ser encaminhados, no prazo de até 120 (cento e vinte) minutos, contados da solicitação.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+5
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+10.3 Encerrada a etapa de negociação, será examinada a proposta classificada em primeiro lugar quanto à adequação ao
+objeto e à compatibilidade do preço em relação valor de referência da Administração.
+10.4 Não serão consideradas, para julgamento das propostas, vantagens não previstas neste Edital.
+10.5 Encerrada a negociação, a licitante provisoriamente classificada em primeiro lugar deverá encaminhar, no prazo de
+que trata o item 10.2, a proposta readequada ao valor final do LOTE 01, com a distribuição dos preços unitários de cada
+item, observado que nenhum preço unitário poderá ser superior ao respectivo preço de referência constante do item 1
+deste Edital.
+10.6 Juntamente com a proposta readequada, a licitante provisoriamente classificada em primeiro lugar deverá apresentar
+a seguinte documentação técnica, em língua portuguesa ou acompanhada de tradução, apta a comprovar o atendimento
+às especificações do Termo de Referência (ANEXO II), especialmente quanto à faixa etária de utilização, à duração do
+sensor, à calibração, às funcionalidades de monitoramento, aos alertas/alarmes e à compatibilidade entre os
+componentes:
+a) catálogo, ficha técnica, manual, instruções de uso ou outra documentação oficial do fabricante dos produtos ofertados
+para os Itens 01 e 02;
+b) documentação técnica oficial do fabricante, manual, instruções de uso, ficha técnica ou outro documento idôneo que
+comprove a plena compatibilidade entre o sensor (Item 01) e o leitor/receptor (Item 02) ofertados;
+c) documento que comprove que o sistema ofertado possui indicação de uso que contemple pacientes a partir de 02 (dois)
+anos de idade, conforme registro e instruções de uso do fabricante.
+10.7 O Agente de Contratação, com o apoio técnico da Secretaria Municipal de Saúde, poderá realizar diligências para
+verificar a autenticidade das informações apresentadas e confirmar as características técnicas dos produtos, inclusive
+mediante consulta aos documentos oficiais do fabricante e aos sistemas oficiais de regularização sanitária.
+10.8 Será desclassificada a proposta cujo produto não atender às especificações mínimas, não possuir a indicação etária
+exigida, não possuir registro vigente na ANVISA, não tiver comprovada a compatibilidade entre sensor e leitor/receptor
+ou cuja documentação técnica não permita demonstrar o atendimento aos requisitos da contratação, hipótese em que o
+Pregoeiro examinará a proposta subsequente, na ordem de classificação.
+10.9 Será declarada vencedora a licitante que apresentar o menor preço global para o LOTE 01 e atender integralmente
+às condições estabelecidas neste Edital e no Termo de Referência (ANEXO II).
+11 DOS DOCUMENTOS DE HABILITAÇÃO:
+Para fins de habilitação neste Pregão Eletrônico, o licitante vencedor deverá enviar os seguintes documentos, em
+até 120 (cento e vinte) minutos, contados da solicitação, pelo Pregoeiro:
+11.1 HABILITAÇÃO JURÍDICA:
+a) Requerimento de empresário, no caso de empresa individual;
+b) Ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado, em se tratando de sociedades
+comerciais, e, no caso de sociedade por ações, acompanhado de documentos de eleição de seus administradores;
+c) Inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ/MF);
+d) Decreto de autorização, em se tratando de empresa ou sociedade estrangeira em funcionamento no País, e ato de
+registro ou autorização para funcionamento expedido pelo órgão competente, quando a atividade assim o exigir.
+11.2 HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA:
+a) Inscrição no cadastro de contribuintes estadual e/ou municipal, se houver, relativo ao domicílio ou sede do licitante,
+pertinente ao seu ramo de atividade e compatível com o objeto desta licitação;
+b) Prova de regularidade quanto aos tributos e encargos sociais administrados pela Secretaria da Receita Federal do
+Brasil-RFB e quanto à Dívida Ativa da União administrada pela Procuradoria Geral da Fazenda Nacional-PGFN (Certidão
+Conjunta Negativa ou Positiva com Efeitos de Negativa);
+c) Certidão Negativa ou Positiva com Efeitos de Negativa para com a Fazenda Estadual, relativo aos tributos estaduais,
+do domicílio ou sede do licitante;
+d) Certidão Negativa ou Positiva com Efeitos de Negativa para com a Fazenda Municipal, relativo aos tributos municipais,
+do domicílio ou sede do licitante;
+e) Prova de regularidade fiscal perante o Município de Santo Augusto-RS, na forma do art. 193, do Código
+Tributário
+Nacional,
+que
+poderá
+ser
+obtida
+através
+do
+link:
+https://santoaugusto.atende.net/autoatendimento/servicos/certidao-negativa-de-debitos/detalhar/;
+f) Certificado de regularidade para com o Fundo de Garantia por Tempo de Serviço – FGTS;
+g) Certidão Negativa ou Positiva com Efeitos de Negativa de Débitos Trabalhistas-CNDT;
+h) Declaração de cumprimento do disposto no inciso XXXIII, do art. 7º, da Constituição Federal, conforme o modelo do
+Decreto Federal n° 4.358/2002.
+11.3 HABILITAÇÃO ECONÔMICO-FINANCEIRA:
+a) Certidão negativa de falência expedida pelo distribuidor da sede da pessoa jurídica, em prazo não superior a 90
+(noventa) dias da data designada para a apresentação do documento.
+a.1) A apresentação de certidão positiva de falência, exigida na alínea “a” do subitem 11.3 não acarretará a
+inabilitação sumária da licitante, cabendo ao agente de contratação diligenciar quanto à real situação do processo, bem
+como de que a empresa em recuperação judicial poderá participar do certame, desde que comprove a homologação judicial
+do plano de recuperação e demonstre sua viabilidade econômico-financeira, em consonância com as Conclusões Técnicas
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+6
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+nºs 23 e 24 da Comissão de Estudos da Nova Lei de Licitações e Contratos para a Fiscalização do Tribunal de Contas do
+Estado do Rio Grande do Sul e com o artigo 69 da Lei nº 14.133/2021.
+11.4 DEMAIS DECLARAÇÕES:
+a) Termo de declaração, assinado pelo representante legal da licitante, que:
+a.1) cumpre os requisitos legais para a qualificação como Microempresa (ME) ou Empresa de Pequeno Porte
+(EPP), estando apto a usufruir do tratamento favorecido estabelecido pela Lei Complementar nº 123/2006 (se for o caso);
+a.2) a proposta econômica inclui a integralidade dos custos para atendimento dos direitos trabalhistas
+assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho
+e nos termos de ajustamento de conduta vigentes na data de entrega das propostas;
+a.3) cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da Previdência
+Social, previstas em lei e em outras normas específicas.
+11.5 OUTROS DOCUMENTOS:
+a) Apresentar consulta, no serviço automatizado de certidões negativas referentes a punições vigentes contidas nos
+Sistemas Correcionais (ePAD, CGU-PAD, CGU-PJ e Banco de Sanções) e nos cadastros CEIS, CNEP e CEPIM, no endereço
+eletrônico https://certidoes.cgu.gov.br/.
+b) Autorização de Funcionamento de Empresa (AFE) expedida pela Agência Nacional de Vigilância Sanitária – ANVISA,
+compatível com o comércio de produtos para saúde, quando exigível nos termos da Lei Federal nº 6.360/1976 e da RDC
+ANVISA nº 16/2014, como prova de atendimento de requisito previsto em lei especial (art. 67, IV, da Lei nº 14.133/2021).
+Nas hipóteses de dispensa previstas no art. 5º da RDC ANVISA nº 16/2014, a licitante deverá apresentar declaração
+indicando o dispositivo normativo que fundamenta a dispensa;
+c) Licença Sanitária (Alvará Sanitário) vigente, expedida pelo órgão de Vigilância Sanitária estadual ou municipal
+competente da sede da licitante, compatível com o comércio de produtos para saúde (art. 67, IV, da Lei nº 14.133/2021).
+11.6 Compete à licitante manter regularidade fiscal perante a Fazenda Municipal de Santo Augusto/RS, nos termos do
+art. 193 do Código Tributário Nacional (CTN) e do parágrafo único do art. 36 do Código Tributário Municipal (CTM). Assim,
+caso não seja apresentada a certidão prevista na alínea “e” do subitem 11.2, a Administração deverá verificar a situação
+fiscal da licitante mediante diligência realizada pelo Pregoeiro, por ocasião da análise dos documentos de habilitação.
+11.7 A documentação que trata os itens 11.1 a 11.3 poderá ser substituída pelo certificado no Sistema Unificado de
+Fornecedores-SICAF ou na Central de Licitações do Estado-CELIC/RS, desde que seu objetivo social comporte o objeto
+licitado e o registro cadastral esteja no prazo de validade.
+11.7.1 A substituição referida no item 11.7 somente terá eficácia em relação aos documentos que tenham sido
+efetivamente apresentados para o cadastro e desde que estejam atualizados na data da sessão, constante no preâmbulo;
+11.7.2 Caso algum dos documentos obrigatórios, exigidos para cadastro, esteja com o prazo de validade
+expirado, o licitante deverá regularizá-lo no órgão emitente do cadastro ou anexá-lo, como complemento ao certificado
+apresentado, sob pena de inabilitação.
+11.8 Após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação de novos
+documentos, salvo em sede de diligência, para:
+a) complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que necessária para
+apurar fatos existentes à época da abertura do certame;
+b) atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas.
+11.9 Na análise dos documentos de habilitação, a comissão de licitação poderá sanar erros ou falhas que não alterem a
+substância dos documentos e sua validade jurídica, mediante despacho fundamentado registrado e acessível a todos,
+atribuindo-lhes eficácia para fins de habilitação e classificação.
+11.10 Somente serão disponibilizados para acesso público os documentos de habilitação do licitante cuja proposta atenda
+ao Edital de licitação, após concluídos os procedimentos de que trata o subitem anterior.
+11.11 O não atendimento de qualquer das condições aqui previstas provocará a inabilitação do licitante. Se o licitante
+desatender às exigências habilitatórias, o Pregoeiro examinará a proposta ou o lance subsequente, verificando, após a
+convocação, a sua aceitabilidade e as condições de habilitação, na ordem de classificação, e assim sucessivamente, até a
+apuração de uma proposta ou lance que satisfaça às condições e exigências constantes no Edital e seus anexos.
+12 DA VERIFICAÇÃO DA HABILITAÇÃO:
+12.1 Os documentos de habilitação, de que tratam o item 11, serão examinados pelo Pregoeiro, que verificará a
+autenticidade das certidões junto aos sítios eletrônicos oficiais de órgãos e entidades emissores.
+12.2 As certidões apresentadas na habilitação, que tenham sido expedidas em meio eletrônico, serão tidas como originais
+após terem a autenticidade de seus dados e certificação digital conferidos pela Administração, dispensando nova
+apresentação, exceto se vencido o prazo de validade.
+12.3 A prova de autenticidade de cópia de documento público ou particular poderá ser feita perante agente da
+Administração, mediante apresentação de original ou de declaração de autenticidade por advogado, sob sua
+responsabilidade pessoal.
+12.4 A beneficiária da Lei Complementar nº 123/2006, que tenha apresentado declaração de enquadramento e que possua
+alguma restrição na comprovação de regularidade fiscal e/ou trabalhista, terá sua habilitação condicionada ao envio de
+nova documentação, que comprove a sua regularidade, em 5 (cinco) dias úteis, prazo que poderá ser prorrogado uma
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+7
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+única vez, por igual período, a critério da Administração, desde que seja requerido pelo interessado, de forma motivada
+e durante o transcurso do respectivo prazo.
+12.5 Na hipótese de a proposta vencedora não for aceitável ou o licitante não atender às exigências para habilitação, o
+Pregoeiro examinará a proposta subsequente e assim sucessivamente, na ordem de classificação, até a apuração de uma
+proposta que atenda ao Edital.
+12.6 Constatado o atendimento às exigências estabelecidas no Edital e declarado o licitante vencedor, será oportunizada
+a manifestação da intenção de recurso, que deverá ser manifestada imediatamente, sob pena de preclusão;
+12.6.1 o prazo para a manifestação da intenção de recorrer não será inferior a 10 (dez) minutos.
+13 DO RECURSO:
+13.1 Caberá recurso, no prazo de 3 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em face de:
+a) ato que defira ou indefira pedido de pré-qualificação de interessado ou de inscrição em registro cadastral, sua alteração
+ou cancelamento;
+b) julgamento das propostas;
+c) ato de habilitação ou inabilitação de licitante;
+d) anulação ou revogação da licitação.
+13.2 O prazo para apresentação de contrarrazões será o mesmo do recurso e terá início na data de intimação pessoal ou
+de divulgação da interposição do recurso.
+13.3 Quanto ao recurso apresentado em virtude do disposto nas alíneas “b” e “c” do item 13.1 do presente Edital, serão
+observadas as seguintes disposições:
+a) a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão. O prazo para a manifestação da
+intenção de recorrer não será inferior a 10 (dez) minutos e o prazo para apresentação das razões recursais será iniciado
+na data de intimação ou de lavratura da ata de habilitação ou inabilitação;
+b) a apreciação dar-se-á em fase única.
+13.4 O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, que, se não reconsiderar
+o ato ou a decisão no prazo de 3 (três) dias úteis, encaminhará o recurso com a sua motivação à autoridade superior, a
+qual deverá proferir sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
+13.5 O acolhimento do recurso implicará invalidação apenas de ato insuscetível de aproveitamento.
+13.6 O recurso interposto dará efeito suspensivo ao ato ou à decisão recorrida, até que sobrevenha decisão final da
+autoridade competente.
+14 DO ENCERRAMENTO DA LICITAÇÃO:
+14.1 Encerradas as fases de julgamento e habilitação, e exauridos os recursos administrativos, o processo licitatório será
+encaminhado à autoridade superior, que poderá:
+a) determinar o retorno dos autos para saneamento de irregularidades;
+b) revogar a licitação por motivo de conveniência e oportunidade;
+c) proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre que presente ilegalidade
+insanável;
+d) adjudicar o objeto e homologar a licitação.
+15 DA ATA DE REGISTRO DE PREÇOS:
+15.1 Homologado o resultado da licitação, terá o adjudicatário o prazo de 05 (cinco) dias, contados a partir da data de
+sua convocação, para assinar a Ata de Registro de Preços, cujo prazo de validade encontra-se nela fixado, sob pena de
+decadência do direito à contratação, sem prejuízo das sanções previstas na Lei nº 14.133/2021.
+15.2 O prazo de convocação poderá ser prorrogado uma vez, por igual período, mediante solicitação do licitante mais
+bem classificado ou do fornecedor convocado, desde que:
+a) a solicitação seja devidamente justificada e apresentada dentro do prazo; e
+b) a justificativa apresentada seja aceita pela Administração.
+15.3 Serão formalizadas tantas Atas de Registro de Preços quantas forem necessárias para o registro de todos os itens
+constantes no Termo de Referência, com a indicação do licitante vencedor, a descrição do(s) item(ns), as respectivas
+quantidades, preços registrados e demais condições.
+15.4 A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas, mas não
+obrigará a Administração a contratar, facultada a realização de licitação específica para a aquisição pretendida, desde que
+devidamente justificada.
+15.5 Na hipótese de o convocado não assinar a Ata de Registro de Preços no prazo e nas condições estabelecidas, fica
+facultado à Administração convocar os licitantes remanescentes do cadastro de reserva, na ordem de classificação, para
+fazê-lo em igual prazo e nas condições propostas pelo primeiro classificado.
+15.6 A validade da Ata de Registro de Preços será de 01 (um) ano, a contar da publicação do seu extrato no Diário Oficial
+dos Municípios do Rio Grande do Sul, no endereço eletrônico www.diariomunicipal.com.br/famurs, e poderá ser
+prorrogado, por igual período, desde que comprovado o preço vantajoso, conforme art. 84 da Lei nº 14.133/2021.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+8
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+15.6.1 Havendo prorrogação o quantitativo inicialmente planejado poderá ser replicado para o ano
+seguinte, condicionada a prorrogação e replicação à comprovação da vantajosidade dos preços registrados, à
+demonstração da necessidade pública, à prévia anuência do fornecedor, à manutenção das condições iniciais de habilitação
+e à formalização por termo aditivo.
+15.7 É vedada a participação do órgão ou entidade gerenciadora ou participante em mais de uma ata de registro de
+preços com o mesmo objeto no prazo de validade daquela de que já tiver participado, salvo na ocorrência de ata que
+tenha registrado quantitativo inferior ao máximo previsto no edital, nos termos do art. 82, inciso VIII, da Lei nº
+14.133/2021
+16 DO CANCELAMENTO DO REGISTRO DO LICITANTE E DO PREÇO REGISTRADO:
+16.1 O licitante que teve seu preço registrado poderá ter seu registro cancelado da presente Ata, com consequente
+aplicação das sanções previstas no Edital, no Termo de Referência, se no caso de contratação direta, ou no contrato,
+assegurado o contraditório e a ampla defesa, nas seguintes hipóteses:
+a) quando o fornecedor descumprir as condições da Ata de Registro de Preços sem motivo justificado;
+b) quando o fornecedor não aceitar manter seu preço registrado, na hipótese de não comprovação da existência de fato
+superveniente que inviabilize o preço registrado; ou
+c) quando o fornecedor sofrer a sanção prevista nos incisos III ou IV do caput do art. 156 da Lei Federal nº 14.133/2021.
+16.2 O licitante que teve seu preço registrado poderá ter seu registro cancelado da presente Ata, sem aplicação das
+sanções previstas no Edital, no Termo de Referência, se no caso de contratação direta, ou no contrato, assegurado o
+contraditório e a ampla defesa, nas seguintes hipóteses:
+a) quando o fornecedor solicitar o cancelamento por escrito, por estar impossibilitado de cumprir as exigências desta Ata
+por fato superveniente à licitação, alheio à sua vontade, decorrente de caso fortuito ou força maior, desde que o pedido
+de cancelamento seja devidamente comprovado com a respectiva documentação da situação alegada;
+b) falecimento do registrado.
+16.3 O cancelamento do registro nas hipóteses previstas no item 16.1 será formalizado por despacho do(a) Prefeito(a),
+garantidos os princípios do contraditório e da ampla defesa.
+16.4 Na hipótese de cancelamento do registro de fornecedor, a Administração poderá convocar os demais licitantes
+registrados em ata, em ordem de classificação.
+16.5 O licitante que teve seu preço registrado poderá ter o cancelamento dos preços registrados da presente Ata, sem
+a consequente aplicação das sanções previstas no Edital, no Termo de Referência, se no caso de contratação direta,
+ou no contrato, assegurado o contraditório e a ampla defesa, nas seguintes hipóteses:
+a) quando por razão de interesse público;
+b) quando a pedido do fornecedor, decorrente de caso fortuito ou força maior;
+c) quando o preço registrado se tornar superior ao preço praticado no mercado, por motivo superveniente, a Administração
+convocará o fornecedor para negociar a redução do preço registrado e não houver êxito nas negociações.
+16.6 No caso de se tornar desconhecido o endereço do fornecedor, as comunicações necessárias serão feitas por
+publicação no diário oficial, considerando-se, assim, para todos os efeitos, cancelado, o licitante, da Ata de Registro de
+Preços.
+17 DAS OBRIGAÇÕES DA VENCEDORA:
+17.1 A vencedora deverá observar as normas técnicas aplicáveis ao objeto licitado, bem como as normas de segurança
+do trabalho.
+17.2 A vencedora deverá manter as condições de habilitação e qualificação exigidas na licitação, durante a vigência da
+Ata de Sistema de Registro de Preços e da contratação.
+17.3 Fornecer sensores e leitores/receptores plenamente compatíveis entre si durante toda a vigência da Ata de Registro
+de Preços, constituindo sistema único e funcional, vedada a substituição da marca ou do modelo ofertado sem prévia
+anuência da Administração e comprovação da compatibilidade e do atendimento integral às especificações.
+17.4 Disponibilizar, quando necessário à implantação da solução, sem custo adicional, orientação técnica inicial aos
+profissionais indicados pela Secretaria Municipal de Saúde, abrangendo a aplicação e ativação dos sensores, a utilização
+dos leitores/receptores, o acesso às funcionalidades básicas do sistema e aos dados, e o acionamento dos canais de
+suporte técnico, sem substituir as atribuições dos profissionais de saúde responsáveis pelo acompanhamento clínico dos
+pacientes.
+17.5 Prestar as informações necessárias sobre os canais e procedimentos de logística reversa e de destinação
+ambientalmente adequada dos sensores, aplicadores, leitores/receptores, baterias, cabos, carregadores, embalagens e
+demais componentes, disponibilizados pelo fabricante, importador ou demais responsáveis pela cadeia de fornecimento,
+observada a legislação sanitária e ambiental aplicável.
+17.6 Observar, no tratamento de dados pessoais e de dados de saúde dos pacientes a que eventualmente tiver acesso
+em razão da execução do objeto, as disposições da Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais).
+18 DO FORNECIMENTO E RECEBIMENTO DO OBJETO:
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+9
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+18.1 A entrega do objeto será realizada de forma parcelada, conforme a efetiva necessidade da Secretaria Municipal de
+Saúde. Após o recebimento da Ordem de Compra, que indicará a descrição dos itens e os quantitativos, a contratada terá
+o prazo de até 15 (quinze) dias corridos para realizar a entrega na Secretaria Municipal de Saúde, situada na Rua Floresta,
+nº 1187, Centro, Santo Augusto/RS, em horário previamente estabelecido.
+18.1.1 As solicitações poderão contemplar quantidades distintas de sensores e de leitores/receptores, conforme
+a demanda efetivamente verificada, não sendo obrigatória a aquisição simultânea ou proporcional dos dois itens a cada
+pedido, devendo a contratada, contudo, manter durante toda a execução a plena compatibilidade entre os componentes
+do sistema fornecido, observado, na contratação isolada de item do lote, o disposto no item 17.3 deste Edital.
+18.1.2 O prazo da cláusula 18.1 poderá ser excepcionalmente prorrogado, quando solicitado pela contratada,
+mediante documento protocolado no Protocolo Geral, sito no 2º piso do Centro Administrativo Municipal ou via sistema
+web, no endereço www.santoaugusto.rs.gov.br (autoatendimento-cidadão-emissão de protocolo digital), durante o seu
+transcurso, e desde que devidamente justificado, comprovado e aceito pelo Município.
+18.2 A contratada será integralmente responsável pelo transporte, carga e descarga dos produtos em perfeitas condições
+de uso.
+18.2.1 Verificados defeitos, vícios ou não conformidades com as especificações exigidas, inclusive quanto à
+compatibilidade entre sensores e leitores/receptores e ao prazo de validade dos produtos, a contratada deverá realizar a
+substituição do(s) item(ns) no prazo máximo de 05 (cinco) dias úteis, a contar da notificação da Administração.
+18.2.2 Os produtos fornecidos deverão ser novos, de primeiro uso, entregues em suas embalagens originais,
+íntegras e devidamente identificadas (individuais, no caso dos sensores), sem defeitos ou avarias, acompanhados de
+aplicador, cabos, carregadores/fontes e demais acessórios indispensáveis ao seu pleno funcionamento, bem como de
+manual ou instruções de uso em língua portuguesa, contendo as informações em rotulagem em língua portuguesa: marca,
+modelo, referência, fabricante, data de fabricação, prazo de validade, número de lote, tipo de esterilização (quando estéril)
+e número registro, notificação ou cadastro no Ministério da Saúde e/ou ANVISA, quando exigido, de acordo com a
+legislação em vigor, atendendo integralmente às especificações técnicas, disposições legais e recomendações pertinentes,
+especialmente em relação às normas técnica e sanitárias da Agência Nacional de Vigilância Sanitária (ANVISA), da
+Associação Brasileira de Normas Técnicas (ABNT), do Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO),
+entre outras exigências da legislação em vigor atinente ao objeto licitado, bem como, às prescrições contidas no Art. 39,
+VIII, da Lei Federal nº 8.078/90 (Código de Defesa do Consumidor).
+18.2.3 Os sensores deverão possuir, na data da entrega, validade remanescente não inferior a 2/3 (dois terços)
+do prazo total de validade indicado pelo fabricante.
+18.2.3.1 Todas as despesas necessárias ao fornecimento do objeto, incluindo frete, transporte, carga,
+descarga, tributos, encargos trabalhistas, previdenciários e fiscais, bem como quaisquer outros custos diretos ou indiretos
+decorrentes da execução do objeto, correrão por conta exclusiva da contratada, sem qualquer ônus adicional ao Município.
+18.2.4 Para os produtos sujeitos à vigilância sanitária, por ocasião da entrega, o fornecedor deverá:
+a) comprovar o registro do produto junto à ANVISA, observada a legislação sanitária vigente.
+Obs. Havendo dúvida quanto à necessidade do registrado junto à ANVISA, caberá ao fornecedor comprovar que o produto
+não está sob controle sanitário junto a ANVISA.
+b) comprovar que os produtos são fabricados e/ou importados por empresa devidamente autorizada pela ANVISA,
+mediante apresentação de Autorização de Funcionamento de Empresa (AFE), válida e compatível com a atividade exercida.
+b.1) quando a licitante exercer atividade de fabricação, importação ou distribuição, deverá apresentar
+AFE própria, emitida pela ANVISA.
+b.2) quando a licitante atuar exclusivamente como comerciante ou revendedora, em hipótese de dispensa
+de AFE própria prevista no art. 5º da RDC ANVISA nº 16/2014, deverá apresentar a AFE do fabricante e/ou importador
+dos produtos ofertados.
+Obs. A documentação exigida nas alíneas acima deverá ser apresentada por ocasião da primeira entrega de cada
+produto e sempre que houver alteração de sua regularização sanitária, podendo ser substituída por consulta aos sítios
+eletrônicos oficiais da ANVISA realizada pela fiscalização, constituindo condição para o recebimento do objeto.
+18.2.5 Os equipamentos ofertados deverão possuir indicação de uso que contemple pacientes pediátricos a partir
+de 02 (dois) anos de idade, conforme documentação oficial, instruções de uso e regularização sanitária do produto. Os
+sensores deverão ser de uso individual e descartável, destinados ao monitoramento da glicose em líquido intersticial,
+possuir sistema/aplicador próprio para instalação, ser calibrados de fábrica, dispensando calibração rotineira por glicemia
+capilar durante seu período normal de utilização, ressalvadas as situações previstas pelo fabricante, e possuir duração de
+uso contínuo de, no mínimo, 14 (quatorze) dias.
+18.2.6 Os sensores deverão possibilitar a obtenção automática e frequente das informações glicêmicas,
+permitindo a visualização do valor atual da glicose e das tendências de elevação ou redução dos níveis glicêmicos, bem
+como disponibilizar alertas/alarmes para níveis baixos e elevados de glicose, por meio de dispositivo compatível integrante
+do sistema. Deverão possuir resistência à submersão por, no mínimo, 30 minutos a 1 metro de profundidade e com as
+atividades habituais de higiene e vida diária do paciente e possibilitar armazenamento, transmissão e/ou disponibilização
+do histórico dos dados glicêmicos para acompanhamento do paciente, de seus responsáveis e dos profissionais de saúde,
+conforme funcionalidades do sistema ofertado.
+18.2.7 Os leitores/receptores deverão ser portáteis, reutilizáveis e plenamente compatíveis com os sensores
+ofertados, permitindo, no mínimo, a visualização do valor atual da glicose, tendência de variação, histórico das medições
+e alertas disponibilizados pelo sistema. Deverão possuir tela de fácil visualização e sistema de alimentação adequado à
+sua finalidade, sendo fornecidos com cabo, carregador/fonte e demais acessórios necessários ao funcionamento.
+18.2.8 Os sensores e leitores/receptores deverão ser plenamente compatíveis entre si, constituindo uma única
+solução funcional. A licitante deverá comprovar essa compatibilidade mediante documentação técnica oficial do fabricante,
+manual, instruções de uso, ficha técnica ou outro documento idôneo.
+18.2.9 Todos os produtos deverão possuir regularização sanitária vigente perante a ANVISA, quando exigível,
+cabendo à licitante apresentar a respectiva comprovação nos termos estabelecidos no edital.
+18.2.10 Se necessário, deverá ser disponibilizada pela contratada, sem custo adicional, orientação técnica inicial
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+10
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+aos profissionais indicados pela Secretaria Municipal de Saúde, abrangendo aplicação e ativação dos sensores, utilização
+dos leitores/receptores, acesso às funcionalidades básicas do sistema e acionamento dos canais de suporte.
+18.2.11 Os produtos deverão ser transportados e entregues em condições que preservem sua integridade,
+qualidade e segurança, observando-se as condições de temperatura, armazenamento e transporte determinadas pelo
+fabricante.
+18.2.12 O recebimento definitivo do objeto dependerá da verificação da conformidade do objeto com as especificações
+previstas no Termo de Referência (Anexo II), à regularização sanitária dos produtos e demais regulamentos aplicáveis.
+18.3 Não será admitida a entrega de quantidade maior ou menor que a solicitada na Ordem de Compra, assim como, não
+será admitida a entrega fora dos horários estabelecidos.
+18.4 As despesas de frete, descarregamento e demais despesas diretas e indiretas para o fornecimento do objeto, nas
+condições pactuadas, correrão por conta exclusiva da contratada.
+18.5 As quantidades previstas no Termo de Referência (ANEXO II) são estimativas máximas para o período de validade
+da Ata de Registro de Preços, reservando-se o Município o direito de solicitar o quantitativo que julgar necessário, podendo
+ser parcial, integral ou até mesmo abster-se de adquirir quaisquer itens especificados.
+18.6 Os produtos serão recebidos provisoriamente em até 02 (dois) dias úteis da entrega do objeto pela contratada,
+mediante recibo, e definitivamente no prazo de até 05 (cinco) dias, contados do recebimento provisório, através do ateste
+no documento fiscal pelo(s) Fiscal(is) Técnicos, ratificado pelo(a) Secretário(a) da pasta, depois de comprovada a
+adequação ao objeto licitado. Não serão admitidos, para efeito de recebimento, itens que estejam em desacordo com as
+especificações prescritas na Ordem de Compra, no Edital e seus anexos ou na proposta da adjudicatária.
+18.6.1 A contratada deverá observar rigorosamente as especificações de cada item, conforme o Termo de
+Referência (ANEXO II), especialmente quanto à indicação de uso para pacientes a partir de 02 (dois) anos de idade, à
+duração mínima de 14 (quatorze) dias de uso contínuo do sensor, à calibração de fábrica, à resistência à submersão por,
+no mínimo, 30 (trinta) minutos a 1 (um) metro de profundidade, aos recursos de alerta/alarme para glicose baixa e alta
+e ao armazenamento e disponibilização do histórico de dados glicêmicos, não sendo admitida a entrega de produtos em
+desacordo com as condições estabelecidas.
+18.6.2 Não serão aceitos sensores com validade remanescente inferior à estabelecida no item 18.2.3 deste Edital.
+18.6.3 Os produtos deverão ser transportados e entregues em condições que preservem sua integridade,
+qualidade e segurança, observando-se as condições de temperatura, armazenamento, transporte e conservação
+determinadas pelo fabricante, cabendo à contratada assegurar a integridade dos produtos até o efetivo recebimento pela
+Secretaria Municipal de Saúde.
+18.6.4 Os produtos entregues deverão corresponder à marca, ao modelo e ao fabricante indicados na proposta
+da adjudicatária e possuir registro vigente na ANVISA.
+18.6.5 A contratada deverá responsabilizar-se por todas as etapas necessárias ao fornecimento, incluindo
+embalagem, transporte, entrega e orientação técnica inicial, quando necessária, sem custos adicionais para a
+Administração além dos valores registrados.
+18.7 Caso o item esteja não atenda as especificações do objeto licitado, poderá a Administração rejeitá-lo, devendo a
+contratada substituir, às suas custas, no prazo de 05 (cinco) dias úteis, sem prejuízo da aplicação das sanções previstas
+no Edital e seus anexos e nas demais normas aplicáveis ao caso.
+18.7.1 Os produtos que apresentarem defeitos de fabricação, avarias, falhas de funcionamento,
+incompatibilidade com o sistema ofertado, prazo de validade inadequado ou qualquer outra desconformidade com o Termo
+de Referência e Ordem de Compra deverão ser substituídos pela contratada, sem ônus adicional para o Município, no
+prazo de até 05 (cinco) dias úteis da notificação.
+18.8 O recebimento do objeto deste certame não exclui a responsabilidade da contratada quanto aos vícios ocultos, ou
+seja, só manifestados quando da sua normal utilização pelo Município de Santo Augusto-RS.
+18.9 A contratada responderá pelos vícios de qualidade e de quantidade dos produtos fornecidos, nos termos dos arts.
+18 e 26 da Lei Federal nº 8.078/1990 (Código de Defesa do Consumidor – CDC). A garantia contratual prevista nesta
+cláusula complementa a garantia legal, nos termos do art. 50 do CDC, e não a exclui nem a reduz. O recebimento provisório
+ou definitivo não exclui a responsabilidade da contratada pelos produtos fornecidos, nos termos do art. 140, § 2º, da Lei
+Federal nº 14.133/2021.
+18.9.1 A contratada responde perante o Município pelos vícios dos produtos fornecidos, solidariamente com o
+fabricante, nos termos do art. 18 do CDC. Ela não poderá se eximir das obrigações desta cláusula alegando que a
+responsabilidade é exclusiva do fabricante, do importador ou da assistência técnica.
+18.10 Durante a utilização, os sensores que apresentarem defeito de fabricação, falha de funcionamento, interrupção da
+leitura antes do prazo de uso indicado pelo fabricante ou outra não conformidade imputável ao produto deverão ser
+substituídos por unidades novas, sem ônus para o Município. A substituição observará as condições de garantia do
+fabricante e deverá ocorrer no prazo de até 03 (três) dias úteis, contados da notificação da Administração.
+18.10.1 Os produtos destinam-se ao monitoramento contínuo de glicose de crianças e adolescentes e são,
+portanto, produtos essenciais. Por isso, a Administração poderá exigir a substituição imediata, sem aguardar o prazo de
+30 (trinta) dias do art. 18, § 1º, do CDC, nos termos do § 3º do mesmo artigo.
+18.10.2 A substituição não poderá ser condicionada à prévia análise técnica do fabricante nem à devolução do
+sensor defeituoso. A Secretaria Municipal de Saúde informará, sempre que possível, o lote, o número de série e a descrição
+da falha,
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+11
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+18.11 Os leitores/receptores terão garantia contratual mínima de 12 (doze) meses, ou o prazo do fabricante, se maior,
+contada do recebimento definitivo. A garantia cobre defeitos de fabricação e de funcionamento e inclui peças,
+componentes, mão de obra, frete, retirada e devolução, sem custos adicionais para o Município.
+18.11.1 Constatado defeito coberto pela garantia, a contratada deverá providenciar atendimento, reparo ou
+substituição do equipamento. O vício deverá ser sanado no prazo máximo de 30 (trinta) dias corridos, contados da
+comunicação da Administração, nos termos do art. 18, § 1º, do CDC.
+18.12 Para evitar a interrupção do monitoramento do paciente, a contratada deverá fornecer, no prazo de até 03 (três)
+dias úteis da comunicação, leitor/receptor provisório compatível com os sensores em uso, que ficará à disposição até a
+devolução do equipamento reparado ou a sua substituição definitiva.
+18.13 A ocorrência de quaisquer danos ou acidentes com seus próprios funcionários, servidores ou a terceiros em virtude
+de dolo ou culpa da contratada no fornecimento do objeto, será de inteira responsabilidade e ônus da contratada,
+independentemente de outras cominações contratuais ou legais a que estiver sujeita.
+18.14 As Ordens de Compra, bem como eventuais solicitações e notificações, serão encaminhadas ao e-mail informado
+pela contratada em sua proposta, que deverá confirmar o recebimento no prazo de até 4 (quatro) horas. A ausência de
+confirmação nesse prazo implicará recebimento tácito para todos os fins previstos no Edital e seus anexos.
+18.15 O documento fiscal deverá, obrigatoriamente, ser entregue juntamente com o objeto, contendo, em local de fácil
+visualização, o número do item com todas as suas especificações, o número do Pregão, o número da Ordem de Compra,
+bem como os dados bancários (Banco, Agência e Conta) para pagamento.
+18.16 Os fornecedores dos bens deverão observar o Decreto Municipal nº 4.345/2022, emitindo o documento fiscal com
+a alíquota de Imposto de Renda aplicada em conformidade com as regras de retenção previstas na Instrução Normativa
+RFB nº 1.234/2012. Na hipótese de não incidência, deverá constar no documento fiscal a fundamentação legal da isenção.
+19 DOS PRAZOS E CONDIÇÕES DE PAGAMENTO:
+19.1 O pagamento será efetuado a cada fornecimento, após a entrega do quantitativo constante da respectiva Ordem de
+Compra e o recebimento definitivo, por meio de ordem bancária na conta informada pela contratada no documento fiscal,
+em até 30 (trinta) dias, observada a ordem cronológica de que trata o art. 141 da Lei Federal nº 14.133/2021 e os prazos
+estabelecidos no Decreto Executivo nº 3.980/2018 e na Lei Federal nº 14.133/2021 e alterações, contados do recebimento
+do documento fiscal pela Secretaria de Finanças, atestado pelo(s) Fiscal(is) e ratificado pelo(a) Secretário(a) da pasta
+dando conta:
+a) do recebimento do constante da Ordem de Compra, do cumprimento das condições estipuladas no Edital e
+seus anexos e na Proposta Financeira da contratada;
+b) da verificação da conformidade das informações do documento fiscal e sua autenticidade e
+c) da conferência da regularidade fiscal e trabalhista da contratada, mediante consulta à: Certidão Conjunta
+Negativa ou Positiva com Efeitos de Negativa para com a Fazenda Federal, Certidão Negativa ou Positiva com Efeitos de
+Negativa para com o Fundo de Garantia por Tempo de Serviço-FGTS, Certidão Negativa ou Positiva com Efeitos de Negativa
+de Débitos Trabalhistas-CNDT e da Certidão Negativa ou Positiva com Efeitos de Negativa para com a Fazenda Municipal,
+esta última se a contratada for sediada no Município de Santo Augusto-RS.
+19.2 No caso de incorreções da documentação os mesmos serão devolvidos à contratada para as correções necessárias,
+não respondendo o Município por quaisquer encargos resultantes de atrasos na liquidação dos pagamentos
+correspondentes.
+19.3 Não será efetuado qualquer pagamento à contratada enquanto perdurar pendência de liquidação de obrigações em
+virtude de penalidades ou inadimplência contratual, podendo o Município reter do valor da fatura a importância devida,
+até a regularização de suas obrigações.
+19.4 Os pagamentos em atraso, somente serão corrigidos monetariamente, caso derivar de culpa do Município. Neste
+caso, incidirá correção calculada pela variação do IPCA-Índice de Preços ao Consumidor Amplo a ser aplicado sobre o total
+do débito em atraso.
+19.5 Por ocasião do pagamento serão processadas as retenções tributárias prevista na legislação aplicável vigente.
+19.6 A contratada deverá emitir as notas fiscais em observância às regras de retenção dispostas na Instrução Normativa
+RFB nº 1234/2012, quando for o caso, sob pena de não aceitação. As notas fiscais emitidas em desacordo incorrerão na
+retenção do Imposto de Renda, na forma prevista neste Decreto Executivo nº 4.345/2022.
+19.7 A inadimplência da contratada com relação aos encargos sociais, trabalhistas, fiscais e comerciais ou indenizações,
+não transfere ao Município, a responsabilidade por seu pagamento, nem poderá onerar o objeto contratado, de acordo
+com o art. 121, § 1º, da Lei Federal nº 14.133/2021.
+19.8 Os preços registrados são fixos e irreajustáveis pelo prazo de 12 (doze) meses, contados da data do orçamento
+estimado. Após esse prazo, havendo prorrogação da Ata de Registro de Preços, os preços poderão ser reajustados pela
+variação do Índice Nacional de Preços ao Consumidor Amplo – IPCA/IBGE acumulada no período, mediante solicitação da
+contratada, nos termos do art. 25, § 7º, da Lei nº 14.133/2021 e do item 6.1.4 da Ata de Registro de Preços (ANEXO I).
+19.9 Os preços registrados poderão ser revistos para restabelecimento do equilíbrio econômico-financeiro, nos termos do
+art. 124, II, “d”, da Lei nº 14.133/2021, mediante comprovação documental do fato superveniente.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+12
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+20 DAS SANÇÕES ADMINISTRATIVAS:
+20.1 A licitante ou a contratada será responsabilizada administrativamente pelas seguintes infrações:
+a) dar causa à inexecução parcial do contrato;
+b) dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos serviços
+públicos ou ao interesse coletivo;
+c) dar causa à inexecução total do contrato;
+d) deixar de entregar a documentação exigida para o certame;
+e) não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+f) não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado dentro do
+prazo de validade de sua proposta;
+g) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação
+ou a execução do contrato;
+i) fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+k) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+l) praticar ato lesivo previsto no art. 5º da Lei nº 12.846/2013.
+20.2 Serão aplicadas ao responsável pelas infrações administrativas previstas no item 20.1 as seguintes sanções, nos
+termos do art. 156 da Lei Federal nº 14.133/2021:
+a) advertência, aplicada exclusivamente pela infração prevista na alínea "a" do item 20.1, quando não se justificar a
+imposição de penalidade mais grave;
+b) multa, de mora ou compensatória, nos percentuais e bases de cálculo definidos nos itens 20.4 e 20.5 deste Edital,
+observado, quanto à multa compensatória, o mínimo de 0,5% (cinco décimos por cento) e o máximo de 30% (trinta por
+cento) do valor do contrato licitado ou celebrado, nos termos do art. 156, § 3º, da Lei Federal nº 14.133/2021;
+c) impedimento de licitar e contratar, aplicado pelas infrações previstas nas alíneas "b", "c", "d", "e", "f" e "g" do item
+20.1, quando não se justificar a imposição de penalidade mais grave, no âmbito da Administração Pública direta e indireta
+do Município de Santo Augusto-RS, pelo prazo máximo de 3 (três) anos;
+d) declaração de inidoneidade para licitar ou contratar, aplicada pelas infrações previstas nas alíneas "h", "i", "j", "k" e "l"
+do item 20.1, bem como pelas infrações previstas nas alíneas "b" a "g" do mesmo item que justifiquem a imposição de
+penalidade mais grave que a prevista na alínea "c" deste item, no âmbito da Administração Pública direta e indireta de
+todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos.
+20.2.1 A declaração de inidoneidade será precedida de análise jurídica e é de competência exclusiva do(a)
+Secretário(a) Municipal titular da pasta responsável pela contratação, nos termos do art. 156, § 6º, inciso I, da Lei Federal
+nº 14.133/2021.
+20.3 As sanções previstas nas alíneas "a", "c" e "d" do item 20.2 poderão ser aplicadas cumulativamente com a prevista
+na alínea "b" do mesmo item.
+20.4 O atraso injustificado na execução do objeto contratual, em relação aos prazos previstos para execução do objeto,
+sujeitará a contratada à multa de mora, nos termos do art. 162 da Lei Federal nº 14.133/2021, calculada na seguinte
+proporção:
+a) 0,33% (trinta e três centésimos por cento) ao dia de atraso injustificado, incidente sobre o valor da parcela inadimplida,
+até o limite de 15 (quinze) dias de atraso;
+b) 0,50% (cinco décimos por cento) ao dia de atraso injustificado, a partir do 16º (décimo sexto) até o 30º (trigésimo)
+dia de atraso, incidente sobre o valor da parcela inadimplida.
+20.4.1 Considera-se parcela inadimplida o valor correspondente aos itens constantes da Ordem de Compra que
+não tenham sido entregues no prazo.
+20.4.2 O montante acumulado da multa de mora não poderá ultrapassar 15% (quinze por cento) do valor da
+parcela inadimplida.
+20.4.3 Decorrido o prazo limite de 30 (trinta) dias de atraso injustificado, resta configurada a inexecução parcial
+ou total do contrato, podendo a Administração:
+a) promover a extinção unilateral do contrato, nos termos do art. 137, I, da Lei Federal nº 14.133/2021;
+b) converter a multa de mora em multa compensatória, na forma do item 20.5, e aplicar as demais sanções previstas no
+art. 156 da mesma Lei, respeitados o contraditório e a ampla defesa, nos termos do parágrafo único do art. 162 da Lei
+Federal nº 14.133/2021.
+20.4.4 A aplicação da multa de mora não impede que a Administração a cumule com as sanções de advertência,
+impedimento de licitar e contratar ou declaração de inidoneidade, nem com a exigência de reparação de eventuais
+prejuízos causados.
+20.4.5 O valor da multa aplicada será descontado dos pagamentos devidos pela Administração. Não havendo
+pagamento voluntário ou saldo suficiente, o valor será inscrito em dívida ativa e cobrado judicialmente.
+20.4.6 Os limites mínimo e máximo previstos no art. 156, § 3º, da Lei Federal nº 14.133/2021 aplicam-se à
+multa compensatória de que trata o item 20.5, calculada sobre o valor do contrato, não se confundindo com a multa de
+mora deste item, apurada por dia de atraso sobre o valor da parcela inadimplida, nos termos do art. 162 da mesma Lei.
+20.5 A multa compensatória será aplicada ao responsável pelas infrações previstas no item 20.1, nos seguintes
+percentuais:
+Infração (item 20.1)
+
+Percentual
+
+Base de cálculo
+
+a) inexecução parcial do contrato
+
+10%
+
+valor do contrato não cumprido
+
+b) inexecução parcial com grave dano
+
+20%
+
+valor do contrato não cumprido
+
+c) inexecução total do contrato
+
+30%
+
+valor total do contrato
+
+d) deixar de entregar a documentação exigida
+
+2%
+
+valor estimado do(s) item(ns) em que a licitante participou
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+13
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+e) não manter a proposta
+
+3%
+
+valor estimado do(s) item(ns) em que a licitante participou
+
+f) não celebrar o contrato quando convocado
+
+5%
+
+valor estimado do(s) item(ns) em que a licitante participou
+
+g) retardamento da execução sem motivo justificado
+
+8%
+
+valor total do contrato
+
+h) apresentar declaração ou documentação falsa
+
+20%
+
+valor do contrato ou valor estimado do(s) item(ns) em que
+a licitante participou
+
+i) fraudar a licitação ou praticar ato fraudulento
+
+25%
+
+valor do contrato ou valor estimado do(s) item(ns) em que
+a licitante participou
+
+j) comportar-se de modo inidôneo ou cometer fraude
+
+25%
+
+valor do contrato ou valor estimado do(s) item(ns) em que
+a licitante participou
+
+k) praticar atos ilícitos para frustrar a licitação
+
+25%
+
+valor do contrato ou valor estimado do(s) item(ns) em que
+a licitante participou
+
+l) praticar ato lesivo do art. 5º da Lei nº 12.846/2013
+
+30%
+
+valor do contrato ou valor estimado do(s) item(ns) em que
+a licitante participou
+
+20.5.1 Nas infrações praticadas por licitante ainda não contratada, a base de cálculo será o valor estimado do(s)
+item(ns) para o(s) qual(is) a licitante apresentou proposta, conforme os valores de referência constantes do item 1 do
+Edital, e não o valor global estimado da licitação.
+20.5.2 O valor final apurado a título de multa compensatória não poderá ser inferior a 0,5% (cinco décimos por
+cento) nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado, considerado, no caso de licitante
+ainda não contratada, o valor estimado do(s) item(ns) em que participou.
+20.5.3 Os percentuais poderão ser reduzidos ou majorados em até 1/3 (um terço), mediante decisão
+fundamentada, observados os critérios do item 20.6 e os limites do item 20.5.2.
+20.5.4 A multa compensatória prevista na alínea "g" da tabela deste item somente será aplicada na hipótese de
+conversão da multa de mora prevista no item 20.4.3, alínea "b", vedada a sua cumulação com a multa de mora pelo
+mesmo fato.
+20.6 Na aplicação das sanções serão considerados, nos termos do art. 156, § 1º, da Lei Federal nº 14.133/2021:
+a) a natureza e a gravidade da infração cometida;
+b) as peculiaridades do caso concreto;
+c) as circunstâncias agravantes ou atenuantes;
+d) os danos que dela provierem para a Administração Pública;
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de
+controle.
+20.7 Na aplicação da sanção prevista no item 20.2, alínea "b", será facultada a defesa do interessado no prazo de 15
+(quinze) dias úteis, contado da data de sua intimação, nos termos do art. 157 da Lei Federal nº 14.133/2021.
+20.8 Para aplicação das sanções previstas nas alíneas "c" e "d" do item 20.2, a licitante ou a contratada será intimada
+para, no prazo de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas
+que pretenda produzir, em processo de responsabilização conduzido por comissão composta de 2 (dois) ou mais servidores
+estáveis, nos termos do art. 158 da Lei Federal nº 14.133/2021.
+20.9 Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis
+pela comissão, a licitante ou a contratada poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado
+da data da intimação.
+20.10 Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias,
+protelatórias ou intempestivas.
+20.11 A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar,
+encobrir ou dissimular a prática dos atos ilícitos previstos na Lei Federal nº 14.133/2021 ou para provocar confusão
+patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus
+administradores e sócios com poderes de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com
+relação de coligação ou controle, de fato ou de direito, com o sancionado, observados, em todos os casos, o contraditório,
+a ampla defesa e a obrigatoriedade de análise jurídica prévia, nos termos do art. 160 da mesma Lei.
+20.12 É admitida a reabilitação da licitante ou contratado perante a própria autoridade que aplicou a penalidade, exigidos,
+cumulativamente, nos termos do art. 163 da Lei Federal nº 14.133/2021:
+a) reparação integral do dano causado à Administração Pública;
+b) pagamento da multa;
+c) transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade, no caso de impedimento de licitar e contratar,
+ou de 3 (três) anos da aplicação da penalidade, no caso de declaração de inidoneidade;
+d) cumprimento das condições de reabilitação definidas no ato punitivo;
+e) análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos requisitos definidos neste item.
+20.13 A sanção pelas infrações previstas nas alíneas "h" e "l" do item 20.1 exigirá, como condição de reabilitação da
+licitante ou contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável.
+21 DOS PEDIDOS DE ESCLARECIMENTOS E IMPUGNAÇÕES:
+21.1 Os pedidos de esclarecimentos referentes ao processo licitatório e os pedidos de impugnações poderão ser enviados
+ao Pregoeiro, até 3 (três) dias úteis anteriores à data fixada para abertura da sessão pública, por meio do seguinte
+sistema eletrônico PREGÃO ONLINE BANRISUL, no endereço eletrônico www.pregaobanrisul.com.br.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+14
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+21.2 As respostas aos pedidos de esclarecimentos e às impugnações serão divulgadas no mesmo sistema eletrônico
+previsto no subitem 21.1, até o último dia útil anterior à data da abertura do certame, nos termos do art. 164, parágrafo
+único, da Lei nº 14.133/2021.
+22 DAS DISPOSIÇÕES GERAIS:
+22.1 A proponente que vier a ser contratada ficará obrigada a aceitar, nas mesmas condições contratuais, os acréscimos
+ou supressões que se fizerem necessários, por conveniência da Administração, dentro do limite permitido pelo art. 125 da
+Lei nº 14.133/2021, sobre o valor inicial atualizado do contrato.
+22.2 Após a apresentação da proposta, não caberá desistência, salvo por motivo justo decorrente de fato superveniente
+e aceito pelo Pregoeiro.
+22.3 A Administração tem a prerrogativa de fiscalizar o cumprimento satisfatório do objeto da presente licitação, por meio
+de agente designado para tal função, conforme o disposto na Lei nº 14.133/2021.
+22.4 Em caso de divergência entre disposições deste Edital e de seus Anexos ou demais peças que compõem
+o processo prevalecerão as deste Edital.
+22.5 Fica eleito o Foro da Comarca de Santo Augusto-RS para dirimir quaisquer litígios oriundos da licitação e do
+contrato dela decorrente, com expressa renúncia a outro qualquer, por mais privilegiado que seja.
+22.6 Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+ANEXO I – Minuta Ata Registro de Preços;
+ANEXO II - Termo de Referência; e
+ANEXO III – Minuta de Contrato.
+Santo Augusto-RS, 22 de dezembro de 2026
+Lilian Fontoura Depiere,
+Prefeita Municipal
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+15
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+ANEXO I - ATA DE REGISTRO DE PREÇOS Nº ___/2026
+Pregão Eletrônico nº ___/2026
+Processo Licitatório nº ___/2026
+
+Objeto: Registro de Preços para futura e eventual aquisição de sistema para monitoramento contínuo de glicose em
+líquido intersticial, composto por sensores descartáveis e leitores/receptores compatíveis, destinado ao acompanhamento
+de crianças e adolescentes, com idade entre 02 (dois) anos completos e 18 (dezoito) anos incompletos, diagnosticados
+com Diabetes Mellitus Tipo 1 e atendidos pela Rede Municipal de Saúde de Santo Augusto/RS, conforme especificações,
+condições e exigências estabelecidas no Termo de Referência, anexo ao Edital (ANEXO II).
+Aos ___ dias do mês de ____________ de 2026 e nos termos do art. 82, da Lei nº 14.133/2021, o Município de Santo
+Augusto/RS, face a classificação das propostas apresentadas no processo de contratação através de PREGÃO ELETRÔNICO
+para REGISTRO DE PREÇOS, por deliberação do Pregoeiro, homologada em __/__/2026, resolve REGISTRAR OS PREÇOS
+das empresas participantes da licitação, observadas as cláusulas estabelecidas no Edital e seus anexos, que regeu o
+certame e conforme segue:
+1 DO OBJETO:
+Registro de Preços para futura e eventual aquisição de sistema para monitoramento contínuo de glicose em
+líquido intersticial, composto por sensores descartáveis e leitores/receptores compatíveis, destinado ao acompanhamento
+de crianças e adolescentes, com idade entre 02 (dois) anos completos e 18 (dezoito) anos incompletos, diagnosticados
+com Diabetes Mellitus Tipo 1 e atendidos pela Rede Municipal de Saúde de Santo Augusto/RS, conforme especificações,
+condições e exigências estabelecidas no Termo de Referência, anexo ao Edital (ANEXO II), estruturado em lote único
+(LOTE 01), composto pelos Itens 01 (sensor) e 02 (leitor/receptor), mantidos individualizados os preços unitários de cada
+item para fins de fornecimento parcelado.
+2 DOS PREÇOS:
+Os preços registrados, nas condições ofertadas na proposta são as da que seguem:
+Item
+
+Qnt. Estimada
+
+Un
+
+Especificações
+
+Preço Unit. (R$)
+
+Valor global registrado para o LOTE 01: R$ ____________ (______________________________________).
+3 DA ADESÃO À ATA DE REGISTRO DE PREÇOS:
+Não será admitida a adesão à Ata de Registro de Preços decorrente desta licitação.
+4 DA VEDAÇÃO A ACRÉSCIMO DE QUANTITATIVOS:
+É vedado efetuar acréscimos nos quantitativos fixados na Ata de Registro de Preços.
+5 DA VALIDADE, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS E CADASTRO RESERVA:
+5.1 A validade da Ata de Registro de Preços será de 01 (um) ano, a contar da publicação do seu extrato no Diário Oficial
+dos Municípios do Rio Grande do Sul, no endereço eletrônico www.diariomunicipal.com.br/famurs, e poderá ser
+prorrogado, por igual período, desde que comprovado o preço vantajoso, conforme art. 84 da Lei nº 14.133/2021.
+5.1.1 Havendo prorrogação o quantitativo inicialmente planejado poderá ser replicado para o ano
+seguinte, condicionada a prorrogação e replicação à comprovação da vantajosidade dos preços registrados, à
+demonstração da necessidade pública, à prévia anuência do fornecedor, à manutenção das condições iniciais de habilitação
+e à formalização por termo aditivo.
+5.2 Após a homologação da licitação, deverão ser observadas as seguintes condições para formalização da Ata de Registro
+de Preços:
+5.2.1 Serão registrados na ata os preços e os quantitativos do adjudicatário, que se obriga nos limites dela;
+5.2.2 Será incluído na ata, na forma de anexo, o registro dos licitantes ou dos fornecedores que:
+5.2.2.1 Aceitarem cotar os itens com preços iguais aos do adjudicatário, observada a classificação da
+licitação; e
+5.2.2.2 Mantiverem sua proposta original.
+5.2.3 Será respeitada, nas contratações, a ordem de classificação dos licitantes ou dos fornecedores registrados
+na ata.
+5.3 O registro a que se refere o item 5.2.2 tem por objetivo a formação de cadastro de reserva para o caso de
+impossibilidade de atendimento pelo signatário da ata.
+5.4 Para fins da ordem de classificação, os licitantes ou fornecedores que aceitarem reduzir suas propostas para o preço
+do adjudicatário antecederão aqueles que mantiverem sua proposta original.
+5.5 A habilitação dos licitantes que comporão o cadastro de reserva a que se refere o item 5.2.2 somente será efetuada
+quando houver necessidade de contratação dos licitantes remanescentes, nas seguintes hipóteses:
+5.5.1 Quando o licitante vencedor não assinar a Ata de Registro de Preços, no prazo e nas condições estabelecidos
+no Edital; e
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+16
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+item 8.
+
+5.5.2 Quando houver o cancelamento do registro do licitante ou do registro de preços nas hipóteses previstas no
+
+5.6 O preço registrado com indicação dos licitantes e fornecedores será divulgado no site Oficial do Município e ficará
+disponibilizado durante a vigência da Ata de Registro de Preços.
+5.7 Após a homologação da licitação, o licitante mais bem classificado será convocado para assinar a Ata de Registro de
+Preços, no prazo e nas condições estabelecidos no Edital de licitação, sob pena de decair o direito, sem prejuízo das
+sanções previstas na Lei nº 14.133/2021.
+5.7.1 O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante solicitação do
+licitante, desde que apresentada dentro do prazo, devidamente justificada, e que a justificativa seja aceita pela
+Administração.
+5.8 Quando o convocado não assinar a Ata de Registro de Preços no prazo e nas condições estabelecidos no Edital ou no
+aviso de contratação, e observado o disposto no item 5.2 e subitens, fica facultado à Administração convocar os licitantes
+remanescentes do cadastro de reserva, na ordem de classificação, para fazê-lo em igual prazo e nas condições propostas
+pelo primeiro classificado.
+5.9 Na hipótese de nenhum dos licitantes que trata o item 5.2.2.1, aceitar a contratação nos termos do item anterior, a
+Administração, observados o valor estimado e sua eventual atualização nos termos do Edital, poderá:
+5.9.1 Convocar para negociação os demais licitantes ou fornecedores remanescentes cujos preços foram
+registrados sem redução, observada a ordem de classificação, com vistas à obtenção de preço melhor, mesmo que acima
+do preço do adjudicatário; ou
+5.9.2 Adjudicar e firmar o contrato nas condições ofertadas pelos licitantes ou fornecedores remanescentes,
+atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
+5.10 A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas, mas não
+obrigará a Administração a contratar, facultada a realização de licitação específica para a aquisição pretendida, desde que
+devidamente justificada.
+6 DA ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS:
+6.1 Os preços registrados poderão ser revisados para reestabelecer o equilíbrio econômico financeiro em decorrência de
+eventual redução dos preços praticados no mercado ou de fato que eleve o custo dos itens, nas seguintes situações:
+6.1.1 Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou
+previsíveis de consequências incalculáveis, que inviabilizem a execução da ata tal como pactuada, nos termos da alínea
+“d” do inciso II do caput do art. 124 da Lei nº 14.133/2021;
+6.1.2 Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a superveniência de
+disposições legais, com comprovada repercussão sobre os preços registrados;
+6.1.3 Na hipótese de previsão no Edital ou no aviso de contratação direta de cláusula de reajustamento sobre os
+preços registrados, nos termos da Lei nº 14.133/2021.
+6.1.3.1 No caso de reajustamento, mediante solicitação formal do fornecedor, deverá ser observada a
+contagem da anualidade, aplicando-se como índice de reajuste a variação do Índice de Preços ao Consumidor Amplo
+(IPCA), desde que os preços resultantes permaneçam vantajosos para a Administração Pública.
+6.1.4 Na hipótese de prorrogação da Ata de Registro de Preços, os preços registrados poderão ser reajustados,
+mediante requerimento da detentora da Ata, observada a periodicidade mínima de 1 (um) ano, contado da data do
+orçamento estimado.
+6.1.4.1 Para fins de reajuste, será adotada a variação do Índice Nacional de Preços ao Consumidor AmploIPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) acumulada no período, conforme item 19.8 do
+Edital.
+6.2 O(s) requerimento(s) deverá(ão) ser protocolado(s) no Protocolo Geral, localizado no hall de entrada do Centro
+Administrativo, sito na Rua Coronel Júlio Pereira dos Santos, nº 465, Bairro Centro, Santo Augusto-RS, em dias úteis, de
+2ª feira a 6ª feira, no horário das 08h às 11h30min e das 13h30min às 17h ou via sistema web, no endereço
+www.santoaugusto.rs.gov.br (autoatendimento-cidadão-emissão de protocolo digital).
+6.2.1 Em sendo solicitado o reajuste e/ou reequilíbrio econômico-financeiro, o Município responderá ao pedido
+dentro do prazo máximo de 30(trinta) dias contados da data do protocolo do requerimento.
+7 DA NEGOCIAÇÃO DE PREÇOS REGISTRADOS:
+7.1 Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por motivo superveniente, o
+fornecedor será convocado para negociar a redução do preço registrado.
+7.1.1 Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o fornecedor será liberado do
+compromisso assumido quanto ao item registrado, sem aplicação de penalidades administrativas.
+7.1.2 Na hipótese prevista no item anterior, os fornecedores do cadastro de reserva serão convocados, na ordem
+de classificação, para verificar se aceitam reduzir seus preços aos valores de mercado e não convocará os licitantes que
+tiveram seu registro cancelado.
+7.1.3 Se não obtiver êxito nas negociações, o Município procederá ao cancelamento da Ata de Registro de Preços,
+adotando as medidas cabíveis para obtenção de contratação mais vantajosa.
+7.1.4 Na hipótese de redução do preço registrado, caso firmado contratos decorrentes da Ata de Registro de
+Preços, a fiscalização deverá avaliar a conveniência e a oportunidade de diligenciarem negociação com vistas à alteração
+contratual, observado o disposto no art. 124 da Lei nº 14.133/2021.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+17
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+7.2 Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o fornecedor não poder cumprir as
+obrigações estabelecidas na ata, será facultado ao fornecedor requerer à fiscalização a alteração do preço registrado,
+mediante comprovação de fato superveniente que supostamente o impossibilite de cumprir o compromisso.
+7.2.1 Neste caso, o fornecedor encaminhará, juntamente com o pedido de alteração, a documentação
+comprobatória ou a planilha de custos que demonstre a inviabilidade do preço registrado em relação às condições
+inicialmente pactuadas.
+7.2.2 Na hipótese de não comprovação da existência de fato superveniente que inviabilize o preço registrado, o
+pedido será indeferido pelo Município e o fornecedor deverá cumprir as obrigações estabelecidas na ata, sob pena de
+cancelamento do seu registro, nos termos do item 8.1, sem prejuízo das sanções previstas na Lei nº 14.133/2021, e na
+legislação aplicável.
+7.2.3 Na hipótese de cancelamento do registro do fornecedor, nos termos do item anterior, o gerenciador
+convocará os fornecedores do cadastro de reserva, na ordem de classificação, para verificar se aceitam manter seus preços
+registrados, observado o disposto no item 5.5.
+7.2.4 Se não obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá ao cancelamento da
+Ata de Registro de Preços, nos termos do item 8.4, e adotará as medidas cabíveis para a obtenção da contratação mais
+vantajosa.
+7.2.5 Na hipótese de comprovação da majoração do preço de mercado que inviabilize o preço registrado,
+conforme previsto no item 7.2 e no item 7.2.1, o Município atualizará o preço registrado, de acordo com a realidade dos
+valores praticados pelo mercado.
+7.2.6 O órgão ou entidade gerenciadora comunicará aos órgãos e às entidades que tiverem firmado contratos
+decorrentes da Ata de Registro de Preços sobre a efetiva alteração do preço registrado, para que avaliem a necessidade
+de alteração contratual, observado o disposto no art. 124 da Lei nº 14.133/2021.
+8 DO CANCELAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS REGISTRADOS:
+8.1 O registro do fornecedor será cancelado pelo gerenciador, quando o fornecedor:
+8.1.1 Descumprir as condições da Ata de Registro de Preços, sem motivo justificado;
+8.1.2 Não assinar a ARP/contrato no prazo estabelecido pela Administração sem justificativa razoável e cláusula
+7.2.2;
+8.1.3 Não aceitar manter seu preço registrado, na hipótese prevista no artigo 27, § 2º, do Decreto nº
+11.462/2023; ou
+8.1.4 Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº 14.133/2021.
+8.1.4.1 Na hipótese de aplicação de sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº
+14.133/2021, caso a penalidade aplicada ao fornecedor não ultrapasse o prazo de vigência da Ata de Registro de Preços,
+o Município poderá, mediante decisão fundamentada, decidir pela manutenção do registro de preços, vedadas contratações
+derivadas da ata enquanto perdurarem os efeitos da sanção.
+8.2 O cancelamento de registros nas hipóteses previstas no item 8.1 será formalizado por despacho do Prefeito, garantidos
+os princípios do contraditório e da ampla defesa.
+8.3 Na hipótese de cancelamento do registro do fornecedor, o Município poderá convocar os licitantes que compõem o
+cadastro de reserva, observada a ordem de classificação.
+8.4 O cancelamento dos preços registrados poderá ser realizado pelo Município, em determinada Ata de Registro de
+Preços, total ou parcialmente, nas seguintes hipóteses, desde que devidamente comprovadas e justificadas:
+8.4.1 Por razão de interesse público;
+8.4.2 A pedido do fornecedor, decorrente de caso fortuito ou força maior; ou
+8.4.3 Se não houver êxito nas negociações, nas hipóteses em que o preço de mercado tornar-se superior ou
+inferior ao preço registrado.
+9 GESTÃO E FISCALIZAÇÃO:
+9.1 O acompanhamento e a fiscalização do objeto desta licitação será exercida pelos fiscais técnicos e administrativos,
+bem como pelo gestor, ou por seus respectivos substitutos, designados, aos quais compete anotar, em registro próprio,
+todas as ocorrências relacionadas a execução do objeto, determinando o que for necessário para a regularização das faltas,
+falhas, problemas ou defeitos observados, bem como, acompanhar, fiscalizar, conferir e avaliar o cumprimento do objeto,
+determinando o que for necessário para a regularização das faltas ou dos defeitos observados, além de dirimir e
+desembaraçar quaisquer dúvidas e pendências que surgirem, observando as regras do Decreto Executivo nº 4.113/2020
+e o estabelecido na Lei Federal nº 14.133/2021.
+9.2 Caberá à contratada atender prontamente e dentro do prazo estipulado pela fiscalização quaisquer exigências
+inerentes ao objeto desta licitação, sem que disso decorra qualquer ônus extra para o Município, não implicando essa
+atividade de acompanhamento e fiscalização qualquer exclusão ou redução da responsabilidade da contratada, que é total
+e irrestrita em relação ao objeto, inclusive perante terceiros, respondendo a mesma por qualquer falta, falha, problema,
+irregularidade ou desconformidade observada no fornecimento.
+SMS:
+Gestora: Maristela Andrighetto Callai
+Fiscal Administrativo (Titular/Suplente): Gabriela Righi Matte / Viviane Strada
+Fiscal Técnico (Titular/Suplente): Magda Dornelles Dallabrida Marchezan / Michelli Barcelos Antonow
+10 DAS PENALIDADES:
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+18
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+10.1 O descumprimento do disposto nesta Ata de Registro de Preços ensejará aplicação das penalidades estabelecidas no
+Edital.
+10.1.1 As sanções também se aplicam aos integrantes do cadastro de reserva no registro de preços que,
+convocados nas condições da própria proposta, recusarem injustificadamente a contratação ou não honrarem o
+compromisso assumido injustificadamente após terem assinado a ata.
+10.2 É da competência do gerenciador a aplicação das penalidades decorrentes do descumprimento do pactuado nesta
+Ata de Registro de Preços, exceto nas hipóteses em que o descumprimento disser respeito às contratações dos órgãos ou
+entidade participante, caso no qual caberá ao respectivo órgão participante a aplicação da penalidade.
+10.3 O órgão ou entidade participante deverá comunicar ao órgão gerenciador qualquer das ocorrências previstas no item
+10.1, dada a necessidade de instauração de procedimento para cancelamento do registro do fornecedor.
+11 DAS CONDIÇÕES GERAIS:
+11.1 As condições gerais de execução do objeto, tais como os prazos para entrega e recebimento, as obrigações da
+Administração e do fornecedor registrado, penalidades, fiscalização e demais condições do ajuste, encontram-se definidos
+no Edital e seus anexos, que passa a ser parte integrante desta Ata de Registro de Preços, independente de transcrição.
+11.2 Para firmeza e validade do pactuado, foi lavrada a presente Ata, que, depois de lida e achada em ordem, vai assinada
+pelas partes.
+
+Santo Augusto-RS, __ de ____________________ de 2026
+
+___________________________
+Prefeita Municipal
+
+___________________________
+Representante da Empresa
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+19
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+ANEXO II - TERMO DE REFERÊNCIA:
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+20
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+21
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+22
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+23
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+24
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+25
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+26
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+27
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+28
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+29
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+30
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+31
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+32
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+ANEXO III - MINUTA DE CONTRATO
+CONTRATO Nº ___/20__
+Pregão Eletrônico nº 071/2026 – Sistema de Registro de Preços
+Processo Licitatório nº 293/2026
+Ata de Registro de Preços nº ___/2026
+Pelo presente instrumento, o MUNICÍPIO DE SANTO AUGUSTO, com sede na Rua Coronel Júlio Pereira dos Santos, n° 465, Bairro Centro,
+Santo Augusto-RS, inscrito no CNPJ sob o nº 87.613.105/0001-02, por sua Prefeita, Lilian Fontoura Depiere, com poderes que lhe são
+conferidos pela Lei Orgânica do Município, doravante designado simplesmente MUNICÍPIO e, de outro, a empresa ____________,
+inscrita no CNPJ/MF sob nº XXX, com sede no Município XXX, CEP XXX, neste ato representado por seu sócio proprietário, Sr. XXX,
+doravante denominada CONTRATADA, têm justo e pactuado entre si o presente contrato, mediante as seguintes cláusulas e condições,
+sujeitando-se às normas da Lei Federal nº 14.133/2021, suas alterações e demais dispositivos legais aplicáveis, inclusive os regulamentos
+editados pelo MUNICÍPIO:
+
+1 DA FUNDAMENTAÇÃO:
+O presente é fundamentado no procedimento realizado pelo MUNICÍPIO, através do Edital e anexos do Pregão Eletrônico n°
+_______________ e na proposta vencedora, conforme termos de homologação e de adjudicação e se regerá pelas cláusulas aqui
+previstas, bem como pelas normas da Lei Federal nº 14.133, de 2021 e suas alterações e demais dispositivos legais aplicáveis, inclusive os
+regulamentos editados pelo Município.
+As partes contratantes, de comum acordo, estabelecem entre si este contrato com as seguintes cláusulas:
+
+2 DO OBJETO:
+2.1 Registro de Preços para futura e eventual aquisição de sistema para monitoramento contínuo de glicose em
+líquido intersticial, composto por sensores descartáveis e leitores/receptores compatíveis, destinado ao acompanhamento
+de crianças e adolescentes, com idade entre 02 (dois) anos completos e 18 (dezoito) anos incompletos, diagnosticados
+com Diabetes Mellitus Tipo 1 e atendidos pela Rede Municipal de Saúde de Santo Augusto/RS, conforme especificações,
+condições e exigências estabelecidas no Termo de Referência (ANEXO II).
+2.2 Integram este contrato, independentemente de transcrição, o Edital do Pregão Eletrônico nº 071/2026 e seus
+anexos, a Ata de Registro de Preços nº ___/2026 e a proposta da CONTRATADA, prevalecendo, em caso de divergência,
+as disposições do Edital.
+3 DO PREÇO:
+
+3.1 O preço a ser pago pelo contratante a contratada para o fornecimento será de R$ ____ (_______________) para o
+item 1 - Sensor para sistema de monitoramento contínuo de glicose em líquido intersticial e de R$ ____
+(_______________) para o item 2 - Dispositivo leitor/receptor portátil destinado à utilização em sistema de
+monitoramento contínuo de glicose em líquido intersticial, conforme proposta vencedora da licitação, entendido este como
+preço justo e suficiente para o fornecimento.
+4 DA VIGÊNCIA:
+4.1 O fornecimento será realizado de forma parcelada, mediante Ordens de Compra emitidas pela Secretaria Municipal de
+Saúde, conforme a efetiva necessidade, nas condições estabelecidas no item 18 do Edital, no Termo de Referência e
+cláusula 5ª deste Contrato.
+4.2 O presente contrato terá vigência de 12 (doze) meses, contados da data de sua assinatura, nos termos do art. 105
+da Lei nº 14.133/2021, sem prejuízo das obrigações de garantia e assistência técnica previstas nos itens 5.9 a 5.12 deste
+Contrato, que subsistirão pelos prazos nela fixados.
+5 DO FORNECIMENTO E DO RECEBIMENTO DO OBJETO:
+5.1 A entrega do objeto será realizada de forma parcelada, conforme a efetiva necessidade da Secretaria Municipal de
+Saúde. Após o recebimento da Ordem de Compra, que indicará a descrição dos itens e os quantitativos, a contratada terá
+o prazo de até 15 (quinze) dias corridos para realizar a entrega na Secretaria Municipal de Saúde, situada na Rua Floresta,
+nº 1187, Centro, Santo Augusto/RS, em horário previamente estabelecido.
+5.1.1 As solicitações poderão contemplar quantidades distintas de sensores e de leitores/receptores, conforme a
+demanda efetivamente verificada, não sendo obrigatória a aquisição simultânea ou proporcional dos dois itens a cada
+pedido, devendo a contratada, contudo, manter durante toda a execução a plena compatibilidade entre os componentes
+do sistema fornecido, observado, na contratação isolada de item do lote, o disposto no item 17.3 do Edital.
+5.1.2 O prazo do item 5.1 poderá ser excepcionalmente prorrogado, quando solicitado pela contratada, mediante
+documento protocolado no Protocolo Geral, sito no 2º piso do Centro Administrativo Municipal ou via sistema web, no
+endereço www.santoaugusto.rs.gov.br (autoatendimento-cidadão-emissão de protocolo digital), durante o seu transcurso,
+e desde que devidamente justificado, comprovado e aceito pelo Município.
+5.2 A contratada será integralmente responsável pelo transporte, carga e descarga dos produtos em perfeitas condições
+de uso.
+5.2.1 Verificados defeitos, vícios ou não conformidades com as especificações exigidas, inclusive quanto à
+compatibilidade entre sensores e leitores/receptores e ao prazo de validade dos produtos, a contratada deverá realizar a
+substituição do(s) item(ns) no prazo máximo de 05 (cinco) dias úteis, a contar da notificação da Administração.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+33
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+5.2.2 Os produtos fornecidos deverão ser novos, de primeiro uso, entregues em suas embalagens originais,
+íntegras e devidamente identificadas (individuais, no caso dos sensores), sem defeitos ou avarias, acompanhados de
+aplicador, cabos, carregadores/fontes e demais acessórios indispensáveis ao seu pleno funcionamento, bem como de
+manual ou instruções de uso em língua portuguesa, contendo as informações em rotulagem em língua portuguesa: marca,
+modelo, referência, fabricante, data de fabricação, prazo de validade, número de lote, tipo de esterilização (quando estéril)
+e número registro, notificação ou cadastro no Ministério da Saúde e/ou ANVISA, quando exigido, de acordo com a
+legislação em vigor, atendendo integralmente às especificações técnicas, disposições legais e recomendações pertinentes,
+especialmente em relação às normas técnica e sanitárias da Agência Nacional de Vigilância Sanitária (ANVISA), da
+Associação Brasileira de Normas Técnicas (ABNT), do Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO),
+entre outras exigências da legislação em vigor atinente ao objeto licitado, bem como, às prescrições contidas no Art. 39,
+VIII, da Lei Federal nº 8.078/90 (Código de Defesa do Consumidor).
+5.2.3 Os sensores deverão possuir, na data da entrega, validade remanescente não inferior a 2/3 (dois terços)
+do prazo total de validade indicado pelo fabricante.
+5.2.3.1 Todas as despesas necessárias ao fornecimento do objeto, incluindo frete, transporte, carga,
+descarga, tributos, encargos trabalhistas, previdenciários e fiscais, bem como quaisquer outros custos diretos ou indiretos
+decorrentes da execução do objeto, correrão por conta exclusiva da contratada, sem qualquer ônus adicional ao Município.
+5.2.4 Para os produtos sujeitos à vigilância sanitária, por ocasião da entrega, o fornecedor deverá:
+a) comprovar o registro do produto junto à ANVISA, observada a legislação sanitária vigente.
+Obs. Havendo dúvida quanto à necessidade do registrado junto à ANVISA, caberá ao fornecedor comprovar que o produto
+não está sob controle sanitário junto a ANVISA.
+b) comprovar que os produtos são fabricados e/ou importados por empresa devidamente autorizada pela ANVISA,
+mediante apresentação de Autorização de Funcionamento de Empresa (AFE), válida e compatível com a atividade exercida.
+b.1) quando a licitante exercer atividade de fabricação, importação ou distribuição, deverá apresentar
+AFE própria, emitida pela ANVISA.
+b.2) quando a licitante atuar exclusivamente como comerciante ou revendedora, em hipótese de dispensa
+de AFE própria prevista no art. 5º da RDC ANVISA nº 16/2014, deverá apresentar a AFE do fabricante e/ou importador
+dos produtos ofertados.
+Obs. A documentação exigida nas alíneas acima deverá ser apresentada por ocasião da primeira entrega de cada
+produto e sempre que houver alteração de sua regularização sanitária, podendo ser substituída por consulta aos sítios
+eletrônicos oficiais da ANVISA realizada pela fiscalização, constituindo condição para o recebimento do objeto.
+5.2.5 Os equipamentos ofertados deverão possuir indicação de uso que contemple pacientes pediátricos a partir
+de 02 (dois) anos de idade, conforme documentação oficial, instruções de uso e regularização sanitária do produto. Os
+sensores deverão ser de uso individual e descartável, destinados ao monitoramento da glicose em líquido intersticial,
+possuir sistema/aplicador próprio para instalação, ser calibrados de fábrica, dispensando calibração rotineira por glicemia
+capilar durante seu período normal de utilização, ressalvadas as situações previstas pelo fabricante, e possuir duração de
+uso contínuo de, no mínimo, 14 (quatorze) dias.
+5.2.6 Os sensores deverão possibilitar a obtenção automática e frequente das informações glicêmicas, permitindo
+a visualização do valor atual da glicose e das tendências de elevação ou redução dos níveis glicêmicos, bem como
+disponibilizar alertas/alarmes para níveis baixos e elevados de glicose, por meio de dispositivo compatível integrante do
+sistema. Deverão possuir resistência à submersão por, no mínimo, 30 minutos a 1 metro de profundidade e com as
+atividades habituais de higiene e vida diária do paciente e possibilitar armazenamento, transmissão e/ou disponibilização
+do histórico dos dados glicêmicos para acompanhamento do paciente, de seus responsáveis e dos profissionais de saúde,
+conforme funcionalidades do sistema ofertado.
+5.2.7 Os leitores/receptores deverão ser portáteis, reutilizáveis e plenamente compatíveis com os sensores
+ofertados, permitindo, no mínimo, a visualização do valor atual da glicose, tendência de variação, histórico das medições
+e alertas disponibilizados pelo sistema. Deverão possuir tela de fácil visualização e sistema de alimentação adequado à
+sua finalidade, sendo fornecidos com cabo, carregador/fonte e demais acessórios necessários ao funcionamento.
+5.2.8 Os sensores e leitores/receptores deverão ser plenamente compatíveis entre si, constituindo uma única
+solução funcional. A licitante deverá comprovar essa compatibilidade mediante documentação técnica oficial do fabricante,
+manual, instruções de uso, ficha técnica ou outro documento idôneo.
+5.2.9 Todos os produtos deverão possuir regularização sanitária vigente perante a ANVISA, quando exigível,
+cabendo à licitante apresentar a respectiva comprovação nos termos estabelecidos no edital.
+5.2.10 Se necessário, deverá ser disponibilizada pela contratada, sem custo adicional, orientação técnica inicial
+aos profissionais indicados pela Secretaria Municipal de Saúde, abrangendo aplicação e ativação dos sensores, utilização
+dos leitores/receptores, acesso às funcionalidades básicas do sistema e acionamento dos canais de suporte.
+5.2.11 Os produtos deverão ser transportados e entregues em condições que preservem sua integridade,
+qualidade e segurança, observando-se as condições de temperatura, armazenamento e transporte determinadas pelo
+fabricante.
+5.2.12 O recebimento definitivo do objeto dependerá da verificação da conformidade do objeto com as especificações
+previstas no Termo de Referência (Anexo II), à regularização sanitária dos produtos e demais regulamentos aplicáveis.
+5.3 Não será admitida a entrega de quantidade maior ou menor que a solicitada na Ordem de Compra, assim como, não
+será admitida a entrega fora dos horários estabelecidos.
+5.4 As despesas de frete, descarregamento e demais despesas diretas e indiretas para o fornecimento do objeto, nas
+condições pactuadas, correrão por conta exclusiva da contratada.
+5.5 As quantidades previstas no Termo de Referência (ANEXO II) são estimativas máximas para o período de validade da
+Ata de Registro de Preços, reservando-se o Município o direito de solicitar o quantitativo que julgar necessário, podendo
+ser parcial, integral ou até mesmo abster-se de adquirir quaisquer itens especificados.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+34
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+5.6 Os produtos serão recebidos provisoriamente em até 02 (dois) dias úteis da entrega do objeto pela contratada,
+mediante recibo, e definitivamente no prazo de até 05 (cinco) dias, contados do recebimento provisório, através do ateste
+no documento fiscal pelo(s) Fiscal(is) Técnicos, ratificado pelo(a) Secretário(a) da pasta, depois de comprovada a
+adequação ao objeto licitado. Não serão admitidos, para efeito de recebimento, itens que estejam em desacordo com as
+especificações prescritas na Ordem de Compra, no Edital e seus anexos ou na proposta da adjudicatária.
+5.6.1 A contratada deverá observar rigorosamente as especificações de cada item, conforme o Termo de
+Referência (ANEXO II), especialmente quanto à indicação de uso para pacientes a partir de 02 (dois) anos de idade, à
+duração mínima de 14 (quatorze) dias de uso contínuo do sensor, à calibração de fábrica, à resistência à submersão por,
+no mínimo, 30 (trinta) minutos a 1 (um) metro de profundidade, aos recursos de alerta/alarme para glicose baixa e alta
+e ao armazenamento e disponibilização do histórico de dados glicêmicos, não sendo admitida a entrega de produtos em
+desacordo com as condições estabelecidas.
+5.6.2 Não serão aceitos sensores com validade remanescente inferior à estabelecida no item 5.2.3 deste
+Contrato.
+5.6.3 Os produtos deverão ser transportados e entregues em condições que preservem sua integridade,
+qualidade e segurança, observando-se as condições de temperatura, armazenamento, transporte e conservação
+determinadas pelo fabricante, cabendo à contratada assegurar a integridade dos produtos até o efetivo recebimento pela
+Secretaria Municipal de Saúde.
+5.6.4 Os produtos entregues deverão corresponder à marca, ao modelo e ao fabricante indicados na proposta da
+adjudicatária e possuir registro vigente na ANVISA.
+5.6.5 A contratada deverá responsabilizar-se por todas as etapas necessárias ao fornecimento, incluindo
+embalagem, transporte, entrega e orientação técnica inicial, quando necessária, sem custos adicionais para a
+Administração além dos valores registrados.
+5.7 Caso o item esteja não atenda as especificações do objeto licitado, poderá a Administração rejeitá-lo, devendo a
+contratada substituir, às suas custas, no prazo de 05 (cinco) dias úteis, sem prejuízo da aplicação das sanções previstas
+no Edital e seus anexos e nas demais normas aplicáveis ao caso.
+5.7.1 Os produtos que apresentarem defeitos de fabricação, avarias, falhas de funcionamento, incompatibilidade
+com o sistema ofertado, prazo de validade inadequado ou qualquer outra desconformidade com o Termo de Referência e
+Ordem de Compra deverão ser substituídos pela contratada, sem ônus adicional para o Município, no prazo de até 05
+(cinco) dias úteis da notificação.
+5.8 O recebimento do objeto deste certame não exclui a responsabilidade da contratada quanto aos vícios ocultos, ou
+seja, só manifestados quando da sua normal utilização pelo Município de Santo Augusto-RS.
+5.9 A contratada responderá pelos vícios de qualidade e de quantidade dos produtos fornecidos, nos termos dos arts. 18
+e 26 da Lei Federal nº 8.078/1990 (Código de Defesa do Consumidor – CDC). A garantia contratual prevista nesta cláusula
+complementa a garantia legal, nos termos do art. 50 do CDC, e não a exclui nem a reduz. O recebimento provisório ou
+definitivo não exclui a responsabilidade da contratada pelos produtos fornecidos, nos termos do art. 140, § 2º, da Lei
+Federal nº 14.133/2021.
+5.9.1 A contratada responde perante o Município pelos vícios dos produtos fornecidos, solidariamente com o
+fabricante, nos termos do art. 18 do CDC. Ela não poderá se eximir das obrigações desta cláusula alegando que a
+responsabilidade é exclusiva do fabricante, do importador ou da assistência técnica.
+5.10 Durante a utilização, os sensores que apresentarem defeito de fabricação, falha de funcionamento, interrupção da
+leitura antes do prazo de uso indicado pelo fabricante ou outra não conformidade imputável ao produto deverão ser
+substituídos por unidades novas, sem ônus para o Município. A substituição observará as condições de garantia do
+fabricante e deverá ocorrer no prazo de até 03 (três) dias úteis, contados da notificação da Administração.
+5.10.1 Os produtos destinam-se ao monitoramento contínuo de glicose de crianças e adolescentes e são,
+portanto, produtos essenciais. Por isso, a Administração poderá exigir a substituição imediata, sem aguardar o prazo de
+30 (trinta) dias do art. 18, § 1º, do CDC, nos termos do § 3º do mesmo artigo.
+5.10.2 A substituição não poderá ser condicionada à prévia análise técnica do fabricante nem à devolução do
+sensor defeituoso. A Secretaria Municipal de Saúde informará, sempre que possível, o lote, o número de série e a descrição
+da falha,
+5.11 Os leitores/receptores terão garantia contratual mínima de 12 (doze) meses, ou o prazo do fabricante, se maior,
+contada do recebimento definitivo. A garantia cobre defeitos de fabricação e de funcionamento e inclui peças,
+componentes, mão de obra, frete, retirada e devolução, sem custos adicionais para o Município.
+5.11.1 Constatado defeito coberto pela garantia, a contratada deverá providenciar atendimento, reparo ou
+substituição do equipamento. O vício deverá ser sanado no prazo máximo de 30 (trinta) dias corridos, contados da
+comunicação da Administração, nos termos do art. 18, § 1º, do CDC.
+5.12 Para evitar a interrupção do monitoramento do paciente, a contratada deverá fornecer, no prazo de até 03 (três)
+dias úteis da comunicação, leitor/receptor provisório compatível com os sensores em uso, que ficará à disposição até a
+devolução do equipamento reparado ou a sua substituição definitiva.
+5.13 A ocorrência de quaisquer danos ou acidentes com seus próprios funcionários, servidores ou a terceiros em virtude
+de dolo ou culpa da contratada no fornecimento do objeto, será de inteira responsabilidade e ônus da contratada,
+independentemente de outras cominações contratuais ou legais a que estiver sujeita.
+5.14 As Ordens de Compra, bem como eventuais solicitações e notificações, serão encaminhadas ao e-mail informado
+pela contratada em sua proposta, que deverá confirmar o recebimento no prazo de até 4 (quatro) horas. A ausência de
+confirmação nesse prazo implicará recebimento tácito para todos os fins previstos no Edital e seus anexos.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+35
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+5.15 O documento fiscal deverá, obrigatoriamente, ser entregue juntamente com o objeto, contendo, em local de fácil
+visualização, o número do item com todas as suas especificações, o número do Pregão, o número da Ordem de Compra,
+bem como os dados bancários (Banco, Agência e Conta) para pagamento.
+5.16 Os fornecedores dos bens deverão observar o Decreto Municipal nº 4.345/2022, emitindo o documento fiscal com a
+alíquota de Imposto de Renda aplicada em conformidade com as regras de retenção previstas na Instrução Normativa
+RFB nº 1.234/2012. Na hipótese de não incidência, deverá constar no documento fiscal a fundamentação legal da isenção.
+6 DAS DOTAÇÕES ORÇAMENTÁRIAS:
+As despesas oriundas desta contratação correrão à conta da seguinte dotação orçamentária: ______/___-___
+consignada no orçamento vigente do Município para o exercício 2026.
+7 DOS PRAZOS E CONDIÇÕES DE PAGAMENTO:
+7.1 O pagamento será efetuado, conforme quantidade efetivamente fornecida, por meio de ordem bancária na conta indicada
+pela contratada no documento fiscal correspondente, em até 30 (trinta) dias, observando os prazos estabelecidos no Decreto
+Executivo nº 3.980, de 2018 e na Lei Federal nº 14.133, de 2021 e alterações, contados do recebimento do documento fiscal pela
+Secretaria de Finanças, atestado pelo(s) Fiscal(is) e ratificado pelo(a) Secretário(a) da pasta dando conta:
+a) do recebimento do constante da Ordem de Compra, do cumprimento das condições estipuladas no Edital e seus
+anexos e na Proposta Financeira da contratada;
+b) da verificação da conformidade das informações do documento fiscal e sua autenticidade e
+c) da conferência da regularidade fiscal e trabalhista da contratada, mediante consulta à: Certidão Conjunta Negativa
+ou Positiva com Efeitos de Negativa para com a Fazenda Federal, Certidão Negativa ou Positiva com Efeitos de Negativa para com
+o Fundo de Garantia por Tempo de Serviço-FGTS, Certidão Negativa ou Positiva com Efeitos de Negativa de Débitos TrabalhistasCNDT e da Certidão Negativa ou Positiva com Efeitos de Negativa para com a Fazenda Municipal, esta última se a contratada for
+sediada no Município de Santo Augusto-RS.
+7.2 No caso de incorreções da documentação os mesmos serão devolvidos à contratada para as correções necessárias, não
+respondendo o Município por quaisquer encargos resultantes de atrasos na liquidação dos pagamentos correspondentes.
+7.3 Não será efetuado qualquer pagamento à contratada enquanto perdurar pendência de liquidação de obrigações em virtude de
+sanções ou inadimplência contratual, podendo o Município reter do valor da fatura a importância devida, até a regularização de
+suas obrigações.
+7.4 Os pagamentos em atraso, somente serão corrigidos monetariamente, caso derivar de culpa do Município. Neste caso, incidirá
+correção calculada pela variação do IPCA-Índice de Preços ao Consumidor Amplo a ser aplicado sobre o total do débito em atraso.
+8 DO REAJUSTAMENTO E DO EQUILÍBRIO ECONÔMICO FINANCEIRO:
+8.1 Os preços poderão ser revisados para restabelecimento do equilíbrio econômico-financeiro da contratação, em caso de força
+maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis,
+que inviabilizem a execução do contrato tal como pactuado, respeitada, em qualquer caso, a repartição objetiva de risco, caso
+estabelecida no contrato, nos termos da alínea "d" do inciso II do artigo 124 da Lei Federal nº 14.133/2021.
+8.2 Os preços poderão ser reajustados, observada a periodicidade mínima de 1 (um) ano, com data-base vinculada à data do
+orçamento estimado. Para fins de reajuste, será adotado o Índice Nacional de Preços ao Consumidor Amplo-IPCA, apurado pelo
+IBGE.
+8.3 O reajuste e a recomposição do equilíbrio econômico-financeiro dependerão de requerimento da contratada, acompanhado da
+respectiva memória de cálculo e, no caso da recomposição, da documentação que comprove a ocorrência de evento alheio à sua
+responsabilidade.
+8.3.1 O(s) requerimento(s) de solicitação deverá(ão) ser protocolado(s) no Protocolo Geral, localizado no hall de entrada
+do Centro Administrativo, sito na Rua Coronel Júlio Pereira dos Santos, nº 465, Bairro Centro, Santo Augusto-RS, em dias úteis,
+de 2ª feira a 6ª feira, no horário das 08h às 11h30min e das 13h30min às 17h ou via sistema web, no endereço
+www.santoaugusto.rs.gov.br (autoatendimento-cidadão-emissão de protocolo digital).
+8.3.2 O Município deverá responder ao requerimento no prazo de até 15 (quinze) dias, admitida a suspensão desse
+prazo para realização de diligências ou apresentação de documentos complementares.
+9 DAS SANÇÕES ADMINISTRATIVAS:
+9.1 A licitante ou a contratada será responsabilizada administrativamente pelas seguintes infrações:
+a) dar causa à inexecução parcial do contrato;
+b) dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos serviços públicos ou
+ao interesse coletivo;
+c) dar causa à inexecução total do contrato;
+d) deixar de entregar a documentação exigida para o certame;
+e) não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+f) não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado dentro do prazo de
+validade de sua proposta;
+g) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação ou a
+execução do contrato;
+i) fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+k) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+l) praticar ato lesivo previsto no art. 5º da Lei nº 12.846/2013.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+36
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+9.2 Serão aplicadas ao responsável pelas infrações administrativas previstas no item 9.1 as seguintes sanções, nos termos do art.
+156 da Lei Federal nº 14.133/2021:
+a) advertência, aplicada exclusivamente pela infração prevista na alínea "a" do item 9.1, quando não se justificar a imposição de
+penalidade mais grave;
+b) multa, de mora ou compensatória, nos percentuais e bases de cálculo definidos nos itens 9.4 e 9.5 deste Contrato, observado,
+quanto à multa compensatória, o mínimo de 0,5% (cinco décimos por cento) e o máximo de 30% (trinta por cento) do valor do
+contrato licitado ou celebrado, nos termos do art. 156, § 3º, da Lei Federal nº 14.133/2021;
+c) impedimento de licitar e contratar, aplicado pelas infrações previstas nas alíneas "b", "c", "d", "e", "f" e "g" do item 9.1, quando
+não se justificar a imposição de penalidade mais grave, no âmbito da Administração Pública direta e indireta do Município de Santo
+Augusto-RS, pelo prazo máximo de 3 (três) anos;
+d) declaração de inidoneidade para licitar ou contratar, aplicada pelas infrações previstas nas alíneas "h", "i", "j", "k" e "l" do item
+9.1, bem como pelas infrações previstas nas alíneas "b" a "g" do mesmo item que justifiquem a imposição de penalidade mais
+grave que a prevista na alínea "c" deste item, no âmbito da Administração Pública direta e indireta de todos os entes federativos,
+pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos.
+9.2.1 A declaração de inidoneidade será precedida de análise jurídica e é de competência exclusiva do(a) Secretário(a)
+Municipal titular da pasta responsável pela contratação, nos termos do art. 156, § 6º, inciso I, da Lei Federal nº 14.133/2021.
+9.3 As sanções previstas nas alíneas "a", "c" e "d" do item 9.2 poderão ser aplicadas cumulativamente com a prevista na alínea
+"b" do mesmo item.
+9.4 O atraso injustificado na execução do objeto contratual, em relação aos prazos previstos para execução do objeto, sujeitará
+a contratada à multa de mora, nos termos do art. 162 da Lei Federal nº 14.133/2021, calculada na seguinte proporção:
+a) 0,33% (trinta e três centésimos por cento) ao dia de atraso injustificado, incidente sobre o valor da parcela inadimplida, até o
+limite de 15 (quinze) dias de atraso;
+b) 0,50% (cinco décimos por cento) ao dia de atraso injustificado, a partir do 16º (décimo sexto) até o 30º (trigésimo) dia de
+atraso, incidente sobre o valor da parcela inadimplida.
+9.4.1 Considera-se parcela inadimplida o valor correspondente aos itens constantes da Ordem de Compra que não
+tenham sido entregues no prazo.
+9.4.2 O montante acumulado da multa de mora não poderá ultrapassar 15% (quinze por cento) do valor da parcela
+inadimplida.
+9.4.3 Decorrido o prazo limite de 30 (trinta) dias de atraso injustificado, resta configurada a inexecução parcial ou total
+do contrato, podendo a Administração:
+a) promover a extinção unilateral do contrato, nos termos do art. 137, I, da Lei Federal nº 14.133/2021;
+b) converter a multa de mora em multa compensatória, na forma do item 9.5, e aplicar as demais sanções previstas no
+art. 156 da mesma Lei, respeitados o contraditório e a ampla defesa, nos termos do parágrafo único do art. 162 da Lei Federal nº
+14.133/2021.
+9.4.4 A aplicação da multa de mora não impede que a Administração a cumule com as sanções de advertência,
+impedimento de licitar e contratar ou declaração de inidoneidade, nem com a exigência de reparação de eventuais prejuízos
+causados.
+9.4.5 O valor da multa aplicada será descontado dos pagamentos devidos pela Administração. Não havendo pagamento
+voluntário ou saldo suficiente, o valor será inscrito em dívida ativa e cobrado judicialmente.
+9.4.6 Os limites mínimo e máximo previstos no art. 156, § 3º, da Lei Federal nº 14.133/2021 aplicam-se à multa
+compensatória de que trata o item 9.5, calculada sobre o valor do contrato, não se confundindo com a multa de mora deste item,
+apurada por dia de atraso sobre o valor da parcela inadimplida, nos termos do art. 162 da mesma Lei.
+9.5 A multa compensatória será aplicada ao responsável pelas infrações previstas no item 9.1, nos seguintes percentuais:
+Infração (item 9.1)
+
+Percentual
+
+Base de cálculo
+
+a) inexecução parcial do contrato
+
+10%
+
+valor do contrato não cumprido
+
+b) inexecução parcial com grave dano
+
+20%
+
+valor do contrato não cumprido
+
+c) inexecução total do contrato
+
+30%
+
+valor total do contrato
+
+d) deixar de entregar a documentação exigida
+
+2%
+
+valor estimado do(s) item(ns) em que a licitante
+participou
+
+e) não manter a proposta
+
+3%
+
+valor estimado do(s) item(ns) em que a licitante
+participou
+
+f) não celebrar o contrato quando convocado
+
+5%
+
+valor estimado do(s) item(ns) em que a licitante
+participou
+
+g) retardamento da execução sem motivo justificado
+
+8%
+
+valor total do contrato
+
+h) apresentar declaração ou documentação falsa
+
+20%
+
+valor do contrato ou valor estimado do(s)
+item(ns) em que a licitante participou
+
+i) fraudar a licitação ou praticar ato fraudulento
+
+25%
+
+valor do contrato ou valor estimado do(s)
+item(ns) em que a licitante participou
+
+j) comportar-se de modo inidôneo ou cometer fraude
+
+25%
+
+valor do contrato ou valor estimado do(s)
+item(ns) em que a licitante participou
+
+k) praticar atos ilícitos para frustrar a licitação
+
+25%
+
+valor do contrato ou valor estimado do(s)
+item(ns) em que a licitante participou
+
+l) praticar ato lesivo do art. 5º da Lei nº 12.846/2013
+
+30%
+
+valor do contrato ou valor estimado do(s)
+item(ns) em que a licitante participou
+
+9.5.1 Nas infrações praticadas por licitante ainda não contratada, a base de cálculo será o valor estimado do(s) item(ns)
+para o(s) qual(is) a licitante apresentou proposta, conforme os valores de referência constantes do item 1 do Edital, e não o valor
+global estimado da licitação.
+9.5.2 O valor final apurado a título de multa compensatória não poderá ser inferior a 0,5% (cinco décimos por cento)
+nem superior a 30% (trinta por cento) do valor do contrato licitado ou celebrado, considerado, no caso de licitante ainda não
+contratada, o valor estimado do(s) item(ns) em que participou.
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+37
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+9.5.3 Os percentuais poderão ser reduzidos ou majorados em até 1/3 (um terço), mediante decisão fundamentada,
+observados os critérios do item 9.6 e os limites do item 9.5.2.
+9.5.4 A multa compensatória prevista na alínea "g" da tabela deste item somente será aplicada na hipótese de conversão
+da multa de mora prevista no item 9.4.3, alínea "b", vedada a sua cumulação com a multa de mora pelo mesmo fato.
+9.6 Na aplicação das sanções serão considerados, nos termos do art. 156, § 1º, da Lei Federal nº 14.133/2021:
+a) a natureza e a gravidade da infração cometida;
+b) as peculiaridades do caso concreto;
+c) as circunstâncias agravantes ou atenuantes;
+d) os danos que dela provierem para a Administração Pública;
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos órgãos de controle.
+9.7 Na aplicação da sanção prevista no item 9.2, alínea "b", será facultada a defesa do interessado no prazo de 15 (quinze) dias
+úteis, contado da data de sua intimação, nos termos do art. 157 da Lei Federal nº 14.133/2021.
+9.8 Para aplicação das sanções previstas nas alíneas "c" e "d" do item 9.2, a licitante ou a contratada será intimada para, no prazo
+de 15 (quinze) dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir,
+em processo de responsabilização conduzido por comissão composta de 2 (dois) ou mais servidores estáveis, nos termos do art.
+158 da Lei Federal nº 14.133/2021.
+9.9 Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de provas julgadas indispensáveis pela
+comissão, a licitante ou a contratada poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da data da
+intimação.
+9.10 Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas, impertinentes, desnecessárias,
+protelatórias ou intempestivas.
+9.11 A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso do direito para facilitar, encobrir ou
+dissimular a prática dos atos ilícitos previstos na Lei Federal nº 14.133/2021 ou para provocar confusão patrimonial, e, nesse
+caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com poderes
+de administração, a pessoa jurídica sucessora ou a empresa do mesmo ramo com relação de coligação ou controle, de fato ou de
+direito, com o sancionado, observados, em todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica
+prévia, nos termos do art. 160 da mesma Lei.
+9.12 É admitida a reabilitação da licitante ou contratado perante a própria autoridade que aplicou a penalidade, exigidos,
+cumulativamente, nos termos do art. 163 da Lei Federal nº 14.133/2021:
+a) reparação integral do dano causado à Administração Pública;
+b) pagamento da multa;
+c) transcurso do prazo mínimo de 1 (um) ano da aplicação da penalidade, no caso de impedimento de licitar e contratar, ou de 3
+(três) anos da aplicação da penalidade, no caso de declaração de inidoneidade;
+d) cumprimento das condições de reabilitação definidas no ato punitivo;
+e) análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos requisitos definidos neste item.
+9.13 A sanção pelas infrações previstas nas alíneas "h" e "l" do item 9.1 exigirá, como condição de reabilitação da licitante ou
+contratado, a implantação ou aperfeiçoamento de programa de integridade pelo responsável.
+10 DAS DEMAIS OBRIGAÇÕES DA CONTRATADA:
+10.1 Executar o objeto em conformidade com as especificações do Edital e seus anexos, da proposta e da legislação aplicável.
+Fornecendo o objeto de acordo com as especificações, quantidade e prazos do edital e/ou contrato, bem como nos termos da sua
+proposta;
+10.2 Observar as normas técnicas, de segurança do trabalho e demais normas pertinentes à execução do objeto.
+10.3 Responsabilizar-se pela integralidade dos ônus, dos tributos, dos emolumentos, dos honorários e das despesas incidentes
+sobre o objeto contratado, bem como por cumprir todas as obrigações trabalhistas, previdenciárias e acidentárias relativas aos
+empregados que utilizar para o fornecimento do objeto, inclusive as decorrentes de convenções, acordos ou dissídios coletivos;
+10.4 Manter durante a execução do contrato, em compatibilidade com as obrigações assumidas, todas as condições de habilitação
+e qualificação exigidas na licitação, apresentando, quando solicitado, cópia das guias de recolhimento das contribuições para o
+FGTS e o INSS relativas aos empregados alocados para a execução do contrato, bem como da certidão negativa de débitos
+trabalhistas (CNDT);
+10.5 Cumprir, durante toda a vigência do contrato, a reserva de cargos prevista em lei para pessoa com deficiência, para
+reabilitado da Previdência Social e para aprendiz, bem como as reservas de cargos previstas em outras normas específicas, nos
+termos do art. 92, inciso XVII, e do art. 116 da Lei Federal nº 14.133/2021.
+10.5.1 Sempre que solicitado pelo contratante, a contratada deverá comprovar o cumprimento da reserva de
+cargos de que trata o item 10.5, com a indicação dos empregados que preencherem as referidas vagas.
+10.6 Zelar pelo cumprimento, por parte de seus empregados, das normas do Ministério do Trabalho, cabendo à contratada o
+fornecimento de equipamentos de proteção individual (EPI) e quaisquer outros insumos necessários ao fornecimento do objeto;
+10.7 Responsabilizar-se por todos os danos causados por seus funcionários ao contratante e/ou terceiros, decorrentes de culpa
+ou dolo, devidamente apurados mediante processo administrativo, quando do fornecimento do objeto contratado;
+10.8 Reparar e/ou corrigir, às suas expensas, as entregas e/ou serviços em que for verificado vício, defeito ou incorreção
+resultantes no fornecimento do objeto em desacordo com o pactuado;
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+38
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+10.9 Executar as obrigações assumidas por seus próprios meios, não sendo admitida a subcontratação, salvo expressa autorização
+do contratante;
+10.10 Disponibilizar uma conta de e-mail e telefone para fins de comunicação entre as partes e mantê-los atualizados;
+10.11 Outras obrigações decorrentes do integral cumprimento do objeto contratado.
+10.12 Atender às solicitações da fiscalização e prestar os esclarecimentos necessários ao acompanhamento da execução
+contratual.
+10.13 Atendimento às normas técnicas, de higiene, sanitárias, regulamentares e de segurança aplicáveis à prestação dos serviços
+de fornecimento e comercialização de alimentos.
+10.14 Cumprir e fazer cumprir todas as normas regulamentares sobre Medicina e Segurança do Trabalho.
+10.15 Responder, integralmente, por perdas e danos que vier a causar ao Município ou a terceiros em razão de ação ou omissão,
+dolosa ou culposa, sua ou dos seus prepostos, independentemente de outras cominações contratuais ou legais a que estiver
+sujeita.
+10.16 Não subcontratar, ceder ou transferir a terceiros o fornecimento, ainda que parcial, sendo nulo de pleno direito qualquer
+ato nesse sentido, além de constituir infração passível de penalidade.
+10.17 Não contratar trabalho noturno, perigoso ou insalubre a menores de dezoito e de qualquer trabalho a menores de dezesseis
+anos, salvo na condição de aprendiz, a partir de quatorze anos, em conformidade ao disposto no art. 7º, XXXIIII, da Constituição
+Federal.
+10.18 Prestar todos os esclarecimentos que lhe forem solicitados pelo Município, atendendo prontamente a quaisquer solicitações
+ou reclamações.
+10.19 Utilizar profissionais habilitados e qualificados no fornecimento, devidamente uniformizados e identificados, em
+conformidade com as normas e determinações em vigor.
+10.20 Adotar procedimentos que priorizem a economicidade na manutenção e operacionalização das atividades, a redução do
+consumo de energia e água, bem como a utilização de tecnologias e materiais que reduzam o impacto ambiental, devendo cumprir
+integralmente todas as normas legais relativas à proteção ambiental, sejam elas, federais, estaduais ou municipais,
+responsabilizando-se também por quaisquer penalidades decorrentes de sua inobservância.
+10.21 Fornecer aos empregados os equipamentos de segurança necessários para o fornecimento do objeto, em conformidade
+com a legislação e normas vigente.
+10.22 Durante a execução dos serviços a Contratada será responsável pela refrigeração e correto acondicionamento dos
+alimentos, não podendo deixá-los sem a refrigeração.
+10.23 Caberá a Contratada, a admissão de mão-de-obra necessária ao desempenho dos serviços contratados, correndo por sua
+conta, também, os encargos necessários e demais exigências das leis trabalhistas, previdenciárias, fiscais, comerciais e outras de
+qualquer natureza, bem como indenização de acidentes de trabalho de qualquer natureza, respondendo a Contratada pelos danos
+causados por seus empregados, auxiliares e prepostos, ao patrimônio público ou a outrem.
+10.24 Adotar medidas técnicas e administrativas aptas a garantir a segurança das comunicações e dos dados trafegados,
+assegurando a confidencialidade, integridade e disponibilidade das informações, em conformidade com a Lei nº 13.709/2018,
+devendo indicar no momento de assinatura do contrato, pessoa encarregada pelo tratamento de dados pessoais.
+11 GESTÃO E FISCALIZAÇÃO:
+11.1 O acompanhamento e a fiscalização do objeto desta licitação será exercida pelo fiscal administrativo ou por seu respectivo
+substituto designado e o gestor do contrato, aos quais compete anotar, em registro próprio, todas as ocorrências relacionadas ao
+fornecimento, determinando o que for necessário para a regularização das faltas, falhas, problemas ou defeitos observados, bem
+como, acompanhar, fiscalizar, conferir e avaliar o cumprimento do objeto, determinando o que for necessário para a regularização
+das faltas ou dos defeitos observados, além de dirimir e desembaraçar quaisquer dúvidas e pendências que surgirem, observando
+as regras do Decreto Executivo nº 4.113/2020 e o estabelecido na Lei Federal nº 14.133/2021.
+11.2 Caberá à contratada atender prontamente e dentro do prazo estipulado pela fiscalização quaisquer exigências inerentes ao
+objeto desta licitação, sem que disso decorra qualquer ônus extra para o Município, não implicando essa atividade de
+acompanhamento e fiscalização qualquer exclusão ou redução da responsabilidade da contratada, que é total e irrestrita em
+relação ao objeto, inclusive perante terceiros, respondendo a mesma por qualquer falta, falha, problema, irregularidade ou
+desconformidade observada no fornecimento.
+
+Fiscal Técnico: Magda Dornelles Dallabrida Marchezan/Michelli Barcelos Antonow
+Fiscal Administrativo: Gabriela Righi Matte/Viviane Strada
+Gestor: Maristela Andrighetto Callai
+12 DA EXTINÇÃO:
+12.1 As hipóteses que constituem motivo para extinção contratual estão elencadas no art. 137 da Lei nº 14.133/2021, e a extinção
+poderá se dar, nos termos do art. 138 da mesma Lei, após assegurados o contraditório e a ampla defesa à contratada, por:
+a) ato unilateral e escrito do Município, exceto no caso de descumprimento decorrente de sua própria conduta;
+b) consensual, por acordo entre as partes, conciliação, mediação ou comitê de resolução de disputas, desde que haja interesse
+do Município;
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+39
+
+Estado do Rio Grande do Sul
+MUNICÍPIO DE SANTO AUGUSTO
+
+Poder Executivo
+Rua Coronel Júlio Pereira dos Santos, 465 – CEP 98590-000
+Fone/Fax (55) 3781-4361–E-mail: compras@santoaugusto.rs.gov.br
+c) por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão judicial.
+13 DO FORO:
+As partes elegem o foro da Comarca de Santo Augusto para dirimir quaisquer questões relacionadas ao presente contrato.
+E, por estarem justos e contratados, firmam o presente instrumento em 02 (duas) vias de igual teor e forma.
+Santo Augusto-RS, ___ de _____________ de 2026
+
+CONTRATADA
+
+MUNICÍPIO
+
+“NÃO USE DROGAS, DOE ÓRGÃOS, DOE SANGUE: SALVE VIDAS”
+40

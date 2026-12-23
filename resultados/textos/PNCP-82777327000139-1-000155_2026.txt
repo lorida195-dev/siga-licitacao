@@ -1,0 +1,2004 @@
+PREGÃO ELETRÔNICO Nº 033/2026
+CONTRATANTE:
+MUNICÍPIO DE SÃO JOSÉ DO CERRITO
+CNPJ/MF Nº 82.777.327/0001-39
+OBJETO
+Aquisição de veículo automotor chassi cabine, novo, zero km, para atender às
+demandas da Secretaria Municipal de Agricultura e Abastecimento de São José do
+Cerrito/SC.
+Obs. Com recurso de Emenda nº 3187/2026 Investimento na Agricultura e Emenda nº
+1967/2026 Caminhão para Equinos.
+VALOR TOTAL DA CONTRATAÇÃO
+R$ 370.000,00 (trezentos e setenta mil reais)
+DATA DA SESSÃO PÚBLICA
+Dia 19/01/2027 às 09:00h (horário de Brasília)
+LIMITE PARA APRESENTAÇÃO DA PROPOSTA
+Dia 19/01/2027 às 08:30h (horário de Brasília)
+CRITÉRIO DE JULGAMENTO: Menor Preço por Item
+MODO DE DISPUTA: Aberto
+PREFERÊNCIA ME/EPP/EQUIPARADAS: SIM
+SISTEMA DE REGISTRO DE PREÇOS: NÃO
+Página
+1 dede
+3636
+Pág.1
+
+Sumário
+1.
+
+DO OBJETO ............................................................................................................................ 3
+
+2.
+
+DA PARTICIPAÇÃO NA LICITAÇÃO .................................................................................. 3
+
+3.
+
+DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO ........ 6
+
+4.
+
+DO PREENCHIMENTO DA PROPOSTA .............................................................................. 8
+
+5.
+
+DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO
+
+DE LANCES .................................................................................................................................. 9
+6.
+
+DA FASE DE JULGAMENTO .............................................................................................. 14
+
+7.
+
+DA FASE DE HABILITAÇÃO ............................................................................................. 16
+
+8.
+
+DOS RECURSOS .................................................................................................................. 19
+
+9.
+
+DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES ...................................................... 20
+
+10. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO ...................... 23
+11. DAS DISPOSIÇÕES GERAIS ............................................................................................... 23
+
+Página
+2 dede
+3636
+Pág.2
+
+PREGÃO ELETRÔNICO Nº 033/2026
+(Processo Administrativo n° 111/2026)
+Torna-se público que MUNICÍPIO DE SÃO JOSÉ DO CERRITO, pessoa jurídica de
+direito público interno, inscrita no CNPJ/MF sob nº 82.777.327/0001-39, com sede a Rua Anacleto
+da Silva Ortiz, nº 127, Centro, em São José do Cerrito/SC, nesse ato representado por sua Prefeita
+TAINARA BARBOSA RAITZ, realizará licitação, na modalidade PREGÃO, na forma
+ELETRÔNICA, nos termos da Lei nº 14.133, de 2021, e demais legislação aplicável e, ainda, de
+acordo com as condições estabelecidas neste Edital.
+1.
+
+DO OBJETO
+
+1.1.
+
+O objeto da presente licitação é a aquisição de veículo automotor chassi cabine,
+
+novo, zero km, para atender às demandas da Secretaria Municipal de Agricultura e Abastecimento
+de São José do Cerrito/SC, conforme condições, quantidades e exigências estabelecidas neste Edital
+e seus anexos.
+1.2.
+
+A licitação será por item, conforme tabela constante do Termo de Referência,
+
+facultando-se ao licitante a participação em quantos itens forem de seu interesse.
+2.
+
+DA PARTICIPAÇÃO NA LICITAÇÃO
+
+2.1.
+
+Poderão participar deste Pregão os interessados que estiverem previamente
+
+credenciados no portal https://www.bnc.org.br/, meio de Certificado Digital conferido pela
+Infraestrutura de Chaves Públicas Brasileira – ICP – Brasil.
+2.1.1.
+
+Os interessados deverão atender às condições exigidas no cadastramento no
+
+https://www.bnc.org.br/ até o terceiro dia útil anterior à data prevista para recebimento das
+propostas.
+2.2.
+
+O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em
+
+seu nome, assume como firmes e verdadeiras suas propostas e seus lances, inclusive os atos
+praticados diretamente ou por seu representante, excluída a responsabilidade do provedor do
+sistema ou do órgão ou entidade promotora da licitação por eventuais danos decorrentes de uso
+indevido das credenciais de acesso, ainda que por terceiros.
+2.3.
+
+É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais
+
+nos Sistemas relacionados no item anterior e mantê-los atualizados junto aos órgãos responsáveis
+Página
+3 dede
+3636
+Pág.3
+
+pela informação, devendo proceder, imediatamente, à correção ou à alteração dos registros tão logo
+identifique incorreção ou aqueles se tornem desatualizados.
+2.4.
+
+A não observância do disposto no item anterior poderá ensejar desclassificação no
+
+momento da habilitação.
+2.5.
+
+Esta licitação NÃO será exclusiva para contratação de MICROEMPRESAS E
+
+EMPRESAS DE PEQUENO PORTE. Contudo, será assegurado às microempresas e empresas de
+pequeno porte o tratamento diferenciado e favorecido previsto na Lei Complementar nº 123/2006 e
+no Decreto Municipal nº 87/2026, inclusive quanto à prioridade de contratação de empresas
+sediadas local ou regionalmente, quando aplicável, observados os limites legais e os critérios
+territoriais previstos no regulamento municipal. A ampla participação justifica-se nos termos dos
+artigos 48 e 49 da Lei Complementar nº 123/2006, conforme motivação expressa constante dos
+autos da fase preparatória. A ausência de exclusividade não impede a aplicação dos demais
+benefícios legais.
+2.6.
+
+A participação de microempresas e empresas de pequeno porte observará o
+
+tratamento diferenciado e favorecido previsto na Lei Complementar nº 123/2006 e na
+regulamentação municipal aplicável, sem prejuízo do cumprimento das exigências de habilitação e
+execução previstas neste Edital.
+2.7.
+
+Não poderão disputar esta licitação:
+
+2.7.1. aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+2.7.2. autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou
+jurídica, quando a licitação versar sobre serviços ou fornecimento de bens a ele relacionados;
+2.7.3. empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto
+básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente,
+controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto,
+responsável técnico ou subcontratado, quando a licitação versar sobre serviços ou fornecimento de
+bens a ela necessários;
+2.7.4. pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta;
+2.7.5. aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que
+desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja
+cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau;
+Página
+4 dede
+3636
+Pág.4
+
+2.7.6. empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15
+de dezembro de 1976, concorrendo entre si;
+2.7.7. pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital,
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil,
+por submissão de trabalhadores a condições análogas às de escravo ou por contratação de
+adolescentes nos casos vedados pela legislação trabalhista;
+2.7.8. agente público do órgão ou entidade licitante;
+2.7.9. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa
+condição;
+2.7.10. Não poderá participar, direta ou indiretamente, da licitação ou da execução do
+contrato agente público do órgão ou entidade contratante, devendo ser observadas as situações que
+possam configurar conflito de interesses no exercício ou após o exercício do cargo ou emprego, nos
+termos da legislação que disciplina a matéria, conforme § 1º do art. 9º da Lei nº 14.133, de 2021.
+2.8.
+
+O impedimento de que trata o item 2.7.4 será também aplicado ao licitante que atue
+
+em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a
+ela aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante.
+2.9.
+
+A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a
+
+empresa a que se referem os itens 2.7.2 e 2.7.3 poderão participar no apoio das atividades de
+planejamento da contratação, de execução da licitação ou de gestão do contrato, desde que sob
+supervisão exclusiva de agentes públicos do órgão ou entidade.
+2.10.
+
+Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo
+
+econômico.
+2.11.
+
+O disposto nos itens 2.7.2 e 2.7.3 não impede a licitação ou a contratação de serviço
+
+que inclua como encargo do contratado a elaboração do projeto básico e do projeto executivo, nas
+contratações integradas, e do projeto executivo, nos demais regimes de execução.
+2.12.
+
+Em licitações e contratações realizadas no âmbito de projetos e programas
+
+parcialmente financiados por agência oficial de cooperação estrangeira ou por organismo financeiro
+internacional com recursos do financiamento ou da contrapartida nacional, não poderá participar
+pessoa física ou jurídica que integre o rol de pessoas sancionadas por essas entidades ou que seja
+declarada inidônea nos termos da Lei nº 14.133/2021.
+2.13.
+
+A vedação de que trata o item 2.7.8 estende-se a terceiro que auxilie a condução da
+Página
+5 dede
+3636
+Pág.5
+
+contratação na qualidade de integrante de equipe de apoio, profissional especializado ou funcionário
+ou representante de empresa que preste assessoria técnica.
+3.
+
+DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE
+
+HABILITAÇÃO
+3.1.
+
+Na presente licitação, a fase de habilitação sucederá as fases de apresentação de
+
+propostas e lances e de julgamento.
+3.2.
+
+Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a
+
+proposta com o preço ou o percentual de desconto, conforme o critério de julgamento adotado neste
+Edital, até a data e o horário estabelecidos para abertura da sessão pública.
+3.3.
+
+No cadastramento da proposta inicial, o licitante declarará, em campo próprio do
+
+sistema, que:
+3.3.1. está ciente e concorda com as condições contidas no edital e seus anexos, bem como
+de que a proposta apresentada compreende a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas
+convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data de sua
+entrega em definitivo e que cumpre plenamente os requisitos de habilitação definidos no
+instrumento convocatório;
+3.3.2. não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz, nos termos
+do artigo 7°, XXXIII, da Constituição;
+3.3.3. não possui empregados executando trabalho degradante ou forçado, observando o
+disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal;
+3.3.4. cumpre as exigências de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social, previstas em lei e em outras normas específicas.
+3.4.
+
+O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio do
+
+sistema eletrônico, que cumpre os requisitos estabelecidos no artigo 16 da Lei nº 14.133, de 2021.
+3.5.
+
+O fornecedor enquadrado como microempresa, empresa de pequeno porte ou
+
+sociedade cooperativa deverá declarar, ainda, em campo próprio do sistema eletrônico, que cumpre
+os requisitos estabelecidos no artigo 3° da Lei Complementar nº 123, de 2006, estando apto a
+usufruir do tratamento favorecido estabelecido em seus arts. 42 a 49, observado o disposto nos §§ 1º
+ao 3º do art. 4º, da Lei n.º 14.133, de 2021.
+Página
+6 dede
+3636
+Pág.6
+
+3.5.1. no item exclusivo para participação de microempresas e empresas de pequeno porte,
+a assinalação do campo “não” impedirá o prosseguimento no certame, para aquele item;
+3.5.2. nos itens em que a participação não for exclusiva para microempresas e empresas de
+pequeno porte, a assinalação do campo “não” apenas produzirá o efeito de o licitante não ter direito
+ao tratamento favorecido previsto na Lei Complementar nº 123, de 2006, mesmo que
+microempresa, empresa de pequeno porte ou sociedade cooperativa.
+3.6.
+
+A falsidade da declaração de que trata os itens 3.3 ou 3.5 sujeitará o licitante às
+
+sanções previstas na Lei nº 14.133, de 2021, e neste Edital.
+3.7.
+
+Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de
+
+habilitação anteceder as fases de apresentação de propostas e lances e de julgamento, os
+documentos de habilitação anteriormente inseridos no sistema, até a abertura da sessão pública.
+3.8.
+
+Não haverá ordem de classificação na etapa de apresentação da proposta e dos
+
+documentos de habilitação pelo licitante, o que ocorrerá somente após os procedimentos de abertura
+da sessão pública e da fase de envio de lances.
+3.9.
+
+Serão disponibilizados para acesso público os documentos que compõem a proposta
+
+dos licitantes convocados para apresentação de propostas, após a fase de envio de lances.
+3.10.
+
+Desde que disponibilizada a funcionalidade no sistema, o licitante poderá
+
+parametrizar o seu valor final mínimo ou o seu percentual de desconto máximo quando do
+cadastramento da proposta e obedecerá às seguintes regras:
+3.10.1. a aplicação do intervalo mínimo de diferença de valores ou de percentuais entre os
+lances, que incidirá tanto em relação aos lances intermediários quanto em relação ao lance que
+cobrir a melhor oferta; e
+3.10.2. os lances serão de envio automático pelo sistema, respeitado o valor final mínimo,
+caso estabelecido, e o intervalo de que trata o subitem acima.
+3.11.
+
+O valor final mínimo ou o percentual de desconto final máximo parametrizado no
+
+sistema poderá ser alterado pelo fornecedor durante a fase de disputa, sendo vedado:
+3.11.1. valor superior a lance já registrado pelo fornecedor no sistema, quando adotado o
+critério de julgamento por menor preço; e
+3.11.2. percentual de desconto inferior a lance já registrado pelo fornecedor no sistema,
+quando adotado o critério de julgamento por maior desconto.
+3.12.
+
+O valor final mínimo ou o percentual de desconto final máximo parametrizado na
+
+forma do item 3.10 possuirá caráter sigiloso para os demais fornecedores e para o órgão ou entidade
+Página
+7 dede
+3636
+Pág.7
+
+promotora da licitação, podendo ser disponibilizado estrita e permanentemente aos órgãos de
+controle externo e interno.
+3.13.
+
+Caberá ao licitante interessado em participar da licitação acompanhar as operações
+
+no sistema eletrônico durante o processo licitatório e se responsabilizar pelo ônus decorrente da
+perda de negócios diante da inobservância de mensagens emitidas pela Administração ou de sua
+desconexão.
+3.14.
+
+O licitante deverá comunicar imediatamente ao provedor do sistema qualquer
+
+acontecimento que possa comprometer o sigilo ou a segurança, para imediato bloqueio de acesso.
+4.
+
+DO PREENCHIMENTO DA PROPOSTA
+
+4.1.
+
+O licitante deverá enviar sua proposta mediante o preenchimento, no sistema
+
+eletrônico, dos seguintes campos:
+4.1.1. Valor unitário e total do item;
+4.1.2. Marca e Modelo;
+4.1.3. Fabricante;
+4.1.4. Descrição do objeto, contendo as informações similares à especificação do Termo de
+Referência;
+4.2.
+
+Todas as especificações do objeto contidas na proposta vinculam o licitante.
+
+4.3.
+
+Nos valores propostos estarão inclusos todos os custos operacionais, encargos
+
+previdenciários, trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou
+indiretamente na execução do objeto.
+4.4.
+
+Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de
+
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração,
+sob alegação de erro, omissão ou qualquer outro pretexto.
+4.5.
+
+Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais
+
+variáveis, a cotação adequada será a que corresponde à média dos efetivos recolhimentos da
+empresa nos últimos doze meses.
+4.6.
+
+Independentemente do percentual de tributo inserido na planilha, no pagamento serão
+
+retidos na fonte os percentuais estabelecidos na legislação vigente.
+4.7.
+
+Na presente licitação, a Microempresa e a Empresa de Pequeno Porte poderão se
+
+beneficiar do regime de tributação pelo Simples Nacional.
+4.8.
+
+A apresentação das propostas implica obrigatoriedade do cumprimento das
+Página
+8 dede
+3636
+Pág.8
+
+disposições nelas contidas, em conformidade com o que dispõe o Termo de Referência, assumindo
+o proponente o compromisso de executar o objeto licitado nos seus termos, bem como de fornecer
+os materiais, equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades
+adequadas à perfeita execução contratual, promovendo, quando requerido, sua substituição.
+4.9.
+
+O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da
+
+data de sua apresentação.
+4.10.
+
+Os licitantes devem respeitar os preços máximos estabelecidos nas normas de
+
+regência de contratações públicas federais, quando participarem de licitações públicas;
+4.11.
+
+O descumprimento das regras supramencionadas pela Administração por parte dos
+
+contratados pode ensejar a responsabilização pelo Município e, após o devido processo legal, gerar
+as seguintes consequências: assinatura de prazo para a adoção das medidas necessárias ao exato
+cumprimento da lei, nos termos do art. 71, inciso IX, da Constituição; ou condenação dos agentes
+públicos responsáveis e da empresa contratada ao pagamento dos prejuízos ao erário, caso
+verificada a ocorrência de superfaturamento por sobrepreço na execução do contrato.
+5.
+
+DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E
+
+FORMULAÇÃO DE LANCES
+5.1.
+
+A abertura da presente licitação dar-se-á automaticamente em sessão pública, por
+
+meio de sistema eletrônico, na data, horário e local indicados neste Edital.
+5.2.
+
+Os licitantes poderão retirar ou substituir a proposta ou os documentos de
+
+habilitação, quando for o caso, anteriormente inseridos no sistema, até a abertura da sessão pública.
+5.2.1. Será desclassificada a proposta que identifique o licitante.
+5.2.2. A desclassificação será sempre fundamentada e registrada no sistema, com
+acompanhamento em tempo real por todos os participantes.
+5.2.3. A não desclassificação da proposta não impede o seu julgamento definitivo em
+sentido contrário, levado a efeito na fase de aceitação.
+5.3.
+
+O sistema ordenará automaticamente as propostas classificadas, sendo que somente
+
+estas participarão da fase de lances.
+5.4.
+
+O sistema disponibilizará campo próprio para troca de mensagens entre o Pregoeiro e
+
+os licitantes.
+5.5.
+
+Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente
+
+por meio de sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor
+Página
+9 dede
+3636
+Pág.9
+
+consignado no registro.
+5.6.
+
+O lance deverá ser ofertado pelo VALOR UNITÁRIO DO ITEM.
+
+5.7.
+
+Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+
+abertura da sessão e as regras estabelecidas no Edital.
+5.8.
+
+O licitante somente poderá oferecer lance de valor inferior ao último por ele ofertado
+
+e registrado pelo sistema.
+5.9.
+
+O intervalo mínimo de diferença de valores ou percentuais entre os lances, que
+
+incidirá tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a
+melhor oferta deverá ser de R$ 1,00 (um real).
+5.10.
+
+O licitante poderá uma única vez, excluir seu último lance ofertado, no intervalo de
+
+quinze segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+5.11.
+
+O procedimento seguirá de acordo com o modo de disputa adotado.
+
+5.12.
+
+Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa
+
+“aberto”, os licitantes apresentarão lances públicos e sucessivos, com prorrogações.
+5.12.1. A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos
+do período de duração da sessão pública.
+5.12.2. A prorrogação automática da etapa de lances, de que trata o subitem anterior, será de
+dois minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse período de
+prorrogação, inclusive no caso de lances intermediários.
+5.12.3. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os lances conforme a
+ordem final de classificação.
+5.12.4. Definida a melhor proposta, se a diferença em relação à proposta classificada em
+segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado pela equipe de apoio,
+poderá admitir o reinício da disputa aberta, para a definição das demais colocações.
+5.12.5. Após o reinício previsto no item supra, os licitantes serão convocados para apresentar
+lances intermediários.
+5.13.
+
+Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa
+
+“aberto e fechado”, os licitantes apresentarão lances públicos e sucessivos, com lance final e
+fechado.
+5.13.1. A etapa de lances da sessão pública terá duração inicial de quinze minutos. Após esse
+Página
+10 dede
+3636
+Pág.10
+
+prazo, o sistema encaminhará aviso de fechamento iminente dos lances, após o que transcorrerá o
+período de até dez minutos, aleatoriamente determinado, findo o qual será automaticamente
+encerrada a recepção de lances.
+5.13.2. Encerrado o prazo previsto no subitem anterior, o sistema abrirá oportunidade para
+que o autor da oferta de valor mais baixo e os das ofertas com preços até 10% (dez por cento)
+superiores àquela possam ofertar um lance final e fechado em até cinco minutos, o qual será
+sigiloso até o encerramento deste prazo.
+5.13.3. No procedimento de que trata o subitem supra, o licitante poderá optar por manter o
+seu último lance da etapa aberta, ou por ofertar melhor lance.
+5.13.4. Não havendo pelo menos três ofertas nas condições definidas neste item, poderão os
+autores dos melhores lances subsequentes, na ordem de classificação, até o máximo de três, oferecer
+um lance final e fechado em até cinco minutos, o qual será sigiloso até o encerramento deste prazo.
+5.13.5. Após o término dos prazos estabelecidos nos itens anteriores, o sistema ordenará e
+divulgará os lances segundo a ordem crescente de valores.
+5.14.
+
+Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa
+
+“fechado e aberto”, poderão participar da etapa aberta somente os licitantes que apresentarem a
+proposta de menor preço/ maior percentual de desconto e os das propostas até 10% (dez por cento)
+superiores/inferiores àquela, em que os licitantes apresentarão lances públicos e sucessivos, até o
+encerramento da sessão e eventuais prorrogações.
+5.14.1. Não havendo pelo menos 3 (três) propostas nas condições definidas no item 5.14,
+poderão os licitantes que apresentaram as três melhores propostas, consideradas as empatadas,
+oferecer novos lances sucessivos.
+5.14.2. A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois minutos
+do período de duração da sessão pública.
+5.14.3. A prorrogação automática da etapa de lances, de que trata o subitem anterior, será de
+dois minutos e ocorrerá sucessivamente sempre que houver lances enviado nesse período de
+prorrogação, inclusive no caso de lances intermediários.
+5.14.4. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os lances conforme a
+ordem final de classificação.
+5.14.5. Definida a melhor proposta, se a diferença em relação à proposta classificada em
+Página
+11 dede
+3636
+Pág.11
+
+segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado pela equipe de apoio,
+poderá admitir o reinício da disputa aberta, para a definição das demais colocações.
+5.14.6. Após o reinício previsto no subitem supra, os licitantes serão convocados para
+apresentar lances intermediários.
+5.15.
+
+Após o término dos prazos estabelecidos nos subitens anteriores, o sistema ordenará
+
+e divulgará os lances segundo a ordem crescente de valores.
+5.16.
+
+Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+
+recebido e registrado em primeiro lugar.
+5.17.
+
+Durante o transcurso da sessão pública, os licitantes serão informados, em tempo
+
+real, do valor do menor lance registrado, vedada a identificação do licitante.
+5.18.
+
+No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do
+
+Pregão, o sistema eletrônico poderá permanecer acessível aos licitantes para a recepção dos lances.
+5.19.
+
+Quando a desconexão do sistema eletrônico para o pregoeiro persistir por tempo
+
+superior a dez minutos, a sessão pública será suspensa e reiniciada somente após decorridas vinte e
+quatro horas da comunicação do fato pelo Pregoeiro aos participantes, no sítio eletrônico utilizado
+para divulgação.
+5.20.
+
+Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+
+5.21.
+
+Em relação a itens não exclusivos para participação de microempresas e empresas de
+
+pequeno porte, uma vez encerrada a etapa de lances, será efetivada a verificação automática, junto à
+Receita Federal, do porte da entidade empresarial. O sistema identificará em coluna própria as
+microempresas e empresas de pequeno porte participantes, procedendo à comparação com os
+valores da primeira colocada, se esta for empresa de maior porte, assim como das demais
+classificadas, para o fim de aplicar-se o disposto nos arts. 44 e 45 da Lei Complementar nº 123, de
+2006.
+5.21.1. Nessas condições, as propostas de microempresas e empresas de pequeno porte que
+se encontrarem na faixa de até 5% (cinco por cento) acima da melhor proposta ou melhor lance
+serão consideradas empatadas com a primeira colocada.
+5.21.2. A melhor classificada nos termos do subitem anterior terá o direito de encaminhar
+uma última oferta para desempate, obrigatoriamente em valor inferior ao da primeira colocada, no
+prazo de 5 (cinco) minutos controlados pelo sistema, contados após a comunicação automática para
+tanto.
+5.21.3. Caso a microempresa ou a empresa de pequeno porte melhor classificada desista ou
+Página
+12 dede
+3636
+Pág.12
+
+não se manifeste no prazo estabelecido, serão convocadas as demais licitantes microempresa e
+empresa de pequeno porte que se encontrem naquele intervalo de 5% (cinco por cento), na ordem
+de classificação, para o exercício do mesmo direito, no prazo estabelecido no subitem anterior.
+5.21.4. No caso de equivalência dos valores apresentados pelas microempresas e empresas
+de pequeno porte que se encontrem nos intervalos estabelecidos nos subitens anteriores, será
+realizado sorteio entre elas para que se identifique aquela que primeiro poderá apresentar melhor
+oferta.
+5.22.
+
+Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre
+
+lances finais da fase fechada do modo de disputa aberto e fechado.
+5.22.1. Havendo eventual empate entre propostas ou lances, o critério de desempate será
+aquele previsto no art. 60 da Lei nº 14.133, de 2021, nesta ordem:
+5.22.1.1.
+
+disputa final, hipótese em que os licitantes empatados poderão apresentar
+
+nova proposta em ato contínuo à classificação;
+5.22.1.2.
+
+avaliação do desempenho contratual prévio dos licitantes, para a qual deverão
+
+preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento de
+obrigações previstos nesta Lei;
+5.22.1.3.
+
+desenvolvimento pelo licitante de ações de equidade entre homens e mulheres
+
+no ambiente de trabalho, conforme regulamento;
+5.22.1.4.
+
+desenvolvimento pelo licitante de programa de integridade, conforme
+
+orientações dos órgãos de controle.
+5.22.2. Persistindo o empate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+5.22.2.1.
+
+empresas estabelecidas no território do Estado ou do Distrito Federal do
+
+órgão ou entidade da Administração Pública estadual ou distrital licitante ou, no caso de licitação
+realizada por órgão ou entidade de Município, no território do Estado em que este se localize;
+5.22.2.2.
+
+empresas brasileiras;
+
+5.22.2.3.
+
+empresas que invistam em pesquisa e no desenvolvimento de tecnologia no
+
+5.22.2.4.
+
+empresas que comprovem a prática de mitigação, nos termos da Lei nº
+
+País;
+12.187, de 29 de dezembro de 2009.
+5.23.
+
+Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do
+
+primeiro colocado permanecer acima do preço máximo ou inferior ao desconto definido para a
+Página
+13 dede
+3636
+Pág.13
+
+contratação, o pregoeiro poderá negociar condições mais vantajosas, após definido o resultado do
+julgamento.
+5.23.1. A negociação poderá ser feita com os demais licitantes, segundo a ordem de
+classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após a negociação, for
+desclassificado em razão de sua proposta permanecer acima do preço máximo definido pela
+Administração.
+5.23.2. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos
+demais licitantes.
+5.23.3. O resultado da negociação será divulgado a todos os licitantes e anexado aos autos
+do processo licitatório.
+5.23.4. O pregoeiro solicitará ao licitante mais bem classificado que, no prazo de 2 (duas)
+horas, envie a proposta adequada ao último lance ofertado após a negociação realizada,
+acompanhada, se for o caso, dos documentos complementares, quando necessários à confirmação
+daqueles exigidos neste Edital e já apresentados.
+5.23.5. É facultado ao pregoeiro prorrogar o prazo estabelecido, a partir de solicitação
+fundamentada feita no chat pelo licitante, antes de findo o prazo.
+5.24.
+
+Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento da
+
+proposta.
+6.
+
+DA FASE DE JULGAMENTO
+
+6.1.
+
+Encerrada a etapa de negociação, o pregoeiro verificará se o licitante
+
+provisoriamente classificado em primeiro lugar atende às condições de participação no certame,
+conforme previsto no art. 14 da Lei nº 14.133/2021, legislação correlata e no item 2.7 do edital,
+especialmente quanto à existência de sanção que impeça a participação no certame ou a futura
+contratação, mediante a consulta aos seguintes cadastros:
+a) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+Controladoria-Geral da União (https://www.portaltransparencia.gov.br/sancoes/ceis); e
+b) Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral da
+União (https://www.portaltransparencia.gov.br/sancoes/cnep).
+6.2.
+
+A consulta aos cadastros será realizada em nome da empresa licitante e também de
+
+seu sócio majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de 1992.
+6.3.
+
+Caso conste na Consulta de Situação do licitante a existência de Ocorrências
+Página
+14 dede
+3636
+Pág.14
+
+Impeditivas Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por parte das empresas
+apontadas no Relatório de Ocorrências Impeditivas Indiretas.
+6.3.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas de
+fornecimento similares, dentre outros.
+6.3.2. O licitante será convocado para manifestação previamente a uma eventual
+desclassificação.
+6.3.3. Constatada a existência de sanção, o licitante será reputado inabilitado, por falta de
+condição de participação.
+6.4.
+
+Caso atendidas as condições de participação, será iniciado o procedimento de
+
+habilitação.
+6.5.
+
+Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de
+
+algum tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao benefício, em
+conformidade com o item 3.5 deste edital.
+6.6.
+
+Verificadas as condições de participação e de utilização do tratamento favorecido, o
+
+pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à
+compatibilidade do preço em relação ao máximo estipulado para contratação neste Edital e em seus
+anexos.
+6.7.
+
+Será desclassificada a proposta vencedora que:
+
+6.7.1. contiver vícios insanáveis;
+6.7.2. não obedecer às especificações técnicas contidas no Termo de Referência;
+6.7.3. apresentar preços inexequíveis ou permanecerem acima do preço máximo definido
+para a contratação;
+6.7.4. não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+6.7.5. apresentar desconformidade com quaisquer outras exigências deste Edital ou seus
+anexos, desde que insanável.
+6.8.
+
+No caso de bens e serviços em geral, é indício de inexequibilidade das propostas
+
+valores inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+6.8.1. A inexequibilidade, na hipótese de que trata o caput, só será considerada após
+diligência do pregoeiro, que comprove:
+6.8.1.1.
+
+que o custo do licitante ultrapassa o valor da proposta; e
+
+6.8.1.2.
+
+inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+
+6.9.
+
+Se houver indícios de inexequibilidade da proposta de preço, ou em caso da
+Página
+15 dede
+3636
+Pág.15
+
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências, para que a
+empresa comprove a exequibilidade da proposta.
+6.10.
+
+Erros no preenchimento da planilha não constituem motivo para a desclassificação da
+
+proposta. A planilha poderá ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde que
+não haja majoração do preço e que se comprove que este é o bastante para arcar com todos os
+custos da contratação;
+6.10.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem
+a substância das propostas;
+6.10.2. Considera-se erro no preenchimento da planilha passível de correção a indicação de
+recolhimento de impostos e contribuições na forma do Simples Nacional, quando não cabível esse
+regime.
+6.11.
+
+Para fins de análise da proposta quanto ao cumprimento das especificações do objeto,
+
+poderá ser colhida a manifestação escrita do setor requisitante do serviço ou da área especializada
+no objeto.
+6.12.
+
+Caso o Termo de Referência exija a apresentação de amostra, o licitante classificado
+
+em primeiro lugar deverá apresentá-la, conforme disciplinado no Termo de Referência, sob pena de
+não aceitação da proposta.
+6.13.
+
+Por meio de mensagem no sistema, será divulgado o local e horário de realização do
+
+procedimento para a avaliação das amostras, cuja presença será facultada a todos os interessados,
+incluindo os demais licitantes.
+6.14.
+
+Os resultados das avaliações serão divulgados por meio de mensagem no sistema.
+
+6.15.
+
+No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem
+
+justificativa aceita pelo Pregoeiro, ou havendo entrega de amostra fora das especificações previstas
+neste Edital, a proposta do licitante será recusada.
+6.16.
+
+Se a(s) amostra(s) apresentada(s) pelo primeiro classificado não for(em) aceita(s), o
+
+Pregoeiro analisará a aceitabilidade da proposta ou lance ofertado pelo segundo classificado.
+Seguir-se-á com a verificação da(s) amostra(s) e, assim, sucessivamente, até a verificação de uma
+que atenda às especificações constantes no Termo de Referência.
+7.
+
+DA FASE DE HABILITAÇÃO
+
+7.1.
+
+Encerrada a etapa de negociação, o pregoeiro verificará se o licitante
+
+provisoriamente classificado em primeiro lugar atende às condições de participação no certame,
+Página
+16 dede
+3636
+Pág.16
+
+conforme previsto no art. 14 da Lei nº 14.133/2021, legislação correlata e no item 2.7 do edital,
+especialmente quanto à existência de sanção que impeça a participação no certame ou a futura
+contratação, mediante a consulta aos seguintes cadastros:
+a) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+Controladoria-Geral da União (https://www.portaltransparencia.gov.br/sancoes/ceis); e
+b) Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral da
+União (https://www.portaltransparencia.gov.br/sancoes/cnep).
+7.2.
+
+A consulta aos cadastros será realizada em nome da empresa licitante e também de
+
+seu sócio majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de 1992.
+7.3.
+
+Caso conste na Consulta de Situação do licitante a existência de Ocorrências
+
+Impeditivas Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por parte das empresas
+apontadas no Relatório de Ocorrências Impeditivas Indiretas.
+7.3.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas de
+fornecimento similares, dentre outros.
+7.3.2. O licitante será convocado para manifestação previamente a uma eventual
+desclassificação.
+7.3.3. Constatada a existência de sanção, o licitante será reputado inabilitado, por falta de
+condição de participação.
+7.4.
+
+Caso atendidas as condições de participação, será iniciado o procedimento de
+
+habilitação.
+7.5.
+
+Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de
+
+algum tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao benefício, em
+conformidade com os itens 2.5 e 3.5 deste edital.
+7.6.
+
+Verificadas as condições de participação e de utilização do tratamento favorecido, o
+
+pregoeiro examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à
+compatibilidade do preço em relação ao máximo estipulado para contratação neste Edital e em seus
+anexos.
+7.7.
+
+Será desclassificada a proposta vencedora que:
+
+7.7.1. Contiver vícios insanáveis;
+7.7.2. Não obedecer às especificações técnicas contidas no Termo de Referência;
+7.7.3. Apresentar preços inexequíveis ou permanecerem acima do preço máximo definido
+para a contratação;
+Página
+17 dede
+3636
+Pág.17
+
+7.7.4. Não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+7.7.5. Apresentar desconformidade com quaisquer outras exigências deste Edital ou seus
+anexos, desde que insanável.
+7.8.
+
+No caso de bens e serviços em geral, é indício de inexequibilidade das propostas
+
+valores inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+7.8.1. A inexequibilidade, na hipótese de que trata o caput, só será considerada após
+diligência do pregoeiro, que comprove:
+7.8.1.1.
+
+Que o custo do licitante ultrapassa o valor da proposta; e
+
+7.8.1.2.
+
+Inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+
+7.9.
+
+Em contratação de serviços de engenharia, além das disposições acima, a análise de
+
+exequibilidade e sobre preço considerará o seguinte:
+7.9.1. Nos regimes de execução por tarefa, empreitada por preço global ou empreitada
+integral, semi-integrada ou integrada, a caracterização do sobrepreço se dará pela superação do
+valor global estimado;
+7.9.2. No regime de empreitada por preço unitário, a caracterização do sobrepreço se dará
+pela superação do valor global estimado e pela superação de custo unitário tido como relevante,
+conforme planilha anexa ao edital;
+7.9.3. No caso de serviços de engenharia, serão consideradas inexequíveis as propostas
+cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela
+Administração, independentemente do regime de execução.
+7.9.4. Será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85%
+(oitenta e cinco por cento) do valor orçado pela Administração, equivalente à diferença entre este
+último e o valor da proposta, sem prejuízo das demais garantias exigíveis de acordo com a Lei.
+7.10. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da
+necessidade de esclarecimentos complementares, poderão ser efetuadas diligências, para que a
+empresa comprove a exequibilidade da proposta.
+7.11. Erros no preenchimento da planilha não constituem motivo para a desclassificação da
+proposta. A planilha poderá́ ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde que
+não haja majoração do preço e que se comprove que este é o bastante para arcar com todos os
+custos da contratação;
+7.11.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem
+a substância das propostas;
+Página
+18 dede
+3636
+Pág.18
+
+7.11.2. Considera-se erro no preenchimento da planilha passível de correção a indicação de
+recolhimento de impostos e contribuições na forma do Simples Nacional, quando não cabível esse
+regime.
+7.12. Para fins de análise da proposta quanto ao cumprimento das especificações do objeto,
+poderá ser colhida a manifestação escrita do setor requisitante do serviço ou da área especializada
+no objeto.
+7.13. Caso o Termo de Referência exija a apresentação de amostra, o licitante classificado
+em primeiro lugar deverá apresentá-la, conforme disciplinado no Termo de Referência, sob pena de
+não aceitação da proposta.
+7.14. Por meio de mensagem no sistema, será divulgado o local e horário de realização do
+procedimento para a avaliação das amostras, cuja presença será facultada a todos os interessados,
+incluindo os demais licitantes.
+7.15. Os resultados das avaliações serão divulgados por meio de mensagem no sistema.
+7.16. No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem
+justificativa aceita pelo Pregoeiro, ou havendo entrega de amostra fora das especificações previstas
+neste Edital, a proposta do licitante será recusada.
+7.17. Se a(s) amostra(s) apresentada(s) pelo primeiro classificado não for(em) aceita(s), o
+Pregoeiro analisará a aceitabilidade da proposta ou lance ofertado pelo segundo classificado.
+Seguir-se-á com a verificação da(s) amostra(s) e, assim, sucessivamente, até a verificação de uma
+que atenda às especificações constantes no Termo de Referência.
+8.
+
+DOS RECURSOS
+
+8.1.
+
+A interposição de recurso referente ao julgamento das propostas, à habilitação ou
+
+inabilitação de licitantes, à anulação ou revogação da licitação, observará o disposto no art. 165 da
+Lei nº 14.133, de 2021.
+8.2.
+
+O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de
+
+lavratura da ata.
+8.3.
+
+Quando o recurso apresentado impugnar o julgamento das propostas ou o ato de
+
+habilitação ou inabilitação do licitante:
+8.3.1.
+
+a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão;
+
+8.3.2.
+
+o prazo para apresentação das razões recursais será iniciado na data de intimação ou
+
+de lavratura da ata de habilitação ou inabilitação;
+Página
+19 dede
+3636
+Pág.19
+
+8.3.3.
+
+na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 da Lei nº
+
+14.133, de 2021, o prazo para apresentação das razões recursais será iniciado na data de intimação
+da ata de julgamento.
+8.4.
+
+Os recursos deverão ser encaminhados em campo próprio do sistema.
+
+8.5.
+
+O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão
+
+recorrida, a qual poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse mesmo
+prazo, encaminhar recurso para a autoridade superior, a qual deverá proferir sua decisão no prazo de
+10 (dez) dias úteis, contado do recebimento dos autos.
+8.6.
+
+Os recursos interpostos fora do prazo não serão conhecidos.
+
+8.7.
+
+O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será de
+
+3 (três) dias úteis, contados da data da intimação pessoal ou da divulgação da interposição do
+recurso, assegurada a vista imediata dos elementos indispensáveis à defesa de seus interesses.
+8.8.
+
+O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+
+recorrida até que sobrevenha decisão final da autoridade competente.
+8.9.
+
+O acolhimento do recurso invalida tão somente os atos insuscetíveis de
+
+aproveitamento.
+8.10.
+
+Os autos do processo permanecerão com vista franqueada aos interessados no sítio
+
+eletrônico www.bnc.org.br.
+9.
+
+DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+
+9.1.
+
+Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou
+
+culpa:
+9.1.1. deixar de entregar a documentação exigida para o certame ou não entregar qualquer
+documento que tenha sido solicitado pelo/a pregoeiro/a durante o certame;
+9.1.2. Salvo em decorrência de fato superveniente devidamente justificado, não mantiver a
+proposta em especial quando:
+9.1.2.1.
+
+não enviar a proposta adequada ao último lance ofertado ou após a
+
+negociação;
+9.1.2.2.
+
+recusar-se a enviar o detalhamento da proposta quando exigível;
+
+9.1.2.3.
+
+pedir para ser desclassificado quando encerrada a etapa competitiva; ou
+
+9.1.2.4.
+
+deixar de apresentar amostra;
+
+9.1.2.5.
+
+apresentar proposta ou amostra em desacordo com as especificações do
+Página
+20 dede
+3636
+Pág.20
+
+edital;
+9.1.3. não celebrar o contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+9.1.3.1.
+
+recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de preço,
+
+ou a aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração;
+9.1.4. apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação;
+9.1.5. fraudar a licitação
+9.1.6. comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em especial
+quando:
+9.1.6.1.
+
+agir em conluio ou em desconformidade com a lei;
+
+9.1.6.2.
+
+induzir deliberadamente a erro no julgamento;
+
+9.1.6.3.
+
+apresentar amostra falsificada ou deteriorada;
+
+9.1.7. praticar atos ilícitos com vistas a frustrar os objetivos da licitação.
+9.1.8. praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 2013.
+9.2.
+
+Com fulcro na Lei nº 14.133, de 2021, a Administração poderá, garantida a prévia
+
+defesa, aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo das
+responsabilidades civil e criminal:
+9.2.1. advertência;
+9.2.2. multa;
+9.2.3. impedimento de licitar e contratar e
+9.2.4. declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os motivos
+determinantes da punição ou até que seja promovida sua reabilitação perante a própria autoridade
+que aplicou a penalidade.
+9.3.
+
+Na aplicação das sanções serão considerados:
+
+9.3.1. a natureza e a gravidade da infração cometida;
+9.3.2. as peculiaridades do caso concreto;
+9.3.3. as circunstâncias agravantes ou atenuantes;
+9.3.4. os danos que dela provierem para a Administração Pública;
+9.3.5. a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e
+orientações dos órgãos de controle.
+9.4.
+
+A multa será recolhida em percentual de 0,5% a 30% incidente sobre o valor do
+Página
+21 dede
+3636
+Pág.21
+
+contrato licitado, recolhida no prazo máximo de 30 (trinta) dias úteis, a contar da comunicação
+oficial.
+9.4.1. Para as infrações previstas nos itens 9.1.1, 9.1.2 e 9.1.3, a multa será de 0,5% a 15%
+do valor do contrato licitado.
+9.4.2. Para as infrações previstas nos itens 9.1.4, 9.1.5, 9.1.6, 9.1.7 e 9.1.8, a multa será de
+15% a 30% do valor do contrato licitado.
+9.5.
+
+As sanções de advertência, impedimento de licitar e contratar e declaração de
+
+inidoneidade para licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à penalidade
+de multa.
+9.6.
+
+Na aplicação da sanção de multa será facultada a defesa do interessado no prazo de
+
+15 (quinze) dias úteis, contado da data de sua intimação.
+9.7.
+
+A sanção de impedimento de licitar e contratar será aplicada ao responsável em
+
+decorrência das infrações administrativas relacionadas nos itens 9.1.1, 9.1.2 e 9.1.3, quando não se
+justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar e contratar no
+âmbito da Administração Pública direta e indireta do ente federativo a qual pertencer o órgão ou
+entidade, pelo prazo máximo de 3 (três) anos.
+9.8.
+
+Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para
+
+licitar ou contratar, em decorrência da prática das infrações dispostas nos itens 9.1.4, 9.1.5, 9.1.6,
+9.1.7 e 9.1.8, bem como pelas infrações administrativas previstas nos itens 9.1.1, 9.1.2 e 9.1.3 que
+justifiquem a imposição de penalidade mais grave que a sanção de impedimento de licitar e
+contratar, cuja duração observará o prazo previsto no art. 156, §5º, da Lei n.º 14.133/2021.
+9.9.
+
+A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de
+
+preço, ou em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração,
+descrita no item 9.1.3, caracterizará o descumprimento total da obrigação assumida e o sujeitará às
+penalidades e à imediata perda da garantia de proposta em favor do órgão ou entidade promotora da
+licitação.
+9.10.
+
+A apuração de responsabilidade relacionadas às sanções de impedimento de licitar e
+
+contratar e de declaração de inidoneidade para licitar ou contratar demandará a instauração de
+processo de responsabilização a ser conduzido por comissão composta por 2 (dois) ou mais
+servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o
+adjudicatário para, no prazo de 15 (quinze) dias úteis, contado da data de sua intimação, apresentar
+defesa escrita e especificar as provas que pretenda produzir.
+Página
+22 dede
+3636
+Pág.22
+
+9.11.
+
+Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de
+
+advertência, multa e impedimento de licitar e contratar, contado da data da intimação, o qual será
+dirigido à autoridade que tiver proferido a decisão recorrida, que, se não a reconsiderar no prazo de
+5 (cinco) dias úteis, encaminhará o recurso com sua motivação à autoridade superior, que deverá
+proferir sua decisão no prazo máximo de 20 (vinte) dias úteis, contado do recebimento dos autos.
+9.12.
+
+Caberá a apresentação de pedido de reconsideração da aplicação da sanção de
+
+declaração de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis, contado da
+data da intimação, e decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu
+recebimento.
+9.13.
+
+O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+
+recorrida até que sobrevenha decisão final da autoridade competente.
+9.14.
+
+A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a
+
+obrigação de reparação integral dos danos causados.
+10.
+
+DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+
+10.1.
+
+Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na
+
+aplicação da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis antes da
+data da abertura do certame.
+10.2.
+
+A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio
+
+eletrônico oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da
+abertura do certame.
+10.3.
+
+A impugnação e o pedido de esclarecimento poderão ser realizados por forma
+
+eletrônica, pelos seguintes meios: www.bnc.org.br.
+10.4.
+
+As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no
+
+certame.
+10.4.1. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser
+motivada pelo agente de contratação, nos autos do processo de licitação.
+10.5.
+
+Acolhida a impugnação, será definida e publicada nova data para a realização do
+
+certame.
+11.
+
+DAS DISPOSIÇÕES GERAIS
+
+11.1.
+
+Será divulgada ata da sessão pública no sistema eletrônico.
+Página
+23 dede
+3636
+Pág.23
+
+11.2.
+
+Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a
+
+realização do certame na data marcada, a sessão será automaticamente transferida para o primeiro
+dia útil subsequente, no mesmo horário anteriormente estabelecido, desde que não haja
+comunicação em contrário, pelo Pregoeiro.
+11.3.
+
+Todas as referências de tempo no Edital, no aviso e durante a sessão pública
+
+observarão o horário de Brasília - DF.
+11.4.
+
+A homologação do resultado desta licitação não implicará direito à contratação.
+
+11.5.
+
+As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+
+ampliação da disputa entre os interessados, desde que não comprometam o interesse da
+Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+11.6.
+
+Os licitantes assumem todos os custos de preparação e apresentação de suas
+
+propostas e a Administração não será, em nenhum caso, responsável por esses custos,
+independentemente da condução ou do resultado do processo licitatório.
+11.7.
+
+Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia
+
+do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de expediente
+na Administração.
+11.8.
+
+O desatendimento de exigências formais não essenciais não importará o afastamento
+
+do licitante, desde que seja possível o aproveitamento do ato, observados os princípios da isonomia
+e do interesse público.
+11.9.
+
+Em caso de divergência entre disposições deste Edital e de seus anexos ou demais
+
+peças que compõem o processo, prevalecerá as deste Edital.
+11.10.
+
+O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de
+
+Contratações Públicas (PNCP) e endereços eletrônicos www.bnc.org.br e www.cerrito.sc.gov.br.
+11.11.
+
+Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+
+11.11.1.
+
+ANEXO I - Termo de Referência
+
+11.11.1.1.
+
+Apêndice do Anexo I – Estudo Técnico Preliminar.
+
+11.11.2.
+
+ANEXO II – Minuta de Termo de Contrato.
+São José do Cerrito, SC, 18 de dezembro de 2026.
+Assinado de forma
+TAINARA
+digital por TAINARA
+BARBOSA RAITZ BARBOSA RAITZ
+
+TAINARA BARBOSA RAITZ
+Prefeita de São José do Cerrito
+Página
+24 dede
+3636
+Pág.24
+
+PREGÃO ELETRÔNICO Nº 033/2026
+ANEXO I – TERMO DE REFERÊNCIA
+O TERMO DE REFERENCIA - TR, bem como, seu anexo e o Estudo Técnico Preliminar – ETP,
+encontram-se disponíveis para download, no site www.cerrito.sc.gov.br, www.bnc.org.br,
+www.pncp.gov.br, juntamente com o arquivo deste Edital.
+
+Página
+25 dede
+3636
+Pág.25
+
+PREGÃO ELETRÔNICO Nº 033/2026
+ANEXO II – MINUTA DO CONTRATO
+CONTRATO ADMINISTRATIVO Nº ......../2026, QUE
+FAZEM ENTRE SI O MUNICÍPIO DE SÃO JOSÉ DO
+CERRITO
+
+E
+
+A
+
+EMPRESA.............................................................
+RECURSOS
+
+DE
+
+EMENDAS
+
+COM
+
+Nº 3187/2026 E
+
+1967/2026.
+O MUNICÍPIO DE SÃO JOSÉ DO CERRITO, pessoa jurídica de direito público
+interno, inscrita no CNPJ/MF sob nº 82.777.327/0001-39, com sede a Rua Anacleto da Silva Ortiz,
+nº 127, Centro, em São José do Cerrito/SC, nesse ato representado por sua Prefeita TAINARA
+BARBOSA RAITZ, doravante denominado CONTRATANTE, e o(a) ..............................,
+inscrito(a) no CNPJ/MF sob o nº ............................, sediado(a) na ..................................., doravante
+designado CONTRATADO, neste ato representado(a) por .................................. (nome e função no
+contratado), conforme atos constitutivos da empresa OU procuração apresentada nos autos, tendo
+em vista o que consta no Processo nº 111/2026 e em observância às disposições da Lei nº 14.133, de
+1º de abril de 2021, e demais legislação aplicável, resolvem celebrar o presente Termo de Contrato,
+decorrente do Pregão Eletrônico nº 033/2026, mediante as cláusulas e condições a seguir
+enunciadas.
+1. CLÁUSULA PRIMEIRA – OBJETO (art. 92, I e II)
+1.1.
+
+O objeto do presente instrumento é aquisição de veículo automotor chassi cabine, novo, zero
+
+km, para atender às demandas da Secretaria Municipal de Agricultura e Abastecimento de São José
+do Cerrito/SC, nas condições estabelecidas no Termo de Referência.
+1.2.
+
+Objeto da contratação:
+Unid.
+
+Item
+
+Especificação
+
+de
+Med.
+
+Quant.
+
+Valor
+
+Valor
+
+Unitário
+
+Total
+
+1
+2
+3
+Página
+26 dede
+3636
+Pág.26
+
+...
+1.3.
+
+Vinculam esta contratação, independentemente de transcrição:
+
+1.3.1.
+
+O Termo de Referência;
+
+1.3.2.
+
+O Edital da Licitação;
+
+1.3.3.
+
+A Proposta do contratado;
+
+1.3.4.
+
+Eventuais anexos dos documentos supracitados.
+
+2. CLÁUSULA SEGUNDA – VIGÊNCIA E PRORROGAÇÃO
+2.1.
+
+O prazo de vigência da contratação é de 12 (doze) meses contados da data de sua assinatura,
+
+na forma do artigo 105 da Lei n° 14.133, de 2021.
+2.1.1.
+
+O prazo de vigência será automaticamente prorrogado, independentemente de termo
+
+aditivo, quando o objeto não for concluído no período firmado acima, ressalvadas as
+providências cabíveis no caso de culpa do contratado, previstas neste instrumento.
+3. CLÁUSULA
+
+TERCEIRA
+
+–
+
+MODELOS
+
+DE
+
+EXECUÇÃO
+
+E
+
+GESTÃO
+
+CONTRATUAIS (art. 92, IV, VII e XVIII)
+3.1.
+
+O regime de execução contratual, os modelos de gestão e de execução, assim como os
+
+prazos e condições de conclusão, entrega, observação e recebimento do objeto constam no Termo
+de Referência, anexo a este Contrato.
+4. CLÁUSULA QUARTA – SUBCONTRATAÇÃO
+4.1.
+
+Não será admitida a subcontratação do objeto contratual.
+
+5. CLÁUSULA QUINTA – PREÇO (art. 92, V)
+5.1.
+
+O valor total da contratação é de R$.......... (.....).
+
+5.2.
+
+No valor acima estão incluídas todas as despesas ordinárias diretas e indiretas decorrentes da
+
+execução do objeto, inclusive tributos e/ou impostos, encargos sociais, trabalhistas, previdenciários,
+fiscais e comerciais incidentes, taxa de administração, frete, seguro e outros necessários ao
+cumprimento integral do objeto da contratação.
+6. CLÁUSULA SEXTA - PAGAMENTO (art. 92, V e VI)
+6.1.
+
+O prazo para pagamento ao contratado e demais condições a ele referentes encontram-se
+Página
+27 dede
+3636
+Pág.27
+
+definidos no Termo de Referência, anexo a este Contrato.
+7. CLÁUSULA SÉTIMA - REAJUSTE (art. 92, V)
+7.1.
+
+Os preços inicialmente contratados são fixos e irreajustáveis no prazo de um ano contado da
+
+data do orçamento estimado, em __/__/__ (DD/MM/AAAA). (data da abertura da licitação)
+7.2.
+
+Após o interregno de um ano, e independentemente de pedido do contratado, os preços
+
+iniciais serão reajustados, mediante a aplicação, pelo contratante, do índice INPC, exclusivamente
+para as obrigações iniciadas e concluídas após a ocorrência da anualidade.
+7.3.
+
+Nos reajustes subsequentes ao primeiro, o interregno mínimo de um ano será contado a
+
+partir dos efeitos financeiros do último reajuste.
+7.4.
+
+No caso de atraso ou não divulgação do(s) índice (s) de reajustamento, o contratante pagará
+
+ao contratado a importância calculada pela última variação conhecida, liquidando a diferença
+correspondente tão logo seja(m) divulgado(s) o(s) índice(s) definitivo(s).
+7.5.
+
+Nas aferições finais, o(s) índice(s) utilizado(s) para reajuste será(ão), obrigatoriamente, o(s)
+
+definitivo(s).
+7.6.
+
+Caso o(s) índice(s) estabelecido(s) para reajustamento venha(m) a ser extinto(s) ou de
+
+qualquer forma não possa(m) mais ser utilizado(s), será(ão) adotado(s), em substituição, o(s) que
+vier(em) a ser determinado(s) pela legislação então em vigor.
+7.7.
+
+Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo índice
+
+oficial, para reajustamento do preço do valor remanescente, por meio de termo aditivo.
+7.8.
+
+O reajuste será realizado por apostilamento.
+
+8. CLÁUSULA OITAVA - OBRIGAÇÕES DO CONTRATANTE (art. 92, X, XI e XIV)
+8.1.
+
+São obrigações do Contratante:
+
+8.2.
+
+Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com o
+
+contrato e seus anexos;
+8.3.
+
+Receber o objeto no prazo e condições estabelecidas no Termo de Referência;
+
+8.4.
+
+Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas no
+
+objeto fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou em parte, às
+suas expensas;
+8.5.
+
+Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pelo
+
+Contratado;
+Página
+28 dede
+3636
+Pág.28
+
+8.6.
+
+Efetuar o pagamento ao Contratado do valor correspondente ao fornecimento do objeto, no
+
+prazo, forma e condições estabelecidos no presente Contrato e no Termo de Referência.
+8.7.
+
+Aplicar ao Contratado as sanções previstas na lei e neste Contrato;
+
+8.8.
+
+Cientificar o órgão de representação judicial do Município para adoção das medidas cabíveis
+
+quando do descumprimento de obrigações pelo Contratado;
+8.9.
+
+Explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à
+
+execução do presente Contrato, ressalvados os requerimentos manifestamente impertinentes,
+meramente protelatórios ou de nenhum interesse para a boa execução do ajuste.
+8.10.
+
+A Administração terá o prazo de 30 (trinta) dias, a contar da data do protocolo do
+
+requerimento para decidir, admitida a prorrogação motivada, por igual período.
+8.11. Responder eventuais pedidos de reestabelecimento do equilíbrio econômico-financeiro
+feitos pelo contratado no prazo máximo de 30 (trinta) dias.
+8.12. A Administração não responderá por quaisquer compromissos assumidos pelo Contratado
+com terceiros, ainda que vinculados à execução do contrato, bem como por qualquer dano causado
+a terceiros em decorrência de ato do Contratado, de seus empregados, prepostos ou subordinados.
+9. CLÁUSULA NONA - OBRIGAÇÕES DO CONTRATADO (art. 92, XIV, XVI e XVII)
+9.1.
+
+O Contratado deve cumprir todas as obrigações constantes deste Contrato e em seus anexos,
+
+assumindo como exclusivamente seus os riscos e as despesas decorrentes da boa e perfeita execução
+do objeto, observando, ainda, as obrigações a seguir dispostas:
+9.2.
+
+Entregar o objeto acompanhado do manual do usuário, com uma versão em português, e da
+
+relação da rede de assistência técnica autorizada;
+9.3.
+
+Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com o Código de
+
+Defesa do Consumidor (Lei nº 8.078, de 1990);
+9.4.
+
+Comunicar ao contratante, no prazo máximo de 24 (vinte e quatro) horas que antecede a data
+
+da entrega, os motivos que impossibilitem o cumprimento do prazo previsto, com a devida
+comprovação;
+9.5.
+
+Atender às determinações regulares emitidas pelo fiscal ou gestor do contrato ou autoridade
+
+superior (art. 137, II, da Lei n.º 14.133, de 2021) e prestar todo esclarecimento ou informação por
+eles solicitados;
+9.6.
+
+Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em parte,
+
+no prazo fixado pelo fiscal do contrato, os bens nos quais se verificarem vícios, defeitos ou
+Página
+29 dede
+3636
+Pág.29
+
+incorreções resultantes da execução ou dos materiais empregados;
+9.7.
+
+Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem como por
+
+todo e qualquer dano causado à Administração ou terceiros, não reduzindo essa responsabilidade a
+fiscalização ou o acompanhamento da execução contratual pelo contratante, que ficará autorizado a
+descontar dos pagamentos devidos ou da garantia, caso exigida, o valor correspondente aos danos
+sofridos;
+9.8.
+
+O contratado deverá entregar ao setor responsável pela fiscalização do contrato, junto com a
+
+Nota Fiscal para fins de pagamento, os seguintes documentos: 1) prova de regularidade relativa à
+Seguridade Social; 2) certidão conjunta relativa aos tributos federais e à Dívida Ativa da União; 3)
+certidões que comprovem a regularidade perante a Fazenda Estadual ou Distrital do domicílio ou
+sede do contratado; 4) Certidão de Regularidade do FGTS – CRF; e 5) Certidão Negativa de
+Débitos Trabalhistas – CNDT;
+9.9.
+
+Responsabilizar-se pelo cumprimento de todas as obrigações trabalhistas, previdenciárias,
+
+fiscais, comerciais e as demais previstas em legislação específica, cuja inadimplência não transfere
+a responsabilidade ao contratante e não poderá onerar o objeto do contrato;
+9.10. Comunicar ao Fiscal do contrato, no prazo de 24 (vinte e quatro) horas, qualquer ocorrência
+anormal ou acidente que se verifique no local da execução do objeto contratual.
+9.11. Paralisar, por determinação do contratante, qualquer atividade que não esteja sendo
+executada de acordo com a boa técnica ou que ponha em risco a segurança de pessoas ou bens de
+terceiros.
+9.12. Manter durante toda a vigência do contrato, em compatibilidade com as obrigações
+assumidas, todas as condições exigidas para habilitação na licitação;
+9.13. Cumprir, durante todo o período de execução do contrato, a reserva de cargos prevista em lei
+para pessoa com deficiência, para reabilitado da Previdência Social ou para aprendiz, bem como as
+reservas de cargos previstas na legislação (art. 116, da Lei n.º 14.133, de 2021);
+9.14. Comprovar a reserva de cargos a que se refere a cláusula acima, no prazo fixado pelo fiscal
+do contrato, com a indicação dos empregados que preencheram as referidas vagas (art. 116,
+parágrafo único, da Lei n.º 14.133, de 2021);
+9.15.
+
+Guardar sigilo sobre todas as informações obtidas em decorrência do cumprimento do
+
+contrato;
+9.16. Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos
+de sua proposta, inclusive quanto aos custos variáveis decorrentes de fatores futuros e incertos,
+Página
+30 dede
+3636
+Pág.30
+
+devendo complementá-los, caso o previsto inicialmente em sua proposta não seja satisfatório para o
+atendimento do objeto da contratação, exceto quando ocorrer algum dos eventos arrolados no art.
+124, II, d, da Lei nº 14.133, de 2021.
+9.17. Cumprir, além dos postulados legais vigentes de âmbito federal, estadual ou municipal, as
+normas de segurança do contratante.
+10. CLÁUSULA DÉCIMA– GARANTIA DE EXECUÇÃO (art. 92, XII)
+10.1. Não haverá exigência de garantia contratual da execução.
+11. CLÁUSULA
+
+DÉCIMA
+
+PRIMEIRA
+
+–
+
+INFRAÇÕES
+
+E
+
+SANÇÕES
+
+ADMINISTRATIVAS (art. 92, XIV)
+11.1. Comete infração administrativa, nos termos da Lei nº 14.133, de 2021, o contratado que:
+a) der causa à inexecução parcial do contrato;
+b) der causa à inexecução parcial do contrato que cause grave dano à Administração ou ao
+funcionamento dos serviços públicos ou ao interesse coletivo;
+c) der causa à inexecução total do contrato;
+d) ensejar o retardamento da execução ou da entrega do objeto da contratação sem motivo
+justificado;
+e) apresentar documentação falsa ou prestar declaração falsa durante a execução do contrato;
+f)
+
+praticar ato fraudulento na execução do contrato;
+
+g) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+h) praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+11.2. Serão aplicadas ao contratado que incorrer nas infrações acima descritas as seguintes
+sanções:
+i.Advertência, quando o contratado der causa à inexecução parcial do contrato, sempre que não se
+justificar a imposição de penalidade mais grave (art. 156, §2º, da Lei nº 14.133, de 2021);
+ii.Impedimento de licitar e contratar, quando praticadas as condutas descritas nas alíneas “b”,
+“c” e “d” do subitem acima deste Contrato, sempre que não se justificar a imposição de
+penalidade mais grave (art. 156, § 4º, da Lei nº 14.133, de 2021);
+iii.Declaração de inidoneidade para licitar e contratar, quando praticadas as condutas descritas
+nas alíneas “e”, “f”, “g” e “h” do subitem acima deste Contrato, bem como nas alíneas “b”, “c” e
+“d”, que justifiquem a imposição de penalidade mais grave (art. 156, §5º, da Lei nº 14.133, de
+Página
+31 dede
+3636
+Pág.31
+
+2021).
+iv.Multa:
+1.
+
+Moratória de 0,5% (cinco décimos por cento) por dia de atraso injustificado sobre o
+
+valor da parcela inadimplida, até o limite de 30 (trinta) dias;
+i.O atraso superior a 30 dias autoriza a Administração a promover a extinção do contrato por
+descumprimento ou cumprimento irregular de suas cláusulas, conforme dispõe o inciso I
+do art. 137 da Lei n. 14.133, de 2021.
+2.
+
+Compensatória, para as infrações descritas nas alíneas “e” a “h” do subitem 11.1, de
+
+5% a 30% do valor do Contrato.
+3.
+
+Compensatória, para a inexecução total do contrato prevista na alínea “c” do subitem
+
+11.1, de 5% a 30% do valor do Contrato.
+4.
+
+Para infração descrita na alínea “b” do subitem 11.1, a multa será de 5% a 30% do
+
+valor do Contrato.
+5.
+
+Para infrações descritas na alínea “d” do subitem 11.1, a multa será de 1% a 20% do
+
+valor do Contrato.
+6.
+
+Para a infração descrita na alínea “a” do subitem 11.1, a multa será de 5% a 30% do
+
+valor do Contrato, ressalvadas as seguintes infrações:
+11.3. A aplicação das sanções previstas neste Contrato não exclui, em hipótese alguma, a
+obrigação de reparação integral do dano causado ao Contratante (art. 156, §9º, da Lei nº 14.133, de
+2021)
+11.3.1.
+
+Todas as sanções previstas neste Contrato poderão ser aplicadas cumulativamente
+
+com a multa (art. 156, §7º, da Lei nº 14.133, de 2021).
+11.3.2.
+
+Antes da aplicação da multa será facultada a defesa do interessado no prazo de 15
+
+(quinze) dias úteis, contado da data de sua intimação (art. 157, da Lei nº 14.133, de 2021)
+11.3.3.
+
+Se a multa aplicada e as indenizações cabíveis forem superiores ao valor do
+
+pagamento eventualmente devido pelo Contratante ao Contratado, além da perda desse valor, a
+diferença será descontada da garantia prestada ou será cobrada judicialmente (art. 156, §8º, da
+Lei nº 14.133, de 2021).
+11.3.4.
+
+Previamente ao encaminhamento à cobrança judicial, a multa poderá ser recolhida
+
+administrativamente no prazo máximo de 30 (trinta) dias, a contar da data do recebimento da
+comunicação enviada pela autoridade competente.
+11.4. A aplicação das sanções realizar-se-á em processo administrativo que assegure o
+Página
+32 dede
+3636
+Pág.32
+
+contraditório e a ampla defesa ao Contratado, observando-se o procedimento previsto no caput e
+parágrafos do art. 158 da Lei nº 14.133, de 2021, para as penalidades de impedimento de licitar e
+contratar e de declaração de inidoneidade para licitar ou contratar.
+11.5. Na aplicação das sanções serão considerados (art. 156, §1º, da Lei nº 14.133, de 2021):
+a) a natureza e a gravidade da infração cometida;
+b) as peculiaridades do caso concreto;
+c) as circunstâncias agravantes ou atenuantes;
+d) os danos que dela provierem para o Contratante;
+e) a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e
+orientações dos órgãos de controle.
+11.6. Os atos previstos como infrações administrativas na Lei nº 14.133, de 2021, ou em outras
+leis de licitações e contratos da Administração Pública que também sejam tipificados como atos
+lesivos na Lei nº 12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos autos,
+observados o rito procedimental e autoridade competente definidos na referida Lei (art. 159).
+11.7. A personalidade jurídica do Contratado poderá ser desconsiderada sempre que utilizada com
+abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos neste
+Contrato ou para provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções
+aplicadas à pessoa jurídica serão estendidos aos seus administradores e sócios com poderes de
+administração, à pessoa jurídica sucessora ou à empresa do mesmo ramo com relação de coligação
+ou controle, de fato ou de direito, com o Contratado, observados, em todos os casos, o contraditório,
+a ampla defesa e a obrigatoriedade de análise jurídica prévia (art. 160, da Lei nº 14.133, de 2021).
+11.8.
+
+O Contratante deverá, no prazo máximo de 15 (quinze) dias úteis, contado da data de
+
+aplicação da sanção, informar e manter atualizados os dados relativos às sanções por ela aplicadas,
+para fins de publicidade no Cadastro Nacional de Empresas Inidôneas e Suspensas (Ceis) e no
+Cadastro Nacional de Empresas Punidas (Cnep), instituídos no âmbito do Poder Executivo Federal.
+(Art. 161, da Lei nº 14.133, de 2021).
+11.9. As sanções de impedimento de licitar e contratar e declaração de inidoneidade para licitar ou
+contratar são passíveis de reabilitação na forma do art. 163 da Lei nº 14.133/21.
+11.10. Os débitos do contratado para com a Administração contratante, resultantes de multa
+administrativa e/ou indenizações, não inscritos em dívida ativa, poderão ser compensados, total ou
+parcialmente, com os créditos devidos pelo referido órgão decorrentes deste mesmo contrato ou de
+outros contratos administrativos que o contratado possua com o mesmo órgão ora contratante.
+Página
+33 dede
+3636
+Pág.33
+
+12. CLÁUSULA DÉCIMA SEGUNDA– DA EXTINÇÃO CONTRATUAL (art. 92, XIX)
+12.1. O contrato será extinto quando cumpridas as obrigações de ambas as partes, ainda que isso
+ocorra antes do prazo estipulado para tanto.
+12.2. Se as obrigações não forem cumpridas no prazo estipulado, a vigência ficará prorrogada até
+a conclusão do objeto, caso em que deverá a Administração providenciar a readequação do
+cronograma fixado para o contrato.
+12.2.1.
+
+Quando a não conclusão do contrato referida no item anterior decorrer de culpa do
+
+contratado:
+a)
+
+ficará ele constituído em mora, sendo-lhe aplicáveis as respectivas sanções
+
+administrativas; e
+b)
+
+poderá a Administração optar pela extinção do contrato e, nesse caso, adotará as
+
+medidas admitidas em lei para a continuidade da execução contratual.
+12.3. O contrato poderá ser extinto antes de cumpridas as obrigações nele estipuladas, ou antes do
+prazo nele fixado, por algum dos motivos previstos no artigo 137 da Lei nº 14.133/21, bem como
+amigavelmente, assegurados o contraditório e a ampla defesa.
+12.3.1.
+
+Nesta hipótese, aplicam-se também os artigos 138 e 139 da mesma Lei.
+
+12.3.2.
+
+A alteração social ou a modificação da finalidade ou da estrutura da empresa não
+
+ensejará a extinção se não restringir sua capacidade de concluir o contrato.
+12.3.2.1. Se a operação implicar mudança da pessoa jurídica contratada, deverá ser
+formalizado termo aditivo para alteração subjetiva.
+12.4. O termo de extinção, sempre que possível, será precedido:
+12.4.1.
+
+Balanço dos eventos contratuais já cumpridos ou parcialmente cumpridos;
+
+12.4.2.
+
+Relação dos pagamentos já efetuados e ainda devidos;
+
+12.4.3.
+
+Indenizações e multas.
+
+12.5. A extinção do contrato não configura óbice para o reconhecimento do desequilíbrio
+econômico-financeiro, hipótese em que será concedida indenização por meio de termo indenizatório
+(art. 131, caput, da Lei n.º 14.133, de 2021).
+12.6. O contrato poderá ser extinto caso se constate que o contratado mantém vínculo de natureza
+técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade
+contratante ou com agente público que tenha desempenhado função na licitação ou atue na
+fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha
+Página
+34 dede
+3636
+Pág.34
+
+reta, colateral ou por afinidade, até o terceiro grau (art. 14, inciso IV, da Lei n.º 14.133, de 2021).
+13. CLÁUSULA DÉCIMA TERCEIRA – DOTAÇÃO ORÇAMENTÁRIA (art. 92, VIII)
+13.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos
+consignados na Lei Orçamentária Anual, na dotação abaixo discriminada:
+Entidade: MUNICIPIO DE SAO JOSE DO CERRITO
+07.000 - SECRETARIA MUN DE AGRICULTURA INDÚSTRIA E COMERCIO
+22 - DESENVOLVIMENTO SUSTENTAVEL DA AGRICULTURA FAMILIAR
+20.606 - Agricultura / Extensão Rural
+1.015 - AQUISIÇÃO DE MAQUINAS E EQUIPAMENTO
+51 - 4.4.90.00.00.00.00.00 - APLICAÇÕES DIRETAS 1.710.3210.5046 - EMENDA 3187/2026 INVESTIMENTOS NA AGRICULTURA
+51 - 4.4.90.00.00.00.00.00 - APLICAÇÕES DIRETAS 1.710.3210.5007 - EMENDA CAMINHÃO
+PARA EQUINOS (EMENDA 1967/2026)
+14. CLÁUSULA DÉCIMA QUARTA – DOS CASOS OMISSOS (art. 92, III)
+14.1. Os casos omissos serão decididos pelo contratante, segundo as disposições contidas na Lei
+nº 14.133, de 2021, e demais normas federais aplicáveis e, subsidiariamente, segundo as disposições
+contidas na Lei nº 8.078, de 1990 – Código de Defesa do Consumidor – e normas e princípios
+gerais dos contratos.
+15. CLÁUSULA DÉCIMA QUINTA – ALTERAÇÕES
+15.1. Eventuais alterações contratuais reger-se-ão pela disciplina dos arts. 124 e seguintes da Lei
+nº 14.133, de 2021.
+15.2. O contratado é obrigado a aceitar, nas mesmas condições contratuais, os acréscimos ou
+supressões que se fizerem necessários, até o limite de 25% (vinte e cinco por cento) do valor inicial
+atualizado do contrato.
+15.3. As alterações contratuais deverão ser promovidas mediante celebração de termo aditivo,
+submetido à prévia aprovação da consultoria jurídica do contratante, salvo nos casos de justificada
+necessidade de antecipação de seus efeitos, hipótese em que a formalização do aditivo deverá
+ocorrer no prazo máximo de 1 (um) mês (art. 132 da Lei nº 14.133, de 2021).
+15.4. Registros que não caracterizam alteração do contrato podem ser realizados por simples
+apostila, dispensada a celebração de termo aditivo, na forma do art. 136 da Lei nº 14.133, de 2021.
+
+Página
+35 dede
+3636
+Pág.35
+
+16. CLÁUSULA DÉCIMA SEXTA – PUBLICAÇÃO
+16.1. Incumbirá ao contratante divulgar o presente instrumento no Portal Nacional de
+Contratações Públicas (PNCP), na forma prevista no art. 94 da Lei 14.133, de 2021, bem como no
+respectivo sítio oficial na Internet, em atenção ao art. 91, caput, da Lei n.º 14.133, de 2021, e ao art.
+8º, §2º, da Lei n. 12.527, de 2011.
+17. CLÁUSULA DÉCIMA SÉTIMA– FORO (art. 92, §1º)
+17.1. Fica eleito o Foro da Comarca de Lages/SC, para dirimir os litígios que decorrerem da
+execução deste Termo de Contrato que não puderem ser compostos pela conciliação, conforme art.
+92, §1º, da Lei nº 14.133/21.
+São José do Cerrito, SC, ___ de __________ de 2026.
+
+TAINARA BARBOSA RAITZ
+Prefeita de São José do Cerrito
+Representante legal do CONTRATANTE
+
+_________________________
+Representante legal do CONTRATADO
+TESTEMUNHAS:
+12-
+
+Página
+36 dede
+3636
+Pág.36
