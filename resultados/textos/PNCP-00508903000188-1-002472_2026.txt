@@ -1,0 +1,173 @@
+Data e hora da consulta: 07/12/2026 12:22
+Usuário:
+***.634.850-**
+Impressão Completa
+Nota de Empenho
+UG Emitente
+Código
+Nome
+90020
+JUSTICA FEDERAL DE PRIMEIRO GRAU - RS
+CNPJ
+Endereço
+05.442.380/0001-38 RUA OTAVIO FRANCISCO CARUSO DA ROCHA, 600
+Município
+UF Telefone
+PORTO ALEGRE
+RS 051 32149070
+Ano
+2026
+
+Tipo
+NE
+
+Moeda
+REAL - (R$)
+CEP
+90010-395
+
+Número
+993
+
+Célula Orçamentária
+Esfera
+PTRES
+1
+168312
+
+Fonte de Recurso
+1050000243
+
+Natureza da Despesa
+339039
+
+Data de Emissão Tipo
+04/12/2026
+Ordinário
+
+Processo
+0004629-13.2026
+
+Taxa de Câmbio
+-
+
+UGR
+-
+
+Plano Interno
+-
+
+Valor
+412,50
+
+Favorecido
+Código
+Nome
+91.496.935/0001-66 NAIR STOCK CERETTA
+Endereço
+VENANCIO AIRES 78 CENTRO
+Município
+UF Telefone
+CRUZ ALTA
+RS
+
+CEP
+98025-790
+
+Amparo Legal
+Código
+Modalidade de Licitação
+139
+DISPENSA DE LICITACAO
+Ato Normativo
+Artigo
+LEI 14.133 / 2021
+75
+
+Parágrafo
+-
+
+Incíso
+II
+
+Alínea
+-
+
+Descrição
+CONTRATACAO DE EMPRESA PARA FORNECIMENTO DE LANCHES TIPO 6 PARA REALIZACAO DO EVENTO
+ANUAL DE VALORIZACAO DE MAGISTRADOS E SERVIDORES 2026 NA SUBSECAO DE CRUZ ALTA. SEI:
+8771671.
+Local da Entrega
+Informação Complementar
+Sistema de Origem
+SIAFI-STN
+
+Versão Data/Hora
+002
+04/12/2026 20:02:27
+
+Operação
+Alteração
+
+1
+
+de
+
+2
+
+Data e hora da consulta: 07/12/2026 12:22
+Usuário:
+***.634.850-**
+Impressão Completa
+Nota de Empenho
+Lista de Itens
+Natureza de Despesa
+339039 - OUTROS SERVICOS DE TERCEIROS - PESSOA JURIDIC
+Subelemento 41 - FORNECIMENTO DE ALIMENTACAO
+Seq.
+001
+
+Total da Lista
+412,50
+
+Descrição
+Valor do Item
+CONTRATACAO DE EMPRESA PARA FORNECIMENTO DE LANCHES 412,50
+TIPO 6 PARA REALIZACAO DO EVENTO ANUAL DE VALORIZACAO
+DE MAGISTRADOS E SERVIDORES 2026 NA SUBSECAO DE CRUZ
+ALTA.
+
+Data
+Operação
+04/12/2026 Inclusão
+
+Quantidade Valor Unitário
+1,00000
+412,5000
+
+Valor Total
+412,50
+
+Assinaturas
+Ordenador de Despesa
+ANDERSON ALVES ELESBÃO
+***.927.379-**
+04/12/2026 20:02:27
+
+Versão Data/Hora
+002
+04/12/2026 20:02:27
+
+Operação
+Alteração
+
+Gestor Financeiro
+DANIEL PENHA BARCELLOS
+***.634.850-**
+04/12/2026 16:51:10
+
+2
+
+de
+
+2

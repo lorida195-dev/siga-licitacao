@@ -1,0 +1,166 @@
+ESTADO DE SANTA CATARINA
+
+Página:
+
+6 /
+
+MUNICIPIO DE URUSSANGA - PREFEITURA
+
+Data:
+
+04/12/2026
+
+7
+
+Praça da Bandeira, 12, 12 - Centro - Urussanga
+CEP: 88840-000 CNPJ: 82.930.181/0001-10 Telefone: (48) 3465-1188
+E-mail: gabinete@urussanga.sc.gov.br Site: www.urussanga.sc.gov.br
+Parâmetros:
+
+Data Final: 04/12/2026; Tipo de Período: DATA_REGISTRO; Data Inicial: 04/12/2026; Situação da Despesa: COM_OU_SEM_DESPESAS; Tipo: ["CONTRATACAO_DIRETA"]; Listar
+Participantes?: SIM; Listar Itens?: SIM; Modalidade: [{"valor":"DL","descricao":"Dispensa de licitação"}]; Listar Despesas?: SIM; Entidade: {"valor":"157","descricao":"MUNICIPIO DE
+URUSSANGA - PREFEITURA"}; Considerar Registro de Preços?: SIM
+
+Edital Processo: Nº349/2026
+Modalidade: DL - Dispensa de licitação
+
+Tipo do Processo: Contratação Direta
+
+Data do Registro: 04/12/2026
+
+Forma de Julgamento: Menor Preço
+Global - Global
+
+Fundamento Legal: Lei 14133/2021, Art.75, II
+
+Nº Licitação: 228/2026 DL
+
+Total Licitado: 10440
+
+Data de Homologação: 04/12/2026
+
+Objeto: Contratação de empresa especializada para prestação de serviços de comunicação visual, compreendendo a confecção e instalação de logotipos oficiais da Polícia Militar em
+acrílico de alto relevo, adesivos para identificação de setores internos, adesivos perfurados para portas, placas em acrílico e ACM, e quadro mapa para escrita, destinados à
+modernização, identificação e padronização das instalações da Polícia Militar de Urussanga/SC, em conformidade com a Instrução Geral de Identidade Visual dos Imóveis da Polícia
+Militar de Santa Catarina (IG-10-402). CONVÊNIO DE RÁDIO PATRULHA.
+
+Relação de despesas do processo:
+Exercício
+2026
+
+Despesa
+70 - 08.001.06.181.0010.2023.3.3.90.00.00.1.500.0000.1000 - Recursos Ordinários
+
+Valor Estimado Saldo Despesa
+10.440,00
+10.151,44
+10.440,00
+10.151,44
+
+Diferença
+288,56
+288,56
+
+Relação de itens do processo:
+Número
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+Item
+LOGO POLÍCIA MILITAR COM LETREIRO EM ACRÍLICO 10MM EM ALTO RELEVO
+LOGO POLÍCIA MILITAR EM ACRÍLICO 10MM EM ALTO RELEVO RECEPÇÃO
+ADESIVOS PLACAS DE IDENTIFICAÇÃO SETORES
+ADESIVO PERFURADO PORTA ACADEMIA
+ADESIVO PERFURADA PORTA ENTRADA (RECEPÇÃO)
+PLACA QUADRO MAPA PARA ESCREVER EM ACRÍLICO 200x130cm
+PLACA ACM 4,50x1,40m
+VANIO
+PLACA ACM 2,00x1,40m
+COMIN:34
+PLACA ACRÍLICO 5mm 30x42cm
+
+430288968
+
+Assinado de forma
+digital por VANIO
+COMIN:344302889
+68
+Dados: 2026.12.15
+07:43:10 -03'00'
+
+Quant.
+1,00
+1,00
+18,00
+1,00
+1,00
+1,00
+1,00
+1,00
+1,00
+
+Vlr Unitário
+600,00
+1.800,00
+30,00
+300,00
+750,00
+1.950,00
+2.900,00
+1.300,00
+300,00
+
+Vlr. Total.
+600,00
+1.800,00
+540,00
+300,00
+750,00
+1.950,00
+2.900,00
+1.300,00
+300,00
+
+Relação de entidades participantes do processo:
+Protocolo: b0d6fff6-7618-4985-b0b3-15d3fc65a67c Usuário: frangiordani Versão: 1 de 27/09/2024 13:33:35
+Desenvolvedor: BETHA SISTEMAS - DIRETORIA DE PRODUTOS Sistema: Compras
+
+ESTADO DE SANTA CATARINA
+
+Página:
+
+7 /
+
+MUNICIPIO DE URUSSANGA - PREFEITURA
+
+Data:
+
+04/12/2026
+
+7
+
+Praça da Bandeira, 12, 12 - Centro - Urussanga
+CEP: 88840-000 CNPJ: 82.930.181/0001-10 Telefone: (48) 3465-1188
+E-mail: gabinete@urussanga.sc.gov.br Site: www.urussanga.sc.gov.br
+Parâmetros:
+
+Data Final: 04/12/2026; Tipo de Período: DATA_REGISTRO; Data Inicial: 04/12/2026; Situação da Despesa: COM_OU_SEM_DESPESAS; Tipo: ["CONTRATACAO_DIRETA"]; Listar
+Participantes?: SIM; Listar Itens?: SIM; Modalidade: [{"valor":"DL","descricao":"Dispensa de licitação"}]; Listar Despesas?: SIM; Entidade: {"valor":"157","descricao":"MUNICIPIO DE
+URUSSANGA - PREFEITURA"}; Considerar Registro de Preços?: SIM
+
+Entidades Participantes:
+MUNICIPIO DE URUSSANGA - PREFEITURA
+
+Total de Processos: 1
+
+CNPJ
+CNPJ: 82.930.181/0001-10
+
+Total Geral Licitado: 10.440,00

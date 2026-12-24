@@ -1,0 +1,238 @@
+Estado do Rio Grande do Sul
+MUNICIPIO DE ERECHIM
+PREFEITURA MUNICIPAL
+Praça da Bandeira, 354
+Fone: (54) 3520 7000
+99700-010 Erechim – RS
+
+JUSTIFICATIVA DE CONTRATAÇÃO DIRETA
+MANUTENÇÃO PREVENTIVA, CORRETIVA E SUPORTE DE SOFTWARE DOS RELÓGIOS DE
+PONTO BIOMÉTRICOS
+
+1. DO CONTEXTO FÁTICO E DA NECESSIDADE DA CONTRATAÇÃO
+O Município de Erechim mantém, nas unidades da Prefeitura, 74 (setenta e quatro)
+relógios de ponto biométricos das marcas Henry (modelos Orion 5 e Prisma Super Fácil), Control iD
+(modelo iDclass) e Dixi (modelo iD Nox), todos operados pelo software Ponto Secullum 4, aplicação
+instalada em todas as unidades que utilizam o sistema. Esses equipamentos registram a frequência
+dos servidores municipais, base fática da folha de pagamento e dos controles de jornada exigidos
+pela fiscalização trabalhista e pelos órgãos de controle.
+A manutenção desses ativos e o suporte da aplicação foram contratados por meio do
+Pregão Eletrônico nº 192/2024 e formalizados no Contrato Administrativo nº 435/2024, celebrado com
+a empresa Saquetti Equipamentos e Sistemas para Ponto e Acesso Ltda. ME, com os seguintes
+valores unitários:
+Item
+
+Objeto
+
+Quantidade
+
+Valor unitário
+
+1
+
+Manutenção corretiva nos relógios de ponto
+
+1 serviço
+
+R$ 1.500,00
+
+2
+
+Manutenção preventiva trimestral (4 manutenções/ano)
+
+1 serviço
+
+R$ 1.000,00
+
+3
+
+Suporte em software Ponto Secullum 4
+
+12 meses
+
+R$ 1.200,00
+
+O contrato teve vigência de 12 (doze) meses, contados de 1º de novembro de 2024, e
+admitiu prorrogação por igual período, com reajuste pelo IPC-FIPE em caso de renovação.
+Esgotada a vigência desse ajuste, o serviço permanece indispensável. Sem manutenção
+preventiva trimestral, os equipamentos passam a operar fora das condições de fábrica e ampliam-se
+as falhas de leitura biométrica; sem manutenção corretiva, qualquer aparelho inoperante interrompe o
+registro de frequência da unidade afetada; e, sem o suporte do software, cessam as configurações,
+as reinstalações e a orientação técnica das equipes de recursos humanos que operam o sistema. A
+interrupção dessas atividades atinge diretamente o processamento da folha e o cumprimento de
+obrigações legais de registro de jornada.
+
+2. DA CARACTERIZAÇÃO DA SITUAÇÃO EMERGENCIAL
+
+O Contrato Administrativo nº 435/2024 encerrou a vigência sem que o novo certame
+estivesse concluído, e o Município não dispõe hoje de instrumento que ampare a continuidade da
+prestação. A manutenção preventiva, a corretiva e o suporte do software permanecem necessários
+em razão direta desse encerramento: os 74 equipamentos seguem em operação nas unidades e o
+
+Estado do Rio Grande do Sul
+MUNICIPIO DE ERECHIM
+PREFEITURA MUNICIPAL
+Praça da Bandeira, 354
+Fone: (54) 3520 7000
+99700-010 Erechim – RS
+
+sistema Ponto Secullum 4 continua a receber os registros diários de frequência, cuja paralisação
+interrompe o processamento da folha e o cumprimento das obrigações legais de registro de jornada.
+O Município deu início ao Pregão Eletrônico nº 212/2026, destinado a contratar os
+mesmos serviços em regime ordinário, e conduz o procedimento com prioridade. A conclusão do
+certame, contudo, não ocorreu até o encerramento da vigência do contrato anterior, de modo que a
+Administração se depara com a descontinuidade iminente de serviço essencial à gestão de pessoal.
+O encerramento do prazo contratual sem conclusão do certame não autoriza a
+prorrogação do ajuste expirado, impondo a contratação emergencial como via de continuidade,
+entendimento que os tribunais aplicam inclusive a serviços essenciais de informática:
+
+Ementa: APELAÇÃO CÍVEL. CONTRATO ADMINISTRATIVO. SERVIÇOS DE
+INFORMÁTICA. ENCERRAMENTO DO PRAZO. MIGRAÇÃO DOS DADOS.
+NECESSIDADE DE REALIZAÇÃO DE CONTRATO EMERGENCIAL. INSISTÊNCIA
+EM UTILIZAR-SE DE ADITIVO. VIOLAÇÃO AO ART. 57, INCISO IV, DA LEI Nº
+8.666/93. LIBERDADE DE CONTRATAR. Não pode a empresa contratada pela
+Administração para prestação de serviços de aluguel de equipamentos de
+informática ser obrigada a realizar prorrogação da avença, com objetivo de migração
+de dados, além do prazo estipulado no instrumento. Aplicação do princípio da
+liberdade de contratar. Necessidade que, no caso, se deu por culpa exclusiva do
+Município, em virtude da demora na realização de novo processo licitatório, bem
+como pela ausência de preparo adequado para transição. Não se mostra adequada
+a assinatura de aditivo para manutenção da prestação de serviços além do prazo
+estipulado no art. 57, inciso IV, da Lei nº 8.666/93, devendo ser realizado contrato
+emergencial, como pretendia a parte ré. APELAÇÃO PROVIDA. (Apelação Cível, Nº
+50017381820208210020, Vigésima Primeira Câmara Cível, Tribunal de Justiça do
+RS, Relator: Marcelo Bandeira Pereira, Julgado em: 25-08-2021)
+
+A hipótese se amolda a essa orientação: o Contrato Administrativo nº 435/2024 esgotou
+o prazo máximo de vigência e não admite novo termo aditivo, de modo que a manutenção do serviço
+depende de contratação emergencial até a conclusão do Pregão Eletrônico nº 212/2026.
+A urgência não decorre de inércia administrativa. O contrato anterior previu vigência de
+12 (doze) meses, com possibilidade de uma única prorrogação, alcançando o prazo máximo total de
+24 (vinte e quatro) meses, esgotado o qual a continuidade da prestação não poderia ocorrer por novo
+termo aditivo. O ajuste foi regularmente licitado e executado, o novo procedimento licitatório está
+formalmente instaurado e a Administração não dispõe, hoje, de instrumento vigente que ampare a
+continuidade da prestação. A situação se enquadra, portanto, na hipótese do art. 75, VIII, da Lei nº
+14.133, de 2021, que autoriza a dispensa quando a urgência de atendimento possa comprometer a
+continuidade dos serviços públicos, e o § 6º do mesmo artigo define como emergencial, exatamente,
+a contratação por dispensa destinada a manter essa continuidade.
+Não se trata de recontratação vedada pelo inciso VIII. A vedação legal alcança a
+empresa já contratada com base no próprio inciso VIII, isto é, a sucessão de dispensas emergenciais
+sobre a mesma urgência. A Saquetti foi selecionada em pregão eletrônico regular e executou o objeto
+sob contrato precedido de licitação, circunstância que afasta a hipótese de incidência da proibição e
+mantém íntegra a base legal da dispensa.
+
+Estado do Rio Grande do Sul
+MUNICIPIO DE ERECHIM
+PREFEITURA MUNICIPAL
+Praça da Bandeira, 354
+Fone: (54) 3520 7000
+99700-010 Erechim – RS
+
+3. DA RAZÃO DA ESCOLHA DA CONTRATADA E DA VANTAGEM ECONÔMICA
+A escolha da Saquetti Equipamentos e Sistemas para Ponto e Acesso Ltda. ME apoia-se
+em elementos verificáveis nos autos. A empresa detém a base instalada: atende os 74 aparelhos das
+quatro marcas e o software Ponto Secullum 4 nas unidades municipais, com histórico de execução
+contratual e conhecimento das configurações de cada local. O software já se encontra instalado e em
+uso, com base de dados de frequência constituída, de modo que a continuidade da prestação
+preserva a integridade do sistema e dispensa reinstalações, migrações de dados e novo
+cadastramento de equipamentos. A substituição do prestador exigiria transferir esse acervo a terceiro
+alheio à operação, com risco de perda de histórico e de interrupção na transmissão dos registros.
+A transição contratual para período curto não se justifica. O Pregão Eletrônico nº
+212/2026 está em andamento e a contratação dele decorrente assumirá o objeto em prazo inferior ao
+necessário para amortizar os custos de mobilização de nova prestadora, o recadastramento dos
+aparelhos e o reaprendizado operacional das equipes. Tais custos recairiam sobre o Município sem
+qualquer contrapartida de preço, e a troca de prestadora em período inferior a seis meses não
+permite transição segura de responsabilidade sobre equipamentos biométricos em operação, o que
+amplia o risco de indisponibilidade justamente quando o novo certame se aproxima da conclusão.
+A manutenção do valor do contrato é vantajosa ao Município. Os valores unitários
+permanecem nos patamares contratados, de R$ 1.500,00 para a manutenção corretiva, R$ 1.000,00
+para a preventiva anual e R$ 1.200,00 mensais para o suporte, e o total de R$ 16.900,00 em doze
+meses serve de teto à nova contratação, que abrangerá no máximo seis meses. Manter a prestadora
+atual, nesses valores, custa menos ao erário do que desmobilizar a estrutura existente e mobilizar
+nova empresa para interregno tão curto.
+A jurisprudência reconhece a legitimidade de nova dispensa antes da conclusão do
+certame quando as peculiaridades do caso concreto apontam essa via como a mais econômica para
+a Administração:
+Ementa: APELAÇÃO CÍVEL. DIREITO ADMINISTRATIVO. AÇÃO CIVIL PÚBLICA.
+IMPROBIDADE ADMINISTRATIVA. DISPENSA DE LICITAÇÃO. CONTRATAÇÃO
+DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE LIMPEZA NAS ESCOLAS
+MUNICIPAIS. DANO AO ERÁRIO NÃO COMPROVADO. INEXISTÊNCIA DE
+VIOLAÇÃO À MORALIDADE ADMINISTRATIVA. AUSÊNCIA DE DOLO OU DE
+CULPA. 1. As dispensas de licitação para contratação emergencial devem ser
+necessariamente justificadas, com elementos que caracterizem a situação
+emergencial e, em princípio, não podem ultrapassar o prazo máximo de 180 (cento e
+oitenta) dias consecutivos e ininterruptos, contados da ocorrência da emergência ou
+calamidade, inadmitindo-se prorrogação (art. 24, IV, da Lei n. 8.666/93). No entanto,
+as peculiaridades do caso concreto, seja pela incapacidade da Secretaria
+responsável que acumulou, no período, diversas e importantes atribuições, seja pela
+ausência de servidores próprios necessários à prestação de serviços de limpeza e
+higiene em escolas da rede municipal, muitas delas em três turnos de atividade,
+justificaram novo processo de dispensa, antes do processo licitatório, que, por sua
+vez, guardava considerável complexidade. 2. Inexistem provas de que a dispensa de
+
+Estado do Rio Grande do Sul
+MUNICIPIO DE ERECHIM
+PREFEITURA MUNICIPAL
+Praça da Bandeira, 354
+Fone: (54) 3520 7000
+99700-010 Erechim – RS
+licitação para a contratação de empresa para prestação de serviços de limpeza nas
+escolas municipais de Pelotas tenha ocasionado dano ao erário; ao contrário, tudo
+indica tenha resultado em economia. Situação em que se afasta a imputação de ato
+de improbidade, pois inexistente comprovação de que a contratação tenha sido
+efetivada mediante dolo ou má-fé dos réus ou em conluio com a empresa
+contratada. 3. Hipótese em que, ainda que as contratações emergenciais tenham
+excedido o prazo de 180 dias previsto no art. 24 da Lei n. 8.666/93, inexiste prova de
+dolo ou culpa do réu, então Prefeito Municipal. APELO DESPROVIDO.(Apelação
+Cível, Nº 70085071488, Segunda Câmara Cível, Tribunal de Justiça do RS, Relator:
+Ricardo Torres Hermann, Julgado em: 01-09-2021)
+
+A mesma razão se aplica aqui. A substituição de prestadora por período inferior a seis
+meses agregaria custos de mobilização e de recadastramento sem qualquer redução de preço,
+enquanto a manutenção dos valores contratados preserva a economicidade até a conclusão do
+Pregão Eletrônico nº 212/2026.
+
+4. DO PRAZO DE VIGÊNCIA
+A vigência será de 6 (seis) meses, contados da assinatura, ou até a celebração do
+contrato decorrente do Pregão Eletrônico nº 212/2026, o que ocorrer primeiro. O prazo atende ao
+limite do art. 75, VIII, e guarda proporção com o período estimado de conclusão do certame
+substitutivo.
+Mantêm-se as condições de execução do contrato anterior, inclusive a fiscalização por
+servidor designado, a gestão contratual, o prazo de pagamento até o 10º dia útil do mês subsequente
+à prestação e a exigência de nota fiscal, relatório de serviços e atesto de execução.
+
+5. DA CONCLUSÃO
+
+A manutenção dos serviços de manutenção preventiva, corretiva e suporte de software
+dos relógios de ponto biométricos é indispensável à continuidade do registro de frequência dos
+servidores municipais. A vigência do Contrato Administrativo nº 435/2024 esgotou-se, o Pregão
+Eletrônico nº 212/2026 ainda não se concluiu e a interrupção do serviço compromete atividade
+administrativa essencial.
+A contratação direta com a Saquetti Equipamentos e Sistemas para Ponto e Acesso Ltda
+ME atende ao art. 75, VIII, e § 6º, da Lei nº 14.133, de 2021, mantém os valores contratados,
+preserva a padronização do parque instalado e evita custos de transição incompatíveis com contrato
+de curto prazo.
+Submetemos a presente justificativa à consideração superior e à análise jurídica, para
+autorização da dispensa de licitação em caráter excepcional e transitório, até a celebração do
+contrato decorrente do Pregão Eletrônico nº 212/2026.
+Erechim, 7 de dezembro de 2026.
+
+Estado do Rio Grande do Sul
+MUNICIPIO DE ERECHIM
+PREFEITURA MUNICIPAL
+Praça da Bandeira, 354
+Fone: (54) 3520 7000
+99700-010 Erechim – RS
+Assinado de forma
+
+GLEICE MARA digital por GLEICE
+MARA KOZERSKI
+KOZERSKI
+KAMMLER:00534095
+KAMMLER:00 070
+2026.12.07
+534095070 Dados:
+16:08:58 -03'00'
+GLEICE MARA KOZERSKI KAMMLER
+Diretora de Recursos Humanos
+Gestora Contratual

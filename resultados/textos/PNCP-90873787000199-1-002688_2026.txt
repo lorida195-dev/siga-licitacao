@@ -1,0 +1,470 @@
+MUNICÍPIO DE BOM PRINCÍPIO
+CNPJ: 90.873.787/0001-99
+Solicitação de Compra de
+Material/Serviços n° 2026/4800
+
+Centro de Custo:
+Usuário Tramitador:
+Entidade:
+
+5 - SECRETARIA MUNICIPAL DA SAÚDE E ASSIST SOCIAL
+MILENA FUSSIEGER (Usuário: milena.fussieger)
+Município de Bom Princípio
+
+Data de Cadastro: 11/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+Rec. Cat. Desp.
+
+Despesa
+
+Cód Total por Despesa
+
+2026
+
+7
+
+2
+
+10
+
+301
+
+5
+
+2031
+
+40
+
+MATERIAL DE LIMPEZA E
+PRODUTOS DE HIGIENIZACAO
+MATERIAL DE CONSUMO
+
+7127
+
+339030220000000
+339030000000000
+
+R$1.685,81
+
+712
+
+Projeto: MANUT.SEC.MUN.SAUDE E ASSIST. SOCIAL
+Órgão: 7 - SEC. MUN. DA SAÚDE E ASSISTÊNCIA SOCIAL
+Fonte de Recurso: ASPS
+2026
+
+7
+
+2
+
+10
+
+301
+
+5
+
+2031
+
+40
+
+339030210000000
+339030000000000
+
+MATERIAL DE COPA E COZINHA
+MATERIAL DE CONSUMO
+
+71215
+712
+
+R$148,00
+
+Projeto: MANUT.SEC.MUN.SAUDE E ASSIST. SOCIAL
+Órgão: 7 - SEC. MUN. DA SAÚDE E ASSISTÊNCIA SOCIAL
+Fonte de Recurso: ASPS
+2026
+
+7
+
+2
+
+10
+
+301
+
+5
+
+2031
+
+40
+
+339030190000000
+
+339030000000000
+
+MATERIAL DE
+ACONDICIONAMENTO E
+EMBALAGEM
+MATERIAL DE CONSUMO
+
+71219
+
+R$400,00
+
+712
+
+Projeto: MANUT.SEC.MUN.SAUDE E ASSIST. SOCIAL
+Órgão: 7 - SEC. MUN. DA SAÚDE E ASSISTÊNCIA SOCIAL
+Fonte de Recurso: ASPS
+
+Dados Diversos
+Local de Entrega / Execução:
+
+SECRETÁRIA DA SAÚDE
+
+Valores do tipo menor cotação
+Item
+
+Despesa
+
+Produto
+
+Un. Medida
+
+1
+
+7127
+
+59877 - Papel higiênico branco -. COMPLEMENTO: folha simples 100
+metros fardo com 72 rolos
+
+FD
+
+Quantidade
+
+Val.Unitário
+
+Val.Total
+
+5,0000
+
+185,4000
+
+927,00
+
+185,4000
+
+927,00
+
+16,0000
+
+160,00
+
+16,0000
+
+160,00
+
+24,0000
+
+240,00
+
+24,0000
+
+240,00
+
+2,0000
+
+10,00
+
+2,0000
+
+10,00
+
+148,0000
+
+148,00
+
+148,0000
+
+148,00
+
+6,1000
+
+42,70
+
+6,1000
+
+42,70
+
+4,0000
+
+28,00
+
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+2
+
+3
+
+71219
+47240 - SACO DE LIXO 40L COM 100UNID
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+PCT
+
+10,0000
+
+UN
+
+10,0000
+
+7127
+52600 - ESCOVA DE LIMPEZA
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+UN
+
+5,0000
+
+71215
+25057 - COPO PLÁSTICO
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+CX
+
+7127
+51941 - PANO DE CHÃO
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+UN
+
+7127
+6413 - FLANELA
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+UN
+
+7,0000
+
+4,0000
+
+28,00
+
+UN
+
+4,0000
+
+4,7000
+
+18,80
+
+4,7000
+
+18,80
+
+7127
+53106 - DESINFETANTE 05 LITROS
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+UN
+
+7,0000
+
+10,9800
+
+76,86
+
+10,9800
+
+76,86
+
+7127
+627 - SAPONÁCIO 300 ML. COMPLEMENTO: cremoso
+Fornecedor
+
+UN
+
+7,0000
+
+49,00
+
+71219
+
+601 - SACO DE LIXO PRETO 20 LITROS. COMPLEMENTO: 10 pacotes
+com 100 unidades em cada
+
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+4
+
+5
+
+6
+
+7
+
+8
+
+7127
+
+59869 - Esponja dupla face -. COMPLEMENTO: 4 pacotes com 4 em
+cada
+
+1,0000
+
+7,0000
+
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+9
+
+10
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 11/12/2026, Hora da emissão 11:46:59
+
+7,0000
+
+Emitido por MILENA FUSSIEGER
+Página 1 de 2
+
+MUNICÍPIO DE BOM PRINCÍPIO
+CNPJ: 90.873.787/0001-99
+Solicitação de Compra de
+Material/Serviços n° 2026/4800
+
+Item
+
+Despesa
+Produto
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+Un. Medida
+
+11
+
+7127
+42995 - DETERGENTE LAVA LOUÇA 500ML
+Fornecedor
+17967 - BECKER COMERCIO DE PRODUTOS DE HIGIENE E LIMPEZA LTDA
+
+UN
+
+7127
+24214 - PAPEL TOALHA C/ 1000 FOLHAS
+Fornecedor
+64013 - MIX UTILIDADES LTDA
+
+PCT
+
+35,0000
+
+PCT
+
+10,0000
+
+GAL
+
+2,0000
+
+28,7500
+
+57,50
+
+455,6000
+
+2.233,81
+
+12
+
+13
+
+7127
+
+46483 - PAPEL TOALHA EM ROLO. COMPLEMENTO: flor5ax pratic
+2x55
+
+Quantidade
+
+Val.Unitário
+7,0000
+
+7,0000
+
+2,5000
+
+17,50
+
+2,5000
+
+17,50
+
+11,8700
+
+415,45
+
+11,8700
+
+415,45
+
+4,3000
+
+43,00
+
+4,3000
+
+43,00
+
+28,7500
+
+57,50
+
+Fornecedor
+64013 - MIX UTILIDADES LTDA
+14
+
+7127
+
+6743 - SABONETE LIQUIDO 5 LITROS COM FRAGRANCIA SUAVE,
+PARA AS MÃOS. GALÃO 5 LITROS
+
+Fornecedor
+64013 - MIX UTILIDADES LTDA
+Totalizador do tipo menor cotação
+
+117,0000
+
+Val.Total
+49,00
+
+Complemento e Assinaturas
+Descrição AQUISIÇÃO DE PRODUTOS DE LIMPEZA PARA AS UBSs
+
+REJANE MARIA SCHLINDWEIN EGLIOR
+Secretária da Saúde
+Saúde - Secretária da Saúde
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 11/12/2026, Hora da emissão 11:46:59
+
+Emitido por MILENA FUSSIEGER
+Página 2 de 2

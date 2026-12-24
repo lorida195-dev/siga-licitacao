@@ -1,0 +1,261 @@
+São Miguel das Missões - RS
+
+Impressão: 14/12/2026
+
+SISTEMA DE COMPRAS E LICITAÇÕES
+
+Hora: 15:52:00
+
+DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA - DFD
+
+DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA - DFD 000418/2026
+EMISSÃO: 09/12/2026
+SECRETARIA: SECRETARIA MUNICIPAL DE TURISMO
+TIPO DO PEDIDO: PADRÃO
+USUÁRIO EMISSOR: ANA PAULA LEAL DEVES
+Objetivo do pedido
+Materiais (elétricos e hidráulicos) necessários ao evento de Final de Ano nos dias 29, 30 e 31 de dezembro em frente ao sitio
+Arqueológico de São Miguel das Missões
+Justificativa
+este material deve ser entregue na secretaria de turismo até dia 21 de dezembro
+Lote/Item Unid
+Quantidade
+Qtd min. Produto / Descrição
+000/001 UN
+10,0000000000 0,00
+00023906 - PLUG MACHO, 2P, PENDENTE., 10A.
+Descrição adicional:
+Plug de tomada macho 10A, padrão 2P+T, em termoplástico isolante.
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/002
+
+PAC
+
+2,0000000000 0,00
+
+00007863 - ABRAÇADEIRA DE NYLON
+
+Descrição adicional:
+Abraçadeira de nylon 600x12mm, em pacote de 50 unidades
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/003
+
+PAC
+
+1,0000000000 0,00
+
+00021976 - ABRAÇADEIRA DE NYLON
+
+Descrição adicional:
+Abraçadeira de nylon 200x2,5, em pacote de 100 unidades.
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/004
+
+UN
+
+1,0000000000 0,00
+
+00003715 - DISJUNTOR
+
+Descrição adicional:
+Disjuntor termomagnético tripolar, tipo Din 100A
+
+Usuário/Matricula: VICTORIA MUNARETO DE OLIVEIRA/1838 - Sistema de compras e licitações - Abase Sistemas e Soluções LTDA
+
+Página 1 de 4
+
+São Miguel das Missões - RS
+
+Impressão: 14/12/2026
+
+SISTEMA DE COMPRAS E LICITAÇÕES
+
+Hora: 15:52:00
+
+DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA - DFD
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/005
+
+UN
+
+20,0000000000 0,00
+
+00000698 - ABRAÇADEIRA
+
+Descrição adicional:
+Abraçadeira de rosca sem fim 5/8"x3/4"
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/006
+
+UN
+
+4,0000000000 0,00
+
+00002758 - ADAPTADOR PRETO 3/4
+
+Descrição adicional:
+Adaptador Polietileno Preto Rosca Externa (Macho) 25mm 3/4"
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/007
+
+UN
+
+8,0000000000 0,00
+
+00006254 - ADAPTADOR
+
+Descrição adicional:
+Adaptador com rosca externa (femea) 3/4" x 25mm para mangueira, em polipropileno
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/008
+
+UN
+
+10,0000000000 0,00
+
+00024468 - PLUG DE TOMADA FÊMEA 20A, PADRÃO 2P+T
+
+Descrição adicional:
+Plug de tomada fêmea 20A, padrão 2P+T, em termoplástico isolante
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/009
+
+UN
+
+2,0000000000 0,00
+
+00000176 - UNIAO PRETA 3/4"
+
+Descrição adicional:
+Emenda/união (conector macho) para mangueira 3/4" x 3/4", em polipropileno,
+Usuário/Matricula: VICTORIA MUNARETO DE OLIVEIRA/1838 - Sistema de compras e licitações - Abase Sistemas e Soluções LTDA
+
+Página 2 de 4
+
+São Miguel das Missões - RS
+
+Impressão: 14/12/2026
+
+SISTEMA DE COMPRAS E LICITAÇÕES
+
+Hora: 15:52:00
+
+DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA - DFD
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+000/010
+
+UN
+
+2,0000000000 0,00
+
+00008428 - CONEXAO T
+
+Descrição adicional:
+Tê interno triplo (conector macho) para mangueira 3/4", em pvc.
+
+Dotação:Acesso:1426 Projeto: 1945 Rubrica: 3390 30 00 00 000 Desdobramento: Relacionamento: / Banco:: - Agência: Conta:
+
+ESTUDO TÉCNICO PRELIMINAR:
+DESCRIÇÃO DA NECESSIDADE
+Aquisição de materiais elétricos e hidráulicos necessários para atender à infraestrutura e às instalações provisórias do evento
+de Final de Ano, que será realizado nos dias 29, 30 e 31 de dezembro, em frente ao Sítio Arqueológico de São Miguel das
+Missões/RS.
+Os materiais serão utilizados para garantir o adequado funcionamento das instalações elétricas e hidráulicas, proporcionando
+segurança, iluminação, abastecimento de água e condições necessárias para a realização das atividades previstas durante o
+evento, assegurando o conforto dos participantes, visitantes e equipes de trabalho.
+ESTIMATIVA DAS QUANTIDADES
+varios itens
+ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+Estima-se para a contratação almejada o valor total de R$ 1.000,00
+DECLARAÇÃO DE VIABILIDADE
+Com base na justificativa e nas especificações técnicas constantes neste Estudo Técnico Preliminar e seus anexos, e na existência
+de planejamento orçamentário para subsidiar esta contratação, declaramos que a contratação é viável, atendendo aos padrões
+e preços de mercado.
+Resumo das dotações - (S) = SUPERAVIT
+Acesso Vinculação
+Projeto
+1426
+
+500 Recu rso s n ão Vin cu lado s de Imp o sto s
+
+Despesa
+
+1945 Even to s In du to res - Cu rto Prazo
+
+3390 30 00 00 000
+
+Total geral disponível
+
+Bloqueado Disponível
+40.000,00
+
+38.835,42
+
+__________________________________
+R$ 38.835,42
+
+Outras Informações do Pedido
+Validade da Proposta: 60 DIAS
+Usuário/Matricula: VICTORIA MUNARETO DE OLIVEIRA/1838 - Sistema de compras e licitações - Abase Sistemas e Soluções LTDA
+
+Página 3 de 4
+
+São Miguel das Missões - RS
+
+Impressão: 14/12/2026
+
+SISTEMA DE COMPRAS E LICITAÇÕES
+
+Hora: 15:52:00
+
+DOCUMENTO DE FORMALIZAÇÃO DA DEMANDA - DFD
+
+SECRETARIA REQUISITANTE
+
+DEPARTAMENTO DE COMPRAS
+( ) Com Licitação ( ) Com Dispensa
+Base Legal:_____________
+
+CONTABILIDADE / FAZENDA
+Confirmo saldo na(s) dotação(ões)
+informada(s)
+
+____________________
+ASSINATURA
+
+____________________
+ASSINATURA
+
+____________________
+SECRETÁRIO(A)
+
+____________________
+Autorizo a compra/serviço,
+
+____________________
+Autorizo a compra/serviço,
+
+09/12/2026 ÀS 13:40:22 PEDIDO AUTORIZADO POR ANA PAULA LEAL DEVES; OBSERVAÇÃO:
+SAO MIGUEL DAS MISSOES - RS, Em 14 de Dezembro de 2026
+
+Usuário/Matricula: VICTORIA MUNARETO DE OLIVEIRA/1838 - Sistema de compras e licitações - Abase Sistemas e Soluções LTDA
+
+Página 4 de 4
