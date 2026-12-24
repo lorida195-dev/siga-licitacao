@@ -1,0 +1,2401 @@
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+EDITAL DE LICITAÇÃO
+PREGÃO ELETRÔNICO Nº 54/2026
+PROCESSO Nº 2.301/2026
+EDITAL Nº 83/2026
+ENDEREÇO: www.bll.org.br
+CRITÉRIO DE JULGAMENTO: MENOR PREÇO (LOTE ÚNICO)
+INÍCIO DO PRAZO PARA ENVIO DA PROPOSTA ELETRÔNICA: 23 de dezembro de 2026 às
+17h00min.
+FIM DO PRAZO PARA ENVIO DA PROPOSTA ELETRÔNICA: 14 de janeiro de 2027 às 08h00min.
+DATA E HORA DA ABERTURA DA SESSÃO PÚBLICA: 14 de janeiro de 2027 às 09h00min.
+ÁREA REQUISITANTE: SECRETARIA DE CULTURA E TURISMO
+MODO DE DISPUTA: ABERTO
+REFERÊNCIA DE TEMPO: horário de Brasília (DF).
+Torna-se público que a Prefeitura Municipal de Bom Jesus dos Perdões, sediada na Rua Dom Duarte Leopoldo;
+n° 83; Centro; no Município de Bom Jesus dos Perdões - SP; cep. 12.955-017; realizará licitação, na
+modalidade PREGÃO, na forma ELETRÔNICA, nos termos da Lei nº 14.133, de 1 de abril de 2021, e
+demais legislação aplicável e, ainda, de acordo com as condições estabelecidas neste Edital.
+FORMALIZAÇÃO DE CONSULTAS/ENCAMINHAMENTOS
+ENDEREÇO: RUA SÃO GERALDO, Nº 175, CENTRO DE BOM JESUS DOS PERDÕES.
+PREGOEIRA: RAFAELY FERNANDA MARIANO
+E-MAIL: compras1@bjperdoes.sp.gov.br
+Telefone: 11 4012-1000 ramal 222.
+
+Página 1 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+PREÂMBULO
+A PREFEITURA DO MUNICÍPIO DE BOM JESUS DOS PERDÕES, Estado de São Paulo,
+representada pela COMISSÃO DE LICITAÇÕES, torna público, para conhecimento dos interessados, que
+se encontra aberta a licitação na modalidade PREGÃO, a ser realizada por intermédio do sistema eletrônico
+de contratações denominado “Bolsa de Licitações e Leilões do Brasil” (www.bll.org.br), denominada
+PREGÃO ELETRÔNICO, do tipo MENOR PREÇO (LOTE ÚNICO), objetivando a AQUISIÇÃO DE
+UNIFORMES, CALÇADOS E ACESSÓRIOS DESTINADOS AO CORPO MUSICAL E CORPO
+COREOGRÁFICO DO MUNICÍPIO DE BOM JESUS DOS PERDÕES – SP; em conformidade com
+o ANEXO I – TERMO DE REFERÊNCIA, sendo regido pela Lei Federal Nº 14.133, de 1° de Abril de
+2.021.
+O Pregão Eletrônico será realizado em sessão pública, por meio da INTERNET, mediante condições de
+segurança – criptografia e autenticação – em todas as suas fases através do Sistema BLL Compras
+(Licitações) da Bolsa de Licitações e Leilões do Brasil.
+Os trabalhos serão conduzidos pelo Pregoeiro e Equipe de Apoio da Prefeitura do Município de Bom Jesus
+dos Perdões, mediante inserção e monitoramento de dados gerados ou transferidos para o aplicativo “BLL
+Compras”, constante da página da internet da Bolsa de Licitações e Leilões do Brasil (www.bll.org.br).
+O presente edital se submete integralmente ao disposto nos artigos 42, 43, 44, 45 e 46 da Lei Complementar
+123/06, atendendo o direito de prioridade para a Microempresa e Empresa de Pequeno Porte para efeito de
+desempate quando verificado ao final da disputa de preços dos lotes.
+O fornecedor deverá observar as datas e os horários limites previstos no presente Edital para o
+credenciamento junto ao provedor do sistema para participação da licitação, bem como o cadastramento e
+abertura da proposta, atentando também para a data e horário para início da disputa.
+As propostas deverão obedecer às especificações deste instrumento convocatório e seus anexos e serão
+encaminhadas por meio eletrônico, após o registro dos interessados em participar do certame e o
+credenciamento de seus representantes na Bolsa de Licitações e Leilões do Brasil (www.bll.org.br).
+A sessão pública de processamento do Pregão Eletrônico será realizada no endereço eletrônico
+www.bll.org.br, no dia e hora mencionados neste Edital e serão conduzidos pelo Pregoeiro com o auxílio da
+equipe de apoio, designados nos autos do processo em epígrafe e indicados no sistema pela autoridade
+competente.
+Página 2 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+É de responsabilidade de a PROPONENTE manter-se atualizado quanto a quaisquer alterações e/ou
+esclarecimentos sobre o EDITAL, através de consulta permanente ao site da Prefeitura do Município de Bom
+Jesus dos Perdões (www.bjperdoes.sp.gov.br) ou (www.bll.org.br).
+1.
+1.1.
+
+OBJETO DA LICITAÇÃO
+
+A presente licitação tem por objeto a AQUISIÇÃO DE UNIFORMES, CALÇADOS E
+
+ACESSÓRIOS DESTINADOS AO CORPO MUSICAL E CORPO COREOGRÁFICO DO
+MUNICÍPIO DE BOM JESUS DOS PERDÕES – SP; em conformidade com o ANEXO I – TERMO
+DE REFERÊNCIA.
+2. DA PARTICIPAÇÃO
+2.1.
+
+Poderão participar deste Pregão todos os interessados em contratar com a Prefeitura do Município de
+
+Bom Jesus dos Perdões que estejam cadastrados na Bolsa de Licitações e Leilões do Brasil (www.bll.org.br),
+que atuem em atividade econômica compatível com o seu objeto; previamente credenciados no Sistema de
+Cadastramento Unificado de Fornecedores - SICAF.
+2.2.
+
+O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em seu nome, assume
+
+como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados diretamente ou por seu
+representante, excluída a responsabilidade do provedor do sistema ou do órgão ou entidade promotora da
+licitação por eventuais danos decorrentes de uso indevido das credenciais de acesso, ainda que por terceiros.
+2.3.
+
+É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais nos Sistemas
+
+relacionados no item anterior e mantê-los atualizados junto aos órgãos responsáveis pela informação, devendo
+proceder, imediatamente, à correção ou à alteração dos registros tão logo identifique incorreção ou aqueles se
+tornem desatualizados.
+2.4.
+
+A não observância do disposto no item anterior poderá ensejar desclassificação no momento da
+
+habilitação.
+2.5.
+
+A Microempresa ou Empresa de Pequeno Porte poderá participar de todos os itens constantes do objeto
+
+do presente certame.
+2.5.1. As empresas que não se enquadrarem como Microempresas ou Empresas de Pequeno Porte,
+qualificadas como tais nos termos do art. 3º da Lei Complementar nº 123/2006, poderá participar de todos
+os itens estabelecido no Anexo I deste Edital.
+Página 3 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+2.5.2. O Licitante deverá promover sua inscrição e credenciamento para participar do pregão. Para isso os
+interessados deverão cadastrar-se previamente na Bolsa de Licitações e Leilões do Brasil – (041) 3042-9909.
+2.5.2.1.
+
+A participação no pregão está condicionada obrigatoriamente a inscrição e credenciamento do
+
+licitante até o limite de horário previsto no edital.
+2.6.
+
+A Microempresa ou Empresa de Pequeno Porte, além da apresentação da declaração constante no
+
+ANEXO III para fins de habilitação e participação dos itens, deverá, quando do cadastramento da proposta
+inicial de preço a ser digitada no Sistema, informar na proposta de preço o seu regime de tributação para
+fazer valer o direito de prioridade no desempate.
+2.7.
+
+Não será permitida a participação de empresas:
+
+2.7.1. aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+2.7.2. autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a
+licitação versar sobre serviços ou fornecimento de bens a ele relacionados;
+2.7.3. empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto
+executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor
+de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando
+a licitação versar sobre serviços ou fornecimento de bens a ela necessários;
+2.7.4. pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da
+licitação em decorrência de sanção que lhe foi imposta;
+2.7.5. aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou
+civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na
+licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente
+em linha reta, colateral ou por afinidade, até o terceiro grau;
+2.7.6. empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de
+1976, concorrendo entre si;
+2.7.7. pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha sido
+condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de
+trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela
+legislação trabalhista;
+2.7.8. agente público do órgão ou entidade licitante
+
+Página 4 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+2.7.9. Pessoas jurídicas reunidas em consórcio1;
+2.7.10. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição;
+2.7.11. Não poderá participar, direta ou indiretamente, da licitação ou da execução do contrato agente público
+do órgão ou entidade contratante, devendo ser observadas as situações que possam configurar conflito de
+interesses no exercício ou após o exercício do cargo ou emprego, nos termos da legislação que disciplina a
+matéria, conforme § 1º do art. 9º da Lei nº 14.133, de 2021.
+2.7.12. O impedimento de que trata o item 2.7.3 será também aplicado ao licitante que atue em substituição
+a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela aplicada, inclusive a
+sua controladora, controlada ou coligada, desde que devidamente comprovado o ilícito ou a utilização
+fraudulenta da personalidade jurídica do licitante.
+2.7.13. A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a empresa a que
+se referem os itens 2.7.2 e 2.7.3. poderão participar no apoio das atividades de planejamento da contratação,
+de execução da licitação ou de gestão do contrato, desde que sob supervisão exclusiva de agentes públicos
+do órgão ou entidade.
+2.7.14. Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico.
+2.7.15. O disposto nos itens 2.7.2 e 2.7.3. não impede a licitação ou a contratação de serviço que inclua como
+encargo do contratado a elaboração do projeto básico e do projeto executivo, nas contratações integradas, e
+do projeto executivo, nos demais regimes de execução.
+2.7.16. Em licitações e contratações realizadas no âmbito de projetos e programas parcialmente financiados
+por agência oficial de cooperação estrangeira ou por organismo financeiro internacional com recursos do
+financiamento ou da contrapartida nacional, não poderá participar pessoa física ou jurídica que integre o rol
+de pessoas sancionadas por essas entidades ou que seja declarada inidônea nos termos da Lei nº 14.133/2021.
+2.7.17. A vedação de que trata o item 2.7.8. estende-se a terceiro que auxilie a condução da contratação na
+qualidade de integrante de equipe de apoio, profissional especializado ou funcionário ou representante de
+empresa que preste assessoria técnica.
+2.7.18. Seja a que título for, servidor público municipal de Bom Jesus dos Perdões/SP.
+2.8.
+
+A participação no Pregão, na Forma Eletrônica se dará por meio da digitação da senha pessoal e
+
+intransferível do representante credenciado (operador da corretora de mercadorias) e subsequente
+
+1
+
+Fica vedada a participação de empresas reunidas em consórcio no presente certame, considerando que: a) o objeto da
+contratação é de natureza uniforme, tecnicamente simples e comum no mercado, não envolvendo alta complexidade que
+justifique a união de esforços empresariais; b) o mercado da região possui número suficiente de empresas individualmente
+aptas a executar o objeto, não havendo restrição à competitividade; c) a vedação atende aos princípios da isonomia,
+competitividade e economicidade previstos na Lei Federal nº 14.133/2021.
+
+Página 5 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+encaminhamento da proposta de preços, exclusivamente por meio do sistema eletrônico, observados data e
+horário limite estabelecido.
+2.9.
+
+Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante a sessão pública do
+
+pregão, ficando responsável pelo ônus decorrente da perda de negócios diante da inobservância de quaisquer
+mensagens emitidas pelo sistema ou da desconexão do seu representante;
+2.10. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em seu nome,
+assume como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados diretamente ou
+por seu representante, excluída a responsabilidade do provedor do sistema ou do órgão ou entidade promotora
+da licitação por eventuais danos decorrentes de uso indevido das credenciais de acesso, ainda que por
+terceiros.
+2.11. Qualquer dúvida em relação ao acesso no sistema operacional poderá ser esclarecida ou através de
+uma empresa associada ou pelos telefones: Curitiba-PR (41) 3097-4600, ou através da Bolsa de Licitações
+do Brasil ou pelo e-mail contato@bll.org.br.
+3. DO CREDENCIAMENTO NO SISTEMA BLL E DA PARTICIPAÇÃO
+3.1.
+
+As pessoas jurídicas ou firmas individuais interessadas deverão nomear operador devidamente
+
+credenciado à Bolsa de Licitações do Brasil, atribuindo poderes para formular lances de preços e praticar
+todos os demais atos e operações no site: www.bll.org.br.
+3.2.
+
+A participação do licitante no pregão eletrônico se dará por meio de participação direta ou através de
+
+empresas associadas à BLL – Bolsa de Licitações do Brasil, a qual deverá manifestar, por meio de seu
+operador designado.
+3.3.
+
+O acesso do operador ao pregão, para efeito de encaminhamento de proposta de preço e lances
+
+sucessivos de preços, em nome do licitante, somente se dará mediante prévia definição de senha privativa.
+3.4.
+
+A chave de identificação e a senha dos operadores poderão ser utilizadas em qualquer pregão
+
+eletrônico, salvo quando canceladas por solicitação do credenciado ou por iniciativa da BLL - Bolsa De
+Licitações do Brasil.
+3.5.
+
+É de exclusiva responsabilidade do usuário o sigilo da senha, bem como seu uso em qualquer
+
+transação efetuada diretamente ou por seu representante, não cabendo a BLL - Bolsa de Licitações do Brasil
+a responsabilidade por eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros.
+3.6.
+
+O credenciamento do fornecedor e de seu representante legal junto ao sistema eletrônico implica a
+
+responsabilidade legal pelos atos praticados e a presunção de capacidade técnica para realização das
+transações inerentes ao pregão eletrônico.
+Página 6 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+3.7.
+
+A participação no Pregão Eletrônico se dará por meio de digitação da senha pessoal e intransferível
+
+do representante do licitante credenciado e subsequente cadastramento da proposta inicial de preços,
+exclusivamente por meio do sistema eletrônico, observados data e horário limite estabelecidos.
+3.8.
+
+Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante a sessão pública do
+
+pregão, ficando responsável pelo ônus decorrente da perda de negócios diante da inobservância de quaisquer
+mensagens emitidas pelo sistema ou da desconexão de seu representante.
+3.9.
+
+Qualquer dúvida em relação ao acesso no sistema operacional poderá ser esclarecida com a Bolsa de
+
+Licitações e Leilões do Brasil pelo telefone (41) 3097-4600 ou e-mail: contato@bll.org.br.
+4.
+4.1.
+
+DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+
+Os licitantes encaminharão, exclusivamente por meio do sistema, a proposta com a descrição do
+
+objeto ofertado e o preço, até a data e o horário estabelecidos para abertura da sessão pública, quando, então,
+encerrar-se-á automaticamente a etapa de envio dessa documentação.
+4.2.
+
+O envio da proposta, e dos documentos de habilitação exigidos neste Edital, ocorrerá por meio de
+
+chave de acesso e senha.
+4.3.
+
+As Microempresas e Empresas de Pequeno Porte deverão encaminhar a documentação de habilitação,
+
+ainda que haja alguma restrição de regularidade fiscal e trabalhista, nos termos do art. 43, § 1º da LC nº 123,
+de 2006.
+4.4.
+
+Incumbirá ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública do
+
+Pregão, ficando responsável pelo ônus decorrente da perda de negócios, diante da inobservância de quaisquer
+mensagens emitidas pelo sistema ou de sua desconexão.
+4.5.
+
+Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a proposta e os documentos
+
+de habilitação anteriormente inseridos no sistema;
+4.6.
+
+Não será estabelecida, nessa etapa do certame, ordem de classificação entre as propostas
+
+apresentadas, o que somente ocorrerá após a realização dos procedimentos de negociação e julgamento da
+proposta.
+4.7.
+
+Os documentos que compõem a proposta e a habilitação do licitante melhor classificado somente
+
+serão disponibilizados para avaliação do pregoeiro e para acesso público após o encerramento do envio de
+lances.
+4.8.
+
+Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de habilitação anteceder
+
+as fases de apresentação de propostas e lances e de julgamento, os documentos de habilitação anteriormente
+inseridos no sistema, até a abertura da sessão pública.
+Página 7 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+4.9.
+
+Não haverá ordem de classificação na etapa de apresentação da proposta e dos documentos de
+
+habilitação pelo licitante, o que ocorrerá somente após os procedimentos de abertura da sessão pública e da
+fase de envio de lances.
+4.10. Serão disponibilizados para acesso público os documentos que compõem a proposta dos licitantes
+convocados para apresentação de propostas, após a fase de envio de lances.
+4.11. Caberá ao licitante interessado em participar da licitação acompanhar as operações no sistema
+eletrônico durante o processo licitatório e se responsabilizar pelo ônus decorrente da perda de negócios diante
+da inobservância de mensagens emitidas pela Administração ou de sua desconexão.
+4.12. O licitante deverá comunicar imediatamente ao provedor do sistema qualquer acontecimento que
+possa comprometer o sigilo ou a segurança, para imediato bloqueio de acesso.
+5.
+5.1.
+
+DO PREENCHIMENTO DA PROPOSTA
+
+O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico, dos seguintes
+
+campos:
+5.1.1. Valor unitário;
+5.1.1.1.
+
+Os preços serão cotados com duas casas decimais. Ex: 10,50.
+
+5.1.2. Marca;
+5.1.3. Fabricante;
+5.1.4. Descrição detalhada do objeto, contendo as informações similares à especificação do Termo de
+Referência: indicando, no que for aplicável, o modelo, prazo de validade ou de garantia, número do registro
+ou inscrição do bem no órgão competente, quando for o caso; Todas as especificações do objeto contidas na
+proposta vinculam a Contratada.
+5.2.
+
+Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na execução do
+bem.
+5.3.
+
+Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+
+responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro,
+omissão ou qualquer outro pretexto.
+5.4.
+
+O prazo de validade da proposta será de 60 (sessenta) dias contados da data da sessão de
+
+processamento deste Pregão Eletrônico.
+
+Página 8 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+5.4.1. Se por falha do proponente a proposta não indicar o prazo de sua validade, esta será considerada
+válida por 60 (sessenta) dias independentemente de qualquer outra manifestação, contados da data da sessão
+de processamento do Pregão Eletrônico.
+5.4.2. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas contidas,
+em conformidade com o que dispõe o Termo de Referência, assumindo o proponente o compromisso de
+executar o objeto licitado nos seus termos, bem como de fornecer os materiais, equipamentos e utensílios
+necessários, em quantidades e qualidades adequadas à perfeita execução contratual, promovendo, quando
+requerido, sua substituição.
+5.4.3. Os licitantes devem respeitar os preços máximos estabelecidos nas normas de regência de
+contratações públicas federais, quando participarem de licitações públicas;
+6.
+
+DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO
+DE LANCES.
+
+6.1.
+
+A abertura da presente licitação dar-se-á em sessão pública, por meio de sistema eletrônico, na data,
+
+horário e local indicados neste Edital.
+6.2.
+
+Os licitantes poderão retirar ou substituir a proposta ou os documentos de habilitação, quando for o
+
+caso, anteriormente inseridos no sistema, até a abertura da sessão pública.
+6.3.
+
+O Pregoeiro verificará as propostas apresentadas, desclassificando desde logo aquelas que não
+
+estejam em conformidade com os requisitos estabelecidos neste Edital, contenham vícios insanáveis ou não
+apresentem as especificações técnicas exigidas no Termo de Referência.
+6.3.1. Também será desclassificada a proposta que identifique o licitante.
+6.3.2. A desclassificação será sempre fundamentada e registrada no sistema, com acompanhamento em
+tempo real por todos os participantes.
+6.3.3. A não desclassificação da proposta não impede o seu julgamento definitivo em sentido contrário,
+levado a efeito na fase de aceitação.
+6.4.
+
+O sistema ordenará automaticamente as propostas classificadas, sendo que somente estas participarão
+
+da fase de lances.
+6.5.
+
+O sistema disponibilizará campo próprio para troca de mensagens entre o Pregoeiro e os licitantes.
+
+6.6.
+
+Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente por meio do
+
+sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no registro.
+6.6.1. O lance deverá ser ofertado pelo valor TOTAL DO LOTE.
+
+Página 9 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+6.7.
+
+Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para abertura da sessão
+
+e as regras estabelecidas no Edital.
+6.8.
+
+Os lances deverão ser formulados em valores distintos e decrescentes, inferiores à proposta de menor
+
+preço, ou em valores distintos e decrescentes inferiores ao do último valor apresentado pelo próprio licitante
+ofertante.
+6.9.
+
+O intervalo entre os lances enviados pelo mesmo licitante poderá variar conforme o pregão e objeto
+
+licitado, quando o pregoeiro definir uma margem de lance para esse lote.
+6.10. Será adotado para o envio de lances na modalidade sistema aberto. O encerramento da disputa
+poderá ocorrer pelo modo ABERTO (10 minutos de disputa e prorrogações automáticas sucessivas de
+2 minutos).
+6.11. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública encerrar-se-á
+automaticamente, e o sistema ordenará e divulgará os lances conforme a ordem final de classificação.
+6.12. Encerrada a fase competitiva sem que haja a prorrogação automática pelo sistema, poderá o pregoeiro,
+assessorado pela equipe de apoio, justificadamente, admitir o reinício da sessão pública de lances, em prol
+da consecução do melhor preço.
+6.13. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido e
+registrado em primeiro lugar.
+6.14. Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real, do valor do
+menor lance registrado, vedada a identificação do licitante.
+6.15. O Critério de julgamento adotado será o MENOR VALOR (LOTE ÚNICO), conforme definido
+neste Edital e seus anexos.
+6.16. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+6.17. Uma vez encerrada a etapa de lances, será efetivada a verificação automática, junto à Receita Federal,
+do porte da entidade empresarial. O sistema identificará em coluna própria as microempresas e empresas de
+pequeno porte participantes, procedendo à comparação com os valores da primeira colocada, se esta for
+empresa de maior porte, assim como das demais classificadas, para o fim de aplicar-se o disposto nos arts.
+44 e 45 da LC nº 123, de 2006, regulamentada pelo Decreto nº 8.538, de 2015.
+6.18. Nessas condições, as propostas de microempresas e empresas de pequeno porte que se encontrarem
+na faixa de até 5% (cinco por cento) acima da melhor proposta serão consideradas empatadas com a primeira
+colocada.
+
+Página 10 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+6.19. A melhor classificada nos termos do item anterior terá o direito de encaminhar uma última oferta para
+desempate, obrigatoriamente em valor inferior ao da primeira colocada, no prazo de 05 (cinco) minutos
+controlados pelo sistema, contados após a comunicação automática para tanto.
+6.20. Caso a microempresa ou a empresa de pequeno porte melhor classificada desista ou não se manifeste
+no prazo estabelecido, serão convocadas as demais licitantes microempresa e empresa de pequeno porte que
+se encontrem naquele intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício do
+mesmo direito, no prazo estabelecido no subitem anterior.
+6.21. No caso de equivalência dos valores apresentados pelas microempresas e empresas de pequeno porte
+que se encontrem nos intervalos estabelecidos nos subitens anteriores, será realizado sorteio entre elas para
+que se identifique aquela que primeiro poderá apresentar melhor oferta.
+6.22. Quando houver propostas beneficiadas com as margens de preferência em relação ao produto
+estrangeiro, o critério de desempate será aplicado exclusivamente entre as propostas que fizerem jus às
+margens de preferência, conforme regulamento.
+6.23. Havendo eventual empate entre propostas ou lances, o critério de desempate será assegurando-se a
+preferência, sucessivamente, aos bens produzidos:
+a)
+
+no país;
+
+b)
+
+por empresas brasileiras;
+
+c)
+
+por empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+
+d)
+
+por empresas que comprovem cumprimento de reserva de cargos prevista em lei para pessoa com
+
+deficiência, para reabilitado da Previdência Social ou para aprendiz e que atendam às regras de acessibilidade
+previstas no art. 92, inciso XVII da Lei 14.133/2021.
+6.24. Persistindo o empate, a proposta vencedora será sorteada pelo sistema eletrônico dentre as propostas
+empatadas.
+6.25. Encerrada a etapa de envio de lances da sessão pública, o pregoeiro deverá encaminhar, pelo sistema
+eletrônico, contraproposta ao licitante que tenha apresentado o melhor preço, para que seja obtida melhor
+proposta, vedada a negociação em condições diferentes das previstas neste Edital.
+6.26. Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do primeiro colocado
+permanecer acima do preço máximo ou inferior ao desconto definido para a contratação, o pregoeiro poderá
+negociar condições mais vantajosas, após definido o resultado do julgamento.
+Página 11 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+6.27. A negociação poderá ser feita com os demais licitantes, segundo a ordem de classificação inicialmente
+estabelecida, quando o primeiro colocado, mesmo após a negociação, for desclassificado em razão de sua
+proposta permanecer acima do preço máximo definido pela Administração.
+6.27.1. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais licitantes.
+6.27.2. O resultado da negociação será divulgado a todos os licitantes e anexado aos autos do processo
+licitatório.
+6.27.3. O pregoeiro solicitará ao licitante melhor classificado que, no prazo de 01 (uma) hora, envie a
+proposta adequada ao último lance ofertado após a negociação realizada, acompanhada, se for o caso,
+dos documentos complementares, quando necessários à confirmação daqueles exigidos neste Edital e já
+apresentados.
+6.27.4. É facultado ao pregoeiro prorrogar o prazo estabelecido, a partir de solicitação fundamentada
+feita no chat pelo licitante, antes de findo o prazo.
+6.28. Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento da proposta.
+7.
+7.1.
+
+DA ACEITABILIDADE E DO ENCAMINHAMENTO DA PROPOSTA VENCEDORA.
+Encerrada a etapa de negociação, o pregoeiro examinará a proposta classificada em primeiro lugar
+
+quanto à adequação ao objeto e à compatibilidade do preço em relação ao máximo estipulado para
+contratação neste Edital e em seus anexos, observado o disposto no parágrafo único do art. 7º e no § 9º do
+art. 26 do Decreto n.º 10.024/2019.
+7.2.
+
+Será desclassificada a proposta ou o lance vencedor, aquela que apresentar preço final superior ao
+
+preço máximo fixado (Acórdão nº 1455/2018 -TCU – Plenário).
+7.3.
+
+Na hipótese de necessidade de suspensão da sessão pública para a realização de diligências, com
+
+vistas ao saneamento das propostas, a sessão pública somente poderá ser reiniciada mediante aviso prévio
+no sistema com, no mínimo, vinte e quatro horas de antecedência, e a ocorrência será registrada em ata;
+7.4.
+
+O Pregoeiro poderá convocar o licitante para enviar documento digital complementar, por meio de
+
+funcionalidade disponível no sistema, no prazo de 15 (quinze) minutos, sob pena de não aceitação da
+proposta.
+7.5.
+
+O prazo estabelecido poderá ser prorrogado pelo Pregoeiro por solicitação escrita e justificada do
+
+licitante, formulada antes de findo o prazo, e formalmente aceita pelo Pregoeiro.
+7.5.1. Dentre os documentos passíveis de solicitação pelo Pregoeiro, destacam-se os que contenham as
+características do material ofertado, tais como marca, modelo, tipo, fabricante e procedência, além de outras
+informações pertinentes, a exemplo de catálogos, folhetos ou propostas, encaminhados por meio eletrônico,
+Página 12 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ou, se for o caso, por outro meio e prazo indicados pelo Pregoeiro, sem prejuízo do seu ulterior envio pelo
+sistema eletrônico, sob pena de não aceitação da proposta.
+7.6.
+
+Se a proposta ou lance vencedor for desclassificado, o Pregoeiro examinará a proposta ou lance
+
+subsequente, e, assim sucessivamente, na ordem de classificação.
+7.7.
+
+Havendo necessidade, o Pregoeiro suspenderá a sessão, informando no “chat” a nova data e horário
+
+para a sua continuidade.
+7.8.
+
+O Pregoeiro poderá encaminhar, por meio do sistema eletrônico, contraproposta ao licitante que
+
+apresentou o lance mais vantajoso, com o fim de negociar a obtenção de melhor preço, vedada a negociação
+em condições diversas das previstas neste Edital.
+7.8.1. Também nas hipóteses em que o Pregoeiro não aceitar a proposta e passar à subsequente, poderá
+negociar com o licitante para que seja obtido preço melhor.
+7.8.2. A negociação será realizada por meio do sistema, podendo ser acompanhada pelos demais licitantes.
+7.9.
+
+Sempre que a proposta não for aceita, e antes de o Pregoeiro passar à subsequente, haverá nova
+
+verificação, pelo sistema, da eventual ocorrência do empate ficto, previsto nos artigos 44 e 45 da LC nº 123,
+de 2006, seguindo-se a disciplina antes estabelecida, se for o caso.
+7.10. A proposta final do licitante declarado vencedor deverá ser encaminhada no prazo de 01 (uma)
+hora SOB PENA DE DESCLASSIFICAÇÃO, podendo referido prazo ser prorrogado, a critério da
+Pregoeira, desde que haja solicitação tempestiva e devidamente justificada pelo licitante, e deverá:
+a)
+
+Ser redigida em língua portuguesa, datilografada ou digitada, em uma via, sem emendas, rasuras,
+
+entrelinhas ou ressalvas, devendo a última folha ser assinada e as demais rubricadas pelo licitante ou seu
+representante legal.
+b)
+
+Conter a indicação do banco, número da conta e agência do licitante vencedor, para fins de
+
+pagamento.
+7.11. A proposta final deverá ser documentada nos autos e será levada em consideração no decorrer da
+execução do contrato e aplicação de eventual sanção à Contratada, se for o caso.
+7.12. Todas as especificações do objeto contidas na proposta, tais como marca, modelo, tipo, fabricante e
+procedência, vinculam a Contratada.
+7.13. Os preços deverão ser expressos em moeda corrente nacional, o valor unitário em algarismos e o
+valor global em algarismos e por extenso.
+7.14. Ocorrendo divergência entre os preços unitários e o preço global, prevalecerão os primeiros; no caso
+de divergência entre os valores numéricos e os valores expressos por extenso, prevalecerão estes últimos.
+Página 13 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+7.15. A oferta deverá ser firme e precisa, limitada, rigorosamente, ao objeto deste Edital, sem conter
+alternativas de preço ou de qualquer outra condição que induza o julgamento a mais de um resultado, sob
+pena de desclassificação.
+7.16. A proposta deverá obedecer aos termos deste Edital e seus Anexos, não sendo considerada aquela
+que não corresponda às especificações ali contidas ou que estabeleça vínculo à proposta de outro licitante.
+7.17. As propostas que contenham a descrição do objeto, o valor e os documentos complementares estarão
+disponíveis na internet, após a homologação.
+7.18. Encerrada a análise quanto à aceitação da proposta, o pregoeiro verificará a habilitação do licitante,
+observado o disposto neste Edital.
+8.
+8.1.
+
+DA FASE DE JULGAMENTO
+
+Encerrada a etapa de negociação, o pregoeiro verificará se o licitante provisoriamente classificado em
+
+primeiro lugar atende às condições de participação no certame, conforme previsto no art. 14 da Lei nº
+14.133/2021, legislação correlata e no item 2.7. do edital, especialmente quanto à existência de sanção que
+impeça a participação no certame ou a futura contratação, mediante a consulta aos seguintes cadastros:
+a) SICAF;
+b) Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela Controladoria-Geral da União
+(https://www.portaltransparencia.gov.br/sancoes/ceis); e
+c) Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral da União
+(https://www.portaltransparencia.gov.br/sancoes/cnep); conforme §4° do art. 91, da Lei n° 14.133/2021.
+8.2.
+
+A consulta aos cadastros será realizada em nome da empresa licitante e também de seu sócio
+
+majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de 1992.
+8.3.
+
+Caso conste na Consulta de Situação do licitante a existência de Ocorrências Impeditivas Indiretas, o
+
+Pregoeiro diligenciará para verificar se houve fraude por parte das empresas apontadas no Relatório de
+Ocorrências Impeditivas Indiretas. (IN nº 3/2018, art. 29, caput).
+8.3.1. A tentativa de burla será verificada por meio dos vínculos societários, linhas de fornecimento similares,
+dentre outros. (IN nº 3/2018, art. 29, §1º).
+8.3.2. O licitante será convocado para manifestação previamente a uma eventual desclassificação. (IN nº
+3/2018, art. 29, §2º).
+Página 14 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+8.3.3. Constatada a existência de sanção, o licitante será reputado inabilitado, por falta de condição de
+participação.
+8.4.
+
+Caso atendidas as condições de participação, será iniciado o procedimento de habilitação.
+
+8.5.
+
+Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de algum tratamento
+
+favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao benefício, em conformidade com o item 5.8.6
+deste edital.
+8.6.
+
+Verificadas as condições de participação e de utilização do tratamento favorecido, o pregoeiro
+
+examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à compatibilidade do
+preço em relação ao máximo estipulado para contratação neste Edital e em seus anexos, observado o disposto
+no artigo 29 a 35 da IN SEGES nº 73, de 30 de setembro de 2022.
+8.7.
+
+Será desclassificada a proposta vencedora que:
+
+8.7.1. contiver vícios insanáveis;
+8.7.2. não obedecer às especificações técnicas contidas no Termo de Referência;
+8.7.3. apresentar preços inexequíveis ou permanecerem acima do preço máximo definido para a contratação;
+8.7.4. não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+8.7.5. apresentar desconformidade com quaisquer outras exigências deste Edital ou seus anexos, desde que
+insanável.
+8.8.
+
+No caso de obras e serviços de engenharia, serão consideradas indícios de inexequibilidade das
+
+propostas cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela Administração,
+independentemente do regime de execução.
+8.9.
+
+Nos casos de prestação de serviços comuns, aquisições ou fornecimento de bens, serão consideradas
+
+indícios de inexequibilidade das propostas cujos valores forem inferiores a 50% (cinquenta por cento) do valor
+orçado pela Administração, independentemente do regime de execução.
+8.9.1. A inexequibilidade, na hipótese de que trata o item 8.8 e 8.9, só será considerada após diligência do
+pregoeiro, que comprove:
+Página 15 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+8.9.1.1.1.
+
+que o custo do licitante ultrapassa o valor da proposta; e
+
+8.9.1.1.2.
+
+inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+
+8.10. Nos casos de prestação de serviços comuns, aquisições ou fornecimento de bens, o pregoeiro poderá
+em sede de diligência solicitar ao licitante classificado em primeiro lugar que proceda a demonstração da
+exequibilidade por meio de planilha de custos, detalhando os custos diretos e/ou indiretos, encargos, logística,
+entre outros itens para a verificação do preço auferido.
+8.11. Em contratação de obras e serviços de engenharia, além das disposições acima, a análise de
+exequibilidade e sobrepreço considerará o seguinte:
+8.11.1. Nos regimes de execução por tarefa, empreitada por preço global ou empreitada integral, semiintegrada ou integrada, a caracterização do sobrepreço se dará pela superação do valor global estimado;
+8.12. No regime de empreitada por preço unitário, a caracterização do sobrepreço se dará pela superação do
+valor global estimado.
+8.13. Se houver indícios de inexequibilidade da proposta de preço, ou em caso da necessidade de
+esclarecimentos complementares, poderão ser efetuadas diligências, para que a empresa comprove a
+exequibilidade da proposta.
+8.14. Caso o custo global estimado do objeto licitado tenha sido decomposto em seus respectivos custos
+unitários por meio de Planilha de Custos e Formação de Preços elaborada pela Administração, o licitante
+classificado em primeiro lugar será convocado para apresentar Planilha por ele elaborada, com os respectivos
+valores adequados ao valor final da sua proposta, sob pena de não aceitação da proposta.
+8.14.1. Em se tratando de serviços de engenharia, o licitante vencedor será convocado a apresentar à
+Administração, por meio eletrônico, as planilhas com indicação dos quantitativos e dos custos unitários,
+seguindo o modelo elaborado pela Administração, bem como com detalhamento das Bonificações e Despesas
+Indiretas (BDI) e dos Encargos Sociais (ES), com os respectivos valores adequados ao valor final da proposta
+vencedora, admitida a utilização dos preços unitários, no caso de empreitada por preço global, empreitada
+integral, contratação semi-integrada e contratação integrada, exclusivamente para eventuais adequações
+indispensáveis no cronograma físico-financeiro e para balizar excepcional aditamento posterior do contrato.
+
+Página 16 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+8.15. Erros no preenchimento da planilha não constituem motivo para a desclassificação da proposta. A
+planilha poderá ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde que não haja majoração
+do preço e que se comprove que este é o bastante para arcar com todos os custos da contratação;
+8.15.1. O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem a substância das
+propostas;
+8.15.2. Considera-se erro no preenchimento da planilha passível de correção a indicação de recolhimento de
+impostos e contribuições na forma do Simples Nacional, quando não cabível esse regime.
+8.16. Para fins de análise da proposta quanto ao cumprimento das especificações do objeto, poderá ser
+colhida a manifestação escrita do setor requisitante do serviço ou da área especializada no objeto.
+8.17. Caso o Termo de Referência exija a apresentação de amostra, o licitante classificado em primeiro lugar
+deverá apresentá-la, conforme disciplinado no Termo de Referência, sob pena de não aceitação da proposta.
+8.17.1.
+
+Da amostra e documentação técnica do produto
+
+8.17.1.1.
+
+Da convocação: encerrada a fase de lances e apresentada a proposta readequada na plataforma
+
+BLL Compras, a licitante provisoriamente classificada em primeiro lugar será convocada, pelo chat da
+plataforma, para apresentar, no prazo de até 10 (dez) úteis contados da convocação, nos termos dos arts. 17,
+§3º, e 41, II, da Lei nº 14.133/2021, as seguintes amostras:
+a) 01 (uma) túnica;
+b) 01 (um) quepe/barretina;
+c) 01 (um) par de botas;
+d) 01 (um) acessório representativo do conjunto (cordão, ombreira ou distintivo).
+8.17.1.2.
+
+As amostras deverão ser apresentadas observando rigorosamente as especificações técnicas,
+
+materiais, acabamentos, cores, bordados, aplicações e demais características previstas no Termo de Referência.
+8.17.1.3.
+
+As amostras dos itens descritos no termo de referência deverão ser encaminhadas para
+
+Secretaria de Cultura e Turismo do Município de Bom Jesus dos Perdões – SP, localizada na Rua Joaquim
+Página 17 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+Rodrigues dos Santos, nº 165, Centro, CEP: 12955-000, ou em outro local indicado formalmente pela
+Administração.
+8.17.1.4.
+
+Apresentar amostras dos itens a serem fornecidos, somente para a licitante classificada
+
+provisoriamente em primeiro lugar no certame, para fins de avaliação e aprovação prévia, as quais serão
+analisadas por comissão composta por 03 servidores municipais, que serão designados por ato de portaria,
+sendo a aprovação condição para prosseguimento da contratação ou fornecimento.
+8.17.1.5.
+
+Serão avaliados os seguintes critérios:
+
+I – conformidade com as especificações técnicas do Termo de Referência;
+II – qualidade dos materiais empregados;
+III – acabamento e padrão de costura;
+IV – fidelidade das cores e elementos visuais institucionais;
+V – conforto e ergonomia;
+VI – resistência e durabilidade aparente dos materiais;
+VII – adequação das dimensões e modelagem.
+8.17.1.6.
+
+Será considerada aprovada a amostra que atender integralmente às especificações e critérios
+
+estabelecidos no Termo de Referência.
+8.17.1.7.
+
+Será considerada reprovada a amostra que apresentar desconformidades técnicas, materiais
+
+incompatíveis, acabamento inadequado, diferenças significativas de cor, baixa qualidade ou qualquer
+característica divergente das exigências estabelecidas.
+8.17.1.8.
+
+O resultado da avaliação será formalizado por meio de Ata de Avaliação de Amostras, contendo
+
+os critérios analisados, as conclusões da Comissão e a decisão de aprovação ou reprovação.
+8.17.1.9.
+
+No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem justificativa aceita
+
+pelo Pregoeiro, ou havendo entrega de amostra fora das especificações previstas no Termo de Referência, a
+proposta do licitante será recusada.
+
+Página 18 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+8.17.1.10.
+
+Em caso de reprovação das amostras, será convocado o licitante subsequente, observada a
+
+ordem de classificação, para apresentação de novas amostras nas mesmas condições estabelecidas neste item.
+8.17.1.11.
+
+As amostras aprovadas poderão ser retidas pela Administração como padrão de referência para
+
+o recebimento definitivo dos produtos contratados.
+9.
+9.1.
+
+DA FASE DE HABILITAÇÃO
+
+Os documentos previstos no Termo de Referência, necessários e suficientes para demonstrar a
+
+capacidade do licitante de realizar o objeto da licitação, serão exigidos para fins de habilitação, nos termos
+dos arts. 62 a 70 da Lei nº 14.133, de 2021.
+9.1.1. A documentação exigida para fins de habilitação jurídica, fiscal, social e trabalhista e econômicoﬁnanceira.
+9.2.
+
+Será verificado se o licitante apresentou declaração de que atende aos requisitos de habilitação, e o
+
+declarante responderá pela veracidade das informações prestadas, na forma da lei (art. 63, I, da Lei nº
+14.133/2021).
+9.3.
+
+Será verificado se o licitante apresentou no sistema, sob pena de inabilitação, a declaração de que
+
+cumpre as exigências de reserva de cargos para pessoa com deficiência, para reabilitado da Previdência Social
+ou para aprendiz, previstas no art. 92, inciso XVII da Lei 14.133/2021 e em outras normas específicas.
+9.4.
+
+O licitante deverá apresentar, sob pena de desclassificação, declaração de que suas propostas
+
+econômicas compreendem a integralidade dos custos para atendimento dos direitos trabalhistas assegurados
+na Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e
+nos termos de ajustamento de conduta vigentes na data de entrega das propostas.
+9.5.
+
+Somente haverá a necessidade de comprovação do preenchimento de requisitos mediante apresentação
+
+dos documentos originais não digitais quando houver dúvida em relação à integridade do documento digital
+ou quando a lei expressamente o exigir. (IN nº 3/2018, art. 4º, §1º, e art. 6º, §4º).
+9.6.
+
+É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais no Sicaf e mantê-los
+
+atualizados junto aos órgãos responsáveis pela informação, devendo proceder, imediatamente, à correção ou
+à alteração dos registros tão logo identifique incorreção ou aqueles se tornem desatualizados. (IN nº 3/2018,
+art. 7º, caput).
+Página 19 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+9.7.
+
+A não observância do disposto no item anterior poderá ensejar desclassificação no momento da
+
+habilitação. (IN nº 3/2018, art. 7º, parágrafo único).
+9.8.
+
+Após a entrega dos documentos para habilitação, não será permitida a substituição ou a apresentação
+
+de novos documentos, salvo em sede de diligência, para (Lei 14.133/21, art. 64, e IN 73/2022, art. 39, §4º):
+9.8.1. Complementação de informações acerca dos documentos já apresentados pelos licitantes e desde que
+necessária para apurar fatos existentes à época da abertura do certame; e
+9.8.2. atualização de documentos cuja validade tenha expirado após a data de recebimento das propostas;
+9.9.
+
+Na análise dos documentos de habilitação, a comissão de contratação poderá sanear erros ou falhas,
+
+que não alterem a substância dos documentos e sua validade jurídica, mediante decisão fundamentada,
+registrada em ata e acessível a todos, atribuindo-lhes eﬁcácia para fins de habilitação e classificação.
+9.10. Na hipótese de o licitante não atender às exigências para habilitação, o pregoeiro examinará a proposta
+subsequente e assim sucessivamente, na ordem de classificação, até a apuração de uma proposta que atenda
+ao presente edital.
+9.11. Somente serão disponibilizados para acesso público os documentos de habilitação do licitante cuja
+proposta atenda ao edital de licitação, após concluídos os procedimentos de que trata o subitem anterior.
+9.12. A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de pequeno
+porte somente será exigida para efeito de contratação, e não como condição para participação na licitação (art.
+4º do Decreto nº 8.538/2015).
+9.13. Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não caberá exclusão
+de licitante por motivo relacionado à habilitação, salvo em razão de fatos supervenientes ou só conhecidos
+após o julgamento.
+9.14. Como condição prévia ao exame da documentação de habilitação do licitante detentor da proposta
+classificada em primeiro lugar, o Pregoeiro verificará o eventual descumprimento das condições de
+participação, especialmente quanto à existência de sanção que impeça a participação no certame ou a futura
+contratação, mediante a consulta aos seguintes cadastros:
+9.14.1. A consulta aos cadastros será realizada em nome da empresa licitante e também de seu sócio
+majoritário, por força do artigo 12 da Lei n° 8.429, de 1992, que prevê, dentre as sanções impostas ao
+Página 20 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+responsável pela prática de ato de improbidade administrativa, a proibição de contratar com o Poder Público,
+inclusive por intermédio de pessoa jurídica da qual seja sócio majoritário.
+9.14.1.1.
+
+Caso conste na Consulta de Situação do Fornecedor a existência de Ocorrências Impeditivas
+
+Indiretas, o gestor diligenciará para verificar se houve fraude por parte das empresas apontadas no Relatório
+de Ocorrências Impeditivas Indiretas.
+9.14.1.2.
+
+A tentativa de burla será verificada por meio dos vínculos societários, linhas de fornecimento
+
+similares, dentre outros.
+9.14.1.3.
+
+O licitante será convocado para manifestação previamente à sua desclassificação.
+
+9.14.2. Constatada a existência de sanção, o Pregoeiro reputará o licitante inabilitado, por falta de condição
+de participação.
+9.14.3. No caso de inabilitação, haverá nova verificação, pelo sistema, da eventual ocorrência do empate
+ficto, previsto nos arts. 44 e 45 da Lei Complementar nº 123, de 2006, seguindo-se a disciplina antes
+estabelecida para aceitação da proposta subsequente.
+9.15. Havendo a necessidade de envio de documentos de habilitação complementares, necessários à
+confirmação daqueles exigidos neste Edital e já apresentados, o licitante será convocado a encaminhá-los,
+em formato digital, via plataforma BLL, no prazo de 01 (uma) hora, sob pena de inabilitação.
+9.16.
+
+Na fase de habilitação:
+
+a)
+
+O Pregoeiro verificará os dados e informações do autor da oferta aceita, de acordo com os documentos
+
+indicados no Item 10 – DOS DOCUMENTOS DE HABILITAÇÃO deste Edital;
+b)
+
+Caso os dados e informações enviados não atendam aos requisitos estabelecidos no Item 10 deste
+
+Edital, o Pregoeiro verificará a possibilidade de suprir ou sanear eventuais omissões ou falhas, mediante
+consultas efetuadas por outros meios eletrônicos hábeis de informações;
+b.1)
+
+Tal verificação será certificada pelo Pregoeiro na ata da sessão pública, devendo ser anexados aos
+
+autos os documentos passíveis de obtenção por meio eletrônico, salvo impossibilidade devidamente
+certificada e justificada;
+c)
+
+O licitante poderá suprir ou sanear eventuais omissões ou falhas, relativas ao cumprimento dos
+
+requisitos e condições de habilitação estabelecidos no Edital, mediante a apresentação de documentos, desde
+que os envie durante a fase de habilitação;
+
+Página 21 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+c.1) Sem prejuízo do disposto nas alíneas “a”, “b”, “c”, “d” e “e” deste subitem, serão apresentadas,
+obrigatoriamente, na forma indicada na alínea “c” acima, as declarações a que se refere o subitem 10.1.5,
+bem como demais documentos exigidos no Item 10 deste Edital;
+d)
+
+Este município não se responsabilizará pela eventual indisponibilidade dos meios eletrônicos hábeis
+
+de informações no momento da verificação a que se refere a alínea “b”, ou dos meios para a transmissão de
+cópias de documentos a que se refere a alínea “c”, ambas deste subitem, ressalvada a indisponibilidade de
+seus próprios meios. Na hipótese de ocorrerem essas indisponibilidades e/ou não sendo supridas ou saneadas
+as eventuais omissões ou falhas na forma prevista nas alíneas “b” e “c”, o licitante será inabilitado, mediante
+decisão motivada;
+e)
+
+Havendo alguma restrição na comprovação da regularidade fiscal e trabalhista das microempresas e
+
+empresas de pequeno porte, será assegurado o prazo de 05 (Cinco) dias úteis, a contar da solicitação do
+pregoeiro do certame, prorrogáveis por igual período, a critério deste município, para a regularização da
+documentação com emissão de certidões negativas ou positivas com efeito de negativas;
+f)
+
+A não regularização da documentação no prazo previsto no subitem “e’’ implicará na decadência do
+
+direito à contratação, sem prejuízo das sanções legais, procedendo-se à convocação dos licitantes para, em
+sessão pública, retomar os atos referentes ao procedimento licitatório;
+g)
+
+Constatado o cumprimento dos requisitos e condições estabelecidos no Edital, o licitante será
+
+habilitado e declarado vencedor do certame;
+9.17. Havendo necessidade de analisar minuciosamente os documentos exigidos, o Pregoeiro suspenderá a
+sessão, informando no “chat” a nova data e horário para a continuidade da mesma.
+9.18. Será inabilitado o licitante que não comprovar sua habilitação, seja por não apresentar quaisquer dos
+documentos exigidos, ou apresentá-los em desacordo com o estabelecido neste Edital.
+9.19. Se o licitante desatender às exigências para a habilitação, o Pregoeiro, respeitada a ordem de
+classificação, examinará a oferta subsequente de menor preço, negociará com o seu autor, decidirá sobre a
+sua aceitabilidade e, em caso positivo, verificará as condições de habilitação e assim sucessivamente, até a
+apuração de uma oferta aceitável cujo autor atenda aos requisitos de habilitação, caso em que será declarado
+vencedor.
+10.
+
+DOS DOCUMENTOS DE HABILITAÇÃO
+
+10.1. Após a fase de julgamento, o licitante vencedor será convocado para apresentar os documentos
+relativos à HABILITAÇÃO, em formato digital, preferencialmente em pdf, devendo ser anexados no
+Página 22 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+campo “DOCUMENTOS COMPLEMENTARES” da plataforma de disputa BLL no prazo de 01
+(uma) hora, contados da solicitação do Pregoeiro, responsável pela condução do certame, podendo vir ser
+prorrogado a critério do Agente durante o horário de expediente.
+10.2. A inscrição no Sistema de Cadastramento Unificado de Fornecedores (SICAF) não isentará a
+empresa participante da apresentação dos documentos de habilitação exigidos neste edital.
+10.3. Caso o envio dos documentos de habilitação tenha ocorrido juntamente ao cadastro da
+proposta, o licitante melhor classificado deverá verificar a data de validade, e promover sua
+atualização quando da convocação realizada pelo Pregoeiro, em conformidade com o disposto no
+item10.1 deste Edital.
+10.4. As declarações emitidas pela própria licitante e apresentadas para fins de habilitação deverão
+ser emitidas em data não superior a 90 (noventa) dias anteriores à data da sessão pública.
+10.5. O julgamento da habilitação se processará mediante o exame dos documentos a seguir relacionados,
+os quais dizem respeito a:
+10.5.1. HABILITAÇÃO JURÍDICA
+10.5.1.1.
+
+Documento pessoal do representante legal, sócio;
+
+10.5.1.2.
+
+Registro comercial, no caso de empresa individual;
+
+10.5.1.3.
+
+Ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado na Junta
+
+Comercial, em se tratando de sociedades comerciais;
+10.5.1.4.
+
+Documentos de eleição dos atuais administradores, tratando-se de sociedades por ações,
+
+acompanhados da documentação mencionada no item “10.1.1.2.”, deste subitem;
+10.5.1.5.
+
+Ato constitutivo devidamente registrado no Cartório de Registro Civil de Pessoas Jurídicas
+
+tratando-se de sociedades civis, acompanhado de prova da diretoria em exercício;
+10.5.1.6.
+
+Decreto de autorização, em se tratando de empresa ou sociedade estrangeira em
+
+funcionamento no País, e ato de registro ou autorização para funcionamento expedido pelo órgão competente,
+quando a atividade assim o exigir.
+10.6. REGULARIDADE FISCAL E TRABALHISTA
+10.6.1. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ);ART. 68; I da lei 14.133/2021
+10.6.2. Prova de inscrição no Cadastro de Contribuintes Estadual e/ou Municipal, se houver, relativo à sede
+da licitante, pertinente ao seu ramo de atividade e compatível com o objeto do certame; ART. 68; II da lei
+14.133/2021.
+10.6.3. Provas de regularidade, em plena validade, para com:
+
+Página 23 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+10.6.3.1.
+
+Prova de regularidade para com as Fazendas Federal, Estadual e Municipal, do domicílio ou
+
+sede do licitante, ou outra equivalente na forma da lei, mediante a apresentação das seguintes certidões: ART.
+68; III da lei 14.133/2021.
+10.6.3.1.1.
+
+Prova de regularidade para com a Fazenda Federal, através da Certidão Negativa de débitos
+
+relativos aos tributos federais e à dívida ativa da união, abrangendo inclusive as contribuições sociais
+previstas na Lei Federal nº 8.212/1991, emitida nos 90 (noventa) dias anteriores à data de encerramento desta
+licitação, salvo expressa menção de prazo de validade diverso, constante da certidão, que prevalecerá sobre
+o prazo acima;
+10.6.3.1.2.
+
+Prova de Regularidade para com a Fazenda Estadual; será exigida para a efeito de
+
+comprovação de regularidade a Certidão Relativa aos Débitos Inscritos e Não Inscritos na Dívida Ativa2.
+10.6.3.1.3.
+
+Certidão Negativa ou Positiva com Efeitos de Negativa de Tributos Mobiliários, expedida
+
+pela Secretaria Municipal da Fazendo ou Finanças da sede da licitante, emitida até 90 (noventa) dias
+anteriores à data de encerramento desta licitação, salvo expressa menção de prazo de validade diverso,
+constante da certidão, que prevalecerá sobre o prazo acima;
+10.6.4. Prova de situação regular da empresa licitante perante o Fundo de Garantia do Tempo de Serviço
+(CRF do FGTS), dentro de sua validade; ART. 68; IV da lei 14.133/2021.
+10.6.5. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a apresentação
+de certidão negativa, nos termos do Título VII-A da Consolidação das Leis do Trabalho, aprovado pelo
+Decreto-Lei nº. 5.452 de 1º de maio de 1943 (Incluído pela Lei nº. 12.440, de 2011).ART. 68; V da lei
+14.133/2021.o cumprimento do disposto no inciso XXXIII do art. 7º da Constituição Federal.ART. 68; VI
+da lei 14.133/2021.
+10.6.6. As certidões acima mencionadas poderão ser substituídas pela Certidão Positiva de Débitos com
+efeito Negativo, nos termos do artigo 206 do Código Tributário Nacional.
+10.7. QUALIFICAÇÃO ECONÔMICO-FINANCEIRA
+10.7.1. Certidão negativa de falência e concordata expedida pelo distribuidor da sede da pessoa jurídica com
+prazo de validade não superior a 90 (noventa) dias; Art. 69; II da lei 14.133/2021.
+10.7.2. Para empresas sediadas no Estado de São Paulo, em razão da coexistência dos sistemas e-SAJ e eproc
+no Tribunal de Justiça do Estado de São Paulo, deverão ser apresentadas conjuntamente:
+
+2
+
+Para empresas situadas no estado de São Paulo a certidão deve ser emitida no novo sistema SIDEB, que emitirá uma certidão
+conjunta, contemplando tanto os débitos não inscritos quanto os inscritos em dívida ativa.
+https://www4.fazenda.sp.gov.br/SIDEB/CertidaoNegativaDebitos
+
+Página 24 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+10.7.2.1.
+
+Certidão de Falências, Concordatas e Recuperações emitida pelo portal e-SAJ;
+
+10.7.2.2.
+
+Certidão de Distribuição Cível – Comarcas e Turmas Recursais (Primeiro Grau) emitida pelo
+
+sistema eproc;
+10.8. QUALIFICAÇÃO TÉCNICA
+10.8.1. Comprovação de aptidão para o fornecimento de objetos compatíveis com o objeto da contratação,
+por meio de atestado(s) de capacidade técnica emitido(s) por pessoa jurídica de direito público ou privado;
+os atestados deverão demonstrar experiência no fornecimento de uniformes, vestimentas ou itens similares;
+10.8.2. Para fins de comprovação da capacidade técnico-operacional, será considerada compatível a
+execução anterior de fornecimento de bens com características, complexidade e finalidade semelhantes às
+previstas neste Termo de Referência.
+10.8.3. Será admitida a comprovação por meio de um ou mais atestados, cuja soma demonstre a execução de
+quantitativo correspondente a no mínimo, 30% (trinta por cento) do quantitativo total estimado para os
+principais itens da contratação.
+10.8.4. Não será exigida comprovação exclusiva de fornecimento para órgãos públicos, sendo admitida
+experiência adquirida em contratações privadas compatíveis com o objeto licitado.
+Requisitos operacionais:
+●
+
+Capacidade de fornecimento dos itens dentro dos prazos estabelecidos;
+
+●
+
+Atendimento às especificações técnicas definidas no Termo de Referência;
+
+●
+
+Disponibilidade para ajustes de medidas, quando necessário;
+
+Outras exigências:
+●
+
+Compromisso com a qualidade dos materiais e acabamento das peças;
+
+●
+
+Garantia contra defeitos de fabricação;
+
+●
+
+Responsabilidade pela substituição de itens em desconformidade;
+
+●
+
+Observância das normas aplicáveis à atividade, inclusive quanto à qualidade dos produtos
+
+fornecidos;
+10.9. OUTRAS COMPROVAÇÕES
+10.9.1. Declaração de que a empresa licitante não tem, em seu quadro funcional, menor de 18 (dezoito) anos
+cumprindo trabalho noturno, perigoso, ou insalubre, e menor de 16 (dezesseis) anos desempenhando
+Página 25 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+qualquer trabalho, salvo na condição de aprendiz, a partir dos 14 (quatorze) anos, destinada ao cumprimento
+do disposto no inciso XXXIII do artigo 7º da Constituição Federal.
+10.9.2. Declaração da licitante, elaborada em papel timbrado e subscrita por seu representante legal, de que
+se encontra em situação regular perante o Ministério do Trabalho, nos termos do disposto no inciso XXXIII
+do artigo 7º da Constituição Federal, conforme Anexo III deste Edital.
+10.9.3. Cumpre as exigências de reserva de cargos para pessoa com deficiência, para reabilitado da
+Previdência Social ou para aprendiz, previstas em lei e em outras normas específicas, conforme Anexo III
+deste Edital.
+10.9.4. Declaração que não foi declarada INIDÔNEA para licitar ou contratar com a Administração Pública,
+nos termos do inciso IV, do artigo 156 da Lei Federal n° 14.133/21, conforme Anexo III deste Edital.
+10.9.5. Para microempresas ou empresas de pequeno porte: a empresa é Microempresa (ME) ou Empresa de
+Pequeno Porte (EPP), nos termos do enquadramento previsto na Lei Complementar nº 123, de 14 de
+dezembro de 2006, estando apta, portanto, a exercer o direito de preferência como critério de desempate,
+bem como os referentes à apresentação de documentação de regularidade fiscal, da presente licitação,
+conforme modelo Anexo III deste Edital.
+10.10. DISPOSIÇÕES GERAIS DA HABILITAÇÃO
+10.10.1.
+
+Se o licitante for a matriz, todos os documentos deverão estar em nome da matriz, e se for a
+
+filial, todos os documentos deverão estar em nome da filial.
+10.10.1.1.
+
+Na hipótese de filial, podem ser apresentados documentos que, pela própria natureza,
+
+comprovadamente são emitidos em nome da matriz.
+10.10.1.2.
+
+Atestados de capacidade técnica ou de responsabilidade técnica podem ser apresentados em
+
+nome e com o número do CNPJ/MF da matriz ou da filial da empresa licitante.
+10.10.2.
+
+Na hipótese de não constar prazo de validade nas certidões apresentadas, a Administração
+
+aceitará como válidas até 90 (noventa) dias imediatamente anteriores à data de apresentação das propostas.
+10.10.3.
+
+Não serão aceitos protocolos de entrega ou solicitação de documentos em substituição aos
+
+documentos ora exigidos, inclusive no que se refere às certidões.
+11. DA SUBCONTRATAÇÃO
+11.1. Não será admitida a subcontratação total ou parcial do seu objeto, a associação do contratado com
+outrem, a cessão ou transferência total ou parcial bem como a fusão, cisão ou incorporação.
+
+Página 26 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+12. DO RECURSO E DA ADJUDICAÇÃO
+12.1. Declarado o vencedor, será concedido o prazo de 30 (trinta) minutos, para que qualquer licitante
+manifeste a intenção de recorrer, em campo próprio do sistema BLL.
+12.2. A ausência do registro de intenção de recurso, no prazo estabelecido no item anterior, implica a
+preclusão da oportunidade de interposição de recurso.
+12.3. A interposição de recurso referente ao julgamento das propostas, à habilitação ou inabilitação de
+licitantes, à anulação ou revogação da licitação, observará o disposto no art. 165 da Lei nº 14.133, de 2021.
+12.4. O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de lavratura da ata.
+12.5. Quando o recurso apresentado impugnar o julgamento das propostas ou o ato de habilitação ou
+inabilitação do licitante:
+12.5.1. a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão;
+12.5.2. o prazo para apresentação das razões recursais será iniciado na data de intimação ou de lavratura da
+ata de habilitação ou inabilitação;
+12.5.3. na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 da Lei nº 14.133, de 2021, o
+prazo para apresentação das razões recursais será iniciado na data de intimação da ata de julgamento.
+12.6. Os recursos deverão ser encaminhados em campo próprio do sistema BLL.
+12.7. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, a qual
+poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse mesmo prazo, encaminhar recurso
+para a autoridade superior, a qual deverá proferir sua decisão no prazo de 10 (dez) dias úteis, contado do
+recebimento dos autos.
+12.8. Os recursos interpostos fora do prazo não serão conhecidos.
+
+Página 27 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+12.9. O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será de 3 (três) dias úteis,
+contados da data da intimação pessoal ou da divulgação da interposição do recurso, assegurada a vista imediata
+dos elementos indispensáveis à defesa de seus interesses.
+12.10. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que
+sobrevenha decisão final da autoridade competente.
+12.11. O acolhimento do recurso invalida tão somente os atos insuscetíveis de aproveitamento.
+12.12. Os autos do processo permanecerão com vista franqueada aos interessados no sítio eletrônico
+www.bjperdoes.sp.gov.br.
+13.
+
+DA DESCONEXÃO COM O SISTEMA ELETRÔNICO
+
+13.1. Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante a sessão pública do
+pregão, ficando responsável pelo ônus decorrente da perda de negócios diante da inobservância de quaisquer
+mensagens emitidas pelo sistema ou da desconexão do seu representante.
+13.2. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do Pregão, o sistema
+eletrônico poderá permanecer acessível aos licitantes para a recepção dos lances.
+13.3. Quando a desconexão do sistema eletrônico para o pregoeiro persistir por tempo superior a dez
+minutos, a sessão pública será suspensa e reiniciada somente após decorridas vinte e quatro horas da
+comunicação do fato pelo Pregoeiro aos participantes, no sítio eletrônico utilizado para divulgação.
+14.
+
+DAS HIPÓTESES DE RETOMADA DA SESSÃO PÚBLICA
+
+14.1. Serão convocados os demais licitantes classificados para participar de nova sessão pública do Pregão
+com vistas à celebração da contratação, quando a(s) adjudicatária(s):
+14.1.1. Se recusar(em) a assinar o contrato ou quando convocada(s) à assinatura, dentro do prazo de validade
+de sua proposta, não apresentar(em) comprovação de regularidade fiscal e trabalhista, ou não atender(em) a
+todas as condições para a celebração da contratação;
+14.1.2. No caso de microempresa(s) e/ou empresa(s) de pequeno porte declarada(s) vencedora(s) com
+irregularidade fiscal e/ou trabalhista, nos termos da Lei Complementar nº 123/2006 e alterações, deixar(em)
+de apresentar a documentação de regularidade fiscal e trabalhista para fins de assinatura do Contrato;
+14.1.3. Deixar(em) de apresentar quando solicitado pelo pregoeiro os originais dos documentos de
+habilitação ou cópias autenticadas por tabelião de notas no PROTOCOLO localizado na Rua Dom Duarte
+Página 28 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+Leopoldo, nº 83, Centro, Bom Jesus dos Perdões/SP, endereçados ao Pregoeiro Municipal, CEP 12955-017,
+em até 05 (cinco) dias úteis após o encerramento da sessão pública, ressalvando que tais documentos poderão
+ser apresentados em cópia simples, desde que acompanhados do original para que sejam autenticados por
+servidor da administração, ou por publicação em órgão da imprensa oficial.
+14.2. A nova sessão será realizada em prazo, não inferior a 03 (três) dias úteis, contados da divulgação do
+aviso.
+14.3. Todos os licitantes remanescentes deverão ser convocados para acompanhar a sessão reaberta.
+14.3.1. A convocação se dará por meio do sistema eletrônico (“chat”) ou e-mail, de acordo com a fase do
+procedimento licitatório.
+14.4. Na sessão, respeitada a ordem de classificação, passar-se-á diretamente à fase de negociação.
+15.
+
+DOS PRAZOS, DAS CONDIÇÕES DE RECEBIMENTO E DO LOCAL DE ENTREGAS.
+
+15.1. A solicitação decorrente desta licitação será formalizada mediante nota de empenho.
+15.1.1. Se, por ocasião da solicitação, as certidões de regularidade de débito da adjudicatária perante o
+Sistema de Seguridade Social (INSS), o Fundo de Garantia por Tempo de Serviço (FGTS), a Fazenda
+Nacional e a Justiça do Trabalho estiverem com os prazos de validade vencidos, o órgão licitante verificará
+a situação por meio eletrônico hábil de informações, certificando nos autos do processo a regularidade e
+anexando os documentos passíveis de obtenção por tais meios, salvo impossibilidade devidamente
+justificada.
+15.1.2. Se não for possível atualizá-las por meio eletrônico hábil de informações, a Adjudicatária será
+notificada para, no prazo de 05 (cinco) dias úteis, comprovar a sua situação de regularidade de que trata o
+subitem 15.1.1, mediante a apresentação das certidões respectivas com prazos de validade em vigência, sob
+pena de a contratação não se realizar.
+15.2. Os objetos desta licitação serão autorizados pela Secretaria de Cultura e Turismo, através da ordem
+de serviço.
+15.2.1. Eventuais pedidos de prorrogação deverão ser protocolados, antes do vencimento do prazo de entrega,
+devidamente justificados pela Contratada, para serem submetidos à apreciação superior..
+15.2.2. A entrega dos itens deverá ser realizada na sede da Secretaria de Cultura e Turismo do Município de
+Bom Jesus dos Perdões – SP, localizada na Rua Joaquim Rodrigues dos Santos, nº 165, Centro, CEP: 12955000 ou em outro local indicado formalmente pela Administração no momento da emissão da ordem de
+fornecimento.
+
+Página 29 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+15.3. Os itens que compõem o objeto desta licitação deverão ser entregues em perfeitas condições de
+conservação e uso e recebidos provisoriamente no âmbito estabelecido neste Edital e seus anexos, para efeito
+simultâneo ou posterior verificação, conforme o caso, da compatibilidade com as especificações pactuadas,
+envolvendo a qualidade, quantidade, testes de aceite, perfeita adequação, resultando no recebimento
+definitivo, observado o prazo de entrega.
+15.4. Correrão por conta da Contratada as despesas de seguro, transporte, tributos, encargos trabalhistas e
+previdenciários decorrentes do fornecimento.
+15.5. Os objetos da presente licitação serão recebidos provisoriamente pelo servidor responsável
+designado, que atestará na Nota Fiscal o recebimento dos produtos, no ato da entrega, para efeito de posterior
+verificação da conformidade dos produtos com as especificações deste edital.
+15.6. Por ocasião da entrega, a Contratada deverá colher no comprovante respectivo a data, o nome, a
+assinatura e o número do RG, do servidor do Contratante responsável pelo recebimento.
+15.7. Constatadas irregularidades com o objeto licitado, a Contratante poderá:
+15.7.1. Se disser respeito à especificação, rejeitá-lo no todo ou em parte, determinando sua substituição ou
+rescindindo a contratação, sem prejuízo das penalidades cabíveis;
+15.7.1.1.
+
+Na hipótese de substituição, a Contratada deverá fazê-la em conformidade com a indicação
+
+da Administração, no prazo máximo de 10 (dez) dias úteis, contados da notificação por escrito, mantida o
+preço inicialmente contratado.
+15.7.2. Se disser respeito à diferença de quantidade ou de partes determinar sua complementação ou rescindir
+a contratação, sem prejuízo das penalidades cabíveis.
+15.7.2.1.
+
+Na hipótese de complementação, a Contratada deverá fazê-la em conformidade com a
+
+indicação da Contratante, no prazo máximo de 10 (dez) dias úteis, contados da notificação por escrito,
+mantida o preço inicialmente contratado.
+15.8. O recebimento do objeto dar-se-á definitivamente, após verificação do atendimento integral da
+quantidade e das especificações estipuladas neste instrumento editalício.
+15.9. Os custos de substituição dos produtos rejeitados correrão exclusivamente às expensas do
+FORNECEDOR.
+16.
+
+DA VIGÊNCIA DO CONTRATO E DO CRITÉRIO DE REAJUSTE
+
+16.1. A vigência do presente instrumento será 12 (doze) meses, com início na data de sua assinatura,
+podendo ser prorrogado até o limite nos termos da legislação vigente;
+
+Página 30 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+16.2. Os preços contratados permanecerão fixos durante o período inicial de vigência contratual,
+ressalvadas as hipóteses legais de reajustamento e de reequilíbrio econômico-financeiro.
+16.3. Conforme o art. 92, inciso XI da Lei 14.133/2021, o prazo para resposta ao pedido de
+restabelecimento do equilíbrio econômico-financeiro, quando cabível, será de 01 (um) mês após a conclusão
+da instrução, prorrogável uma vez, de forma motivada, por igual período.
+16.4. Eventual reajustamento de preços observará o IPCA Índice Nacional de Preços ao Consumidor
+Amplo, divulgado pelo Instituto Brasileiro de Geografia e Estatística IBGE, tendo com o data-base a data do
+orçamento estimado da contratação, observado o interregno mínimo de 1 (um) ano, nos termos da Lei nº
+14.133/2021.
+
+17.
+
+DA FORMA DE PAGAMENTO E DA DOTAÇÃO ORÇAMENTÁRIA
+
+17.1. O pagamento será realizado em até 30 (trinta) dias, após a entrega da nota fiscal devidamente atestada
+na Secretaria Municipal de Cultura e Turismo, por meio de depósito em conta corrente, NÃO sendo aceitos
+boletos e/ou duplicatas.
+17.2. Não será admitida proposta com condição de pagamento diferente daquela definida no item anterior.
+17.3. As notas fiscais/faturas que apresentarem incorreções serão devolvidas a Contratada e seu vencimento
+ocorrerá 30 (trinta) dias após a data de sua apresentação válida.
+17.4. Em caso de atraso no pagamento por prazo superior a 30 (trinta) dias, a partir de então incidirá
+correção monetária, bem como juros moratórios à razão de 0,5% (meio por cento) ao mês, calculados
+proporcional ao tempo em relação ao atraso verificado, nos termos do artigo 74 da Lei estadual nº 6.544/89,
+bem como juros moratórios, à razão de 0,5 % (meio por cento) ao mês, calculados "pro rata tempore" em
+relação ao atraso verificado (de acordo com o artigo 92, inciso V e XIV da Lei Federal nº 14.133/21).
+17.5. No caso de CONTRATADA em situação de recuperação judicial, deverá apresentar declaração,
+relatório ou documento equivalente de seu administrador judicial, ou se o administrador judicial for pessoa
+jurídica, do profissional responsável pela condução do processo, de que está cumprindo o plano de
+recuperação judicial;
+17.5.1. No caso de CONTRATADA em situação de recuperação extrajudicial, junto com os demais
+comprovantes, deverá apresentar comprovação documental de que está cumprindo as obrigações do plano
+de recuperação extrajudicial.
+17.6. A não apresentação das comprovações de que tratam as cláusulas 17.5 e 17.5.1 assegura ao
+CONTRATANTE o direito de sustar o pagamento respectivo e/ou pagamentos seguintes.
+Página 31 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+17.7. Os recursos orçamentários para o atendimento das despesas decorrentes da presente licitação, será
+suportado pela seguinte dotação: 3.3.90.30.23.392.0012.2042.
+18.
+
+DA HOMOLOGAÇÃO E DO CONTRATO
+
+18.1. Homologado o procedimento, o licitante vencedor será convocado para que no prazo de 05 (cinco)
+dias úteis assine O CONTRATO cuja minuta integra esse Edital, sob pena de decair do direito na assinatura
+da mesma, podendo, ainda, sujeitar-se às penalidades cabíveis.
+18.2. A convocação de que trata o item anterior se dará mediante a homologação do processo, considerarse-á convocada à adjudicatária para celebração do CONTRATO.
+18.3. Constitui condição para a assinatura do CONTRATO:
+18.3.1. Somente no caso de empresa em situação de recuperação judicial: apresentação de cópia do ato
+de nomeação do administrador judicial da Licitante vencedora, ou se o administrador for pessoa jurídica, o
+nome do profissional responsável pela condução do processo e, ainda, declaração recente, último relatório
+ou documento equivalente ou do administrador, de que a LICITANTE está cumprindo o plano de
+recuperação judicial.
+18.3.2. Somente no caso de empresa em situação de recuperação extrajudicial: apresentação de
+comprovação documental de que está cumprindo as obrigações do plano de recuperação extrajudicial.
+18.4. Serão formalizados tantos contratos quanto necessários para o registro de todos os itens constantes
+no Termo de Referência, com a indicação do licitante vencedor, a descrição do(s) item(ns), as respectivas
+quantidades, preços registrados e demais condições.
+18.4.1. Será incluído na ata, sob a forma de anexo, o registro dos licitantes que aceitarem cotar os bens ou
+serviços com preços iguais aos do licitante vencedor na sequência da classificação do certame;
+19.
+
+DAS SANÇÕES PARA O CASO DE INADIMPLEMENTO E DA RESCISÃO.
+
+19.1. Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou culpa:
+19.1.1. deixar de entregar a documentação exigida para o certame ou não entregar qualquer documento que
+tenha sido solicitado pelo/a pregoeiro/a durante o certame;
+19.1.2. Salvo em decorrência de fato superveniente devidamente justificado, não mantiver a proposta em
+especial quando:
+19.1.2.1.
+
+não enviar a proposta adequada ao último lance ofertado ou após a negociação;
+Página 32 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+19.1.2.2.
+
+recusar-se a enviar o detalhamento da proposta quando exigível;
+
+19.1.2.3.
+
+pedir para ser desclassificado quando encerrada a etapa competitiva; ou
+
+19.1.2.4.
+
+deixar de apresentar amostra;
+
+19.1.2.5.
+
+apresentar proposta ou amostra em desacordo com as especificações do edital;
+
+19.1.3. não celebrar o CONTRATO ou não entregar a documentação exigida para a contratação, quando
+convocado dentro do prazo de validade de sua proposta;
+19.1.3.1.
+
+recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de preço, ou a aceitar ou
+
+retirar o instrumento equivalente no prazo estabelecido pela Administração;
+19.1.4. apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa
+durante a licitação;
+19.1.5. fraudar a licitação;
+19.1.6. comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em especial quando:
+19.1.6.1.
+
+agir em conluio ou em desconformidade com a lei;
+
+19.1.6.2.
+
+induzir deliberadamente a erro no julgamento;
+
+19.1.6.3.
+
+apresentar amostra falsificada ou deteriorada;
+
+19.1.7. praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+19.1.8. praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 2013.
+19.2. Com fulcro na Lei nº 14.133, de 2021, a Administração poderá, garantida a prévia defesa, aplicar aos
+licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo das responsabilidades civil e criminal:
+19.2.1. advertência.
+19.2.2. multa;
+
+Página 33 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+19.2.3. impedimento de licitar e contratar e
+19.2.4. declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os motivos determinantes
+da punição ou até que seja promovida sua reabilitação perante a própria autoridade que aplicou a penalidade.
+19.3. Na aplicação das sanções serão considerados:
+19.3.1. a natureza e a gravidade da infração cometida.
+19.3.2. as peculiaridades do caso concreto;
+19.3.3. as circunstâncias agravantes ou atenuantes;
+19.3.4. os danos que dela provierem para a Administração Pública;
+19.3.5. a implantação ou o aperfeiçoamento de programa de integridade, conforme normas e orientações dos
+órgãos de controle.
+19.4. A multa será recolhida em percentual de 0,5% a 30% incidente sobre o valor do contrato licitado,
+recolhida no prazo máximo de 10 (dez) dias úteis, a contar da comunicação oficial.
+19.4.1. Para as infrações previstas nos itens 19.1, 19.1.1 e 19.1.3, a multa será de 0,5% a 15% do valor do
+contrato licitado.
+20.4.2. Para as infrações previstas nos itens 19.1.4, 19.1.45, 19.1.6, 19.1.7 e 19.1.78, a multa será de 15% a
+30% do valor do contrato licitado.
+19.5. As sanções de advertência, impedimento de licitar e contratar e declaração de inidoneidade para licitar
+ou contratar poderão ser aplicadas, cumulativamente ou não, à penalidade de multa.
+19.6. Na aplicação da sanção de multa será facultada a defesa do interessado no prazo de 15 (quinze) dias
+úteis, contado da data de sua intimação.
+19.7. A sanção de impedimento de licitar e contratar será aplicada ao responsável em decorrência das
+infrações administrativas relacionadas nos itens 19.1, 19.1.1 e 19.1.3, quando não se justificar a imposição de
+
+Página 34 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+penalidade mais grave, e impedirá o responsável de licitar e contratar no âmbito da Administração Pública
+direta e indireta do ente federativo a qual pertencer o órgão ou entidade, pelo prazo máximo de 3 (três) anos.
+19.8. Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para licitar ou contratar,
+em decorrência da prática das infrações dispostas nos itens 19.1.4, 19.1.4, 19.1.6, 19.1.7 e 19.1.7, bem como
+pelas infrações administrativas previstas nos itens 19.1, 19.1.1 e 19.1.3 que justifiquem a imposição de
+penalidade mais grave que a sanção de impedimento de licitar e contratar, cuja duração observará o prazo
+previsto no art. 156, §5º, da Lei n.º 14.133/2021.
+19.9. A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de preço, ou em aceitar
+ou retirar o instrumento equivalente no prazo estabelecido pela Administração, descrita no item 19.1.3,
+caracterizará o descumprimento total da obrigação assumida e o sujeitará às penalidades e à imediata perda
+da garantia de proposta em favor do órgão ou entidade promotora da licitação, nos termos do art. 45, §4º da
+IN SEGES/ME n.º 73, de 2022.
+19.10. A apuração de responsabilidade relacionadas às sanções de impedimento de licitar e contratar e de
+declaração de inidoneidade para licitar ou contratar demandará a instauração de processo de responsabilização
+a ser conduzido por comissão composta por 2 (dois) ou mais servidores estáveis, que avaliará fatos e
+circunstâncias conhecidos e intimará o licitante ou o adjudicatário para, no prazo de 15 (quinze) dias úteis,
+contado da data de sua intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+19.11. Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de advertência, multa e
+impedimento de licitar e contratar, contado da data da intimação, o qual será dirigido à autoridade que tiver
+proferido a decisão recorrida, que, se não a reconsiderar no prazo de 5 (cinco) dias úteis, encaminhará o recurso
+com sua motivação à autoridade superior, que deverá proferir sua decisão no prazo máximo de 20 (vinte) dias
+úteis, contado do recebimento dos autos.
+19.12. Caberá a apresentação de pedido de reconsideração da aplicação da sanção de declaração de
+inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis, contado da data da intimação, e
+decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu recebimento.
+19.13. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que
+sobrevenha decisão final da autoridade competente.
+
+Página 35 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+19.14. A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a obrigação de
+reparação integral dos danos causados.
+20.
+
+ESCLARECIMENTOS E/OU IMPUGNAÇÕES DO EDITAL
+
+20.1. Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na aplicação da Lei nº
+14.133, de 2021, ou para solicitar esclarecimento sobre os seus termos, devendo protocolar o pedido até 3
+(três) dias úteis antes da data da abertura do certame.
+20.2. A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio eletrônico oficial no
+prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da abertura do certame.
+20.3. A impugnação e os pedidos de esclarecimento devem ser protocolados na plataforma da BLL.
+20.4. As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no certame.
+20.4.1. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser motivada pelo
+pregoeiro, nos autos do processo de licitação.
+20.5. As respostas aos pedidos de esclarecimentos serão divulgadas pelo sistema e vincularão os
+participantes e a administração.
+21. DA GARANTIA
+21.1. Para garantir o cumprimento das obrigações contratuais, a CONTRATADA deverá depositar junto à
+Secretaria da Fazenda da PREFEITURA, na data da assinatura do presente Termo de Contrato, a importância
+de R$ XXXXXX equivalente a 5% (cinco por cento) do valor total do presente instrumento nas modalidades
+previstas no artigo 96, § 1º, da Lei Federal n.º 14.133/21 e suas posteriores atualizações, a qual fará parte
+integrante deste contrato.
+21.2. A não apresentação da caução na forma estipulada na cláusula anterior sem justificativa aceita pela
+PREFEITURA será considerada inadimplemento contratual e, portanto, sujeito às sanções administrativas
+prescritas em Lei.
+21.3. Se houver prorrogação do contrato, a CONTRATADA ficará obrigada a providenciar a renovação da
+garantia, de acordo com os termos e condições originariamente aprovados pela PREFEITURA.
+21.4. Os valores depositados somente serão liberados após o cumprimento definitivo das obrigações
+contratuais assumidas, sem prejuízo do disposto no Código Civil Brasileiro.
+Página 36 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+22.
+
+DAS DISPOSIÇÕES GERAIS E FINAIS.
+
+22.1. Da sessão pública do Pregão divulgar-se-á o Contrato no sistema eletrônico.
+22.2. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização do
+certame na data marcada, a sessão será automaticamente transferida para o primeiro dia útil subsequente, no
+mesmo horário anteriormente estabelecido, desde que não haja comunicação em contrário, pelo Pregoeiro.
+22.3. Todas as referências de tempo no Edital, no aviso e durante a sessão pública observarão o horário de
+Brasília – DF.
+22.4. No julgamento das propostas e da habilitação, o Pregoeiro poderá sanar erros ou falhas que não
+alterem a substância das propostas, dos documentos e sua validade jurídica, mediante despacho
+fundamentado, registrado em ata e acessível a todos, atribuindo-lhes validade e eficácia para fins de
+habilitação e classificação.
+22.5. A homologação do resultado desta licitação não implicará direito à contratação.
+22.6. As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da disputa
+entre os interessados, desde que não comprometam o interesse da Administração, o princípio da isonomia, a
+finalidade e a segurança da contratação.
+22.7. Os licitantes assumem todos os custos de preparação e apresentação de suas propostas e a
+Administração não será, em nenhum caso, responsável por esses custos, independentemente da condução ou
+do resultado do processo licitatório.
+22.8. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia do início e
+incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de expediente na Administração.
+22.9. O desatendimento de exigências formais não essenciais não importará o afastamento do licitante,
+desde que seja possível o aproveitamento do ato, observado os princípios da isonomia e do interesse público.
+22.10. Em caso de divergência entre disposições deste Edital e de seus anexos ou demais peças que
+compõem o processo, prevalecerá as deste Edital.
+22.11. O Edital está disponibilizado, na íntegra, nos endereços eletrônicos www.bll.org.br e
+www.bjperdoes.sp.gov.br, nos dias úteis, mesmo endereço e período no qual os autos do processo
+administrativo permanecerão com vista franqueada aos interessados.
+22.12. O resultado deste Pregão e os demais atos pertinentes a esta licitação, sujeitos à publicação, serão
+divulgados no Diário Oficial do Município de Bom Jesus dos Perdões, localizado no site
+www.bjperdoes.sp.gov.br.
+22.13. Os casos omissos do presente Pregão serão solucionados pelo Pregoeiro, aplicando-se
+subsidiariamente a Lei Federal 14.133/21.
+Página 37 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+22.14. A participação no presente certame implica no reconhecimento e declaração de não possuir qualquer
+fato impeditivo e de inidoneidade.
+22.15. Fica eleito o foro da Comarca de Nazaré Paulista- Estado de São Paulo para dirimir quaisquer dúvidas
+a respeito deste Edital que não sejam solucionadas de comum acordo entre as partes, com prévia renúncia de
+qualquer outro.
+22.16. Integram o presente Edital:
+Anexo I – Termo de Referência;
+Anexo II – Modelo de planilha de proposta;
+Anexo III – Modelos de Declarações;
+Anexo IV – Minuta do Contrato;
+Anexo V - Termo de Ciência e Notificação;
+Anexo VI - Declaração de documentos à disposição do tce-sp.
+22.17. A presente licitação poderá ser revogada na forma das Leis nº 14.133/21 e suas posteriores alterações.
+
+Bom Jesus dos Perdões, 22 de dezembro de 2026.
+
+PAULO AFONSO FERREIRA BUENO
+Prefeito Municipal
+
+Página 38 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ANEXO I - TERMO DE REFERÊNCIA
+PREGÃO ELETRÔNICO Nº 54/2026
+PROCESSO Nº 2.301/2026
+EDITAL Nº 83/2026
+
+OBJETO: AQUISIÇÃO DE UNIFORMES, CALÇADOS E ACESSÓRIOS DESTINADOS AO
+CORPO MUSICAL E CORPO COREOGRÁFICO DO MUNICÍPIO DE BOM JESUS DOS
+PERDÕES – SP; em conformidade com o ANEXO I – TERMO DE REFERÊNCIA.
+CRITÉRIO DE JULGAMENTO: MENOR PREÇO (LOTE ÚNICO).
+VALOR ESTIMADO: R$ 312.549,58 (trezentos e doze mil, quinhentos e quarenta e nove reais e
+cinquenta e oito centavos)
+
+*TERMO DE REFERÊNCIA EM ANEXO
+
+CARLOS ROBERTO BRIGIDA ROGÉRIO
+Secretário Municipal de Cultura e Turismo
+
+Página 39 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ANEXO II - MODELO DE PLANILHA/ PROPOSTA
+PREGÃO ELETRÔNICO Nº 54/2026
+PROCESSO Nº 2.301/2026
+EDITAL Nº 83/2026
+OBJETO: AQUISIÇÃO DE UNIFORMES, CALÇADOS E ACESSÓRIOS DESTINADOS AO
+CORPO MUSICAL E CORPO COREOGRÁFICO DO MUNICÍPIO DE BOM JESUS DOS
+PERDÕES – SP; em conformidade com o ANEXO I – TERMO DE REFERÊNCIA.
+CRITÉRIO DE JULGAMENTO: MENOR PREÇO (LOTE ÚNICO)
+Razão Social: __________________________________________________________________
+CNPJ/MF:_____________________________________________________________________
+Inscrição Estadual:_______________________________ Telefone:_______________________
+E-mail:_______________________________________________________________________
+ITEM
+
+DESCRIÇÃO/ESPECIFICAÇÃO
+DO PRODUTO
+
+UNIDADE
+
+QUANTIDADE
+
+MARCA
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+VALOR TOTAL DA PROPOSTA R$ (NUMERAL E POR EXTENSO)
+LOCAL E PRAZO DE ENTREGA
+Validade da Proposta: 60 (sessenta) dias
+Condições de Pagamento:
+Local e data:
+ASSINATURA DO REPRESENTANTE LEGAL
+
+Página 40 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ANEXO III – MODELO ARQUIVO DECLARAÇÕES (FASE HABILITAÇÃO) PREGÃO
+ELETRÔNICO – nº 54/2026
+Eu______________________________________(nome completo),
+representante legal da empresa
+_________________________________________(denominação da pessoa jurídica), participante do
+PREGÃO ELETRÔNICO nº 54/2026, da Prefeitura do Município de Bom Jesus dos Perdões, DECLARO,
+sob as penas da lei:
+a)
+
+Está ciente e concorda com as condições contidas no edital e seus anexos, bem como de que a proposta
+
+apresentada compreende a integralidade dos custos para atendimento dos direitos trabalhistas assegurados na
+Constituição Federal, nas leis trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de
+ajustamento de conduta vigentes na data de sua entrega em definitivo e que cumpre plenamente os requisitos de
+habilitação definidos no instrumento convocatório;
+b)
+
+Nos termos do inciso VI do artigo 68 da Lei Federal nº 14.133, de 01 de abril de 2021 e alterações, que a empresa
+
+se encontra em situação regular perante o Ministério do Trabalho, no que se refere à observância do disposto no inciso
+XXXIII do artigo 7º da Constituição Federal;
+c)
+
+não possui empregados executando trabalho degradante ou forçado, observando o disposto nos incisos III e IV
+
+do art. 1º e no inciso III do art. 5º da Constituição Federal;
+d)
+
+cumpre as exigências de reserva de cargos para pessoa com deficiência, para reabilitado da Previdência Social
+
+ou para aprendiz, conforme art. 92, inciso XVII da Lei 14.133/2021.
+e)
+
+Para microempresas ou empresas de pequeno porte: que a empresa é Microempresa (ME) ou Empresa de
+
+Pequeno Porte (EPP), nos termos do enquadramento previsto na Lei Complementar nº 123, de 14 de dezembro de 2006,
+cujos termos declaro conhecer na íntegra, estando apta, portanto, a exercer o direito de preferência como critério de
+desempate, bem como os referentes a apresentação de documentação de regularidade fiscal, no Pregão Eletrônico – nº
+54/2026, realizado pela Prefeitura do Município de Bom Jesus dos Perdões.
+f)
+
+não foi declarada INIDÔNEA para licitar ou contratar com a Administração Pública, nos termos do inciso IV,
+
+do artigo 156 da Lei Federal n° 14.133/21 e alterações posteriores, bem como que comunicarei qualquer fato ou evento
+superveniente à entrega dos documentos de habilitação que venha alterar a atual situação quanto à capacidade jurídica,
+técnica, regularidade fiscal e idoneidade econômico-financeira.
+
+Local e data.
+ASSINATURA DO REPRESENTANTE LEGAL
+
+Página 41 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ANEXO IV– MINUTA DO CONTRATO
+PREGÃO ELETRÔNICO Nº 54/2026
+PROCESSO Nº 2.301/2026
+EDITAL Nº 83/2026
+OBJETO: AQUISIÇÃO DE UNIFORMES, CALÇADOS E ACESSÓRIOS DESTINADOS AO
+CORPO MUSICAL E CORPO COREOGRÁFICO DO MUNICÍPIO DE BOM JESUS DOS
+PERDÕES – SP; em conformidade com o ANEXO I – TERMO DE REFERÊNCIA.
+CRITÉRIO DE JULGAMENTO: MENOR PREÇO (LOTE ÚNICO)
+Pelo presente TERMO DE CONTRATO que entre si celebram, de um lado, a PREFEITURA DO
+MUNICÍPIO DE BOM JESUS DOS PERDÕES, inscrita sob CNPJ n° 52.359.692/0001- 62; com sede na
+Rua Dom Duarte Leopoldo, 83, Centro, em Bom Jesus dos Perdões/SP, neste ato representada por seu
+Prefeito Municipal, PAULO AFONSO FERREIRA BUENO, devidamente assistido pelo Secretário
+Municipal de Cultura e Turismo, Carlos Roberto Brigida Rogério, de ora em diante denominada pura e
+simplesmente PREFEITURA e, de outro lado, a empresa xxxxxxxxxxxxxx, com sede xxxxxxxxxxxxxxx,
+inscrita no CNPJ/MF sob n.º xxxxxxxxxxx, neste ato representada por xxxxxxxxxxxxxxx, portador da
+Cédula de Identidade RG n.º xxxxxxxxxxxxxx e do CPF n.º xxxxxxxxxxxxx, de ora em diante denominada
+pura e simplesmente CONTRATADA, em observância às disposições da Lei n° 14.133 de 1° de abril de
+2021, decreto municipal 30 de 24 de março de 2023 e demais legislação aplicável, resolvem celebrar o
+presente termo de contrato, decorrente os elementos e despachos constantes do PROCESSO
+ADMINISTRATIVO N.º 2.301/2026 – PREGÃO ELETRÔNICO N°. 54/2026, mediante as cláusulas e
+condições a seguir enunciadas:
+
+1.
+1.1.
+
+CLÁUSULA PRIMEIRA – OBJETO
+
+O objeto do presente instrumento é a AQUISIÇÃO DE UNIFORMES, CALÇADOS E
+
+ACESSÓRIOS DESTINADOS AO CORPO MUSICAL E CORPO COREOGRÁFICO DO
+MUNICÍPIO DE BOM JESUS DOS PERDÕES – SP; em conformidade com o ANEXO I – TERMO
+DE REFERÊNCIA.
+Página 42 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+1.2. Objeto da contratação:
+LOTE
+
+DESCRIÇÃO/
+ESPECIFICAÇÃO DO
+PRODUTO
+
+UNIDADE
+
+QUANTIDADE
+
+MARCA
+
+VALOR
+UNIT
+
+VALOR
+TOTAL
+
+1.3. Vinculam esta contratação, independentemente de transcrição:
+1.3.1. Termo de Referência;
+1.3.2. O Edital da Licitação;
+1.3.3. A Proposta do contratado;
+1.3.4. Eventuais anexos dos documentos supracitados.
+2.
+
+CLÁUSULA SEGUNDA – DA VIGÊNCIA E PRORROGAÇÃO
+
+2.1. A vigência do presente instrumento será 12 (doze) meses, com início na data de sua assinatura, podendo
+ser prorrogado até o limite nos termos da legislação vigente,
+2.2. Os preços contratados permanecerão fixos durante o período inicial de vigência contratual, ressalvadas
+as hipóteses legais de reajustamento e de reequilíbrio econômico-financeiro.
+2.3. Conforme o art. 92, inciso XI da Lei 14.133/2021, o prazo para resposta ao pedido de restabelecimento
+do equilíbrio econômico-financeiro, quando cabível, será de 01 (um) mês após a conclusão da instrução,
+prorrogável uma vez, de forma motivada, por igual período.
+2.4. Eventual reajustamento de preços observará o IPCA Índice Nacional de Preços ao Consumidor Amplo,
+divulgado pelo Instituto Brasileiro de Geografia e Estatística IBGE, tendo com o data-base a data do
+orçamento estimado da contratação, observado o interregno mínimo de 1 (um) ano, nos termos da Lei nº
+14.133/2021.
+3.
+
+CLÁUSULA TERCEIRA – MODELOS DE EXECUÇÃO E GESTÃO CONTRATUAIS (art. 92,
+
+IV, VII e XVIII)
+3.1. O regime de execução contratual, os modelos de gestão e de execução, assim como os prazos e condições
+de conclusão, entrega, observação e recebimento do objeto constam no Termo de Referência, anexo a este
+Contrato.
+Página 43 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+3.2. A fiscalização do(s) contrato(s) firmado(s) a partir do presente contrato será realizada pela Diretora de
+Cultura e Turismo, na pessoa da Sra. Adriana Rocha de Souza
+3.3. A gestão do(s) contrato(s) firmado(s) a partir deste contrato será realizada pelo Sr. Secretário Municipal
+de Cultura e Turismo, Carlos Roberto Brigida Rogério ou a quem este indicar.
+3.4. O procedimento de fiscalização e gestão do(s) contrato(s) firmado licitada neste certame seguirá o
+disposto no Decreto Municipal nº 30/2.023.
+4.
+
+CLÁUSULA QUARTA – SUBCONTRATAÇÃO
+
+4.1. Não será admitida a subcontratação total ou parcial do seu objeto, a associação do contratado com
+outrem, a cessão ou transferência total ou parcial bem como a fusão, cisão ou incorporação.
+
+5.
+
+CLÁUSULA QUINTA - PREÇO
+
+5.1. O valor mensal da contratação é de R$ .......... (.....), perfazendo o valor total de R$ ....... (....).
+5.2. No valor acima estão incluídas todas as despesas ordinárias diretas e indiretas decorrentes da execução
+do objeto, inclusive tributos e/ou impostos, encargos sociais, trabalhistas, previdenciários, fiscais e
+comerciais incidentes, taxa de administração, frete, seguro e outros necessários ao cumprimento integral do
+objeto da contratação.
+5.3. O valor acima é meramente estimativo, de forma que os pagamentos devidos ao contratado dependerão
+dos quantitativos efetivamente fornecidos.
+6.
+
+CLÁUSULA SEXTA - PAGAMENTO (art. 92, V e VI)
+
+6.1. O pagamento será realizado em até 30 (trinta) dias, após a entrega da nota fiscal devidamente atestada
+na Secretaria Municipal Requisitante, por meio de depósito em conta corrente, NÃO sendo aceitos boletos
+e/ou Duplicatas.
+6.2. Não será admitida proposta com condição de pagamento diferente daquela definida no item anterior.
+6.3. As notas fiscais/faturas que apresentarem incorreções serão devolvidas a Contratada e seu vencimento
+ocorrerá 30 (trinta) dias após a data de sua apresentação válida.
+6.4. Em caso de atraso no pagamento por prazo superior a 30 (trinta) dias, a partir de então incidirá correção
+monetária, bem como juros moratórios à razão de 0,5% (meio por cento) ao mês, calculados proporcional ao
+tempo em relação ao atraso verificado, nos termos do artigo 74 da Lei estadual nº 6.544/89, bem como juros
+Página 44 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+moratórios, à razão de 0,5 % (meio por cento) ao mês, calculados "pro rata tempore" em relação ao atraso
+verificado (de acordo com o artigo 92, inciso V e XIV da Lei Federal nº 14.133/21).
+6.5. No caso de CONTRATADA em situação de recuperação judicial, deverá apresentar declaração,
+relatório ou documento equivalente de seu administrador judicial, ou se o administrador judicial for pessoa
+jurídica, do profissional responsável pela condução do processo, de que está cumprindo o plano de
+recuperação judicial;
+6.6. No caso de CONTRATADA em situação de recuperação extrajudicial, junto com os demais
+comprovantes, deverá apresentar comprovação documental de que está cumprindo as obrigações do plano
+de recuperação extrajudicial.
+6.7. As repactuações não interferem no direito das partes de solicitar, a qualquer momento, a manutenção do
+equilíbrio econômico dos contratos com base no disposto no art. 124, inciso II, alínea “d”, § 1º e 2º da Lei nº
+14.133, de 2021.
+7.
+
+CLÁUSULA SÉTIMA - OBRIGAÇÕES DO CONTRATANTE (art. 92, X, XI e XIV)
+
+7.1. São obrigações do Contratante:
+7.1.1. Exigir o cumprimento de todas as obrigações assumidas pelo Contratado, de acordo com o contrato
+e seus anexos;
+7.1.2. Receber o objeto no prazo e condições estabelecidas no Termo de Referência;
+7.1.3. Notificar o Contratado, por escrito, sobre vícios, defeitos ou incorreções verificadas no objeto
+fornecido, para que seja por ele substituído, reparado ou corrigido, no total ou em parte, às suas expensas;
+7.1.4. Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pelo Contratado;
+7.1.5. Comunicar a empresa para emissão de Nota Fiscal relativa à parcela incontroversa da execução do
+objeto, para efeito de liquidação e pagamento, quando houver controvérsia sobre a execução do objeto,
+quanto à dimensão, qualidade e quantidade, conforme o art. 143 da Lei nº 14.133, de 2021;
+7.1.6. Efetuar o pagamento ao Contratado do valor correspondente à execução do objeto, no prazo, forma e
+condições estabelecidos no presente Contrato e no Termo de Referência;
+7.1.7. Aplicar ao Contratado as sanções previstas na lei e neste Contrato;
+Página 45 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+7.1.8. Não praticar atos de ingerência na administração do contratado, tais como (art. 48 da Lei n.º
+14.133/2021):
+7.1.9. indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado;
+7.1.10. Explicitamente emitir decisão sobre todas as solicitações e reclamações relacionadas à execução do
+presente Contrato, ressalvados os requerimentos manifestamente impertinentes, meramente protelatórios ou
+de nenhum interesse para a boa execução do ajuste.
+7.1.11. Notificar os emitentes das garantias quanto ao início de processo administrativo para apuração de
+descumprimento de cláusulas contratuais (§4º, do art. 137, da Lei nº 14.133, de 2021).
+7.1.12. A Administração não responderá por quaisquer compromissos assumidos pelo Contratado com
+terceiros, ainda que vinculados à execução do contrato, bem como por qualquer dano causado a terceiros em
+decorrência de ato do Contratado, de seus empregados, prepostos ou subordinados.
+8.
+
+CLÁUSULA OITAVA - OBRIGAÇÕES DO CONTRATADO (art. 92, XIV, XVI e XVII)
+
+8.1. A CONTRATADA obriga-se a fornecer o objeto desta licitação, conforme especificações e condições
+estabelecidas neste Edital, em seus anexos e na proposta apresentada, prevalecendo, no caso de divergência,
+as especificações e condições estabelecidas no instrumento convocatório;
+8.2. Correrão por conta da CONTRATADA as despesas para efetivo atendimento ao objeto licitado, tais
+como embalagens, seguro, transporte, tributos, encargos trabalhistas e previdenciários e a entrega deverá
+ocorrer sem prejuízo dos serviços normais da Prefeitura de Bom Jesus dos Perdões/SP.
+8.3. O prazo para entrega dos itens será definido no instrumento contratual ou na ordem de fornecimento,
+podendo ocorrer de forma parcelada ou integral. A contratada deverá cumprir rigorosamente os prazos
+estabelecidos pela Administração.
+8.4. A entrega dos itens deverá ser realizada na sede da Secretaria de Cultura e Turismo do Município de
+Bom Jesus dos Perdões – SP, localizada na Rua Joaquim Rodrigues dos Santos, nº 165, Centro, CEP: 12955000, ou em outro local indicado formalmente pela Administração no momento da emissão da ordem de
+fornecimento.
+8.4.1. Eventual pedido de prorrogação deverá ser protocolado, antes do vencimento do prazo de entrega,
+devidamente justificados pela CONTRATADA, para ser submetido à apreciação superior.
+8.5. O objeto será recebido observando-se as seguintes condições:
+Página 46 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+a)
+
+Provisoriamente, para efeito de posterior verificação da conformidade do objeto com as
+
+especificações deste Edital, em até 5 (cinco) dias após a entrega dos bens;
+b)
+
+Definitivamente, após a verificação da qualidade do objeto e consequente aceitação, em até 05
+
+(cinco) dias após o recebimento provisório.
+8.6. Constatadas irregularidades no objeto entregue, a Prefeitura de Bom Jesus dos Perdões, sem prejuízo
+das penalidades cabíveis, poderá:
+a)
+
+Rejeitá-lo no todo ou em partes e não corresponder às especificações do ANEXO 01–Termo de
+
+Referência do Edital, determinando sua substituição/correção;
+b)
+
+Determinar sua complementação se houver diferença de quantidades ou de partes;
+
+c)
+
+As irregularidades deverão ser sanadas pela CONTRATADA, no prazo de até 05 (cinco) dias úteis
+
+da data de recebimento por ela da notificação por escrito, mantido o preço inicialmente ofertado.
+d)
+
+O recebimento não exime a CONTRATADA de sua responsabilidade, na forma da lei, pela
+
+qualidade, correção e segurança dos produtos entregues.
+8.7. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, de acordo com o Código de
+Defesa do Consumidor (Lei nº 8.078, de 1990), bem como por todo e qualquer dano causado à Administração
+ou terceiros, não reduzindo essa responsabilidade a fiscalização ou o acompanhamento da execução
+contratual pelo Contratante, que ficará autorizado a descontar dos pagamentos devidos ou da garantia, caso
+exigida no edital, o valor correspondente aos danos sofridos;
+8.8. Arcar com o ônus decorrente de eventual equívoco no dimensionamento dos quantitativos de sua
+proposta, inclusive quanto aos custos variáveis decorrentes de fatores futuros e incertos, devendo
+complementá-los, caso o previsto inicialmente em sua proposta não seja satisfatório para o atendimento do
+objeto da contratação, exceto quando ocorrer algum dos eventos arrolados no art. 124, II, d, da Lei nº 14.133,
+de 2021;
+8.9. Ao longo de toda execução do contrato, o contratado deverá cumprir a reserva de cargos prevista em lei
+para pessoa com deficiência, para reabilitado de Previdência Social ou para aprendiz, bem como a reserva
+de cargos previstas em outras normas específicas, conforme art. 116 da Lei 14.133/2021.
+Parágrafo único: Sempre que solicitado pela Administração, o contratado deverá comprovar o cumprimento
+da reserva de cargos a se refere o caput deste artigo, com a indicação dos empregados que preencherem as
+referidas vagas.
+Página 47 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+9.
+
+CLÁUSULA NONA – INFRAÇÕES E SANÇÕES ADMINISTRATIVA
+
+9.1. O cancelamento do contrato, poderá se dar por ato unilateral e escrito da Administração, quando:
+a) descumprir as condições do contrato;
+b) não receber a nota de empenho ou instrumento equivalente no prazo estabelecido pela Administração,
+sem justificativa aceitável;
+c) não aceitar reduzir o seu preço registrado, na hipótese deste se tornar superior àqueles praticados no
+mercado;
+d) sofrer alguma das sanções previstas neste Edital.
+Parágrafo único. O cancelamento do contrato nas hipóteses previstas nos itens a, b e d do item 9
+será formalizado por despacho do órgão gerenciador, assegurado o contraditório e a ampla defesa.
+
+9.2 DO IMPEDIMENTO DE LICITAR E CONTRATAR:
+9.2.1. Ficará impedida de licitar e contratar, nos termos do artigo 156, III da Lei 14.133/2021, pelo prazo de
+até 3 (três) anos, a pessoa física ou jurídica que praticar as seguintes infrações legais previstas no artigo 155:
+a) dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos
+serviços públicos ou ao interesse coletivo;
+b) dar causa à inexecução total do contrato;
+c) deixar de entregar a documentação exigida para o certame;
+d) não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+e) não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado
+dentro do prazo de validade de sua proposta;
+f) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+9.3. DAS MULTAS:
+Página 48 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+9.3.1. Multa de 30% (trinta por cento) sobre o valor da obrigação não cumprida; ou Pagamento
+correspondente à diferença de preço decorrente de nova licitação para o mesmo fim.
+9.3.2. O atraso injustificado na entrega dos materiais, sujeitará a contratada/detentora à multa de mora
+calculada sobre o valor da obrigação não cumprida, a partir do primeirodia útil seguinte ao término do prazo
+estipulado, na seguinte proporção:
+a) de 0,5% (meio por cento) ao dia, para atraso de até 15 (quinze) dias corridos;
+b) superados os 15 (quinze) dias corridos, a partir do 16º a multa será de 1% (um por cento) ao dia, limitado
+a 30 (trinta) dias corridos e aplicada em acréscimo à do subitem “a”.
+c) após 30 (trinta) dias corridos, fica caracterizada a inexecução total, aplicando-se o disposto no Item
+“9” cumulativamente a este.
+9.3.3. O pedido de prorrogação de prazo final da entrega dos materiais/objetos somente será apreciado se
+efetuado dentro dos prazos fixados no contrato ou instrumento equivalente.
+9.3.4. As multas referidas neste Edital não impedem a aplicação de outras sanções previstas na Lei nº
+14.133/2021.
+9.4. DA DECLARAÇÃO DE INIDONEIDADE PARA LICITAR E CONTRATAR:
+9.4.1. Será considerado inidôneo para licitar e contratar, nos termos do artigo 156, IV da Lei 14.133/2021,
+pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos, a pessoa física ou jurídica que praticar as
+infrações legais previstas no artigo 155, incisos VIII ao XII do mesmo diploma legal:
+a) apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante
+a licitação ou a execução do contrato;
+b) fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+c)
+
+Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+
+d) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+e)
+
+praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+
+9.4.2. A sanção estabelecida no item 9. será precedida de análise jurídica, considerando reincidências de
+faltas, sua natureza e gravidade, e observará as regras previstas do § 6º ao § 9º do Art.156 da Lei
+14.133/2021.
+9.4.3. O procedimento de penalização da adjudicatária se dará de acordo com o rito previsto no Decreto
+Municipal nº 30/2.023.
+9.4.4. Os atos previstos como infrações administrativas na Lei nº 14.133, de 2021, ou em outras leis de
+licitações e contratos da Administração Pública que também sejam tipificados como atos lesivos na Lei nº
+Página 49 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+12.846, de 2013, serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito
+procedimental e autoridade competente definidos na referida Lei (art. 159).
+9.4.5. A personalidade jurídica do Contratado poderá ser desconsiderada sempre que utilizada com abuso do
+direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos neste Contrato ou para
+provocar confusão patrimonial, e, nesse caso, todos os efeitos das sanções aplicadas à pessoa jurídica serão
+estendidos aos seus administradores e sócios com poderes de administração, à pessoa jurídica sucessora ou
+à empresa do mesmo ramo com relação de coligação ou controle, de fato ou de direito, com o Contratado,
+observados, em todos os casos, o contraditório, a ampla defesa e a obrigatoriedade de análise jurídica prévia
+(art. 160, da Lei nº 14.133, de 2021).
+10. CLÁUSULA DÉCIMA – DA EXTINÇÃO CONTRATUAL (art. 92, XIX)
+10.1. O contrato poderá ser extinto antes do prazo nele fixado, sem ônus para o contratante, quando esta
+não dispuser de créditos orçamentários para sua continuidade ou quando entender que o contrato não mais
+lhe oferece vantagem.
+10.2. A extinção nesta hipótese ocorrerá na próxima data de aniversário do contrato, desde que haja a
+notificação do contratado pelo contratante nesse sentido com pelo menos 01 (um) mês de antecedência desse
+dia.
+10.2.1. Caso a notificação da não-continuidade do contrato de que trata este subitem ocorra com menos de
+01(um) mês da data de aniversário, a extinção contratual ocorrerá após 01 (um) mês da data da comunicação
+11. CLÁUSULA DÉCIMA PRIMEIRA – ALTERAÇÕES
+11.1. Eventuais alterações contratuais reger-se-ão pela disciplina dos arts. 124 e seguintes da Lei nº 14.133,
+de 2021.
+11.2. As alterações contratuais deverão ser promovidas mediante celebração de termo aditivo, submetido à
+prévia aprovação da consultoria jurídica do contratante, salvo nos casos de justificada necessidade de
+antecipação de seus efeitos, hipótese em que a formalização do aditivo deverá ocorrer no prazo máximo de
+1 (um) mês (art. 132 da Lei nº 14.133, de 2021).
+
+Página 50 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+12. CLÁUSULA DÉCIMA SEGUNDA – DOTAÇÃO ORÇAMENTÁRIA (art. 92, VIII)
+12.1. As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados
+no Orçamento deste exercício, na dotação: 3.3.90.30.23.392.0012.2042.
+
+13. CLÁUSULA DÉCIMA TERCEIRA – DOS CASOS OMISSOS (art. 92, III)
+13.1. Os casos omissos serão decididos pelo contratante, segundo as disposições contidas na Lei nº 14.133,
+de 2021, e demais normas federais aplicáveis e, subsidiariamente, segundo as disposições contidas na Lei nº
+8.078, de 1990 – Código de Defesa do Consumidor – e normas e princípios gerais dos contratos.
+14. CLÁUSULA DÉCIMA QUARTA - DA GARANTIA
+14.1. Para garantir o cumprimento das obrigações contratuais, a CONTRATADA deverá depositar junto à
+Secretaria da Fazenda da PREFEITURA, na data da assinatura do presente Termo de Contrato, a importância
+de R$ XXXXX equivalente a 5% (cinco por cento) do valor total do presente instrumento nas modalidades
+previstas no artigo 96, § 1º, da Lei Federal n.º 14.133/21 e suas posteriores atualizações, a qual fará parte
+integrante deste contrato3.
+14.2. A não apresentação da caução na forma estipulada na cláusula anterior sem justificativa aceita pela
+PREFEITURA será considerada inadimplemento contratual e, portanto, sujeito às sanções administrativas
+prescritas em Lei.
+14.3. Se houver prorrogação do contrato, a CONTRATADA ficará obrigada a providenciar a renovação da
+garantia, de acordo com os termos e condições originariamente aprovados pela PREFEITURA.
+14.4. Os valores depositados somente serão liberados após o cumprimento definitivo das obrigações
+contratuais assumidas, sem prejuízo do disposto no Código Civil Brasileiro.
+15. CLÁUSULA DÉCIMA QUINTA – PUBLICAÇÃO
+15.1. Incumbirá ao contratante divulgar o presente instrumento no Portal Nacional de Contratações
+Públicas (PNCP), na forma prevista no art. 94 da Lei 14.133, de 2021, bem como no respectivo sítio oficial
+3
+
+Serão aceitas as modalidades de garantia previstas no art. 96 da Lei Federal nº 14.133/2021, desde que a instituição
+emissora ou garantidora esteja regularmente constituída e autorizada a operar no País, quando exigível, devendo tal
+condição ser devidamente comprovada mediante documentação idônea apresentada juntamente com a garantia.
+
+Página 51 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+na Internet, em atenção ao art. 8º, §2º, da Lei n. 12.527, de 2011, c/c art. 7º, §3º, inciso V, do Decreto n.
+7.724, de 2012.
+16. CLÁUSULA DÉCIMA SEXTA – FORO (art. 92, §1º)
+16.1. Fica eleito o Foro de Nazaré Paulista; para dirimir os litígios que decorrerem da execução deste Termo
+de Contrato que não puderem ser compostos pela conciliação, conforme art. 92, §1º, da Lei nº 14.133/21.
+Bom Jesus dos Perdões xx de xx de 2026
+
+PAULO AFONSO FERREIRA BUENO
+Prefeito Municipal
+
+CARLOS ROBERTO BRIGIDA ROGÉRIO
+Secretário Municipal de Cultura e Turismo
+
+CONTRATADA
+
+Página 52 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ANEXO V - TERMO DE CIÊNCIA E DE NOTIFICAÇÃO
+PREGÃO ELETRÔNICO Nº 54/2026
+PROCESSO Nº 2.301/2026
+EDITAL Nº 83/2026
+
+OBJETO: AQUISIÇÃO DE UNIFORMES, CALÇADOS E ACESSÓRIOS DESTINADOS AO
+CORPO MUSICAL E CORPO COREOGRÁFICO DO MUNICÍPIO DE BOM JESUS DOS
+PERDÕES – SP; em conformidade com o ANEXO I – TERMO DE REFERÊNCIA.
+CONTRATANTE: PREFEITURA DO MUNICÍPIO DE BOM JESUS DOS PERDÕES
+CONTRATADO:
+CONTRATO Nº (DE ORIGEM): XX
+Pelo presente TERMO, nós, abaixo identificados:
+1.
+
+Estamos CIENTES de que:
+
+a)
+
+o ajuste acima referido, seus aditamentos, bem como o acompanhamento de sua execução contratual,
+
+estarão sujeitos a análise e julgamento pelo Tribunal de Contas do Estado de São Paulo, cujo trâmite processual
+ocorrerá pelo sistema eletrônico;
+b)
+
+poderemos ter acesso ao processo, tendo vista e extraindo cópias das manifestações de interesse,
+
+Despachos e Decisões, mediante regular cadastramento no Sistema de Processo Eletrônico, em consonância
+com o estabelecido na Resolução nº 01/2011 do TCESP;
+c)
+
+além de disponíveis no processo eletrônico, todos os Despachos e Decisões que vierem a ser tomados,
+
+relativamente ao aludido processo, serão publicados no Diário Oficial Eletrônico do Tribunal de Contas do
+Estado de São Paulo (https://doe.tce.sp.gov.br/), em conformidade com o artigo 90 da Lei Complementar nº
+709, de 14 de janeiro de 1993, iniciando-se, a partir de então, a contagem dos prazos processuais, conforme
+regras do Código de Processo Civil;
+
+Página 53 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+d) as informações pessoais dos responsáveis pela contratante e interessados estão cadastradas no módulo
+eletrônico do “Cadastro Corporativo TCESP – CadTCESP”, nos termos previstos no Artigo 2º das Instruções
+nº 01/2020, conforme “Declaração(ões) de Atualização Cadastral” anexa (s);
+e) é de exclusiva responsabilidade do contratado manter seus dados sempre atualizados.
+2.
+
+Damo-nos por NOTIFICADOS para:
+
+a)
+
+O acompanhamento dos atos do processo até seu julgamento final e consequente publicação;
+
+b)
+
+Se for o caso e de nosso interesse, nos prazos e nas formas legais e regimentais, exercer o direito de
+
+defesa, interpor recursos e o que mais couber.
+Local e data: xxx de xxx de 2026.
+
+AUTORIDADE MÁXIMA DO ÓRGÃO/ ENTIDADE:
+Nome: PAULO AFONSO FERREIRA BUENO
+Cargo: PREFEITO MUNICIPAL
+CPF: ____________
+Assinatura: ______________________________________________________
+RESPONSÁVEIS PELA HOMOLOGAÇÃO DO CERTAME:
+Nome: PAULO AFONSO FERREIRA BUENO
+Cargo: PREFEITO MUNICIPAL
+CPF: _______________
+Assinatura: ______________________________________________________
+
+Página 54 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+RESPONSÁVEIS QUE ASSINARAM O AJUSTE:
+Pelo contratante:
+Nome: PAULO AFONSO FERREIRA BUENO
+Cargo: PREFEITO MUNICIPAL
+CPF: ___________
+Assinatura:___________________________________
+Pela contratada:
+Nome: _________________________________________________________
+Cargo:__________________________________________________________
+CPF: ____________________________
+Assinatura: ______________________________________________________
+
+ORDENADOR DE DESPESAS DA CONTRATANTE:
+Nome: PAULO AFONSO FERREIRA BUENO
+Cargo: PREFEITO MUNICIPAL
+CPF: _________________
+Assinatura: ______________________________________________________
+GESTOR(ES) DO CONTRATO;
+Nome: Carlos Roberto Brigida Rogério
+Cargo: Secretário Municipal de Cultura e Turismo
+CPF: ____________________________
+Assinatura: ______________________________________________________
+
+Página 55 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+DEMAIS RESPONSÁVEIS (*):
+Tipo de ato sob sua responsabilidade: Fiscal
+Nome: Adriana Rocha de Souza
+Cargo: Diretora de Cultura e Turismo
+CPF: ____________________________
+Assinatura: ______________________________________________________
+
+(*)O Termo de Ciência e de Notificação deve identificar as pessoas físicas que tenham concorrido para a
+prática do ato jurídico, na condição de ordenador da despesa; de partes contratantes; de responsáveis por
+ações de acompanhamento, monitoramento e avaliação; de responsáveis por processos licitatórios; de
+responsáveis por prestações de contas; de responsáveis com atribuições previstas em atos legais ou
+administrativos e de interessados relacionados a processos de competência deste Tribunal. Na hipótese de
+prestações de contas, caso o signatário do parecer conclusivo seja distinto daqueles já arrolados como
+subscritores do Termo de Ciência e de Notificação, será ele objeto de notificação específica.
+
+Página 56 de 57
+
+PREFEITURA MUNICIPAL DE BOM JESUS DOS PERDÕES
+Rua Dom Duarte Leopoldo, 83 – Centro Fone: 4012-1000.
+
+ANEXO - VI - DECLARAÇÃO DE DOCUMENTOS À DISPOSIÇÃO DO TCE-SP.
+PREGÃO ELETRÔNICO Nº 54/2026
+PROCESSO Nº 2.301/2026
+EDITAL Nº 83/2026
+OBJETO: AQUISIÇÃO DE UNIFORMES, CALÇADOS E ACESSÓRIOS DESTINADOS AO
+CORPO MUSICAL E CORPO COREOGRÁFICO DO MUNICÍPIO DE BOM JESUS DOS
+PERDÕES – SP; em conformidade com o ANEXO I – TERMO DE REFERÊNCIA.
+CRITÉRIO DE JULGAMENTO: MENOR PREÇO (LOTE ÚNICO).
+
+CONTRATANTE: __________________________CNPJ Nº: ___________________
+CONTRATADA: ___________________________CNPJ Nº: __________________
+CONTRATO N° (DE ORIGEM): ______________DATA DA ASSINATURA: ____________
+VIGÊNCIA: _______________OBJETO: _____________________VALOR (R$): _____________
+
+Declaro(amos), na qualidade de responsável(is) pela entidade supra epigrafada, sob as penas da Lei, que os
+demais documentos originais, atinentes à correspondente licitação, encontram-se no respectivo processo
+administrativo arquivado na origem à disposição do Tribunal de Contas do Estado de São Paulo, e serão
+remetidos quando requisitados.
+
+LOCAL e DATA:
+
+RESPONSÁVEL: (nome, cargo, e-mail e assinatura)
+
+Página 57 de 57

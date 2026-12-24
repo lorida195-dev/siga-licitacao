@@ -1,0 +1,274 @@
+Documento assinado digitalmente por VALDIR MACHADO DA SILVEIRA. Chave para verificação: JKGBsETsD4vKQX
+MUNICÍPIO DE FLORES DA CUNHA
+CNPJ: 87.843.819/0001-07
+Solicitação de Compra de
+Material/Serviços n° 2026/6330
+
+Centro de Custo:
+Usuário Solicitante:
+Usuário Tramitador:
+Entidade:
+
+500 - SECRETARIA DE OBRAS.***************
+MARINES TEREZINHA RUVIARO (Usuário: marines.ruviaro)
+MARINES TEREZINHA RUVIARO (Usuário: marines.ruviaro)
+Município de Flores da Cunha
+
+Data de Cadastro: 07/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+Rec. Cat. Desp.
+1
+
+339030390000000
+339030000000000
+
+Despesa
+
+Cód Total por Despesa
+
+MATERIAL P/ MANUT. DE
+VEICULOS
+MATERIAL DE CONSUMO
+
+55512
+
+R$2.548,80
+
+6043
+
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+1
+
+339030990100000
+339030000000000
+
+Mat.p/Manut.Maquinas e Equipam.
+MATERIAL DE CONSUMO
+
+55515
+6043
+
+R$897,20
+
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+
+Valores do tipo referência
+Item
+1
+
+Despesa
+55515
+
+2
+
+55515
+
+3
+
+55515
+
+4
+5
+
+55515
+55515
+
+6
+7
+8
+
+55512
+55512
+55512
+
+9
+10
+11
+
+55512
+55512
+55512
+
+12
+
+55512
+
+Produto
+5863 - CHAVETA P/VEÍCULO TIPO. COMPLEMENTO: CHAVETA PINO
+ESTABILIZADOR
+5157 - PEÇAS REVISÃO DE MÁQUINAS. COMPLEMENTO: PINO
+25X105"
+5863 - CHAVETA P/VEÍCULO TIPO. COMPLEMENTO: CHAVETA
+QUEDRA DEDO 1
+5966 - PINO TRAVA TIPO. COMPLEMENTO: alojamento da trava - 4
+4876 - PARAFUSO DIVERSOS TIPO. COMPLEMENTO: parafuso 5075 4
+5977 - PORCA MOD.. COMPLEMENTO: 4- porca
+5966 - PINO TRAVA TIPO. COMPLEMENTO: 4 - alojamento da trava
+4876 - PARAFUSO DIVERSOS TIPO. COMPLEMENTO: 4 parafuso allen
+8x20
+5977 - PORCA MOD.. COMPLEMENTO: 4 porca M8 SEXTRAVADO
+3993 - ARRUELA LISA 7/16" ZB.
+5157 - PEÇAS REVISÃO DE MÁQUINAS. COMPLEMENTO: 1 GARFO
+BRAÇO NIVELADOR
+4072 - SUPORTE P/VEÍCULO MOD.. COMPLEMENTO: 1 SUPORTE DA
+CAPA
+
+Totalizador do tipo referência
+
+Un. Medida
+PÇ
+
+Quantidade
+1,0000
+
+Val.Unitário
+39,0000
+
+Val.Total
+39,00
+
+PÇ
+
+1,0000
+
+32,0000
+
+32,00
+
+PÇ
+
+1,0000
+
+6,2000
+
+6,20
+
+PÇ
+PÇ
+
+4,0000
+4,0000
+
+29,0000
+176,0000
+
+116,00
+704,00
+
+PÇ
+PÇ
+PÇ
+
+4,0000
+4,0000
+4,0000
+
+34,0000
+28,0000
+1,2500
+
+136,00
+112,00
+5,00
+
+PÇ
+PÇ
+PÇ
+
+4,0000
+4,0000
+1,0000
+
+0,2000
+0,2500
+1.116,0000
+
+0,80
+1,00
+1.116,00
+
+PÇ
+
+1,0000
+
+1.178,0000
+
+1.178,00
+
+33,0000
+
+2.639,9000
+
+3.446,00
+
+Complemento e Assinaturas
+Descrição Referente à aquisição de peças a ser realizado no trator agrale 50754, NP 30411 lotado na Secretaria de Obras e Serviços Públicos. Processo de
+dispensa de licitação em conformidade com o art. 75, § 7º da Lei 14.133/2021. Secretaria de Obras e Serviços Públicos.
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 08/12/2026, Hora da emissão 10:09:30
+
+Emitido por MARINES TEREZINHA RUVIARO
+Página 1 de 1
+
+Verificação de assinaturas digitais
+Chave para verificação:
+
+JKGBsETsD4vKQX
+Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
+
+VALDIR MACHADO DA SILVEIRA (CPF/CNPJ: ***.***.830-91) em 08/12/2026 11:44:17
+Certificado ICP Brasil: Não
+Assinado
+
+Para verificar a validade das assinaturas, leia o Qrcode com um aplicativo do seu celular ou acesse a Central de Verificação
+por meio do link abaixo:
+https://pmfloresdacunha.multi24h.com.br/multi24/sistemas/multi24/app/ged/verificacao/JKGBsETsD4vKQX
+
+Powered by TCPDF (www.tcpdf.org)

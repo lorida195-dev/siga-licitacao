@@ -1,0 +1,165 @@
+Documento assinado digitalmente por VALDIR MACHADO DA SILVEIRA. Chave para verificação: jkmuyLSoXcK7ga
+MUNICÍPIO DE FLORES DA CUNHA
+CNPJ: 87.843.819/0001-07
+Solicitação de Compra de
+Material/Serviços n° 2026/6332
+
+Centro de Custo:
+Usuário Solicitante:
+Usuário Tramitador:
+Entidade:
+
+500 - SECRETARIA DE OBRAS.***************
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+PAULO ROBERTO DA SILVEIRA ALMEIDA (Usuário: paulo.almeida)
+Município de Flores da Cunha
+
+Data de Cadastro: 08/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+2026
+
+11
+
+2
+
+15
+
+451
+
+5152
+
+2413
+
+Rec. Cat. Desp.
+1
+
+339030990100000
+339030000000000
+
+Despesa
+
+Cód Total por Despesa
+
+Mat.p/Manut.Maquinas e Equipam.
+MATERIAL DE CONSUMO
+
+55515
+6043
+
+R$3.964,00
+
+Projeto: Manter as Atividades dos Serviços de Infraestrutura
+Órgão: 11 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
+Fonte de Recurso: Recurso Livre
+
+Valores do tipo referência
+Item
+1
+2
+3
+4
+5
+
+Despesa
+55515
+55515
+55515
+55515
+55515
+
+6
+
+55515
+
+Produto
+3971 - LÂMINA 10 FUROS D 6.. COMPLEMENTO: laminas 10 furos 3/4
+3971 - LÂMINA 10 FUROS D 6.. COMPLEMENTO: lamina 06 furos 3/4
+3970 - CANTO LÁMINA D6 LADO DIREITO.
+3910 - CANTO LAMINA D6 LADO ESQUERDO.
+6655 - PARAFUSO DIVERSOS P/MÁQUINA TIPO. COMPLEMENTO:
+Parafuso 3/4 x 2 .3/4
+5977 - PORCA MOD.. COMPLEMENTO: porca 3/4
+
+Totalizador do tipo referência
+
+Un. Medida
+PÇ
+PÇ
+PÇ
+PÇ
+PÇ
+PÇ
+
+Quantidade
+1,0000
+2,0000
+1,0000
+1,0000
+32,0000
+
+Val.Unitário
+1.140,0000
+690,0000
+530,0000
+530,0000
+9,0000
+
+Val.Total
+1.140,00
+1.380,00
+530,00
+530,00
+288,00
+
+32,0000
+
+3,0000
+
+96,00
+
+69,0000
+
+2.902,0000
+
+3.964,00
+
+Complemento e Assinaturas
+Descrição Referente à aquisição de peças para o Trator de \esteiras Komatsu , NP30904, lotado na Secretaria de Obras e Serviços Públicos. Processo de
+dispensa de licitação em conformidade com o art. 75, § 7º da Lei 14.133/2021. Secretaria de Obras e Serviços Públicos.
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 08/12/2026, Hora da emissão 08:36:12
+
+Emitido por PAULO ROBERTO DA SILVEIRA
+ALMEIDA
+Página 1 de 1
+
+Verificação de assinaturas digitais
+Chave para verificação:
+
+jkmuyLSoXcK7ga
+Este documento foi assinado digitalmente pelos seguintes signatários nas datas indicadas:
+
+VALDIR MACHADO DA SILVEIRA (CPF/CNPJ: ***.***.830-91) em 08/12/2026 11:44:21
+Certificado ICP Brasil: Não
+Assinado
+
+Para verificar a validade das assinaturas, leia o Qrcode com um aplicativo do seu celular ou acesse a Central de Verificação
+por meio do link abaixo:
+https://pmfloresdacunha.multi24h.com.br/multi24/sistemas/multi24/app/ged/verificacao/jkmuyLSoXcK7ga
+
+Powered by TCPDF (www.tcpdf.org)

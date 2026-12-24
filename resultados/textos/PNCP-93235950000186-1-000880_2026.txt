@@ -1,0 +1,3460 @@
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+EDITAL DE PREGÃO ELETRÔNICO Nº 025/2026
+PROCESSO ADMINISTRATIVO 2167/2026
+REGISTRO DE PREÇOS
+O MUNICÍPIO DE PARECI NOVO, TORNA PÚBLICO, PARA CONHECIMENTO DOS
+INTERESSADOS, QUE REALIZARÁ LICITAÇÃO NA MODALIDADE PREGÃO, NA
+FORMA ELETRÔNICA - ATA DE REGISTRO DE PREÇOS, NOS TERMOS DA LEI
+Nº 14.133/2021, DOS DECRETOS MUNICIPAIS Nº 2.165/2023 E 2.303/2024, E DAS
+EXIGÊNCIAS ESTABELECIDAS NESTE EDITAL.
+Data da sessão: 07/01/2027
+Horário: 09:01 HORAS
+Local: Portal de Compras Públicas - www.portaldecompraspublicas.com.br
+Critério de Julgamento: Menor Preço por Lote
+Modo de disputa: Aberto
+Impugnações e Esclarecimentos até às 23:59 horas do dia 04/01/2027.
+A sessão virtual do Pregão Eletrônico será realizada no seguinte endereço:
+www.portaldecompraspublicas.com.br no dia 07 de JANEIRO de 2027, podendo
+as propostas e os documentos serem enviados até às 09h00min, sendo que todas as
+referências de tempo observam o horário de Brasília.
+Ocorrendo decretação de feriado ou outro fato superveniente que impeça a realização
+desta licitação na data acima mencionada, o evento será automaticamente transferido
+para o primeiro dia útil subsequente, no mesmo horário, independente de nova
+comunicação.
+1. DO OBJETO
+1.1. É objeto deste pregão, o Registro de Preços para aquisição parcelada de
+materiais de construção para a manutenção preventiva e corretiva dos prédios e
+espaços públicos sob responsabilidade do Município de Pareci Novo/RS,
+conforme descritos no Termo de Referência Anexo I.
+1.1.1. As quantidades são máximas, podendo, no entanto, a Administração não fazer
+uso da totalidade
+1.1.2. Os itens e valores estimados para esta contratação são os dispostos no Termo
+de Referência anexo I deste Edital.
+1.2. A licitante será responsável pelos encargos sociais, taxas, impostos e quaisquer
+outros tributos e/ou despesas que incidirem sobre o serviço, como também em
+qualquer responsabilidade no tocante a vínculo empregatício ou obrigações
+previdenciárias, referentes ao pessoal utilizado nos serviços, inclusive no caso de
+reclamações trabalhistas, ações de responsabilidade civil e penal decorrentes dos
+serviços de qualquer tipo de demanda.
+1.3. A ata de registro de preços não poderá ser terceirizada.
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+1.4. A licitante deverá prestar todos os esclarecimentos que forem solicitados pela
+Administração e cujas reclamações se obriga a atender prontamente.
+1.5. A licitante se obriga a manter, durante toda a execução da Ata de Registro de
+Preços, em compatibilidade com as obrigações por ela assumidas, as condições
+básicas de habilitação e qualificação exigidas nesta licitação.
+1.6. A licitante será responsável por quaisquer danos materiais e/ou pessoais
+causados ao CONTRATANTE, ou a terceiros, provocados por seus funcionários, ainda
+que por omissão involuntária, devendo ser adotadas, dentro de 48 horas, as
+providências necessárias para o ressarcimento.
+2. DOS RECURSOS ORÇAMENTÁRIOS
+2.1. As despesas decorrentes do objeto deste pregão correrão à conta dos recursos
+consignados no orçamento vigente:
+Órgão: 2 - PREFEITO MUNICIPAL
+Unidade: 1 - GABINETE DO PREFEITO MUNICIPAL
+04.122.0101.2068.0000 - MANUTENÇÃO DO GABINETE DO PREFEITO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 11
+06.181.0122.0000 – PROGRAMA VIDEO MONITORAMENTO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 528
+14.243.0122.2031.0000 – MANUTENÇÃO DO CONSELHO TUTELAR
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 34
+14.182.0122.2032.0000 – MANUTENÇÃO DA DEFESA CIVIL MUNICIPAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 382
+Órgão: 3 - SECRETARIA MUNICIPAL DA ADMINISTRAÇÃO
+Unidade: 1 - SECRETARIA MUNICIPAL DA ADMINISTRAÇÃO
+04.122.0123.2064.0000 - MANUTENÇÃO DO CENTRO ADMINISTRATIVO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 80
+Órgão: 5 - SECRETARIA MUNICIPAL DA EDUCAÇÃO
+Unidade: 1 - SECRETARIA MUNICIPAL DA EDUCAÇÃO
+12.361.0106.2062.0000 - MANUTENÇÃO DA SECRETARIA DA EDUCAÇÃO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 126
+12.361.0125.2037.0000 - MANUT. EDUCAÇÃO BÁSICA C/ SALÁRIO EDUCAÇÃO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 153 E 155
+Unidade: 3 - MANUTENÇÃO DESENVOLVIMENTO DO ENSINO
+12.361.0108.2035.0000 - MANUTENÇÃO DESPESAS DO M.D.E.
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 9010
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 9040
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 205
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 1501
+12.365.0109.2033.0000 – MANUTENÇÃO DA EDUCAÇÃO INFANTIL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 216
+Órgão: 6 - SECRETARIA MUNICIPAL DA SAÚDE E ASSIST. SOCIAL
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+Unidade: 1 - FUNDO MUNICIPAL DA SAÚDE
+10.301.0110.2059.0000 - MANUTENÇÃO SEC. MUNC. SAÚDE E AÇÃO SOCIAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 230
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 9140
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 8153
+10.304.0128.1008.0000 – PROGRAMA COMPONENTE VIGILÂNCIA SANITÁRIA
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 293
+10.301.0128.1023.0000 - PROG. INCENTIVO ATENÇÃO PRIMÁRIA SAÚDE (PIAPS)
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 262
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 656
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 3039
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 8305
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 850
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 857
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 859
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 248
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 660
+Unidade: 2 - FUNDO MUNICIPAL DA ASSISTÊNCIA SOCIAL
+08.244.0111.2058.0000 - MANUTENÇÃO ATIVIDADES ASSISTÊNCIA SOCIAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 344
+08.244.0130.1011.0000 - PROG. C.R.A.S.- CENTRO REF. ASSIST. SOCIAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 367
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 6210
+08.244.0130.1013.0000 - PROGRAMA IGD BOLSA FAMÍLIA
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 356
+Órgão: 7 - SECRETARIA MUNIC. DE AGRICULTURA E MEIO AMBIENTE
+Unidade: 1 - SEC. MUN. DE AGRICULTURA E MEIO AMBIENTE
+20.608.0112.2057.0000 - MANUTENÇÃO SEC. MUNC. AGRIC. MEIO AMBIENTE
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 402
+Órgão: 8 - SECRETARIA MUNIC. DE OBRAS E VIAÇÃO
+Unidade: 1 - SECRETARIA MUNICIPAL DE OBRAS E VIAÇÃO
+20.608.0112.2057.0000 - MANUTENÇÃO SEC. MUNC. AGRIC. MEIO AMBIENTE
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 460
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 788
+20.751.0134.2054.0000 – MANUTENÇÃO DA ILUMINAÇÃO PÚBLICA
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 449
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 788
+17.544.0114.2049.000 – MANUTENÇÃO REDE AGUA MUNICIPAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 505
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 508
+26.782.0135.1200.0000 – CONSTRUÇÃO E REFORMA DO PARQUE DE MÁQUINAS
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 903
+Órgão: 9 - SECRETARIA MUNICIPAL DE PLANEJAMENTO
+Unidade: 1 - SECRETARIA MUNICIPAL DE PLANEJAMENTO
+16.482.0115.1064.000 – IMPLANTAÇÃO DE NÚCLEO HABITACIONAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 392
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+Órgão: 11 - SECRETARIA MUNICIPAL IND. COM. E TURISMO
+Unidade: 1 - SECRETARIA MUNICIPAL IND. COM. E TURISMO
+27.812.0117.2018.0000 - MANUT. SECRET. MUNIC. IND. COM. E TURISMO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 567
+Órgão: 12 - SECRETARIA MUNICIPAL DA CULTURA E DESPORTO
+Unidade: 1 - SECRETARIA MUNICIPAL DA CULTURA E DESPORTO
+13.392.0118.2050.0000 - MANUT. SECRET. MUNIC. CULTURA E DESPORTO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 629
+3. DA PARTICIPAÇÃO NO PREGÃO
+3.1. Poderão participar deste Pregão interessados cujo ramo de atividade seja
+compatível com o objeto desta licitação, e que estejam com Credenciamento
+regular no PORTAL DE COMPRAS PÚBLICAS.
+3.2. Será concedido tratamento favorecido para as microempresas e empresas de
+pequeno porte, para as sociedades cooperativas mencionadas no artigo 34 da Lei nº
+11.488/2007, para o microempreendedor individual - MEI, nos limites previstos da Lei
+Complementar nº 123/2006 e no artigo 4º da Lei Federal nº 14.133/2021.
+3.2.1. Os itens do LOTE 7 (aço e arames para estrutura) são de participação exclusiva
+de microempresas, empresas de pequeno porte e microempreendedores individuais,
+nos termos do art. 48, inciso I, da Lei Complementar nº 123/2006. Os demais lotes são
+de participação ampla.
+3.3. Não poderão participar desta licitação os interessados:
+3.3.1. Proibidos de participar de licitações e celebrar contratos administrativos, na
+forma da legislação vigente;
+3.3.2. Que não atendam às condições deste Edital e seu(s) anexo(s);
+3.3.3. Estrangeiros que não tenham representação legal no Brasil com poderes
+expressos para receber citação e responder administrativa ou judicialmente;
+3.3.4. Que se enquadrem nas vedações previstas nos artigos 9º e 14º da Lei Federal
+nº 14.133/2021;
+3.3.5. Que estejam sob falência, concurso de credores, concordata ou em processo de
+dissolução ou liquidação;
+3.3.6. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa
+condição (Acórdão nº 746/2014-TCU-Plenário).
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+3.4. A pessoa jurídica poderá participar da licitação em consórcio, observadas as
+regras do art. 15 da Lei Federal nº 14.133/2021.
+3.5. Como condição para participação no Pregão, a licitante assinalará “sim” ou “não”
+em campo próprio do sistema eletrônico, relativo às seguintes declarações:
+3.5.1. Que cumpre os requisitos estabelecidos no artigo 3° da Lei Complementar nº
+123/2006, estando apta a usufruir do tratamento favorecido estabelecido em seus arts.
+42 a 49 e que não celebrou contratos com a Administração Pública cujos valores
+extrapolam a receita bruta máxima admitida para fins de enquadramento como
+empresa de pequeno porte;
+3.5.1.1 Nos itens em que a participação não for exclusiva para microempresas e
+empresas de pequeno porte, a assinalação do campo “não” apenas produzirá o efeito
+de o licitante não ter direito ao tratamento favorecido previsto na Lei Complementar nº
+123/2006, mesmo que microempresa, empresa de pequeno porte.
+3.5.2. Que está ciente e concorda com as condições contidas no Edital e seus anexos,
+bem como, que cumpre os requisitos para a habilitação definidos no Edital;
+3.5.3. Que inexistem fatos impeditivos para sua habilitação no certame, ciente da
+obrigatoriedade de declarar ocorrências posteriores;
+3.5.4. Que não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre
+e não emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de
+aprendiz, nos termos do artigo 7°, XXXIII, da Constituição Federal de 1998;
+3.5.5. Que a proposta econômica compreende a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos
+termos de ajustamento de conduta vigentes na data de entrega das propostas.
+3.5.6. Que não possui, em sua cadeia produtiva, empregados executando trabalho
+degradante ou forçado, observando o disposto nos incisos III e IV do art. 1º e no inciso
+III do art. 5º da Constituição Federal;
+3.5.7. Que cumpre com a reserva de cargos prevista em lei para pessoa com
+deficiência ou para reabilitado da Previdência Social e que atendam às regras de
+acessibilidade previstas na legislação, conforme disposto no art. 93 da Lei nº
+8.213/1991.
+3.6. A declaração falsa relativa ao cumprimento de qualquer condição sujeitará o
+licitante às sanções previstas em lei e neste Edital.
+4. DO CREDENCIAMENTO
+4.1. O Pregão é o nível básico do registro cadastral no PORTAL DE COMPRAS
+PÚBLICAS que permite a participação dos interessados na modalidade LICITATÓRIA
+PREGÃO, em sua FORMA ELETRÔNICA.
+4.2. O cadastro deverá ser feito no Portal de Compras Públicas, no sítio
+www.portaldecompraspublicas.com.br
+4.3. O credenciamento junto ao provedor do sistema implica a responsabilidade do
+licitante ou de seu representante legal e a presunção de sua capacidade técnica para
+realização das transações inerentes a esta licitação.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+4.4. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas
+em seu nome, assume como firmes e verdadeiras suas propostas e seus lances,
+inclusive os atos praticados diretamente ou por seu representante, excluída a
+responsabilidade do provedor do sistema ou do órgão ou entidade promotora da
+licitação por eventuais danos decorrentes de uso indevido das credenciais de acesso,
+ainda que por terceiros.
+4.5. É de responsabilidade do cadastrado conferir a exatidão dos seus dados
+cadastrais no PORTAL DE COMPRAS PÚBLICAS e mantê-los atualizados junto aos
+órgãos responsáveis pela informação, devendo proceder, imediatamente, à correção
+ou à alteração dos registros tão logo identifique incorreção ou aqueles se tornem
+desatualizados.
+4.6. A não observância do disposto no subitem anterior poderá ensejar
+desclassificação no momento da habilitação.
+4.7. Acompanhar as operações no sistema eletrônico durante o processo licitatório e
+responsabilizar-se pelo ônus decorrente da perda de negócios diante da inobservância
+de mensagens emitidas pelo sistema ou de sua desconexão.
+4.8. Comunicar imediatamente ao provedor do sistema qualquer acontecimento que
+possa comprometer o sigilo ou a inviabilidade do uso da senha, para imediato bloqueio
+de acesso.
+
+5. DO ENVIO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+5.1. As propostas e os documentos de habilitação deverão ser enviados
+exclusivamente por meio do sistema eletrônico, observando os itens 6 e 9.
+5.2. O envio da proposta, acompanhada dos documentos de habilitação exigidos neste
+Edital, ocorrerá por meio de chave de acesso e senha.
+5.3. As Microempresas e Empresas de Pequeno Porte deverão encaminhar a
+documentação de habilitação, ainda que haja alguma restrição de regularidade fiscal e
+trabalhista, nos termos do art. 43, § 1º da Lei Complementar nº 123/2006.
+5.4. Não será estabelecida, nesta etapa do certame, ordem de classificação entre as
+propostas apresentadas, o que somente ocorrerá após a realização dos
+procedimentos de negociação e julgamento da proposta.
+5.5. Os documentos exigidos para habilitação deverão ser enviados por meio do
+sistema, em formato digital, no prazo de 02 (DUAS) HORAS, contado da solicitação
+do pregoeiro.
+5.6. Será exigida a apresentação dos documentos de habilitação apenas do
+licitante vencedor, em momento posterior ao julgamento das propostas.
+
+6. DA PROPOSTA
+6.1.
+Os licitantes deverão registrar suas propostas no sistema eletrônico,
+observando os termos constantes do Anexo I - Termo de Referência, incluindo com a
+indicação do valor unitário indicado em moeda nacional, onde deverão estar incluídas
+quaisquer vantagens, abatimentos, impostos, taxas e contribuições sociais, obrigações
+trabalhistas, previdenciárias, fiscais e comerciais, que eventualmente incidam sobre a
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+operação ou, ainda, despesas com transporte ou terceiros, que correrão por conta da
+licitante vencedora.
+6.2.
+A proposta de preços deverá ser formulada e enviada em formulário específico,
+exclusivamente por meio do Sistema Eletrônico, conforme Anexo II.
+6.3.
+A não inserção da PROPOSTA no sistema eletrônico contendo as
+ESPECIFICAÇÕES em conformidade com o solicitado no Termo de Referência do
+Anexo I, seu respectivo VALOR, implicará na DESCLASSIFICAÇÃO da licitante
+proponente face à ausência de informação suficiente para análise de aceitabilidade e
+classificação da proposta;
+6.4. Será cancelado o lote que mesmo após a etapa de lances, apresentar valor
+superior ao estimado para a contratação, aplicando-se inclusive os preços máximos e
+referenciais para cada item, ainda que o critério de julgamento seja o de menor preço
+por lote.
+6.5. O licitante não poderá deixar de cotar os preços de nenhum item, dentro de cada
+lote, sendo passível de desclassificação no LOTE.
+6.6. Poderão ser admitidos, pelo pregoeiro, erros de natureza formais, desde que não
+comprometam o interesse público e da Administração.
+6.7. O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar
+da data de sua apresentação.
+7. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E
+FORMULAÇÃO DE LANCES
+7.1. A abertura da presente licitação dar-se-á em sessão pública, por meio de sistema
+eletrônico, na data, horário e local indicados neste Edital.
+7.2. O Pregoeiro verificará as propostas apresentadas, desclassificando, desde logo,
+aquelas que não estejam em conformidade com os requisitos estabelecidos neste
+Edital, contenham vícios insanáveis ou não apresentem as especificações técnicas
+exigidas no Termo de Referência, conforme art. 59 da Lei Federal nº 14.133/2021.
+7.2.1 A desclassificação será sempre fundamentada e registrada no sistema, com
+acompanhamento em tempo real por todos os participantes.
+7.2.2 A não desclassificação da proposta não impede o seu julgamento definitivo em
+sentido contrário, levado a efeito na fase de aceitação.
+7.3. O sistema ordenará automaticamente as propostas classificadas, sendo que
+somente estas participarão da fase de lances.
+7.4. O sistema disponibilizará campo próprio para troca de mensagens entre o
+Pregoeiro e os licitantes.
+7.5. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances
+exclusivamente por meio do sistema eletrônico, sendo imediatamente informados do
+seu recebimento e do valor consignado no registro.
+7.6. O lance deverá ser ofertado de acordo com o tipo de licitação indicada no
+preâmbulo deste Edital.
+7.7. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado
+para abertura da sessão e as regras estabelecidas no Edital.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+7.8. O licitante somente poderá oferecer lance de valor inferior ao último por ele
+ofertado e registrado pelo sistema.
+7.9. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que
+incidirá tanto em relação aos lances intermediários quanto em relação à proposta que
+cobrir a melhor oferta deverá ser de R$ 5,00 (cinco) reais.
+7.10. Será adotado para o envio de lances na licitação o modo de disputa aberto, em
+que os licitantes apresentarão lances públicos e sucessivos, com prorrogações. A
+etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos
+dois minutos do período de duração da sessão pública.
+7.11. A prorrogação automática da etapa de lances, de que trata o item anterior, será
+de dois minutos e ocorrerá sucessivamente sempre que houver lances enviados neste
+período de prorrogação, inclusive no caso de lances intermediários.
+7.12. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente.
+7.13. Encerrada a fase competitiva sem que haja a prorrogação automática pelo
+sistema, poderá o Pregoeiro, assessorado pela equipe de apoio, justificadamente,
+admitir o reinício da sessão pública de lances, em prol da consecução do melhor
+preço.
+7.14. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele
+que for recebido e registrado primeiro.
+7.15. No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do
+Pregão, o sistema eletrônico poderá permanecer acessível aos licitantes para a
+recepção dos lances.
+7.16. Durante o transcurso da sessão pública, os licitantes serão informados, em
+tempo real, do valor do menor lance registrado, vedada a identificação do licitante.
+7.17. Quando a desconexão do sistema eletrônico para o Pregoeiro persistir por tempo
+superior a 10 (dez) minutos, a sessão pública será suspensa e terá reinício somente
+após comunicação expressa do pregoeiro aos participantes do certame, publicada no
+http://www.portaldecompraspublicas.com.br, quando serão divulgadas data e hora
+para a sua reabertura. E será reiniciada somente após decorridas vinte e quatro horas
+da comunicação do fato pelo Pregoeiro aos participantes, no sítio eletrônico utilizado
+para divulgação.
+7.18. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+7.19. Em relação a itens não exclusivos para participação de microempresas e
+empresas de pequeno porte, uma vez encerrada a etapa de lances, será efetivada a
+verificação automática, junto à Receita Federal, do porte da entidade empresarial. O
+sistema identifica em coluna própria as microempresas e empresas de pequeno porte
+participantes, procedendo à comparação com os valores da primeira colocada, se esta
+for empresa de maior porte, assim como das demais classificadas, para o fim de
+aplicar-se o disposto nos arts. 44 e 45 da LC nº 123/2006, regulamentada pelo
+Decreto nº 8.538/2015.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+7.20. Nessas condições, as propostas de microempresas e empresas de pequeno
+porte que se encontrarem na faixa de até 5% (cinco por cento) acima da melhor
+proposta ou melhor lance serão consideradas empatadas com a primeira colocada.
+7.21. A mais bem classificada nos termos do item anterior terá o direito de encaminhar
+uma última oferta para desempate, obrigatoriamente em valor inferior ao da primeira
+colocada, no prazo de 05 (cinco) minutos controlados pelo sistema, contados após a
+comunicação automática para tanto.
+7.22. Caso a microempresa ou a empresa de pequeno porte melhor classificada
+desista ou não se manifeste no prazo estabelecido, serão convocadas as demais
+licitantes microempresa e empresa de pequeno porte que se encontrem naquele
+intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício do
+mesmo direito, no prazo estabelecido no subitem anterior.
+7.23. No caso de equivalência dos valores apresentados pelas microempresas e
+empresas de pequeno porte que se encontrem nos intervalos estabelecidos nos
+subitens anteriores, será realizado sorteio entre elas para que se identifique aquela
+que primeiro poderá apresentar melhor oferta.
+7.24. Quando houver propostas beneficiadas com as margens de preferência em
+relação ao produto estrangeiro, o critério de desempate será aplicado exclusivamente
+entre as propostas que fizerem jus às margens de preferência, conforme regulamento.
+7.25. A ordem de apresentação pelos licitantes é utilizada como um dos critérios de
+classificação, de maneira que só poderá haver empate entre propostas iguais (não
+seguidas de lances), ou entre lances finais da fase fechada do modo de disputa aberto
+e fechado.
+7.26. Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes
+critérios de desempate, nesta ordem:
+7.26.1. Disputa final, hipótese em que os licitantes empatados poderão apresentar
+nova proposta em ato contínuo à classificação;
+7.26.2. avaliação do desempenho contratual prévio dos licitantes, para a qual serão
+ser utilizados registros cadastrais para efeito de atesto de cumprimento de obrigações
+decorrentes de outras contratações;
+7.26.3. desenvolvimento pelo licitante de ações de equidade entre homens e
+mulheres no ambiente de trabalho, conforme regulamento;
+7.26.4. desenvolvimento pelo licitante de programa de integridade, conforme
+orientações dos órgãos de controle.
+7.27. Persistindo o empate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+7.27.1. empresas estabelecidas no território do Estado do Rio Grande do Sul;
+7.27.2. empresas brasileiras;
+7.27.3. empresas que invistam em pesquisa e no desenvolvimento de tecnologia no
+País;
+7.27.4. empresas que comprovem a prática de mitigação, nos termos da Lei nº
+12.187/2009.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+7.28. Encerrada a etapa de envio de lances da sessão pública, o Pregoeiro deverá
+encaminhar, pelo sistema eletrônico, contraproposta ao licitante que tenha
+apresentado o melhor preço, para que seja obtida melhor proposta, vedada a
+negociação em condições diferentes das previstas neste Edital.
+7.28.1. A negociação será realizada por meio do sistema, podendo ser acompanhada
+pelos demais licitantes.
+8. DA ACEITABILIDADE E JULGAMENTO DA PROPOSTA VENCEDORA
+8.1. Encerrada a etapa de negociação, o Pregoeiro solicitará ao licitante mais bem
+classificado em cada lote, que, no prazo de 02 horas, envie a proposta adequada ao
+último lance ofertado após a negociação realizada.
+8.2. O Pregoeiro examinará a proposta classificada em primeiro lugar quanto à
+adequação ao objeto e à compatibilidade do preço em relação ao máximo estipulado
+para contratação neste Edital e em seus anexos.
+8.3. Será desclassificada a proposta que contiver vício insanável, que não obedecer às
+especificações técnicas pormenorizadas no edital ou apresentarem desconformidade
+com exigências do ato convocatório.
+8.4. Será desclassificada a proposta ou o lance vencedor, que apresentar preço final
+superior ao preço máximo fixado, ou não tiverem sua exequibilidade demonstrada,
+quando exigido pela Administração.
+8.5. O Pregoeiro poderá convocar o licitante para enviar documento digital
+complementar, por meio de funcionalidade disponível no sistema, sob pena de não
+aceitação da proposta.
+8.6. Se a proposta ou lance vencedor for desclassificado, o Pregoeiro examinará a
+proposta ou lance subsequente, e, assim sucessivamente, na ordem de classificação.
+8.6.1. Nas hipóteses em que o Pregoeiro não aceitar a proposta e passar à
+subsequente, poderá negociar com o licitante para que seja obtido preço melhor.
+8.6.2. A negociação será realizada por meio do sistema, podendo ser acompanhada
+pelos demais licitantes.
+8.7. Nos itens não exclusivos para a participação de microempresas e empresas de
+pequeno porte, sempre que a proposta não for aceita, e antes de o Pregoeiro passar à
+subsequente, haverá nova verificação, pelo sistema, da eventual ocorrência do
+empate ficto, previsto nos artigos 44 e 45 da LC nº 123/ 2006, seguindo-se a disciplina
+antes estabelecida, se for o caso.
+8.8. Havendo necessidade, o Pregoeiro suspenderá a sessão, informando no “chat” a
+nova data e horário para a sua continuidade.
+8.9. Encerrada a análise quanto à aceitação da proposta, o Pregoeiro verificará a
+habilitação do licitante, observado o disposto neste Edital.
+8.10. No âmbito do procedimento disciplinado pelo Decreto nº 2.303/23, a
+adjudicação importa o registro, na ata, para cadastro reserva, de todos os licitantes
+classificados que aceitarem cotar os bens ou serviços em preços iguais aos do
+licitante vencedor.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+9. DA HABILITAÇÃO
+9.1. Os licitantes deverão encaminhar, nos termos deste Edital, a documentação
+relacionada nos itens a seguir, para fins de habilitação:
+
+9.1.1. HABILITAÇÃO JURÍDICA
+a) cópia do registro comercial, no caso de empresa individual;
+a) cópia do ato constitutivo, estatuto ou contrato social em vigor, devidamente
+registrado, em se tratando de sociedades comerciais, e, no caso de sociedade por
+ações, acompanhado de documentos de eleição de seus administradores;
+b) prova de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ/MF);
+b) cópia do decreto de autorização, em se tratando de empresa ou sociedade
+estrangeira em funcionamento no País, e ato de registro ou autorização para
+funcionamento expedido pelo órgão competente, quando a atividade assim o exigir.
+
+9.1.2. HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA
+a) comprovante de inscrição no cadastro de contribuintes estadual e/ou municipal, se
+houver, relativo ao domicílio ou sede do licitante, pertinente ao seu ramo de atividade
+e compatível com o objeto contratual;
+b) prova de regularidade perante as Fazendas Federal, Estadual e Municipal do
+domicílio ou sede do licitante;
+c) prova de regularidade relativa à Seguridade Social e ao FGTS, que demonstre
+cumprimento dos encargos sociais instituídos por lei;
+d) prova de regularidade perante a Justiça do Trabalho;
+9.1.3. HABILITAÇÃO ECONÔMICO-FINANCEIRA
+a) Certidão Negativa de Falências e concordatas emitida pelo Poder Judiciário da sede
+da licitante, com data de emissão não superior a 60 (sessenta) dias, caso não tenha
+validade expressa no documento.
+9.1.4. HABILITAÇÃO TÉCNICA E DECLARAÇÕES
+a) Declaração formal, sob as penas da lei, firmada pelo representante legal da
+licitante, que possui condições de fornecer, durante o prazo de validade do pregão Ata de Registro de Preços, bens de iguais características ao que se encontram
+descritos no Termo de Referência, em quantidade compatível com o objeto da
+contratação e ao lote em que apresentou proposta;
+b) declaração de que o licitante tomou conhecimento de todas as informações e das
+condições para o cumprimento das obrigações objeto da licitação.
+c) Declaração de que a empresa não foi declarada inidônea para licitar ou contratar
+com Órgãos Públicos;
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+d) Declaração de que a empresa não emprega menor de dezoito anos em trabalho
+noturno, perigoso ou insalubre e não emprega menor de dezesseis anos;
+e) Declaração de inexistência de fato superveniente impeditivo de sua habilitação.
+9.2. Se o licitante for a matriz, todos os documentos deverão estar em nome da matriz,
+e se o licitante for a filial, todos os documentos deverão estar em nome da filial, exceto
+aqueles documentos que, pela própria natureza, comprovadamente, forem emitidos
+somente em nome da matriz.
+9.3. Serão aceitos registros de CNPJ de licitante matriz e filial com diferenças de
+números de documentos pertinentes ao CND e ao CRF/FGTS, quando for
+comprovada a centralização do recolhimento dessas contribuições.
+9.4. Após a entrega dos documentos para habilitação, não será permitida a
+substituição ou a apresentação de novos documentos, salvo em sede de diligência,
+para:
+a) complementação de informações acerca dos documentos já apresentados pelos
+licitantes e desde que necessária para apurar fatos existentes à época da abertura do
+certame;
+a) atualização de documentos cuja validade tenha expirado após a data de
+recebimento das propostas.
+9.5. Caso a proposta mais vantajosa seja ofertada por licitante qualificada como
+microempresa ou empresa de pequeno porte, e uma vez constatada a existência de
+alguma restrição no que tange à regularidade fiscal e trabalhista, a mesma será
+convocada para, no prazo de 05 (cinco) dias úteis, após a declaração do vencedor,
+comprovar a regularização. O prazo poderá ser prorrogado por igual período, a critério
+da administração pública, quando requerida pelo licitante, mediante apresentação de
+justificativa.
+9.6. A não-regularização fiscal e trabalhista no prazo previsto no subitem anterior
+acarretará a inabilitação do licitante, sem prejuízo das sanções previstas neste Edital,
+sendo facultada a convocação dos licitantes remanescentes, na ordem de
+classificação. Se, na ordem de classificação, seguir-se outra microempresa, empresa
+de pequeno porte ou sociedade cooperativa com alguma restrição na documentação
+fiscal e trabalhista, será concedido o mesmo prazo para regularização.
+9.7. Havendo necessidade de analisar minuciosamente os documentos exigidos, o
+Pregoeiro suspenderá a sessão, informando no “chat” a nova data e horário para a
+continuidade da mesma.
+9.8. Somente haverá a necessidade de comprovação do preenchimento de requisitos
+mediante apresentação dos documentos originais não-digitais quando houver dúvida
+em relação à integridade do documento digital.
+9.9. Será inabilitado o licitante que não comprovar sua habilitação, seja por não
+apresentar quaisquer dos documentos exigidos, ou apresentá-los em desacordo com o
+estabelecido neste Edital.
+9. 10. Constatado o atendimento às exigências de habilitação fixadas no Edital, o
+licitante será declarado vencedor.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+10. DOS RECURSOS
+10.1. Após o término do julgamento das propostas e do ato de habilitação ou
+inabilitação, qualquer licitante poderá, em um prazo não inferior a 10 (dez) minutos
+manifestar a intenção de recorrer, imediata e motivadamente, por meio eletrônico,
+utilizando para tanto, exclusivamente, campo próprio disponibilizado no sistema, sob
+pena de preclusão, ficando a autoridade superior autorizada a adjudicar o objeto ao
+licitante declarado vencedor.
+10.2. O recorrente terá, a partir de então, o prazo 03 (três) dias úteis para apresentar
+as razões, pelo sistema eletrônico, ficando os demais licitantes, desde logo, intimados
+para, querendo, apresentarem contrarrazões também pelo sistema eletrônico, em
+outros 03 (três) dias úteis, que começarão a contar do término do prazo do recorrente,
+sendo-lhes assegurada vista imediata dos elementos indispensáveis à defesa de seus
+interesses.
+10.3. Na hipótese de interposição de recurso, o Pregoeiro reverá seus atos ou
+encaminhará devidamente fundamentado à autoridade competente.
+10.4. O recurso contra decisão do Pregoeiro terá efeito suspensivo e o seu
+acolhimento resultará na invalidação apenas dos atos insuscetíveis de
+aproveitamento.
+10.5. Uma vez decididos os recursos administrativos eventualmente interpostos e
+constatada a regularidade dos atos praticados, a autoridade competente, no interesse
+público, adjudicará o objeto do certame à licitante vencedora e homologará o
+procedimento licitatório.
+10.6. Proferida a decisão que declarar o vencedor, o Pregoeiro informará aos
+licitantes, por meio de mensagem lançada no sistema, que poderão interpor recurso,
+imediata e motivadamente, por meio eletrônico, utilizando para tanto, exclusivamente,
+campo próprio disponibilizado no sistema.
+11.
+DA REABERTURA DA SESSÃO PÚBLICA.
+11.1. A sessão pública poderá ser reaberta:
+11.1.1.
+Nas hipóteses de provimento de recurso que leve à anulação de atos
+anteriores à realização da sessão pública precedente ou em que seja anulada a
+própria sessão pública, situação em que serão repetidos os atos anulados e os que
+dele dependam.
+11.1.2.
+Quando houver erro na aceitação do melhor preço classificado ou quando o
+licitante declarado vencedor não assinar o contrato, não retirar o instrumento
+equivalente ou não comprovar a regularização fiscal e trabalhista, nos termos do art.
+43, §1º da LC nº 123/2006. Nessas hipóteses, serão adotados os procedimentos
+imediatamente posteriores ao encerramento da etapa de lances.
+12. DA ADJUDICAÇÃO E HOMOLOGAÇÃO.
+12.1. Julgados os recursos, constatada a regularidade dos atos praticados, a
+Autoridade Competente adjudica e homologa a licitação.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+13. DA GARANTIA DE EXECUÇÃO.
+13.1. Não haverá exigência de garantia de execução para a presente contratação.
+14. DA ATA DE REGISTRO DE PREÇOS
+14.1. Homologado o resultado da licitação, o órgão gerenciador, respeitada a ordem
+de classificação e a quantidade de fornecedores a serem registrados, convocará os
+interessados para a assinatura da Ata de Registro de Preços que, após, cumpridos os
+requisitos de publicidade, terá efeito de compromisso de fornecimento nas condições
+estabelecidas no presente instrumento licitatório.
+14.2. As convocações de que tratam o subitem anterior deverão ser atendidas no
+prazo máximo de 05 (cinco) dias úteis, prorrogável apenas 01 (uma) única vez a
+critério do Município, sob pena de decair o direito à contratação, sem prejuízo das
+sanções previstas no Decreto Municipal nº 2.303/2023 e neste edital.
+14.2.1.
+Alternativamente à convocação para comparecer perante o órgão ou
+entidade para a assinatura da Ata de Registro de Preços, a Administração poderá
+encaminhá-lo para assinatura ou aceite da Adjudicatária, mediante meio eletrônico,
+para que seja assinado ou aceito no prazo de 02 (dois) dias, a contar da data de seu
+recebimento.
+14.3. A ata firmada com os licitantes fornecedores observará a minuta do Anexo III.
+14.4. Sempre que o licitante vencedor não atender à convocação, nos termos
+definidos no subitem é facultado à administração, dentro do prazo e condições
+estabelecidos, convocar remanescentes, na ordem de classificação, para fazê-lo em
+igual prazo e nas mesmas condições, ou revogar o item específico ou o Registro de
+Preços.
+14.5. Ao assinar a Ata de Registro de Preços, a adjudicatária obriga-se a fornecer
+quando solicitado os materiais a ela adjudicados, conforme especificações e
+condições contidas neste edital, em seus anexos e também na proposta apresentada,
+prevalecendo, no caso de divergência, as condições mais favoráveis à Administração.
+14.6. A Ata de Registro de Preços, durante sua vigência poderá ser utilizada por
+qualquer órgão ou entidade da Administração que não tenha participado do certame
+licitatório, nos termos do Artigo 86 da Lei Federal nº 14.133/2021.
+15. DAS CONDIÇÕES DE PAGAMENTO
+15.1. Os pagamentos serão efetuados em até 30 (trinta) dias após o recebimento
+definitivo dos materiais e a apresentação da respectiva Nota Fiscal devidamente
+atestada pela fiscalização, onde deverá constar o número do empenho e o número da
+Ata de Registro de Preços, a ser conferida pela Secretaria Municipal requisitante,
+através do fiscal designado.
+15.2. Os valores somente serão liberados mediante a apresentação das notas fiscais,
+devidamente assinadas pelo responsável pelo recebimento do objeto.
+15.3. O pagamento será efetuado através de depósito bancário de titularidade do
+licitante.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+15.4. Para fins de Imposto de Renda Retido na Fonte de que trata o art. 158, inciso I,
+da Constituição da República, deverá ser observado o disposto no art. 64, da Lei
+Federal nº 9.430/1996 e a Instrução Normativa da Receita Federal do Brasil nº
+1.234/2012, ou a que vier a substitui-la.
+16. SANÇÕES ADMINISTRATIVAS
+16.1. O licitante ou o contratado será responsabilizado administrativamente pelas
+seguintes infrações:
+a) dar causa à inexecução parcial do contrato;
+b) dar causa à inexecução parcial do contrato que cause grave dano à Administração,
+ao funcionamento dos serviços públicos ou ao interesse coletivo;
+c) dar causa à inexecução total do contrato;
+d) deixar de entregar a documentação exigida para o certame;
+e) não manter a proposta, salvo em decorrência de fato superveniente devidamente
+justificado;
+f) não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta;
+g) ensejar o retardamento da execução ou da entrega do objeto da licitação sem
+motivo justificado;
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução do contrato;
+i) fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+l) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+m) praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+16.2. Serão aplicadas ao responsável pelas infrações administrativas previstas no item
+16.1 deste edital as seguintes sanções:
+a) advertência;
+a) multa de no mínimo 0,5% (cinco décimos por cento) e máximo de 30% (trinta por
+cento) do valor do objeto licitado ou contratado;
+b) impedimento de licitar e contratar, no âmbito da Administração Pública direta e
+indireta do órgão licitante, pelo prazo máximo de 03 (três) anos.
+c) declaração de inidoneidade para licitar ou contratar no âmbito da Administração
+Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 03 (três)
+anos e máximo de 06 (seis) anos.
+16.3. As sanções previstas nas alíneas “a”, “c” e “d” do item 16.2. do presente Edital
+poderão ser aplicadas cumulativamente com a prevista na alínea “b” do mesmo item.
+16.4. A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova a extinção unilateral do contrato com a aplicação cumulada
+de outras sanções, conforme previsto no item 16.2. do presente Edital.
+16.5. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de
+pagamento eventualmente devido pela Administração ao contratado, além da perda
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+desse valor, a diferença será descontada da garantia prestada ou será cobrada
+judicialmente.
+16.6. A aplicação das sanções previstas no item 16.2. deste Edital não exclui, em
+hipótese alguma, a obrigação de reparação integral do dano causado à Administração
+Pública.
+16.7. Na aplicação da sanção prevista no item 16.2. alínea “b”, do presente edital, será
+facultada a defesa do interessado no prazo de 15 (quinze) dias úteis, contado da data
+de sua intimação.
+16.8. Para aplicação das sanções previstas nas alíneas “c” e “d” do item 16.2. do
+presente Edital o licitante ou o contratado será intimado para, no prazo de 15 (quinze)
+dias úteis, contado da data de intimação, apresentar defesa escrita e especificar as
+provas que pretenda produzir.
+16.9. Na hipótese de deferimento de pedido de produção de novas provas ou de
+juntada de provas julgadas indispensáveis pela comissão, o licitante ou o contratado
+poderá apresentar alegações finais no prazo de 15 (quinze) dias úteis, contado da
+data da intimação.
+16.10. Serão indeferidas pela comissão, mediante decisão fundamentada, provas
+ilícitas, impertinentes, desnecessárias, protelatórias ou intempestivas.
+16.11. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com
+abuso do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos
+previstos nesta Lei ou para provocar confusão patrimonial, e, nesse caso, todos os
+efeitos das sanções aplicadas à pessoa jurídica serão estendidos aos seus
+administradores e sócios com poderes de administração, a pessoa jurídica sucessora
+ou a empresa do mesmo ramo com relação de coligação ou controle, de fato ou de
+direito, com o sancionado, observados, em todos os casos, o contraditório, a ampla
+defesa e a obrigatoriedade de análise jurídica prévia.
+16.12. É admitida a reabilitação do licitante ou contratado perante a própria autoridade
+que aplicou a penalidade, exigidos, cumulativamente:
+a) reparação integral do dano causado à Administração Pública;
+a) pagamento da multa;
+b) transcurso do prazo mínimo de 01 (um) ano da aplicação da penalidade, no caso de
+impedimento de licitar e contratar, ou de 03 (três) anos da aplicação da penalidade,
+no caso de declaração de inidoneidade;
+c) cumprimento das condições de reabilitação definidas no ato punitivo;
+d) análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos
+requisitos definidos neste artigo.
+16.13. A sanção pelas infrações previstas nas alíneas “h” e “m” do item 16.1 do
+presente Edital exigirá, como condição de reabilitação do licitante ou contratado, a
+implantação ou aperfeiçoamento de programa de integridade pelo responsável.
+17. PEDIDOS DE ESCLARECIMENTOS E IMPUGNAÇÕES
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+17.1. Até 03 (três) dias úteis antes da data designada para a abertura da sessão
+pública, qualquer pessoa poderá impugnar este Edital e/ou apresentar pedido de
+esclarecimento.
+17.2. A IMPUGNAÇÃO e/ou PEDIDO DE ESCLARECIMENTO DEVERÃO ser feitos
+EXCLUSIVAMENTE por
+FORMA
+ELETRÔNICA
+no
+sistema
+www.portaldecompraspublicas.com.br.
+17.3. A resposta à impugnação ou ao pedido de esclarecimento será divulgada no
+Portal de Compras Públicas no prazo de até 03 (três) dias úteis, limitado ao último dia
+útil anterior à data da abertura do certame.
+17.4. Acolhida a impugnação, será definida e publicada nova data para a realização do
+certame.
+17.5. As impugnações e pedidos de esclarecimentos não suspendem os prazos
+previstos no certame, salvo quando se amolda ao art. 55 parágrafo 1º, da Lei nº
+14.133/2021.
+17.6. A concessão de efeito suspensivo à impugnação é medida excepcional e deverá
+ser motivada pelo Pregoeiro, nos autos do processo de licitação.
+17.7. As respostas aos pedidos de esclarecimentos serão divulgadas pelo sistema e
+vincularão os participantes e a administração.
+17.8. As respostas às impugnações e aos esclarecimentos solicitados, bem como
+outros
+avisos
+de
+ordem
+geral,
+serão
+cadastradas
+no
+sítio
+www.portaldecompraspublicas.com.br, sendo de responsabilidade dos licitantes, seu
+acompanhamento.
+18. PRAZOS E DO FORNECIMENTO
+18.1. O fornecedor classificado em 1º (primeiro) lugar nos preços registrados será
+convocado a firmar a Ata de Registro de Preços no prazo de 05 (cinco) dias úteis, a
+contar do dia seguinte ao recebimento da convocação expressa e formal.
+18.2. O prazo de validade do Registro de Preços será de 12 (doze) meses oficiais,
+contado da assinatura da Ata de Registro de Preços, e poderá ser prorrogado, por
+igual período, desde que comprovado o preço vantajoso.
+18.3. O prazo de entrega deverá ser conforme previsto no termo de referência e na
+minuta da Ata de Registro de Preços para o fornecimento dos materiais. O Secretário
+e/ou servidor autorizado, que receber o objeto, conferirá e atestará a conformidade. O
+recebimento será provisório, no ato da entrega, e definitivo, no prazo de até 5 (cinco)
+dias úteis após a entrega, mediante termo detalhado de atesto emitido pela
+fiscalização contratual, conforme o Termo de Referência.
+18.4. Os materiais serão requisitados de acordo com a necessidade da
+CONTRATANTE, quando será analisado as características, a fim de aceitar como
+recebida de acordo com a sua finalidade.
+19. O CANCELAMENTO DO REGISTRO DE PREÇOS
+19.1 O registro do fornecedor poderá ser suspenso ou cancelado pelo Município,
+facultada a defesa prévia, no prazo de 05 (cinco) dias úteis, quando:
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+19.1.1 O fornecedor descumprir as condições da ata de registro de preços sem motivo
+justificado;
+19.1.2 O fornecedor não retirar a nota de empenho, ou instrumento equivalente, no
+prazo estabelecido pela Administração, sem justificativa razoável;
+19.1.3 O fornecedor não aceitar manter seu preço registrado;
+19.1.4 O fornecedor sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da
+Lei Federal nº 14.133, de 2021;
+19.1.5 Em qualquer das hipóteses de inexecução total ou parcial do contrato
+decorrente do registro de preços;
+19.1.6 Quando os preços registrados se apresentarem superiores aos praticados pelo
+mercado;
+19.1.7 Por razões de interesse público, devidamente fundamentadas;
+19.1.8 A pedido do fornecedor, decorrente de caso fortuito ou de força maior;
+19.1.9 Se não houver êxito nas negociações.
+19.2 O fornecedor poderá solicitar o cancelamento do preço registrado, mediante
+solicitação escrita, comprovando a impossibilidade de cumprir as exigências do
+instrumento convocatório que deu origem ao registro de preços.
+19.3 A solicitação do fornecedor para cancelamento do preço registrado somente o
+eximirá da obrigação de contratar com a Administração, se apresentada com
+antecedência mínima de 05 (cinco) dias úteis da data da convocação para firmar
+contrato de fornecimento ou de prestação de serviços, pelos preços registrados, ou da
+emissão do empenho, conforme o caso, facultada à Administração a aplicação das
+penalidades previstas no instrumento convocatório, caso não aceitas as razões do
+pedido.
+19.4 Na hipótese prevista no subitem 19.1.4., caso a penalidade aplicada ao
+fornecedor não ultrapasse o prazo de vigência da ata de registro de preços, o
+Município poderá, mediante decisão fundamentada, decidir pela manutenção do
+registro de preços, vedadas novas contratações derivadas da ata enquanto
+perdurarem os efeitos da sanção.
+19.5 O cancelamento do registro nas hipóteses previstas no subitem 19.1. será
+formalizado por despacho do Município, garantidos os princípios do contraditório e da
+ampla defesa.
+19.6 Na hipótese de cancelamento do registro do fornecedor, o Município poderá
+convocar os licitantes que compõem o cadastro de reserva, observada a ordem de
+classificação
+20. DAS DISPOSIÇÕES GERAIS:
+20.1. Da sessão pública do Pregão divulgar-se-á Ata no sistema eletrônico.
+20.2. Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça
+a realização do certame na data marcada, a sessão será automaticamente transferida
+para o primeiro dia útil subsequente, no mesmo horário anteriormente estabelecido,
+desde que não haja comunicação em contrário, pelo Pregoeiro.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+20.3. Todas as referências de tempo no Edital, no aviso e durante a sessão pública
+observarão o horário de Brasília - DF.
+20.4. No julgamento das propostas e da habilitação, o Pregoeiro poderá sanar erros
+ou falhas que não alterem a substância das propostas, dos documentos e sua
+validade jurídica, mediante despacho fundamentado, registrado em ata e acessível a
+todos, atribuindo-lhes validade e eficácia para fins de habilitação e classificação.
+20.5. A homologação do resultado desta licitação não implicará direito à contratação.
+20.6. As normas disciplinadoras da licitação serão sempre interpretadas em favor da
+ampliação da disputa entre os interessados, desde que não comprometam o interesse
+da Administração, o princípio da isonomia, a finalidade e a segurança da contratação.
+20.7. Os licitantes assumem todos os custos de preparação e apresentação de suas
+propostas e a Administração não será, em nenhum caso, responsável por esses
+custos, independentemente da condução ou do resultado do processo licitatório.
+20.8. Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á
+o dia do início e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em
+dias de expediente na Administração.
+20.9. O desatendimento de exigências formais não essenciais não importará o
+afastamento do licitante, desde que seja possível o aproveitamento do ato, observados
+os princípios da isonomia e do interesse público.
+20.10. O licitante é o responsável pela fidelidade e legitimidade das informações
+prestadas e dos documentos apresentados em qualquer fase da licitação.
+20.11. Em caso de divergência entre disposições deste Edital e de seus anexos ou
+demais peças que compõem o processo, prevalecerá as deste Edital.
+20.12. O município de Pareci Novo, poderá revogar este Pregão por razões de
+interesse público decorrente de fato superveniente que constitua óbice manifesto e
+incontornável, ou anulá-lo por ilegalidade, de ofício ou por provocação de terceiros,
+salvo quando for viável a convalidação do ato ou do procedimento viciado, desde que
+observados os princípios da ampla defesa e contraditório.
+20.13. A anulação do Pregão induz à extinção do contrato.
+20.14. A anulação da licitação por motivo de ilegalidade não gera obrigação de
+indenizar.
+20.15. O Edital está disponibilizado, na íntegra, no endereço eletrônico:
+www.portaldecompraspublicas.com.br.
+20.16. A proponente que vier a ser contratada ficará obrigada a aceitar, nas mesmas
+condições contratuais, os acréscimos ou supressões que se fizerem necessários, por
+conveniência da Administração, dentro do limite permitido pelo artigo 125 da Lei
+Federal nº 14.133/2021, sobre o valor inicial atualizado do contratado.
+20.17. Após a apresentação da proposta, não caberá desistência, salvo por motivo
+justo decorrente de fato superveniente e aceito pelo pregoeiro.
+20.18. A Administração tem a prerrogativa de fiscalizar o cumprimento satisfatório do
+objeto da presente licitação, por meio de agente designado para tal função, conforme
+o disposto na Lei Federal nº 14.133/2021.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+20.19. Fica eleito o Foro da Comarca de Montenegro, para dirimir quaisquer litígios
+oriundos da licitação e do contrato dela decorrente, com expressa renúncia a outro
+qualquer, por mais privilegiado que seja.
+20.20. Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+ANEXO I - TERMO DE REFERÊNCIA
+ANEXO II - PROPOSTA FINANCEIRA
+ANEXO III - MINUTA DA ATA DE REGISTRO DE PREÇOS
+Pareci Novo, 24 de dezembro de 2026.
+
+LORENI CRISTINA REINHEIMER
+Prefeita Municipal
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+ANEXO I - TERMO DE REFERÊNCIA
+ANEXO AO EDITAL DE PREGÃO ELETRÔNICO Nº 25/2026
+SISTEMA DE REGISTRO DE PREÇOS
+1. DO OBJETO
+1.1. O presente Termo de Referência tem por objeto o Registro de Preços para
+aquisição parcelada de materiais de construção para a manutenção preventiva e
+corretiva dos prédios e espaços públicos sob responsabilidade do Município de Pareci
+Novo/RS, conforme especificações, quantitativos e condições estabelecidas neste
+instrumento.
+2. DA FUNDAMENTAÇÃO E MOTIVAÇÃO DA CONTRATAÇÃO
+2.1. A contratação fundamenta-se nas diretrizes da Lei Federal nº 14.133/2021 e do
+Decreto Municipal regulamentador do Sistema de Registro de Preços.
+2.2. A justificativa vincula-se à necessidade imperiosa de manter a infraestrutura dos
+edifícios públicos (escolas, postos de saúde, centro administrativo, praças e
+equipamentos urbanos) em condições adequadas de segurança, habitabilidade e
+pleno funcionamento, evitando a deterioração precoce do patrimônio público e
+garantindo a continuidade da prestação dos serviços essenciais à comunidade.
+3. DA CLASSIFICAÇÃO DOS BENS E MODALIDADE DE LICITAÇÃO
+3.1. Os bens a serem adquiridos enquadram-se na categoria de bens comuns, nos
+termos do art. 6º, inciso XIII, da Lei nº 14.133/2021, por possuírem padrões de
+desempenho e qualidade objetivamente definidos por meio de especificações usuais
+de mercado.
+3.2. A licitação será realizada na modalidade Pregão, na forma Eletrônica, adotandose o critério de julgamento por Menor Preço por Lote no Sistema de Registro de
+Preços (SRP).
+4. DA VIGÊNCIA DA ATA E DOS CONTRATOS DECORRENTES
+4.1. A Ata de Registro de Preços terá vigência de 1 (um) ano, contado a partir da data
+de sua assinatura, podendo ser prorrogada por igual período, desde que comprovada
+a vantajosidade dos preços registrados (art. 84 da Lei nº 14.133/2021).
+4.2. Os contratos ou ordens de fornecimento decorrentes da Ata observarão as regras
+de vigência e disponibilidade orçamentária vigentes na data da contratação.
+5. ESPECIFICAÇÕES TÉCNICAS E ESTIMATIVA DE QUANTITATIVOS
+5.1. As especificações detalhadas, unidades, quantidades estimadas e preços
+referenciais unitários e totais constam da tabela a seguir:
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+Item
+
+Descrição do Material
+
+Und
+
+Qtd
+
+Val. Unit.
+(R$)
+
+Val. Total
+(R$)
+
+M³
+M³
+M³
+M³
+
+300
+300
+300
+300
+
+201,33
+199,00
+206,04
+210,91
+
+60.399,00
+59.700,00
+61.812,00
+63.273,00
+
+M³
+
+100
+
+360,00
+
+36.000,00
+
+SUBTOTAL LOTE 1
+
+281.184,00
+
+LOTE 1 — AREIAS E AGREGADOS
+1.1
+1.2
+1.3
+1.4
+1.5
+
+Areia Fina
+Areia Grossa
+Areia Média
+Areia Regular
+Areia Branca Especial (para quadras
+esportivas)
+
+LOTE 2 — LOUÇAS, METÁLICOS E ACESSÓRIOS HIDRÁULICOS
+2.1
+2.2
+2.3
+2.4
+2.5
+
+Assento almofadado para vaso sanitário
+Assento plástico para vaso sanitário
+Engate flexível PVC ½’’ 40cm
+Engate flexível PVC ½’’ 50cm
+Engate flexível PVC ½’’ 60cm
+Sifão sanfonado flexível 1.1/2’’, comp.
+2.6
+fechado 300mm / aberto 660mm
+Caixa de descarga para banheiro, 9L,
+2.7
+polietileno, cor branca
+Kit completo caixa acoplada altura
+2.8
+ajustável 1/2"x2", NBR 15491
+Torneira de lavatório em metal cromado,
+2.9
+de bancada
+Torneira de lavatório plástica branca, de
+2.10
+bancada
+Vaso sanitário c/ cx acoplada completo
+(Bacia, caixa, kit, assento), duplo
+2.11
+acionamento 3/6L (Ref.: Incepa, Deca,
+Logasa, Lorenzetti ou equivalente)
+
+UN
+UN
+UN
+UN
+UN
+
+50
+50
+30
+30
+30
+
+78,91
+46,78
+8,97
+12,13
+14,17
+
+3.945,50
+2.339,00
+269,10
+363,90
+425,10
+
+UN
+
+30
+
+11,03
+
+330,90
+
+UN
+
+20
+
+47,15
+
+943,00
+
+UN
+
+20
+
+104,25
+
+2.085,00
+
+UN
+
+30
+
+90,67
+
+2.720,10
+
+UN
+
+50
+
+57,98
+
+2.899,00
+
+UN
+
+10
+
+422,96
+
+4.229,60
+
+SUBTOTAL LOTE 2
+
+20.550,20
+
+LOTE 3 — CIMENTOS E ARGAMASSAS
+3.1
+3.2
+3.3
+3.4
+
+Argamassa colante AC1 interna 20kg
+Argamassa colante AC2 externa 20kg
+Plastificante / aditivo para argamassa
+(tipo Alvenarite o.e.) 1L
+Saco de cimento Portland CP-II 50kg
+
+UN
+UN
+
+200
+200
+
+19,05
+29,80
+
+3.810,00
+5.960,00
+
+LITRO
+
+200
+
+12,10
+
+2.420,00
+
+UN
+
+500
+
+52,69
+
+26.345,00
+
+SUBTOTAL LOTE 3
+
+38.535,00
+
+LOTE 4 — FORRO E ACESSÓRIOS DE PVC
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+Item
+4.1
+4.2
+4.3
+
+Descrição do Material
+
+Und
+
+Qtd
+
+Val. Unit.
+(R$)
+
+Val. Total
+(R$)
+
+Emenda rígida para forro PVC branco
+neve, barra com 6m
+Forro PVC branco 10cm x 6m x 5mm,
+cor branco neve
+Cantoneira PVC interna, meia cana 90º
+
+PEÇA
+
+30
+
+83,14
+
+2.494,20
+
+M²
+
+1000
+
+22,32
+
+22.320,00
+
+UN
+
+200
+
+6,15
+
+1.230,00
+
+SUBTOTAL LOTE 4
+
+26.044,20
+
+LOTE 5 — TINTAS, VERNIZES E MATERIAIS PARA PINTURA (ABNT NBR 11702)
+5.1
+5.2
+5.3
+5.4
+5.5
+5.6
+5.7
+5.8
+5.9
+5.10
+5.11
+5.12
+5.13
+5.14
+5.15
+5.16
+5.17
+5.18
+5.19
+5.20
+5.21
+
+Bandeja para pintura 23cm
+Convertedor de ferrugem, embalagem
+500ml
+Corante líquido para tinta 50ml (gama de
+cores padrão)
+Fundo preparador base d'água incolor
+18L
+Massa acrílica textura lisa branca 18L
+(validade mín. 18 meses)
+Massa corrida textura acrílica lisa branca
+18L (validade mín. 18 meses)
+Espátula lisa em aço inox 2’’ com cabo
+de madeira
+Lixa d´água nº 100 (folha 225 x 275mm)
+Lixa d´água nº 80 (folha 225 x 275mm)
+Massa tapa tudo (multimassa) 340g
+branca
+Pincel 1 1/2’’ cerdas naturais
+Pincel 1’’ cerdas naturais
+Pincel 2’’ cerdas naturais
+Rolo de espuma 23cm
+Rolo de lã 23cm
+Removedor de tinta e verniz em gel,
+galão 3,6L
+Solvente aguarrás 900ml
+Thinner 900ml
+Tinta acrílica acetinada premium 18L —
+Cor Branco
+Tinta acrílica acetinada premium 18L —
+Cor Gelo
+Tinta acrílica acetinada premium 18L —
+Cor Cinza Claro
+
+UN
+
+20
+
+10,70
+
+214,00
+
+UN
+
+25
+
+25,06
+
+626,50
+
+UN
+
+50
+
+9,66
+
+483,00
+
+UN
+
+20
+
+279,31
+
+5.586,20
+
+UN
+
+25
+
+334,25
+
+8.356,25
+
+UN
+
+15
+
+123,90
+
+1.858,50
+
+UN
+
+20
+
+22,87
+
+457,40
+
+UN
+UN
+
+100
+100
+
+3,11
+3,28
+
+311,00
+328,00
+
+UN
+
+25
+
+42,63
+
+1.065,75
+
+UN
+UN
+UN
+UN
+UN
+
+30
+30
+30
+30
+30
+
+5,83
+5,02
+9,60
+19,02
+33,25
+
+174,90
+150,60
+288,00
+570,60
+997,50
+
+UN
+
+30
+
+177,45
+
+5.323,50
+
+UN
+UN
+
+20
+20
+
+33,87
+39,50
+
+677,40
+790,00
+
+UN
+
+25
+
+558,10
+
+13.952,50
+
+UN
+
+10
+
+558,10
+
+5.581,00
+
+UN
+
+15
+
+558,10
+
+8.371,50
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+Item
+
+Descrição do Material
+
+Und
+
+Qtd
+
+Val. Unit.
+(R$)
+
+Tinta acrílica acetinada premium 18L —
+UN
+15
+558,10
+Cor Bege
+Tinta acrílica acetinada premium 18L —
+5.23
+UN
+10
+558,10
+Cor Verde Claro
+Tinta acrílica demarcatória para piso 18L
+5.24
+UN
+25
+471,79
+— Cor Amarela
+Tinta esmalte sintético premium 3,6L —
+5.25
+UN
+30
+189,62
+Cor Branco
+Tinta esmalte sintético premium 3,6L —
+5.26
+UN
+20
+189,62
+Cor Palha
+Tinta esmalte sintético premium 3,6L —
+5.27
+UN
+20
+189,62
+Cor Cinza Claro
+Tinta esmalte sintético premium 3,6L —
+5.28
+UN
+20
+189,62
+Cor Verde
+Tinta impermeabilizante (emborrachada)
+5.29
+UN
+20
+266,67
+branca 18L
+Verniz brilhante base água 3,6L premium
+5.30
+UN
+20
+190,16
+extra marítimo
+Verniz brilhante base solvente 3,6L
+5.31
+UN
+50
+214,99
+premium extra marítimo
+SUBTOTAL LOTE 5 (Ref.: Suvinil, Renner, Resicolor, Sherwin Williams,
+Coral ou equiv.)
+
+Val. Total
+(R$)
+
+5.22
+
+8.371,50
+5.581,00
+11.794,75
+5.688,60
+3.792,40
+3.792,40
+3.792,40
+5.333,40
+3.803,20
+10.749,50
+118.863,25
+
+LOTE 6 — FECHADURAS E FERRAGENS
+6.1
+6.2
+6.3
+
+Fechadura externa alavanca cromada
+40mm
+Fechadura interna alavanca cromada
+Cilindro de fechadura tetra c/ 4 chaves
+
+UN
+
+20
+
+70,21
+
+1.404,20
+
+UN
+UN
+
+20
+10
+
+57,75
+77,00
+
+1.155,00
+770,00
+
+SUBTOTAL LOTE 6
+
+3.329,20
+
+LOTE 7 — AÇO E ARAMES PARA ESTRUTURA (EXCLUSIVO ME/EPP)
+7.1
+7.2
+7.3
+7.4
+
+Arame recozido/queimado nº 16
+Vergalhão de aço CA-50 10.0mm (3/8")
+— Barra 12m
+Vergalhão de aço CA-50 12.5mm (1/2")
+— Barra 12m
+Vergalhão de aço CA-60 5.0mm — Barra
+12m
+
+KG
+BARR
+A
+BARR
+A
+BARR
+A
+
+50
+
+27,30
+
+1.365,00
+
+200
+
+57,48
+
+11.496,00
+
+200
+
+90,84
+
+18.168,00
+
+200
+
+20,16
+
+4.032,00
+
+SUBTOTAL LOTE 7 (Exclusivo ME/EPP nos termos da LC 123/2006)
+
+35.061,00
+
+LOTE 8 — SISTEMAS E ELEMENTOS PRÉ-MOLDADOS DE CONCRETO
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+Item
+8.1
+8.2
+8.3
+8.4
+
+Descrição do Material
+Filtro anaeróbio em concreto 2,70m x
+1,80m
+Fossa séptica em concreto para 12
+pessoas
+Sumidouro em concreto 2,70m x 1,80m
+Fossa séptica em concreto 2,70m x
+1,80m (8.000L)
+
+Und
+
+Qtd
+
+Val. Unit.
+(R$)
+
+Val. Total
+(R$)
+
+UN
+
+2
+
+7.200,00
+
+14.400,00
+
+UN
+
+5
+
+590,00
+
+2.950,00
+
+UN
+
+2
+
+5.842,40
+
+11.684,80
+
+UN
+
+2
+
+6.540,00
+
+13.080,00
+
+SUBTOTAL LOTE 8
+
+42.114,80
+
+LOTE 9 — COBERTURAS E COMPLEMENTOS
+9.1
+9.2
+9.3
+
+Parafuso completo p/ telha 5/16”
+Telha fibrocimento 0,50m x 2,44m x
+4mm
+Cumieira fibrocimento 4mm x 50cm
+
+UN
+
+1000
+
+1,41
+
+1.410,00
+
+UN
+
+1000
+
+24,58
+
+24.580,00
+
+UN
+
+400
+
+14,35
+
+5.740,00
+
+SUBTOTAL LOTE 9
+
+31.730,00
+
+LOTE 10 — ALVENARIA, PEDRAS E REFRATÁRIOS
+10.1
+10.2
+10.3
+10.4
+10.5
+10.6
+
+Pedra de alicerce grês tijoleta 0,15 x
+0,45 x 0,10 m
+Pedra de alicerce grossa grês 0,25 x
+0,45 x 0,10 m
+Tijolo cerâmico 6 furos 9 x 14 x 19 cm
+Tijolo refratário 11,4 x 5,1 x 22,9 cm
+Plaqueta refratária 11,4 x 2,5 x 22,9 cm
+Tijolo maciço cerâmico 9 x 5,3 x 19 cm
+
+UN
+
+5.000
+
+4,02
+
+20.100,00
+
+UN
+
+10.000
+
+5,58
+
+55.800,00
+
+UN
+UN
+UN
+UN
+
+10.000
+1.000
+1.000
+2.000
+
+1,18
+6,75
+4,81
+1,36
+
+11.800,00
+6.750,00
+4.810,00
+2.720,00
+
+SUBTOTAL LOTE 10
+
+101.980,00
+
+LOTE 11 — REVESTIMENTO CERÂMICO
+Piso cerâmico 50x50 PEI-4 Classe A
+(cor clara - bege/cinza) (Ref.: Idealle,
+11.1
+Eliane, Portobello, Cejatel ou
+equivalente)
+
+M²
+
+1000
+
+28,84
+
+28.840,00
+
+SUBTOTAL LOTE 11
+
+28.840,00
+
+LOTE 12 — MADEIRAS E CHAPAS
+12.1 Tábua de eucalipto 1" (por M3)
+Sarrafo/guia metro corrido 1x10
+12.2
+eucalipto
+Chapa de madeira resinada 2,20m x
+12.3
+1,10m
+
+M³
+
+17
+
+1.606,08
+
+27.303,36
+
+M
+
+3300
+
+4,50
+
+14.850,00
+
+UN
+
+100
+
+86,23
+
+8.623,00
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+Item
+
+Descrição do Material
+
+Und
+
+Qtd
+
+Val. Unit.
+(R$)
+
+Val. Total
+(R$)
+
+12.4
+
+Chapa de madeira MDF naval 2,20m x
+1,10m
+
+UN
+
+100
+
+155,97
+
+15.597,00
+
+SUBTOTAL LOTE 12
+
+66.373,36
+
+LOTE 13 — TELAS METÁLICAS
+13.1
+
+Tela soldada galvanizada (fio 1.9), rolo
+25m x 1,80m
+
+ROLO
+
+50
+
+876,00
+
+43.800,00
+
+SUBTOTAL LOTE 13
+
+43.800,00
+
+LOTE 14 — LONA PLÁSTICA
+14.1
+
+Lona preta para construção 6x100m, 150
+micras (bobina fechada)
+
+ROLO
+
+6
+
+1.368,33
+
+8.209,98
+
+SUBTOTAL LOTE 14
+
+8.209,98
+
+VALOR GLOBAL ESTIMADO DA CONTRATAÇÃO:
+
+R$
+846.614,99
+
+6. DAS CONDIÇÕES E PRAZO DE ENTREGA E ACEITAÇÃO
+6.1. O prazo de entrega dos materiais será de até 10 (dez) dias úteis, contados do
+recebimento da Ordem de Compra/Fornecimento emitida pelo setor competente.
+6.2. As entregas deverão ser efetuadas nos locais indicados na Ordem de Compra, no
+âmbito do Município de Pareci Novo/RS, em horário de expediente administrativo, com
+frete, carga e descarga por conta exclusiva do fornecedor.
+6.3. Recebimento Provisório: Ocorre no ato da entrega, para posterior verificação da
+conformidade dos materiais com as especificações contratadas.
+6.4. Recebimento Definitivo: Ocorre no prazo de até 5 (cinco) dias úteis após a
+entrega provisória, mediante termo detalhado de atesto emitido pela fiscalização
+contratual.
+7. DA GARANTIA DOS PRODUTOS
+7.1. Os materiais fornecidos deverão possuir garantia contra defeitos de fabricação ou
+vícios ocultos pelo prazo mínimo de 90 (noventa) dias ou pelo prazo estabelecido pelo
+fabricante, prevalecendo o que for maior.
+7.2. Produtos com prazo de validade (ex.: tintas, massas, colas) deverão ter validade
+mínima de 18 (dezoito) meses no momento da entrega no almoxarifado municipal.
+8. DAS OBRIGAÇÕES DA CONTRATADA E DA CONTRATANTE
+8.1. Obrigações da Contratada: Fornecer os materiais rigorosamente dentro das
+especificações e normas técnicas exigidas; substituir, no prazo máximo de 48
+(quarenta e oito) horas, qualquer item recusado pela fiscalização por avaria, defeito ou
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+divergência; manter durante toda a execução da Ata a regularidade fiscal, trabalhista e
+previdenciária.
+8.2. Obrigações da Contratante: Emitir as Ordens de Compra conforme demanda;
+proporcionar livre acesso às equipes de entrega; fiscalizar o recebimento dos
+materiais; efetuar o pagamento dentro do prazo estabelecido.
+9. DO PAGAMENTO E DA LIQUIDAÇÃO
+9.1. O pagamento será efetuado em até 30 (trinta) dias após o recebimento definitivo
+dos materiais e a apresentação da respectiva Nota Fiscal devidamente atestada pela
+fiscalização.
+9.2. A liquidação observará o disposto nos arts. 140 a 143 da Lei nº 14.133/2021.
+10. DA HABILITAÇÃO E REGULARIDADE
+10.1. A habilitação dos licitantes será comprovada mediante apresentação da
+documentação relativa à regularidade jurídica, fiscal, social e trabalhista, além da
+qualificação técnico-operacional e econômico-financeira estipulada no Edital, nos
+termos dos arts. 62 a 70 da Lei nº 14.133/2021.
+11. DA GESTÃO E FISCALIZAÇÃO DO CONTRATO
+11.1. A execução do contrato e o acompanhamento da Ata de Registro de Preços
+serão acompanhados e fiscalizados por servidores especialmente designados pela
+Administração Municipal, nos termos do art. 117 da Lei nº 14.133/2021.
+11.2. Ficam nomeados os seguintes fiscais e gestores representantes de cada
+secretaria demandante:
+Secretaria / Lotação
+
+Servidor Designado (Fiscal /
+Gestor)
+
+Atribuição
+
+Secretaria de Educação
+
+Vanessa Bozzetto
+
+Fiscal Titular
+
+Secretaria de Obras e
+Viação
+
+João Gabriel
+
+Fiscal Titular
+
+Secretaria de Saúde
+
+Lucas de Lima Braga
+
+Fiscal Titular
+
+Eliaser Biolo
+
+Fiscal Titular
+
+Munique R. da Silva
+
+Fiscal Titular
+
+Loreni Cristina Reinheimer
+
+Gestora da
+Ata/Contrato
+
+Secretaria de Assistência
+Social
+Secretaria de Cultura e
+Desporto
+Gabinete da Prefeita
+
+12. DAS ADEQUAÇÕES ORÇAMENTÁRIAS
+12.1. As despesas decorrentes do fornecimento correrão à conta de dotações
+orçamentárias próprias das Secretarias requisitantes, consignadas no Orçamento
+Municipal do exercício financeiro correspondente.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+Órgão: 2 - PREFEITO MUNICIPAL
+Unidade: 1 - GABINETE DO PREFEITO MUNICIPAL
+04.122.0101.2068.0000 - MANUTENÇÃO DO GABINETE DO PREFEITO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 11
+06.181.0122.0000 – PROGRAMA VIDEO MONITORAMENTO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 528
+14.243.0122.2031.0000 – MANUTENÇÃO DO CONSELHO TUTELAR
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 34
+14.182.0122.2032.0000 – MANUTENÇÃO DA DEFESA CIVIL MUNICIPAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 382
+Órgão: 3 - SECRETARIA MUNICIPAL DA ADMINISTRAÇÃO
+Unidade: 1 - SECRETARIA MUNICIPAL DA ADMINISTRAÇÃO
+04.122.0123.2064.0000 - MANUTENÇÃO DO CENTRO ADMINISTRATIVO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 80
+Órgão: 5 - SECRETARIA MUNICIPAL DA EDUCAÇÃO
+Unidade: 1 - SECRETARIA MUNICIPAL DA EDUCAÇÃO
+12.361.0106.2062.0000 - MANUTENÇÃO DA SECRETARIA DA EDUCAÇÃO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 126
+12.361.0125.2037.0000 - MANUT. EDUCAÇÃO BÁSICA C/ SALÁRIO EDUCAÇÃO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 153 E 155
+Unidade: 3 - MANUTENÇÃO DESENVOLVIMENTO DO ENSINO
+12.361.0108.2035.0000 - MANUTENÇÃO DESPESAS DO M.D.E.
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 9010
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 9040
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 205
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 1501
+12.365.0109.2033.0000 – MANUTENÇÃO DA EDUCAÇÃO INFANTIL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 216
+Órgão: 6 - SECRETARIA MUNICIPAL DA SAÚDE E ASSIST. SOCIAL
+Unidade: 1 - FUNDO MUNICIPAL DA SAÚDE
+10.301.0110.2059.0000 - MANUTENÇÃO SEC. MUNC. SAÚDE E AÇÃO SOCIAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 230
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 9140
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 8153
+10.304.0128.1008.0000 – PROGRAMA COMPONENTE VIGILÂNCIA SANITÁRIA
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 293
+10.301.0128.1023.0000 - PROG. INCENTIVO ATENÇÃO PRIMÁRIA SAÚDE (PIAPS)
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 262
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 656
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 3039
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 8305
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 850
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 857
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 859
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 248
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 660
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+Unidade: 2 - FUNDO MUNICIPAL DA ASSISTÊNCIA SOCIAL
+08.244.0111.2058.0000 - MANUTENÇÃO ATIVIDADES ASSISTÊNCIA SOCIAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 344
+08.244.0130.1011.0000 - PROG. C.R.A.S.- CENTRO REF. ASSIST. SOCIAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 367
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 6210
+08.244.0130.1013.0000 - PROGRAMA IGD BOLSA FAMÍLIA
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 356
+Órgão: 7 - SECRETARIA MUNIC. DE AGRICULTURA E MEIO AMBIENTE
+Unidade: 1 - SEC. MUN. DE AGRICULTURA E MEIO AMBIENTE
+20.608.0112.2057.0000 - MANUTENÇÃO SEC. MUNC. AGRIC. MEIO AMBIENTE
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 402
+Órgão: 8 - SECRETARIA MUNIC. DE OBRAS E VIAÇÃO
+Unidade: 1 - SECRETARIA MUNICIPAL DE OBRAS E VIAÇÃO
+20.608.0112.2057.0000 - MANUTENÇÃO SEC. MUNC. AGRIC. MEIO AMBIENTE
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 460
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 788
+20.751.0134.2054.0000 – MANUTENÇÃO DA ILUMINAÇÃO PÚBLICA
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 449
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 788
+17.544.0114.2049.000 – MANUTENÇÃO REDE AGUA MUNICIPAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 505
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 508
+26.782.0135.1200.0000 – CONSTRUÇÃO E REFORMA DO PARQUE DE MÁQUINAS
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 903
+Órgão: 9 - SECRETARIA MUNICIPAL DE PLANEJAMENTO
+Unidade: 1 - SECRETARIA MUNICIPAL DE PLANEJAMENTO
+16.482.0115.1064.000 – IMPLANTAÇÃO DE NÚCLEO HABITACIONAL
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 392
+Órgão: 11 - SECRETARIA MUNICIPAL IND. COM. E TURISMO
+Unidade: 1 - SECRETARIA MUNICIPAL IND. COM. E TURISMO
+27.812.0117.2018.0000 - MANUT. SECRET. MUNIC. IND. COM. E TURISMO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO – 567
+Órgão: 12 - SECRETARIA MUNICIPAL DA CULTURA E DESPORTO
+Unidade: 1 - SECRETARIA MUNICIPAL DA CULTURA E DESPORTO
+13.392.0118.2050.0000 - MANUT. SECRET. MUNIC. CULTURA E DESPORTO
+3.3.90.30.00.00.00.00 - MATERIAL DE CONSUMO - 629
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+SAMUEL AUGUSTO HOFF
+Chefe de Gabinete
+Elaborador do TR
+
+LORENI CRISTINA REINHEIMER
+Prefeita Municipal
+Autoridade Competente
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+ANEXO II
+PREGÃO ELETRÔNICO Nº 025/2026
+ATA DE REGISTRO DE PREÇOS
+PROPOSTA FINANCEIRA
+Fornecedor:
+CNPJ:
+Endereço:
+Cidade:
+Telefone:
+
+CEP:
+Email:
+
+Apresentamos nossa proposta para a contratação do objeto do Pregão Eletrônico nº
+/2026, acatando todas as especificações consignadas no Edital e seus anexos,
+conforme abaixo:
+LOTE
+
+ITEM QUANT.
+
+001
+001
+001
+001
+
+1.1
+1.2
+1.3
+1.4
+
+300 M³
+300 M³
+300 M³
+300 M³
+
+001
+
+1.5
+
+100 M³
+
+DESCRIÇÃO
+Areia Fina
+Areia Grossa
+Areia Média
+Areia Regular
+Areia Branca Especial (para quadras
+esportivas)
+
+Valor
+Unitário
+
+Valor total
+
+R$
+R$
+R$
+R$
+
+R$
+R$
+R$
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 001 R$
+002
+
+2.1
+
+50 UN
+
+002
+002
+002
+002
+
+2.2
+2.3
+2.4
+2.5
+
+50 UN
+30 UN
+30 UN
+30 UN
+
+002
+
+2.6
+
+30 UN
+
+002
+
+2.7
+
+20 UN
+
+002
+
+2.8
+
+20 UN
+
+002
+
+2.9
+
+30 UN
+
+002
+
+2.10
+
+50 UN
+
+002
+
+2.11
+
+10 UN
+
+Assento almofadado para vaso
+sanitário
+Assento plástico para vaso sanitário
+Engate flexível PVC ½’’ 40cm
+Engate flexível PVC ½’’ 50cm
+Engate flexível PVC ½’’ 60cm
+Sifão sanfonado flexível 1.1/2’’, comp.
+fechado 300mm / aberto 660mm
+Caixa de descarga para banheiro, 9L,
+polietileno, cor branca
+Kit completo caixa acoplada altura
+ajustável 1/2"x2", NBR 15491
+Torneira de lavatório em metal
+cromado, de bancada
+Torneira de lavatório plástica branca,
+de bancada
+Vaso sanitário c/ cx acoplada
+completo (Bacia, caixa, kit, assento),
+duplo acionamento 3/6L (Ref.: Incepa,
+Deca, Logasa, Lorenzetti ou
+equivalente)
+
+R$
+
+R$
+
+R$
+R$
+R$
+R$
+
+R$
+R$
+R$
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+LOTE
+
+ITEM QUANT.
+
+DESCRIÇÃO
+
+Valor
+Unitário
+
+Valor total
+
+VALOR TOTAL DO LOTE 002 R$
+003
+003
+
+3.1
+3.2
+
+003
+
+3.3
+
+003
+
+3.4
+
+200 UN
+200 UN
+200
+LITRO
+500 UN
+
+Argamassa colante AC1 interna 20kg
+Argamassa colante AC2 externa 20kg
+Plastificante / aditivo para argamassa
+(tipo Alvenarite o.e.) 1L
+Saco de cimento Portland CP-II 50kg
+
+R$
+R$
+
+R$
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 003 R$
+004
+
+4.1
+
+30
+BARRA
+
+004
+
+4.2
+
+1000 M²
+
+004
+
+4.3
+
+200 UN
+
+Emenda rígida para forro PVC branco
+neve, barra com 6m
+Forro PVC branco 10cm x 6m x 5mm,
+cor branco neve
+Cantoneira PVC interna, meia cana
+90º
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 004 R$
+005
+
+5.1
+
+20 UN
+
+005
+
+5.2
+
+25 UN
+
+005
+
+5.3
+
+50 UN
+
+005
+
+5.4
+
+20 UN
+
+005
+
+5.5
+
+25 UN
+
+005
+
+5.6
+
+15 UN
+
+005
+
+5.7
+
+20 UN
+
+005
+
+5.8
+
+100 UN
+
+005
+
+5.9
+
+100 UN
+
+005
+
+5.10
+
+25 UN
+
+005
+005
+005
+005
+005
+
+5.11
+5.12
+5.13
+5.14
+5.15
+
+30 UN
+30 UN
+30 UN
+30 UN
+30 UN
+
+005
+
+5.16
+
+30 UN
+
+005
+005
+
+5.17
+5.18
+
+20 UN
+20 UN
+
+Bandeja para pintura 23cm
+Convertedor de ferrugem, embalagem
+500ml
+Corante líquido para tinta 50ml (gama
+de cores padrão)
+Fundo preparador base d'água incolor
+18L
+Massa acrílica textura lisa branca 18L
+(validade mín. 18 meses)
+Massa corrida textura acrílica lisa
+branca 18L (validade mín. 18 meses)
+Espátula lisa em aço inox 2’’ com
+cabo de madeira
+Lixa d´água nº 100 (folha 225 x
+275mm)
+Lixa d´água nº 80 (folha 225 x
+275mm)
+Massa tapa tudo (multimassa) 340g
+branca
+Pincel 1 1/2’’ cerdas naturais
+Pincel 1’’ cerdas naturais
+Pincel 2’’ cerdas naturais
+Rolo de espuma 23cm
+Rolo de lã 23cm
+Removedor de tinta e verniz em gel,
+galão 3,6L
+Solvente aguarrás 900ml
+Thinner 900ml
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+R$
+R$
+R$
+R$
+
+R$
+R$
+R$
+R$
+R$
+
+R$
+
+R$
+
+R$
+R$
+
+R$
+R$
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+LOTE
+
+ITEM QUANT.
+
+005
+
+5.19
+
+25 UN
+
+005
+
+5.20
+
+10 UN
+
+005
+
+5.21
+
+15 UN
+
+005
+
+5.22
+
+15 UN
+
+005
+
+5.23
+
+10 UN
+
+005
+
+5.24
+
+25 UN
+
+005
+
+5.25
+
+30 UN
+
+005
+
+5.26
+
+20 UN
+
+005
+
+5.27
+
+20 UN
+
+005
+
+5.28
+
+20 UN
+
+005
+
+5.29
+
+20 UN
+
+005
+
+5.30
+
+20 UN
+
+005
+
+5.31
+
+50 UN
+
+DESCRIÇÃO
+Tinta acrílica acetinada premium 18L
+— Cor Branco
+Tinta acrílica acetinada premium 18L
+— Cor Gelo
+Tinta acrílica acetinada premium 18L
+— Cor Cinza Claro
+Tinta acrílica acetinada premium 18L
+— Cor Bege
+Tinta acrílica acetinada premium 18L
+— Cor Verde Claro
+Tinta acrílica demarcatória para piso
+18L — Cor Amarela
+Tinta esmalte sintético premium 3,6L
+— Cor Branco
+Tinta esmalte sintético premium 3,6L
+— Cor Palha
+Tinta esmalte sintético premium 3,6L
+— Cor Cinza Claro
+Tinta esmalte sintético premium 3,6L
+— Cor Verde
+Tinta impermeabilizante
+(emborrachada) branca 18L
+Verniz brilhante base água 3,6L
+premium extra marítimo
+Verniz brilhante base solvente 3,6L
+premium extra marítimo
+
+Valor
+Unitário
+
+Valor total
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 005 R$
+006
+
+6.1
+
+20 UN
+
+006
+
+6.2
+
+20 UN
+
+006
+
+6.3
+
+10 UN
+
+Fechadura externa alavanca cromada
+40mm
+Fechadura interna alavanca cromada
+Cilindro de fechadura tetra c/ 4
+chaves
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 006 R$
+007
+
+7.1
+
+007
+
+7.2
+
+007
+
+7.3
+
+007
+
+7.4
+
+50 KG
+200
+BARRA
+200
+BARRA
+200
+BARRA
+
+Arame recozido/queimado nº 16
+Vergalhão de aço CA-50 10.0mm
+(3/8") — Barra 12m
+Vergalhão de aço CA-50 12.5mm
+(1/2") — Barra 12m
+Vergalhão de aço CA-60 5.0mm —
+Barra 12m
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 007 R$
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+LOTE
+
+ITEM QUANT.
+
+008
+
+8.1
+
+2 UN
+
+008
+
+8.2
+
+5 UN
+
+008
+
+8.3
+
+2 UN
+
+008
+
+8.4
+
+2 UN
+
+DESCRIÇÃO
+Filtro anaeróbio em concreto 2,70m x
+1,80m
+Fossa séptica em concreto para 12
+pessoas
+Sumidouro em concreto 2,70m x
+1,80m
+Fossa séptica em concreto 2,70m x
+1,80m (8.000L)
+
+Valor
+Unitário
+
+Valor total
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 008 R$
+009
+
+9.1
+
+1000 UN
+
+009
+
+9.2
+
+1000 UN
+
+009
+
+9.3
+
+400 UN
+
+Parafuso completo p/ telha 5/16”
+Telha fibrocimento 0,50m x 2,44m x
+4mm
+Cumieira fibrocimento 4mm x 50cm
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 009 R$
+010
+
+10.1
+
+010
+
+10.2
+
+010
+010
+
+10.3
+10.4
+
+010
+
+10.5
+
+010
+
+10.6
+
+Pedra de alicerce grês tijoleta 0,15 x
+0,45 x 0,10 m
+Pedra de alicerce grossa grês 0,25 x
+10.000 UN
+0,45 x 0,10 m
+10.000 UN Tijolo cerâmico 6 furos 9 x 14 x 19 cm
+1.000 UN Tijolo refratário 11,4 x 5,1 x 22,9 cm
+Plaqueta refratária 11,4 x 2,5 x 22,9
+1.000 UN
+cm
+Tijolo maciço cerâmico 9 x 5,3 x 19
+2.000 UN
+cm
+5.000 UN
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+R$
+
+R$
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 010 R$
+
+011
+
+11.1
+
+1000 M²
+
+Piso cerâmico 50x50 PEI-4 Classe A
+(cor clara - bege/cinza) (Ref.: Idealle,
+Eliane, Portobello, Cejatel ou
+equivalente)
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 011 R$
+012
+
+12.1
+
+17 M³
+
+012
+
+12.2
+
+3300 M
+
+012
+
+12.3
+
+100 UN
+
+012
+
+12.4
+
+100 UN
+
+Tábua de eucalipto 1" (por M3)
+Sarrafo/guia metro corrido 1x10
+eucalipto
+Chapa de madeira resinada 2,20m x
+1,10m
+Chapa de madeira MDF naval 2,20m
+x 1,10m
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 012 R$
+013
+
+13.1
+
+50 ROLO
+
+Tela soldada galvanizada (fio 1.9),
+rolo 25m x 1,80m
+
+R$
+
+R$
+
+VALOR TOTAL DO LOTE 013 R$
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+LOTE
+
+ITEM QUANT.
+
+014
+
+14.1
+
+6 ROLO
+
+DESCRIÇÃO
+Lona preta para construção 6x100m,
+150 micras (bobina fechada)
+
+Valor
+Unitário
+R$
+
+Valor total
+R$
+
+VALOR TOTAL DO LOTE 014 R$
+
+Observação: Os valores acima devem ser compatíveis com os valores da
+proposta apresentada pela Empresa. Em caso de necessidade o Município se reserva
+o direito de revisar e fazer os ajustes na planilha para eventuais correções dos valores
+para que sejam compatíveis com os valores totais da proposta. Validade da proposta:
+60 (sessenta) dias.
+Caso nos seja adjudicado o objeto da presente licitação, nos comprometemos
+assinar a Ata de Registro de Preços no prazo determinado no momento de
+convocação, indicando para este fim o Sr(a).
+, carteira de
+identidade nº
+, expedida em
+/
+/
+, órgão expedidor
+e CPF nº
+, como representante
+legal desta empresa. Finalizando, declaramos que estamos de acordo com os termos
+do edital e acatamos suas determinações, bem como, informamos que nos preços
+propostos estão incluídos todos os custos, fretes, impostos, obrigações, entre outros.
+,
+de
+de 2026.
+
+Nome completo e assinatura do(a) representante legal da empresa
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+ANEXO III
+MINUTA DA ATA DE REGISTRO DE PREÇOS Nº XX/2026
+PREGÃO ELETRÔNICO Nº
+/2026
+
+MUNICÍPIO DE PARECI NOVO, pessoa jurídica de direito público, com sede na Rua
+João Inácio Teixeira, 70, inscrito no CNPJ sob nº 93.235.950/0001-86, neste ato
+representado pelo Prefeita Municipal Sra. LORENI CRISTINA REINHEIMER,
+brasileira, em união estável, RG n° 1041090422/SSP-RS e CPF nº 630.001.050-34,
+aqui denominado abreviadamente neste instrumento o CONTRATANTE, e de outro
+lado a empresa
+, pessoa jurídica de direito privado, inscrita no
+CNPJ sob nº
+, com sede na Rua ,
+,
+no Município de
+, representada pelo Sr.
+, RG nº
+e CPF nº
+, aqui denominada
+abreviadamente de EMPRESA vencedora,
+, ou simplesmente
+FORNECEDORA, nos termos do Edital de Pregão Eletrônico nº
+/2026 - Ata de
+Registro de Preços nº
+/2026, resolve registrar os preços, para o atender aos
+objeto da contratação conforme necessidades do Município de Pareci Novo, nos
+termos da Lei Federal nº 14.133/21, dos Decretos Municipais nº 2.165/2023 e
+2.303/2024, por meio de Registro de Preços, observadas as condições do Edital que
+rege o Pregão Eletrônico e Cláusulas e condições abaixo:
+CLÁUSULA PRIMEIRA - DO OBJETO
+1.1 É objeto deste pregão o registro de preços para aquisição parcelada de
+materiais de construção para a manutenção preventiva e corretiva dos prédios e
+espaços públicos sob responsabilidade do Município de Pareci Novo/RS,
+conforme descritos no Termo de Referência Anexo I e relacionados abaixo:
+Quant.
+Valor
+Valor
+Descrição dos Itens e dos lotes
+Máxima
+Unid.
+Unitário
+Total
+Estimada
+R$
+R$
+Parágrafo Único: A existência de preços registrados não implicará em contratações
+e/ou aquisições previstas que dele poderão advir, ficando facultada a utilização de
+outros meios, respeitada a legislação relativa a licitações, sendo assegurado ao
+beneficiário do registro preferência em igualdade de condições.
+CLÁUSULA SEGUNDA - DAS CONDIÇÕES DE PAGAMENTO
+2.1. Os pagamentos serão realizados no prazo de até 30 (trinta) dias, mediante a
+apresentação da nota fiscal correspondente ao fornecimento dos materiais após a
+conferência e confirmação de que atendem a todos os critérios estabelecidos no edital
+e Termo de Referência, parte integrante do mesmo.
+2.1.1. A empresa deverá emitir a nota fiscal tão logo ocorra o fornecimento dos
+materiais.
+2.1.2. O documento fiscal deverá ser do estabelecimento que apresentou a proposta
+vencedora da licitação.
+2.2. As notas fiscais emitidas pelo fornecedor deverão estar de acordo com os valores
+unitários e totais constantes na planilha da proposta, que integra o Edital,
+independente de transcrição ou anexação.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+2.2.1. As notas fiscais deverão vir acompanhadas de DANFE.
+2.3. Não serão aceitos boletos bancários, somente serão efetuados depósitos em
+conta corrente ou pagamento via chave pix em nome da empresa licitante vencedora
+2.4. Deverão ser entregues sempre que necessário, as Certidões atualizadas (válidas)
+relativas ao Fundo de Garantia por Tempo de Serviço (FGTS) e de regularidade para
+com as Fazendas Municipal, Estadual e Federal.
+2.5. Ocorrendo atraso injustificado no pagamento, os valores serão corrigidos
+monetariamente pelo índice IGPM do período, ou outro índice que vier a substituí-lo, e
+a Administração compensará a contratada com juros de 0,5% ao mês, pro rata.
+2.6. O contratado, quando do faturamento dos materiais objeto desta contratação,
+deverá observar o disposto no art. 64 da Lei Federal nº 9.430/1996 assim como a
+Instrução Normativa da Receita Federal do Brasil nº 1.234/2012 no que se refere ao
+Imposto de Renda e dos Decretos Municipais nº 2.165/2023 e 2.303/2024
+2.7. Nos preços ofertados pela Contratada estão inclusos todos os custos diretos e
+indiretos sobre o objeto licitado, isentado a Contratante de quaisquer ônus adicionais.
+CLÁUSULA TERCEIRA - REAJUSTE E REALINHAMENTO DOS PREÇOS
+3.1. Os contratos oriundos do Registro de Preços poderão ter seus preços reajustados
+pelo IPCA ou pelo índice que lhe vier a substituir após 12 (doze) meses de execução
+da Ata e se aplicando o índice a contar da data da apresentação da proposta.
+§ 1°. Os preços registrados, quando sujeitos a controle oficial, poderão ser reajustados
+nos termos e prazos fixados pelo órgão controlador.
+§ 2°. O beneficiário do registro, em função da dinâmica do mercado poderá solicitar o
+realinhamento dos preços vigentes através de solicitação formal via protocolo
+direcionado ao Gestor do Contrato, desde que acompanhada de documentos que
+comprovem a procedência do pedido, tais como: lista de preço de fabricantes, notas
+fiscais de aquisição de matérias primas, de transporte de mercadorias, alusivas à
+época da elaboração da proposta e do momento do pedido de desoneração do
+compromisso, entre outros ;
+§ 3°. O realinhamento não poderá ultrapassar o preço praticado no mercado e deverá
+manter a diferença percentual apurada entre o preço originalmente constante da
+proposta e o preço de mercado vigente à época.
+§ 4°. O pedido de realinhamento dos preços praticados poderá acarretar pesquisa de
+preços junto aos demais fornecedores com preços registrados podendo ocorrer
+substituição na ordem classificatória de fornecedor devido à obrigatoriedade legal de
+aquisição pelo menor preço.
+§ 5º. O procedimento para eventuais solicitações de alteração de preços é o que
+segue: Processo protocolado no Protocolo da Prefeitura de Pareci Novo e
+encaminhado ao Gestor do Contrato, com todos os documentos de que trata o § 2°, da
+Cláusula Terceira.
+§6°. Independentemente do disposto no §2°. da Cláusula Terceira a Comissão poderá,
+na vigência do registro, solicitar a redução dos preços registrados, garantida a prévia
+defesa do beneficiário do registro, e de conformidade com os parâmetros de pesquisa
+do mercado realizada ou quando alterações conjunturais provocarem a redução dos
+preços praticados no mercado nacional e/ou internacional, sendo que o novo preço
+fixado será válido a partir da publicação na Imprensa Oficial.
+CLÁUSULA QUARTA - PRAZOS E DO FORNECIMENTO
+4.1. O licitante classificado em 1º (primeiro) lugar nos preços registrados, poderá ser
+convocado a firmar a Ata de Registro de Preços, no prazo de 05 (cinco) dias úteis, a
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+contar do dia seguinte ao recebimento da convocação expressa e formal, podendo
+este prazo ser prorrogado por igual período, desde que ocorra motivo justificado e
+aceito pelo Município de Pareci Novo.
+§ 1°. O prazo de validade do Registro de Preços será de 12 (doze) meses oficiais,
+contado da assinatura da Ata de Registro de Preços, e poderá ser prorrogado, por
+igual período, desde que comprovado o preço vantajoso.
+§ 2° os prazos de fornecimento dos materiais são conforme estabelecidos no Termo
+de Referência, sendo que este prazo é de até 10 (dez) dias úteis do recebimento da
+nota de empenho ou da ordem de fornecimento emitido pela contratante.
+CLÁUSULA QUINTA - RECEBIMENTO DO OBJETO
+5.1. O objeto da presente ata de registro de preços será recebido pelo responsável
+pela fiscalização ou assistido por terceiros, comprovando-se o atendimento de todas
+as exigências contratuais, confrontando o objeto que estiver sendo entregue com o
+objeto contratado. O recebimento será provisório, no ato da entrega, e definitivo, no
+prazo de até 5 (cinco) dias úteis após a entrega provisória, mediante termo detalhado
+de atesto emitido pela fiscalização contratual.
+5.2. O recebimento não eximirá a CONTRATADA de eventual responsabilização.
+CLÁUSULA SEXTA - DAS SANÇÕES ADMINISTRATIVAS
+6.1. A CONTRATADA estará sujeita às seguintes penalidades:
+a) Advertência, no caso de inexecução parcial do contrato, quando não se justificar a
+imposição de penalidade mais grave.
+b) Multa, no percentual compreendido entre 0,5% e 30% do valor do contrato, que
+poderá ser cumulada com a advertência, o impedimento ou a declaração de
+inidoneidade de licitar ou de contratar.
+c) Impedimento de licitar e de contratar com o CONTRATANTE, pelo prazo de até 3
+(três) anos, nas seguintes hipóteses:
+I - Dar causa à inexecução parcial do contrato que cause grave dano ao Município, ao
+funcionamento dos serviços públicos ou ao interesse coletivo.
+II - Dar causa à inexecução total do contrato.
+III - Deixar de entregar a documentação exigida para o certame.
+IV - Não manter a proposta, salvo em decorrência de fato superveniente devidamente
+justificado.
+V - Não celebrar o contrato ou não entregar a documentação exigida para a
+contratação, quando convocado dentro do prazo de validade de sua proposta.
+VI - Ensejar o retardamento da execução ou da entrega do objeto da licitação sem
+motivo justificado.
+d) Declaração de inidoneidade de licitar e contratar com qualquer órgão público da
+Administração Federal, Estadual, Distrital ou Municipal, direta ou indireta, pelo prazo
+de 3 (três) a 6 (seis) anos, nas seguintes situações:
+I - Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução do contrato.
+II - Fraudar a licitação ou praticar ato fraudulento na execução do contrato.
+III - Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza.
+IV - Praticar atos ilícitos com vistas a frustrar os objetivos da licitação.
+V - Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+e) Na aplicação das sanções serão considerados:
+I - A natureza e a gravidade da infração cometida.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+II - As peculiaridades do caso concreto.
+III - As circunstâncias agravantes ou atenuantes.
+IV - Os danos que dela provierem para o CONTRATANTE.
+V - A implantação ou o aperfeiçoamento de programa de integridade, conforme
+normas e orientações dos órgãos de controle.
+f) Na aplicação das sanções previstas nesta cláusula, será oportunizado à
+CONTRATADA defesa, no prazo de 15 (quinze) dias úteis, contados da sua intimação.
+g) A aplicação das sanções de impedimento e de declaração de inidoneidade
+requererá a instauração de processo de responsabilização, a ser conduzido por
+comissão designada pelo CONTRATANTE composta de 02 (dois) ou mais servidores
+estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o
+contratado para, no prazo de 15 (quinze) dias úteis, contado da data de intimação,
+apresentar defesa escrita e especificar as provas que pretenda produzir.
+CLÁUSULA SÉTIMA - DO CANCELAMENTO DO REGISTRO DE PREÇOS
+7.1. O registro do fornecedor será cancelado quando:
+a) descumprir as condições da ata de registro de preços;
+b) não receber a nota de empenho ou instrumento equivalente no prazo estabelecido
+pela Administração, sem justificativa aceitável;
+c) não aceitar reduzir seu preço registrado, na hipótese de este se tornar superior
+àqueles praticados no mercado;
+d) sofrer sanção prevista no inciso III ou IV do caput do art. 156 da Lei Federal nº
+14.133, de 1º de abril de 2021; ou
+e) for condenado por algum dos crimes previstos no art. 178 da Lei Federal nº 14.133,
+de 1º de abril de 2021, por sentença transitada em julgado.
+Parágrafo único. O cancelamento de registros nas hipóteses previstas neste artigo
+será formalizado após decisão da autoridade competente, assegurados o contraditório
+e a ampla defesa.
+7.2. O cancelamento do registro de preços poderá decorrer de caso fortuito ou força
+maior que prejudique o cumprimento da ata, devidamente comprovado e justificado:
+a) por razão de interesse público; ou
+b) a pedido do fornecedor.
+CLÁUSULA OITAVA - DA EXTINÇÃO DO CONTRATO
+8.1. As hipóteses que constituem motivo para extinção contratual estão elencadas no
+art. 137 da Lei Federal nº 14.133/21, que poderão se dar, após assegurados o
+contraditório e a ampla defesa à CONTRATADA.
+a) A extinção do contrato poderá ser:
+I - Determinada por ato unilateral e escrito do CONTRATANTE, exceto no caso de
+descumprimento decorrente de sua própria conduta.
+II - Consensual, por acordo entre as partes, desde que haja interesse do
+CONTRATANTE.
+CLÁUSULA NONA - DA AUTORIZAÇÃO PARA O FORNECIMENTO DO OBJETO
+COM PREÇOS REGISTRADOS
+9.1. O fornecimento do objeto da presente Ata de Registro de Preços será autorizado,
+caso a caso, pelo Secretaria Municipal demandante da contratação ou a quem este
+delegar competência.
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
+
+Estado do Rio Grande do Sul
+Município de Pareci Novo
+“Capital das Flores, Mudas e Frutas”
+
+CLÁUSULA DÉCIMA - DAS OBRIGAÇÕES DA CONTRATADA
+10.1. São obrigações da Contratada:
+a) Fornecer o objeto de acordo com as especificações, quantidade e prazos
+pactuados, bem como nos termos da sua proposta.
+b) Responsabilizar-se pela integralidade dos ônus, dos tributos, dos emolumentos, dos
+honorários e das despesas incidentes sobre o objeto contratado, bem como por
+cumprir todas as obrigações trabalhistas, previdenciárias e acidentárias relativas aos
+empregados que utilizar para a execução do objeto.
+c) atender as todas as exigências previstas no Termo de Referência, em especial,
+como relação aos requisitos de contratação e modelo de execução do objeto
+contratado.
+CLÁUSULA DÉCIMA PRIMEIRA - CASOS FORTUITOS OU DE FORÇA MAIOR
+11.1. Serão considerados casos fortuitos ou de força maior, para efeito de
+cancelamento da Ata de Registro de Preços ou não aplicação de sanções, os
+inadimplementos decorrentes das situações a seguir, quando vierem a atrasar a
+entrega dos serviços no local onde estiver sendo executado o objeto do contrato:
+a) greve geral;
+b) calamidade pública;
+c) interrupção dos meios de transporte;
+d) condições meteorológicas excepcionalmente prejudiciais; e
+e) outros casos que se enquadram no parágrafo único do art. 393 do Código Civil
+Brasileiro (Lei n° 10.406/2002).
+Parágrafo Único: Sempre que ocorrerem situações que impliquem caso fortuito ou de
+força maior, o fato deverá ser comunicado ao Município, até 24 (vinte e quatro) horas
+após a ocorrência, devidamente justificados pela contratada.
+CLÁUSULA DÉCIMA SEGUNDA - DO FORO
+12.1. Fica eleito o Foro da cidade de Montenegro/RS, para dirimir eventuais dúvidas
+e/ou conflitos originados pela presente Ata e pelo futuro contrato, com renúncia a
+quaisquer outros por mais privilegiados que possam ser.
+Assim, justos e contratados, assinam o presente instrumento em duas (02) vias de
+igual teor e forma, para que surtam seus legais e jurídicos efeitos.
+Pareci Novo, RS,
+
+LORENI CRISTINA REINHEIMER
+Prefeita Municipal
+
+de
+
+de 2026.
+
+Contratada
+
+Rua João Inácio Teixeira, 70 – Centro – Pareci Novo/RS – CEP 95.783-000
+(51)99646-3873 / licitacao@parecinovo.rs.gov.br / compras@parecinovo.rs.gov.br
