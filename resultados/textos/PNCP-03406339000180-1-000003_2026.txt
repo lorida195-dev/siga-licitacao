@@ -1,0 +1,505 @@
+TERMO DE REFERÊNCIA – TR
+1. CONDIÇÕES GERAIS DA CONTRATAÇÃO
+1.1. Objeto: Dispensa de Licitação em razão do valor para a aquisição de cabos
+de áudio e vídeo (HDMI e P10/XLR), distribuidor de sinal (Splitter HDMI 1x4) e
+adaptadores/conectores diversos, destinados a atender às demandas de
+conexão, transmissão de som e imagem e adequação de infraestrutura
+audiovisual da Estação HUB de Inovação, vinculada à Agência de Inovação e
+Desenvolvimento de Ponta Grossa – AID, nos termos da tabela abaixo, conforme
+
+como bens comuns (material de consumo), cujos padrões de desempenho e
+qualidade podem ser objetivamente definidos neste Termo de Referência por
+meio de especificações usuais de mercado.
+1.3. Vigência e Instrumento Contratual:
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+1.2. Natureza do Objeto: Os bens objeto desta contratação são caracterizados
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+condições e exigências estabelecidas neste instrumento.
+
+•
+
+Por tratar-se de compra com entrega imediata e integral dos bens, da qual
+não resultam obrigações futuras além da garantia legal contra defeitos de
+fabricação, o instrumento de contrato será substituído pela Nota de
+Empenho de despesa, nos termos do art. 95, inciso II, da Lei nº
+14.133/2021.
+
+•
+
+O prazo de vigência da contratação será de 90 (noventa) dias, contados
+a partir da data de recebimento da Nota de Empenho ou da Ordem de
+Fornecimento pela contratada, compreendendo os prazos de entrega,
+realização dos testes de funcionamento, recebimento definitivo e
+liquidação/pagamento da despesa, sem prejuízo da manutenção da
+
+2.
+
+FUNDAMENTAÇÃO
+
+E
+
+DESCRIÇÃO
+
+DA
+
+NECESSIDADE
+
+DA
+
+CONTRATAÇÃO
+2.1. Justificativa da Necessidade: A presente contratação visa suprir a
+necessidade de insumos de conectividade audiovisual (cabos HDMI, cabos de
+áudio, distribuidores de sinal e adaptadores) indispensáveis para a integração e
+o pleno funcionamento dos equipamentos eletrônicos, multimídia e de
+sonorização
+
+recentemente
+
+adquiridos
+
+pela
+
+Agência
+
+de
+
+Inovação
+
+e
+
+tais equipamentos encontram-se impossibilitados de operação devido à
+ausência desses periféricos de interligação, revestindo-se a aquisição de alto
+grau de prioridade e urgência operacional para evitar a ociosidade de bens
+públicos já incorporados ao patrimônio e viabilizar o cronograma de inauguração
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+Desenvolvimento para a estruturação da Estação HUB de Inovação. Atualmente,
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+garantia legal/contratual dos produtos.
+
+e utilização das salas de reunião, auditórios, transmissões e eventos
+institucionais.
+2.2. Alinhamento ao Planejamento: A demanda está prevista no Plano de
+Contratações Anual (PCA) de 2026 da AID, sob a Demanda nº 2416/2026, e
+guarda consonância com o Plano Plurianual (PPA) e com a Lei Orçamentária
+Anual (LOA) vigente.
+2.3. Enquadramento Legal da Contratação Direta: Considerando o valor
+estimado da contratação (R$ 1.095,30), a natureza do objeto e a necessidade
+de atendimento célere, a contratação poderá ser processada mediante Dispensa
+de Licitação em razão do valor, nos termos do art. 75, inciso II, da Lei nº
+
+internos aplicáveis.
+3. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO E JUSTIFICATIVA DO NÃO
+PARCELAMENTO
+3.1. Descrição da Solução: A solução consiste na aquisição definitiva (compra
+com entrega imediata e integral) de insumos e acessórios de conectividade
+audiovisual novos e de primeiro uso, destinados a interligar os equipamentos
+multimídia e de sonorização da Estação HUB de Inovação. Por tratarem-se de
+
+própria equipe técnica interna da Agência, dispensando a contratação de mão
+de obra externa.
+3.2. Justificativa para o Agrupamento em Lote Único (Não Parcelamento):
+Em conformidade com o art. 40, § 3º, incisos I e II, da Lei nº 14.133/2021, adota-
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+periféricos padronizados de simples conexão, a instalação será executada pela
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+14.133/2021, observados os limites legais atualizados e os regulamentos
+
+se o critério de julgamento por lote único (menor preço global) pelos seguintes
+fundamentos:
+•
+
+Economia de escala e viabilidade comercial: Trata-se de aquisição de
+pequeno vulto financeiro composta por itens acessórios de baixo valor
+unitário, cujo fracionamento pulverizaria a demanda e tornaria o frete
+antieconômico para fornecedores distintos, com risco de itens desertos ou
+fracassados;
+
+•
+
+Padronização e compatibilidade: O fornecimento centralizado assegura
+compatibilidade técnica entre cabos, divisores de sinal e adaptadores,
+
+•
+
+Celeridade operacional: A entrega conjunta por um único fornecedor
+elimina o risco de atrasos parciais que impeçam a ativação das salas do
+HUB.
+
+4. REQUISITOS DA CONTRATAÇÃO
+4.1. Requisitos Técnicos e de Qualidade:
+•
+
+Todos os produtos deverão ser entregues novos, de primeiro uso, em
+embalagens originais lacradas do fabricante, contendo identificação de
+
+•
+
+Os cabos HDMI de 15m e 20m deverão possuir blindagem reforçada e
+recursos ativos de amplificação/estabilização de sinal (ou tecnologia fibra
+óptica) para evitar atenuação ou perda de imagem.
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+marca, modelo e especificações técnicas.
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+facilitando a gestão da garantia e eventuais trocas;
+
+•
+
+Os divisores de sinal (Splitter HDMI 1x4) deverão acompanhar fonte de
+alimentação bivolt automática (110V/220V) e atender às normas técnicas
+de segurança vigentes.
+
+4.2. Critérios de Sustentabilidade: Em conformidade com o Guia Nacional de
+Contratações Sustentáveis, os produtos deverão, sempre que aplicável,
+observar a restrição ao uso de substâncias perigosas, ser acondicionados em
+embalagens recicláveis e possuir alta durabilidade, sendo destinados ao
+descarte ambientalmente adequado de resíduos eletroeletrônicos ao final de sua
+vida útil.
+
+•
+
+Não será admitida a subcontratação do objeto contratual.
+
+•
+
+Não haverá exigência de garantia da contratação (caução) prevista nos
+arts. 96 e seguintes da Lei nº 14.133/2021, por tratar-se de compra de
+pronta entrega de bens comuns.
+
+5. MODELO DE EXECUÇÃO DO OBJETO
+5.1. Prazo de Entrega: O fornecimento deverá ser efetuado de forma integral e
+imediata (parcela única), no prazo máximo de 15 (quinze) dias corridos, contados
+
+da Ordem de Fornecimento pela contratada. Caso não seja possível a entrega
+na data assinalada, a empresa deverá comunicar as razões com pelo menos 2
+(dois) dias úteis de antecedência para análise de eventual pleito de prorrogação.
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+a partir do primeiro dia útil subsequente ao recebimento da Nota de Empenho ou
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+4.3. Subcontratação e Garantia de Execução:
+
+5.2. Local e Horário de Entrega: Os bens deverão ser entregues na Agência
+de Inovação e Desenvolvimento – Estação HUB de Inovação, situada na Rua
+Benjamin Constant nº 404, Centro, Ponta Grossa – PR, CEP 84010-380, em dias
+úteis, das 08h30 às 12h00 e das 13h00 às 17h00, mediante agendamento prévio
+pelo WhatsApp (42) 92001-3056. Todas as despesas de frete, transporte, carga,
+descarga, seguros e tributos correrão exclusivamente por conta da contratada.
+5.3. Recebimento Provisório e Definitivo:
+•
+
+Recebimento Provisório: Ocorrerá no ato da entrega física, mediante
+recibo, para posterior verificação da conformidade com as especificações
+
+•
+
+Recebimento Definitivo: Ocorrerá no prazo máximo de 5 (cinco) dias
+úteis após o recebimento provisório, condicionado à conferência
+quantitativa e à realização de testes práticos de funcionamento e
+conectividade nos equipamentos eletrônicos, multimídia e de áudio da
+Estação HUB de Inovação (especialmente quanto à transmissão de sinal
+nos cabos HDMI de 15m e 20m e no splitter HDMI 1x4), mediante atesto
+na Nota Fiscal ou termo detalhado.
+
+5.4. Recusa e Substituição: Os bens poderão ser rejeitados, no todo ou em
+
+falhas de sinal, mau contato ou avarias durante os testes. A contratada deverá
+providenciar a retirada e a substituição integral do item no prazo máximo de 5
+(cinco) dias úteis, contados da notificação oficial, às suas expensas e sem ônus
+para a Administração.
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+parte, quando entregues em desacordo com as especificações ou apresentarem
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+deste Termo de Referência.
+
+5.5. Garantia Técnica: O prazo de garantia dos bens é de, no mínimo, 90
+(noventa) dias contra defeitos de fabricação, nos termos do art. 26, II, do Código
+de Defesa do Consumidor (Lei nº 8.078/1990), contado a partir do primeiro dia
+útil subsequente ao recebimento definitivo, prevalecendo a garantia contratual
+do fabricante caso seja superior.
+6. MODELO DE GESTÃO DO CONTRATO
+6.1. O contrato (ou instrumento equivalente – Nota de Empenho) deverá ser
+executado fielmente pelas partes, de acordo com as cláusulas avençadas e as
+normas da Lei nº 14.133/2021, respondendo cada parte pelas consequências de
+
+6.2. A execução e o recebimento do objeto serão acompanhados e fiscalizados
+pelos seguintes servidores designados pela Agência de Inovação e
+Desenvolvimento:
+•
+
+Gestor: Carmen Helenita Sari – Matrícula nº 17493 (Suplente: Paulo
+Ricardo Neves – Matrícula nº 31261)
+
+•
+
+Fiscal Administrativo: Kamila Rodrigues Kanawate – Matrícula nº 21456
+(Suplente: Jeannine Regiane Chrestani da Rosa – Matrícula nº 29164)
+Fiscal Técnico: José Vitor Camargo – Matrícula nº 33455 (Suplente:
+James Vieira da Silva – Matrícula nº 29152)
+
+6.3. O fiscal técnico verificará a conformidade das especificações e
+acompanhará os testes práticos de funcionamento na Estação HUB de Inovação;
+o fiscal administrativo verificará a regularidade fiscal e documental para
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+•
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+sua inexecução total ou parcial.
+
+liquidação da despesa; e o gestor coordenará o processo de acompanhamento
+e eventuais notificações à contratada.
+7. CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+7.1. Liquidação: Recebida a Nota Fiscal ou documento de cobrança equivalente
+após o recebimento definitivo e os testes de funcionamento, correrá o prazo de
+até 18 (dezoito) dias úteis para fins de liquidação, condicionado à comprovação
+da manutenção das condições de habilitação fiscal, social e trabalhista da
+contratada.
+7.2. Pagamento: O pagamento será efetuado em parcela única, no prazo de até
+
+mediante ordem bancária para crédito em banco, agência e conta corrente
+indicados pela contratada.
+7.3. Havendo erro na apresentação da Nota Fiscal ou circunstância que impeça
+a liquidação da despesa, o pagamento ficará sobrestado até que a contratada
+providencie as medidas saneadoras, reiniciando-se o prazo após a comprovação
+da regularização da situação, sem ônus ao contratante.
+8. FORMA E CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+
+selecionado por meio da realização de procedimento de contratação direta
+(Dispensa de Licitação), com adoção do critério de julgamento pelo MENOR
+PREÇO GLOBAL (Lote Único).
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+8.1. Forma de Seleção e Critério de Julgamento: O fornecedor será
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+18 (dezoito) dias úteis contados da finalização da liquidação da despesa,
+
+8.2. Exigências de Habilitação: Por tratar-se de contratação para entrega
+imediata de bens comuns de pequeno valor, nos termos do art. 70, inciso III, da
+Lei nº 14.133/2021, exigir-se-á apenas a comprovação de:
+•
+
+Habilitação Jurídica: Ato constitutivo, estatuto ou contrato social em
+vigor (ou certificado de MEI/requerimento de empresário) e documento de
+identificação do representante legal;
+
+•
+
+Regularidade Fiscal, Social e Trabalhista: Inscrição no CNPJ;
+regularidade perante a Fazenda Federal (Conjunta RFB/PGFN e INSS);
+regularidade perante as Fazendas Estadual e Municipal do domicílio ou
+sede do fornecedor; regularidade relativa ao FGTS; e Certidão Negativa
+
+9. ESTIMATIVAS DO VALOR DA CONTRATAÇÃO
+9.1. O custo estimado total da contratação é de R$ 1.095,30 (um mil e noventa
+e cinco reais e trinta centavos), conforme custos unitários apostos na tabela do
+item 1.1, apurados mediante pesquisa de preços realizada nos parâmetros do
+art. 23 da Lei nº 14.133/2021.
+10. ADEQUAÇÃO ORÇAMENTÁRIA
+
+recursos próprios consignados no orçamento vigente da Agência de Inovação e
+Desenvolvimento de Ponta Grossa – AID, conforme classificação orçamentária
+a ser atestada pelo setor contábil/financeiro competente antes da emissão da
+Nota de Empenho:
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+10.1. As despesas decorrentes da presente contratação correrão à conta de
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+de Débitos Trabalhistas (CNDT);
+
+•
+
+Órgão / Unidade: Agência de Inovação e Desenvolvimento de Ponta
+Grossa – AID
+
+•
+
+•
+
+Dotação Orçamentária / Elemento de Despesa:
+o
+
+Reduzido: 31
+
+o
+
+Dotação: 08.003.19.573.0265.2.064.3.3.90.30
+
+o
+
+Desdobramento: 29.00
+
+Fonte de Recursos: Recursos Próprios
+
+Valor da Dispensa de Licitação por Valor: R$ 1.095,30 (um mil e noventa e cinco
+reais e trinta centavos)
+
+Empresa 2:
+FKJ CARTUCHOS LTDA
+CNPJ: 07.540.940/0001-12
+Rua Comendador Miró, 962 - Centro
+Ponta Grossa - PR
+Telefone (42) 3224-3665
+Empresa 3:
+CABTEC - ROSANA APARECIDA MIRANDA - ME
+CNPJ: 15.124.897/0001-32
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+Empresa 1 (Apresentou a melhor proposta):
+LUIZ EDUARDO BÜRKNER ME
+CNPJ: 15.236.541/0001-90
+Rua Saldanha Marinho, 68 - Centro
+Ponta Grossa - PR
+Telefone (42) 3025-7124
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+11. MAPA DE PREÇOS
+
+Rua Vinte e Quatro de Maio, 257, Loja 03, Centro
+Curitiba - PR
+Telefone: (41) 3222-0233
+Empresa 4:
+ELETRÔNICA PONTA GROSSA LTDA
+CNPJ: 75.071.894/0001-00
+Rua Comendador Miró, 806
+Ponta Grossa - PR
+Telefone (42) 3224-4959
+Empresa 5:
+CENTRAL NETWORK COMERCIAL - EIRELI
+CNPJ: 07.284.035/0001-49
+Rua Aurora, 48, Santa Efigênia
+São Paulo - SP
+Telefone: (11) 3334-3710
+11.1. JUSTIFICATIVA DA PESQUISA E DO MAPA DE PREÇOS
+
+Em cumprimento às normas regulamentares aplicáveis, realizou-se ampla
+pesquisa de mercado para aferição do valor estimado da contratação destinada
+à aquisição de cabos de áudio e vídeo (HDMI e P10/XLR), distribuidores de sinal
+(Splitter HDMI 1x4) e adaptadores diversos para a Estação HUB de Inovação,
+vinculada à Agência de Inovação e Desenvolvimento de Ponta Grossa – AID.
+Considerando a especificidade técnica conjunta dos materiais (especialmente
+cabos HDMI de longo alcance com blindagem reforçada e amplificação ativa de
+sinal) e a necessidade de cotação integrada com entrega imediata em Ponta
+Grossa – PR, a cesta de preços foi composta mediante consulta a 5 (cinco)
+fornecedores especializados nos ramos de informática, eletrônicos e
+sonorização profissional (Empresas 1 a 5 devidamente identificadas no Mapa de
+Preços), abrangendo estabelecimentos locais/regionais e fornecedores de
+abrangência nacional.
+
+Conforme justificado no Estudo Técnico Preliminar e no Termo de Referência, a
+contratação será julgada pelo critério de Menor Preço Global (Lote Único),
+visando garantir a padronização técnica dos componentes, a economicidade
+logística (evitando a pulverização de fretes em itens de baixo valor unitário) e a
+entrega conjunta e imediata de todos os periféricos.
+Na análise das propostas coletadas, verificou-se o seguinte cenário:
+Propostas Integrais (que cotaram todos os 8 itens do Lote Único):
+Apenas a Empresa 1 – LUIZ EDUARDO BÜRKNER ME (CNPJ
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+11.1.2. Análise Crítica das Cotações e Critério de Julgamento por Lote
+Único
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+11.1.1. Metodologia e Fontes da Pesquisa de Preços
+
+15.236.541/0001-90), no valor global de R$ 1.095,30, e a Empresa 2 – FKJ
+CARTUCHOS LTDA (CNPJ 07.540.940/0001-12), no valor global de R$
+1.511,00, apresentaram cotação para a totalidade dos itens demandados.
+Propostas Parciais: As Empresas 3 (CABTEC – Rosana Aparecida
+Miranda ME), 4 (Eletrônica Ponta Grossa Ltda) e 5 (Central Network
+Comercial Eireli) não dispunham ou não cotaram a totalidade dos itens que
+compõem o lote (deixando em branco os itens 5, 4 e 4/6/7/8,
+respectivamente). Dessa forma, os valores totais parciais dessas
+empresas não são comparáveis ao valor global do lote único, sendo seus
+preços unitários aproveitados exclusivamente como parâmetro auxiliar de
+verificação da compatibilidade dos preços praticados no mercado.
+11.1.3. Demonstração da Vantajosidade e do Valor Estimado
+
+Diante do exposto, certifica-se que o valor de R$ 1.095,30 reflete fielmente a
+realidade de mercado, apresenta plena vantajosidade econômica para a
+Administração e atende aos requisitos legais para a instrução da contratação
+direta por dispensa de licitação em razão do valor (art. 75, inciso II, da Lei nº
+14.133/2021).
+
+12. SANÇÕES
+O descumprimento das obrigações assumidas sujeitará a contratada às sanções
+administrativas cabíveis, na forma da Lei Federal nº 14.133/2021 e da
+
+13. DISPOSIÇÕES FINAIS
+Integram a instrução do processo, para fins de fundamentação da contratação,
+o Documento de Formalização da Demanda – DFD, o Estudo Técnico Preliminar
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+regulamentação aplicável, assegurados o contraditório e a ampla defesa.
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+Confrontando-se os valores unitários apresentados pela Empresa 1 (LUIZ
+EDUARDO BÜRKNER ME) com os preços unitários coletados nas demais
+empresas da cesta de pesquisa, constata-se que o orçamento global de R$
+1.095,30 (um mil e noventa e cinco reais e trinta centavos) encontra-se abaixo
+da média aritmética de mercado (a qual totaliza R$ 1.250,29 caso consideradas
+as médias unitárias de todos os itens pesquisados) e representa uma economia
+de R$ 415,70 (27,51%) em relação à segunda proposta integral válida (Empresa
+2 – R$ 1.511,00).
+
+– ETP e o mapa de preços, além dos demais documentos exigidos para a
+contratação direta.
+A contratação deverá ser realizada somente após a verificação da
+disponibilidade orçamentária, do enquadramento legal da dispensa, da
+documentação de habilitação e regularidade da empresa e das demais
+condições necessárias à adequada instrução do processo.
+14. RESPONSÁVEL PELA ELABORAÇÃO
+
+15. APROVAÇÃO DA AUTORIDADE COMPETENTE
+Aprovo o presente Termo de Referência, nos termos do art. 72, inciso VIII, da
+Lei nº 14.133/2021, e autorizo o prosseguimento da contratação.
+
+Tônia Mansani de Mira
+Presidente da Agência de Inovação e Desenvolvimento de Ponta Grossa
+
+Tramitado e Assinado Eletronicamente por Elotech
+
+Ponta Grossa – PR, 24 de novembro de 2026.
+
+Assinatura Eletronica - Verifique pelo QRCode ou pelo link: https://pontagrossa.oxy.elotech.com.br/app-signer/verify?code=ecada9ad-1b51-458d-9650-47360fb0f6e0
+
+Carmen Helenita Sari
+Matrícula nº 17.493
+Departamento Administrativo
+Agência de Inovação e Desenvolvimento de Ponta Grossa

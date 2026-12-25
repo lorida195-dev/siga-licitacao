@@ -1,0 +1,193 @@
+DF - COORDENADORIA DE EXECUCAO
+ORCAMENTARIA
+
+NOTA DE EMPENHO
+Ano Base: 2026
+Unidade Gestora
+10001 Assembleia Legislativa do Estado de Santa
+Catarina (ALESC)
+Número
+2026NE008674
+Data Referência
+14/12/2026
+Gestão
+00001 Gestão Geral
+Processo
+Nota Empenho Original
+Evento
+400013 - RC09-Emissão de Empenho da Despesa
+Pré-Empenhada
+Referência Legal
+Lei 14133/21 art. 75
+Pré-Empenho
+2026PE001466
+Credor
+36.141.688/0001-77 TBT BRINDES E
+PERSONALIZADOS LTDA
+Modalidade Empenho
+Ordinário
+Empenho Centralizado
+Não
+Endereço Credor
+RUA CIDADE DE IGUATU 84 - PROFIPO JOINVILLE - SC CEP: 89233-390
+Valor
+R$ 13.065,00
+Grupo Programação Financeira
+006 Demais Custeios
+Tipo Prestação Contas
+Tipo Contrato
+Aquisição
+Modalidade Licitação
+19 Dispensa de Licitação por Valor - Lei 14.133
+Transação
+0540 Nota Empenho
+Obedece Ordem
+Cronológica
+Nota de Empenho 2026NE008674 (2603872)
+
+SEI 26.0.000050162-9 / pg. 1
+
+Não
+Complemento
+Emenda Parlamentar
+Objeto Execução
+Unidade Gestora Nota Descentralização Crédito
+0
+Nota Descentralização Crédito
+Gestão Nota Descentralização Crédito
+0
+Contrato
+Histórico
+Despesa com aquisição de canecas e ecobags institucionais destinadas ao apoio das ações
+desenvolvidas pela Coordenadoria de Estágios, Integração e Desenvolvimento, especialmente no âmbito
+do Programa Antonieta de Barros (PAB) e das iniciativas de integração e desenvolvimento vinculadas ao
+Estágios ALESC. Processo SEI 26.0.000050162-9 e requisição GEAFIN 104992.
+Entrega Data
+Prazo
+0
+Limite
+Classificação Orçamentária
+Esfera
+Fiscal
+Unidade Orçamentária
+1001
+Programa Trabalho
+01 122 0920 0002 001144
+Função
+01 Administração Geral
+Subfunção
+122 Administração Geral
+Programa
+0920 Gestão Administrativa - Poder Legislativo
+Ação
+0002 Administração e manutenção de unidade
+gestoras
+Subação
+001144 Manutenção e serviços administrativos
+gerais
+Fonte Recurso
+1.500.100.000 Recursos Não Vinculados de
+Impostos - Receita Líquida Disponível - RLD Fonte Tesouro - (EC)
+Natureza Despesa
+33.90.32.99 Outros Materiais Distribuição Gratuita
+Cronograma Desembolso
+Janeiro
+Fevereiro
+Março
+Abril
+Nota de Empenho 2026NE008674 (2603872)
+
+SEI 26.0.000050162-9 / pg. 2
+
+Maio
+Junho
+Julho
+Agosto
+Setembro
+Outubro
+Novembro
+Dezembro
+R$ 13.065,00
+Descrição Itens
+Item
+Cód.
+Material
+Qtd
+Especificação
+Unidade
+Medida
+Valor
+Unitário
+Valor
+Total
+1
+108135a
+150
+SACOLA ESTÁGIOS ALESC - Ecobag
+100% algodão, preta, aproximadamente
+38 × 30 cm, gramatura mínima 150 g/m²,
+com alças reforçadas e logomarca
+ESTÁGIOS ALESC.
+un
+R$ 17,78
+R$ 2.667,00
+2
+108135b
+150
+SACOLA ESTÁGIOS ALESC - Ecobag
+100% algodão, branca,
+aproximadamente 38 × 30 cm,
+gramatura mínima 150 g/m², com alças
+reforçadas e logomarca ESTÁGIOS
+ALESC.
+un
+R$ 11,65
+R$ 1.747,50
+3
+108136a
+150
+Nota de Empenho 2026NE008674 (2603872)
+
+SEI 26.0.000050162-9 / pg. 3
+
+CANECA ESTÁGIOS ALESC - Caneca
+de porcelana preta, modelo tradicional,
+capacidade aproximada de 300 ml,
+acabamento brilhante e logomarca
+ESTÁGIOS ALESC.
+un
+R$ 35,31
+R$ 5.296,50
+4
+108136b
+150
+CANECA ESTÁGIOS ALESC - Caneca
+de porcelana branca, modelo tradicional,
+capacidade aproximada de 300 ml,
+acabamento brilhante e logomarca
+ESTÁGIOS ALESC.
+un
+R$ 22,36
+R$ 3.354,00
+LEONARDO LORENZETTI
+Ordenador Primário
+JOSE ABEL DO NASCIMENTO
+Ordenador Secundário
+
+Florianópolis, datado e assinado eletronicamente.
+
+Documento assinado eletronicamente por JOSE ABEL DO NASCIMENTO, Diretor
+Financeiro, em 15/12/2026, às 12:22, conforme art. 1º, III, "b", da Lei 11.419/2006.
+
+Documento assinado eletronicamente por LEONARDO LORENZETTI, Diretor-Geral, em
+15/12/2026, às 14:32, conforme art. 1º, III, "b", da Lei 11.419/2006.
+
+A autenticidade do documento pode ser conferida no site https://sei.alesc.sc.gov.br/verificaassinatura informando o código verificador 2603872 e o código CRC FEA3E8AE.
+
+26.0.000050162-9
+
+2603872v1
+
+Nota de Empenho 2026NE008674 (2603872)
+
+SEI 26.0.000050162-9 / pg. 4

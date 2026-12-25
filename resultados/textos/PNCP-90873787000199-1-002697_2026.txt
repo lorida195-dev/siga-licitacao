@@ -1,0 +1,148 @@
+MUNICÍPIO DE BOM PRINCÍPIO
+CNPJ: 90.873.787/0001-99
+Solicitação de Compra de
+Material/Serviços n° 2026/4810
+
+Centro de Custo:
+Usuário Tramitador:
+Entidade:
+
+5 - SECRETARIA MUNICIPAL DA SAÚDE E ASSIST SOCIAL
+NOERI EMMERICH JUWER (Usuário: 00153685050)
+Município de Bom Princípio
+
+Data de Cadastro: 15/12/2026
+Dados da Despesa
+Exercicio
+
+Órgão
+
+Unid.
+
+Fun.
+
+S.Fun.
+
+Prog.
+
+P/A
+
+Rec. Cat. Desp.
+
+2026
+
+7
+
+2
+
+10
+
+301
+
+5
+
+2031
+
+40
+
+Despesa
+
+Cód Total por Despesa
+
+339039190000000
+
+MANUTENCAO E CONSERVACAO
+7165
+DE VEICULOS
+339039000000000
+OUTROS SERVIÇOS DE
+716
+TERCEIROS - PESSOA JURÍDICA
+Projeto: MANUT.SEC.MUN.SAUDE E ASSIST. SOCIAL
+Órgão: 7 - SEC. MUN. DA SAÚDE E ASSISTÊNCIA SOCIAL
+Fonte de Recurso: ASPS
+
+R$100,00
+
+Valores do tipo menor cotação
+Item
+1
+
+2
+
+Despesa
+
+Produto
+
+Un. Medida
+
+7165
+30289 - SERVIÇO DE BORRACHARIA. COMPLEMENTO: MONTAGENS
+Fornecedor
+16336 - ANDERSON CARLOS SILVEIRA
+7165
+
+30289
+SERVIÇO
+BALANCEAMENTO
+
+DE
+
+BORRACHARIA.
+
+COMPLEMENTO:
+
+Quantidade
+
+Val.Unitário
+
+SER
+
+2,0000
+
+25,0000
+
+50,00
+
+25,0000
+
+50,00
+
+SER
+
+2,0000
+
+25,0000
+
+50,00
+
+25,0000
+
+50,00
+
+50,0000
+
+100,00
+
+Fornecedor
+16336 - ANDERSON CARLOS SILVEIRA
+Totalizador do tipo menor cotação
+
+4,0000
+
+Val.Total
+
+Complemento e Assinaturas
+Descrição CONTRATAÇÃO DE EMPRESA PARA PRESTAÇÃO DE SERVIÇOS DE BORRACHARIA PARA O VEÍCULO AMBULÂNCIA M. BENZ SPRINTER
+CDI TCA DE PLACA IYX-2083 DA SECRETARIA MUNICIPAL DA SAÚDE E ASSIST SOCIAL. A NECESSIDADE DE MANUTENÇÃO DOS
+VEÍCULOS OFICIAIS É RECORRENTE E ESSENCIAL PARA A CONTINUIDADE DOS SERVIÇOS OPERACIONAIS DO MUNICÍPIO.
+
+REJANE MARIA SCHLINDWEIN EGLIOR
+Secretária da Saúde
+Saúde - Secretária da Saúde
+
+Multi24h - Tecnologia em Gestão Pública, Sistema: Compras e Licitações
+Data de emissão 15/12/2026, Hora da emissão 08:58:37
+
+Emitido por NOERI EMMERICH JUWER
+Página 1 de 1
