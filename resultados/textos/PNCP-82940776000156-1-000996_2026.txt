@@ -1,0 +1,215 @@
+Página 1 de 4
+
+Estado de Santa Catarina
+
+PREFEITURA MUNICIPAL DE CAIBI
+ANEXO I
+FORMALIZAÇÃO DE DEMANDA PARA CONTRATAÇÕES DIRETAS
+1. IDENTIFICAÇÃO DO REQUISITANTE
+Requisitante:
+
+Secretaria municipal de administração e planejamento
+
+Responsável pela demanda:
+
+Miguel Piccoli
+
+Matrícula:
+
+101516/1
+
+E-mail institucional:
+
+administracao@caibi.sc.gov.br
+
+2. DOCUMENTO DE FORMALIZAÇÃO DE DEMANDA
+2.1 - Justificativa da necessidade da contratação:
+A pesquisa de preços constitui etapa obrigatória e estruturante de todo procedimento de
+contratação pública, sendo exigida expressamente pela Lei nº 14.133/2021, que em seu art. 23
+determina que o valor previamente estimado da contratação deva ser compatível com os preços
+praticados pelo mercado, definido com base em parâmetros como o Painel de Preços,
+contratações similares da Administração Pública, pesquisas em mídias especializadas, sítios
+eletrônicos de domínio amplo, cotações diretas com fornecedores e base nacional de notas
+fiscais eletrônicas. A instrução normativa federal que regulamenta essa matéria — IN SEGES nº
+65/2021 — reforça a necessidade de adoção combinada dessas fontes, priorizando os
+parâmetros dos incisos I e II do art. 5º. Diante da complexidade e do volume de informações
+exigidos, a realização manual dessa pesquisa demanda tempo expressivo dos servidores
+públicos, além de apresentar riscos de inconsistência, superfaturamento e vulnerabilidade a
+questionamentos pelos órgãos de controle.
+A ausência de ferramenta tecnológica adequada para suporte à pesquisa de preços expõe a
+Administração Municipal a riscos relevantes: estimativas de custo imprecisas, com possibilidade
+de contratações antieconômicas ou inexequíveis; insegurança jurídica dos agentes públicos
+envolvidos, ante a possibilidade de responsabilização por irregularidades na instrução
+processual; e morosidade na tramitação dos procedimentos licitatórios e de contratação direta,
+comprometendo a eficiência da gestão pública. Ressalta-se que a ausência de documentação
+técnica robusta na fase de pesquisa de preços tem sido sistematicamente apontada pelo Tribunal
+de Contas da União como impropriedade recorrente nas contratações públicas.
+A contratação de ferramenta eletrônica especializada em pesquisa e comparação de preços
+praticados pela Administração Pública mostra-se, portanto, medida de gestão necessária, apta
+a conferir celeridade, precisão e respaldo jurídico às estimativas de custo produzidas por este
+Município. A solução proposta permitirá o acesso a base de dados atualizada diariamente, com
+mais de 326 milhões de preços de entes públicos de todo o país, abrangendo fontes
+diversificadas em estrita conformidade com os parâmetros exigidos pelo art. 23 da Lei nº
+14.133/2021 e pela IN SEGES nº 65/2021, em observância aos princípios da eficiência, da
+economicidade e do planejamento, previstos no art. 5º da Lei nº 14.133/2021.
+
+Rua dos Imigrantes, nº 499 – Fone (49) 3648 0211 – CEP 89888-000
+https://caibi.atende.net/
+
+Página 2 de 4
+
+Estado de Santa Catarina
+
+PREFEITURA MUNICIPAL DE CAIBI
+2.2 - Descrição sucinta do objeto:
+CONTRATAÇÃO DE LICENÇA DE USO DE FERRAMENTA ELETRÔNICA DE PESQUISA E
+COMPARAÇÃO DE PREÇOS PÚBLICOS, VERSÃO PLUS.
+2.3 - Justificativa da escolha da solução entre as disponíveis no mercado:
+Na análise das alternativas disponíveis para atender à necessidade identificada, foram
+consideradas as seguintes possibilidades: (i) execução da pesquisa de preços exclusivamente
+por servidores próprios, mediante consulta manual às fontes disponíveis; (ii) adesão à ata de
+registro de preços de outro ente federativo; e (iii) contratação de ferramenta eletrônica
+especializada.
+i.
+Pesquisa manual pelos servidores — foi descartada por revelar-se ineficiente diante
+da exigência normativa de consulta a múltiplas fontes de forma combinada. A coleta
+de dados em portais públicos, bases de notas fiscais eletrônicas, sítios de domínio
+amplo e fornecedores, de forma individualizada, é procedimento moroso e sujeito a
+inconsistências que comprometem a qualidade da estimativa e expõem os agentes
+públicos a riscos de responsabilização, sem oferecer a rastreabilidade e a
+documentação exigidas pelos órgãos de controle.
+ii.
+Adesão a ata de registro de preços — não se revelou viável no momento da instrução
+desta demanda, pois não foi localizada ata vigente e adequada para o objeto
+pretendido em sistemas de registro de preços de outros entes, em condições mais
+vantajosas que a contratação direta ora proposta.
+iii.
+Contratação da ferramenta eletrônica Banco de Preços, da empresa NP Tecnologia
+e Gestão de Dados Ltda. — mostrou-se a mais vantajosa. A ferramenta reúne, em
+solução integrada, todas as fontes de pesquisa exigidas pela legislação vigente:
+Compras Governamentais, portais de entes públicos (mais de 1.131 fontes), sítios de
+domínio amplo (mais de 3.000 sites), notas fiscais eletrônicas (26 estados), tabelas
+referenciais (SINAPI, SICRO, CMED, CEASA, CONAB, BPS) e cotação direta com
+fornecedores, além de módulos auxiliares para elaboração de especificações técnicas
+e termos de referência. Trata-se do produto com registro no INPI sob nº
+BR512020000345-1, com atestado de exclusividade emitido pela ABES —
+Associação Brasileira das Empresas de Software (Certidão nº 250819/44.059), o que
+afasta a existência de ferramenta equivalente no mercado com o mesmo conjunto de
+funcionalidades. A solução é adotada por mais de 7.108 gestores públicos em todo o
+Brasil, incluindo o Tribunal de Contas da União e a Controladoria-Geral da União, o
+que atesta sua confiabilidade e aderência às exigências dos órgãos de controle.
+2.4 - Quantidade a ser contratada, quando couber, considerada a expectativa de
+consumo anual.
+A quantidade contratada corresponde a 1 (uma) licença de uso da ferramenta, com 1 (um)
+usuário, pelo período de 7 (sete) meses, compreendendo os meses de junho a dezembro de
+2026. A definição do período decorreu da necessidade imediata de suporte às pesquisas de
+preços para os procedimentos de contratação em curso e previstos para o exercício de 2026,
+alinhando a vigência ao encerramento do exercício financeiro vigente.
+ITEM
+1
+
+QTDE
+1
+
+UND
+UND
+
+DESCRIÇÃO
+LICENÇA DE SOFTWARE
+
+Rua dos Imigrantes, nº 499 – Fone (49) 3648 0211 – CEP 89888-000
+https://caibi.atende.net/
+
+Página 3 de 4
+
+Estado de Santa Catarina
+
+PREFEITURA MUNICIPAL DE CAIBI
+
+2.5 - Estimativa de despesa e definição do valor estimado da contratação com base na
+realização de pesquisa de preços devidamente documentada, com os parâmetros
+estabelecidos no art. 23, caput c/c § 4º, da Lei nº 14.133/2021, justificando, assim, o preço
+da contratação.
+O valor total estimado da contratação é de R$ 14.990,00 (catorze mil novecentos e noventa
+reais).
+A justificativa do preço foi realizada com fundamento no art. 23, § 1º, inciso II, da Lei nº
+14.133/2021.
+II - contratações similares feitas pela Administração Pública, em execução
+ou concluídas no período de 1 (um) ano anterior à data da pesquisa de
+preços, inclusive mediante sistema de registro de preços, observado o
+índice de atualização de preços correspondente;
+
+Foram identificadas três contratações homogêneas, todas pelo mesmo valor anual de R$
+19.640,00 (dezenove mil, seiscentos e quarenta reais), a saber: (i) SAAE — Serviço Autônomo
+de Água e Esgoto do Município de Codó/MA, Inexigibilidade nº 002/2025-SAAE, empenho de
+23/02/2026; (ii) Prefeitura Municipal de São João Nepomuceno/MG, Processo nº 051/2026,
+modalidade Inexigibilidade, Nota de Empenho nº 005179, emitida em 26/03/2026; e (iii)
+CIMDOCE — Consórcio Intermunicipal para o Desenvolvimento Sustentável do Médio Rio
+Doce/MG, Nota de Empenho nº 200/2026, emitida em 13/02/2026. A convergência de valores
+entre as três contratações de entes distintos, em período recente, demonstra que o preço
+praticado reflete a realidade de mercado, conferindo vantajosidade e economicidade à presente
+contratação.
+2.6 - Indicação da data pretendida para a conclusão da contratação, a fim de não gerar
+prejuízos ou descontinuidade das atividades do órgão ou da entidade
+A contratação será concluída em 31/12/2027, de modo a evitar prejuízos ou descontinuidade das
+atividades operacionais do órgão.
+2.7 - Grau de prioridade da contratação em baixo, médio ou alto:
+Esta contratação possui grau de prioridade alto, porquanto se trata de medida imprescindível
+para a regularidade e a qualidade das pesquisas de preços que embasam os procedimentos
+licitatórios e de contratação direta do Município, com impacto direto sobre a segurança jurídica
+dos agentes públicos e a economicidade das despesas públicas municipais. Sendo a pronta
+disponibilização indispensável para evitar atrasos, paralisações e comprometimento da
+qualidade dos serviços prestados à coletividade.
+2.8 - Razão da escolha do contratado (apenas nos casos de contratação direta).
+A empresa selecionada para a presente contratação é a NP Tecnologia e Gestão de Dados
+Ltda, inscrita no CNPJ sob o nº 07.797.967/0001-95, com sede na Rua Izabel a Redentora, nº
+2356, Edifício Loewen, Sala 117, Centro, CEP 83.005-010, São José dos Pinhais/PR,
+desenvolvedora e detentora exclusiva dos direitos autorais e de comercialização do programa
+Banco de Preços, conforme Certidão de Exclusividade nº 250819/44.059 emitida pela ABES —
+
+Rua dos Imigrantes, nº 499 – Fone (49) 3648 0211 – CEP 89888-000
+https://caibi.atende.net/
+
+Página 4 de 4
+
+Estado de Santa Catarina
+
+PREFEITURA MUNICIPAL DE CAIBI
+Associação Brasileira das Empresas de Software, com validade de 180 (cento e oitenta) dias a
+contar de 19 de agosto de 2025, e registro no INPI sob nº BR512020000345-1.
+A escolha da referida empresa decorre diretamente da natureza do objeto contratado: trata-se
+de ferramenta singular, sem equivalente no mercado com o mesmo conjunto de funcionalidades,
+o que torna a empresa a única apta ao atendimento da necessidade administrativa identificada.
+A proposta comercial apresentada (Proposta nº 13.047/2.026) é compatível com os preços
+praticados pelo fornecedor junto a outros entes públicos, conforme demonstrado no item 2.5,
+atestando a vantajosidade econômica da contratação.
+A habilitação da contratada será verificada nos termos do art. 68 da Lei nº 14.133/2021, que
+dispõe:
+Art. 68. As habilitações fiscal, social e trabalhista serão aferidas mediante a
+verificação dos seguintes requisitos:
+I – a inscrição no Cadastro de Pessoas Físicas (CPF) ou no Cadastro Nacional da
+Pessoa Jurídica (CNPJ);
+II – a inscrição no cadastro de contribuintes estadual e/ou municipal, se houver,
+relativo ao domicílio ou sede do licitante,
+pertinente ao seu ramo de atividade e compatível com o objeto contratual;
+III – a regularidade perante a Fazenda federal, estadual e/ou municipal do
+domicílio ou sede do licitante, ou outra equivalente, na forma da lei;
+IV – a regularidade relativa à Seguridade Social e ao FGTS, que demonstre
+cumprimento dos encargos sociais instituídos por lei;
+V – a regularidade perante a Justiça do Trabalho.
+
+Considerando a pertinência da demanda, AUTORIZO a presente aquisição, desde que
+verificada a existência de dotação orçamentária e recursos disponíveis.
+Município de Caibi, 21 de dezembro de 2026.
+Assinado de forma digital por
+
+MIGUEL
+MIGUEL PICCOLI:05415198911
+PICCOLI:05415198911 Dados: 2026.12.21 10:33:18
+-03'00'
+
+MIGUEL PICCOLI
+101516/1
+
+Rua dos Imigrantes, nº 499 – Fone (49) 3648 0211 – CEP 89888-000
+https://caibi.atende.net/
