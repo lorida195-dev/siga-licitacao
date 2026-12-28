@@ -1,0 +1,2231 @@
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+A Prefeitura Municipal de Penalva/MA, por intermédio do Fundo Municipal de Saúde de Penalva/MA, torna
+público que realizará licitação na modalidade PREGÃO ELETRÔNICO, pelo SISTEMA DE REGISTRO DE
+PREÇOS, com critério de julgamento de MENOR PREÇO POR ITEM, nos termos da Lei nº 14.133, de 1º de
+abril de 2021, da Lei Complementar nº 123/2006, dos Decretos Municipais nº 05 e nº 07, de 06 de março de
+2024, e demais normas aplicáveis, de acordo com as condições deste Edital e seus anexos. Caberá à
+Pregoeira designada pela Portaria nº 083/2025-GAPRE a condução do certame.
+PROCESSO ADMINISTRATIVO: 023/2026-SEMUS
+DATA DE ABERTURA: 12/01/2027, às 11:00h (horário de Brasília)
+ENDEREÇO ELETRÔNICO: https://portaldecompras.penalva.ma.gov.br
+MODO DE DISPUTA: Aberto
+CRITÉRIO DE JULGAMENTO: Menor preço por item
+PARTICIPAÇÃO: Itens 01 a 38 exclusivos de ME/EPP, observadas as condições legais
+ORÇAMENTO ESTIMADO: Sigiloso, nos termos do art. 24 da Lei nº 14.133/2021
+1. DO OBJETO
+1.1. Registro de preços para futura e eventual aquisição de fardamento, rouparia hospitalar e
+acessórios, incluindo a confecção e a personalização quando aplicáveis, destinados ao atendimento
+das necessidades da rede municipal de saúde de Penalva/MA, conforme especificações, quantidades e
+condições do Anexo I – Termo de Referência (TR). O objeto possui natureza de fornecimento contínuo,
+conforme o art. 6º, inciso XV, da Lei nº 14.133/2021.
+1.2. A licitação é dividida em 38 (trinta e oito) itens independentes, com julgamento e adjudicação pelo menor
+preço por item. O licitante poderá participar de um ou mais itens, devendo cotar a integralidade do quantitativo
+estimado de cada item escolhido. Não será admitida proposta parcial de um mesmo item.
+1.3. O orçamento estimado terá caráter temporariamente sigiloso, conforme art. 24 da Lei nº 14.133/2021 e
+art. 40 do Decreto Municipal nº 05/2024. Permanecerá disponível aos órgãos de controle interno e externo,
+sem prejuízo dos quantitativos, unidades, especificações e demais informações necessárias à elaboração
+das propostas. A decisão motivada consta do TR e dos autos; a divulgação ocorrerá ao término do julgamento,
+ressalvada a divulgação motivada durante a negociação.
+1.4. Os itens 01 a 38 são exclusivos de microempresas (ME) e empresas de pequeno porte (EPP), porque o
+valor total estimado de cada item não ultrapassa R$ 80.000,00, em aplicação do art. 48, inciso I, da Lei
+Complementar nº 123/2006, na redação aplicável à publicação deste edital em 28/12/2026. Não haverá
+divisão em cota principal e cota reservada nestes itens. O enquadramento por item integra o TR.
+1.5. O tratamento favorecido observará o art. 4º da Lei nº 14.133/2021, os arts. 42 a 49 da Lei Complementar
+nº 123/2006 e o art. 34 da Lei nº 11.488/2007, quando aplicável. O MEI poderá participar se sua atividade e
+seu enquadramento permitirem o fornecimento.
+1.6. O licitante que pretenda usufruir do tratamento diferenciado deverá declarar que atende aos requisitos
+de enquadramento e que, no ano-calendário de realização da licitação (2027), ainda não celebrou contratos
+com a Administração Pública cujos valores somados ultrapassem o limite de receita bruta admitido para
+enquadramento como EPP, nos termos do art. 4º, § 2º, da Lei nº 14.133/2021. Nos contratos de vigência
+superior a um ano, considerar-se-á o valor anual, nos termos do § 3º.
+1.7. A declaração será feita preferencialmente em campo próprio do sistema ou por arquivo. A Pregoeira
+poderá diligenciar para confirmar a veracidade, inclusive por consulta ao PNCP e aos portais de transparência,
+ou solicitar relação dos contratos celebrados no respectivo ano-calendário, identificando órgão contratante,
+número, data, objeto, vigência e valor pertinente. A declaração falsa ou a obtenção indevida de benefício
+sujeitam o responsável às sanções legais, assegurada defesa.
+1.8. A verificação do mercado e a motivação do tratamento favorecido observarão as hipóteses do art. 49 da
+LC nº 123/2006. Alteração de especificação, orçamento ou enquadramento que afete a formulação das
+propostas exigirá retificação e divulgação com reabertura do prazo legal. Antes da publicação, deverá constar
+dos autos a verificação da existência de, no mínimo, três fornecedores competitivos enquadrados como
+ME/EPP, sediados local ou regionalmente e capazes de cumprir as exigências de cada item, bem como da
+vantajosidade do benefício e da ausência de prejuízo ao objeto. A pesquisa não constitui restrição territorial
+à participação. Constatada hipótese de afastamento do tratamento favorecido, o enquadramento do item será
+revisto de forma motivada, antes da disputa, com a publicidade e o prazo legal cabíveis.
+
+1
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+2. DO SISTEMA DE REGISTRO DE PREÇOS
+2.1. O registro de preços é adotado em razão da necessidade permanente de abastecimento e reposição dos
+materiais, da demanda variável e do fornecimento parcelado. A natureza contínua do objeto, nos termos do
+art. 6º, inciso XV, da Lei nº 14.133/2021, não implica obrigação de aquisição de qualquer quantidade mínima
+na ata, conforme art. 83 da mesma Lei.
+2.2. O Fundo Municipal de Saúde de Penalva/MA é o órgão gerenciador, único demandante e único
+contratante previsto na formação da Ata de Registro de Preços, sem órgãos participantes adicionais. Fica
+dispensada a realização da Intenção de Registro de Preços (IRP), nos termos do art. 86, § 1º, da Lei nº
+14.133/2021 e do art. 8º, § 2º, do Decreto Municipal nº 07/2024, conforme motivação expressa no item 15.6
+do Termo de Referência (Anexo I). As condições de gerenciamento, adesão, registro, validade, revisão,
+cancelamento e cadastro de reserva constam do Anexo II. A adesão posterior será admitida somente a órgãos
+e entidades da Administração Pública municipal, na condição de não participantes, conforme o art. 86, § 3º,
+II, da Lei nº 14.133/2021 e as condições do Anexo II.
+2.3. Os quantitativos do TR correspondem ao limite para o período inicial de 12 meses. A renovação integral
+ou parcial, por ocasião de eventual prorrogação da ata, observará os requisitos e limites previstos no item 9
+deste Edital e no Anexo II. A existência do registro não impede licitação específica devidamente motivada.
+3. DA PARTICIPAÇÃO NA LICITAÇÃO
+3.1. Poderão participar os interessados previamente credenciados no Portal de Compras Eletrônicas do
+Município, com atividade compatível com o objeto do item, que atendam aos requisitos de participação
+exclusiva previstos no item 1. Não se exige condição de fabricante, admitida a participação de revendedor ou
+distribuidor legalmente apto.
+3.2. O credenciamento implica responsabilidade pelas transações realizadas em nome do licitante, inclusive
+por representante. Compete-lhe manter atualizados seus dados e acompanhar as mensagens e operações
+no sistema, assumindo os riscos de sua desconexão ou omissão.
+3.3. Não poderão disputar o certame os sujeitos abrangidos pelas vedações do art. 14 da Lei nº 14.133/2021,
+inclusive: pessoa física ou jurídica impedida por sanção vigente e aplicável; aquele que mantenha vínculo
+técnico, comercial, econômico, financeiro, trabalhista ou civil com dirigente ou agente público atuante na
+licitação, fiscalização ou gestão, ou seja seu cônjuge, companheiro ou parente em linha reta, colateral ou por
+afinidade até o terceiro grau; empresas controladoras, controladas ou coligadas concorrendo entre si; pessoa
+condenada judicialmente, com trânsito em julgado, nos cinco anos anteriores à divulgação do edital, pela
+exploração de trabalho infantil, submissão a condições análogas às de escravo ou contratação ilícita de
+adolescentes; e os autores de projetos e empresas relacionadas nas hipóteses legais, quando pertinentes.
+3.4. Não poderá participar, direta ou indiretamente, agente público do órgão contratante, observadas as regras
+referentes a conflito de interesses (art. 9º, § 1º). A vedação estende-se a quem atuar em substituição a pessoa
+sancionada para burlar a penalidade, se demonstrada a prática ilícita nos termos do art. 14, § 1º.
+3.5. Não se admite participação em consórcio, considerando a natureza comum dos bens, a divisão em itens
+independentes, a ausência de complexidade que demande reunião de capacidades empresariais e o
+tratamento exclusivo de ME/EPP, nos termos do art. 15 da Lei nº 14.133/2021. A motivação integra o
+planejamento da contratação.
+3.6. A participação de cooperativas será admitida desde que atendidos os requisitos do art. 16 da Lei nº
+14.133/2021, quando pertinentes ao objeto, e o enquadramento legal para o tratamento favorecido. Não será
+admitida intermediação irregular de mão de obra.
+3.7. As condições de participação serão verificadas antes da aceitação da proposta e da habilitação,
+respeitados o contraditório e a diligência quando houver dúvida fundada.
+4. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+4.1. Nesta licitação, a fase de habilitação sucederá às fases de apresentação de propostas e lances e de
+julgamento, nos termos do art. 17 da Lei nº 14.133/2021.
+4.2. Os licitantes encaminharão exclusivamente pelo sistema eletrônico a proposta com o preço do item, de
+acordo com o critério deste edital, até a data e o horário de abertura da sessão. Até esse momento, poderão
+retirar ou substituir a proposta.
+4.3. No cadastro da proposta, o licitante declarará: a) ciência e concordância com as condições do Edital e
+anexos; b) cumprimento dos requisitos de habilitação e inexistência de impedimento; c) que sua proposta
+compreende integralmente os custos necessários ao atendimento das obrigações trabalhistas asseguradas
+na Constituição, nas leis, nas normas infralegais e nas convenções coletivas vigentes na data de
+apresentação, conforme art. 63, § 1º; d) cumprimento do art. 7º, XXXIII, da Constituição; e) cumprimento das
+2
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+exigências de reserva de cargos para pessoas com deficiência e reabilitados da Previdência Social, quando
+aplicáveis; f) enquadramento e atendimento aos requisitos do tratamento favorecido do item 1.
+4.4. Não haverá ordem de classificação na etapa de cadastramento. Os documentos da proposta do
+convocado ficarão disponíveis para acesso público após a fase de lances, observadas as regras de sigilo
+aplicáveis.
+4.5. Somente o licitante provisoriamente vencedor será convocado para apresentar os documentos de
+habilitação, observada a sequência do art. 63, II e III. O licitante deverá acompanhar as operações no sistema
+durante todo o procedimento.
+4.6. A falsidade de qualquer declaração sujeitará o licitante às sanções legais. A declaração não afasta a
+verificação documental e as diligências previstas neste edital.
+5. DO PREENCHIMENTO DA PROPOSTA
+5.1. A proposta inicial e a proposta adequada deverão conter, por item: número do item, descrição, unidade
+de fornecimento, quantidade integral, marca e modelo ou referência do produto, quando existentes, fabricante
+quando identificável, preço unitário e total em reais, com até duas casas decimais, e demais informações
+necessárias à identificação do bem. Para item confeccionado sob encomenda sem marca comercial, indicar
+fabricação própria ou identificação equivalente, sem obrigação de marca inexistente.
+5.2. Os preços compreenderão todos os custos diretos e indiretos, inclusive material, confecção,
+personalização, tributos, frete, embalagem, seguros, encargos e demais despesas do fornecimento no local
+indicado no TR. O preço total será o produto do preço unitário pela quantidade cotada.
+5.3. Não será admitida proposta com preços distintos em razão do local de entrega, forma de
+acondicionamento ou tamanho dentro das faixas especificadas, nem proposta parcial de quantidade do item.
+As especificações do item no TR prevalecem sobre descrições resumidas do sistema.
+5.4. Os preços ofertados são de responsabilidade exclusiva do licitante, não lhe assistindo direito de pleitear
+alteração por erro, omissão ou outro pretexto, ressalvadas as hipóteses legais de saneamento e
+recomposição.
+5.5. O prazo de validade da proposta será de, no mínimo, 60 (sessenta) dias, contado da data de abertura da
+sessão. Se expirar sem convocação, ficam os licitantes liberados dos compromissos assumidos, salvo
+anuência em prorrogá-lo.
+5.6. Não será exigida garantia de proposta (art. 58 da Lei nº 14.133/2021), nem garantia de execução
+contratual (art. 96), considerando a natureza do objeto, a aferição na entrega e o pagamento apenas dos bens
+efetivamente aceitos.
+5.7. É vedada a subcontratação integral do objeto ou a transferência da responsabilidade contratual. Poderá
+ser autorizada previamente e por escrito, em cada caso, a subcontratação parcial de atividades acessórias,
+como personalização ou acabamento, nos limites estritamente necessários e definidos pela Administração,
+mediante comprovação da capacidade técnica pertinente do subcontratado, avaliada e juntada aos autos,
+sem afastar a responsabilidade integral da contratada. A compra regular de produtos acabados de fabricantes,
+por revendedores legalmente aptos, e o transporte por terceiros, sem transferência da obrigação de
+fornecimento, não caracterizam subcontratação integral. É vedada a subcontratação de pessoa física ou
+jurídica nas hipóteses de vínculo ou parentesco previstas no art. 122, § 3º, da Lei nº 14.133/2021, inclusive
+vínculo técnico, comercial, econômico, financeiro, trabalhista ou civil de pessoa ou de seus dirigentes com
+dirigente do órgão contratante ou agente público atuante na licitação, fiscalização ou gestão, ou quando forem
+seus cônjuges, companheiros ou parentes, em linha reta, colateral ou por afinidade, até o terceiro grau.
+6. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES
+6.1. A abertura ocorrerá automaticamente em sessão pública no sistema eletrônico na data e horário indicados.
+O sistema disponibilizará campo próprio de comunicação entre a Pregoeira e os licitantes.
+6.2. A Pregoeira verificará as propostas e desclassificará as que apresentarem vícios insanáveis ou não
+atenderem às condições do Edital, registrando a fundamentação no sistema. O sistema ordenará as propostas
+classificadas, que participarão da etapa de lances. A ausência de desclassificação inicial não impede
+julgamento posterior em sentido diverso.
+6.3. Iniciada a etapa competitiva, os lances serão enviados exclusivamente pelo sistema eletrônico, pelo valor
+unitário do item, observados os requisitos do Edital. O licitante será informado imediatamente do recebimento
+e do valor consignado no registro.
+6.4. O licitante somente poderá oferecer lance inferior ao último por ele ofertado e registrado. Será admitido
+lance intermediário. O intervalo mínimo de diferença de valores entre os lances, tanto intermediários quanto
+em relação ao que cobrir a melhor oferta, será de R$ 0,01 (um centavo), conforme art. 57 da Lei nº
+14.133/2021, compatível com a precisão de duas casas decimais.
+3
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+6.5. Adotar-se-á o modo de disputa aberto, com lances públicos e sucessivos, vedada a identificação do
+licitante durante a disputa. A duração inicial da etapa de lances será de dez minutos, prorrogada
+automaticamente pelo sistema por períodos sucessivos de dois minutos sempre que houver lance nos últimos
+dois minutos, inclusive lance intermediário. Não havendo novos lances no período de prorrogação, a sessão
+competitiva se encerrará automaticamente.
+6.6. Após a definição da melhor proposta, se a diferença em relação à proposta classificada em segundo lugar
+for de, no mínimo, 5% (cinco por cento), a Pregoeira poderá admitir, justificadamente e com apoio da equipe,
+o reinício da disputa aberta exclusivamente para definição das demais colocações, convocando os licitantes
+remanescentes para apresentação de lances intermediários, conforme o art. 56, § 4º, da Lei nº 14.133/2021
+e as funcionalidades do sistema. Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele
+recebido e registrado em primeiro lugar.
+6.7. Durante a sessão pública, os licitantes serão informados em tempo real do menor lance registrado,
+vedada a identificação do licitante. Se o licitante não apresentar lances, concorrerá com o valor de sua
+proposta inicial.
+6.8. No caso de desconexão da Pregoeira durante a etapa competitiva, o sistema poderá permanecer
+acessível para recepção de lances. Se a desconexão persistir por tempo superior a dez minutos, a sessão
+será suspensa e reiniciada somente após decorridas, no mínimo, 24 (vinte e quatro) horas da comunicação
+expressa do fato aos participantes no sistema eletrônico, observado eventual prazo regulamentar superior.
+6.9. Em caso de empate real, serão utilizados os critérios sucessivos do art. 60 da Lei nº 14.133/2021,
+inclusive disputa final, avaliação de desempenho contratual prévio quando disponível, ações de equidade
+entre homens e mulheres no ambiente de trabalho e programa de integridade, seguidos das preferências
+legais do § 1º, quando aplicáveis. Persistindo o empate, utilizar-se-á sorteio eletrônico ou procedimento
+público registrado.
+6.10. O empate ficto dos arts. 44 e 45 da LC nº 123/2006 não incide entre participantes de itens
+exclusivamente destinados a ME/EPP. Se, por retificação regularmente publicada, houver item de ampla
+participação, aplicar-se-á a preferência legal no julgamento desse item.
+6.11. Definida a melhor proposta, a Pregoeira deverá encaminhar contraproposta ao licitante mais bem
+classificado, por meio do sistema eletrônico, visando à obtenção de condições mais vantajosas, vedada
+negociação em condições diversas das previstas no edital, nos termos do art. 61 da Lei nº 14.133/2021 e do
+art. 69 do Decreto Municipal nº 05/2024. A negociação será pública e poderá ser acompanhada pelos demais
+licitantes. Se, mesmo após a negociação, a proposta permanecer acima do preço máximo, será
+desclassificada, podendo a Pregoeira negociar com os demais classificados, na ordem de classificação,
+conforme art. 61, § 1º.
+6.12. A Pregoeira solicitará ao licitante melhor classificado o envio da proposta adequada ao último lance ou
+à negociação, no prazo de 3 (três) horas contado da convocação no sistema, prorrogável motivadamente por
+solicitação apresentada antes do término, ou de ofício quando necessário. A proposta não poderá majorar o
+preço final.
+6.13. O resultado da negociação será divulgado aos licitantes e juntado aos autos. A Pregoeira iniciará a fase
+de julgamento da proposta.
+7. DA FASE DE JULGAMENTO
+7.1. Encerrada a negociação, serão verificadas as condições de participação, inclusive o tratamento
+favorecido, e a existência de sanções impeditivas, mediante consultas aos cadastros CEIS, CNEP e demais
+bases oficiais pertinentes. O alcance da sanção e sua vigência serão avaliados conforme o caso; eventual
+indício de burla será objeto de diligência, assegurada manifestação do licitante.
+7.2. A proposta classificada em primeiro lugar será analisada quanto à adequação ao objeto, às
+especificações, às condições de fornecimento e à compatibilidade com o preço máximo do item, mantido
+sigiloso na forma do item 1. Poderá ser solicitada manifestação técnica da SEMUS quando necessária à
+avaliação objetiva.
+7.3. Serão desclassificadas as propostas que apresentarem vícios insanáveis; não obedecerem às
+especificações técnicas; apresentarem preços inexequíveis ou permanecerem acima do preço máximo; não
+tiverem sua exequibilidade demonstrada quando exigido; ou apresentarem desconformidade insanável com
+as exigências do edital, conforme art. 59 da Lei nº 14.133/2021.
+7.4. Para bens em geral, propostas inferiores a 50% do valor estimado constituem indício de inexequibilidade,
+e não motivo de desclassificação automática. A Pregoeira assegurará ao licitante a demonstração de
+exequibilidade, nos termos do art. 59, § 2º, da Lei nº 14.133/2021 e dos arts. 70 e 71 do Decreto Municipal nº
+05/2024, mediante documentos idôneos, como cotações, notas fiscais, memória de custos, condições de
+estoque, logística ou outras evidências pertinentes. Outros indícios concretos também poderão ensejar
+4
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+diligência. A inexequibilidade somente será reconhecida após diligência que demonstre, cumulativamente,
+que o custo do licitante ultrapassa o valor da proposta e que inexistem custos de oportunidade capazes de
+justificar a oferta, mediante decisão motivada.
+7.5. Erros formais e aritméticos sanáveis poderão ser corrigidos, desde que não alterem a substância da
+oferta nem majorem seu preço. Não será exigida planilha detalhada de formação de preços de todos os
+licitantes como requisito ordinário, sem prejuízo da diligência necessária em caso concreto.
+7.6. Não será exigida apresentação de amostra, prova de conceito ou protótipo na disputa ou no julgamento.
+A conformidade será aferida pela descrição, pela documentação técnica pertinente e pela inspeção dos bens
+entregues, observadas as exigências do TR.
+7.7. Para os itens 15 a 21, o provisoriamente vencedor apresentará documentação técnica do fabricante ou
+outros meios idôneos que identifiquem o modelo e comprovem o desempenho do produto acabado segundo
+ABNT NBR 16064:2024 ou norma técnica equivalente aplicável, as condições e os limites de
+reprocessamento, bem como a adequação ao uso cirúrgico e ao fornecimento não estéril. Quando legalmente
+sujeitos à regularização como dispositivo médico, comprovará registro ou notificação perante a ANVISA, de
+acordo com a categoria de risco e a regulamentação vigente, admitida demonstração fundamentada de
+dispensa legal.
+7.8. Para os itens 01 e 07, especificados como equipamentos de proteção individual (EPI), deverá ser
+apresentado o Certificado de Aprovação (CA) do modelo ofertado, pertinente ao risco indicado no quadro do
+TR, observada a NR-6 e a NR-32, quando aplicável. O item 36 é calçado de trabalho fechado e antiderrapante,
+não destinado a substituir EPI específico; não se exigirá CA de mero calçado de trabalho ou vestimenta de
+identificação não enquadrada como EPI. A conformidade com as características do TR será exigida em todos
+os casos.
+7.9. A documentação do produto prevista nos subitens anteriores integra o julgamento da proposta, não a
+comprovação de experiência passada do fornecedor. Admitir-se-ão fichas técnicas, catálogos, relatórios de
+ensaio, certificados ou outros documentos idôneos, conforme o requisito a provar, sem exigir marca ou
+certificado de entidade determinada em caráter exclusivo. A documentação deverá identificar o produto
+efetivamente ofertado.
+7.10. O prazo para encaminhamento da documentação técnica, quando convocada, será de 3 (três) horas,
+prorrogável motivadamente quando necessário, observada a natureza do documento e a igualdade entre
+participantes. Podem ser aceitos documentos já encaminhados com a proposta adequada. A verificação na
+entrega não substitui a comprovação exigida no julgamento.
+7.11. Se a proposta for desclassificada, será examinada a proposta subsequente, sucessivamente, na ordem
+de classificação, com negociação quando cabível. A decisão será motivada e divulgada no sistema.
+8. DA FASE DE HABILITAÇÃO
+8.1. A habilitação compreenderá os requisitos jurídicos, fiscais, sociais, trabalhistas, técnicos e econômicofinanceiros, nos termos dos arts. 62 a 70 da Lei nº 14.133/2021 e do item 13 do TR, observada a
+regulamentação municipal. A entrega imediata não implica dispensa automática de habilitação.
+8.2. O licitante melhor classificado e cuja proposta tenha sido aceita será convocado a apresentar os
+documentos no sistema em até 3 (três) horas, prorrogável motivadamente por igual período, mediante
+solicitação tempestiva ou de ofício quando necessário. Serão admitidos documentos digitais verificáveis,
+originais, cópias ou registros cadastrais idôneos, na forma da legislação. A consulta a sítios eletrônicos oficiais
+constitui meio legal de prova.
+8.3. HABILITAÇÃO JURÍDICA E IDENTIFICAÇÃO: comprovante de inscrição no CNPJ ou CPF, conforme o
+caso. Quando necessário para demonstrar existência jurídica, representação e enquadramento nos itens
+exclusivos, admite-se consulta ao cadastro oficial, Certificado da Condição de Microempreendedor Individual
+(CCMEI), registro empresarial, ato constitutivo ou documento equivalente pertinente à natureza do licitante,
+limitado à comprovação indispensável. A representação poderá ser comprovada por procuração ou
+instrumento equivalente, quando não decorrer do próprio registro.
+8.4. REGULARIDADE FISCAL, SOCIAL E TRABALHISTA: Prova de inscrição no CNPJ e no cadastro
+estadual e/ou municipal de contribuintes, se houver, pertinente à atividade; certidão conjunta RFB/PGFN de
+tributos federais, Seguridade Social e Dívida Ativa da União; certidões de débitos tributários e dívida ativa
+estadual e municipal da sede ou domicílio, em conjunto ou separadamente conforme o órgão emissor, quanto
+aos tributos pertinentes; CRF/FGTS e CNDT. Serão aceitas certidões positivas com efeitos de negativas e
+comprovação de dispensa legal, quando cabível, observado o item 8.9.
+8.5. QUALIFICAÇÃO TÉCNICA: Apresentação de um ou mais atestados emitidos por pessoa jurídica de
+direito público ou privado, comprovando fornecimento anterior de bens similares, de complexidade
+operacional equivalente ou superior, para os itens que constituam parcelas de maior relevância ou valor
+5
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+significativo, assim identificadas na forma do art. 67, § 1º, da Lei nº 14.133/2021. Admitido o somatório de
+atestados, sem exigência de quantitativo mínimo, local ou época específica. A Administração poderá
+diligenciar para verificar autenticidade, inclusive mediante contratos e notas fiscais.
+8.6. QUALIFICAÇÃO ECONÔMICO-FINANCEIRA: Balanço patrimonial, DRE e demais demonstrações
+contábeis dos dois últimos exercícios sociais legalmente exigíveis; certidão negativa de feitos sobre falência
+expedida pelo distribuidor da sede; índices de Liquidez Geral (LG = (AC + RLP)/(PC + PNC)), Liquidez
+Corrente (LC = AC/PC) e Solvência Geral (SG = AT/(PC + PNC)), iguais ou superiores a 1,00, mediante
+demonstrações contábeis e memória de cálculo. AC: ativo circulante; RLP: realizável a longo prazo; PC:
+passivo circulante; PNC: passivo não circulante; AT: ativo total. A inexistência de passivo exigível será
+examinada conforme as demonstrações, sem divisão por zero. Para empresas constituídas há menos de dois
+anos, os documentos limitam-se ao último exercício, quando exigível; empresas criadas no exercício da
+licitação poderão apresentar balanço de abertura, conforme arts. 65, § 1º, e 69, § 6º, da Lei nº 14.133/2021.
+A recuperação judicial não implica inabilitação automática, devendo ser examinada a capacidade econômica
+demonstrada. Os índices dependem de justificativa nos autos, antes da publicação.
+8.7. OUTRAS DECLARAÇÕES: serão verificadas as declarações do item 4 e a declaração exigida pelo art.
+4º, § 2º, da Lei nº 14.133/2021, para fins de participação exclusiva. Aplicam-se as sanções em caso de
+falsidade. Não se exige autenticação cartorial como regra, admitida diligência de autenticidade quando houver
+dúvida.
+8.8. Os licitantes beneficiários da LC nº 123/2006 deverão apresentar a documentação fiscal, social e
+trabalhista legalmente exigível na respectiva fase, ainda que com restrição. As consultas complementares
+previstas no item 9.7.1 serão realizadas tão logo declarado o vencedor, para permitir o exercício do direito à
+regularização, quando cabível. Havendo restrição fiscal ou trabalhista, será assegurado o prazo de 5 (cinco)
+dias úteis, contado da declaração do vencedor, prorrogável por igual período a critério da Administração, nos
+termos dos arts. 42 e 43 da LC nº 123/2006. A não regularização importará decadência do direito à
+contratação, sem prejuízo das sanções cabíveis, facultada a convocação dos remanescentes.
+8.9. A validade da documentação observará a data juridicamente pertinente e o art. 64 da Lei nº 14.133/2021.
+Admite-se diligência para complementar informações, comprovar condição já existente à época da
+apresentação da proposta ou da abertura do certame, inclusive mediante documento omitido por equívoco ou
+falha, e atualizar documento cuja validade tenha expirado após o recebimento das propostas, conforme art.
+64 e Acórdão nº 1.211/2021-TCU-Plenário. É vedada a constituição posterior de condição de habilitação
+inexistente no momento legalmente exigido, ressalvadas as hipóteses legais de regularização fiscal e
+trabalhista. O saneamento será motivado, registrado e acessível aos licitantes, sem alteração da substância
+da proposta ou da validade jurídica dos documentos.
+8.10. Encerrada a análise, a Pregoeira declarará habilitado o licitante que atender a todas as exigências
+aplicáveis ao item. Caso contrário, motivará a inabilitação e examinará o próximo classificado. Os documentos
+serão disponibilizados aos interessados, ressalvadas informações legalmente protegidas. A manutenção das
+condições exigidas será verificada na contratação e durante sua execução.
+9. DA ATA DE REGISTRO DE PREÇOS E DO TERMO DE CONTRATO
+9.1. Homologado o resultado, o adjudicatário será convocado a assinar a ata em até 3 (três) dias úteis,
+contados da convocação, sob pena de decadência do direito, sem prejuízo das sanções cabíveis. O prazo
+poderá ser prorrogado uma vez, por igual período, mediante solicitação tempestiva, justificada e aceita.
+Quando aplicável, observar-se-á previamente o prazo de regularização fiscal e trabalhista assegurado no item
+8.9, inclusive eventual prorrogação; não será caracterizada recusa injustificada nem aplicada penalidade pelo
+mero transcurso do prazo destinado à regularização.
+9.2. A ata será assinada por meio eletrônico e terá vigência inicial de 1 (um) ano, contado da publicação de
+seu extrato no Diário Oficial do Município (DOM), nos termos do art. 18 do Decreto Municipal nº 07/2024. Será
+disponibilizada no PNCP. Poderá ser prorrogada uma única vez por igual período, mediante termo aditivo
+celebrado antes do encerramento da vigência inicial, comprovados o cumprimento satisfatório das obrigações
+pelo fornecedor, a vantajosidade dos preços mediante pesquisa prévia, a permanência da necessidade e a
+concordância do fornecedor, nos termos do art. 131, incisos I e II, do Decreto Municipal nº 05/2024.
+9.3. Fica expressamente admitida, no ato da única prorrogação da vigência da ata, a renovação integral ou
+parcial dos quantitativos por item, até o limite originalmente registrado, conforme art. 18, § 2º, do Decreto
+Municipal nº 07/2024. Depende de previsão na fase preparatória, justificativa da necessidade atualizada,
+pesquisa de preços que demonstre vantagem, avaliação do cumprimento satisfatório das obrigações pelo
+fornecedor, sua anuência e termo aditivo que indique expressamente a vigência e o quantitativo renovado por
+item. Não é automática, não permite inserir novos itens, nem acumular saldo remanescente de modo a
+superar o quantitativo original no novo período. O aditivo deverá ser publicado no DOM e divulgado no PNCP.
+6
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+9.4. É vedado aumentar quantitativos da ata fora da hipótese expressa de renovação. As alterações
+quantitativas dos contratos dela derivados observarão a legislação de contratos, com seus limites aplicados
+a cada contrato, não à ata.
+9.5. A ata não obriga a Administração a contratar. Serão formalizadas tantas atas quantas necessárias, com
+identificação do fornecedor, item, marca/modelo quando aplicável, quantidade e preço registrado, garantida
+a divulgação dos registros durante sua vigência.
+9.6. As contratações decorrentes da Ata de Registro de Preços serão formalizadas durante sua vigência
+mediante termo de contrato, conforme a minuta do Anexo III e o art. 95 da Lei nº 14.133/2021, considerando
+a natureza contínua do fornecimento e a execução parcelada conforme as necessidades da SEMUS. Cada
+Autorização de Compra, acompanhada da respectiva Nota de Empenho, constituirá ordem de execução do
+contrato e não o substituirá.
+9.7. O adjudicatário/fornecedor registrado terá 3 (três) dias úteis da convocação para assinar o termo
+contratual, prorrogáveis uma vez por igual período, mediante solicitação tempestiva, justificada e aceita. A
+Administração poderá encaminhar para assinatura eletrônica. Serão verificadas as condições de habilitação,
+os impedimentos de contratar e a disponibilidade orçamentária. A convocação observará a verificação prévia
+do item 9.7.1 e, quando aplicável, o prazo de regularização do item 8.9.
+9.7.1. Previamente à formalização de cada contratação e à eventual prorrogação de sua vigência, a
+Administração verificará a regularidade perante a Fazenda Federal (inclusive a Seguridade Social), a Fazenda
+Estadual da sede ou domicílio do fornecedor, considerando a atividade de circulação de mercadorias, a
+Fazenda Municipal quanto aos tributos pertinentes ao objeto, o FGTS e a Justiça do Trabalho (CNDT).
+Consultará o CEIS e o CNEP e emitirá as certidões de inidoneidade e de impedimento aplicáveis. Os
+comprovantes e certidões serão juntados aos autos, em atendimento ao art. 91, § 4º, da Lei nº 14.133/2021.
+Preferir-se-á a consulta direta aos sítios oficiais, admitida documentação apresentada pelo fornecedor quando
+necessária, inclusive certidões positivas com efeitos de negativas ou comprovação de dispensa legal, quando
+cabíveis. As consultas serão iniciadas após a declaração do vencedor e atualizadas antes de cada
+formalização ou prorrogação, observado o tratamento favorecido do item 8.9.
+9.8. Os contratos decorrentes terão vigência inicial de 12 (doze) meses contados da assinatura, observada a
+eficácia condicionada à divulgação no PNCP, nos termos do art. 94 da Lei nº 14.133/2021. Por se tratar de
+fornecimento contínuo, poderão ser prorrogados sucessivamente, respeitada a vigência máxima de 10 (dez)
+anos, nos termos dos arts. 106 e 107 da mesma Lei, desde que a autoridade competente ateste a
+vantajosidade das condições e dos preços, a permanência da necessidade, a existência de créditos
+orçamentários e a regularidade da contratada, e que o termo aditivo seja formalizado antes do término da
+vigência. No início da contratação e de cada exercício financeiro serão observadas a disponibilidade de
+créditos orçamentários e a vantagem na manutenção do ajuste, bem como a previsão no plano plurianual
+quando ultrapassado um exercício, conforme arts. 105 e 106. A vigência da ata é autônoma e sua prorrogação
+não prorroga automaticamente o contrato. As autorizações de compra, acompanhadas das respectivas notas
+de empenho, somente serão emitidas após a eficácia do contrato, durante sua vigência e com saldo contratual
+suficiente.
+9.9. Cada autorização de compra será atendida integralmente em até 30 (trinta) dias corridos, contados de
+seu recebimento. Produtos rejeitados serão substituídos em até 15 (quinze) dias corridos da comunicação
+formal, ressalvado prazo tecnicamente justificado e aceito pela Administração. Não será exigida garantia
+contratual adicional nem assistência técnica futura, preservadas as responsabilidades legais por vícios e
+defeitos. Nos itens personalizados, a entrega observará também o procedimento do item 4.2.1 do TR,
+inclusive a formalização de atraso comprovadamente imputável à contratante.
+9.10. O recebimento provisório ocorrerá na entrega e o definitivo em até 5 (cinco) dias úteis, prorrogáveis por
+igual prazo mediante motivação técnica. A liquidação ocorrerá em até 10 (dez) dias úteis do recebimento
+definitivo e da documentação completa, compreendida no prazo total de pagamento de até 30 (trinta) dias
+corridos, contado da entrega total da documentação comprobatória do adimplemento, nos termos do art. 169
+do Decreto Municipal nº 05/2024. O pagamento será proporcional aos bens efetivamente entregues e aceitos,
+sem antecipação; as condições detalhadas constam do TR e da minuta contratual.
+9.11. Reajuste anual pelo IPCA/IBGE, com data-base de 09/12/2026, data de início da pesquisa de preços
+que fundamentou o orçamento estimado, e primeira anualidade em 09/12/2027. Pedidos de reajustamento,
+revisão dos preços registrados e restabelecimento do equilíbrio econômico-financeiro serão respondidos em
+até 45 (quarenta e cinco) dias, a partir do requerimento devidamente instruído, conforme TR. Reajuste e
+revisão são institutos distintos e não autorizam alteração unilateral do preço pelo fornecedor.
+9.12. Em caso de recusa injustificada em assinar a ata ou o contrato, serão adotadas as providências cabíveis
+previstas no art. 90 da Lei nº 14.133/2021 e no Decreto Municipal nº 07/2024. Se houver fornecedor registrado,
+o eventual cancelamento de seu registro observará as hipóteses legais e regulamentares. A convocação de
+7
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+integrantes do cadastro de reserva para substituir o detentor do registro observará o item 10, inclusive a
+formalização do registro do fornecedor remanescente antes de sua contratação. Tratando-se de contrato após
+extinção, observar-se-á também o art. 90, § 7º, quando aplicável. Não cabe renovação automática de
+obrigações contratuais.
+10. DA FORMAÇÃO DO CADASTRO DE RESERVA
+10.1. Após a homologação, incluir-se-á na ata, em anexo, o registro dos licitantes que aceitarem cotar o item
+pelo mesmo preço do adjudicatário, observada a ordem de classificação, e daqueles que mantiverem sua
+proposta original. Os primeiros terão precedência.
+10.2. A formação do cadastro não altera o resultado do certame quanto ao adjudicatário. Será respeitada a
+ordem de classificação e a exclusividade ME/EPP do item, observadas as condições legais.
+10.3. A habilitação dos integrantes do cadastro será efetuada quando houver necessidade de contratação de
+remanescente, especialmente se o vencedor não assinar a ata no prazo e condições previstos ou ocorrer
+cancelamento do registro do fornecedor, nos termos do Decreto Municipal nº 07/2024.
+10.4. Nas hipóteses do item 10.3, se nenhum dos licitantes que aceitaram o preço do adjudicatário concordar
+em assumir o registro, a Administração poderá convocar os remanescentes que mantiveram sua proposta
+original, na ordem de classificação, para negociação de melhor condição, observados o valor estimado e sua
+eventual atualização. Frustrada a negociação, poderá adjudicar e formalizar o registro na Ata de Registro de
+Preços nas condições ofertadas pelos remanescentes, respeitados a ordem de classificação, o preço máximo,
+a vantajosidade, a habilitação e a aceitação do fornecedor. O remanescente habilitado substituirá o detentor
+original nos quantitativos e prazos remanescentes, sem reinício da vigência ou ampliação do saldo, nos
+termos do art. 15, §§ 3º a 9º, do Decreto Municipal nº 07/2024. A eventual contratação será formalizada
+posteriormente, conforme item 9.
+11. DOS RECURSOS
+11.1. A interposição de recurso referente ao julgamento das propostas, à habilitação ou inabilitação, à
+anulação ou revogação observará o art. 165 da Lei nº 14.133/2021. Quando se tratar de julgamento ou
+habilitação, a intenção de recorrer deverá ser manifestada imediatamente, no prazo aberto no sistema, sob
+pena de preclusão, assegurado prazo suficiente, de no mínimo 10 (dez) minutos, para manifestação eletrônica.
+11.2. Nos recursos contra o julgamento das propostas e a habilitação ou inabilitação, o prazo de 3 (três) dias
+úteis para apresentação das razões inicia-se na data de intimação ou de lavratura da ata de habilitação ou
+inabilitação, conforme art. 165, § 1º, I, da Lei nº 14.133/2021. Nos casos de anulação ou revogação da licitação,
+o prazo recursal de 3 (três) dias úteis será contado da data de intimação ou lavratura da respectiva ata, não
+se aplicando a exigência de manifestação imediata da intenção de recorrer. Relativamente a ato do qual não
+caiba recurso hierárquico, caberá pedido de reconsideração no prazo de 3 (três) dias úteis da intimação,
+conforme art. 165, II. Os demais licitantes terão igual prazo para contrarrazões, contado da intimação pessoal
+ou da divulgação da interposição do recurso.
+11.3. Os recursos e contrarrazões deverão ser apresentados em campo próprio do sistema eletrônico. A
+apreciação dos recursos referentes ao julgamento e à habilitação ocorrerá em fase única. Será assegurada
+vista dos elementos indispensáveis à defesa, ressalvados os sigilos legais.
+11.4. O recurso será dirigido à autoridade que editou o ato ou proferiu a decisão, a qual poderá reconsiderar
+no prazo de 3 (três) dias úteis, ou encaminhá-lo motivadamente à autoridade superior, que decidirá em até
+10 (dez) dias úteis a contar do recebimento dos autos.
+11.5. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou decisão recorrida até decisão
+final da autoridade competente, conforme art. 168. O acolhimento invalidará somente os atos insuscetíveis
+de aproveitamento.
+11.6. Encerrados os recursos e o julgamento, o processo será encaminhado à autoridade competente para
+as providências do art. 71, inclusive adjudicação e homologação, quando regular.
+12. DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+12.1. Constituem infrações as condutas previstas no art. 155 da Lei nº 14.133/2021, inclusive dar causa à
+inexecução parcial ou total, causar grave dano, deixar de entregar documentação exigida, não manter a
+proposta salvo fato superveniente justificado, não celebrar contrato ou não entregar documentação para a
+contratação quando convocado dentro da validade da proposta, retardar a execução sem justificativa,
+apresentar declaração ou documentação falsa, fraudar a licitação ou a execução, comportar-se de modo
+inidôneo, praticar atos ilícitos para frustrar os objetivos da licitação ou ato lesivo do art. 5º da Lei nº
+12.846/2013.
+8
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+12.2. As sanções são advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade para
+licitar ou contratar, na forma dos arts. 156 a 163. A advertência somente será aplicada por inexecução parcial
+quando não se justificar pena mais grave. O impedimento observará o âmbito do ente federativo e prazo
+máximo de 3 anos; a inidoneidade terá abrangência legal e prazo mínimo de 3 e máximo de 6 anos,
+observadas a competência e a análise jurídica requeridas.
+12.3. A multa compensatória observará as seguintes faixas: 0,5% a 5% para a infração do inciso I do art. 155;
+5% a 15% para as infrações dos incisos II e III; 0,5% a 15% para as infrações dos incisos IV a VII; e 15% a
+30% para as infrações dos incisos VIII a XII. A fixação do percentual será motivada conforme a gravidade e
+os critérios do art. 156, § 1º. A base de cálculo será o valor do contrato licitado ou celebrado, nos termos do
+art. 156, § 3º, considerando-se, na fase licitatória, o valor da proposta do infrator para o(s) item(ns) objeto da
+infração. Na execução contratual, considerar-se-á o valor inicial atualizado do contrato atingido, observada a
+proporcionalidade na dosimetria.
+12.4. Por atraso injustificado no fornecimento ou substituição, multa moratória de 0,5% por dia sobre o valor
+da parcela inadimplida, até 30 dias, observado o art. 162. O atraso superior a 30 dias poderá ensejar extinção
+contratual ou cancelamento do registro e aplicação da multa compensatória, mediante processo próprio. A
+conversão da multa de mora em compensatória observará o art. 162, parágrafo único, vedada duplicidade
+punitiva pelo mesmo fato.
+12.5. Na dosimetria serão considerados natureza e gravidade da infração, peculiaridades do caso, agravantes
+e atenuantes, danos resultantes e implantação ou aperfeiçoamento de programa de integridade. As sanções
+poderão cumular-se com multa nos limites do art. 156, § 7º, sem excluir a reparação integral do dano. A mera
+irregularidade sanável será avaliada de modo proporcional.
+12.6. Será assegurada defesa de 15 (quinze) dias úteis na aplicação de multa, na forma do art. 157. Para
+impedimento ou inidoneidade, instaurar-se-á processo de responsabilização conduzido por comissão na
+forma do art. 158, com defesa e provas no prazo legal. Aplicam-se os arts. 159 a 163, inclusive publicidade
+das sanções em CEIS/CNEP e reabilitação, e os Decretos Municipais nº 204/2021 e nº 12/2022, no que
+couber.
+12.7. A multa definitivamente constituída deverá ser recolhida no prazo de 10 (dez) dias úteis da comunicação
+oficial, podendo ser descontada dos valores devidos quando legalmente cabível ou cobrada pelos meios
+legais. A multa e demais sanções observarão o contraditório, a ampla defesa e a competência administrativa.
+12.8. Os recursos contra sanções observarão arts. 166 a 168 da Lei nº 14.133/2021. A autoridade competente
+decidirá motivadamente, respeitado o efeito suspensivo do recurso ou pedido de reconsideração.
+13. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+13.1. Qualquer pessoa poderá impugnar o edital por irregularidade na aplicação da Lei nº 14.133/2021 ou
+solicitar esclarecimentos, devendo protocolar o pedido até 3 (três) dias úteis antes da data de abertura,
+conforme art. 164.
+13.2. O pedido será encaminhado pelo Portal de Compras Eletrônicas, ou pelo e-mail
+licitacao.penalva@gmail.com, com identificação do certame. A resposta será divulgada em sítio eletrônico
+oficial em até 3 (três) dias úteis, limitada ao último dia útil anterior à abertura.
+13.3. Impugnações e pedidos de esclarecimento não suspendem automaticamente o certame. A suspensão
+poderá ser concedida motivadamente. Acolhida impugnação que afete a elaboração das propostas, será
+definida nova data e reaberto o prazo originalmente estabelecido, na forma do art. 55, § 1º.
+13.4. As respostas integrarão o edital para todos os fins e serão disponibilizadas a todos os interessados.
+14. DAS DISPOSIÇÕES GERAIS
+14.1. O inteiro teor do edital e de seus anexos não sigilosos será divulgado no PNCP e no portal eletrônico
+indicado, com publicação do extrato no Diário Oficial do Município e em jornal diário de grande circulação,
+nos termos do art. 54 da Lei nº 14.133/2021. Será assegurado o prazo mínimo de 8 (oito) dias úteis para
+apresentação de propostas, conforme art. 55, I, “a”, contado da divulgação do edital, observado o art. 183. Se
+a efetiva divulgação ou o expediente administrativo não permitir o cumprimento do prazo, a sessão será
+redesignada.
+14.2. Na contagem de prazos observar-se-á o art. 183 da Lei nº 14.133/2021, excluído o dia do começo e
+incluído o do vencimento, e os dias de expediente da Administração quando expressos em dias úteis. Todas
+as referências de horário da sessão são de Brasília.
+14.3. Não havendo expediente ou ocorrendo fato superveniente que impeça a realização do certame na data
+marcada, a sessão será redesignada, com comunicação aos interessados no sistema.
+
+9
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+14.4. Será divulgada ata da sessão pública. A Pregoeira poderá promover diligências e sanear falhas formais
+nos limites legais, sem alterar a substância das propostas ou documentos nem comprometer a isonomia. As
+decisões serão motivadas e registradas.
+14.5. A homologação não implica direito à contratação. A autoridade competente poderá anular a licitação por
+ilegalidade insanável ou revogá-la por conveniência e oportunidade decorrentes de fato superveniente
+devidamente comprovado, assegurada prévia manifestação dos interessados, na forma do art. 71.
+14.6. As normas disciplinadoras serão interpretadas em favor da ampliação da disputa e da seleção da
+proposta mais vantajosa, sem comprometer o interesse público, a isonomia ou a segurança da contratação.
+14.7. Em caso de divergência material entre a plataforma e o TR, prevalecerão as especificações do TR
+publicado; dúvidas deverão ser dirimidas antes da abertura, com retificação e reabertura do prazo se afetada
+a proposta. Os anexos integram este edital e deverão ser interpretados de forma harmônica.
+14.8. Integram este Edital: ANEXO I – Termo de Referência; ANEXO II – Minuta de Ata de Registro de Preços;
+ANEXO III – Minuta de Termo de Contrato.
+14.9. Os casos omissos serão decididos pela Administração nos termos da Lei nº 14.133/2021, dos Decretos
+Municipais nº 05 e nº 07/2024 e demais normas aplicáveis.
+Penalva/MA, 23 de dezembro de 2026.
+
+JEANDERSON Assinado de forma digital
+por JEANDERSON
+TEIXEIRA DE TEIXEIRA DE
+OLIVEIRA:660 OLIVEIRA:66097150334
+Dados: 2026.12.23
+11:17:51 -03'00'
+97150334
+Jeanderson Teixeira de Oliveira
+Secretário Municipal de Saúde – Portaria nº 002/2025
+
+10
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ANEXO I – TERMO DE REFERÊNCIA
+1. OBJETO
+1.1. O presente Termo de Referência tem por objeto o registro de preços para futura e eventual aquisição de
+fardamento, rouparia hospitalar e acessórios, incluindo a confecção e a personalização quando aplicáveis,
+destinados ao atendimento das necessidades da Secretaria Municipal de Saúde do Município de Penalva/MA.
+O Fundo Municipal de Saúde de Penalva/MA é o órgão gerenciador, único demandante e único contratante
+previsto nesta licitação.
+1.2. O Sistema de Registro de Preços será utilizado para o fornecimento parcelado de bens, conforme as
+necessidades da Administração, observadas as especificações, unidades de fornecimento e quantidades
+máximas deste Termo de Referência. As contratações serão formalizadas durante a vigência da Ata de
+Registro de Preços; as entregas ocorrerão de acordo com as autorizações de compra emitidas após a eficácia
+e no prazo de vigência de cada contrato, que poderá ultrapassar a vigência da Ata, observadas as obrigações
+pactuadas. O objeto é de natureza contínua, nos termos do art. 6º, inciso XV, da Lei nº 14.133/2021; cada
+autorização será atendida integralmente no prazo estabelecido, sem descaracterizar a execução parcelada
+do contrato.
+1.3. O objeto enquadra-se como aquisição de bens comuns, cujos padrões de qualidade e desempenho são
+objetivamente definíveis por especificações usuais de mercado, nos termos do art. 6º, incisos X e XIII, e do
+art. 29 da Lei nº 14.133/2021.
+1.4. O registro de preços não obriga a Administração a contratar. Os quantitativos estimados correspondem
+ao período inicial de 12 (doze) meses, admitida a renovação nos termos do item 15.9.
+1.5. Os contratos decorrentes da ata terão vigência inicial de 12 (doze) meses contados da assinatura,
+observada a eficácia na forma do art. 94 da Lei nº 14.133/2021. Classificado o objeto como fornecimento
+contínuo, admite-se a prorrogação sucessiva até o limite de 10 (dez) anos de vigência total, nos termos dos
+arts. 106 e 107 e nas condições do item 9.8 do edital, mediante justificativa da necessidade, comprovação
+da vantagem das condições e dos preços, disponibilidade de créditos orçamentários, manutenção das
+condições de habilitação e formalização tempestiva do termo aditivo. A continuidade do contrato regularmente
+formalizado durante a vigência da ata não está condicionada à manutenção da vigência da ata; a prorrogação
+da ata não implica prorrogação automática do contrato. As autorizações de compra, acompanhadas das
+respectivas notas de empenho, serão emitidas somente após a eficácia e durante a vigência do contrato, em
+quantitativos compatíveis com seu saldo e com os prazos de entrega. Na formalização da contratação e a
+cada exercício financeiro serão verificadas a disponibilidade de créditos orçamentários e a vantagem de sua
+manutenção, bem como a previsão no plano plurianual quando ultrapassado um exercício financeiro, nos
+termos dos arts. 105 e 106 da Lei nº 14.133/2021.
+2. FUNDAMENTAÇÃO E JUSTIFICATIVA DA CONTRATAÇÃO
+2.1. A aquisição visa suprir as necessidades de fardamento, rouparia hospitalar e acessórios do hospital
+municipal, da atenção básica, da vigilância em saúde, do CAPS e das demais unidades da SEMUS,
+assegurando a continuidade do atendimento e a identificação dos profissionais.
+2.2. A padronização das vestimentas contribui para a identificação dos servidores, o conforto e a adequação
+funcional às atividades, sem substituir os equipamentos de proteção individual exigidos para os riscos
+ocupacionais identificados.
+2.3. A utilização diária e o processamento periódico da rouparia hospitalar ocasionam desgaste, tornando
+necessária a reposição programada dos materiais para manter as condições de higiene e atendimento aos
+pacientes.
+2.4. A contratação de fornecedores de bens acabados, com confecção ou personalização quando previstas
+na especificação, permite atender às necessidades das unidades sem restringir a participação a fabricantes
+ou empresas de malharia.
+2.5. O fornecimento possui natureza contínua, nos termos do art. 6º, inciso XV, da Lei nº 14.133/2021, pois
+atende necessidade permanente e prolongada da rede municipal de saúde. O uso frequente, o desgaste e a
+higienização e o reprocessamento das rouparias hospitalares exigem reposição periódica, assim como a
+substituição de fardamentos e acessórios necessários à identificação, à higiene, à segurança e à manutenção
+das atividades das unidades de saúde. A demanda recorrente, variável ao longo do exercício, justifica o
+Sistema de Registro de Preços e as entregas parceladas durante a execução contratual, com atendimento
+integral de cada autorização de compra. O enquadramento deverá ser respaldado pelos registros de consumo,
+estoque e planejamento constantes do ETP.
+2.6. A fundamentação da contratação deverá estar consolidada no Estudo Técnico Preliminar (ETP)
+correspondente à aquisição de fardamento, rouparia hospitalar e acessórios da SEMUS, vinculado ao
+11
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+Processo Administrativo nº 023/2026-SEMUS, com os documentos de formalização da demanda, as
+memórias de cálculo dos quantitativos, a justificativa do parcelamento e o demonstrativo de viabilidade
+técnica e econômica, nos termos dos arts. 6º, inciso XXIII, alínea b, e 18 da Lei nº 14.133/2021. O ETP será
+identificado e juntado ao processo antes da publicação do edital, divulgando-se a referência ou o extrato de
+suas partes não sigilosas.
+3. DESCRIÇÃO DA SOLUÇÃO COMO UM TODO
+3.1. A solução consiste na aquisição de bens comuns por Pregão Eletrônico, mediante Sistema de Registro
+de Preços, com julgamento e adjudicação pelo menor preço por item. O parcelamento em itens autônomos
+favorece a competição entre fornecedores de diferentes segmentos e evita a obrigação de fornecimento de
+produtos de naturezas distintas por uma única empresa. O registro de preços permite entregas conforme a
+demanda, reduzindo o risco de estoque excessivo e de desabastecimento.
+3.2. Os quantitativos estimados e as características técnicas deverão ser respaldados pela demanda das
+unidades, pelos registros de consumo e pela avaliação de estoque, formalizados nos documentos de
+planejamento.
+3.3. Os itens serão solicitados de forma parcelada, mediante autorização de compra vinculada ao instrumento
+de contratação, e entregues no endereço indicado no item 6.2.
+3.4. O fornecedor será responsável pela embalagem, transporte, integridade, qualidade e entrega do
+fardamento, da rouparia hospitalar e dos acessórios, incluídos todos os custos necessários ao cumprimento
+do objeto.
+3.5. Será assegurada a participação dos fornecedores que atendam aos requisitos objetivos de habilitação
+e aceitação do respectivo item, observadas as regras de tratamento favorecido a ME/EPP e as exigências
+específicas dos produtos sujeitos a controle sanitário ou ocupacional.
+3.6. A solução deverá assegurar:
+a) manutenção da qualidade e integridade dos produtos durante o transporte;
+b) cumprimento dos prazos de entrega;
+c) substituição dos produtos que apresentarem desconformidade;
+d) regularidade documental dos produtos e do fornecedor.
+3.7. O ciclo de vida dos bens compreende o fornecimento, o recebimento, a armazenagem em local limpo e
+seco, a distribuição, o uso, a higienização ou o reprocessamento conforme a finalidade e as instruções do
+fabricante, a reposição por desgaste ou defeito e a destinação final ambiental e sanitariamente adequada.
+As especificações privilegiam materiais duráveis, laváveis e reutilizáveis quando adequados, com
+embalagem suficiente para preservar sua integridade, evitando desperdício e geração desnecessária de
+resíduos.
+3.8. A unidade demandante deverá avaliar e documentar no ETP a adequação das características, do prazo
+de entrega e dos quantitativos, inclusive a compatibilidade dos produtos destinados a procedimentos
+cirúrgicos, proteção ocupacional e processamento hospitalar com a realidade das unidades de saúde.
+4. ESPECIFICAÇÃO E QUANTITATIVOS
+4.1. O quadro a seguir estabelece os quantitativos máximos do período inicial de 12 (doze) meses, sem
+obrigação de aquisição integral. Unidades de fornecimento: unidade (UNID), conjunto (CONJ) e par (PAR).
+Todos os itens 01 a 38 são exclusivos de ME/EPP (100% dos quantitativos), sem divisão em cotas, conforme
+item 12.
+ITEM
+ESPECIFICAÇÃO
+UNID QTD
+DISPUTA
+01 Avental impermeável reutilizável, em PVC com suporte têxtil, unid
+80 Exclusivo
+medindo 120 × 61 cm (comprimento × largura), com tiras fixadas por
+ME/EPP
+solda eletrônica, uma para o pescoço e duas para a cintura, com
+fivela plástica para ajuste e fechamento. Superfície lisa e lavável,
+sem perfurações ou falhas que comprometam a impermeabilidade.
+EPI para proteção contra umidade proveniente de operações com
+utilização de água, com CA, conforme item 4.4.
+02 Bata para paciente adulto, em tecido plano tipo gabardine (sarja de unid
+150 Exclusivo
+poliéster ou poliéster/algodão), lavável, modelagem ampla, manga
+ME/EPP
+curta e decote confortável, tamanho único adulto. Identificação
+institucional frontal conforme item 4.2, por serigrafia de 1 a 3 cores
+ou policromia, com acabamento em costuras reforçadas.
+
+12
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ITEM
+ESPECIFICAÇÃO
+UNID
+03 Bermudão para paciente adulto, em tecido plano tipo gabardine unid
+(sarja de poliéster ou poliéster/algodão), modelagem ampla, cós com
+elástico e costuras reforçadas, tamanho único adulto. Identificação
+institucional frontal conforme item 4.2, por serigrafia de 1 a 3 cores
+ou policromia, resistente à lavagem.
+04 Bolsa tiracolo para agentes de endemias e agentes comunitários de unid
+saúde (ACS), confeccionada em lona resistente, com
+aproximadamente 35 × 30 × 12 cm (largura × altura × profundidade),
+dois compartimentos internos, bolso frontal, aba de fechamento com
+duas fivelas e alça de ombro reforçada e regulável. Brasão oficial do
+Município e denominação da unidade de saúde, em duas
+identificações na aba frontal, por serigrafia, conforme item 4.2.
+Costuras reforçadas nos pontos de sustentação.
+05 Bolsa tipo pasta para campanhas educativas, informativas e unid
+conferências, confeccionada em tecido sintético resistente (poliéster
+ou material equivalente), aproximadamente 35 × 25 × 5 cm (largura
+× altura × profundidade), com compartimento principal, fechamento
+por zíper e alça de mão reforçada. Identificação institucional frontal
+conforme item 4.2, em 1 a 3 cores ou policromia, por técnica
+compatível com o material.
+06 Boné de tecido plano resistente, tipo sarja de algodão ou unid
+poliéster/algodão, com parte interna frontal forrada, aba curva rígida,
+costuras reforçadas e fecho traseiro regulável. Identificação da
+unidade de saúde nas laterais em 1 a 3 cores e brasão oficial na
+frente em policromia, por serigrafia ou técnica compatível com o
+tecido, conforme item 4.2. Para agentes de endemias e ACS.
+07 Bota de trabalho preta, modelo de cano curto, cabedal fechado em par
+couro ou material sintético resistente, fechamento por cadarço ou
+outro sistema ajustável, forro interno, palmilha e solado de borracha
+ou material equivalente, antiderrapante. Para agentes de endemias,
+vigilância sanitária, ACS, auxiliares operacionais de serviços
+diversos e vigias. Numeração adulta de 34 a 46, conforme pedido.
+Fornecimento por par. EPI para proteção dos pés contra agentes
+abrasivos e escoriantes, com CA, conforme item 4.4.
+08 Calça de uniforme confeccionada em brim (sarja) 100% algodão, em unid
+cores variadas, cós com fechamento frontal por botão e zíper, dois
+bolsos laterais e dois traseiros, costuras reforçadas. Tamanhos PP,
+P, M, G, GG e EGG.
+09 Camisa de uniforme de manga curta, em tecido plano de ligamento unid
+tela, composição nominal de 67% poliéster e 33% algodão,
+gramatura nominal de 115 g/m² (tolerância de ±5%), com colarinho,
+abertura frontal por botões e dois bolsos frontais com lapela e botão.
+Identificação da unidade de saúde serigrafada na manga esquerda e
+brasão oficial no bolso frontal, conforme item 4.2. Cores variadas;
+tamanhos P, M, G, GG e EGG. Para agentes de endemias.
+10 Camisa de uniforme de manga longa, em brim leve (sarja) 100% unid
+algodão, com colarinho, abertura frontal por botões, bolso frontal e
+punhos com fechamento. Identificação da unidade de saúde por
+serigrafia na manga esquerda e brasão oficial no bolso frontal,
+conforme item 4.2. Tamanhos P, M, G, GG e EGG.
+11 Blusa feminina em tecido plano tipo tricoline de algodão com unid
+elastano, modelagem feminina, manga curta, decote e acabamento
+reforçado nas costuras. Tamanhos P, M e G.
+
+QTD
+DISPUTA
+200 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+
+300 Exclusivo
+ME/EPP
+100 Exclusivo
+ME/EPP
+
+100 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+
+13
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ITEM
+ESPECIFICAÇÃO
+UNID
+12 Camisa polo em malha de poliviscose, composição nominal de 65% unid
+poliéster e 35% viscose, com acabamento antipilling (resistência à
+formação de bolinhas), gola polo em percal misto 50% algodão e
+50% poliéster, abertura frontal com três botões, bolso no peito
+esquerdo com bordado do brasão oficial do Município e identificação
+da unidade de saúde bordada na manga direita, conforme item 4.2.
+Cores variadas; tamanhos P, M, G, GG e EGG.
+13 Camisola hospitalar para paciente adulto, em tecido 100% algodão, unid
+de manga curta, modelagem ampla, abertura posterior com tiras para
+amarração, costuras e bainhas reforçadas. Tamanhos P, M e G,
+resistente às lavagens hospitalares.
+14 Camisola hospitalar infantil, confeccionada em tecido 100% algodão, unid
+manga curta, modelagem ampla e abertura posterior com tiras de
+amarração, costuras e bainhas reforçadas. Tamanhos infantis 2, 4,
+6, 8, 10 e 12, conforme solicitação. Resistente às lavagens
+hospitalares.
+15 Campo cirúrgico duplo reutilizável, branco, confeccionado em duas unid
+camadas de brim ou outro tecido de desempenho equivalente,
+medindo 50 × 50 cm, com acabamento reforçado nas bordas e
+identificação institucional conforme subitem 4.3.
+16 Campo cirúrgico duplo reutilizável, branco, confeccionado em duas unid
+camadas de brim ou outro tecido de desempenho equivalente,
+medindo 100 × 100 cm, com acabamento reforçado nas bordas e
+identificação institucional conforme subitem 4.3.
+17 Campo cirúrgico duplo reutilizável, branco, confeccionado em duas unid
+camadas de brim ou outro tecido de desempenho equivalente,
+medindo 180 × 180 cm, com acabamento reforçado nas bordas e
+identificação institucional conforme subitem 4.3.
+18 Campo cirúrgico duplo reutilizável, branco, confeccionado em duas unid
+camadas de brim ou outro tecido de desempenho equivalente,
+medindo 90 × 160 cm, com acabamento reforçado nas bordas e
+identificação institucional conforme subitem 4.3.
+19 Campo cirúrgico fenestrado reutilizável, branco, em brim ou outro unid
+tecido de desempenho equivalente, medindo 80 × 80 cm, com
+abertura central de 10 × 10 cm, bordas e contorno da abertura com
+acabamento reforçado. Identificação institucional conforme subitem
+4.3.
+20 Campo cirúrgico fenestrado reutilizável, branco, em brim ou outro unid
+tecido de desempenho equivalente, medindo 150 × 150 cm, com
+abertura central de 20 × 20 cm, bordas e contorno da abertura com
+acabamento reforçado. Identificação institucional conforme subitem
+4.3.
+21 Capote (avental) cirúrgico reutilizável, em brim ou outro tecido de unid
+desempenho equivalente, comprimento abaixo dos joelhos, mangas
+longas com punhos ajustados em malha canelada (ribana),
+fechamento posterior por amarração no pescoço e na cintura e
+sobreposição de tecido nas costas. Tamanhos PP, P, M, G, GG e
+EGG. Identificação institucional conforme subitem 4.3.
+22 Chapéu tipo australiano, em brim 100% algodão, com forro em tecido unid
+leve, aba circular, ilhoses laterais de ventilação, botões de pressão
+nas laterais para elevação das abas, cordão de fixação sob o queixo
+e ajuste da circunferência da cabeça. Protetor de nuca e pescoço
+costurado ao chapéu, em brim leve 100% algodão.
+
+QTD
+DISPUTA
+300 Exclusivo
+ME/EPP
+
+150 Exclusivo
+ME/EPP
+100 Exclusivo
+ME/EPP
+
+100 Exclusivo
+ME/EPP
+60 Exclusivo
+ME/EPP
+50 Exclusivo
+ME/EPP
+50 Exclusivo
+ME/EPP
+50 Exclusivo
+ME/EPP
+
+100 Exclusivo
+ME/EPP
+
+100 Exclusivo
+ME/EPP
+
+80 Exclusivo
+ME/EPP
+
+14
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ITEM
+ESPECIFICAÇÃO
+UNID
+23 Cinto ajustável para uniforme de agentes de endemias, vigilância unid
+sanitária e ACS, em fita de material têxtil resistente (poliéster ou
+nylon), largura aproximada de 4 cm, fivela de fechamento seguro e
+regulagem de comprimento, com acabamento reforçado nas
+extremidades. Tamanho adulto ajustável.
+24 Cueiro flanelado para recém-nascido, confeccionado em tecido de unid
+toque macio, de algodão ou mistura de algodão e poliéster, medindo
+aproximadamente 80 × 100 cm, sem aviamentos rígidos, com
+bainhas reforçadas. Resistente às lavagens hospitalares, em cores
+e estampas variadas. Uso conforme protocolo assistencial e
+instruções do equipamento de berço aquecido.
+25 Colete cavado, em cores variadas, confeccionado em brim (sarja de unid
+algodão ou poliéster/algodão) ou tecido plano de poliéster com
+elastano, com abertura frontal e fechamento por zíper ou botões, dois
+bolsos frontais e costuras reforçadas. Brasão oficial frontal em
+policromia e identificação da unidade de saúde dorsal em 1 a 2 cores,
+por técnica compatível com o tecido, conforme item 4.2. Tamanhos
+PP, P, M, G, GG e EGG.
+26 Colete cavado, confeccionado em tecido misto de poliéster e algodão unid
+(polycotton), em cores variadas, com abertura frontal, fechamento
+por zíper ou botões, costuras reforçadas e identificação institucional
+bordada conforme item 4.2. Tamanhos P, M, G e GG.
+27 Conjunto de uniforme para equipe de limpeza, composto de blusa e conj
+calça, em brim (sarja de algodão ou poliéster/algodão) ou tecido
+plano de poliéster com elastano. Blusa com decote V, manga curta,
+abertura frontal com fechamento por botões ou zíper, dois bolsos e
+identificação institucional frontal em policromia e dorsal em 1 a 2
+cores, conforme item 4.2. Calça com cós ajustável por elástico ou
+cordão. Cores variadas; tamanhos PP, P, M, G, GG e EGG.
+28 Conjunto de uniforme privativo para centro cirúrgico, composto de conj
+blusa e calça, em tecido plano tipo gabardine de algodão, de cor
+clara. Blusa de manga curta, decote V; calça com cós de elástico ou
+cordão. Identificação institucional conforme item 4.2, por serigrafia
+de 1 a 3 cores ou policromia, resistente à lavagem. Tamanhos PP,
+P, M, G, GG e EGG. Não substitui o avental cirúrgico de proteção.
+29 Jaleco de uniforme, em tecido oxford 100% poliéster, manga curta, unid
+gola, abertura frontal com botões, comprimento até a região dos
+quadris ou coxas, costuras reforçadas e identificação institucional ou
+funcional conforme item 4.2, por serigrafia, policromia ou sublimação.
+Cores variadas; tamanhos PP, P, M, G, GG e EGG. Para
+identificação funcional, não substitui vestimenta de proteção exigida
+para situações de risco ocupacional.
+30 Lençol plano para leito hospitalar adulto, em tecido plano de algodão, unid
+tipo gabardine ou tricoline, medindo aproximadamente 150 × 250 cm,
+sem elástico, com bainhas reforçadas, resistente a lavagens
+hospitalares. Identificação institucional conforme item 4.2, por
+serigrafia de 1 a 3 cores ou policromia, compatível com o tecido.
+31 Lençol hospitalar com elástico confeccionado em tecido misto unid
+(poliéster/algodão), gramatura mínima de 180 g/m², medindo
+aproximadamente 0,90 m x 1,90 m x 0,20 m, com elástico em toda a
+volta, resistente a lavagens hospitalares industriais.
+32 Lençol plano para maca, em tecido 100% algodão, densidade unid
+nominal de 180 fios/pol², cor branca, medindo 120 × 200 cm, com
+bainhas reforçadas e identificação institucional conforme item 4.2,
+por técnica compatível com algodão, resistente às lavagens
+hospitalares.
+
+QTD
+DISPUTA
+60 Exclusivo
+ME/EPP
+
+100 Exclusivo
+ME/EPP
+
+300 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+300 Exclusivo
+ME/EPP
+
+300 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+
+800 Exclusivo
+ME/EPP
+
+200 Exclusivo
+ME/EPP
+400 Exclusivo
+ME/EPP
+
+15
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ITEM
+ESPECIFICAÇÃO
+UNID QTD
+DISPUTA
+33 Lençol plano para leito infantil, em tecido plano de algodão ou unid
+200 Exclusivo
+poliéster/algodão, liso ou listrado, medindo 180 × 125 cm, com
+ME/EPP
+bainhas reforçadas e identificação institucional central conforme item
+4.2, por serigrafia resistente às lavagens hospitalares.
+34 Par de meias para agentes de endemias, vigilância sanitária e ACS, par
+100 Exclusivo
+tipo cano médio, em malha à base de algodão com fibras sintéticas
+ME/EPP
+e elastano, punho elástico e reforço na ponta e no calcanhar.
+Numeração adulta compatível com o calçado, conforme pedido.
+Fornecimento por par.
+35 Saco hamper reutilizável para acondicionamento e transporte interno unid
+50 Exclusivo
+de rouparia hospitalar, confeccionado em brim branco resistente,
+ME/EPP
+com dimensões aproximadas de 60 × 90 cm (largura × comprimento),
+boca com fechamento por cordão, costuras reforçadas e
+identificação institucional conforme item 4.2, por serigrafia de 1 a 3
+cores ou policromia. Lavável. Não substitui recipiente estanque
+quando houver risco de vazamento de líquidos.
+36 Calçado ocupacional hospitalar tipo babuche de EVA ou material par
+200 Exclusivo
+polimérico equivalente, cor branca, totalmente fechado no cabedal,
+ME/EPP
+laterais e calcanhar, sem furos de ventilação, lavável e com solado
+resistente ao escorregamento. Numeração adulta de 33 a 46,
+conforme solicitação. Fornecimento por par. Calçado de trabalho
+fechado, conforme NR-32 e item 4.4; não substitui EPI específico
+exigido para o risco ocupacional.
+37 Toalha de banho hospitalar confeccionada em tecido felpudo 100% unid
+100 Exclusivo
+algodão, gramatura mínima de 400 g/m², medindo aproximadamente
+ME/EPP
+70 cm x 140 cm, cor branca, com alta capacidade de absorção e
+resistente a lavagens hospitalares industriais.
+38 Touca reutilizável para equipe de limpeza hospitalar, em malha de unid
+1.000 Exclusivo
+poliamida ou poliéster com elastano, colorida, modelagem
+ME/EPP
+arredondada e pregueada, base de 6 cm de largura em tecido duplo
+e elástico traseiro para ajuste. Deve permitir a contenção dos cabelos
+e possuir identificação institucional ou funcional conforme item 4.2,
+estampada por técnica compatível com o tecido. Lavável.
+4.2. A personalização da rouparia hospitalar, do fardamento e dos acessórios será realizada exclusivamente
+nos itens cujo quadro de especificações preveja identificação institucional ou funcional. O padrão de
+identificação será o brasão oficial do Município de Penalva/MA, reproduzido no cabeçalho do edital,
+acompanhado da denominação da unidade de saúde destinatária; quando couber identificação funcional,
+poderá ser indicada a função ou o setor, dentro da mesma aplicação. Serão observados os pontos de
+aplicação, a quantidade de aplicações, as técnicas, as cores e as demais características do respectivo item.
+Nos itens com mais de um ponto, o brasão e a identificação da unidade serão distribuídos nos pontos
+especificados; nos demais, comporão uma única identificação, em posição e dimensão proporcionais à peça,
+sem prejuízo de sua funcionalidade. Nas peças cirúrgicas, observar também o item 4.3.
+4.2.1. Não se exige a disponibilização, com o edital, de artes gráficas individualizadas por unidade de saúde
+nem a apresentação de arte prévia pelo licitante. A contratante fornecerá o arquivo oficial do brasão e a
+denominação da unidade de saúde, bem como a função ou o setor quando aplicável, juntamente com a
+autorização de compra. A contratada apresentará leiaute digital simples antes da produção, incluído no preço
+ofertado. A contratante deverá aprová-lo ou solicitar correção em até 2 (dois) dias úteis do recebimento. O
+procedimento não autoriza ampliar aplicações, alterar a técnica ou modificar o preço; eventual atraso
+comprovadamente imputável à contratante será registrado e motivadamente considerado na reprogramação
+do prazo de entrega, pelo período de atraso efetivo, sem penalidade à contratada por fato que não lhe seja
+atribuível.
+4.2.2. Os tamanhos, numerações, materiais e cores expressamente indicados no quadro de especificações
+constituem a referência das propostas. Para itens em cores variadas, a contratante selecionará cores usuais
+de catálogo, sem exigir tonalidade exclusiva, tecido especial ou custo adicional. A distribuição dos tamanhos
+e numerações será indicada na autorização de compra, sem alterar a unidade de fornecimento, as
+características do bem ou o preço. As peças apresentarão acabamento uniforme, sem rasgos, manchas,
+16
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+rebarbas, falhas de costura ou deformações. Para medidas indicadas como aproximadas, admite-se variação
+de até 5%, desde que não comprometa o ajuste ou a finalidade.
+4.3. Os campos e o capote cirúrgico dos itens 15 a 21 deverão ser reutilizáveis, fornecidos não estéreis,
+próprios para lavagem hospitalar e esterilização, com desempenho mínimo padrão para a finalidade cirúrgica,
+conforme ABNT NBR 16064:2024 ou norma técnica equivalente aplicável. Deverão ser acompanhados de
+documentação técnica do fabricante que comprove o desempenho do produto acabado, informe as condições
+e limites de reprocessamento e a regularização sanitária, quando exigível. A identificação institucional,
+conforme item 4.2, deverá ser discreta, localizada fora das áreas críticas e executada por técnica compatível
+com o reprocessamento, sem comprometer a barreira de proteção. A esterilização antes do uso caberá à
+unidade de saúde. A utilização e o reprocessamento dos produtos deverão observar as instruções do
+fabricante, os protocolos assistenciais e as normas sanitárias aplicáveis.
+4.4. Os itens 01 e 07 destinam-se à proteção ocupacional, respectivamente, contra umidade proveniente de
+operações com uso de água e contra agentes abrasivos e escoriantes, exigindo-se CA do modelo ofertado,
+conforme NR-6. O item 36 destina-se ao uso de calçado fechado e antiderrapante, observada a NR-32, sem
+substituição de EPI específico exigido pela avaliação de riscos ocupacionais. Vestimentas e calçados de
+identificação ou uso comum não substituem EPI. A área competente de saúde e segurança do trabalho
+deverá confirmar, antes da publicação, com base na avaliação dos riscos ocupacionais e no PGR aplicável,
+a classificação e a adequação dessa proteção aos riscos efetivos dos postos de trabalho; eventual
+necessidade de proteção diversa ou complementar exigirá ajuste da especificação e do orçamento antes da
+divulgação.
+4.5. A compatibilidade dos produtos com as especificações e a finalidade de uso será verificada na análise
+da proposta e no recebimento dos bens, na forma deste Termo de Referência. As referências orçamentárias
+deverão corresponder às especificações finais, inclusive aos requisitos de desempenho, regularidade
+sanitária, CA quando obrigatório, personalização e demais condições de fornecimento, conforme item 14.5.
+Não se admitirá alteração de especificações essenciais após a apresentação das propostas sem adoção das
+providências legais cabíveis.
+4.6. A comprovação de conformidade dos produtos sujeitos a norma técnica ou regulação sanitária ou
+ocupacional observará os requisitos dos subitens 4.3 e 4.4 e os critérios do item 13, sem imposição de marca,
+fabricante específico ou prova documental não pertinente.
+5. REQUISITOS DA CONTRATAÇÃO
+5.1. Os produtos deverão ser novos, sem uso anterior, entregues íntegros, em embalagens apropriadas,
+protegidos contra umidade e sujidade, com identificação do fabricante, composição, tamanho, instruções de
+conservação e demais informações obrigatórias, conforme a natureza do item.
+5.2. Deverão ser atendidos, no mínimo, os seguintes requisitos:
+a) confecção e fornecimento em conformidade com o material e as especificações definidos no quadro
+do item 4;
+b) fornecimento nos tamanhos e numerações previstos para cada item, conforme a tabela de medidas e
+a autorização de compra;
+c) durabilidade, acabamento e resistência à lavagem ou ao reprocessamento quando aplicáveis à
+finalidade do produto;
+d) capacidade de fornecimento dentro do prazo definido no edital, considerando a quantidade exigida
+para evitar descontinuidade no atendimento à população;
+e) responsabilidade pela qualidade e substituição dos produtos defeituosos ou danificados, nas
+condições do item 7;
+f) entrega programada dos itens em conformidade com a necessidade da Secretaria Municipal de Saúde;
+g) substituição dos produtos recusados ou desconformes;
+h) capacidade de fornecimento nos volumes e prazos definidos, independentemente de o fornecedor ser
+fabricante ou revendedor regular;
+i) imanutenção das condições de habilitação durante a execução.
+5.3. Não serão aceitos produtos:
+a) com embalagem danificada, violada ou inadequada, quando comprometer a integridade, a segurança
+ou a identificação do produto;
+b) sem identificação adequada;
+c) em desacordo com as especificações;
+d) que apresentem qualquer característica que comprometa sua utilização.
+5.4. A subcontratação integral do objeto é vedada. Eventual subcontratação parcial de atividades acessórias
+observará as condições, limites e vedações do item 5.7 do edital e do art. 122 da Lei nº 14.133/2021. A
+17
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+compra de produtos acabados de fabricantes e o uso de transportadores por revendedores legalmente aptos
+não afastam sua responsabilidade integral pelo fornecimento.
+6. PRAZO E CONDIÇÕES DE ENTREGA
+6.1. Os produtos deverão ser entregues no prazo máximo de 30 (trinta) dias corridos, contado do
+recebimento da respectiva autorização de compra, em conformidade com o art. 6º, inciso X, da Lei nº
+14.133/2021.
+6.2. A entrega será realizada na sede da Secretaria Municipal de Saúde, localizada na Rua Babaçu, s/nº,
+Bairro Centro, Penalva/MA.
+6.3. O fornecedor deverá realizar o transporte dos produtos em condições adequadas à conservação dos
+produtos.
+6.4. Os produtos deverão ser entregues acompanhados da nota fiscal e, quando aplicável ao item, da
+documentação técnica, sanitária e ocupacional pertinente ao modelo fornecido, inclusive instruções de uso,
+conservação, processamento, rastreabilidade e certificações legalmente exigíveis, nos termos dos itens 4 e
+13 deste Termo de Referência.
+6.5. A Administração poderá recusar, total ou parcialmente, os produtos que não atendam às especificações
+deste Termo de Referência.
+7. GARANTIA E SUBSTITUIÇÃO
+7.1. Não será exigida garantia contratual adicional ou assistência técnica futura. Permanecem as
+responsabilidades legais por vícios, defeitos e desconformidades, bem como os requisitos legais de validade
+e reprocessamento dos produtos.
+7.2. Os produtos que apresentarem defeitos de fabricação, avarias imputáveis à contratada ou
+desconformidades com as especificações deverão ser substituídos ou corrigidos sem ônus adicional para o
+Município, observadas as hipóteses legais de responsabilidade. Desgaste ordinário por uso regular não
+constitui, por si só, defeito de fabricação.
+7.3. A substituição deverá ocorrer no prazo máximo de 15 (quinze) dias corridos, contado da comunicação
+formal da Administração, salvo prazo tecnicamente justificado e aceito pelo Município.
+7.4. Não será exigida garantia de execução prevista no art. 96 da Lei nº 14.133/2021, considerando a
+natureza comum dos bens, o fornecimento parcelado e o pagamento condicionado ao recebimento e à
+liquidação. A dispensa não afasta as responsabilidades legais previstas nesta seção.
+8. OBRIGAÇÕES DA CONTRATADA
+8.1. Constituem obrigações da contratada/fornecedora registrada:
+a) Fornecer os bens novos, íntegros, adequadamente identificados e embalados, conforme as
+especificações do Termo de Referência, a proposta adjudicada, a Ata de Registro de Preços e o
+instrumento de contratação, cumprindo integralmente as autorizações de compra regularmente
+emitidas, com entrega em até 30 (trinta) dias corridos de seu recebimento.
+b) Responsabilizar-se pelo acondicionamento, transporte, conservação, carga, descarga e entrega dos
+produtos no local estabelecido no Termo de Referência, sem ônus adicional à contratante.
+c) Responder pela qualidade dos bens e pelos vícios e defeitos nos termos da legislação aplicável, sem
+garantia contratual adicional.
+d) Corrigir ou substituir, às suas expensas, os bens recusados, defeituosos ou desconformes, no prazo
+máximo de 15 (quinze) dias corridos a partir da comunicação formal da contratante, salvo prazo
+tecnicamente justificado e por ela aceito, observadas as responsabilidades legais aplicáveis;
+e) Apresentar a nota fiscal e a documentação técnica e sanitária aplicáveis na entrega, inclusive
+instruções de uso, processamento, conservação e rastreabilidade quando exigíveis. Não substituir
+marca ou modelo ofertado sem aprovação prévia e formal, comprovada a conformidade técnica. Nos
+itens sujeitos à personalização, executar a identificação institucional ou funcional prevista no item 4.2
+do Termo de Referência, nos pontos e pelas técnicas especificados, sem custo adicional. Observar o
+procedimento de aprovação do leiaute do item 4.2.1, nos itens personalizados.
+f) Manter, durante a vigência da ata, na condição de fornecedor registrado, e durante toda a execução
+do contrato, na condição de contratada, as condições de habilitação exigidas e a regularidade fiscal,
+social e trabalhista legalmente pertinente, bem como a documentação técnica e sanitária aplicável,
+observado o item 9.7.1 do edital e o art. 92, XVI, da Lei nº 14.133/2021.
+g) Assumir as despesas diretas e indiretas necessárias ao fornecimento, inclusive frete, embalagem,
+tributos, pessoal e logística, e responder pelos encargos trabalhistas, previdenciários, fiscais e
+comerciais decorrentes da execução, na forma do art. 121 da Lei nº 14.133/2021.
+18
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+h)
+
+i)
+
+j)
+k)
+
+Observar as normas técnicas, de produção, ambientais, sanitárias, trabalhistas e de segurança
+ocupacional aplicáveis aos produtos e à atividade. Não empregar mão de obra infantil ou adolescente
+nas hipóteses constitucionalmente vedadas e cumprir as reservas legais de cargos, quando aplicáveis,
+comprovando seu atendimento quando solicitado, conforme art. 116 da Lei nº 14.133/2021.
+Atender às determinações regulares da fiscalização e comunicar prontamente à contratante qualquer
+ocorrência que possa comprometer a regularidade ou a execução do fornecimento, apresentando as
+informações e justificativas necessárias, sem suspensão unilateral indevida do fornecimento,
+ressalvados os direitos assegurados em lei.
+Responder pelos danos diretamente causados à Administração ou a terceiros em decorrência da
+execução, conforme o art. 120 da Lei nº 14.133/2021, sem redução de responsabilidade em razão do
+acompanhamento, da fiscalização ou do recebimento dos bens.
+Observar os preços e as condições registrados e contratados, ressalvadas as hipóteses legais de
+reajustamento, alteração, atualização, revisão ou cancelamento do registro e de alteração ou extinção
+do contrato, mediante formalização cabível, sem alteração automática do preço contratual por
+mudança do preço registrado.
+
+9. OBRIGAÇÕES DA CONTRATANTE
+9.1. Constituem obrigações da contratante:
+a) Formalizar as contratações decorrentes da Ata de Registro de Preços mediante termo de contrato,
+realizar as verificações prévias previstas no item 9.7.1 do edital, inclusive quando da eventual
+prorrogação, e emitir as autorizações de compra, acompanhadas das respectivas notas de empenho,
+durante a vigência e após a eficácia do contrato, conforme a necessidade administrativa, os
+quantitativos contratados e os saldos disponíveis.
+b) Disponibilizar as informações e condições necessárias ao fornecimento, inclusive, nos itens cuja
+identificação institucional ou funcional esteja prevista, o arquivo oficial do brasão do Município, a
+denominação da unidade de saúde e, quando aplicável, a função ou o setor, juntamente com a
+autorização de compra, e aprovar ou solicitar correção do leiaute em até 2 (dois) dias úteis, conforme
+item 4.2.1 do Termo de Referência.
+c) Exigir o cumprimento das obrigações assumidas, acompanhar e fiscalizar a execução por agentes
+formalmente designados, registrar as ocorrências e comunicar à contratada, em tempo hábil, as
+informações relevantes à execução.
+d) Receber os bens provisoriamente no ato da entrega e definitivamente nos prazos e condições do
+Termo de Referência, conferir quantidade, qualidade, especificações e documentação aplicável e
+atestar as parcelas conformes, nos termos do art. 140, II, da Lei nº 14.133/2021.
+e) Rejeitar, no todo ou em parte, os bens desconformes, notificar formalmente a contratada acerca das
+irregularidades constatadas e exigir sua correção ou substituição nos prazos pactuados, sem ônus
+adicional para a Administração.
+f) Efetuar o pagamento pelos bens efetivamente entregues e aceitos, após recebimento definitivo, ateste
+e regular liquidação da despesa, observados os prazos previstos, a ordem cronológica e o pagamento
+da parcela incontroversa conforme o art. 143 da Lei nº 14.133/2021.
+g) Decidir motivadamente sobre as solicitações e reclamações da contratada relacionadas à execução,
+observadas as ressalvas e os prazos do art. 123 da Lei nº 14.133/2021 e o prazo específico de até 45
+(quarenta e cinco) dias para pedidos de reajustamento e de restabelecimento do equilíbrio econômicofinanceiro, na forma do Termo de Referência e do instrumento de contratação.
+h) Adotar as providências administrativas cabíveis e aplicar sanções, quando devidas, mediante processo
+regular, assegurados o contraditório e a ampla defesa; observar as regras do Sistema de Registro de
+Preços, controlar os saldos e registrar ou comunicar ao responsável pelo gerenciamento da ata as
+ocorrências pertinentes.
+i) Observar que a fiscalização, o acompanhamento e o recebimento não excluem nem reduzem a
+responsabilidade da contratada, e que a Administração não responde por compromissos assumidos
+pela contratada com terceiros que não decorram de obrigação legal.
+10. MODELO DE EXECUÇÃO
+10.1. O fornecimento será realizado de forma parcelada, conforme a necessidade da SEMUS, de acordo com
+as autorizações de compra emitidas no âmbito de contratação regularmente formalizada e com o prazo de
+entrega do item 6.1. Não serão emitidas autorizações além do quantitativo contratado ou fora da vigência
+contratual, observados o prazo de entrega e a eficácia do contrato. O quantitativo de cada contratação será
+definido em função da necessidade efetiva e dos saldos da ata; uma vez contratado, será executado segundo
+19
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+as condições pactuadas, admitida alteração ou supressão apenas nas hipóteses legais, mediante
+formalização própria.
+10.2. A existência de preços registrados implica compromisso de fornecimento nas condições ajustadas, mas
+não obriga a Administração a contratar. A realização de licitação específica para a aquisição pretendida será
+possível, desde que devidamente motivada, nos termos do art. 83 da Lei nº 14.133/2021.
+10.3. A medição será realizada por quantidade de unidades, conjuntos ou pares efetivamente entregues e
+aceitos, por item e autorização de compra, mediante confrontação com a nota fiscal, a proposta adjudicada
+e as especificações deste Termo de Referência.
+10.4. O recebimento provisório ocorrerá no ato da entrega, de forma sumária, pelo responsável pelo
+acompanhamento e fiscalização, com registro do quantitativo recebido e das condições aparentes, para
+posterior verificação de conformidade, nos termos do art. 140, inciso II, alínea a, da Lei nº 14.133/2021.
+10.5. O recebimento definitivo ocorrerá em até 5 (cinco) dias úteis após o recebimento provisório, por servidor
+ou comissão designada pela autoridade competente, mediante termo detalhado que comprove a
+conformidade dos bens com as obrigações contratadas, nos termos do art. 140, inciso II, alínea b, da Lei nº
+14.133/2021. Quando necessária análise técnica complementar, o prazo poderá ser excepcionalmente
+prorrogado por igual período, mediante justificativa, sem prejuízo dos prazos legais de liquidação e
+pagamento.
+10.6. A conferência abrangerá quantidade, unidade de fornecimento, composição, dimensões, acabamento,
+personalização, documentação técnica e conformidade sanitária ou ocupacional, quando aplicáveis, bem
+como integridade da embalagem e prazo de validade, se houver.
+10.7. O objeto será rejeitado total ou parcialmente se estiver em desconformidade. A contratada será
+notificada para substituir ou corrigir os bens no prazo do item 7.3, sem ônus à Administração. Após a
+regularização, a parcela rejeitada será novamente submetida à conferência, assegurado o recebimento e o
+pagamento da parcela incontroversa que estiver regularmente adimplida.
+10.8. O recebimento não afasta as responsabilidades legais por vícios, defeitos ou desconformidades
+posteriormente constatados.
+11. MODELO DE GESTÃO E FISCALIZAÇÃO
+11.1. A execução será acompanhada e fiscalizada pela servidora indicada Maria Raimunda Silva Moreira,
+Auxiliar Administrativo, mediante confirmação da indicação, verificação de sua aptidão e designação formal
+pela autoridade competente, observados os requisitos dos arts. 7º e 117 da Lei nº 14.133/2021, a segregação
+de funções e as normas municipais.
+11.2. Compete ao fiscal verificar:
+a) cumprimento das especificações;
+b) quantidade entregue;
+c) prazo de entrega;
+d) condições das embalagens;
+e) prazo de validade e limites de processamento, quando aplicáveis;
+f) regularidade da documentação;
+g) ocorrência de eventuais desconformidades.
+11.3. A fiscalização não exclui nem reduz a responsabilidade da contratada pela perfeita execução do objeto.
+11.4. A gestão da contratação ficará a cargo do servidor Rikerllyson Costa Diniz, Secretário Municipal Adjunto
+de Saúde ou de servidor formalmente designado para essa função, após confirmação da indicação pela
+autoridade competente, observadas as atribuições do Decreto Municipal nº 05/2024. Compete ao gestor
+coordenar a fiscalização, acompanhar os saldos e os prazos, instruir os procedimentos de alteração e
+pagamento e promover o recebimento definitivo quando formalmente designado para tanto.
+11.5. O fiscal registrará as ocorrências da execução, notificará a contratada para regularizar as falhas e
+comunicará tempestivamente ao gestor as questões que ultrapassarem sua competência. A Administração
+manterá controle das autorizações, dos quantitativos registrados e contratados, das entregas e dos
+pagamentos por item. Para os itens de uso cirúrgico (15 a 21) e os produtos sujeitos a requisitos sanitários
+ou de segurança ocupacional, o fiscal e o responsável pelo recebimento definitivo contarão com apoio de
+profissionais tecnicamente habilitados ou unidade técnica competente, conforme a natureza do requisito. A
+conclusão da avaliação será formalizada no recebimento e juntada aos autos, sem transferência das
+atribuições legais do fiscal.
+12. CRITÉRIO DE SELEÇÃO DO FORNECEDOR
+12.1. O fornecedor será selecionado mediante Pregão Eletrônico, com registro de preços, nos termos dos
+arts. 28, inciso I, 29 e 82 da Lei nº 14.133/2021 e dos Decretos Municipais nº 05/2024 e nº 07/2024.
+20
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+12.2. O objeto configura aquisição de bens comuns de fornecimento contínuo, nos termos do art. 6º, incisos
+XIII e XV, da Lei nº 14.133/2021, por serem objetivamente definíveis os padrões de desempenho e qualidade
+exigidos e pela necessidade permanente de reposição.
+12.3. O critério de julgamento será o menor preço por item, com adjudicação individual, desde que atendidas
+as especificações técnicas, as condições de aceitabilidade e o preço máximo estabelecido para o respectivo
+item.
+12.4. A habilitação observará integralmente os requisitos dos itens 8.3 a 8.9 do edital, incluindo regularidade
+fiscal, social e trabalhista, qualificação técnica e econômico-financeira. A Administração verificará a
+manutenção das condições antes da formalização, em cada prorrogação e durante a execução do contrato.
+12.5. Será concedido tratamento diferenciado às microempresas e empresas de pequeno porte (ME/EPP),
+nos termos do art. 4º da Lei nº 14.133/2021 e dos arts. 42 a 49 da Lei Complementar nº 123/2006, observados
+os requisitos e limites legais, inclusive a declaração relativa ao art. 4º, § 2º, da Lei nº 14.133/2021.
+12.6. Considerando a pesquisa de preços consolidada e a publicação do edital prevista para 28/12/2026, os
+38 (trinta e oito) itens possuem, individualmente, valor total estimado inferior a R$ 80.000,00 (oitenta mil reais).
+Fica estabelecida a participação exclusiva de ME/EPP nos itens 01 a 38, abrangendo 100% do quantitativo
+de cada item, nos termos do art. 48, inciso I, da Lei Complementar nº 123/2006, com redação dada pela Lei
+Complementar nº 147/2014, observado o art. 4º da Lei nº 14.133/2021 e as hipóteses de afastamento do
+tratamento favorecido previstas no art. 49 da Lei Complementar nº 123/2006. Não serão constituídas cotas
+principais de ampla participação nem cotas reservadas, uma vez que nenhum item supera o limite de
+exclusividade.
+12.7. A classificação consta do quadro do item 4 e será reproduzida no edital e na plataforma eletrônica. Os
+MEI poderão participar quando legalmente enquadrados e aptos a executar o objeto, observado ainda o art.
+34 da Lei nº 11.488/2007, quando aplicável. A incidência do benefício observará o art. 49 da Lei
+Complementar nº 123/2006, inclusive a comprovação de mercado competitivo local ou regional na fase
+preparatória. A regularização fiscal e trabalhista dos documentos legalmente exigíveis observará os arts. 42
+e 43 da LC nº 123/2006. Não incide empate ficto entre licitantes de itens exclusivamente destinados a
+ME/EPP. A análise de mercado observará os requisitos do art. 49, incisos II e III, da LC nº 123/2006, conforme
+item 1.8 do edital, sem impor sede local ou regional como condição de participação.
+12.8. Cada licitante deverá cotar a integralidade do quantitativo do item escolhido, sem obrigação de ofertar
+os demais itens. A quantidade mínima a cotar corresponderá a 100% do quantitativo do respectivo item, sem
+obrigação de aquisição integral pela Administração.
+13. QUALIFICAÇÃO TÉCNICA E CONFORMIDADE DOS PRODUTOS
+13.1. Apresentação de um ou mais atestados emitidos por pessoa jurídica de direito público ou privado,
+comprovando fornecimento anterior de bens similares, de complexidade operacional equivalente ou superior,
+para os itens que constituam parcelas de maior relevância ou valor significativo, assim identificadas na forma
+do art. 67, § 1º, da Lei nº 14.133/2021. Admitido o somatório de atestados, sem exigência de quantitativo
+mínimo, local ou época específica. A Administração poderá diligenciar para verificar autenticidade, inclusive
+mediante contratos e notas fiscais. Não serão exigidas amostras, prova de conceito ou protótipo, sem prejuízo
+da documentação de conformidade e inspeção na entrega.
+13.2. As exigências de habilitação destinam-se a mitigar riscos de inadimplemento, atraso e descontinuidade
+do abastecimento da rede de saúde, considerando a necessidade de aquisição, confecção e personalização
+de bens antes do pagamento. A qualificação econômico-financeira observará o item 8.7 do edital. A
+pertinência dos atestados e dos índices será demonstrada nos autos antes da publicação.
+13.3. Na fase de aceitação da proposta do licitante provisoriamente vencedor, para os itens 15 a 21, os itens
+enquadrados como EPI e outros produtos sujeitos a requisitos técnicos ou sanitários específicos, serão
+exigidos documentos pertinentes e suficientes para aferir a adequação do produto às especificações dos
+subitens 4.3 e 4.4 e do quadro técnico, tais como fichas técnicas, catálogos, relatórios de ensaio, certificados
+ou outros meios idôneos, conforme a característica a comprovar. Para os itens 15 a 21, deverá ser
+comprovado o desempenho do produto acabado nos termos da ABNT NBR 16064:2024 ou norma técnica
+equivalente aplicável, bem como informadas as condições e os limites de reprocessamento. Quando
+legalmente exigível, deverá ser demonstrada a regularização sanitária do produto perante a ANVISA e, para
+os EPIs, o Certificado de Aprovação (CA) correspondente ao modelo ofertado e aos riscos definidos no edital.
+A documentação deverá identificar o modelo efetivamente ofertado, sem prejuízo da conferência na entrega.
+A comprovação de conformidade dos bens integra a análise da proposta, não se confundindo com a
+comprovação de experiência anterior do fornecedor. O CA será exigido expressamente para os itens 01 e 07,
+na forma do item 4.4, não sendo exigível para o calçado de trabalho do item 36, nas condições especificadas.
+21
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+14. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+14.1. O orçamento estimado foi consolidado a partir do relatório “Fardamento e Rouparia Hospitalar”, da
+plataforma Fonte de Preços, cuja pesquisa foi iniciada em 09/12/2026, sob responsabilidade de Rosynilde
+Teixeira Gomes. Foram reunidas 159 referências de preços públicos, de 3 a 6 por item, e adotada a média
+aritmética dos preços selecionados, nos termos do art. 23 da Lei nº 14.133/2021 e do Decreto Municipal nº
+05/2024. Os quantitativos da pesquisa coincidem com os do quadro do item 4.
+14.2. O documento apartado “Consolidação da Pesquisa de Preços e Orçamento Estimado”, integrante do
+Processo Administrativo nº 023/2026-SEMUS, contém a memória de cálculo, os preços unitários e totais, as
+referências e o enquadramento ME/EPP dos 38 itens. Após validação e aprovação administrativa, os valores
+serão utilizados como referência para os limites de aceitabilidade, observadas as regras do edital.
+14.3. A Administração opta pela manutenção temporária do sigilo do orçamento estimado, com fundamento
+nos arts. 18, inciso XI, e 24 da Lei nº 14.133/2021 e no art. 40 do Decreto Municipal nº 05/2024. A medida
+visa estimular a formação autônoma dos preços, evitar que os licitantes utilizem o preço máximo como
+referência comum de oferta e favorecer a disputa efetiva pelo menor preço. O sigilo ficará restrito aos valores
+e documentos que permitam inferi-los, sem prejuízo da divulgação integral das especificações, dos
+quantitativos e das demais informações indispensáveis às propostas.
+14.4. O orçamento sigiloso permanecerá acessível aos órgãos de controle interno e externo e será divulgado
+ao término do julgamento das propostas, ressalvadas a necessidade motivada de divulgação durante a
+negociação e as hipóteses legais de acesso. A Administração deverá ratificar a justificativa do sigilo à luz da
+pesquisa de mercado e do contexto concorrencial antes da divulgação do edital.
+15. ATA DE REGISTRO DE PREÇOS
+15.1. Após a homologação da licitação, será formalizada a Ata de Registro de Preços, observadas as
+condições estabelecidas no edital e na legislação aplicável.
+15.2. A Ata de Registro de Preços terá vigência inicial de 1 (um) ano, contado da publicação do seu extrato
+no Diário Oficial do Município (DOM), nos termos do art. 18 do Decreto Municipal nº 07, de 06 de março de
+2024. Poderá ser prorrogada uma única vez, por igual período, mediante termo aditivo celebrado antes do
+término da vigência inicial, comprovados o cumprimento satisfatório das obrigações pelo fornecedor e a
+vantajosidade dos preços registrados mediante pesquisa prévia, motivado o interesse da Administração e
+obtida a concordância do fornecedor, nos termos do art. 84 da Lei nº 14.133/2021 e do art. 131, incisos I e II,
+do Decreto Municipal nº 05/2024. O órgão gerenciador providenciará a publicação do extrato e a divulgação
+da Ata e do ato de prorrogação no PNCP, conforme a legislação aplicável.
+15.3. Os preços registrados poderão ser utilizados nas contratações formalizadas dentro do prazo de vigência
+da Ata, observados os limites, condições, saldos e quantitativos registrados. A vigência dos contratos será
+distinta da vigência da Ata e observará o item 1.5 e o art. 19 do Decreto Municipal nº 07/2024.
+15.4. A Ata constitui compromisso de fornecimento nas condições estabelecidas, sem conferir direito
+subjetivo do fornecedor à contratação ou à aquisição de quantidades mínimas pela Administração.
+15.5. A adesão à Ata de Registro de Preços poderá ser autorizada exclusivamente a órgãos e entidades da
+Administração Pública municipal, na condição de não participantes, considerando que o registro será
+formalizado por licitação, nos termos do art. 86, § 3º, II, da Lei nº 14.133/2021. Exige-se justificativa da
+vantagem, demonstração da compatibilidade dos preços com os de mercado e consulta e anuência prévias
+do órgão gerenciador e do fornecedor. As contratações adicionais ficarão limitadas a 50% dos quantitativos
+de cada item registrado para o gerenciador e participantes, por aderente, e, no conjunto das adesões, ao
+dobro desses quantitativos, conforme art. 86, §§ 4º e 5º, e art. 34 do Decreto Municipal nº 07/2024.
+15.6. Justificativa da dispensa da Intenção de Registro de Preços (IRP). O Fundo Municipal de Saúde de
+Penalva/MA será o órgão gerenciador e único contratante previsto na formação da ata, concentrando a
+demanda de fardamento, rouparia hospitalar e acessórios das unidades da rede municipal de saúde. Os
+quantitativos estimados neste Termo de Referência destinam-se exclusivamente ao atendimento dessas
+unidades, não havendo previsão de contratação por outros órgãos ou entidades na condição de participantes.
+Assim, não se justifica instaurar procedimento público de IRP para agregar demandas de terceiros, pois a
+totalidade da demanda planejada está circunscrita ao Fundo Municipal de Saúde. Fica, portanto, dispensada
+a realização da IRP, com fundamento no art. 86, § 1º, da Lei nº 14.133/2021, no art. 126, § 1º, do Decreto
+Municipal nº 05/2024 e no art. 8º, § 2º, do Decreto Municipal nº 07/2024, em observância aos princípios do
+planejamento, da eficiência e da economicidade.
+15.6.1. A dispensa da realização de IRP própria não afasta a consulta às IRPs em andamento nem a
+formalização, nos autos, da deliberação sobre a conveniência de eventual participação, na forma do art. 8º,
+§§ 3º e 4º, do Decreto Municipal nº 07/2024. Eventuais adesões posteriores, na condição de não participante,
+22
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+observarão as condições e os limites estabelecidos no item 15.5, sem inclusão de outros órgãos na demanda
+originária.
+15.7. O edital prevê a formação do cadastro de reserva pelos licitantes que aceitarem igualar o preço do
+vencedor e pelos que mantiverem sua proposta original, observada a ordem de classificação e a preferência
+do primeiro grupo. Nas hipóteses de recusa de assinatura da ata ou de cancelamento do registro, o integrante
+habilitado e convocado será formalmente registrado para substituir o detentor original, observados os
+quantitativos e prazos remanescentes, antes da eventual contratação, conforme art. 82, § 5º, VI, da Lei nº
+14.133/2021, art. 15 do Decreto Municipal nº 07/2024 e item 10 do edital.
+15.8. É vedada a participação do órgão ou entidade em mais de uma Ata de Registro de Preços com o mesmo
+objeto durante a vigência daquela de que já participe, salvo quando a ata anterior tiver registrado quantitativo
+inferior ao máximo previsto no edital, conforme art. 82, inciso VIII, da Lei nº 14.133/2021.
+15.9. Fica expressamente admitida a renovação, integral ou parcial, dos quantitativos de cada item no ato de
+prorrogação da vigência da Ata de Registro de Preços, até o limite originalmente registrado, conforme o art.
+18, § 2º, do Decreto Municipal nº 07/2024. A medida destina-se ao atendimento da demanda recorrente de
+reposição de fardamento, rouparia hospitalar e acessórios da SEMUS e não constitui renovação automática,
+obrigação de aquisição ou direito subjetivo do fornecedor.
+15.9.1. A renovação dependerá de previsão expressa no edital e na Ata, de tratamento da possibilidade na
+fase de planejamento da contratação, da demonstração da necessidade atualizada para o novo período anual,
+da comprovação da vantajosidade dos preços, do cumprimento satisfatório das obrigações pelo fornecedor
+e de sua concordância. O termo aditivo deverá ser celebrado dentro da vigência inicial e indicar
+expressamente o prazo prorrogado e o quantitativo renovado por item. O quantitativo disponível para o novo
+período não poderá superar o quantitativo original de cada item, vedada a soma de saldo remanescente que
+resulte em extrapolação desse limite.
+15.9.2. É vedado o acréscimo de quantitativos durante a vigência da Ata fora da hipótese de renovação
+indicada no item 15.9, bem como a inclusão de novos itens, conforme os arts. 22 e 23 do Decreto Municipal
+nº 07/2024. As alterações dos contratos decorrentes da Ata observarão os arts. 124 a 136 da Lei nº
+14.133/2021, com limites aplicados a cada contrato, e não à Ata.
+16. FORMALIZAÇÃO E PAGAMENTO
+16.1. As contratações decorrentes da Ata serão formalizadas mediante termo de contrato, conforme o Anexo
+III e o art. 95 da Lei nº 14.133/2021, considerando a natureza contínua do fornecimento. As autorizações de
+compra, acompanhadas das respectivas notas de empenho, serão emitidas para execução dos contratos e
+não os substituem. Os quantitativos máximos da Ata não obrigam a Administração a contratar. O instrumento
+contratual indicará as quantidades efetivamente contratadas e seus valores; a execução e as alterações de
+tais quantidades obedecerão às condições contratuais e às hipóteses legais, não se confundindo o contrato
+com a Ata de Registro de Preços.
+16.2. O pagamento será realizado proporcionalmente aos quantitativos efetivamente entregues e aceitos,
+pelos preços unitários contratados, após recebimento definitivo, apresentação da nota fiscal regular, ateste e
+liquidação da despesa, vedado pagamento antecipado.
+16.3. A liquidação deverá ser concluída em até 10 (dez) dias úteis contados do recebimento definitivo e da
+entrega da documentação comprobatória completa. O pagamento será efetuado em até 30 (trinta) dias
+corridos contados da entrega total da documentação comprobatória do cumprimento da obrigação, incluída
+a etapa de liquidação, em conformidade com o art. 169 do Decreto Municipal nº 05/2024 e os procedimentos
+disciplinados pela Secretaria Municipal de Receita e Finanças. Os prazos observarão a ordem cronológica
+de pagamentos estabelecida no art. 141 da Lei nº 14.133/2021.
+16.4. Caso a nota fiscal ou a documentação necessária à liquidação esteja incorreta ou incompleta, a
+contratada será cientificada para sanear a pendência, observadas as regras do art. 169, § 3º, do Decreto
+Municipal nº 05/2024. A irregularidade nas certidões de habilitação fiscal, isoladamente, não autoriza a
+retenção de pagamento por bens regularmente fornecidos e recebidos. A contratada será notificada para
+regularizar sua situação, sem prejuízo das providências administrativas e sancionatórias legalmente cabíveis.
+16.5. Havendo controvérsia sobre a dimensão, qualidade ou quantidade do fornecimento, a parcela
+incontroversa regularmente liquidada será paga no prazo estabelecido, conforme o art. 143 da Lei nº
+14.133/2021.
+16.6. No atraso de pagamento imputável exclusivamente à Administração, será devida atualização monetária
+entre a data do vencimento da obrigação e a data do efetivo pagamento, pelo IPCA/IBGE, proporcional aos
+dias de atraso, observados os critérios de compensação financeira definidos em ato da Secretaria Municipal
+de Receita e Finanças, nos termos do art. 169, § 2º, do Decreto Municipal nº 05/2024.
+23
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+17. REVISÃO, ALTERAÇÃO E CANCELAMENTO DOS PREÇOS REGISTRADOS
+17.1. O reajustamento dos preços registrados e dos contratos deles decorrentes observará a periodicidade
+mínima de 12 (doze) meses, contada da data-base de 09/12/2026, correspondente à data de início da
+pesquisa de preços que fundamentou o orçamento estimado, pelo Índice Nacional de Preços ao Consumidor
+Amplo (IPCA), divulgado pelo IBGE, ou índice oficial que venha a substituí-lo, observados o art. 25, § 7º, e o
+art. 92, inciso V e § 3º, da Lei nº 14.133/2021, bem como o art. 136 do Decreto Municipal nº 05/2024. O
+primeiro reajuste poderá produzir efeitos a partir de 09/12/2027, observados os requisitos legais e contratuais.
+A mesma data-base deverá constar do edital, da ata e do contrato.
+17.2. Os preços registrados poderão ser revistos em razão de redução dos preços de mercado ou de fatos
+supervenientes devidamente comprovados, nas hipóteses e procedimentos previstos na legislação municipal
+de SRP. Os contratos deles decorrentes poderão ser objeto de restabelecimento do equilíbrio econômicofinanceiro nas hipóteses do art. 124, inciso II, alínea d, da Lei nº 14.133/2021, mediante demonstração da
+ocorrência, do nexo causal e do impacto efetivo nos custos, observada a alocação de riscos aplicável.
+17.3. O prazo para resposta ao pedido de reajustamento em sentido estrito será de até 45 (quarenta e cinco)
+dias, conforme art. 154 do Decreto Municipal nº 05/2024. Para pedido de revisão de preço registrado ou de
+restabelecimento do equilíbrio econômico-financeiro contratual, fixa-se prazo de resposta de até 45 (quarenta
+e cinco) dias, contado do recebimento do requerimento devidamente instruído, sem prejuízo de diligência
+motivada para complementação documental. As decisões deverão ser formalizadas e motivadas.
+17.4. O registro poderá ser cancelado nas hipóteses da legislação e da Ata, inclusive descumprimento de
+condições registradas, recusa injustificada de contratação, incidência de sanção impeditiva ou fato
+superveniente comprovado que inviabilize o fornecimento. Quando o preço registrado se tornar superior ao
+de mercado, será realizada negociação e, se cabível, liberação do fornecedor sem penalidade ou
+cancelamento do registro, conforme as hipóteses legais. A revogação do registro não extingue
+automaticamente contratos já formalizados.
+17.5. Os procedimentos de alteração, revisão e cancelamento observarão os Decretos Municipais nº 05/2024
+e nº 07/2024, a motivação e, quando cabíveis, o contraditório e a ampla defesa. Eventual alteração de marca
+deverá preservar ou aprimorar as características do produto e ser previamente autorizada e formalizada, nos
+termos do art. 24 do Decreto Municipal nº 07/2024.
+18. ADEQUAÇÃO ORÇAMENTÁRIA
+18.1. As despesas decorrentes das contratações serão suportadas pelas dotações orçamentárias próprias
+consignadas no orçamento vigente do Município.
+18.2. A indicação da dotação orçamentária específica e a comprovação de disponibilidade de créditos serão
+realizadas previamente à formalização de cada contratação decorrente da Ata, observadas a legislação
+orçamentária e as regras do Sistema de Registro de Preços. A formação da Ata, por si só, não constitui
+obrigação de despesa.
+19. SANÇÕES ADMINISTRATIVAS
+19.1. O fornecedor estará sujeito, em caso de infração administrativa, às sanções previstas nos arts. 155 a
+163 da Lei nº 14.133/2021, no edital, na Ata e no instrumento de contratação. As hipóteses, bases de cálculo,
+percentuais das multas e procedimentos serão definidos no edital e nos instrumentos respectivos, em
+conformidade com a legislação e a regulamentação municipal.
+19.2. A aplicação de eventual penalidade observará o contraditório, a ampla defesa, a proporcionalidade e o
+devido processo administrativo.
+20. DISPOSIÇÕES FINAIS
+20.1. Os itens deverão ser fornecidos rigorosamente de acordo com as especificações estabelecidas neste
+Termo de Referência e com os preços e condições registrados.
+20.2. Os casos omissos serão solucionados pela Administração, observada a Lei nº 14.133/2021, a legislação
+sanitária aplicável e as demais normas pertinentes.
+20.3. Integram a instrução deste processo os documentos de formalização da demanda, o Estudo Técnico
+Preliminar correspondente, a análise de riscos, a pesquisa de preços e respectiva memória de cálculo, este
+Termo de Referência e as minutas do edital, da Ata e do contrato, quando cabível.
+20.4. A publicação do edital pressupõe a aprovação do ETP, do presente TR, da pesquisa de preços
+consolidada e da motivação do tratamento favorecido de ME/EPP, a validação das especificações e
+quantidades pela SEMUS e a compatibilidade de todas as minutas. O sigilo do orçamento não dispensa a
+formalização desses documentos nos autos. Deverão constar dos autos, previamente à publicação, a
+ratificação motivada do sigilo do orçamento, a verificação do mercado nos termos do art. 49 da LC nº
+24
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+123/2006, o registro da consulta às IRPs em andamento na forma do item 15.6.1, a análise de riscos, a
+conclusão documentada da pesquisa de preços nos termos do item 14.5, a confirmação das indicações de
+gestor e fiscal, a conferência do calendário de expediente para assegurar o prazo mínimo legal de divulgação
+e o controle prévio de legalidade previsto no art. 53 da Lei nº 14.133/2021, ressalvada dispensa devidamente
+fundamentada na forma do § 5º do mesmo artigo.
+
+25
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ANEXO II – MINUTA DE ATA DE REGISTRO DE PREÇOS
+ATA DE REGISTRO DE PREÇOS Nº ____/2027
+O Município de Penalva/MA, por intermédio do Fundo Municipal de Saúde de Penalva/MA, com sede em
+__________________, CNPJ nº __________________, neste ato representado por __________________,
+doravante ÓRGÃO GERENCIADOR, considerando a homologação do Pregão Eletrônico nº 57/2026, resolve
+registrar os preços da empresa abaixo identificada, segundo sua classificação e quantidades cotadas, nos
+termos da Lei nº 14.133/2021, dos Decretos Municipais nº 05 e nº 07/2024, do edital, do TR e das cláusulas
+seguintes.
+Fornecedor registrado: __________________________ | CNPJ: ____________________
+Endereço: __________________________ | Contato/e-mail: __________________________
+Representante legal: __________________________ | CPF: ____________________
+1. DO OBJETO
+1.1. Registro de preços para futura e eventual aquisição de fardamento, rouparia hospitalar e acessórios,
+incluindo confecção e personalização quando aplicáveis, destinados à rede municipal de saúde de
+Penalva/MA, nos termos do Anexo I do Edital do PE nº 57/2026, integrante desta ata independentemente de
+transcrição.
+1.2. A ata representa compromisso de fornecimento nos preços e condições registrados, sem obrigação de
+contratação ou aquisição de quantidade mínima pela Administração.
+2. DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+2.1. Os preços unitários, a identificação dos itens, suas especificações, as marcas/modelos ou referências,
+as unidades de fornecimento e as quantidades máximas do período inicial constarão do quadro abaixo,
+preenchido com os resultados adjudicados. O fornecedor atenderá integralmente às autorizações
+regularmente emitidas, dentro dos saldos.
+2.2. O cadastro de reserva, quando houver, integra esta ata em anexo, com indicação dos itens, dos preços
+propostos e da classificação.
+Qtd.
+Especificação resumida / marca
+Preço
+Valor total
+Item
+Unid.
+máxima
+ou modelo
+unitário (R$)
+(R$)
+inicial
+Valor total registrado: R$ ____________________ (____________________).
+3. DO ÓRGÃO GERENCIADOR E ÚNICO CONTRATANTE
+3.1. O Fundo Municipal de Saúde de Penalva/MA é o órgão gerenciador, único demandante e único
+contratante previsto na formação da ata, inexistindo órgãos participantes adicionais. A IRP foi dispensada
+conforme a motivação do item 15.6 do Termo de Referência, sem prejuízo das adesões posteriormente
+admitidas na forma da cláusula 4. Compete-lhe administrar a ata, os quantitativos, as contratações e os
+registros de preços, promover as negociações e adotar as medidas previstas no Decreto Municipal nº 07/2024.
+3.2. O controle dos saldos será mantido por item, órgão e fornecedor, com indicação dos quantitativos
+contratados, disponíveis, cancelados e eventualmente renovados.
+4. DA ADESÃO À ATA DE REGISTRO DE PREÇOS
+4.1. Durante a vigência da ata, poderão aderir exclusivamente órgãos e entidades da Administração Pública
+municipal, na condição de não participantes, considerando que a presente ata municipal decorre de licitação,
+conforme art. 86, § 3º, II, da Lei nº 14.133/2021 e art. 34 do Decreto Municipal nº 07/2024. A adesão dependerá
+de justificativa da vantagem, demonstração da compatibilidade do preço registrado com os valores de
+mercado, consulta e aceitação prévias do gerenciador e do fornecedor.
+4.2. A aceitação pelo fornecedor não poderá comprometer o atendimento das obrigações assumidas com o
+gerenciador e participantes. O gerenciador poderá recusar, motivadamente, adesão que comprometa sua
+capacidade de gerenciamento ou o atendimento das próprias necessidades.
+4.3. As aquisições adicionais não poderão exceder, por órgão ou entidade aderente, 50% dos quantitativos
+de cada item registrado para o gerenciador e participantes e, na totalidade das adesões, o dobro do
+quantitativo de cada item registrado, conforme art. 86, §§ 4º e 5º, da Lei nº 14.133/2021 e art. 34 do Decreto
+Municipal nº 07/2024.
+26
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+4.4. Após a autorização, a contratação deverá ser efetivada em até 90 dias, observado o prazo de vigência
+da ata, admitida prorrogação excepcional motivada e aceita pelo gerenciador sem ultrapassar a vigência. O
+órgão aderente responderá pelos atos de sua contratação e comunicará ocorrências que repercutam no
+registro.
+4.5. A adesão não autoriza alterar especificações, preços ou condições essenciais do registro, nem criar novo
+item.
+5. DA VIGÊNCIA, PRORROGAÇÃO, RENOVAÇÃO DOS QUANTITATIVOS E FORMALIZAÇÃO
+5.1. A ata terá vigência inicial de 1 (um) ano, contada da publicação do seu extrato no Diário Oficial do
+Município (DOM), de acordo com o art. 18 do Decreto Municipal nº 07/2024. A ata e seu extrato serão
+divulgados no PNCP, conforme legislação.
+5.2. A vigência poderá ser prorrogada uma única vez por igual período, por termo aditivo celebrado antes de
+seu encerramento, mediante demonstração do interesse público, permanência da necessidade, cumprimento
+satisfatório das obrigações pelo fornecedor, vantajosidade dos preços mediante pesquisa prévia e
+concordância do fornecedor, na forma do art. 84 da Lei nº 14.133/2021 e do art. 131, incisos I e II, do Decreto
+Municipal nº 05/2024.
+5.3. No ato da prorrogação, poderá haver renovação integral ou parcial dos quantitativos de cada item, até o
+limite originalmente registrado, nos termos do art. 18, § 2º, do Decreto Municipal nº 07/2024, ante previsão no
+edital, no planejamento e nesta ata. O termo aditivo indicará o novo período e, individualmente, os
+quantitativos renovados, com demonstração da necessidade atualizada, da vantagem do preço e do
+cumprimento satisfatório das obrigações pelo fornecedor. O quantitativo disponível no novo período não
+excederá o originalmente registrado, vedada soma de saldos que resulte em extrapolação. A renovação não
+é automática e não obriga a Administração a adquirir bens.
+5.4. Não haverá acréscimo de quantitativos durante a vigência, fora da renovação expressamente prevista,
+nem inclusão de novos itens, conforme arts. 22 e 23 do Decreto Municipal nº 07/2024. As alterações de
+contratos decorrentes observarão legislação própria, não significando acréscimo de quantitativo da ata.
+5.5. O ato de prorrogação/renovação será formalizado e publicado no DOM e divulgado no PNCP. A ata
+perderá a validade ao expirar, sem prejuízo de contrato regularmente celebrado enquanto vigente.
+5.6. A contratação será formalizada dentro da vigência da ata mediante termo de contrato, nos termos do art.
+95 da Lei nº 14.133/2021, considerando a natureza contínua do fornecimento parcelado e observada a minuta
+do Anexo III. O fornecedor será convocado a assinar o termo em até 3 (três) dias úteis, prorrogáveis uma vez
+por igual período mediante pedido tempestivo, justificado e aceito. Antes da formalização ou prorrogação de
+cada contrato, serão realizadas as verificações de regularidade fiscal, social e trabalhista, sanções e
+impedimentos previstas no art. 91, § 4º, da Lei nº 14.133/2021 e no item 9.7.1 do edital. A formalização de
+cada contrato observará a disponibilidade de créditos orçamentários e a previsão no plano plurianual quando
+ultrapassado um exercício financeiro, nos termos do art. 105 da Lei nº 14.133/2021. O termo contratual
+especificará os quantitativos efetivamente contratados, distintos dos limites registrados nesta ata.
+5.7. A vigência inicial contratual será de 12 (doze) meses da assinatura, observada a eficácia estabelecida no
+art. 94 da Lei nº 14.133/2021. A natureza contínua do fornecimento admite prorrogações sucessivas dos
+contratos, observados os arts. 106 e 107 da mesma Lei, o limite total de 10 (dez) anos e as condições
+previstas no item 9.8 do edital e no item 1.5 do TR. A prorrogação desta ata não implica prorrogação
+automática de contrato. As autorizações de compra, acompanhadas das respectivas notas de empenho, serão
+emitidas após a eficácia e durante a vigência contratual, respeitando os quantitativos contratados e os
+respectivos saldos.
+5.8. O prazo de entrega é de 30 dias corridos do recebimento da autorização de compra, e o de substituição
+dos bens rejeitados é de 15 dias corridos da comunicação formal, conforme TR. O pagamento de cada
+contratação será proporcional aos bens aceitos, após recebimento definitivo, ateste e liquidação, observados
+os prazos do TR e do instrumento contratual. Nos itens personalizados, observar-se-á o item 4.2.1 do TR.
+6. DA FORMAÇÃO E UTILIZAÇÃO DO CADASTRO DE RESERVA
+6.1. Integram o cadastro de reserva os licitantes que aceitaram igualar o preço do adjudicatário, pela ordem
+de classificação, seguidos dos que mantiveram sua proposta original, na respectiva ordem. A composição
+não altera o resultado da licitação.
+6.2. A habilitação e a verificação do enquadramento aplicável serão efetuadas quando houver necessidade
+de convocação de remanescente, inclusive se o vencedor não assinar a ata ou se houver cancelamento de
+registro, observadas as condições do edital.
+6.3. Na impossibilidade de formalizar a substituição do detentor do registro com os licitantes que aceitaram o
+preço do adjudicatário, poderão ser convocados os remanescentes que mantiveram sua proposta original, na
+27
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ordem de classificação, para negociação, observados o valor estimado e sua eventual atualização. Frustrada
+a negociação, poderá ser adjudicado e formalizado o registro do remanescente nas condições por ele
+ofertadas, respeitados a ordem de classificação, o preço máximo, a vantajosidade, a habilitação e a aceitação
+do fornecedor, conforme art. 15, §§ 3º a 9º, do Decreto Municipal nº 07/2024 e item 10.4 do edital.
+6.4. O integrante do cadastro de reserva habilitado substituirá o detentor original mediante formalização do
+registro, respeitados os quantitativos e prazos remanescentes. A substituição não implica reinício automático
+da vigência, aumento do saldo ou contratação automática. Eventuais contratações serão formalizadas por
+termo de contrato, nos termos da cláusula 5 e do item 9 do edital, observados o art. 90 da Lei nº 14.133/2021,
+quando pertinente, e o Decreto Municipal nº 07/2024.
+7. DO REAJUSTAMENTO, REVISÃO E ALTERAÇÃO DOS PREÇOS REGISTRADOS
+7.1. Os preços registrados serão reajustáveis após a periodicidade mínima de 12 meses, a partir da database de 09/12/2026, correspondente à data de início da pesquisa de preços do orçamento estimado, mediante
+aplicação do IPCA/IBGE, ou índice oficial substituto. A primeira anualidade ocorrerá em 09/12/2027; os
+reajustes subsequentes respeitarão a periodicidade anual.
+7.2. A revisão poderá ocorrer diante de redução de preço de mercado ou de fato superveniente comprovado
+que eleve os custos de modo a inviabilizar as condições pactuadas, inclusive força maior, caso fortuito, fato
+do príncipe, fatos imprevisíveis ou previsíveis de consequências incalculáveis, bem como criação, alteração
+ou extinção de tributo ou encargo com repercussão comprovada, observado o Decreto Municipal nº 07/2024.
+7.3. O prazo para resposta ao pedido de reajuste ou revisão será de até 45 dias a contar do requerimento
+devidamente instruído, sem prejuízo de diligência motivada para complementação. A decisão será
+formalizada e a alteração de preço divulgada no DOM e no PNCP, na forma aplicável.
+7.4. O reajuste ou revisão do registro não altera automaticamente os contratos já celebrados. O gerenciador
+comunicará aos órgãos contratantes para avaliação de eventual alteração contratual conforme arts. 124 a 136
+da Lei nº 14.133/2021.
+7.5. A substituição excepcional de marca ou modelo somente será admitida mediante pedido motivado,
+comprovação de equivalência ou superioridade de todas as características e regularização técnica/sanitária,
+sem aumento de preço por essa razão, aprovação prévia e formalização pelo gerenciador, com divulgação
+no DOM conforme art. 24 do Decreto Municipal nº 07/2024.
+8. DA NEGOCIAÇÃO DOS PREÇOS REGISTRADOS
+8.1. Se o preço registrado se tornar superior ao praticado no mercado, o gerenciador convocará o fornecedor
+para negociar sua redução. Caso não aceite, poderá ser liberado do compromisso relativo ao item, sem
+penalidade na hipótese legal, convocando-se os integrantes do cadastro de reserva na ordem de classificação.
+Frustradas as negociações, será cancelado o registro relativo ao item, adotadas as providências para
+contratação vantajosa.
+8.2. Se o preço de mercado superar o registrado e o fornecedor comprovar fato superveniente que inviabilize
+a execução, poderá requerer revisão com documentação idônea ou planilha de custos. Até decisão formal,
+permanece obrigado a cumprir o registro e os contratos, ressalvada hipótese legal de liberação
+expressamente reconhecida pela Administração.
+8.3. Não comprovado o fato superveniente, o pedido será indeferido e o fornecedor deverá cumprir as
+obrigações, sob pena de cancelamento e sanções. Comprovado o cabimento, o gerenciador poderá negociar
+e atualizar o preço conforme mercado, publicar a alteração e comunicar os contratantes. Na inviabilidade de
+acordo, adotará a providência legal cabível, inclusive convocação de remanescentes ou cancelamento do
+registro, sem liberação unilateral pelo fornecedor.
+8.4. A alteração de preço respeitará os arts. 25 a 27 do Decreto Municipal nº 07/2024, mediante motivação,
+controle de mercado e publicidade.
+9. DO REMANEJAMENTO DE QUANTIDADES
+9.1. Eventual remanejamento observará o Decreto Municipal nº 07/2024, a competência do gerenciador,
+anuência do órgão que sofrer redução e, quando exigível, a aceitação do fornecedor, sem alterar o quantitativo
+total registrado.
+9.2. No remanejamento para órgão não participante, serão respeitados os limites legais de adesão. Nesta ata,
+destinada ao Fundo Municipal de Saúde de Penalva/MA, não haverá remanejamento sem a demonstração
+da hipótese regulamentar.
+
+28
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+10. DO CANCELAMENTO DO REGISTRO
+10.1. O registro do fornecedor poderá ser cancelado pelo gerenciador em razão de descumprimento
+injustificado da ata; recusa injustificada de assinar o termo de contrato; não manutenção das condições
+registradas nos casos previstos no regulamento; sanção impeditiva aplicável; ou demais hipóteses legais,
+mediante decisão fundamentada e observados o contraditório e a ampla defesa.
+10.2. O cancelamento total ou parcial dos preços poderá decorrer de interesse público motivado, caso fortuito
+ou força maior devidamente comprovados, ou insucesso nas negociações para adequação aos valores de
+mercado, nos termos do Decreto Municipal nº 07/2024.
+10.3. O fornecedor poderá solicitar cancelamento por escrito, fundamentando o pedido e juntando
+documentos comprobatórios. Enquanto não deferido, permanece obrigado ao atendimento dos pedidos
+regularmente formulados. Observar-se-á o prazo de 45 dias de continuidade previsto no art. 36, § 2º, do
+Decreto nº 07/2024, ressalvada impossibilidade devidamente comprovada e aceita, sem extensão
+compulsória da vigência da ata.
+10.4. Cancelado o registro, poderá ser convocado o cadastro de reserva, respeitada a ordem de classificação.
+O cancelamento ou encerramento da ata não extingue automaticamente contratos regularmente celebrados,
+que observarão suas próprias condições e hipóteses legais de extinção.
+11. DAS PENALIDADES
+11.1. O descumprimento desta ata, do edital ou das contratações dela decorrentes sujeita o responsável às
+sanções previstas no item 12 do edital e nos arts. 155 a 163 da Lei nº 14.133/2021, observada a competência
+estabelecida nas normas municipais, inclusive art. 37 do Decreto Municipal nº 07/2024.
+11.2. Compete ao gerenciador aplicar as penalidades relativas ao registro e ao órgão contratante aquelas
+relativas à execução de sua contratação, conforme as regras municipais. O contratante comunicará ao
+gerenciador ocorrências que possam ensejar cancelamento.
+11.3. Serão assegurados contraditório, ampla defesa, proporcionalidade e motivação. As multas observarão
+as hipóteses, percentuais, bases de cálculo e critérios do item 12 do edital, vedada duplicidade punitiva pelo
+mesmo fato. A responsabilidade por danos não é afastada.
+12. DA GESTÃO, FISCALIZAÇÃO E DISPOSIÇÕES GERAIS
+12.1. A gestão da ata caberá ao órgão gerenciador, através do servidor Rikerllyson Costa Diniz, Secretário
+Municipal Adjunto de Saúde. A fiscalização de cada contratação será exercida pela servidora Maria Raimunda
+Silva Moreira, Auxiliar Administrativo, formalmente designada, na forma dos arts. 7º e 117 da Lei nº
+14.133/2021 e do TR.
+12.2. As condições de execução, entrega, recebimento, substituição, pagamento e documentação técnica e
+sanitária são as do edital e TR. Não será exigida garantia contratual adicional, preservadas as
+responsabilidades legais. A subcontratação observará o item 5.7 do edital e o item 5.4 do TR.
+12.3. Não será exigida garantia de execução. O fornecedor manterá as condições de habilitação, inclusive
+técnica e econômico-financeira, e a regularidade fiscal, social, trabalhista e sanitária aplicável, observadas as
+verificações do item 9.7.1 do edital.
+12.4. Os casos omissos serão resolvidos pelo gerenciador segundo a Lei nº 14.133/2021 e os Decretos
+Municipais nº 05 e nº 07/2024. Fica eleito o foro da Comarca de Penalva/MA, ressalvados os meios
+consensuais e hipóteses legais.
+Penalva/MA, ____ de ______________ de ______.
+________________________________________
+ÓRGÃO GERENCIADOR – FUNDO MUNICIPAL DE SAÚDE DE PENALVA/MA
+________________________________________
+FORNECEDOR REGISTRADO
+ANEXO À ATA – CADASTRO DE RESERVA
+Preencher, quando houver, conforme resultado da licitação e ordem de classificação.
+Preço unitário
+Item
+Classificação
+Fornecedor / CNPJ
+Condição do preço
+(R$)
+Igual
+ao
+do
+adjudicatário / original
+29
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ANEXO III – MINUTA DE TERMO DE CONTRATO
+CONTRATO ADMINISTRATIVO Nº ____/2027
+O Município de Penalva/MA, por intermédio do Fundo Municipal de Saúde de Penalva/MA, com sede em
+________________________, CNPJ nº __________________, representado por __________________,
+doravante CONTRATANTE, e a empresa ____________________, CNPJ nº __________________, com
+sede em __________________, representada por __________________, doravante CONTRATADA,
+considerando o Processo Administrativo nº 023/2026-SEMUS, a Lei nº 14.133/2021 e os Decretos Municipais
+nº 05 e nº 07/2024, celebram o presente contrato decorrente do Pregão Eletrônico nº 57/2026 e da Ata de
+Registro de Preços nº ____/2027, mediante as cláusulas seguintes.
+CLÁUSULA PRIMEIRA – OBJETO
+1.1. Fornecimento contínuo de fardamento, rouparia hospitalar e acessórios, incluindo confecção e
+personalização quando aplicáveis, para a rede municipal de saúde de Penalva/MA, conforme os itens e
+quantitativos efetivamente contratados e especificados no Termo de Referência.
+1.2. Integram este instrumento, independentemente de transcrição: o Termo de Referência, o edital e seus
+anexos, a Ata de Registro de Preços e a proposta adjudicada. A natureza do ajuste é fornecimento contínuo
+de bens comuns, nos termos do art. 6º, inciso XV, da Lei nº 14.133/2021, com entregas parceladas conforme
+autorizações expedidas no âmbito da contratação.
+Quantidade
+Preço
+Valor total
+Item
+Descrição / marca ou modelo
+Unid.
+contratada
+unitário (R$)
+(R$)
+CLÁUSULA SEGUNDA – VIGÊNCIA E PRORROGAÇÃO
+2.1. O prazo inicial de vigência é de 12 (doze) meses contados da assinatura, observada a eficácia
+condicionada à divulgação no PNCP conforme art. 94 da Lei nº 14.133/2021 e disponibilidade de créditos
+orçamentários. As autorizações de compra, acompanhadas das respectivas notas de empenho, somente
+serão emitidas após a eficácia do contrato, durante sua vigência e com saldo suficiente.
+2.2. O contrato é formalizado durante a vigência da ata, possui prazo autônomo e caracteriza-se como
+fornecimento contínuo. Poderá ser prorrogado sucessivamente, respeitada a vigência máxima total de 10 (dez)
+anos, nos termos dos arts. 106 e 107 da Lei nº 14.133/2021 e do item 9.8 do edital, mediante comprovação
+da permanência da necessidade, ateste de vantajosidade das condições e dos preços pela autoridade
+competente, disponibilidade orçamentária, manutenção das condições de habilitação e termo aditivo
+tempestivo. A formalização e cada prorrogação serão precedidas das verificações de regularidade fiscal
+federal, estadual e municipal, do FGTS e da CNDT, das consultas ao CEIS e ao CNEP e da emissão das
+certidões de inidoneidade e impedimento aplicáveis, conforme art. 91, § 4º, e item 9.7.1 do edital.
+2.3. No início da contratação e de cada exercício financeiro, a Administração atestará a existência de créditos
+orçamentários vinculados à contratação e a vantagem de sua manutenção, observada a previsão no plano
+plurianual quando ultrapassado um exercício. A Administração poderá extinguir o contrato sem ônus por falta
+de créditos ou perda da vantajosidade, observados o art. 106, inciso III e § 1º, da Lei nº 14.133/2021 e a
+cláusula décima segunda. A expiração, o cancelamento ou a prorrogação da ata não extinguem nem
+prorrogam automaticamente este contrato.
+CLÁUSULA TERCEIRA – MODELOS DE EXECUÇÃO, RECEBIMENTO E GESTÃO
+3.1. O fornecimento contínuo ocorrerá de forma parcelada, conforme a necessidade da contratante e as
+autorizações de compra emitidas no âmbito deste contrato, restrito ao quantitativo contratado. O prazo
+máximo de entrega será de 30 (trinta) dias corridos contados do recebimento de cada autorização. Nos itens
+personalizados, observar-se-á o procedimento do item 4.2.1 do TR, inclusive quanto ao prazo de aprovação
+do leiaute e ao tratamento de atraso comprovadamente imputável à contratante.
+3.2. A entrega ocorrerá na sede da SEMUS, Rua Babaçu, s/nº, Bairro Centro, Penalva/MA, acompanhada da
+nota fiscal e da documentação técnica/sanitária aplicável, com embalagens apropriadas e bens novos e
+íntegros.
+3.3. O recebimento provisório ocorrerá no ato da entrega, de forma sumária pelo responsável pelo
+acompanhamento. O definitivo ocorrerá em até 5 (cinco) dias úteis, por servidor ou comissão designada,
+mediante termo detalhado de conformidade, excepcionalmente prorrogáveis por igual período mediante
+motivação técnica, conforme art. 140, II, e TR.
+30
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+3.4. O objeto em desacordo poderá ser recusado no todo ou em parte. A substituição/correção ocorrerá sem
+ônus em até 15 (quinze) dias corridos da comunicação formal, ressalvado prazo tecnicamente justificado e
+aceito. O recebimento de parcela incontroversa será assegurado.
+3.5. Não será exigida garantia contratual adicional nem assistência técnica futura, preservadas as
+responsabilidades legais por vícios, defeitos e danos. Os bens sujeitos a processamento, validade ou proteção
+ocupacional atenderão às exigências dos itens 4, 5, 7 e 13 do TR. O recebimento não exclui as
+responsabilidades legais da contratada.
+CLÁUSULA QUARTA – SUBCONTRATAÇÃO
+4.1. É vedada a subcontratação integral do objeto ou a transferência da responsabilidade contratual. Poderá
+ser autorizada previamente e por escrito, em cada caso, a subcontratação parcial de atividades acessórias,
+como personalização ou acabamento, nos limites estritamente necessários e definidos pela Administração,
+mediante comprovação da capacidade técnica pertinente do subcontratado, avaliada e juntada aos autos,
+sem afastar a responsabilidade integral da contratada. A compra regular de produtos acabados de fabricantes,
+por revendedores legalmente aptos, e o transporte por terceiros, sem transferência da obrigação de
+fornecimento, não caracterizam subcontratação integral. É vedada a subcontratação de pessoa física ou
+jurídica nas hipóteses de vínculo ou parentesco previstas no art. 122, § 3º, da Lei nº 14.133/2021, inclusive
+vínculo técnico, comercial, econômico, financeiro, trabalhista ou civil de pessoa ou de seus dirigentes com
+dirigente do órgão contratante ou agente público atuante na licitação, fiscalização ou gestão, ou quando forem
+seus cônjuges, companheiros ou parentes, em linha reta, colateral ou por afinidade, até o terceiro grau.
+CLÁUSULA QUINTA – PREÇO
+5.1. O valor total contratado é de R$ __________________ (__________________), correspondente às
+quantidades efetivamente contratadas e aos preços unitários constantes do quadro da cláusula primeira,
+compreendidas as despesas diretas e indiretas, tributos, frete, embalagens, personalização e demais custos
+necessários.
+5.2. Os quantitativos deste contrato, definidos de acordo com a necessidade efetiva da contratante, não se
+confundem com os quantitativos máximos registrados na Ata de Registro de Preços. A contratante programará
+as autorizações de compra conforme as quantidades pactuadas, respeitada a vigência contratual. O
+pagamento corresponderá exclusivamente aos bens efetivamente entregues e aceitos, pelos preços unitários
+contratados. Eventuais alterações ou supressões dos quantitativos deste contrato observarão os arts. 124 a
+136 da Lei nº 14.133/2021 e a cláusula décima quinta, mediante a formalização cabível, sem obrigatoriedade
+de contratação do saldo remanescente da ata.
+CLÁUSULA SEXTA – PAGAMENTO
+6.1. O pagamento será realizado após recebimento definitivo, apresentação de nota fiscal regular, ateste e
+liquidação da despesa, proporcionalmente à quantidade efetivamente entregue e aceita, vedado pagamento
+antecipado.
+6.2. A liquidação será concluída em até 10 (dez) dias úteis do recebimento definitivo e entrega da
+documentação comprobatória completa. O pagamento ocorrerá em até 30 (trinta) dias corridos, contados da
+entrega total da documentação comprobatória do adimplemento, incluído o prazo de liquidação, observado o
+art. 169 do Decreto Municipal nº 05/2024 e a ordem cronológica do art. 141 da Lei nº 14.133/2021.
+6.3. Em caso de erro ou insuficiência da documentação de liquidação, a contratada será notificada para
+saneamento conforme art. 169, § 3º, do Decreto Municipal nº 05/2024. Irregularidade fiscal isolada não
+autoriza retenção de pagamento de bens regularmente fornecidos e aceitos; serão adotadas as medidas de
+regularização ou sancionatórias legalmente cabíveis.
+6.4. Em caso de controvérsia quanto à dimensão, qualidade ou quantidade do objeto, a parcela incontroversa
+será liberada no prazo devido, nos termos do art. 143.
+6.5. No atraso imputável exclusivamente à Administração, será devida atualização monetária pelo IPCA/IBGE,
+proporcional aos dias entre o vencimento da obrigação e o efetivo pagamento. Serão efetuadas retenções
+tributárias legalmente exigíveis.
+CLÁUSULA SÉTIMA – REAJUSTAMENTO E EQUILÍBRIO ECONÔMICO-FINANCEIRO
+7.1. A data-base do reajuste é 09/12/2026, correspondente à data de início da pesquisa de preços que
+fundamentou o orçamento estimado. Os preços serão fixos e irreajustáveis por 12 meses a partir dessa data.
+7.2. Após a anualidade, o reajuste em sentido estrito será calculado pelo IPCA/IBGE, exclusivamente sobre
+obrigações alcançadas pela anualidade, observados o art. 25, § 7º, e art. 92, V e § 3º, da Lei nº 14.133/2021
+e o Decreto Municipal nº 05/2024. A primeira anualidade ocorrerá em 09/12/2027; as seguintes respeitarão o
+31
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+intervalo mínimo de um ano. Utilizar-se-á o índice oficial substituto em caso de extinção, ou solução
+formalmente ajustada na ausência de substituto legal.
+7.3. O reajuste será formalizado por apostilamento, quando cabível (art. 136). O restabelecimento do equilíbrio
+econômico-financeiro, distinto do reajuste, dependerá de fato superveniente e repercussão comprovados,
+com observância do art. 124, II, “d”, e demais dispositivos aplicáveis, por instrumento próprio.
+7.4. A Administração responderá ao pedido de reajustamento em sentido estrito e ao de restabelecimento do
+equilíbrio econômico-financeiro em até 45 (quarenta e cinco) dias contados do requerimento devidamente
+instruído, conforme art. 154 do Decreto Municipal nº 05/2024 e TR, admitida diligência motivada para
+complementação. A alteração do preço registrado na ata não altera automaticamente este contrato.
+CLÁUSULA OITAVA – OBRIGAÇÕES DA CONTRATANTE
+8.1. Formalizar as contratações decorrentes da Ata de Registro de Preços mediante termo de contrato,
+realizar as verificações prévias previstas no item 9.7.1 do edital, inclusive quando da eventual prorrogação, e
+emitir as autorizações de compra, acompanhadas das respectivas notas de empenho, durante a vigência e
+após a eficácia do contrato, conforme a necessidade administrativa, os quantitativos contratados e os saldos
+disponíveis.
+8.2. Disponibilizar as informações e condições necessárias ao fornecimento, inclusive, nos itens cuja
+identificação institucional ou funcional esteja prevista, o arquivo oficial do brasão do Município, a denominação
+da unidade de saúde e, quando aplicável, a função ou o setor, juntamente com a autorização de compra, e
+aprovar ou solicitar correção do leiaute em até 2 (dois) dias úteis, conforme item 4.2.1 do Termo de Referência.
+8.3. Exigir o cumprimento das obrigações assumidas, acompanhar e fiscalizar a execução por agentes
+formalmente designados, registrar as ocorrências e comunicar à contratada, em tempo hábil, as informações
+relevantes à execução.
+8.4. Receber os bens provisoriamente no ato da entrega e definitivamente nos prazos e condições do Termo
+de Referência, conferir quantidade, qualidade, especificações e documentação aplicável e atestar as parcelas
+conformes, nos termos do art. 140, II, da Lei nº 14.133/2021.
+8.5. Rejeitar, no todo ou em parte, os bens desconformes, notificar formalmente a contratada acerca das
+irregularidades constatadas e exigir sua correção ou substituição nos prazos pactuados, sem ônus adicional
+para a Administração.
+8.6. Efetuar o pagamento pelos bens efetivamente entregues e aceitos, após recebimento definitivo, ateste e
+regular liquidação da despesa, observados os prazos previstos, a ordem cronológica e o pagamento da
+parcela incontroversa conforme o art. 143 da Lei nº 14.133/2021.
+8.7. Decidir motivadamente sobre as solicitações e reclamações da contratada relacionadas à execução,
+observadas as ressalvas e os prazos do art. 123 da Lei nº 14.133/2021 e o prazo específico de até 45
+(quarenta e cinco) dias para pedidos de reajustamento e de restabelecimento do equilíbrio econômicofinanceiro, na forma do Termo de Referência e do instrumento de contratação.
+8.8. Adotar as providências administrativas cabíveis e aplicar sanções, quando devidas, mediante processo
+regular, assegurados o contraditório e a ampla defesa; observar as regras do Sistema de Registro de Preços,
+controlar os saldos e registrar ou comunicar ao responsável pelo gerenciamento da ata as ocorrências
+pertinentes.
+8.9. Observar que a fiscalização, o acompanhamento e o recebimento não excluem nem reduzem a
+responsabilidade da contratada, e que a Administração não responde por compromissos assumidos pela
+contratada com terceiros que não decorram de obrigação legal.
+CLÁUSULA NONA – OBRIGAÇÕES DA CONTRATADA
+9.1. Fornecer os bens novos, íntegros, adequadamente identificados e embalados, conforme as
+especificações do Termo de Referência, a proposta adjudicada, a Ata de Registro de Preços e o instrumento
+de contratação, cumprindo integralmente as autorizações de compra regularmente emitidas, com entrega em
+até 30 (trinta) dias corridos de seu recebimento.
+9.2. Responsabilizar-se pelo acondicionamento, transporte, conservação, carga, descarga e entrega dos
+produtos no local estabelecido no Termo de Referência, sem ônus adicional à contratante.
+9.3. Responder pela qualidade dos bens e pelos vícios e defeitos, nos termos da legislação aplicável, sem
+exigência de garantia contratual adicional.
+9.4. Corrigir ou substituir, às suas expensas, os bens recusados, defeituosos ou desconformes, no prazo
+máximo de 15 (quinze) dias corridos a partir da comunicação formal da contratante, salvo prazo tecnicamente
+justificado e por ela aceito, observadas as responsabilidades legais aplicáveis.
+9.5. Apresentar a nota fiscal e a documentação técnica e sanitária aplicáveis na entrega, inclusive instruções
+de uso, processamento, conservação e rastreabilidade quando exigíveis. Não substituir marca ou modelo
+32
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+ofertado sem aprovação prévia e formal, comprovada a conformidade técnica. Nos itens sujeitos à
+personalização, executar a identificação institucional ou funcional prevista no item 4.2 do Termo de Referência,
+nos pontos e pelas técnicas especificados, sem custo adicional. Observar o procedimento de aprovação do
+leiaute do item 4.2.1, nos itens personalizados.
+9.6. Manter, durante a vigência da ata, na condição de fornecedor registrado, e durante toda a execução do
+contrato, na condição de contratada, as condições de habilitação exigidas e a regularidade fiscal, social e
+trabalhista legalmente pertinente, bem como a documentação técnica e sanitária aplicável, observado o item
+9.7.1 do edital e o art. 92, XVI, da Lei nº 14.133/2021.
+9.7. Assumir as despesas diretas e indiretas necessárias ao fornecimento, inclusive frete, embalagem, tributos,
+pessoal e logística, e responder pelos encargos trabalhistas, previdenciários, fiscais e comerciais decorrentes
+da execução, na forma do art. 121 da Lei nº 14.133/2021.
+9.8. Observar as normas técnicas, de produção, ambientais, sanitárias, trabalhistas e de segurança
+ocupacional aplicáveis aos produtos e à atividade. Não empregar mão de obra infantil ou adolescente nas
+hipóteses constitucionalmente vedadas e cumprir as reservas legais de cargos, quando aplicáveis,
+comprovando seu atendimento quando solicitado, conforme art. 116 da Lei nº 14.133/2021.
+9.9. Atender às determinações regulares da fiscalização e comunicar prontamente à contratante qualquer
+ocorrência que possa comprometer a regularidade ou a execução do fornecimento, apresentando as
+informações e justificativas necessárias, sem suspensão unilateral indevida do fornecimento, ressalvados os
+direitos assegurados em lei.
+9.10. Responder pelos danos diretamente causados à Administração ou a terceiros em decorrência da
+execução, conforme o art. 120 da Lei nº 14.133/2021, sem redução de responsabilidade em razão do
+acompanhamento, da fiscalização ou do recebimento dos bens.
+9.11. Observar os preços e as condições registrados e contratados, ressalvadas as hipóteses legais de
+reajustamento, alteração, atualização, revisão ou cancelamento do registro e de alteração ou extinção do
+contrato, mediante formalização cabível, sem alteração automática do preço contratual por mudança do preço
+registrado.
+CLÁUSULA DÉCIMA – GARANTIA DE EXECUÇÃO
+10.1. Não será exigida garantia de execução contratual prevista no art. 96 da Lei nº 14.133/2021, diante da
+natureza comum do objeto, da entrega e fiscalização por autorização e do pagamento após o recebimento e
+a liquidação. A dispensa não afasta as responsabilidades legais pela qualidade dos produtos, previstas na
+cláusula terceira e no TR.
+CLÁUSULA DÉCIMA PRIMEIRA – INFRAÇÕES E SANÇÕES ADMINISTRATIVAS
+11.1. Constituem infrações administrativas as condutas do art. 155 da Lei nº 14.133/2021. Serão aplicadas,
+conforme gravidade, advertência, multa, impedimento de licitar e contratar ou declaração de inidoneidade nos
+termos do item 12 do edital e dos arts. 156 a 163, com contraditório, ampla defesa e motivação.
+11.2. Multa moratória de 0,5% por dia de atraso injustificado sobre o valor da parcela inadimplida, limitada a
+30 dias, nos termos do art. 162. Atraso superior a 30 dias poderá ensejar extinção e aplicação das sanções
+cabíveis. A conversão em multa compensatória observará art. 162, parágrafo único, sem duplicidade de
+punição pelo mesmo fato.
+11.3. A multa compensatória observará as faixas de 0,5% a 5% para a infração do inciso I do art. 155; 5% a
+15% para as infrações dos incisos II e III; 0,5% a 15% para as infrações dos incisos IV a VII; e 15% a 30%
+para as infrações dos incisos VIII a XII. A base de cálculo será o valor inicial atualizado do contrato atingido,
+conforme item 12.3 do edital e art. 156, § 3º, observada a gravidade da infração, a proporcionalidade e os
+demais critérios legais de dosimetria. A advertência restringe-se à inexecução parcial que não justifique pena
+mais grave.
+11.4. As sanções poderão ser cumuladas com multa, nos limites legais, sem exclusão da reparação integral
+de danos. Serão avaliadas natureza e gravidade, peculiaridades, agravantes e atenuantes, danos e programa
+de integridade. A multa será precedida de defesa de 15 dias úteis; para impedimento e inidoneidade observarse-á o processo de responsabilização do art. 158.
+11.5. A multa definitivamente constituída será recolhida em até 10 dias úteis da comunicação oficial, admitido
+desconto de créditos quando legalmente cabível e cobrança pelos meios legais, sem retenção indevida do
+pagamento de bens regularmente aceitos. Os recursos e pedidos de reconsideração observarão arts. 166 a
+168.
+11.6. Aplicam-se os arts. 159 a 163, incluindo apuração conjunta de ilícitos quando cabível, desconsideração
+da personalidade jurídica mediante requisitos legais, registro das sanções em CEIS/CNEP em até 15 dias
+úteis da aplicação e reabilitação.
+33
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+CLÁUSULA DÉCIMA SEGUNDA – EXTINÇÃO CONTRATUAL
+12.1. O contrato extinguir-se-á pelo término de seu prazo, ou por uma das hipóteses dos arts. 137 a 139 da
+Lei nº 14.133/2021, mediante motivação formal, assegurados contraditório e ampla defesa quando exigíveis.
+12.2. A extinção poderá ser determinada por ato unilateral escrito da Administração, exceto quando o
+descumprimento decorrer de sua própria conduta; consensual por acordo, conciliação, mediação ou comitê,
+quando houver interesse público; ou por decisão arbitral ou judicial, nas hipóteses legais.
+12.3. Na extinção por culpa exclusiva da Administração, a contratada será ressarcida pelos prejuízos
+regularmente comprovados, com pagamento dos bens executados até a data da extinção e demais direitos
+legalmente previstos. A extinção não afasta a responsabilidade por vícios e danos.
+12.4. A expiração da ata não extingue automaticamente o contrato, assim como a prorrogação da ata não
+prorroga automaticamente este instrumento.
+CLÁUSULA DÉCIMA TERCEIRA – DOTAÇÃO ORÇAMENTÁRIA
+13.1. As despesas correrão à conta de créditos específicos do orçamento vigente, cuja disponibilidade será
+comprovada no momento da contratação e a cada exercício financeiro. Quando a vigência ultrapassar um
+exercício financeiro, será igualmente observada a previsão no plano plurianual, na forma do art. 105 da Lei
+nº 14.133/2021, sem prejuízo das demais exigências orçamentárias e fiscais.
+Unidade orçamentária: ____________________ | Ação: ____________________
+Elemento de despesa: ____________________ | Fonte de recursos: ____________________
+Nota de empenho: ____________________
+CLÁUSULA DÉCIMA QUARTA – CASOS OMISSOS
+14.1. Os casos omissos serão resolvidos conforme a Lei nº 14.133/2021, os Decretos Municipais nº 05 e nº
+07/2024, o edital e seus anexos, a legislação geral de contratos e demais normas pertinentes.
+CLÁUSULA DÉCIMA QUINTA – ALTERAÇÕES CONTRATUAIS
+15.1. As alterações contratuais obedecerão aos arts. 124 a 136 da Lei nº 14.133/2021, mediante justificativa,
+demonstração dos requisitos legais e termo aditivo ou apostila, conforme o caso.
+15.2. A contratada fica obrigada a aceitar, nas mesmas condições contratuais, os acréscimos ou supressões
+unilaterais de até 25% do valor inicial atualizado do contrato, nos termos do art. 125, sem transfigurar o objeto
+e sem confundir os limites contratuais com os quantitativos da ata. As supressões consensuais observarão a
+legislação.
+15.3. As alterações serão formalizadas antes de sua execução, ressalvada a hipótese excepcional do art. 132.
+A alteração de marca ou modelo dependerá de prévia aprovação técnica e formal, na forma da ata e do TR.
+CLÁUSULA DÉCIMA SEXTA – DA GESTÃO E FISCALIZAÇÃO
+16.1. O gestor ou responsável será o servidor Rikerllyson Costa Diniz, Secretário Municipal Adjunto de Saúde.
+A fiscalização será atribuída à servidora indicada no TR, Maria Raimunda Silva Moreira, Auxiliar
+Administrativo, ou substituto formalmente designado pela autoridade competente, após confirmação das
+indicações e verificação de aptidão, observados arts. 7º e 117 da Lei nº 14.133/2021.
+16.2. Compete ao fiscal acompanhar as autorizações, conferir quantidade, qualidade, especificações, prazos
+e documentação, registrar ocorrências, atestar o fornecimento e notificar para correção. O gestor
+acompanhará os saldos, pagamentos, alterações e providências administrativas, encaminhando à autoridade
+competente questões que excedam sua atribuição.
+16.3. O fiscal poderá ser auxiliado pelo assessoramento jurídico e controle interno. Para os itens de uso
+cirúrgico (15 a 21) e produtos sujeitos a requisitos sanitários ou de segurança ocupacional, será assegurado
+apoio de profissionais tecnicamente habilitados ou unidade técnica competente na avaliação de conformidade
+e no recebimento definitivo, com registro nos autos, conforme itens 10 e 11 do TR. A fiscalização não exclui
+nem reduz a responsabilidade da contratada.
+CLÁUSULA DÉCIMA SÉTIMA – PUBLICAÇÃO
+17.1. Incumbirá à contratante divulgar o contrato e seus aditamentos no PNCP no prazo de 20 (vinte) dias
+úteis da assinatura, conforme art. 94, inciso I, como condição de eficácia, bem como nos meios oficiais
+exigidos pelas normas municipais.
+
+34
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
+
+ESTADO DO MARANHÃO
+PREFEITURA MUNICIPAL DE PENALVA
+PREGÃO ELETRÔNICO Nº 57/2026
+EDITAL
+CLÁUSULA DÉCIMA OITAVA – INTEGRIDADE E PROTEÇÃO DE DADOS
+18.1. Nos termos do art. 146, II, do Decreto Municipal nº 05/2024, as partes se obrigam a não solicitar, receber,
+prometer, oferecer ou conceder, direta ou indiretamente, por si ou por terceiros, vantagem, pagamento,
+compensação, doação ou benefício indevido de qualquer natureza, em relação à execução contratual ou a
+ela vinculado, devendo garantir igual conduta de seus representantes, prepostos e colaboradores.
+18.2. As partes observarão a Lei nº 13.709/2018 (LGPD), quando houver tratamento de dados pessoais,
+limitando-o à finalidade legítima relacionada à execução e ao cumprimento das obrigações legais, com adoção
+das medidas de segurança e observância dos deveres de transparência e sigilo legalmente aplicáveis.
+CLÁUSULA DÉCIMA NONA – FORO
+19.1. Fica eleito o foro da Comarca de Penalva/MA para dirimir controvérsias decorrentes deste instrumento
+que não puderem ser compostas consensualmente, nos termos do art. 92, § 1º, da Lei nº 14.133/2021.
+E, por estarem de acordo, as partes assinam o presente instrumento, inclusive por meio eletrônico.
+Penalva/MA, ____ de ______________ de ______.
+______________________________________
+REPRESENTANTE LEGAL DA CONTRATANTE
+________________________________________
+REPRESENTANTE LEGAL DA CONTRATADA
+
+35
+Praça Dr. José Joaquim Marques, nº 222, Centro, Penalva/MA, CEP: 65.213-000
+e-mail: licitacao.penalva@gmail.com
