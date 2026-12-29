@@ -1,0 +1,1823 @@
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+Processo nº. 0006941-53.2026.4.04.8003
+PREGÃO ELETRÔNICO 002/2027
+
+PREÂMBULO
+A JUSTIÇA FEDERAL DE 1º GRAU NO PARANÁ - SEÇÃO JUDICIÁRIA DO PARANÁ
+(Código UASG 90018), torna público, para conhecimento dos interessados, que fará realizar o
+PREGÃO ELETRÔNICO n.º 002/2027, sob regime de empreitada por preço unitário, do tipo
+menor preço, modo de disputa aberto, adjudicação global, cujo objeto é a prestação de
+serviços de manutenção preventiva e corretiva em bens móveis e imóveis, por meio de
+sistema de chamados, para a Subseção Judiciária de Ponta Grossa.
+No dia 18 de janeiro de 2027, às 14 horas, em sua sede localizada na Avenida Anita Garibaldi,
+888, Cabral, Curitiba/PR, será realizada sessão pública on-line por meio do site
+www.gov.br/compras.
+Esta licitação será regida pela Lei n.º 14.133/2021 e, subsidiariamente, pela Lei 8.078/1990 com
+suas respectivas alterações, pela Lei Complementar nº 123/2006 e pelo Decreto nº 8.538/2015.
+Além dessa legislação específica, aplicam-se quaisquer outras vigentes e pertinentes à matéria,
+bem como as regras e condições estabelecidas neste Edital.
+I - OBJETO
+1.1. A presente licitação tem por objeto a prestação de serviços de manutenção preventiva e
+corretiva em bens móveis e imóveis, por meio de sistema de chamados, para a Subseção
+Judiciária de Ponta Grossa.
+1.1.1 A licitação será realizada em um único item, que corresponde à totalidade do objeto que
+está sendo contratado.
+1.2. As especificações técnicas referentes ao objeto constam do Anexo I – Termo de Referência
+– deste Edital.
+1.3. Em caso de discordância existente entre as especificações deste objeto descritas no
+Sistema Compras.gov.br e as especificações técnicas constantes deste Edital, prevalecerão
+estas.
+1.4. Mesmo em caso de expressa contradição entre as especificações acima citadas, não se
+alegará indução ao erro, devendo a licitante se atentar unicamente às descrições do objeto
+contidas neste Edital.
+1.5. As partes integrantes deste Edital, que contêm as informações que fundamentam a
+necessidade da aquisição pela Justiça Federal, detalham a operacionalização da contratação e
+que dispõem sobre as obrigações originárias desta licitação, são as seguintes:
+ANEXO I - Termo de Referência
+ANEXO IA - Modelo de Relatório de Atendimento Técnico (RAT)
+ANEXO II - Minuta do Contrato
+ANEXO III - Modelo de Proposta Comercial
+ANEXO IV - Modelos de Termo de Vistoria e de Declaração de Dispensa de Vistoria
+1
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+II - CONDIÇÕES DE PARTICIPAÇÃO
+2.1. Esta licitação sob a modalidade “Pregão Eletrônico” será realizada em sessão pública online, conforme condições estabelecidas neste Edital, na data, no horário e no endereço eletrônico
+indicados no preâmbulo;
+2.2. Não havendo expediente ou ocorrendo fato superveniente que impeça a realização do
+certame na data marcada, a sessão será automaticamente transferida para o primeiro dia útil
+subsequente, no mesmo horário e endereço eletrônico anteriormente definidos, desde que não
+haja comunicação do Pregoeiro em contrário.
+2.3. Para participação neste PREGÃO ELETRÔNICO, as empresas, além de disporem, por seus
+próprios meios, dos recursos materiais e tecnológicos necessários ao acesso e operação do
+sistema eletrônico, deverão:
+2.3.1 Estar devidamente credenciadas no sistema COMPRAS do Governo Federal, para acesso
+ao sistema eletrônico por meio do site www.gov.br/compras;
+2.3.2 Possuir registro cadastral atualizado no Sistema de Cadastramento Unificado de
+Fornecedores (SICAF). Esse registro também será requisito para fins de habilitação.
+2.3.3 Atender a todas as condições estipuladas neste Edital e seus Anexos quanto ao objeto, à
+documentação e demais exigências;
+2.3.4 Estar cientes das restrições à participação, direta ou indireta, na licitação e na execução de
+seu objeto, dispostas no art. 14 e §§1º e 2º do art. 9º da Lei 14.133/2021.
+2.4. A participação de pessoa jurídica em consórcio será permitida quando observado, pela
+licitante, o disposto no Art. 15 da Lei 14.133/2021.
+2.5. Não poderá participar da licitação pessoa física ou jurídica que se encontre, ao tempo da
+licitação, impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta.
+2.5.1 O impedimento de que trata o subitem 2.5 também será aplicado à licitante que atue em
+substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a
+ela aplicada, inclusive sua controladora, controlada ou coligada, desde que devidamente
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica da licitante.
+2.6. Entidades empresariais controladoras, coligadas ou subsidiárias, não poderão concorrer
+entre si.
+2.7. Nos termos da Resolução nº 7/2005 do CNJ, bem como do art. 14, IV, da Lei 14.133/2021,
+não poderão disputar licitação ou participar da execução do contrato aquele que mantenha
+vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente
+do órgão ou com agente público que desempenhe função na licitação ou atue na fiscalização ou
+na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta,
+colateral ou por afinidade, até o terceiro grau.
+2.7.1 A vedação de que trata o subitem anterior estende-se às contratações cujo procedimento
+licitatório tenha sido deflagrado quando os magistrados e servidores geradores de
+incompatibilidade estavam no exercício dos respectivos cargos e funções, assim como às
+licitações iniciadas até 6 (seis) meses após a desincompatibilização.
+2.7.2 A vedação de que trata os subitens e 2.7 e 2.7.1 estende-se também às empresas
+subcontratadas para a execução de partes do objeto desta licitação, nos termos do §3º do art.
+122 da Lei 14.133/2021.
+III - CREDENCIAMENTO
+3.1. Poderão participar deste Pregão os interessados cujo ramo de atividade seja compatível
+com o objeto da licitação e que estiverem previamente credenciados no Sistema de
+Cadastramento Unificado de Fornecedores - SICAF e no Sistema de Compras do Governo
+2
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+Federal, www.gov.br/compras, por meio de Certificado Digital conferido pela Infraestrutura de
+Chaves Públicas Brasileira – ICP – Brasil, observado o seguinte:
+3.1.1 O credenciamento far-se-á mediante atribuição de chave de identificação e de senha,
+pessoal e intransferível, para acesso ao sistema eletrônico;
+3.1.2 A perda da senha ou a quebra de sigilo deverão ser comunicadas imediatamente ao
+provedor do sistema eletrônico, para imediato bloqueio de acesso;
+3.1.3 O credenciamento da licitante ou de seu representante perante o provedor do sistema
+eletrônico implica responsabilidade legal pelos atos praticados e presunção de sua capacidade
+técnica para realização das transações inerentes ao pregão eletrônico.
+3.2. O uso da senha de acesso ao sistema eletrônico é de inteira e exclusiva responsabilidade
+da licitante, incluindo qualquer transação efetuada diretamente ou por seu representante, não
+cabendo ao provedor do sistema eletrônico ou ao órgão promotor da licitação responsabilidade
+por eventuais danos decorrentes de uso indevido da senha, ainda que por terceiros.
+3.3. A licitante responsabilizar-se-á por todas as transações que forem efetuadas em seu nome
+no sistema eletrônico, assumindo como firmes e verdadeiras suas propostas, assim como os
+lances inseridos durante a sessão pública.
+IV - ENVIO ELETRÔNICO DA PROPOSTA
+4.1. Divulgado o Edital no site www.gov.br/compras e no Portal Nacional de Contratações
+Públicas - PNCP, os interessados em participar desta licitação deverão acessar o sistema
+Compras.gov.br, mediante utilização de chave de acesso e senha privativa de licitante, o sistema
+“Licitação e Dispensa" e cadastrar sua proposta comercial.
+4.2. Quando da inclusão da proposta, deverão ser cadastrados os seguintes valores:
+Valor Unitário: Valor total anual para os serviços
+Quantidade: 1
+Unidade: Global
+Valor Global: Valor total anual para os serviços
+4.3. Até a data e hora marcadas para a abertura da sessão pública, a licitante poderá cadastrar
+sua proposta ou retirar/substituir a proposta anteriormente inserida no sistema.
+V - ABERTURA DA SESSÃO PÚBLICA E CLASSIFICAÇÃO INICIAL DAS PROPOSTAS
+5.1. No dia e hora indicados no preâmbulo deste Edital, o Pregoeiro abrirá a sessão pública online via internet, no site www.gov.br/compras, mediante a utilização de sua chave de acesso e
+senha.
+5.2. Aberta a sessão pública, o Pregoeiro verificará as propostas apresentadas, desclassificando
+aquelas que não apresentarem conformidade com os requisitos estabelecidos neste Edital.
+5.3. A desclassificação de proposta será sempre fundamentada e registrada no sistema
+eletrônico, com acompanhamento em tempo real por todos os participantes.
+5.4. As propostas de preços contendo a descrição do objeto, valor e eventuais anexos estarão
+disponíveis na internet.
+5.5. A partir da abertura da sessão pública on-line até o encerramento da fase de lances, a
+comunicação entre o Pregoeiro e as licitantes somente poderá ocorrer via sistema eletrônico,
+mediante a utilização de campo próprio para a troca de mensagens (chat), vedada qualquer
+identificação da licitante, sob pena de desclassificação.
+3
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+5.6. A licitante deverá acompanhar as operações no sistema eletrônico durante a sessão pública
+do Pregão Eletrônico, ficando responsável pelo ônus decorrente da perda de negócios diante da
+inobservância de qualquer mensagem emitida por meio do sistema eletrônico ou de sua
+desconexão.
+5.7. O sistema eletrônico ordenará, automaticamente, as propostas classificadas pelo Pregoeiro,
+sendo que somente estas participarão da fase de lances.
+VI - FORMULAÇÃO DE LANCES
+6.1. Classificadas as propostas, o Pregoeiro dará início à fase competitiva, momento em que as
+licitantes poderão encaminhar lances exclusivamente por meio do sistema eletrônico.
+6.2. A licitante será imediatamente informada pelo sistema do recebimento do seu lance e do
+respectivo valor consignado no registro.
+6.3. Na formulação de lances deverão ser observados os seguintes aspectos:
+6.3.1 Os lances ofertados correspondem ao valor total anual para os serviços, conforme item
+4.2 (
+6.3.2 As licitantes poderão oferecer lances sucessivos, observado o horário fixado para abertura
+da sessão e as regras estabelecidas no Edital;
+6.3.3 O intervalo mínimo de diferença entre os lances, que incidirá tanto em relação aos lances
+intermediários quanto em relação à proposta que cobrir a melhor oferta, deverá ser de 1% (um
+por cento).
+6.3.4 Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+recebido e registrado em primeiro lugar.
+6.3.5 A licitante somente poderá oferecer valor inferior ao último lance por ela ofertado e
+registrado pelo sistema eletrônico;
+6.3.6 A licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de quinze
+segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+6.3.7 Caso a licitante não apresente lances, concorrerá com o valor de sua proposta inicial.
+6.4. Durante a sessão pública do pregão eletrônico, as licitantes serão informadas em tempo real
+do valor do menor lance registrado, vedada a identificação de quem o ofereceu.
+6.5. No caso de desconexão do Pregoeiro, no decorrer da etapa competitiva, o sistema
+eletrônico poderá permanecer acessível às licitantes para a recepção dos lances, retornando o
+Pregoeiro, quando possível, sua atuação no certame, sem prejuízo dos atos realizados.
+6.5.1 Quando a desconexão persistir por tempo superior a 10 (dez) minutos, a sessão do pregão
+eletrônico será suspensa e reiniciada somente após decorridas vinte e quatro horas da
+comunicação do fato pelo Pregoeiro aos participantes, no sítio eletrônico utilizado para
+divulgação.
+6.5.2 Este prazo poderá ser acrescido em função das condicionantes do próprio sistema
+Compras.gov.br.
+Modo de disputa - Aberto
+6.6. Será adotado para o envio de lances no pregão eletrônico o modo de disputa “aberto”, em
+que os licitantes apresentarão lances públicos e sucessivos, com prorrogações.
+6.7. A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois
+minutos do período de duração da sessão pública.
+
+4
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+6.8. A prorrogação automática da etapa de lances, de que trata o item anterior, será de dois
+minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse período de
+prorrogação, inclusive quando se tratar de lances intermediários.
+6.9. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública
+será encerrada automaticamente e o sistema ordenará e divulgará os lances conforme a ordem
+final de classificação.
+6.10. Encerrada a fase competitiva sem prorrogação automática pelo sistema, se a diferença em
+relação à proposta classificada em segundo lugar for de pelo menos 5% (cinco por cento),
+poderá o pregoeiro, assessorado pela equipe de apoio e mediante justificativa, admitir o reinício
+da disputa aberta, para a definição das demais colocações.
+6.11. Quando houver somente propostas iniciais, sem lances, e havendo empate, haverá a
+aplicação dos critérios de desempate previstos nos art. 44 e 45 da Lei Complementar nº
+123/2006, seguido da aplicação do critério de desempate previsto no art. 60 da Lei 14.133/2021.
+VII - BENEFÍCIO ÀS MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE
+7.1. Caso a proposta classificada em primeiro lugar não tenha sido ofertada por microempresa
+ou empresa de pequeno porte e haja proposta apresentada por microempresa ou empresa de
+pequeno porte de valor igual ou até 5% (cinco por cento) superior à melhor proposta, procederse-á da seguinte forma:
+7.1.1 A microempresa ou empresa de pequeno porte com a melhor classificação poderá
+apresentar nova proposta de valor inferior àquela classificada em primeiro lugar, caso em que
+será declarada vencedora após esgotada a fase de negociação e caso o preço resultante seja
+aceitável.
+7.1.2 Não havendo interesse da microempresa ou empresa de pequeno porte em apresentar
+nova proposta, serão convocadas, conforme ordem classificatória, as licitantes remanescentes
+que porventura se enquadrarem nas condições descritas no item 7.1, para o exercício do mesmo
+direito no prazo de até 5 (cinco) minutos.
+7.1.3 Caso não tenha havido disputa na fase de lances, e haja equivalência dos valores das
+propostas de duas ou mais microempresas e/ou empresas de pequeno porte que se encontrem
+no intervalo estabelecido no item 7.1, será realizado sorteio entre elas para que se identifique
+aquela que primeiro poderá apresentar melhor oferta.
+7.1.4 A abertura e o encerramento dos prazos referidos neste subitem serão comunicados pelo
+sistema eletrônico.
+7.2. Na hipótese de não-contratação nos termos previstos no subitem 7.1.1, será aberta a
+negociação com a empresa que originalmente ofereceu a proposta de menor valor.
+VIII - JULGAMENTO E ACEITABILIDADE DA PROPOSTA
+8.1. Após o encerramento da etapa de lances, o pregoeiro poderá encaminhar, pelo sistema
+eletrônico, contraproposta à licitante que tenha apresentado o melhor preço, para que seja
+obtida melhor proposta, observado o critério de julgamento, vedada a negociação em condições
+diferentes das previstas neste Edital.
+8.1.1 A negociação através do “chat” será obrigatória quando o melhor lance apresentar valor
+superior ao estimado pela Administração.
+8.1.2 A negociação será realizada por meio do sistema e poderá ser acompanhada pelas demais
+licitantes.
+8.1.3 Serão feitas ao menos 03 (três) tentativas consecutivas de comunicação, com intervalo
+mínimo de 05 (cinco) minutos entre elas.
+
+5
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+8.1.4 Caso a licitante não esteja conectada ao sistema eletrônico ou não se manifeste neste
+período, e seu lance se enquadre na condição prevista no item 8.1.1, fica desde já o pregoeiro
+autorizado a desclassificar sua proposta comercial.
+8.2. Encerrada a etapa de lances e concluída a negociação, a licitante deverá anexar proposta
+comercial - readequada com o valor final ofertado - por meio do sistema;
+8.2.1 Será estabelecido no "chat" prazo não inferior a 2 (duas) horas para envio da proposta e
+documentos complementares, prorrogáveis a critério do pregoeiro, sob pena de não aceitação;
+8.2.2 O prazo estabelecido pelo Pregoeiro poderá ser prorrogado por solicitação escrita e
+justificada da licitante, formulada antes de findo o prazo estabelecido, e formalmente aceita pelo
+Pregoeiro;
+8.3. A licitante que abandona o certame, deixando de enviar documentação solicitada pelo
+pregoeiro, no prazo por ele estipulado, será desclassificada e sujeitar-se-á às sanções
+previstas neste Edital.
+8.4. No julgamento das propostas, serão analisados o atendimento das exigências estipuladas
+neste Edital e seus Anexos, o menor preço, o valor de mercado e a exequibilidade dos valores
+ofertados.
+8.4.1 Serão considerados, ainda, como parâmetro para julgamento das propostas, os valores
+unitários de cada item, independentemente do valor global, de modo que cada item reflita a
+realidade do mercado.
+8.4.2 Os valores constantes da proposta não poderão ser superiores aos seguintes
+valores:
+ITEM
+OBJETO
+QUANT. VALOR UNIT
+1
+Chamado Técnico
+104
+R$ 274,50
+2
+Hora Técnica do Profissional
+312
+R$ 110,00
+3
+Hora Técnica do Ajudante
+40
+R$ 70,53
+VALOR TOTAL ESTIMADO PARA A CONTRATAÇÃO
+
+VALOR TOTAL
+R$ 28.548,00
+R$ 34.320,00
+R$ 2.821,20
+R$ 65.689,20
+
+8.4.3 Os valores após a segunda casa decimal serão desconsiderados para fins de
+arredondamento da proposta, inclusive em relação aos valores unitários que integram o valor
+global da proposta, se o caso.
+8.5. Nos preços cotados deverão estar inclusos todos os custos e despesas, tais como: custos
+diretos e indiretos, tributos incidentes, taxa de administração, materiais, manutenção da garantia,
+encargos sociais, trabalhistas, seguros, frete, embalagens, lucro, e outros necessários ao
+cumprimento integral do objeto desta licitação.
+8.5.1 Quaisquer despesas, tributos, custos, diretos ou indiretos omitidos da proposta ou
+incorretamente cotados, serão considerados como inclusos nos preços, não sendo
+contemplados pleitos de acréscimos a qualquer título, devendo o objeto ser executado sem ônus
+adicionais.
+8.6. O prazo de validade da proposta deverá ser de, no mínimo, 60 (sessenta) dias contados da
+data de abertura da licitação (caso a proposta se omita, presumir-se-á a validade expressa neste
+edital).
+8.7. A licitante classificada provisoriamente em primeiro lugar que apresente sua proposta com
+irregularidades na planilha poderá, após diligência, ajustar os valores no prazo estabelecido,
+desde que não altere o valor total da proposta.
+8.7.1 O não atendimento da diligência no prazo fixado ou a recusa em fazê-lo caracterizam
+hipótese de desclassificação da proposta.
+8.8. A proposta comercial deverá conter os seguintes documentos:
+6
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+8.8.1 Formulário de Proposta de Preços contendo, no mínimo, os elementos consignados no
+Anexo III – Modelo de Proposta Comercial, obedecendo às seguintes condições:
+8.8.1.1 A razão social completa da licitante e o CNPJ deverão ser os mesmos da nota fiscal
+apresentada por ocasião do pagamento, caso seja vencedora do certame.
+8.8.1.1.1. Caso a empresa participe da licitação utilizando o CNPJ da Matriz, porém o
+faturamento do objeto seja feito por sua Filial, ou situação inversa, deverá constar
+expressamente em sua proposta comercial, além do CNPJ da licitante, o número do CNPJ pelo
+qual será efetuado o faturamento.
+8.8.1.2 A licitante poderá preencher e assinar o Anexo III - Modelo de Proposta Comercial, que
+passará a funcionar como formulário da proposta, gerando a presunção de que a mesma cotou
+aceitando as quantidades, especificações e demais condições exigidas neste edital.
+8.9. Caberá ao pregoeiro, se entender necessário, efetuar diligências no sentido de verificar a
+veracidade ou complementar as informações prestadas, podendo solicitar o envio de
+documentação complementar, em português, antes de se manifestar sobre sua aceitação.
+8.10. Havendo necessidade e mediante decisão fundamentada e registrada em ata, o Pregoeiro
+suspenderá a sessão pública para a realização de diligências com vistas ao saneamento de
+erros ou falhas que não alterem a substância das propostas, dos documentos e sua validade
+jurídica.
+8.11. A critério do pregoeiro, a licitante poderá ser convocada novamente para anexar a proposta
+por meio do sistema nas fases de habilitação e adjudicação.
+8.12. Se a proposta ou lance vencedor for desclassificado, o Pregoeiro examinará a proposta ou
+lance subsequente, e, assim sucessivamente, na ordem de classificação.
+IX - HABILITAÇÃO
+9.1. Previamente à habilitação da licitante detentora da melhor proposta, visando aferir eventual
+sanção aplicada à licitante cujo efeito torne-a proibida de participar deste certame, o pregoeiro
+verificará sua regularidade através de consulta aos seguintes sistemas de registros de sanções:
+9.1.1 SICAF - Sistema de Cadastramento Unificado de Fornecedores;
+9.1.2 Lista de inidôneos do Tribunal de Contas da União;
+9.1.3 CEIS - Cadastro de Empresas Inidôneas e Suspensas e CNEP - Cadastro Nacional de
+Empresas Punidas, ambas da Controladoria Geral da União;
+9.1.4 Cadastro Nacional de Condenações Cíveis por Ato de Improbidade Administrativa e
+Inelegibilidade, do Conselho Nacional de Justiça.
+9.2. Poderá haver a substituição das consultas dos subitens acima pela Consulta Consolidada de
+Pessoa Jurídica do Tribunal de Contas da União (https://certidoes-apf.apps.tcu.gov.br/).
+9.3. Constatada a existência de sanção, a licitante será inabilitada por falta de condição de
+participação.
+9.4. Admitida a participação da licitante, para habilitar-se neste pregão eletrônico, será analisada
+a regularidade dos seguintes documentos:
+9.4.1 Inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ) ou no Cadastro de Pessoas
+Físicas (CPF), conforme o caso;
+9.4.2 Inscrição no cadastro de contribuintes estadual e/ou municipal, se houver, relativo ao
+domicílio ou sede da licitante, pertinente ao seu ramo de atividade e compatível com o objeto
+contratual.
+9.4.3 Certidão Conjunta de Débitos relativos a Tributos Federais e à Dívida Ativa da União, que
+abrange também a Certidão Negativa de Débito - INSS (conforme Portaria nº 358/MF de 5 de
+setembro de 2014).
+7
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+9.4.4 Certificado de Regularidade do FGTS – CRF, emitido pela Caixa Econômica Federal;
+9.4.5 Certidão de Regularidade perante a Fazenda Estadual e/ou Fazenda Municipal do
+domicílio ou sede da licitante.
+9.4.6 Certidão Negativa de Débitos Trabalhistas – CNDT, expedida pela Justiça do Trabalho.
+9.5. Independentemente de possível ocorrência de inversão das fases de que trata o art. 17, §1º,
+da Lei nº 14.133/2021, os documentos relativos à regularidade fiscal somente serão exigidos, em
+qualquer caso, em momento posterior ao julgamento das propostas, e apenas da licitante melhor
+classificada, nos termos do art. 63 da Lei nº 14.133/2021.
+9.6. No cadastramento da proposta inicial, a licitante declarará, em campo próprio do sistema,
+que:
+9.6.1 Está ciente e concorda com as condições contidas no edital e seus anexos, bem como que
+a proposta apresentada compreende a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data
+de entrega das propostas, e que cumpre plenamente os requisitos de habilitação definidos no
+instrumento convocatório;
+9.6.2 Não emprega menor de 18 anos em trabalho noturno, perigoso ou insalubre e não
+emprega menor de 16 anos, salvo menor, a partir de 14 anos, na condição de aprendiz, nos
+termos do art. 7º XXXIII da Constituição Federal;
+9.6.3 Cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado
+da Previdência Social, previstas em lei e em outras normas específicas;
+9.6.4 A licitante organizada em cooperativa deverá declarar, ainda, em campo próprio do sistema
+eletrônico, que cumpre os requisitos estabelecidos no art. 16 da Lei 14.133/2021.
+9.6.5 O fornecedor enquadrado como microempresa (ME), empresa de pequeno porte (EPP) ou
+cooperativa que desejar usufruir do tratamento diferenciado previsto nos artigos 42 a 49 da Lei
+Complementar nº 123/2006, nos termos dos §§ 1º a 3º do art. 4º da Lei 14.133/2021, deverá
+declarar, ainda, em campo próprio do sistema eletrônico, que cumpre os requisitos estabelecidos
+no art. 3º da Lei Complementar nº 123/2006.
+9.7. A falsidade nas declarações constantes no item 9.6 sujeitará a licitante a ser
+responsabilizada pela infração prevista no art. 155, VIII da Lei 14.133/2021, submetendo-a à
+sanção de Declaração de Inidoneidade prevista nos art. 156, IV e § 5º da mesma Lei.
+9.8. Para fins de habilitação, deverão ser apresentadas ainda:
+9.8.1 Termo de vistoria ou declaração, nos termos da Cláusula 3 do Anexo I – Termo de
+Referência.
+9.8.1.1 Havendo opção de substituição do direito de vistoria por declaração de pleno
+conhecimento das condições e peculiaridades da contratação, a referida declaração deverá ser
+assinada pelo responsável técnico da licitante, nos termos do art. 63, § 3º da Lei 14.133/2021.
+9.9. Caberá ao pregoeiro, se entender necessário, efetuar diligências no sentido de verificar a
+veracidade ou complementar as informações prestadas nos atestados e documentos
+apresentados, antes de se manifestar sobre sua aceitação.
+9.10. As licitantes poderão deixar de apresentar os documentos de habilitação que já constem do
+SICAF – Sistema de Cadastro Unificado de Fornecedores – e estejam acessíveis por meio de
+consulta on-line, e que, na data de abertura desta licitação, estejam perfeitamente válidos.
+9.10.1 Caso nos registros cadastrais conste algum documento com prazo de validade vencido, e
+não seja possível sua consulta pelo pregoeiro em sites oficiais, a licitante deverá encaminhar
+comprovante idêntico, com o respectivo prazo atualizado, dentro das condições estabelecidas
+pelo pregoeiro.
+
+8
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+9.10.2 Caso a empresa de melhor proposta se enquadre na condição de microempresa ou
+empresa de pequeno porte e apresente alguma restrição na comprovação de regularidade fiscal,
+será concedido prazo de 5 (cinco) dias úteis, contados da data em que a proponente for
+declarada vencedora, prorrogável por igual período, para a regularização da documentação
+fiscal.
+9.10.2.1 A prorrogação do prazo previsto no subitem acima deverá ser requerida pela licitante.
+9.10.2.2 Caso a empresa não comprove sua regularização fiscal no prazo estabelecido será
+caracterizada a decadência do seu direito de contratar.
+9.11. O pregoeiro também poderá solicitar que documentos complementares, anexos e certidões
+sejam anexados no sistema ou enviados por outro meio indicado durante a sessão, concedendo
+prazo mínimo de 2 (duas) horas para o atendimento da solicitação.
+9.11.1 Não serão aceitos documentos enviados através de link de compartilhamento de arquivos.
+9.11.2 A licitante poderá ser convocada a apresentar documentos e anexos em original ou por
+cópia autenticada até o prazo de 2 (dois) dias úteis, contados da solicitação do pregoeiro, na
+Seção de Compras, na Avenida Anita Garibaldi, 888, 7º andar, Bairro Cabral, Curitiba/Paraná,
+CEP 80.540-901. No envelope, deverá constar o número do pregão ao qual os documentos se
+referem. Caso o pregoeiro não se manifeste, não há necessidade de encaminhamento físico
+desta documentação.
+9.12. Havendo necessidade de analisar minuciosamente os documentos exigidos, o Pregoeiro
+suspenderá a sessão, informando no "chat" a nova data e horário para sua continuidade.
+9.13. Será inabilitada a licitante que não comprovar sua habilitação, seja por não apresentar
+quaisquer dos documentos exigidos, ou apresentá-los em desacordo com o estabelecido neste
+Edital.
+9.14. Caso a licitante detentora da melhor proposta desatenda às exigências de habilitação, o
+Pregoeiro examinará a proposta ou o lance subsequente, verificando a sua aceitabilidade e
+procedendo à sua habilitação, na ordem de classificação, e assim sucessivamente, até a
+apuração de proposta ou lance que atenda ao Edital;
+9.15. Será declarada vencedora a licitante que apresentar o menor preço para o item licitado e
+cumprir todos os requisitos de habilitação.
+9.16. Da sessão pública do Pregão divulgar-se-á Ata no sistema eletrônico.
+X - ESCLARECIMENTOS, PROVIDÊNCIAS E IMPUGNAÇÕES
+10.1. Qualquer pessoa poderá impugnar o Edital do Pregão Eletrônico ou solicitar
+esclarecimentos sobre os seus termos, devendo protocolar o pedido até 3 (três) dias úteis antes
+da data de abertura do certame.
+10.2. Caberá à Seção de Compras instruir a petição e encaminhá-la ao Pregoeiro, para que seja
+feita a análise e julgamento da impugnação no prazo de até 3 (três) dias úteis contados da data
+de seu recebimento, limitado ao último dia útil anterior à data de abertura do certame.
+10.3. Os pedidos de esclarecimentos e impugnações, referidos nos itens anteriores, deverão ser
+enviados exclusivamente por meio eletrônico via internet para edital@jfpr.jus.br.
+10.4. As respostas aos pedidos de esclarecimentos e impugnações serão divulgadas no sistema
+e vincularão os participantes e a Administração.
+XI - RECURSOS
+11.1. A interposição de recurso referente ao certame, observará o disposto no art. 165 da Lei nº
+14.133/2021.
+
+9
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+11.2. Os recursos relativos ao julgamento das propostas ou atos de habilitação ou inabilitação
+das licitantes deverão ser manifestados imediatamente, sob pena de preclusão, sendo que a
+insurgente terá o prazo de 3 (três) dias úteis, contados da data de intimação ou de lavratura da
+ata de habilitação ou inabilitação, para apresentação de suas razões.
+11.2.1 Na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 da Lei nº
+14.133/2021, o prazo de que trata o item anterior será contado a partir da data de lavratura da
+ata de julgamento.
+11.3. O recurso deverá ser dirigido à autoridade que tiver editado o ato ou proferido a decisão
+recorrida, que, se não reconsiderar o ato ou a decisão no prazo de 3 (três) dias úteis,
+encaminhará o recurso com a sua motivação à autoridade superior, a qual deverá proferir sua
+decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
+11.4. O prazo para apresentação de contrarrazões será o mesmo do recurso, e terá início na
+data de intimação pessoal ou de divulgação da interposição do recurso.
+11.5. Será assegurado às licitantes a vista dos elementos indispensáveis à defesa dos seus
+interesses.
+11.6. A falta de manifestação imediata e motivada da licitante quanto à intenção de recorrer
+importará na decadência desse direito, ficando o pregoeiro autorizado a adjudicar o objeto à
+licitante declarada vencedora.
+11.7. O acolhimento de recurso implicará na invalidação apenas dos atos insuscetíveis de
+aproveitamento.
+XII - ASSINATURA DO CONTRATO
+12.1. Assim que declarada vencedora, a Adjudicatária deverá encaminhar para o e-mail
+edital@jfpr.jus.br os seguintes documentos:
+12.1.1 Documento de constituição da empresa devidamente atualizado, no caso de Pessoa
+Jurídica;
+12.1.2 Indicação do representante legal da empresa, com comprovação de seus poderes de
+representação, para assinatura dos documentos contratuais decorrentes desta licitação;
+12.2. Homologada esta licitação pela Direção do Foro da Seção Judiciária do Paraná, a
+Adjudicatária será convocada para, no prazo de 5 (cinco) dias úteis, assinar o Contrato.
+12.2.1 O prazo para assinatura poderá ser prorrogado 1 (uma) vez, por igual período, mediante
+solicitação acompanhada de justificativa por parte da Adjudicatária e dentro do prazo
+mencionado no item anterior, contanto que o motivo apresentado seja aceito pela Administração.
+12.3. O Contrato será disponibilizado para assinatura em meio eletrônico, através do SEI Sistema Eletrônico de Informação do TRF4, devendo a Adjudicatária assiná-lo, no prazo acima
+estipulado;
+12.4. Para que seja possível a assinatura eletrônica pela Adjudicatária, será necessária a
+realização de cadastro prévio, pelo site www.trf4.jus.br, sendo necessário o envio dos
+seguintes documentos digitalizados, por e-mail:
+12.4.1 RG e CPF do representante da empresa que irá assinar o Contrato;
+12.4.2 Comprovante de residência do representante da empresa que irá assinar o Contrato.
+12.5. Como condição para assinar o Contrato, a licitante vencedora deverá manter as mesmas
+condições de habilitação exigidas na licitação.
+12.6. A empresa deverá estar ciente de que, previamente à assinatura do contrato, será efetuada
+consulta de registro da empresa no CADIN – Cadastro Informativo de Créditos não Quitados
+do Setor Público Federal, e que a existência de registro neste Cadastro constitui fator
+impeditivo para a contratação.
+10
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+12.7. A não assinatura do Contrato no prazo estipulado sujeitará a Adjudicatária à multa
+de 30% (trinta por cento) sobre o valor total do objeto que lhe foi adjudicado, sem prejuízo
+das demais sanções estipuladas na Cláusula XV - Penalidades.
+12.7.1 No caso de a licitante vencedora, convocada dentro do prazo de validade da sua
+proposta, recusar-se a assinar injustificadamente o Contrato, as demais licitantes serão
+chamadas a fazê-lo, na ordem de classificação registrada na ata da sessão de abertura e
+julgamento da licitação.
+12.7.2 Se a licitante vencedora não apresentar situação regular, no ato da assinatura do
+Contrato, será convocada outra licitante, observada a ordem de classificação, para a assinatura
+do respectivo Contrato, e assim sucessivamente, sem prejuízo da aplicação das sanções
+cabíveis àquelas licitantes que deixaram de assinar tal instrumento, conforme previsto no
+subitem 12.7 acima.
+12.8. Após a assinatura pela Direção do Foro, a Adjudicatária poderá consultar e salvar o arquivo
+digital, com ambas assinaturas, através do mesmo sistema;
+XIII - RESERVA ORÇAMENTÁRIA
+13.1. Sendo contratado o objeto da presente licitação, as despesas dela decorrentes correrão
+por conta do Programa de Trabalho: 02.061.0033.4257.0001 – Julgamento de Causas na Justiça
+Federal; Elemento de Despesa: 3390.39.16 - Manutenção e Conservação de Bens Imóveis.
+XIV - PAGAMENTO E COMPENSAÇÃO FINANCEIRA
+14.1. As condições de pagamento e compensação financeira relativas a esta licitação estão
+dispostas nas Cláusulas VIII - Pagamento e IX - Compensação Financeira, do Anexo II – Minuta
+do Contrato.
+XV - PENALIDADES
+15.1. Com fulcro na Lei nº 14.133/2021, a Administração poderá, garantida a prévia defesa,
+aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo das
+responsabilidades civil e criminal:
+I - Advertência;
+II - Multa;
+III - Impedimento de licitar e contratar;
+IV - Declaração de inidoneidade para licitar ou contratar.
+15.2. Sem prejuízo às demais cominações legais e penalidades previstas neste Edital e seus
+Anexos, ficará impedido de licitar ou contratar com a União, pelo prazo de até 3 (três) anos,
+quem, convocado dentro do prazo de validade de sua proposta:
+I - Dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao
+funcionamento dos serviços públicos ou ao interesse coletivo;
+II - Dar causa à inexecução total do contrato;
+III - Deixar de entregar a documentação exigida para o certame;
+IV - Não manter a proposta, salvo em decorrência de fato superveniente devidamente
+justificado;
+V - Não celebrar o contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+
+11
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+VI - Ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo
+justificado;
+15.3. Sem prejuízo às demais cominações legais e penalidades previstas neste Edital e seus
+Anexos, haverá declaração de inidoneidade e ficará impedido de licitar ou contratar no âmbito da
+Administração Pública direta e indireta de todos os entes federativos, pelo prazo de 3 (três) a 6
+(seis) anos quem:
+I - Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução do contrato;
+II - Fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+III - Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+IV - Praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+V - Praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013.
+15.3.1 A penalidade de que trata o item 15.3 poderá incidir também nos casos das infrações
+administrativas previstas nos incisos I a VI do item 15.2, quando a infração justificar imposição
+de penalidade mais grave.
+15.4. As penalidades relativas às condições de execução da contratação estão previstas na
+Cláusula XI - Penalidades do Anexo II – Minuta do Contrato.
+15.5. Poderão ser aplicadas, ainda, as demais penalidades previstas na Lei 14.133/2021 e
+legislação complementar.
+15.6. As penalidades poderão ser registradas no SICAF, a critério da Administração.
+15.7. A aplicação das penalidades será precedida da concessão da oportunidade de ampla
+defesa por parte da adjudicatária, na forma da lei.
+XVI - DISPOSIÇÕES GERAIS
+16.1. As condições trazidas no Edital e seus Anexos, bem como a proposta da licitante
+vencedora, farão parte integrante da Nota de Empenho, independentemente de transcrição.
+16.2. As licitantes são responsáveis pela fidelidade e legitimidade das informações e dos
+documentos apresentados em qualquer fase da licitação.
+16.3. Todas as referências de tempo no Edital, no aviso e durante a sessão pública observarão
+obrigatoriamente o horário de Brasília - DF e, dessa forma, serão registradas no sistema
+eletrônico e na documentação relativa ao certame.
+16.4. A indicação do lance vencedor, a classificação dos lances apresentados e demais
+informações relativas à sessão pública do Pregão Eletrônico constarão de ata divulgada no
+sistema eletrônico.
+16.5. As comunicações, intimações, notificações ou solicitações da Administração serão
+realizadas preferencialmente por e-mail, podendo ainda ser publicadas, feitas pessoalmente ou
+enviadas pelos correios ou fax para o número ou endereço eletrônico indicados pela licitante na
+documentação/proposta apresentada. Nos casos em que não houver imediata confirmação do
+recebimento do e-mail ou fax até o primeiro dia útil seguinte à sua expedição, serão
+consideradas recebidas pelo destinatário nesse mesmo prazo, para todos os efeitos legais.
+16.6. A contagem dos prazos obedecerá ao disposto no art. 183 da Lei nº 14.133/2021.
+16.7. Informações complementares poderão ser obtidas na Seção de Compras e Licitações, na
+Avenida Anita Garibaldi, 888, 7º andar, Cabral, Curitiba/PR, das 13 às 18 horas, pelo telefone
+(41) 3210-1454 ou através do e-mail edital@jfpr.jus.br.
+XVII - FORO
+12
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+17.1. Fica eleito o foro da Justiça Federal – Subseção Judiciária de Curitiba – para dirimir
+questões oriundas desta licitação.
+
+Marilei Berbert Padilha
+Supervisora da Seção de Compras e Licitações
+
+13
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+ANEXO I – TERMO DE REFERÊNCIA
+CONTRATAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREDIAL POR DEMANDA (CHAMADO)
+1. OBJETO E MODELO DE CONTRATAÇÃO
+1.1. Contratação de empresa ou Microempreendedor Individual (MEI) para a prestação de
+serviços eventuais e não previsíveis de manutenção predial preventiva e corretiva em bens
+móveis e imóveis, incluindo o fornecimento de ferramentas, equipamentos, EPIs e pequenos
+insumos de fixação/consumo rápido, a serem executados nas dependências da Justiça Federal
+de Primeiro Grau no Paraná – Subseção Judiciária de Ponta Grossa, situada na Rua Theodoro
+Rosas, nº 1125, Centro, Ponta Grossa/PR.
+1.2. Regime de Execução: A contratação dar-se-á sob o regime de empreitada por preço
+unitário, sem dedicação exclusiva de mão de obra (sem posto residente), sendo os serviços
+acionados estritamente por demanda, mediante abertura de Ordem de Serviço / Chamado
+Técnico pela Administração.
+1.3. Participação de MEI e Optantes pelo Simples Nacional:
+1.3.1. Por não envolver cessão ou locação de mão de obra residente, este objeto é plenamente
+compatível com o enquadramento tributário do Simples Nacional e do Microempreendedor
+Individual (MEI) (LC nº 123/2006).
+1.3.2. Caso o contratado seja MEI, deverá observar o limite legal de contratação de empregados,
+podendo executar os serviços pessoalmente ou via colaboradores por ele designados.
+1.3.3. Caso a contratada seja optante pelo Simples Nacional ou MEI, deverá comunicar
+formalmente à Administração qualquer desenquadramento ou alteração de regime tributário
+ocorrida durante a vigência contratual.
+1.4. Responsabilidade Técnica: Tratando-se de serviços de pequena monta, reparos e
+conservação que não configuram obra, reforma estrutural ou ampliação, dispensa-se a exigência
+de registro da empresa junto ao CREA/CAU e a emissão de ART/RRT para os chamados
+ordinários. Caso surja demanda pontual que exija laudo técnico ou intervenção sujeita a
+anotação em conselho de classe, a Administração providenciará contratação específica.
+1.5. Sub-contratação: É permitida a subcontratação para a execução de chamados, estando a
+empresa ciente de que isso não irá implicar, em hipótese alguma, em aumento do valor do
+chamado ou da hora técnica, e observando-se as seguintes condições:
+1.5.1. Será admitida a subcontratação parcial do objeto até o limite de 25% (vinte e cinco por
+cento) do valor total anual do contrato, restrita exclusivamente à execução de serviços técnicos
+especializados ou eventuais que não constituam o núcleo ordinário da manutenção predial
+(serviços corriqueiros de elétrica, hidráulica e alvenaria).
+1.5.2. A subcontratação depende de autorização prévia e formal da Administração, cabendo à
+Contratada apresentar documentação que comprove a regularidade fiscal e a capacidade técnica
+da subcontratada antes do início dos serviços.
+1.5.3. Em qualquer hipótese de subcontratação, permanece a responsabilidade integral da
+Contratada pela perfeita execução contratual, bem como pela supervisão, segurança do trabalho
+e obrigações trabalhistas e previdenciárias."
+14
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+2. JUSTIFICATIVA E VIGÊNCIA CONTRATUAL
+2.1. A contratação justifica-se pela inexistência de cargos específicos de manutenção predial no
+quadro de servidores da Justiça Federal e pela necessidade de manter as instalações elétricas,
+hidrossanitárias, civis e o mobiliário da Subseção Judiciária de Ponta Grossa em perfeitas
+condições de uso e segurança.
+2.2. A adoção do modelo de atendimento por chamado mostra-se a solução mais econômica e
+eficiente para o porte da Subseção, evitando os custos fixos contínuos de um posto de trabalho
+em tempo integral.
+2.3. Vigência: O prazo de vigência da contratação é de 12 (doze) meses, contados da
+assinatura do contrato, prorrogável sucessivamente por até 10 (dez) anos, na forma dos artigos
+106 e 107 da Lei nº 14.133/2021, por tratar-se de serviço contínuo executado sob demanda,
+condicionada a prorrogação à atestação pela autoridade competente de que as condições e os
+preços permanecem vantajosos para a Administração.
+3. VISTORIA TÉCNICA FACULTATIVA
+3.1. As empresas interessadas poderão realizar vistoria técnica prévia nas instalações da
+Subseção Judiciária de Ponta Grossa para conhecimento das condições físicas do edifício.
+3.2. A visita deverá ser agendada com antecedência mínima de 1 (um) dia útil pelo e-mail
+pgonaja@jfpr.jus.br ou pelo telefone (42) 3228-4200, junto ao Núcleo de Apoio Judiciário e
+Administrativo (NAJA).
+3.3. A vistoria poderá ser substituída por declaração formal do licitante de que conhece as
+condições locais para a execução do objeto, assumindo total responsabilidade por esse fato e
+não podendo alegar desconhecimento posterior para pleitear aditivos ou eximir-se da execução.
+4. ESCOPO DOS SERVIÇOS (MANUTENÇÃO CORRETIVA E PREVENTIVA)
+Os serviços compreendem intervenções de pequeno vulto e conservação que não configurem
+construção, reforma ou ampliação (adotando-se como parâmetro máximo o limite de até 30% de
+intervenção sobre o sistema ou ambiente afetado), abrangendo o seguinte rol exemplificativo:
+4.1. Instalações Elétricas e Lógica (Baixa Tensão):
+
+
+Substituição de lâmpadas, reatores, drivers, bocais, soquetes e luminárias completas;
+
+
+
+Reparo, instalação e substituição de interruptores, tomadas elétricas (127V/220V, padrão
+2P+T), extensões e disjuntores;
+
+
+Instalação aparente de canaletas, eletrodutos e passagem de cabos elétricos ou lógicos
+de pequena monta;
+
+
+Verificação de quedas de energia, curtos-circuitos, sobrecargas e reaperto de conexões
+em quadros de distribuição;
+
+
+Demais serviços correlacionados.
+
+4.2. Instalações Hidrossanitárias:
+
+
+Reparo ou substituição de torneiras, registros, sifões, engates flexíveis, válvulas de
+descarga e mecanismos de caixas acopladas;
+
+15
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+
+
+Identificação e eliminação de vazamentos em tubulações aparentes ou embutidas de
+pequeno porte;
+
+
+Desentupimento de pias, ralos, vasos sanitários, caixas de gordura e caixas de
+passagem de esgoto;
+
+
+Substituição de louças sanitárias (vasos, lavatórios, mictórios) e reparo/troca de boias e
+sensores de nível de reservatórios;
+
+
+Limpeza anual de caixas d'água e cisternas;
+
+
+
+Demais serviços correlacionados.
+
+4.3. Alvenaria e Revestimentos:
+
+
+Pequenos reparos e arremates em paredes de alvenaria ou drywall (gesso acartonado)
+decorrentes de infiltrações ou intervenções elétricas/hidráulicas;
+
+
+Assentamento ou substituição pontual de pisos cerâmicos, de madeira, porcelanatos,
+azulejos e rodapés;
+
+
+Pequenos reparos em calçadas externas, muros e rejuntamentos;
+
+
+
+Retirada de paredes por demolição;
+
+
+
+Demais serviços correlacionados.
+
+4.4. Pintura:
+
+
+Retoques de pintura e repintura parcial de paredes, tetos, portas e grades (excluída a
+pintura geral integral do edifício);
+
+
+Aplicação de massa corrida, massa acrílica, lixamento e correção de trincas superficiais;
+
+
+
+Demais serviços correlacionados.
+
+4.5. Carpintaria, Serralheria e Mobiliário:
+
+
+Reparo, regulagem e substituição de fechaduras, dobradiças, molas aéreas, trincos e
+puxadores em portas e janelas;
+
+
+Conserto de móveis de escritório (colagem, fixação, ajuste de gavetas e prateleiras),
+montagem e desmontagem de estações de trabalho e outros móveis;
+
+
+Instalação de quadros, murais, suportes, biombos e divisórias leves;
+
+
+
+Manutenção de persianas (troca de lâminas, cordões, correntes e trilhos);
+
+
+
+Demais serviços correlacionados.
+
+4.6. Cobertura, Águas Pluviais e Serviços Gerais:
+
+
+Substituição de telhas quebradas e reparo pontual em calhas e rufos metálicos;
+
+
+
+Limpeza periódica (mensal ou sob demanda) de calhas, telhados e grelhas de águas
+pluviais para remoção de folhas e detritos;
+
+
+Remanejamento interno de mobiliário, divisórias, caixas de arquivo e equipamentos nas
+dependências da Subseção;
+
+
+Manutenção e aparagem de plantas do jardim e aplicação de veneno mata-mato;
+
+
+
+Demais serviços correlacionados.
+16
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+5. DINÂMICA DOS CHAMADOS E HORÁRIOS DE EXECUÇÃO
+5.1. Abertura de Chamados: Constatada a necessidade do serviço, o fiscal do contrato abrirá
+chamado técnico por meio de sistema informatizado disponibilizado pela Contratante ou pela
+Contratada. Na ausência ou indisponibilidade de sistema informatizado, os chamados serão
+formalizados via correio eletrônico (pgonaja@jfpr.jus.br) ou mensagem instantânea (WhatsApp),
+descrevendo o problema e classificando o grau de urgência.
+5.2. Prazos de Atendimento:
+5.2.1. Chamados Urgentes/Emergenciais: Atendimento inicial no local em até 02 (duas) horas
+a partir da notificação (ex.: falta de energia, vazamento ativo com risco de alagamento, falha em
+fechadura de acesso principal ou risco à segurança).
+5.2.2. Chamados Ordinários: Atendimento inicial no local no dia útil seguinte ao da abertura do
+chamado, ou em data agendada pela fiscalização.
+5.3. Horários de Execução:
+5.3.1. O expediente da Justiça Federal ocorre de segunda a sexta-feira, das 11h às 19h (com
+atendimento ao público das 13h às 18h).
+5.3.2. Os serviços silenciosos e que não interfiram na rotina forense poderão ser executados
+durante o horário comercial/expediente (08h às 19h).
+5.3.3. Serviços que produzam ruído excessivo, poeira, odores fortes ou exijam desligamento de
+energia/água deverão ser executados fora do horário de expediente (das 07h às 11h ou das 19h
+às 22h) ou em finais de semana/feriados, conforme agendamento prévio com a fiscalização, sem
+qualquer acréscimo ou adicional noturno/extraordinário sobre o valor da hora técnica contratada.
+5.4. Definição e Agrupamento de Chamados:
+5.4.1. Entende-se por chamado o deslocamento da equipe/profissional até a Subseção e a
+execução completa dos trabalhos até a solução definitiva do problema que originou a solicitação.
+5.4.2. Quando um chamado demandar uma primeira visita para diagnóstico/levantamento de
+peças maiores e uma segunda visita para a execução após a aquisição dos materiais pela
+Justiça Federal, será contabilizado apenas 01 (um) chamado (taxa de deslocamento), somandose as horas efetivamente trabalhadas em ambas as etapas.
+5.4.3. Pequenos reparos simultâneos (como troca de várias lâmpadas, ajuste de fechaduras e
+aperto de torneiras) poderão ser agrupados em uma única Ordem de Serviço/Chamado.
+5.5. Garantia dos Serviços: A Contratada deverá refazer, sem qualquer ônus para a
+Administração (sem cobrança de novo chamado ou hora técnica), qualquer serviço corretivo
+realizado sobre problema que volte a ocorrer no prazo de 30 (trinta) dias por falha de execução.
+6. REMUNERAÇÃO, ESTIMATIVA DE QUANTITATIVOS E PAGAMENTO
+6.1. Critério de Remuneração: O pagamento será efetuado mensalmente, exclusivamente
+pelos serviços efetivamente executados e atestados no período, composto pela soma de:
+Valor Total = (Quant. de Chamados × Valor Unitário do Chamado) + (Quant. de Horas
+Técnicas × Valor da Hora Técnica)
+
+17
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+6.1.1. Valor do Chamado (Taxa de Deslocamento): Valor fixo por Ordem de Serviço concluída,
+destinado a cobrir custos de transporte, mobilização, ferramentas, diagnóstico e pequenos
+insumos de consumo básico (conforme item 7.2.1).
+6.1.2. Valor da Hora Técnica: Valor variável apurado pelas horas efetivamente trabalhadas nas
+dependências da Subseção, contabilizadas a partir do registro de entrada e saída na portaria do
+prédio. A primeira hora será paga integralmente; as frações subsequentes serão arredondadas
+para cima se passados mais de 15 minutos da hora anterior.
+6.1.3. Caso o serviço exija a atuação simultânea de um profissional e um ajudante (previamente
+autorizada pela fiscalização), as horas de ambos serão computadas separadamente conforme
+planilha de preços, mantendo-se a cobrança de um único chamado.
+6.2. Estimativa Anual de Demanda: Considerando a projeção operacional de 2 (dois)
+chamados por semana (base de 52 semanas/ano = 104 chamados anuais), com média estimada
+de 3 (três) horas técnicas por chamado (312 horas/ano), acrescida da previsão de 40 (quarenta)
+horas anuais para auxílio operacional quando necessário, estabelece-se a seguinte planilha
+estimativa (meramente referencial para julgamento e empenho, sem obrigação de consumo
+mínimo):
+Item
+
+Descrição do Serviço
+
+Unidade
+
+Quant.
+Anual
+Estimada
+
+01
+
+Chamado Técnico / Deslocamento (atendimento por
+demanda concluída, incluindo pequenos insumos)
+
+Chamado
+
+104
+
+02
+
+Hora Técnica de Profissional de Manutenção (eletricista,
+encanador, pedreiro, carpinteiro/pintor)
+
+Hora
+
+312
+
+03
+
+Hora Técnica de Auxiliar / Ajudante de Serviços Gerais
+(quando autorizado pela fiscalização)
+
+Hora
+
+40
+
+6.3. Relatório Técnico e Faturamento: Ao final de cada chamado, o executor deverá preencher
+o Relatório de Atendimento Técnico (RAT), conforme modelo obrigatório constante no Anexo IA
+deste Termo de Referência, colhendo a assinatura do servidor fiscal. A Nota Fiscal mensal
+deverá ser emitida somente após a validação dos relatórios pelo NAJA (enviados para
+pgonaja@jfpr.jus.br ou anexados no sistema de chamados em até 5 dias após a conclusão).
+7. MATERIAIS, PEQUENOS INSUMOS, FERRAMENTAS E SEGURANÇA DO TRABALHO
+7.1. Ferramentas e Equipamentos: Todas as ferramentas manuais e elétricas (furadeiras,
+escadas, multímetros, máquinas de desentupir, extensões, etc.) serão fornecidas pela
+Contratada, em perfeito estado de conservação.
+7.2. Materiais de Consumo e Pequenos Insumos:
+7.2.1. Pequenos Insumos (Fornecimento pela Contratada): Os insumos básicos de consumo
+rápido e baixo custo unitário necessários à execução imediata dos reparos deverão ser
+fornecidos pela Contratada, já embutidos nos custos unitários da proposta (custo do chamado).
+Consideram-se pequenos insumos: fita isolante, fita veda-rosca, fita dupla-face, pregos,
+parafusos, rebites, buchas plásticas comuns (até 10 mm), arruelas, rebites, lixas, estopa, cola
+18
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+instantânea/PVC em pequenas quantidades, massa plástica/vedante em pequenas porções e
+abraçadeiras plásticas (enforca-gato).
+7.2.2. Materiais Principais e Peças de Reposição (Fornecimento pela Contratante): Os
+demais materiais, componentes e peças de reposição (tais como: lâmpadas, luminárias,
+reatores, disjuntores, fios e cabos elétricos, tomadas, interruptores, torneiras, registros, válvulas,
+sifões, tubos e conexões hidráulicas, fechaduras, dobradiças, tintas, massa corrida, cimento,
+argamassa, pisos e azulejos, entre outros) serão fornecidos pela Contratante. Caberá à
+Contratada especificar tecnicamente e quantificar tais materiais logo após a inspeção inicial.
+7.3. Segurança do Trabalho (NRs):
+7.3.1. A Contratada deverá fornecer e exigir o uso obrigatório de Equipamentos de Proteção
+Individual (EPIs) adequados a cada atividade (NR-06), inclusive em caso de subcontratação.
+7.3.2. Para serviços em instalações elétricas energizadas ou próximas a circuitos, o executor
+deverá comprovar capacitação básica na NR-10. Para serviços em altura acima de 2,00 metros
+(telhados, fachadas, luminárias altas), deverá comprovar capacitação na NR-35. (Nota: Para
+MEIs, a comprovação dos certificados NR-10/NR-35 do próprio titular ou de seus colaboradores
+substitui a exigência de PGR/PCMSO complexos).
+8. OBRIGAÇÕES DA CONTRATADA E DA CONTRATANTE
+8.1. Obrigações da Contratada:
+
+
+Manter os locais de trabalho limpos e organizados, removendo entulhos e sobras de
+materiais para o local indicado pela fiscalização (eventual necessidade de caçamba será
+custeada pela Contratante);
+
+
+Reparar ou indenizar quaisquer danos causados ao patrimônio da Justiça Federal ou de
+terceiros por dolo ou culpa durante a execução dos serviços;
+
+
+Apresentar-se devidamente identificado na recepção do edifício, respeitando as normas
+internas de segurança;
+
+
+Manter durante toda a execução contratual a regularidade fiscal e trabalhista compatível
+com seu porte (Certidões Negativas Federais/INSS, FGTS — quando possuir empregados — e
+Trabalhista).
+8.2. Obrigações da Contratante:
+
+
+Proporcionar livre acesso às dependências e disponibilizar os materiais de consumo
+principais em tempo hábil;
+
+
+Designar o Diretor do NAJA (ou servidor por ele indicado) para fiscalizar, atestar os
+relatórios técnicos e encaminhar as faturas para pagamento;
+
+
+Efetuar o pagamento no prazo de até 10 (dez) dias úteis após o ateste definitivo da Nota
+
+Fiscal.
+9. AVALIAÇÃO DE QUALIDADE E SANÇÕES
+9.1. Por tratar-se de contratação sob demanda de pequeno vulto e aberta a MEIs e
+microempresas, dispensa-se o Instrumento de Medição de Resultados (IMR) voltado à
+fiscalização trabalhista de postos residentes, adotando-se o controle direto por Ordem de
+Serviço:
+9.1.1. Serviços executados em desconformidade técnica ou com acabamento insatisfatório não
+serão atestados para pagamento até que sejam integralmente refeitos pela Contratada.
+
+19
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+9.1.2. O atraso injustificado no atendimento dos chamados além dos prazos fixados no item 5.2
+sujeitará a Contratada a glosa de 10% sobre o valor do respectivo chamado por hora/dia de
+atraso, sem prejuízo das sanções administrativas previstas na Lei nº 14.133/2021 (advertência,
+multa moratória/compensatória e impedimento de licitar) em caso de reincidência.
+
+Rodrigo Alves Hermisdorff
+Diretor do Núcleo de Apoio Judiciário e Administrativo da Subseção Judiciária de Ponta Grossa
+
+20
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+ANEXO IA – MODELO DE RELATÓRIO DE ATENDIMENTO TÉCNICO (RAT)
+
+JUSTIÇA FEDERAL DE PRIMEIRO GRAU NO PARANÁ
+SUBSEÇÃO JUDICIÁRIA DE PONTA GROSSA
+MANUTENÇÃO PREDIAL POR CHAMADO
+
+1. IDENTIFICAÇÃO DO CHAMADO E DA CONTRATADA
+Nº do Chamado / OS:
+
+Contrato / Nota de Empenho nº:
+
+Empresa / MEI Contratada:
+
+CNPJ:
+
+Tipo de Atendimento: ( ) Urgente / Emergencial
+– sem ônus)
+
+( ) Ordinário
+
+(
+
+) Garantia (30 dias
+
+2. DADOS DO(S) EXECUTOR(ES)
+Profissional Responsável (Titular/Técnico):
+Nome:
+CPF:
+
+Auxiliar / Ajudante:
+Nome:
+CPF:
+
+3. CONTROLE DE VISITAS E HORAS TRABALHADAS
+Etapa / Visita
+
+Data
+
+Hora Início
+(Portaria)
+
+Hora Término
+(Portaria)
+
+Total de Horas
+
+1ª Visita (Diagnóstico /
+Execução)
+
+___/___/20___
+
+___:___
+
+___:___
+
+___h___min
+
+2ª Visita (Conclusão, se
+aplicável)
+
+___/___/20___
+
+___:___
+
+___:___
+
+___h___min
+
+3ª Visita (Conclusão, se
+aplicável)
+
+___/___/20___
+
+___:___
+
+___:___
+
+___h___min
+
+TOTAL APURADO:
+
+Chamados: 01
+
+Horas Profissional: ___h___ |
+___h___
+
+Horas Auxiliar:
+
+4. DESCRIÇÃO DO PROBLEMA E DOS SERVIÇOS EXECUTADOS
+Local / Setor / Sala:
+Especialidade: ( ) Elétrica
+Outros/Diversos
+
+( ) Hidráulica ( ) Alvenaria ( ) Pintura
+
+( ) Carpintaria ( )
+
+Relato Técnico dos Serviços Executados:
+
+5. CONTROLE DE MATERIAIS E INSUMOS
+Pequenos Insumos Utilizados (fornecidos pela Contratada – item 7.2.1):
+21
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+( ) Fita isolante
+
+( ) Fita veda-rosca
+
+( ) Parafusos/Buchas
+
+( ) Cola/Vedante
+
+( ) Outros:
+
+Materiais Principais Aplicados (fornecidos pela JFPR) ou Lista de Peças Solicitadas para
+Aquisição:
+
+6. STATUS FINAL E ATESTE DO SERVIÇO
+Status do Chamado: ( ) Concluído definitivamente
+pela JFPR
+Data: ___/___/20___
+
+Assinatura do Executor (Contratada)
+
+(
+
+) Aguardando compra de material
+
+Ateste do Fiscal / Diretor do NAJA (JFPR)
+Carimbo e Matrícula
+
+22
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+ANEXO II – MINUTA DO CONTRATO
+
+Contrato n.º YYY/2027, de prestação de
+serviços de manutenção preventiva e
+corretiva em bens móveis e imóveis, por meio
+de sistema de chamados, para a Subseção
+Judiciária de Ponta Grossa, firmado entre a
+Justiça Federal - Seção Judiciária do Paraná e
+a empresa XXXXXXXXXXXXXXXXX.
+Pregão Eletrônico 002/2027
+P.A. nº 0006941-53.2026.4.04.8003
+
+CONTRATANTE
+JUSTIÇA FEDERAL DE PRIMEIRO GRAU NO PARANÁ - SEÇÃO JUDICIÁRIA DO PARANÁ,
+com sede na Avenida Anita Garibaldi, 888, Cabral, em Curitiba/PR, CEP 80.540-901, inscrita no
+CNPJ/MF sob o n.º 05.420.123/0001-03, representada neste ato pelo Juiz Federal Diretor do
+Foro, XXXXXXXXXXXXXXX, a seguir denominada CONTRATANTE.
+CONTRATADA
+XXXXXXXXXXXXXXXXXX, inscrita no CNPJ XX.XXX.XXX/XXXX-XX, com sede em XXXXX, na
+XXXXXXXXXXXX, XXX, XXXXXXX, CEP XX.XXX-XXX, e-mail XXXXXXXXXXXXXXXXXX,
+telefone (XX) XXXX-XXXXX, representada neste ato por seu XXXXXXXXXX, Sr. XXXXXXXXX, a
+seguir denominada CONTRATADA.
+Tendo em vista a Decisão nº XXXXXX que autoriza a presente contratação, e em observância às
+disposições da Lei nº 14.133/2021, e demais normas aplicáveis, as partes acima indicadas
+resolvem celebrar o presente Contrato, decorrente do Pregão 002/2027, mediante as cláusulas e
+condições a seguir:
+I - OBJETO
+1.1. O presente contrato tem por objeto a prestação de serviços de manutenção preventiva e
+corretiva em bens móveis e imóveis, por meio de sistema de chamados, para a Subseção
+Judiciária de Ponta Grossa.
+1.2. O regime de execução deste contrato será o de empreitada por preço unitário.
+1.3. A descrição detalhada do objeto acima se encontra no Anexo I – Termo de Referência do
+Edital, que passa a ser o Anexo I deste contrato.
+II - VIGÊNCIA
+2.1. O presente contrato vigorará por 12 (doze) meses a partir da data da sua assinatura
+podendo ser prorrogado até o limite de 10 (dez) anos, nos termos do art. 107, da Lei nº
+14.133/2021, desde que haja autorização formal da autoridade competente e observados os
+23
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+seguintes requisitos:
+2.1.1. Os serviços tenham sido prestados regularmente;
+2.1.2. A Administração mantenha interesse na realização do serviço;
+2.1.3. A CONTRATADA manifeste expressamente interesse na prorrogação.
+2.2. A prorrogação será condicionada ao ateste, pela autoridade competente, de que as
+condições e os preços permanecem vantajosos para a Administração, permitida a negociação
+com a CONTRATADA, nos termos do art. 106 da Lei 14.133/2021.
+2.3. Previamente à formalização ou prorrogação da vigência do contrato, a Administração deverá
+verificar a regularidade fiscal do contratado, consultar o Cadastro Informativo dos Créditos não
+Quitados de Órgãos Federais (CADIN), o Cadastro Nacional de Empresas Inidôneas e
+Suspensas (CEIS) e o Cadastro Nacional de Empresas Punidas (CNEP), emitir as certidões
+negativas de inidoneidade, de impedimento e de débitos trabalhistas e juntá-las ao processo.
+2.4. A CONTRATADA não tem direito subjetivo à prorrogação contratual;
+2.5. A prorrogação de contrato deverá ser promovida mediante a celebração de termo aditivo.
+2.6. Não poderá ser prorrogado o contrato quando:
+2.6.1. Os preços estiverem superiores à média definida com base em pesquisa de mercado e for
+infrutífera a negociação de valores com a CONTRATADA;
+2.6.2. A Administração não dispuser de créditos orçamentários para sua continuidade, ou
+quando entender que o contrato não mais lhe oferece vantagem;
+2.6.3. A CONTRATADA tiver sido declarada inidônea ou impedida de licitar e contratar no âmbito
+da União ou do próprio órgão contratante, enquanto perdurarem os seus efeitos.
+III - DOTAÇÃO ORÇAMENTÁRIA
+3.1. As despesas com a execução deste contrato serão atendidas com recursos previstos no
+Elemento de Despesa: 3390.39.16 - Manutenção e Conservação de Bens Imóveis; Nota de
+Empenho a ser emitida logo que seja aprovado e liberado o orçamento relativo ao exercício
+financeiro de 2027.
+IV - OBRIGAÇÕES DA CONTRATADA
+Serviços
+4.1. Realizar os serviços cumprindo todas as obrigações relacionadas ao objeto da prestação,
+nos termos e prazos estipulados, de acordo com o constante no Edital do Pregão Eletrônico nº
+002/2027 e seus Anexos, na proposta apresentada e nos termos deste contrato, com
+observância de todas as leis, regulamentos e normas técnicas pertinentes.
+4.2. Dar início aos serviços na data definida na Ordem de Serviço emitida pelo Fiscal deste
+contrato.
+Subcontratação
+4.3. É permitida a subcontratação parcial do objeto, até o limite de 25% (vinte e cinco por cento)
+do valor total do contrato, nos termos do subitem 1.5 do Anexo I – Termo de Referência.
+4.4. Previamente à subcontratação, a CONTRATADA deverá certificar-se que a
+SUBCONTRATADA atende ao disposto nos itens 2.7 e 2.7.1 do edital do Pregão Eletrônico
+002/2027.
+4.5. A subcontratação depende de autorização prévia da CONTRATANTE, sendo que a
+CONTRATADA deverá apresentar à Administração a documentação que comprove a
+24
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+capacidade técnica e a regularidade fiscal e a trabalhista da SUBCONTRATADA, para análise,
+aprovação e inclusão nos autos do processo correspondente.
+4.6. Em qualquer hipótese de subcontratação, permanece a responsabilidade integral da
+CONTRATADA pela perfeita execução contratual, cabendo-lhe realizar a supervisão e
+coordenação das atividades da SUBCONTRATADA, bem como responder perante a
+CONTRATANTE pelo rigoroso cumprimento das obrigações contratuais correspondentes ao
+objeto da subcontratação.
+Preposto
+4.7. Nomear e indicar preposto, até a data de início da execução dos serviços, para representála, prestar esclarecimentos e atender às reclamações que porventura surgirem durante a
+execução do contrato, perante o Fiscal e o Gestor do contrato.
+Materiais Utilizados
+4.8. Utilizar apenas materiais novos e de procedência conhecida, atendendo às especificações
+dos fabricantes quanto à utilização, aplicação, garantia, conservação e prazos de validade.
+Garantia
+4.9. Responsabilizar-se pelos vícios e danos decorrentes do objeto, de acordo com a Lei nº
+8.078/1990 - Código de Defesa do Consumidor.
+4.10. Reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, no total ou em parte,
+no prazo estipulado no Anexo I – Termo de Referência, os bens nos quais se verificarem vícios,
+defeitos ou incorreções resultantes da execução ou dos materiais empregados.
+4.10.1. Poderá ser definido, pelo Fiscal do Contrato, prazo diferente do estipulado no Anexo I –
+Termo de Referência, considerando a facilidade ou dificuldade para substituição ou correção do
+objeto, conforme o caso concreto.
+4.11. Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, bem como por
+todo e qualquer dano causado à Administração ou terceiros, não reduzindo essa
+responsabilidade à fiscalização ou ao acompanhamento da execução contratual pela
+CONTRATANTE, que ficará autorizada a descontar dos pagamentos devidos ou da garantia,
+caso exigida, o valor correspondente aos danos sofridos.
+Disposições Gerais
+4.12. Manter, durante toda a execução do contrato, todas as condições de habilitação e
+qualificação exigidas na licitação, assim como manter a compatibilidade com as obrigações por
+ela assumidas, devendo comunicar à CONTRATANTE, imediatamente, qualquer alteração que
+possa comprometer a manutenção do presente.
+4.13. Manter a disciplina nos locais onde os serviços estão sendo executados, retirando no prazo
+máximo de 24 horas após notificação, qualquer empregado considerado com conduta
+inconveniente pela CONTRATANTE.
+4.14. Manter os locais onde serão executados os serviços, limpos e em condições normais de
+uso, sendo a CONTRATADA responsável pela retirada de todos os entulhos provenientes da
+execução do objeto do presente contrato.
+4.15. Cumprir a reserva de cargos prevista em Lei para pessoa com deficiência, para reabilitado
+da Previdência Social ou para aprendiz, bem como as reservas de cargos previstas em outras
+normas específicas, sendo que esta comprovação deverá ser apresentada sempre que solicitada
+pela Administração, nos termos do art. 116 da Lei 14.133/2021.
+25
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+4.16. Promover, sempre que possível, a participação equânime de homens e mulheres, com
+perspectiva interseccional de raça e etnia, proporcionando a ocupação de, no mínimo, 50% de
+mulheres, na forma da Resolução CNJ n. 255/2018.
+4.17. Durante a vigência do contrato, é vedada a contratação de cônjuge, companheiro ou
+parente em linha reta, colateral ou por afinidade, até o terceiro grau, de dirigente da
+CONTRATANTE ou agente público que desempenhou função na licitação ou atua na
+fiscalização ou gestão do contrato, nos termos do Parágrafo único do art. 48 da Lei 14.133/2021.
+4.18. É vedado à CONTRATADA promover qualquer utilização de dados pessoais, que obtenha
+em razão da execução dos serviços, não consentida ou fora dos limites do contrato, em
+conformidade ao que determina a Lei nº 13.709/2018.
+4.19. Caso o faturamento do objeto deste contrato seja feito pela matriz ou filial, conforme o
+caso, informar à CONTRATANTE, previamente à assinatura do Contrato, o número do CNPJ
+pelo qual se dará o faturamento.
+V - OBRIGAÇÕES DA CONTRATANTE
+5.1. Proporcionar todas as facilidades para que a CONTRATADA possa desempenhar seus
+serviços dentro das normas do contrato, permitindo o acesso às instalações, quando necessário
+e assim for por ela solicitado, em conformidade com os procedimentos internos de segurança.
+5.2. Acompanhar e fiscalizar a execução do contrato e o cumprimento das obrigações pela
+CONTRATADA.
+5.3. Efetuar os pagamentos devidos em função do presente contrato estritamente de acordo com
+o disposto nas Cláusulas VI - Preço e VIII - Pagamento.
+5.4. Emitir decisão, no prazo de 1 (um) mês contado da data de recebimento da comunicação,
+sobre todas as reclamações e solicitações relacionadas à execução dos contratos, inclusive
+relacionadas a eventuais pedidos de reestabelecimento do equilíbrio econômico-financeiro do
+Contrato, exceto nos casos de requerimentos manifestamente impertinentes, meramente
+protelatórios ou de nenhum interesse para a boa execução do contrato.
+5.4.1. Desde que devidamente motivado, o prazo de que trata o item 5.4 poderá ser prorrogado
+uma vez por igual período.
+5.5. Comunicar à CONTRATADA, por escrito, as irregularidades ocorridas em relação à
+execução do presente Contrato, assim como a aplicação de eventual multa, nos termos da
+Cláusula XI - Penalidades.
+VI - PREÇO
+6.1. O valor global estimado deste contrato é de XXXXXXXXXXXXXXX, sendo que pelo objeto
+deste contrato, a CONTRATANTE efetuará o pagamento dos seguintes valores:
+ITEM
+OBJETO
+1
+Chamado Técnico
+2
+Hora Técnica do Profissional
+3
+Hora Técnica do Ajudante
+
+QUANT.
+104
+312
+40
+
+VALOR UNIT
+
+VALOR TOTAL
+
+6.2. O valor descrito no item acima será correspondente aos serviços efetivamente prestados no
+mês que antecede aquele em que foi emitida a fatura a ser paga.
+6.3. Incluídos no preço estão todas as despesas ordinárias diretas e indiretas decorrentes da
+execução do objeto, inclusive tributos e/ou impostos, encargos sociais, trabalhistas,
+previdenciários, fiscais e comerciais, assim como despesas com seguros, licenças, taxas,
+26
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+alvarás, frete, transportes, remoção de entulhos, destinação correta dos resíduos, alojamento e
+alimentação do pessoal e, ainda, todas as ferramentas e materiais necessários à execução do
+objeto deste contrato.
+VII - EXECUÇÃO E RECEBIMENTO DOS SERVIÇOS
+7.1. Os serviços serão realizados em Ponta Grossa/PR, na Rua Theodoro Rosas, 1125, Centro,
+e quaisquer dúvidas a respeito de sua execução deverão ser sanadas através do telefone (42)
+3228-4202 ou e-mail pgonaja@jfpr.jus.br
+7.2. O recebimento do objeto desta licitação será feito pelo Núcleo de Apoio Judiciário e
+Administrativo da Subseção Judiciária de Ponta Grossa, por servidores designados para tanto,
+os quais verificarão, no prazo de 5 (cinco) dias úteis, se o serviço efetuado está de acordo com
+as especificações e condições contidas no Edital e com a proposta apresentada na licitação;
+7.3. Caso os serviços executados sejam divergentes das descrições contidas no edital ou na
+proposta da CONTRATADA, os servidores deverão recusá-lo, incidindo a CONTRATADA na
+multa aplicável.
+7.3.1 Caso seja de interesse administrativo, a critério dos servidores encarregados do
+recebimento do objeto, poderá ser possibilitada à CONTRATADA nova oportunidade de
+saneamento dos defeitos dos serviços executados em face do Instrumento Convocatório e seus
+Anexos.
+7.3.2 Sendo possibilitada a nova oportunidade referida no subitem anterior, a CONTRATADA
+disporá do prazo de 10 (dez) dias úteis, contados da comunicação de tal oportunidade, para o
+saneamento dos defeitos dos serviços.
+7.3.3 Em caso de nova entrega efetuada pela CONTRATADA, novamente será emitido termo de
+recebimento provisório e a CONTRATANTE disporá do prazo de 5 (cinco) dias úteis para análise
+do serviço.
+7.4. Caso os servidores da CONTRATANTE encarregados do recebimento dos serviços
+verifiquem a sua perfeita compatibilidade com as exigências do edital e com a proposta
+apresentada quando da licitação, atestarão o recebimento definitivo e cumprimento das
+obrigações por parte da CONTRATADA na nota fiscal apresentada pela empresa.
+Prorrogação de prazo
+7.5. Caso a CONTRATADA preveja atraso nos prazos previstos neste contrato, poderá solicitar
+prorrogação de prazo, desde que presentes: justo motivo e prova documental da alegação.
+7.5.1 O pedido de prorrogação, enquanto não analisado, não suspende ou interrompe o prazo de
+execução do contrato.
+7.6. Não sendo apresentado pedido de prorrogação, ou caso apresentado, não seja aceito, a
+aplicação da penalidade prevista nos subitens 11.2.4 e/ou 11.2.5 realizar-se-ão em procedimento
+administrativo, assegurado o contraditório e a ampla defesa à CONTRATADA, observando-se os
+procedimentos previstos nas Leis nº 14.133/2021 e nº 9.784/1999.
+VIII - PAGAMENTO
+8.1. A CONTRATADA deverá apresentar, no mês subsequente à prestação dos serviços, nota
+fiscal ao Gestor ou ao Fiscal do Contrato, para que este confirme se o serviço foi executado
+conforme as disposições contidas neste instrumento.
+8.2. As notas fiscais deverão ser encaminhadas para o Núcleo de Apoio Judiciário e
+Administrativo de Ponta Grossa, atendendo aos seguintes requisitos:
+
+27
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+8.2.1 Obrigatoriamente deverão constar na nota fiscal o banco, a agência e o número da conta
+da CONTRATADA.
+8.2.2 A Nota Fiscal emitida deverá conter o mesmo CNPJ que o constante dos documentos
+apresentados para a licitação.
+8.2.3 Além das informações constantes nos subitens acima, a CONTRATADA deverá informar
+no documento fiscal, se for o caso, o valor do imposto de renda e das contribuições a serem
+retidas por ocasião do pagamento, conforme disposto na IN/SRF n.º 1.234/2012 e demais
+normativos da Fazenda Pública. A inobservância dessa exigência implicará em multa por
+descumprimento de obrigação acessória, prevista no subitem 11.2.3 deste instrumento, sem
+prejuízo de comunicação à Receita Federal.
+8.3. O pagamento somente ocorrerá depois de atestada, pela JUSTIÇA FEDERAL, a
+conformidade dos serviços executados com aqueles que foram exigidos no edital.
+8.4. Caso a nota fiscal apresentada esteja em total consonância com as especificações
+solicitadas e todas as obrigações relacionadas ao presente contrato tenham sido devidamente
+cumpridas, o Gestor do Contrato encaminhará a nota fiscal para a Divisão de Planejamento,
+Orçamento e Finanças, para o devido pagamento;
+8.4.1 Havendo erro na apresentação da nota fiscal/fatura ou dos documentos pertinentes à
+contratação, ou ainda, circunstância que impeça a liquidação da despesa, como por exemplo,
+obrigação financeira pendente, decorrente de penalidade imposta ou inadimplência, o
+pagamento ficará sobrestado até que a CONTRATADA providencie as medidas saneadoras.
+Nesta hipótese, o prazo para pagamento iniciar-se-á após a comprovação da regularização da
+situação, não acarretando qualquer ônus para a Contratante;
+8.4.2 No caso de controvérsia sobre a execução do objeto, quanto à dimensão, qualidade e
+quantidade, a parcela incontroversa será liberada no prazo previsto para pagamento.
+8.4.3 Caso se constate o descumprimento de obrigações contratuais ou de manutenção das
+condições exigidas para habilitação poderá ser concedido um prazo para que a CONTRATADA
+regularize suas obrigações, quando não se identificar má-fé ou a incapacidade de corrigir a
+situação;
+Documentos Necessários ao Pagamento
+8.5. Previamente à realização de todo e qualquer pagamento, a CONTRATADA deverá
+apresentar documentação que comprove o cumprimento de todas as obrigações trabalhistas,
+fiscais e previdenciárias, especialmente:
+8.5.1 Certidão Conjunta de Débitos relativos a Tributos Federais e à Dívida Ativa da União, que
+abrange também a Certidão Negativa de Débito - INSS (conforme Portaria nº 358/MF de 5 de
+setembro de 2014), emitida pela Secretaria da Receita Federal;
+8.5.2 Certidão de Regularidade perante a Fazenda Estadual e/ou Fazenda Municipal do
+domicílio ou sede da licitante.
+8.5.3 Certidão Negativa de Débitos Trabalhistas – CNDT, expedida pela Justiça do Trabalho.
+8.5.4 Comprovante de quitação de débitos decorrentes do Fundo de Garantia e Tempo de
+Serviço, mediante apresentação de Certificado de Regularidade do FGTS - CRF;
+8.6. Em relação à comprovação de regularidade exigida, a CONTRATADA poderá substituir a
+apresentação de documentos por meio da apresentação de extrato obtido no SICAF. Qualquer
+outro documento não constante do SICAF deverá ser entregue juntamente com a nota fiscal para
+processamento do pagamento.
+8.7. A irregularidade para com qualquer dos itens acima ou a não apresentação das certidões
+que comprovem a situação de regularidade, quando solicitada pela CONTRATANTE por
+qualquer meio idôneo, caracterizará descumprimento de obrigação acessória, tal como previsto
+nos subitens 11.2.3 e 11.2.3.1 deste Contrato.
+28
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+8.8. Havendo dúvida quanto à autenticidade da cópia apresentada, poderá o Executor do
+Contrato solicitar a apresentação de documento original ou fotocópia autenticada.
+8.9. Verificando a CONTRATANTE que os documentos acima elencados não serão
+apresentados, lhe cabe o direito de rescindir o contrato, sem prejuízo das penalidades aplicáveis
+à CONTRATADA.
+Pagamento e Retenções
+8.10. O pagamento será efetuado em moeda corrente nacional, por meio de ordem bancária,
+para crédito em banco, agência e conta corrente indicados pela CONTRATADA, no prazo de até
+20 (vinte) dias, contados do atesto da nota fiscal/fatura pelo Fiscal Técnico do Contrato.
+8.10.1 Será considerada data do pagamento o dia em que constar como emitida a ordem
+bancária para pagamento.
+8.11. Por época do pagamento, será retido na fonte o imposto sobre a renda de pessoa jurídica
+(IRPJ), a contribuição sobre o lucro líquido (CSLL) e, enquanto estiverem vigentes, a
+contribuição para financiamento da seguridade social (COFINS) e a contribuição para o
+PIS/PASEP, conforme dispõe a IN n.º 1.234/2012, da Secretaria da Receita Federal, de 12 de
+janeiro de 2012, e suas alterações posteriores. Essa retenção, no entanto, não recai sobre
+pessoas jurídicas que optarem pelo SIMPLES.
+8.11.1 Para efeito do disposto no item anterior, a opção pelo SIMPLES deverá ser demonstrada
+mediante apresentação do termo de opção ou da ficha cadastral, ambos de competência da
+Receita Federal, e declaração na forma do Anexo IV da Instrução Normativa SRF nº 1.234/12,
+de 12 de janeiro de 2012, assinadas pelo seu representante legal.
+8.12. Será retido, se for o caso, o valor de 11% (onze por cento) sobre o valor bruto da nota
+fiscal, a título de contribuição para o INSS, de acordo com o art. 219, do Decreto 3.048/99.
+8.13. Poderá ser retido ainda, se for o caso, o imposto sobre serviços (ISS) ou imposto sobre
+serviços de qualquer natureza (ISSQN), de acordo com a legislação municipal vigente.
+8.14. Por ocasião do pagamento, poderá haver retenção de crédito referente ao ressarcimento
+de eventuais danos provocados pela CONTRATADA, correspondentes ao prejuízo sofrido pela
+Administração ou multas (principais ou acessórias) que porventura vierem a ser aplicadas à
+CONTRATADA.
+8.14.1 Caso venha a ocorrer, a retenção será objeto de procedimento administrativo, sendo
+assegurada ampla defesa à CONTRATADA.
+IX - COMPENSAÇÃO FINANCEIRA
+9.1. Em caso de atraso na emissão da Ordem Bancária por parte da CONTRATANTE em favor
+da CONTRATADA, desde que requerido pela interessada, esta terá direito ao pagamento,
+acrescido da variação do IPC-FIPE, considerando a data prevista para o pagamento da parcela
+até a data do efetivo pagamento.
+X - REAJUSTE
+10.1. Mediante negociação entre as partes, os valores constantes no item 6.1 poderão ser
+reajustados após o período de 1 (um) ano, contado da data em que foi efetuado o orçamento
+estimado para esta contratação, em 14/12/2026, ou do último reajuste, tendo como limite
+máximo a variação acumulada do IPCA - Índice Nacional de Preços ao Consumidor Amplo calculado e divulgado pelo IBGE - Instituto Brasileiro de Geografia e Estatística.
+10.2. Caso o índice definido no item 10.1 seja extinto ou não possa mais ser utilizado para essa
+finalidade, as partes desde já concordam que seja substituído por outro que venha a ser
+determinado pela legislação em vigor.
+29
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+10.3. Na ausência de previsão legal quanto ao índice substituto, as partes elegerão novo índice
+para o reajustamento.
+10.4. O reajuste de que trata o item 10.1 será calculado a partir da seguinte fórmula:
+R = [(I - I0)/I0]*P
+R = Valor do reajuste
+I = Índice da data do reajuste
+I0 = Índice da data do orçamento estimado ou do último reajuste concedido.
+P = Valor contratual a ser reajustado.
+10.5. Quaisquer tributos ou encargos legais criados, alterados ou extintos, bem como a
+superveniência de disposições legais, quando ocorridas após a data da apresentação da
+proposta, de comprovada repercussão nos preços contratados, implicarão na revisão destes
+para mais ou para menos, conforme artigo 134 da Lei nº 14.133/2021.
+10.6. Incumbirá à CONTRATADA a iniciativa e o encargo do cálculo minucioso, e a
+demonstração analítica do reajuste a ser aprovado pela Administração.
+XI - PENALIDADES
+11.1. Pelo não cumprimento das obrigações assumidas, a CONTRATADA sujeitar-se-á às
+penalidades de advertência, multa, impedimento de licitar e contratar, e declaração de
+inidoneidade para licitar ou contratar com a Administração Pública, bem como a multas
+pecuniárias, sem prejuízo da rescisão contratual.
+11.2. Salvo se previstos percentuais diversos no Anexo I – Termo de Referência, serão aplicadas
+subsidiariamente as seguintes multas:
+11.2.1 Pela total inexecução dos compromissos assumidos em função do presente contrato,
+multa de 30% (trinta por cento), atualizada pelo IPC-FIPE até a data do inadimplemento,
+calculado com base no valor anual estimado do contrato constante do item 6.1.
+11.2.2 Pela inexecução parcial dos compromissos assumidos em função do presente contrato,
+multa de até 20% (vinte por cento), que será calculada sobre a parcela inadimplida, atualizada
+pelo IPC-FIPE até a data do inadimplemento.
+11.2.2.1 A multa de que trata o subitem 11.2.2 poderá ser substituída por advertência quando
+não se justificar a imposição de penalidade mais grave, a critério da Administração.
+11.2.3 Pelo descumprimento de obrigações acessórias ao contrato, tais como a não
+apresentação de quaisquer dos documentos atinentes a este Contrato, ou a apresentação de
+nota fiscal sem a discriminação de valores tais como a contribuição para o INSS, quando for o
+caso, multa de 1% (um por cento), calculada sobre o valor da prestação.
+11.2.3.1 Pela não apresentação de documentos comprobatórios da regularidade fiscal,
+previdenciária e trabalhista, multa de 5% (cinco por cento), aplicável sobre a parcela
+inadimplida;
+Da Mora
+11.2.4 No caso de atraso no atendimento aos chamados dos Profissionais ou Ajudantes:
+11.2.4.1 Chamados urgentes (subitem 5.2.1 do Anexo I – Termo de Referência): multa de 10%
+(dez por cento) por hora de atraso, calculada sobre o valor do respectivo chamado, sendo que
+30
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+o atraso superior a 10 (dez) horas poderá caracterizar a inexecução total da obrigação assumida.
+11.2.4.2 Chamados ordinários (subitem 5.2.2 do Anexo I – Termo de Referência): multa de 10%
+(dez por cento) por dia de atraso, calculada sobre o valor do respectivo chamado, sendo que o
+atraso superior a 10 (dez) dias poderá caracterizar a inexecução total da obrigação assumida.
+11.2.5 Ocorrendo atraso nos demais prazos estipulados neste Contrato, multa de 01% (um por
+cento) por dia de atraso, calculada sobre a parcela em mora, limitada a 20% (vinte por cento),
+sendo que o atraso superior a 20 (vinte) dias poderá caracterizar o descumprimento total da
+obrigação assumida.
+Defesa e aplicação das sanções
+11.3. Previamente à aplicação de eventual multa, será concedido à CONTRATADA o prazo de
+15 (quinze) dias úteis, contados da data de intimação, para apresentação de sua defesa.
+11.4. A CONTRATANTE poderá reter, provisoriamente, valores correspondentes a eventuais
+multas no decorrer do procedimento instaurado para aplicação de penalidades.
+11.5. Na aplicação das sanções previstas neste contrato, a Administração considerará,
+motivadamente, as razões e documentos apresentados, a gravidade da falta, seus efeitos sobre
+as atividades administrativas e institucionais e o interesse público decorrente, bem como os
+antecedentes da CONTRATADA, podendo deixar de aplicá-las, se admitidas as suas
+justificativas.
+11.6. As multas cominadas à CONTRATADA poderão ser, a critério da CONTRATANTE,
+descontadas dos pagamentos devidos e imediatamente convertidas em renda da UNIÃO;
+11.7. A CONTRATADA será notificada da rescisão contratual ou de quaisquer penalidades que
+lhe venham a ser aplicadas decorrentes de infringência das condições contidas neste Contrato.
+11.8. Poderão ser aplicadas, ainda, as penalidades previstas nas demais disposições da Lei n.º
+14.133/2021 e legislação complementar.
+XII - RESPONSABILIDADE CIVIL
+12.1. A CONTRATADA assume total responsabilidade por qualquer dano pessoal e/ou material
+que seus empregados ou prepostos venham a causar aos servidores e/ou patrimônio da
+CONTRATANTE, bem como a terceiros e/ou ao patrimônio de terceiros, quando da execução do
+objeto desta licitação e, em especial:
+12.1.1 Pelas eventuais multas e outras quaisquer penalidades ou despesas decorrentes da
+infração de leis e posturas que se relacionarem com a execução do objeto contratado, de forma
+que, em hipótese alguma, tais responsabilidades poderão ser atribuídas à CONTRATANTE;
+12.1.2 Por todo e qualquer acidente de trabalho que porventura venha a ocorrer com seus
+prepostos durante a execução do objeto contratado, nos termos da Portaria n.º 3.214/78, do
+Ministério do Trabalho;
+12.1.3 Pelas despesas relativas a encargos trabalhistas, seguro de acidentes, impostos,
+contribuições previdenciárias e quaisquer outras que forem devidas referentes aos serviços
+executados por seus empregados, os quais não possuem nenhum vínculo empregatício com a
+CONTRATANTE;
+12.1.4 Pelos atos e omissões de seus prepostos quanto a quaisquer danos ou prejuízos que
+venham a causar a pessoas, ao patrimônio da CONTRATANTE ou de terceiros.
+12.2. A CONTRATANTE estipulará o prazo para reparação do(s) dano(s) causado(s), quando
+cabível.
+12.3. A CONTRATADA, sem ônus adicional para a Justiça Federal, poderá incluir no presente
+contrato, Seguro de Responsabilidade Civil contra acidentes ou danos pessoais a terceiros,
+31
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+desde que tais eventos possam ser atribuídos direta e exclusivamente a atos e/ou omissões de
+seus prepostos.
+12.4. O término da vigência deste contrato não exclui a responsabilidade da CONTRATADA por
+obrigações derivadas ou originadas pela execução do objeto.
+XIII - GESTÃO E FISCALIZAÇÃO
+13.1. A execução do contrato será objeto de acompanhamento, fiscalização e avaliação por
+parte da CONTRATANTE, por intermédio dos seguintes responsáveis:
+a) Fiscal Requisitante: Diretor do Núcleo de Apoio Judiciário e Administrativo da Subseção
+Judiciária de Ponta Grossa, que poderá ser contatado através do telefone (42) 32284202, e-mail pgonaja@jfpr.jus.br.
+b) Fiscal Administrativo e Gestor: Supervisor da Seção de Contratos e Diretor do Núcleo de
+Gestão de Contratos, que poderão ser contatados através do telefone (41) 3210-1451, email contratos@jfpr.jus.br.
+13.2. Os Executores do Contrato têm autoridade para exercer, em nome da Justiça Federal –
+Seção Judiciária do Paraná, toda e qualquer ação de orientação geral, controle e fiscalização,
+segundo a Resolução 269/2023 do TRF da 4ª Região, principalmente quanto:
+13.2.1 Aos meios utilizados pela CONTRATADA para execução dos serviços, avaliando se são
+adequados para garantir a integridade do objeto e segurança dos usuários;
+13.2.2 À conformidade dos serviços executados com as exigências contidas neste Contrato;
+13.2.3 À adequação dos procedimentos utilizados pela CONTRATADA em relação às exigências
+da legislação que regulamente ou que venha a regulamentar o objeto deste Contrato.
+13.3. O Gestor e Fiscal do Contrato somente aceitarão os serviços se forem executados com
+estrito atendimento às condições expressas nos subitens acima.
+13.4. Caberá aos Executores do Contrato a notificação da CONTRATADA quanto à aplicação de
+penalidade, nos casos em que lhe seja cabível, de acordo com a Cláusula XI - Penalidades.
+13.5. A fiscalização de que trata os itens anteriores será exercida no interesse da
+CONTRATANTE, não excluindo a responsabilidade da CONTRATADA, inclusive perante
+terceiros, por qualquer irregularidade e, na sua ocorrência, não implicando corresponsabilidade
+do Poder Público ou de seus agentes e prepostos.
+XIV - VINCULAÇÃO
+14.1. A CONTRATADA vincula-se ao Edital do Pregão Eletrônico n.º 002/2027, bem como a
+todos os seus anexos, e à proposta apresentada, sendo que a Justiça Federal somente aceitará
+o objeto deste contrato caso verifique a conformidade entre o que foi cotado e o que foi
+apresentado no momento da entrega.
+XV - ALTERAÇÃO E EXTINÇÃO
+15.1. Este Contrato poderá ser alterado unilateralmente, pela CONTRATANTE, ou por acordo
+entre as partes, nos casos previstos no art. 124, seus incisos e parágrafos, da Lei 14.133/2021.
+15.2. A CONTRATADA é obrigada a aceitar, nas mesmas condições contratuais, os acréscimos
+ou supressões que se fizerem necessários, até o limite de 25% do valor inicial atualizado do
+contrato.
+15.3. A extinção deste Contrato se dará na forma e nas hipóteses previstas nos artigos 106, 111
+e 137 da Lei n.º 14.133/2021.
+15.3.1 Nos casos de extinção do Contrato devido à ausência de créditos orçamentários para sua
+32
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+continuidade, ou quando a Administração entender que o Contrato não mais lhe oferece
+vantagem, a extinção ocorrerá apenas na próxima data de aniversário do contrato e não poderá
+ocorrer em prazo inferior a 2 (dois) meses, contados da referida data.
+15.3.2 A alteração social ou modificação da finalidade ou da estrutura da empresa não ensejará
+à extinção se não restringir sua capacidade de concluir o contrato.
+15.4. São vedados a manutenção, o aditamento ou a prorrogação do contrato com a licitante que
+venha a contratar empregados que sejam cônjuges, companheiros ou parentes em linha reta,
+colateral ou por afinidade, até o terceiro grau, inclusive, de ocupantes de cargos de direção e de
+assessoramento, de membros ou juízes vinculados à Justiça Federal do Paraná, conforme art. 3º
+da Resolução 7/2005 do CNJ.
+15.5. São vedados a manutenção, o aditamento ou a prorrogação de contrato com empresa que
+tenha entre seus empregados colocados à disposição da Justiça Federal para o exercício de
+funções de chefia, pessoas que incidam nas vedações dos artigos 1º e 2º da Resolução Nº 156
+do CNJ, de 08 de agosto de 2012.
+XVI - DISPOSIÇÕES FINAIS
+16.1. Todas as comunicações, solicitações, notificações ou intimações da Administração
+decorrentes desta contratação, serão feitas pessoalmente ou encaminhadas via e-mail, para o
+endereço eletrônico indicado pela CONTRATADA, especificado no preâmbulo deste contrato,
+considerando-se recebida pelo destinatário/interessado, para todos os efeitos legais, na data da
+ciência, quando feita pessoalmente, ou no primeiro dia útil seguinte ao do envio da mensagem
+eletrônica.
+16.2. A contagem dos prazos obedecerá ao disposto no art. 183 da Lei nº 14.133/2021.
+16.2.1 Caso o início ou o vencimento de um prazo recaia em dia sem expediente no âmbito da
+Justiça Federal do Paraná, ou em que este se encerre antes do horário normal, o prazo será
+considerado iniciado ou prorrogado para o primeiro dia útil seguinte.
+16.3. Conforme o Art. 5º do Código de Conduta da Justiça Federal, instituído pela Resolução nº
+147 – CJF de 15/04/2011, a CONTRATANTE não será tolerante com atitudes discriminatórias ou
+preconceituosas de qualquer natureza, em relação a etnia, a sexo, a religião, a estado civil, a
+orientação sexual, a faixa etária ou a condição física especial, nem com atos que caracterizem
+proselitismo partidário, intimidação, hostilidade ou ameaça, humilhação por qualquer motivo ou
+assédio moral e sexual.
+16.4. A execução do presente contrato será regida pelas disposições contidas nas Leis nº
+14.133/2021, 8.078/90 e legislação complementar.
+16.5. Os casos omissos serão resolvidos por mútuo entendimento das partes contraentes e
+constituirão objeto de termo aditivo ao presente contrato, tudo de acordo com os preceitos da Lei
+nº 14.133/2021.
+16.6. A existência de registro da CONTRATADA no CADIN constitui fator impeditivo para
+celebração de aditamentos que envolvam desembolso de recursos públicos, nos termos dos
+arts. 6, III e art. 6º-A da Lei 10.522/2002.
+16.7. Fica eleito o foro da Justiça Federal – Subseção Judiciária de Curitiba para dirimir questões
+oriundas deste Contrato.
+E, por estarem justas e acertadas, firmam as partes o presente instrumento, em meio eletrônico,
+constante no Processo Administrativo em epígrafe, através do Sistema Eletrônico de
+Informações da CONTRATANTE.
+
+33
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+ANEXO III – MODELO DE PROPOSTA COMERCIAL
+PROPOSTA REFERENTE AO EDITAL DO PREGÃO ELETRÔNICO 002/2027
+
+DADOS DA PROPONENTE
+Proponente:
+CNPJ:
+Inscrição Estadual:
+
+Inscrição Municipal:
+
+E-mail:
+
+Telefone:
+
+Whatsapp:
+
+Estado:
+
+CEP:
+
+Endereço:
+Cidade:
+
+DADOS DO REPRESENTANTE LEGAL QUE IRÁ ASSINAR O DOCUMENTO CONTRATUAL *
+Nome:
+CPF:
+
+RG:
+
+Cargo ocupado na empresa:
+DADOS BANCÁRIOS DA LICITANTE
+Banco:
+
+Agência:
+
+Conta corrente:
+
+RESUMO DA PROPOSTA
+
+ITEM
+OBJETO
+1
+Chamado Técnico
+2
+Hora Técnica do Profissional
+3
+Hora Técnica do Ajudante
+
+QUANT.
+VALOR UNIT
+VALOR TOTAL
+104
+312
+40
+VALOR TOTAL DA PROPOSTA
+
+Data de apresentação da proposta:
+Prazo de validade da proposta:
+
+dias (mínimo 60 dias).
+
+34
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+ANEXO IV - MODELOS DE TERMO DE VISTORIA E DE DECLARAÇÃO DE DISPENSA
+
+____________________, ___ de _________ de 2027.
+
+TERMO DE VISTORIA
+
+Declaro que a empresa __________________________________________, CNPJ
+____________________________,
+situada
+em
+_____________________
+à
+Rua
+________________________________________________________,
+através
+do
+Sr(a).
+_____________________________________, compareceu à sede da Subseção Judiciária de
+Ponta Grossa, na Rua Theodoro Rosas, nº 1125, Centro, e realizou a vistoria técnica necessária
+para a prestação de serviços de manutenção preventiva e corretiva em bens móveis e imóveis,
+por meio de sistema de chamados, para a Subseção Judiciária de Ponta Grossa. descrito no
+processo administrativo nº 0006941-53.2026.4.04.8003.
+Nesta oportunidade foram dirimidas as dúvidas pertinentes aos serviços que deverão ser
+realizados para a perfeita execução do objeto do Pregão nº 002/2027.
+NOME LEGÍVEL:
+CARGO:
+ASSINATURA:
+
+35
+
+JUSTIÇA FEDERAL
+SEÇÃO JUDICIÁRIA DO PARANÁ
+
+____________________, ___ de _________ de 2027.
+
+DECLARAÇÃO DE DISPENSA DE VISTORIA
+
+A
+empresa
+_______________________________________________,
+CNPJ
+_________________,
+por
+intermédio
+de
+seu
+responsável
+técnico,
+Sr(a).
+_____________________________________, declara que lhe foi disponibilizado o acesso às
+dependências da Justiça Federal – Seção Judiciária do Paraná para vistoria, de forma a
+viabilizar a elaboração de proposta comercial referente ao Pregão Eletrônico 002/2027, porém
+dispensa a oportunidade de vistoria “in loco”, por ter conhecimento suficiente para a prestação
+dos serviços conforme as informações constantes no Edital.
+Declara, ainda, que responsabiliza-se por quaisquer situações supervenientes que possam surgir
+em decorrência desta dispensa e que as informações contidas no Edital do Pregão 002/2027 são
+suficientes para a perfeita execução do objeto.
+
+_________________________________________
+Assinatura do responsável técnico da empresa
+
+36

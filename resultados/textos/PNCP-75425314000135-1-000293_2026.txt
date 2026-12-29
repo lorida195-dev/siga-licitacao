@@ -1,0 +1,2939 @@
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+VALOR TOTAL DA CONTRATAÇÃO
+R$ 2.749.383,32 (Dois milhões, setecentos e quarenta e
+nove mil, trezentos e oitenta e três reais e trinta e dois
+centavos).
+PLATAFORMA DE DISPUTA
+BLL COMPRAS https://bllcompras.com/Home/Login
+DATA DA SESSÃO PÚBLICA
+13 de janeiro de 2027, às 08h30min.
+
+PREGÃO
+CRITÉRIO DE JULGAMENTO
+ELETRÔNICO MENOR
+PREÇO POR LOTE
+086/2026
+MODO DE DISPUTA
+ABERTO
+
+TRATAMENTO FAVORECIDO ME/EPP/EQUIPARADAS
+SIM
+PRIORIDADE CONFORME LEI COMPLEMENTAR
+MUNICIPAL N°. 2.068/2024
+SIM – PRIORIDADE REGIONAL
+FUNDAMENTO LEGAL:
+- Constituição da República Federativa do Brasil;
+- Lei Federal nº. 14.133/2021;
+- Lei Municipal nº. 2.068/2024;
+- Lei Complementar n°. 123/2006 e alterações posteriores;
+- Decreto Municipal n°. 471/2023.
+
+1
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+OBJETO
+AQUISIÇÃO DE VEÍCULOS E MAQUINÁRIO (02
+CAMINHÕES BAÚ PARA COLETA SELETIVA, 01 VEÍCULO
+AUTOMOTOR 100% ELÉTRICO, 01 PÁ CARREGADEIRA,
+01 CAMINHÃO CAÇAMBA/BASCULANTE E 01 VEÍCULO
+UTILITÁRIO/PICAPE), NOVOS, ZERO QUILÔMETRO, COM
+PRIMEIRO EMPLACAMENTO/REGISTRO EM NOME DO
+MUNICÍPIO, QUANDO APLICÁVEL, EM ATENDIMENTO AO
+INSTRUMENTO
+DE
+REPASSE
+Nº
+4124053/2025
+(PROGRAMA ITAIPU MAIS QUE ENERGIA – CAIXA /
+ITAIPU BINACIONAL).
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+PREÂMBULO ...................................................................................................................... 3
+1. DO OBJETO DA LICITAÇÃO ........................................................................................ 4
+2. DO VALOR MÁXIMO DO CERTAME ........................................................................... 5
+3. DA PARTICIPAÇÃO ....................................................................................................... 5
+4. DAS VEDAÇÕES À PARTICIPAÇÃO NO CERTAME ................................................ 6
+5. DOS RECURSOS ORÇAMENTÁRIOS ........................................................................ 6
+6. DA PREFERENCIA LOCAL/REGIONAL PARA ME/ EPP E
+EQUIPARADAS................................................................................................................... 7
+7. DO CREDENCIAMENTO E ACESSO AO SISTEMA ELETRÔNICO ....................... 7
+8. DA APRESENTAÇÃO DA PROPOSTA ....................................................................... 8
+9. DO PREENCHIMENTO DA PROPOSTA ..................................................................... 9
+10. DOS DOCUMENTOS DE HABILITAÇÃO ................................................................ 10
+11. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS
+E FORMULAÇÃO DE LANCES ....................................................................................... 11
+12. DA ACEITAÇÃO DA PROPOSTA E JULGAMENTO ............................................. 14
+13. DA PROPOSTA AJUSTADA E DA DECLARAÇÃO DO VENCEDOR .................. 15
+14. DOS RECURSOS ADMINISTRATIVOS .................................................................. 16
+15. DA ADJUDICAÇÃO E HOMOLOGAÇÃO ................................................................ 16
+16. DO CONTRATO ......................................................................................................... 16
+17. DA REVISÃO DO EQUILÍBRIO ECONÔMICO-FINANCEIRO .............................. 17
+18. EXTINÇÃO CONTRATUAL ....................................................................................... 18
+19. DAS CONDIÇÕES DE ENTREGA E DA FORMA DE PAGAMENTO .................. 18
+20. DAS INFRAÇÕES E DAS SANÇÕES ADMINISTRATIVAS .................................. 19
+21. DA ÉTICA, FRAUDE E DA CORRUPÇÃO .............................................................. 21
+22. DISPOSIÇÕES FINAIS .............................................................................................. 21
+ANEXO I – TERMO DE REFERÊNCIA .......................................................................... 23
+ANEXO II – DOCUMENTOS EXIGIDOS PARA HABILITAÇÃO .................................. 32
+ANEXO III – CONTRATO ................................................................................................. 35
+ANEXO IV – DECLARAÇÃO UNIFICADA...................................................................... 43
+ANEXO V – DECLARAÇÃO LGPD ................................................................................. 45
+ANEXO VI – DECLARAÇÃO DE MICROEMPRESA OU EMPRESA DE
+PEQUENO PORTE ........................................................................................................... 46
+ANEXO VII – PROPOSTA DE PREÇOS ........................................................................ 47
+ANEXO VIII – FORMULÁRIO PARA ASSINATURA DO CONTRATO ....................... 48
+ANEXO IX – MODELO DE ATESTADO DE QUALIFICAÇÃO TÉCNICA ................... 49
+
+2
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+SUMÁRIO
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+PROCESSO LICITATÓRIO Nº. 307/2026
+PREGÃO ELETRÔNICO Nº. 086/2026
+
+O MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU, Estado do Paraná, pessoa jurídica de
+direito público, inscrita no CNPJ nº 75.425.314/0001-35, com endereço no Paço Municipal
+03 de maio, situado a Rua João XXIII, nº 144, Centro, CEP 85.875-000, por meio do
+Departamento de Compras, Licitações e Contratos, torna público que realizará licitação na
+modalidade PREGÃO, na forma ELETRÔNICA, com critério de julgamento MENOR PREÇO
+POR LOTE e modo de disputa ABERTO, pautando-se nas seguintes normas legais e
+regulamentos:
+- Constituição da República Federativa do Brasil;
+- Lei Federal nº 14.133/2021;
+- Lei Complementar nº 123/2006 e suas alterações posteriores;
+- Lei Complementar Municipal nº 2.068/2024;
+- Decreto Municipal nº 471/2023 de 21/12/2023.
+O presente Pregão Eletrônico será realizado em sessão pública através da internet,
+mediante condições de segurança, criptografia e autenticação através do sistema da
+plataforma de licitações Bolsa de Licitações do Brasil, no seguinte endereço eletrônico:
+
+www.bll.org.br
+A sessão pública será conduzida pela Pregoeira, DEBORA CRISTINA CARDOSO
+RODRIGUES, designada através do Decreto n°. 380/2025, juntamente de sua equipe de
+apoio, nomeados pelo Decreto n°. 093/2025, mediante a inserção e monitoramento de
+dados gerados ou transferidos pela plataforma BLL COMPRAS, acessível através do botão
+SISTEMA junto ao endereço supracitado nos seguintes prazos que utilizam como referência
+o Horário de Brasília (GMT-3):
+RECEBIMENTO DAS PROPOSTAS
+Do dia 28/12/2026 às 19h00min até o dia 13/01/2027, às 07h30min (horário de Brasília)
+ABERTURA E JULGAMENTO DAS PROPOSTAS
+13/01/2027 às 08h30min (horário de Brasília)
+INÍCIO DA SESSÃO DE DISPUTA DE PREÇOS
+13/01/2027 às 08h31min (horário de Brasília)
+
+VALOR MÁXIMO DO EDITAL: R$ 2.749.383,32 (Dois milhões, setecentos e quarenta e
+nove mil, trezentos e oitenta e três reais e trinta e dois centavos).
+
+3
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+PREÂMBULO
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ESCLARECIMENTOS E IMPUGNAÇÕES
+Qualquer pessoa é parte legítima para impugnar o edital por irregularidade na aplicação da
+Lei Federal nº 14.133/2021 ou para solicitar esclarecimentos sobre os seus termos, devendo
+protocolar o pedido exclusivamente em campo específico da plataforma BLL Compras em
+até 03 (três) dias úteis antes da data fixada para abertura do certame (art. 164 da Lei nº
+14.133/2021). A resposta será divulgada em sítio eletrônico oficial no prazo de até 03 (três)
+dias úteis, limitado ao último dia útil anterior à data de abertura do certame.
+DISPONIBILIDADE DOS AUTOS
+Os autos do processo administrativo estarão integralmente disponíveis aos interessados no
+Portal Nacional de Contratações Públicas (PNCP) e no Portal da Transparência do
+Município de Santa Terezinha de Itaipu/PR (https://www.stitaipu.pr.gov.br/portal-datransparencia.html). Em caso de indisponibilidade técnica dos portais, a cópia integral
+poderá ser solicitada via plataforma BLL, pelo e-mail licitacao.pmsti@gmail.com ou pelo
+telefone 0800 808-0135, com atendimento durante o horário de expediente, em estrito
+cumprimento ao princípio da publicidade e ao acesso à informação.
+Feitas essas considerações preambulares, o Pregão Eletrônico nº. 086/2026 será regido
+pelas seguintes condições gerais:
+1. DO OBJETO DA LICITAÇÃO
+1.1 O objeto da presente licitação é AQUISIÇÃO DE VEÍCULOS E MAQUINÁRIO (02
+CAMINHÕES BAÚ PARA COLETA SELETIVA, 01 VEÍCULO AUTOMOTOR 100%
+ELÉTRICO, 01 PÁ CARREGADEIRA, 01 CAMINHÃO CAÇAMBA/BASCULANTE E 01
+VEÍCULO UTILITÁRIO/PICAPE), NOVOS, ZERO QUILÔMETRO, COM PRIMEIRO
+EMPLACAMENTO/REGISTRO EM NOME DO MUNICÍPIO, QUANDO APLICÁVEL, EM
+ATENDIMENTO AO INSTRUMENTO DE REPASSE Nº 4124053/2025 (PROGRAMA
+ITAIPU MAIS QUE ENERGIA – CAIXA / ITAIPU BINACIONAL), conforme especificações
+técnicas, quantitativos, exigências de plotagem/identificação e valores máximos constantes
+do Anexo I – Termo de Referência.
+1.2 A licitação será dividida em LOTES, formados por um ou mais itens, conforme tabela
+constante do Termo de Referência, facultando-se ao licitante a participação em quantos
+lotes forem de seu interesse, devendo, obrigatoriamente, cadastrar proposta para todos
+os itens que compõem o respectivo lote, sob pena de desclassificação da proposta para
+aquele lote.
+
+4
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+O PRESENTE EDITAL ACOMPANHA OS SEGUINTES ANEXOS:
+ANEXO I – Termo de Referência
+ANEXO II – Documentos exigidos para habilitação
+ANEXO III – Minuta do Contrato
+ANEXO IV – Declaração Unificada
+ANEXO V – Declaração da LGPD
+ANEXO VI – Declaração de ME ou EPP
+ANEXO VII – Proposta de Preços
+ANEXO VIII – Formulário para assinatura do Contrato
+ANEXO IX – Modelo de Atestado de Capacidade Técnica
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+3. DA PARTICIPAÇÃO
+3.1 Poderão participar deste Pregão Eletrônico os interessados cujo ramo de atividade seja
+compatível com o objeto da licitação, que estiverem previamente credenciados na
+plataforma BLL Compras (www.bll.org.br) e que atendam a todas as exigências deste Edital
+e seus anexos.
+3.2 Para os bens que exijam emplacamento ou registro, o licitante vencedor deverá
+assegurar a entrega de veículo zero quilômetro, devidamente registrado no RENAVE e com
+primeiro emplacamento em nome do Município de Santa Terezinha de Itaipu – PR,
+acompanhado de nota fiscal e documentação hábil que assegurem integralmente a garantia
+de fábrica, vedada exigência restritiva injustificada que comprometa a competitividade.
+3.3 Para empresas estrangeiras que não funcionem no País, o atendimento às exigências
+de habilitação será comprovado mediante documentos equivalentes, acompanhados de
+tradução juramentada e representação legal no Brasil com poderes expressos para receber
+citação e responder administrativa ou judicialmente, observada a legislação nacional e o
+parágrafo único do art. 70 da Lei nº 14.133/2021.
+3.4 Para participar, as empresas deverão credenciar-se e encaminhar a proposta de preços
+exclusivamente por meio do sistema eletrônico da Bolsa de Licitações do Brasil – BLL
+(www.bll.org.br; suporte/atendimento pelo telefone/WhatsApp (41) 3097-4600), observando
+o prazo máximo fixado no preâmbulo deste Edital.
+3.5 Será concedido tratamento favorecido às microempresas e empresas de pequeno porte,
+às sociedades cooperativas mencionadas no art. 16 da Lei nº 14.133/2021, ao agricultor
+familiar, ao produtor rural pessoa física e ao microempreendedor individual – MEI, nos
+limites previstos na Lei Complementar nº 123/2006, na Lei Complementar Municipal nº
+2.068/2024 e no Decreto nº 8.538/2015.
+3.6 Em conformidade com o art. 63, inciso II, da Lei nº 14.133/2021, a apresentação dos
+documentos de habilitação será exigida somente da licitante classificada provisoriamente
+em primeiro lugar após a fase de A participação neste certame importa ao proponente a
+irrestrita e irretratável aceitação das condições estabelecidas neste Edital e seus anexos,
+bem como a observância dos regulamentos, normas administrativas e técnicas aplicáveis,
+inclusive as vedações de participação previstas no art. 14 da Lei nº 14.133/2021.lances e
+julgamento da proposta, em campo específico do sistema, sendo facultada a apresentação
+prévia pelas demais licitantes.
+3.7 A participação neste certame importa ao proponente a irrestrita e irretratável aceitação
+das condições estabelecidas neste Edital e seus anexos, bem como a observância dos
+regulamentos, normas administrativas e técnicas aplicáveis, inclusive as vedações de
+participação previstas no art. 14 da Lei nº 14.133/2021.
+
+5
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+2. DO VALOR MÁXIMO DO CERTAME
+2.1 O valor máximo global estimado para o certame é de R$ 2.749.383,32 (Dois milhões,
+setecentos e quarenta e nove mil, trezentos e oitenta e três reais e trinta e dois
+centavos), sendo vedada a aceitação de proposta final superior ao valor máximo fixado
+para cada item e ao valor máximo global de cada lote, conforme Anexo I – Termo de
+Referência.
+2.2 Os preços de referência foram apurados em conformidade com o art. 23 da Lei nº
+14.133/2021, mediante pesquisa de mercado, cotações diretas e sistemas referenciais
+oficiais, conforme demonstrado nos autos (ETP e Mapa Comparativo de Preços).
+2.3 Não será exigida garantia de proposta (art. 58 da Lei nº 14.133/2021), tampouco
+garantia de execução contratual (art. 96 da Lei nº 14.133/2021), em razão da natureza do
+fornecimento de bens e para ampliação da competitividade, observadas as condições
+estabelecidas no Termo de Referência e na minuta de contrato.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+4. DAS VEDAÇÕES À PARTICIPAÇÃO NO CERTAME
+4.1 Não poderão disputar esta licitação:
+4.1.1 Aquele que não atenda às condições deste Edital e de seus anexos.
+4.1.2 Pessoa jurídica cuja atividade seja incompatível com o objeto da licitação.
+4.1.3 Empresas estrangeiras que não tenham representação legal no Brasil com poderes
+expressos para receber citação e responder administrativa ou judicialmente.
+4.1.4 Pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta.
+4.1.5 Aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público
+que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou
+que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade,
+até o terceiro grau.
+4.1.6 Empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15
+de dezembro de 1976, concorrendo entre si.
+4.1.7 Pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital,
+tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho
+infantil, por submissão de trabalhadores a condições análogas às de escravo ou por
+contratação de adolescentes nos casos vedados pela legislação trabalhista.
+4.1.8 Organizações da Sociedade Civil de Interesse Público (OSCIP), atuando nessa
+condição.
+4.1.9 Agente público do órgão ou entidade contratante, direta ou indiretamente, observadas
+as situações que possam configurar conflito de interesses no exercício ou após o exercício
+do cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do
+art. 9º da Lei nº 14.133, de 2021.
+4.2 O impedimento de que trata o subitem 4.1.4 será também aplicado ao licitante que atue
+em substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da
+sanção a ela aplicada, inclusive sua controladora, controlada ou coligada, desde que
+devidamente comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica.
+4.3 A vedação de que trata o subitem 4.1.9 estende-se a terceiro que auxilie a condução da
+contratação na qualidade de integrante de equipe de apoio, profissional especializado ou
+funcionário ou representante de empresa que preste assessoria técnica.
+5. DOS RECURSOS ORÇAMENTÁRIOS
+5.1 As despesas decorrentes desta contratação correrão à conta dos recursos específicos
+consignados no Orçamento Geral do Município e vinculados ao Instrumento de Repasse nº
+4124053/2025 (Programa Itaipu Mais que Energia), conforme Parecer ContábilOrçamentário:
+17.07
+
+18.542.0014.1.630
+
+4.4.90.52
+
+11888
+
+17.07
+
+18.542.0014.1.630
+
+4.4.90.52
+
+11889
+
+Equipamentos e Material Permanente – Fonte
+2505 – Royalties Tratado de Itaipu SUPERAVIT
+Equipamentos e Material Permanente – Fonte
+988 – Itaipu – Inst. Repasse 4124053/2025 –
+Implantação U.V.R.O
+
+6
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+3.8 Cada licitante deverá indicar um único representante credenciado para atuar no certame,
+o qual será responsável por todas as operações e manifestações da empresa no sistema
+eletrônico.
+3.8.1 É vedado a um mesmo representante (seja sócio, preposto ou procurador) representar
+mais de uma empresa licitante neste certame, sob pena de desclassificação/exclusão das
+propostas ou empresas por ele representadas, sem prejuízo das sanções cabíveis.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+6. DA PREFERÊNCIA LOCAL/REGIONAL PARA ME/ EPP E EQUIPARADAS
+6.1 Em observância aos artigos 44, 45, 47 e 48 da Lei Complementar Federal nº 123/2006 e
+à Lei Complementar Municipal nº 2.068/2024, será concedido tratamento prioritário, como
+critério de desempate ficto, às Microempresas (ME), Empresas de Pequeno Porte (EPP) e
+Microempreendedores Individuais (MEI) sediados regionalmente, cujas propostas finais
+sejam iguais ou até 10% (dez por cento) superiores à proposta de menor preço classificada
+em primeiro lugar não enquadrada como ME/EPP/MEI, observados os limites do art. 4º da
+Lei nº 14.133/2021.
+6.1.1 Para os fins desta cláusula, considera-se sede regional a empresa sediada em
+município integrante da região Oeste do Estado do Paraná.
+6.1.2 A ordem de preferência para o desempate seguirá a seguinte hierarquia:
+I. Primeiro, a ME, EPP ou MEI com sede regional;
+II. Não havendo empresa regional no intervalo de 10%, será aplicado o intervalo de empate
+ficto de até 5% (cinco por cento) às demais ME, EPP e MEI, nos termos da LC nº 123/2006.
+6.2 No caso de empate ficto, a empresa beneficiária será convocada pelo sistema para
+apresentar proposta de preço inferior àquela classificada em primeiro lugar, no prazo
+definido no sistema, sob pena de preclusão do direito.
+6.3 A comprovação da condição de sede regional e do enquadramento como ME/EPP/MEI
+deverá ocorrer no momento da habilitação, mediante apresentação do comprovante de
+inscrição e situação cadastral (CNPJ) e, quando necessário, contrato social ou última
+alteração contratual que confirme o endereço da sede, além da declaração própria de
+enquadramento.
+6.4 O benefício da preferência regional não será aplicado caso a melhor proposta já tenha
+sido apresentada por ME/EPP/MEI que possua o referido benefício.
+6.5 Esta cláusula não implica exclusividade de participação, aplicando-se apenas como
+critério de preferência em igualdade de condições, nos termos da legislação vigente.
+6.6 Fica assegurado às MEs, EPPs e MEIs o prazo de 05 (cinco) dias úteis, prorrogáveis
+por igual período a critério da Administração, para a regularização de eventuais restrições
+na documentação fiscal e trabalhista, contado do momento em que a proponente for
+declarada vencedora ou notificada, conforme o art. 43, § 1º, da LC nº 123/2006.
+7. DO CREDENCIAMENTO E ACESSO AO SISTEMA ELETRÔNICO
+7.1 O acesso e a participação do licitante neste Pregão Eletrônico ocorrerão por meio do
+sistema eletrônico da Bolsa de Licitações do Brasil – BLL (www.bll.org.br), mediante
+credenciamento prévio do interessado ou de seu representante devidamente habilitado e
+envio dos documentos solicitados pela plataforma para conferência cadastral.
+7.2 O envio da proposta implica, de forma tácita e irretratável, a manifestação de pleno
+conhecimento, aceitação e atendimento a todas as exigências de habilitação e
+especificações técnicas previstas neste Edital e seus anexos.
+7.3 O acesso à sessão pública para fins de encaminhamento de proposta de preço e lances
+sucessivos, em nome do licitante, somente ocorrerá mediante a utilização de chave de
+identificação e senha privativa.
+7.4 A chave de identificação e a senha poderão ser utilizadas em qualquer processo
+licitatório na plataforma, salvo quando canceladas por solicitação do credenciado ou por
+iniciativa da BLL.
+7.5 É de exclusiva responsabilidade do licitante e de seu representante o sigilo e a guarda
+da chave de acesso e da senha, bem como o uso regular em qualquer transação efetuada
+no sistema, não cabendo ao Município de Santa Terezinha de Itaipu/PR responsabilidade
+por eventuais danos decorrentes de uso indevido ou vazamento de credenciais atribuíveis
+ao próprio usuário.
+7.6 O credenciamento do fornecedor junto ao sistema implica a responsabilidade legal pelos
+atos praticados e a presunção de capacidade operacional para a realização das transações
+
+7
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+8. DA APRESENTAÇÃO DA PROPOSTA
+8.1 Os licitantes deverão encaminhar, exclusivamente por meio do sistema eletrônico,
+proposta contendo a descrição do objeto e o respectivo preço, até a data e o horário
+estabelecidos para o início da sessão pública.
+8.2 O envio da proposta implica o pleno conhecimento e a aceitação de todas as condições
+estabelecidas neste Edital, no Termo de Referência e nos demais anexos, vinculando o
+licitante a todas as especificações ali contidas.
+8.3 Os preços ofertados, tanto na proposta inicial quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear alterações sob
+alegação de erro, omissão ou qualquer outro pretexto.
+8.4 O conteúdo das propostas estará disponível para acesso público somente após o
+encerramento da fase de lances (art. 54 da Lei nº 14.133/2021). É vedada a identificação
+do licitante antes do término da fase competitiva ou o uso de marcas/logotipos que o
+identifiquem na proposta inicial, sob pena de desclassificação.
+8.5 O licitante deverá declarar, em campo próprio do sistema eletrônico, quando aplicável e
+conforme previsto no Termo de Referência, se o bem ofertado atende a eventuais critérios
+de margem de preferência ou legislação correlata.
+8.6 No caso das empresas beneficiadas pela Lei nº 12.546/2011, as propostas de preços
+deverão ser apresentadas com as alíquotas em vigor, nos termos da Lei nº 14.973/2024,
+aplicáveis para o ano de apresentação da proposta.
+8.6.1 A pedido da empresa contratada, o preço do contrato poderá ser revisto, nos termos
+do art. 134 c/c art. 136, I, da Lei nº 14.133/2021, após efetiva majoração das alíquotas,
+conforme regime de transição previsto nos arts. 9º-A e 9º-B da Lei nº 12.546/2011, com a
+redação dada pela Lei nº 14.973/2024.
+8.7 Na hipótese de o licitante ser ME/EPP/MEI, é indispensável que essa condição esteja
+atualizada nos dados cadastrais junto ao sistema BLL, sob pena de não usufruir dos
+benefícios previstos na Lei Complementar nº 123/2006 e na Lei Complementar Municipal nº
+2.068/2024.
+8.7.1 No lote ou item exclusivo para participação de microempresas e empresas de pequeno
+porte, a assinalação do campo “não” impedirá o prosseguimento no certame para aquele
+lote ou item.
+8.7.2 Nos lotes ou itens em que a participação não for exclusiva para microempresas e
+empresas de pequeno porte, a assinalação do campo “não” apenas produzirá o efeito de o
+licitante não ter direito ao tratamento favorecido previsto na Lei Complementar nº 123/2006 e
+na Lei Complementar Municipal nº 2.068/2024, mesmo que enquadrado como
+microempresa, empresa de pequeno porte ou equiparada.
+8.8 O licitante deverá declarar em campo próprio do sistema que desenvolve programa de
+integridade, nos termos do Decreto nº 12.304/2024 e da Portaria Normativa SE/CGU nº
+226/2025, para fazer jus ao benefício do critério de desempate previsto no art. 60, caput,
+inciso IV, da Lei nº 14.133/2021.
+8.9 A falsidade das declarações de que tratam os itens 8.5 a 8.8, em seu inteiro teor,
+sujeitará o licitante às sanções previstas na Lei nº 14.133/2021 e neste Edital.
+
+8
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+inerentes ao processo, sem prejuízo da posterior comprovação da habilitação jurídica,
+técnica, fiscal, social e trabalhista.
+7.7 Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante a sessão
+pública, sendo de sua inteira responsabilidade o ônus decorrente da perda de negócios pela
+inobservância de mensagens emitidas pelo sistema ou por eventual desconexão de seu
+representante.
+7.8 Eventuais dúvidas técnicas quanto à utilização do sistema operacional deverão ser
+esclarecidas diretamente com a BLL, pelos canais de atendimento (41) 3042-9909, (41)
+3091-9654 ou pelo e-mail contato@bll.org.br.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+8.10 Será facultado aos licitantes substituir ou retirar a proposta e os documentos anexados
+no sistema eletrônico até o momento da abertura da sessão pública.
+8.11 Não será estabelecida ordem de classificação nesta etapa; a classificação definitiva
+ocorrerá somente após o encerramento da etapa de lances e os procedimentos de
+negociação e julgamento.
+8.12 Desde que disponibilizada a funcionalidade no sistema, o licitante poderá parametrizar
+o seu valor final mínimo ou o seu percentual de desconto máximo quando do cadastramento
+da proposta, observando-se as seguintes regras:
+8.12.1 A aplicação do intervalo mínimo de diferença de valores ou de percentuais entre os
+lances, que incidirá tanto em relação aos lances intermediários quanto em relação ao lance
+que cobrir a melhor oferta; e
+8.12.2 Os lances serão de envio automático pelo sistema, respeitado o valor final mínimo,
+caso estabelecido, e o intervalo de que trata o subitem anterior.
+8.13 O valor final mínimo ou o percentual de desconto final máximo parametrizado no
+sistema poderá ser alterado pelo fornecedor durante a fase de disputa, sendo vedado:
+8.13.1 Valor superior a lance já registrado pelo fornecedor no sistema, quando adotado o
+critério de julgamento por menor preço; e
+8.13.2 Percentual de desconto inferior a lance já registrado pelo fornecedor no sistema,
+quando adotado o critério de julgamento por maior desconto.
+8.14 O valor final mínimo ou o percentual de desconto final máximo parametrizado na forma
+do item 8.12 possuirá caráter sigiloso para os demais fornecedores e para o órgão ou
+entidade promotora da licitação, podendo ser disponibilizado estrita e permanentemente aos
+órgãos de controle externo e interno.
+8.15 Caberá ao licitante acompanhar todas as operações no sistema eletrônico durante a
+sessão pública do Pregão, sendo de sua exclusiva responsabilidade a inobservância de
+mensagens emitidas pelo sistema ou a desconexão que acarrete a perda de negócios ou
+prejuízo de qualquer natureza.
+8.16 O licitante deverá comunicar imediatamente ao provedor do sistema qualquer
+acontecimento que possa comprometer o sigilo ou a segurança, para imediato bloqueio de
+acesso.
+9. DO PREENCHIMENTO DA PROPOSTA
+9.1 O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico,
+dos seguintes campos, conforme exigido pelo sistema e pelo Termo de Referência:
+9.1.1 Valor unitário e valor total;
+9.1.2 Marca e modelo;
+9.1.3 Fabricante (quando aplicável).
+9.2 No preenchimento da proposta eletrônica, deverão, obrigatoriamente, ser informadas as
+especificações, marca e modelo dos bens ofertados, em campo próprio, vedada a inclusão
+de quaisquer informações que permitam a identificação da licitante, sob pena de
+desclassificação. Atenção: empresas que fabricam o bem devem utilizar, se for o caso, o
+termo "MARCA PRÓPRIA". A ausência de informações essenciais para a análise técnica e
+de conformidade da proposta poderá ensejar sua desclassificação, ressalvadas falhas
+formais sanáveis nos termos da Lei nº 14.133/2021.
+9.3 Nos valores propostos estarão inclusos todos os custos operacionais, encargos
+previdenciários, trabalhistas, tributários, comerciais, frete, seguro, emplacamento/registro
+quando aplicável, adesivagem/plotagem e quaisquer outros que incidam direta ou
+indiretamente no fornecimento dos bens.
+9.4 Os preços ofertados, tanto na proposta inicial quanto na etapa de lances, serão de
+exclusiva responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer
+alteração, sob alegação de erro, omissão ou qualquer outro pretexto, ressalvadas as
+hipóteses legais de revisão ou reequilíbrio previstas neste Edital e na Lei nº 14.133/2021.
+
+9
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+9.5 Independentemente do percentual de tributo inserido na planilha ou na proposta, no
+pagamento serão retidos na fonte os percentuais estabelecidos na legislação vigente.
+9.6 Na presente licitação, a Microempresa e a Empresa de Pequeno Porte poderão se
+beneficiar do regime tributário aplicável nos termos da legislação vigente, observadas as
+vedações e limites da Lei Complementar nº 123/2006 e da Lei nº 14.133/2021.
+9.7 A apresentação das propostas implica obrigatoriedade do cumprimento das disposições
+nelas contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o
+proponente o compromisso de executar o objeto licitado nos seus termos, bem como de
+fornecer os veículos e maquinário em quantidades e qualidades adequadas à perfeita
+execução contratual, promovendo, quando requerido e cabível, sua substituição ou
+adequação.
+9.8 O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data
+de sua apresentação.
+9.9 Os licitantes devem respeitar os preços máximos unitários e globais fixados no Termo de
+Referência.
+9.10 O descumprimento das regras deste Edital e da legislação aplicável sujeitará o infrator
+às sanções administrativas previstas na Lei nº 14.133/2021 e neste instrumento
+convocatório, sem prejuízo da responsabilização civil, penal e perante os órgãos de controle
+externo competentes, notadamente o Tribunal de Contas do Estado do Paraná (TCE-PR) e
+demais instâncias fiscalizadoras vinculadas à origem dos recursos.
+10. DOS DOCUMENTOS DE HABILITAÇÃO
+10.1 Após a fase de lances e eventual negociação, a licitante classificada provisoriamente
+em primeiro lugar será convocada pela Pregoeira, por meio do sistema eletrônico, para
+apresentar a íntegra dos documentos de habilitação listados no Anexo II – Documentos
+Exigidos para Habilitação, no prazo de 02 (duas) horas, contados a partir da convocação.
+10.2 Além dos documentos constantes no Anexo II, será obrigatória a apresentação das
+Declarações contidas nos Anexos IV, V e VI, bem como do Formulário do Anexo VIII,
+devidamente preenchidos e assinados.
+10.3 Em observância ao princípio do formalismo moderado, caso as declarações
+mencionadas no subitem anterior não sejam apresentadas no prazo inicial, a Pregoeira
+poderá conceder prazo adicional durante a sessão para a devida regularização, por serem
+documentos necessários à instrução da contratação.
+10.4 No julgamento da habilitação, a Pregoeira poderá sanar erros ou falhas que não
+alterem a substância dos documentos e sua validade jurídica, mediante decisão
+fundamentada, registrada em ata e acessível a todos, conforme o art. 64 da Lei nº
+14.133/2021.
+10.5 A Pregoeira efetuará consulta direta aos sítios oficiais dos órgãos expedidores para
+verificar a veracidade dos documentos e realizar checagem de dados, podendo realizar
+diligências adicionais quando julgar pertinente, nos termos do art. 64 da Lei nº 14.133/2021.
+10.6 Será realizada, obrigatoriamente, a consulta de impedimentos para licitar e contratar
+junto ao Portal Nacional de Contratações Públicas (PNCP), ao Cadastro Nacional de
+Empresas Inidôneas e Suspensas (CEIS), ao Cadastro Nacional de Empresas Punidas
+(CNEP), bem como, aos cadastros/sítios eletrônicos do TCU e do TCE/PR, para verificar a
+existência de sanções vigentes.
+10.7 Caso conste na consulta da licitante a existência de ocorrências impeditivas indiretas, a
+Pregoeira/Agente de Contratação diligenciará para apurar eventual tentativa de burla à
+sanção ou fraude, assegurando o contraditório e a ampla defesa.
+10.7.1 A tentativa de burla será verificada por meio de vínculos societários, linhas de
+fornecimento similares ou outros elementos objetivos que indiquem utilização fraudulenta ou
+abusiva da personalidade jurídica.
+
+10
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+10.7.2 Constatada a existência de sanção impeditiva vigente e não afastada, a licitante será
+reputada inabilitada por ausência de condição de participação.
+10.8 Se a licitante for a matriz, os documentos deverão estar em nome da matriz. Se for a
+filial, os documentos deverão estar em nome da filial, exceto aqueles que, pela sua natureza
+(como, por exemplo, certidões de tributos federais), comprovem a situação da matriz e
+sejam válidos para todo o grupo empresarial.
+10.9 As condições de habilitação e qualificação exigidas na licitação deverão ser mantidas
+pela contratada durante toda a vigência do contrato (art. 92, XVI, da Lei nº 14.133/2021),
+sendo a regularidade fiscal, social e trabalhista verificada nos termos da lei e do instrumento
+contratual para efeito de pagamento.
+10.10 A licitante que se enquadre nos benefícios da Lei Complementar nº 123/2006 e da Lei
+Complementar Municipal nº 2.068/2024 deve indicar sua condição de ME/EPP/MEI no
+campo próprio do sistema e apresentar a respectiva Declaração (Anexo VI), observadas as
+regras deste Edital quanto ao tratamento diferenciado.
+10.11 A apresentação de declaração falsa por empresa que não se adequa aos requisitos
+legais para o enquadramento ou benefício sujeitará a licitante à inabilitação e às sanções
+administrativas previstas na Lei nº 14.133/2021, sem prejuízo das demais cominações
+legais.
+11. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E
+FORMULAÇÃO DE LANCES
+11.1 A abertura da presente licitação dar-se-á automaticamente em sessão pública, por
+meio de sistema eletrônico, na data, horário e local indicados neste Edital.
+11.2 Os licitantes poderão retirar ou substituir a proposta, anteriormente inserida no sistema,
+até a abertura da sessão pública.
+11.3 O sistema disponibilizará campo próprio para troca de mensagens entre a Pregoeira e
+os licitantes.
+11.4 A Pregoeira verificará as propostas apresentadas, desclassificando desde logo aquelas
+que não estejam em conformidade com os requisitos estabelecidos neste Edital, contenham
+vícios insanáveis, não apresentem as especificações técnicas exigidas no Termo de
+Referência ou identifiquem o licitante.
+11.5 A desclassificação será sempre fundamentada e registrada no sistema, com
+acompanhamento em tempo real por todos os participantes.
+11.6 A decisão de classificação ou desclassificação não impede oportuna reforma quando
+evidenciado que se deu em desacordo com o instrumento convocatório ou com a legislação
+vigente.
+11.7 Não serão aceitas propostas ou lances finais com valores superiores ao valor máximo
+fixado para o lote ou para os respectivos itens no Edital e no Termo de Referência, sob pena
+de desclassificação.
+11.8 O sistema ordenará automaticamente as propostas classificadas, que seguirão para a
+fase de lances.
+11.9 Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente
+por meio do sistema eletrônico, sendo imediatamente informados do seu recebimento e do
+valor consignado no registro.
+11.10 O lance deverá ser ofertado pelo valor total do LOTE.
+11.11 Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para
+abertura da sessão e as regras estabelecidas neste Edital.
+11.12 O licitante somente poderá oferecer lance de valor inferior ou percentual de desconto
+superior ao último por ele ofertado e registrado pelo sistema.
+11.13 Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for
+recebido e registrado em primeiro lugar.
+
+11
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+11.14 Durante o transcurso da sessão pública, os licitantes serão informados, em tempo
+real, do valor do menor lance registrado, vedada a identificação do licitante.
+11.15 O intervalo mínimo de diferença de valores ou percentuais entre os lances, que
+incidirá tanto em relação aos lances intermediários quanto em relação ao lance que cobrir a
+melhor oferta, deverá ser de 1% (um por cento) (ou parâmetro fixado no sistema).
+11.16 O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de
+quinze segundos após o registro no sistema, na hipótese de lance inconsistente ou
+inexequível.
+11.17 O critério de julgamento adotado será o MENOR PREÇO POR LOTE, conforme
+definido neste Edital e seus anexos.
+11.18 Caso o licitante não apresente lances, concorrerá com o valor de sua proposta, se
+dentro do valor máximo admitido no Edital.
+11.19 Será adotado para o envio de lances no pregão eletrônico o modo de disputa
+ABERTO, em que os licitantes apresentarão lances públicos e sucessivos, com
+prorrogações.
+11.20 A etapa de lances da sessão pública terá duração de 10 (dez) minutos e, após isso,
+será prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos
+02 (dois) minutos do período de duração da sessão pública.
+11.21 A prorrogação automática da etapa de lances, de que trata o subitem anterior, será de
+02 (dois) minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse
+período de prorrogação, inclusive no caso de lances intermediários.
+11.22 Não havendo novos lances na forma estabelecida nos subitens anteriores, a sessão
+pública encerrar-se-á automaticamente.
+11.23 No caso de desconexão com a Pregoeira, no decorrer da etapa competitiva do
+Pregão, o sistema eletrônico poderá permanecer acessível aos licitantes para a recepção
+dos lances.
+11.24 Quando a desconexão do sistema eletrônico para a Pregoeira persistir por tempo
+superior a 10 (dez) minutos, a sessão pública será suspensa e reiniciada somente depois de
+decorridas 24 (vinte e quatro) horas da comunicação do fato pela Pregoeira aos
+participantes, no sítio eletrônico utilizado para divulgação.
+11.25 Encerrada a etapa de lances, o sistema verificará automaticamente o enquadramento
+das empresas participantes como Microempresas (ME), Empresas de Pequeno Porte (EPP)
+e Microempreendedores Individuais (MEI) e procederá à comparação dos preços para
+aplicação do tratamento diferenciado e favorecido, nos termos da Lei Complementar nº
+123/2006 e da Lei Complementar Municipal nº 2.068/2024.
+11.26 Para fins de aplicação do empate ficto, será observada a seguinte ordem de
+preferência, conforme a localização da sede da licitante:
+I– Preferência Regional: MEs, EPPs e MEIs sediados em município integrante da região
+Oeste do Estado do Paraná;
+II– Preferência Geral: demais MEs, EPPs e MEIs que não se enquadrem no critério
+regional.
+11.27 As propostas de MEs, EPPs ou MEIs que se enquadrarem no intervalo de desempate
+serão consideradas empatadas com a proposta de menor preço válida, observando-se:
+a) Para as empresas listadas no item 11.26, I (Regional), o intervalo será de até 10% (dez
+por cento) superior à proposta mais bem classificada que não for ME/EPP/MEI, conforme
+a Lei Complementar Municipal nº 2.068/2024;
+b) Para as empresas listadas no item 11.26, II (Geral), o intervalo será de até 05% (cinco
+por cento) superior à proposta mais bem classificada que não for ME/EPP/MEI, conforme
+a Lei Complementar Federal nº 123/2006.
+11.28 A ME/EPP/MEI melhor classificada, conforme a ordem de preferência do item 11.26 e
+enquadrada na respectiva faixa de desempate (10% ou 5%), terá o direito de encaminhar
+uma última oferta para desempate, obrigatoriamente em valor inferior ao da primeira
+
+12
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+colocada, no prazo de 05 (cinco) minutos controlados pelo sistema, contados após a
+convocação automática para tanto.
+11.29 Caso a ME/EPP/MEI melhor classificada desista ou não se manifeste no prazo
+estabelecido, serão convocadas as remanescentes que se encontrem nos respectivos
+intervalos de desempate (10% ou 5%), seguindo a ordem de preferência e de classificação
+original, para o exercício do mesmo direito.
+11.29.1 No caso de equivalência dos valores apresentados pelas MEs/EPPs/MEIs que se
+encontrem nos intervalos de desempate, será realizado sorteio entre elas para que se
+identifique aquela que primeiro poderá apresentar a melhor oferta.
+11.30 A obtenção do benefício a que se refere esta cláusula fica limitada às microempresas
+e às empresas de pequeno porte que, no ano-calendário de realização da licitação, ainda
+não tenham celebrado contratos com a Administração Pública cujos valores somados
+extrapolem a receita bruta máxima admitida para fins de enquadramento como empresa de
+pequeno porte (art. 4º, § 2º, da Lei nº 14.133/2021).
+11.31 Quando houver previsão expressa em regulamento ou no Termo de Referência
+quanto a margens de preferência, o critério de desempate observará as regras aplicáveis,
+nos termos da Lei nº 14.133/2021.
+11.32 A ordem de apresentação pelos licitantes é utilizada como um dos critérios de
+classificação, de maneira que só poderá haver empate entre propostas iguais (não seguidas
+de lances).
+11.33 Em caso de empate entre duas ou mais propostas, serão utilizados os seguintes
+critérios de desempate, conforme art. 60, § 1º, da Lei Federal nº 14.133/2021, nesta ordem:
+11.33.1 Disputa final, hipótese em que os licitantes empatados poderão apresentar nova
+proposta em ato contínuo à classificação;
+11.33.2 Avaliação do desempenho contratual prévio dos licitantes, para a qual deverão
+preferencialmente ser utilizados registros cadastrais para efeito de atesto de cumprimento
+de obrigações previstos na Lei nº 14.133/2021;
+11.33.3 Desenvolvimento pelo licitante de ações de equidade entre homens e mulheres no
+ambiente de trabalho, conforme regulamento;
+11.33.4 Desenvolvimento pelo licitante de programa de integridade, conforme orientações
+dos órgãos de controle.
+11.34 Persistindo o empate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+11.34.1 Empresas estabelecidas no território do Estado do Paraná, por tratar-se de licitação
+realizada por órgão ou entidade de Município localizado neste Estado;
+11.34.2 Empresas brasileiras;
+11.34.3 Empresas que invistam em pesquisa e no desenvolvimento de tecnologia no País;
+11.34.4 Empresas que comprovem a prática de mitigação, nos termos da Lei nº 12.187, de
+29 de dezembro de 2009.
+11.35 Esgotados todos os demais critérios de desempate previstos em lei, a escolha do
+licitante vencedor ocorrerá por sorteio, em ato público, para o qual todos os licitantes serão
+convocados, vedado qualquer outro processo.
+11.36 Encerrada a etapa de envio de lances da sessão pública, não haverá reinício da etapa
+de lances. A Pregoeira deverá encaminhar, pelo sistema eletrônico, contraproposta ao
+licitante que tenha apresentado o melhor preço, para que seja obtida melhor proposta,
+vedada a negociação em condições diferentes das previstas neste Edital.
+11.37 A negociação será realizada por meio do sistema, podendo ser acompanhada pelos
+demais licitantes. O resultado da negociação será divulgado a todos os licitantes e anexado
+aos autos do processo licitatório.
+11.38 A Pregoeira solicitará ao licitante melhor classificado que, no prazo não inferior a 02
+(duas) horas, envie a proposta adequada ao último lance ofertado após a negociação
+
+13
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+12. DA ACEITAÇÃO DA PROPOSTA E JULGAMENTO
+12.1 Encerrada a etapa de negociação, a Pregoeira iniciará a fase de aceitação e
+julgamento da proposta e, posteriormente, verificará a habilitação da licitante
+provisoriamente classificada em primeiro lugar, consultando as condições de participação,
+conforme previsto no art. 14 da Lei Federal nº 14.133/2021.
+12.2 Será desclassificada a proposta que:
+I– Apresentar preço final superior ao preço máximo fixado para qualquer item ou ao valor
+global máximo do respectivo lote no Edital e no Termo de Referência;
+II– Não atender às especificações técnicas do Termo de Referência ou apresentar
+desconformidades insanáveis;
+III– Apresentar preço manifestamente inexequível e não tiver sua exequibilidade
+demonstrada quando exigido pela Administração;
+IV– Contiver vícios insanáveis.
+12.3 Considera-se inexequível a proposta que apresente preços simbólicos, irrisórios ou de
+valor zero, ou manifestamente incompatíveis com os preços de mercado. A inexequibilidade
+deverá ser comprovada mediante diligência, garantido o contraditório e a ampla defesa à
+licitante.
+12.3.1 Considerando a Instrução Normativa SEGES/ME nº 73/2022, será considerado
+indício de inexequibilidade o valor da proposta inferior a 50% (cinquenta por cento) do
+valor orçado pela Administração. Neste caso, caberá à licitante, por meio de diligência
+promovida pela Pregoeira, demonstrar a exequibilidade de sua proposta, sob pena de
+desclassificação.
+12.4 Qualquer licitante poderá requerer, mediante manifestação formal ou recurso, que a
+Pregoeira realize diligências para aferir a exequibilidade e a legalidade das propostas, desde
+que apresente indícios ou elementos objetivos que fundamentem o requerimento.
+12.5 A Pregoeira poderá realizar diligência, convocando a licitante para enviar,
+exclusivamente via sistema, documentos digitais complementares necessários à
+comprovação da aceitação da proposta (preço ou especificação) ou para esclarecer ou
+complementar a instrução do processo, no prazo fixado no sistema, de até 24 (vinte e
+quatro) horas, nos termos do art. 64 da Lei nº 14.133/2021.
+12.5.1 O prazo estabelecido poderá ser prorrogado pela Pregoeira mediante solicitação
+escrita e justificada da licitante, formulada antes de findo o prazo, e formalmente aceita pela
+Pregoeira.
+12.5.2 Dentre os documentos passíveis de solicitação pela Pregoeira, para fins de
+comprovação das especificações técnicas, destacam-se catálogos, folhetos, fichas técnicas
+oficiais do fabricante e propostas detalhadas, conforme previsto no Anexo I – Termo de
+Referência.
+12.6 Somente será classificada a proposta de preço que atenda a todas as características
+exigidas neste Edital e no Termo de Referência, promovendo-se a desclassificação das
+propostas desconformes ou incompatíveis.
+12.7 Caso a licitante provisoriamente classificada em primeiro lugar tenha se utilizado de
+algum tratamento favorecido às ME/EPP/MEI ou de margem de preferência prevista no
+Termo de Referência, a Pregoeira verificará se ela faz jus ao benefício aplicado.
+
+14
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+realizada, acompanhada, se for o caso, dos documentos complementares, quando
+necessários à confirmação daqueles exigidos neste Edital e já apresentados.
+11.39 É facultado à Pregoeira prorrogar o prazo estabelecido, a partir de solicitação
+fundamentada feita no chat pelo licitante, antes de findo o prazo.
+11.40 Após a negociação do preço, a Pregoeira iniciará a fase de aceitação e julgamento da
+proposta.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+13. DA PROPOSTA AJUSTADA E DA DECLARAÇÃO DO VENCEDOR
+13.1 A licitante classificada provisoriamente em primeiro lugar será convocada pela
+Pregoeira, via sistema eletrônico, para encaminhar a proposta final ajustada ao último lance
+ou valor negociado, no prazo não inferior a 02 (duas) horas, contadas a partir da
+convocação.
+13.1.1 A proposta final deverá ser elaborada em língua portuguesa, em papel timbrado ou
+identificação completa da licitante (razão social, CNPJ, endereço e dados de contato), sem
+emendas, rasuras ou ressalvas, contendo os valores unitários e totais de cada item e o valor
+global do lote, marca, modelo e fabricante do bem ofertado, prazo de validade, e ser
+devidamente assinada digitalmente ou pelo representante legal.
+13.2 A proposta final será anexada aos autos e integrará o Contrato, vinculando
+integralmente a licitante vencedora (Contratada) em conjunto com o Edital e o Anexo I –
+Termo de Referência, servindo de base para a fiscalização, recebimento e eventual
+aplicação de sanções.
+13.2.1 Todas as especificações do objeto (marca, modelo, tipo, fabricante e procedência)
+contidas na proposta final vinculam a Contratada (art. 92, inciso IV, da Lei nº 14.133/2021),
+vedada sua alteração unilateral, admitindo-se eventual substituição excepcional apenas
+mediante justificativa técnica prévia, comprovação de equivalência ou superioridade e
+expressa anuência da Administração.
+13.3 Os preços e custos deverão ser expressos em moeda corrente nacional, com indicação
+do valor unitário e do valor global em algarismos e, preferencialmente, por extenso.
+13.3.1 Em caso de divergência na proposta ajustada, prevalecerá:
+a) O preço unitário sobre o preço global (em caso de erro de soma ou multiplicação,
+procedendo-se à correção);
+b) O valor expresso por extenso sobre o valor numérico.
+13.4 A oferta deverá ser firme e precisa, limitada rigorosamente ao objeto deste Edital, sem
+conter alternativas de preço ou de qualquer outra condição que induza o julgamento a mais
+de um resultado, sob pena de desclassificação.
+13.5 A proposta deverá obedecer aos termos deste Edital e de seus anexos, não sendo
+considerada aquela que não corresponda às especificações ali contidas ou que estabeleça
+vínculo à proposta de outra licitante.
+13.6 Concluídas a aceitação da proposta final e a habilitação, a Pregoeira declarará a
+licitante vencedora, abrindo-se o prazo para a manifestação imediata e motivada da
+intenção de interpor recurso pelas demais licitantes, conforme as regras e prazos do Item 14
+(Dos Recursos).
+
+15
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+12.8 Caso a licitante não comprove o atendimento dos requisitos para fazer jus ao benefício
+aplicado, as propostas serão reclassificadas para fins de nova verificação da ordem de
+classificação.
+12.9 Quando a primeira classificada estiver impossibilitada de cumprir o fornecimento,
+mediante justificativa aceita pela Administração, as licitantes remanescentes poderão ser
+convocadas para fornecer o objeto licitado, na ordem de classificação, desde que atendidas
+as condições do Edital e respeitados os preços de mercado.
+12.10 Caso os preços das licitantes remanescentes encontrem-se acima do praticado no
+mercado ou do valor máximo fixado, poderão ser objeto de negociação, nos termos da Lei nº
+14.133/2021, dando-se a devida publicidade ao resultado.
+12.11 Para fins de análise da proposta quanto ao cumprimento das especificações do
+objeto, poderá ser colhida a manifestação escrita do setor requisitante ou da área técnica
+especializada.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+14. DOS RECURSOS ADMINISTRATIVOS
+14.1 Declarado o(s) vencedor(es), a Pregoeira abrirá no sistema eletrônico o prazo de 30
+(trinta) minutos para que qualquer licitante manifeste, de forma imediata e motivada, a
+intenção de interpor recurso contra o julgamento das propostas ou o ato de
+habilitação/inabilitação, indicando o ponto impugnado e o respectivo fundamento, sob pena
+de preclusão.
+14.2 Manifestada a intenção de recorrer, a recorrente terá o prazo de 03 (três) dias úteis,
+contados da intimação pelo sistema, para apresentar suas razões por meio eletrônico,
+ficando as demais licitantes, desde logo, intimadas para apresentarem contrarrazões,
+também pelo sistema, em outros 03 (três) dias úteis, contados do término do prazo da
+recorrente, assegurada vista imediata dos autos e dos elementos indispensáveis à defesa
+de seus interesses (art. 165, § 4º, da Lei nº 14.133/2021).
+14.3 O recurso será dirigido à Pregoeira, que poderá reconsiderar sua decisão no prazo de
+03 (três) dias úteis, podendo, nesse período, solicitar manifestação técnica da área
+requisitante/equipe especializada ou parecer da Assessoria Jurídica.
+14.4 Não reconsiderada a decisão no prazo legal, a Pregoeira encaminhará o recurso
+devidamente motivado à Autoridade Superior, que deverá proferir sua decisão no prazo
+máximo de 10 (dez) dias úteis, contado do recebimento dos autos (art. 165, § 2º, da Lei nº
+14.133/2021).
+14.5 O acolhimento do recurso implicará a invalidação apenas dos atos insuscetíveis de
+aproveitamento, observando-se o princípio do aproveitamento dos atos processuais e a
+convalidação daquilo que não contiver vício insanável.
+15. DA ADJUDICAÇÃO E HOMOLOGAÇÃO
+15.1 Encerradas as fases de julgamento e habilitação, e exauridos os recursos
+administrativos (ou na ausência de manifestação recursal), o processo licitatório será
+encaminhado pela Pregoeira à Autoridade Superior, a quem compete adjudicar o objeto e
+homologar a licitação, nos termos do art. 71, inciso IV, da Lei nº 14.133/2021.
+15.2 A reabertura da sessão pública, em decorrência de decisão recursal que afete o
+julgamento das propostas ou a habilitação, será comunicada a todos os licitantes por meio
+do sistema eletrônico, permitindo o acompanhamento em tempo real.
+15.3 Constatada a regularidade dos atos praticados, a Autoridade Superior adjudicará o
+objeto ao licitante vencedor e homologará o procedimento licitatório, dando-se a devida
+publicidade ao ato nos meios oficiais e no Portal Nacional de Contratações Públicas
+(PNCP).
+16. DO CONTRATO
+16.1 O adjudicatário será convocado para assinar o Contrato no prazo de 05 (cinco) dias
+úteis, contados da data da convocação, sob pena de decair o direito à contratação e
+sujeitar-se às sanções previstas na Lei nº 14.133/2021 e neste Edital, condicionando-se a
+assinatura à verificação das certidões e impedimentos previstos no art. 91, § 4º, da referida
+Lei.
+16.2 O prazo do subitem anterior poderá ser prorrogado uma vez, por igual período
+(totalizando 10 dias úteis), mediante solicitação formal e justificada do adjudicatário,
+analisada e aceita pela Administração (art. 90, § 1º, da Lei nº 14.133/2021).
+16.3 A licitante vencedora (Contratada) vincula-se integralmente à sua proposta final
+ajustada e às previsões, especificações técnicas, prazos de entrega e condições
+estabelecidas neste Edital, no Estudo Técnico Preliminar (ETP), no Termo de Referência
+(TR) e nos demais anexos, que integram o Contrato independentemente de transcrição (art.
+92, inciso II, da Lei nº 14.133/2021).
+16.4 O Contrato decorrente do presente Pregão Eletrônico terá vigência de 06 (seis)
+meses, contados da data de sua assinatura, ou até o seu integral cumprimento, o que
+
+16
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+17. DA REVISÃO DO EQUILÍBRIO ECONÔMICO-FINANCEIRO
+17.1 O Contrato poderá ser alterado para restabelecer o equilíbrio econômico-financeiro
+inicial na ocorrência de fatos imprevisíveis, ou previsíveis de consequências incalculáveis,
+retardadores ou impeditivos da execução do ajustado, ou, ainda, em caso de força maior,
+caso fortuito ou fato do príncipe, configurando álea econômica extraordinária e
+extracontratual, nos termos do art. 124, inciso II, alínea "d", e do art. 131 da Lei nº
+14.133/2021.
+17.2 Em qualquer hipótese de revisão, os novos preços resultantes não poderão ultrapassar
+os valores praticados no mercado nem os limites máximos admissíveis fixados na
+contratação, devendo ser demonstrados de forma analítica e objetiva.
+17.3 O restabelecimento do equilíbrio econômico-financeiro visa recompor a relação que as
+partes pactuaram inicialmente entre os encargos da Contratada e a retribuição da
+Administração, mantida a equação econômico-financeira original, sem assegurar lucro
+extraordinário ou cobrir ineficiências da gestão empresarial.
+17.4 O pedido de revisão deverá ser formalizado mediante requerimento escrito protocolado
+pela Contratada durante a vigência do Contrato, tão logo conhecido o fato gerador do
+desequilíbrio, não se admitindo pedidos intempestivos após a extinção contratual.
+17.5 A solicitação de reequilíbrio deverá ser devidamente fundamentada e acompanhada de
+documentação comprobatória idônea, contendo, no mínimo:
+I– Demonstração analítica da composição do preço original e do preço pleiteado,
+evidenciando objetivamente os elementos de custo afetados;
+II– Documentos comprobatórios da variação extraordinária (tais como notas fiscais, faturas
+de fornecedores/fabricantes, comprovantes tributários ou normativos e pesquisas/cotações
+de mercado atuais) que atestem o nexo causal com o evento superveniente.
+17.6 A análise do pedido considerará a data da ocorrência do evento que efetivamente
+causou o desequilíbrio, desde que tempestivamente pleiteado e comprovado nos autos,
+vedada a retroação indevida por mera inércia da Contratada.
+17.7 O reequilíbrio econômico-financeiro deferido será formalizado por meio de Termo
+Aditivo (ou Apostilamento, nas hipóteses expressamente autorizadas pelo art. 136 da Lei nº
+14.133/2021), mantendo-se as demais condições contratuais.
+17.8 A Administração terá o prazo de 30 (trinta) dias corridos, contados da instrução
+completa do pedido com toda a documentação exigida, para proferir decisão fundamentada,
+admitida a prorrogação motivada por igual período.
+17.9 Caso os preços de mercado tornem-se inferiores aos preços contratados, a
+Administração poderá convocar a Contratada para negociação visando à adequação dos
+valores aos patamares de mercado, adotando-se as providências cabíveis previstas na Lei
+nº 14.133/2021 caso não haja êxito na composição.
+
+17
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+ocorrer primeiro, em conformidade com o art. 105 da Lei nº 14.133/2021, sem prejuízo da
+plena subsistência das obrigações de garantia técnica, assistência e substituição de bens
+estabelecidas no Termo de Referência.
+16.5 O Contrato será assinado preferencialmente por meio de assinatura digital (ou física,
+quando admitido pela Administração), sendo disponibilizado no sistema eletrônico da
+licitação e divulgado no Portal Nacional de Contratações Públicas (PNCP) no prazo de até
+20 (vinte) dias úteis, contados da sua assinatura, como condição indispensável para sua
+eficácia (art. 94, inciso I, da Lei nº 14.133/2021).
+16.6 Na hipótese de o convocado não assinar o Contrato no prazo e nas condições
+estabelecidas, fica facultado à Administração convocar os licitantes remanescentes, na
+ordem de classificação, para fazê-lo em igual prazo e nas condições propostas pelo licitante
+vencedor, observando-se, se for o caso, os procedimentos de negociação previstos no art.
+90, § 4º, da Lei nº 14.133/2021.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+18. EXTINÇÃO CONTRATUAL
+18.1 O Contrato poderá ser extinto antes de cumpridas as obrigações nele estipuladas, ou
+antes do prazo fixado, por ato unilateral e escrito da Administração, de forma consensual
+(por acordo entre as partes) ou por decisão judicial ou arbitral, nos termos e pelas causas
+previstas no art. 137 da Lei nº 14.133/2021, assegurados o contraditório e a ampla defesa.
+18.1.1 Na extinção, serão observados os deveres, os procedimentos e as consequências
+previstos nos arts. 138 e 139 da Lei nº 14.133/2021.
+18.1.2 A alteração social ou a modificação da finalidade ou da estrutura da Contratada não
+ensejará a extinção do Contrato se não restringir sua capacidade de concluir a entrega do
+objeto (art. 137, inciso III, da Lei nº 14.133/2021).
+18.1.3 Se a operação societária implicar sucessão ou mudança da pessoa jurídica
+Contratada, deverá ser formalizado termo aditivo para alteração subjetiva do Contrato,
+condicionada à manutenção das condições de habilitação, garantias e obrigações iniciais.
+18.2 A extinção unilateral ou consensual do Contrato, formalizada por Termo de Extinção,
+será precedida, sempre que possível, de:
+18.2.1 Balanço dos eventos contratuais já cumpridos ou parcialmente cumpridos;
+18.2.2 Relação dos pagamentos já efetuados e ainda devidos;
+18.2.3 Indenizações e multas eventualmente aplicáveis.
+18.3 A extinção do Contrato não configurará óbice para o reconhecimento do desequilíbrio
+econômico-financeiro, hipótese em que será concedida indenização por meio de termo
+indenizatório, desde que o pedido tenha sido formalmente apresentado durante a vigência
+do Contrato, nos termos do art. 131, caput e parágrafo único, da Lei nº 14.133/2021.
+19. DAS CONDIÇÕES DE ENTREGA
+19.1 O prazo de entrega será de até 30 (trinta) dias corridos, contados do recebimento da
+solicitação de despesa/ordem de fornecimento, observados os locais, dias e horários
+indicados pela secretaria requisitante conforme o respectivo lote e o Termo de Referência.
+19.2 A Contratada deverá entregar os bens de acordo com as quantidades, especificações
+técnicas, prazos e condições estabelecidos no Edital, no ETP, no Termo de Referência e na
+proposta final ajustada.
+19.3 Quando aplicável ao respectivo lote, os veículos e equipamentos deverão ser
+entregues em remessa única por solicitação de despesa, respeitando-se a divisão por
+adjudicatário.
+19.4 A Contratada será integralmente responsável pela adesivação/identificação visual dos
+veículos e equipamentos, conforme modelos fornecidos pela Administração (inclusive
+exigências de convênio/repasse, quando houver), devendo a aplicação ocorrer antes da
+entrega, sob pena de recusa do recebimento até a regularização, sem prejuízo das sanções
+cabíveis.
+19.5 Local e horário de referência para entrega (conforme destinação prevista no Termo de
+Referência): Secretaria Municipal de Agropecuária e Meio Ambiente, Rua Manoel Moreira
+Pena, nº 1510, Centro, Santa Terezinha de Itaipu/PR, nos horários de funcionamento (08h30
+às 11h30 e 13h30 às 16h00), ou outro endereço formalmente indicado pela secretaria
+requisitante.
+19.6 O descumprimento do prazo ou das condições de entrega ensejará notificação e
+abertura de processo sancionatório, nos termos da Lei nº 14.133/2021 e deste Edital,
+assegurados o contraditório e a ampla defesa.
+19.7 A inspeção e o acompanhamento da execução observarão as designações formais
+vigentes, conforme Portaria nº 797/2026:
+a) Gestor de Contratos: Rafael Garcia Neto (matrícula nº 5140/3);
+b) Fiscal Titular: Bruno Gustavo da Silva Barbosa (matrícula nº 3709/5);
+c) Fiscal Substituto: Luiz Carlos Formentini (matrícula nº 2822/3).
+19.8 O recebimento do objeto ocorrerá na forma do art. 140, inciso II, da Lei nº 14.133/2021:
+
+18
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+a) Provisório: no ato da entrega, mediante recibo, para conferência preliminar de
+quantidade e integridade;
+b) Definitivo: em até 05 (cinco) dias corridos após o recebimento provisório, mediante
+atesto de conformidade técnica com o Termo de Referência.
+19.9 Constatadas avarias, vícios ou desconformidades com as especificações técnicas ou
+com a adesivação exigida, o bem será recusado, devendo a Contratada providenciar a
+substituição ou regularização no prazo máximo de 10 (dez) dias corridos, sem ônus
+adicionais ao Município.
+19.10 Correrão por conta exclusiva da Contratada todas as despesas diretas e indiretas do
+fornecimento,
+incluindo
+frete,
+transporte,
+seguro,
+carga,
+descarga,
+emplacamento/documentação (quando aplicável), tributos, encargos trabalhistas,
+previdenciários e fiscais.
+19.11 O pagamento será efetuado após o recebimento definitivo e a apresentação do
+documento fiscal válido (acompanhado das certidões/comprovações exigidas no contrato e
+das regras de repasse aplicáveis), observadas as retenções tributárias legais na fonte e os
+prazos previstos no Termo de Referência e no instrumento contratual.
+20. CRITÉRIOS DE MEDIÇÃO E PAGAMENTO
+20.1 A medição dos veículos e equipamentos corresponderá às quantidades efetivamente
+entregues no local designado, inspecionadas, conferidas e formalmente atestadas pelo fiscal
+do contrato competente, observadas as designações formais vigentes da Portaria nº
+797/2026 para a Secretaria Municipal de Agropecuária e Meio Ambiente.
+20.2 A medição levará em conta a conformidade integral com as especificações técnicas do
+Termo de Referência, do ETP e da proposta ajustada, bem como a ausência de defeitos,
+avarias ou pendências de adesivação.
+20.3 Somente serão medidos e considerados para pagamento os bens em perfeitas
+condições de uso e de acordo com o solicitado. Os itens em desacordo serão recusados,
+devendo a Contratada providenciar a substituição ou regularização sem ônus para a
+Administração.
+20.4 O pagamento será efetuado em parcela única por entrega/lote integralmente concluído
+e recebido em definitivo, no prazo de até 30 (trinta) dias corridos, contados do atesto da
+Nota Fiscal/Fatura pelo fiscal do contrato e do cumprimento das exigências documentais
+aplicáveis.
+20.5 As Notas Fiscais/Faturas deverão ser emitidas em nome do MUNICÍPIO DE SANTA
+TEREZINHA DE ITAIPU, CNPJ 75.425.314/0001-35, indicando a secretaria requisitante e o
+número do instrumento de Repasse ITAIPU/CAIXA nº 4124053/2025. A emissão em
+desconformidade ensejará a devolução para correção, sem ônus ou mora para o Município.
+20.6 Todos os tributos incidentes sobre o fornecimento correrão por conta da Contratada. A
+Administração efetuará as retenções tributárias legais na fonte (inclusive Imposto de Renda,
+nos termos do Decreto Municipal nº 10.838, art. 2º, § 3º), devendo as empresas
+beneficiadas por isenção, não incidência ou alíquota zero informar expressamente o
+enquadramento legal no documento fiscal.
+21. DAS INFRAÇÕES E DAS SANÇÕES ADMINISTRATIVAS
+21.1 Comete infração administrativa, nos termos da Lei nº 14.133/2021 (art. 155), o licitante
+ou a Contratada que, com dolo ou culpa:
+21.1.1 Der causa à inexecução parcial do Contrato;
+21.1.2 Der causa à inexecução parcial do Contrato que cause grave dano à Administração,
+ao funcionamento dos serviços públicos ou ao interesse coletivo;
+21.1.3 Der causa à inexecução total do Contrato;
+21.1.4 Deixar de entregar a documentação exigida para o certame ou não entregar qualquer
+documento solicitado pela Pregoeira/Agente de Contratação ou comissão;
+
+19
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+21.1.5 Não mantiver a proposta, salvo em decorrência de fato superveniente devidamente
+justificado;
+21.1.6 Não celebrar o Contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+21.1.7 Ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo
+justificado;
+21.1.8 Apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução do Contrato;
+21.1.9 Fraudar a licitação ou praticar ato fraudulento na execução do Contrato;
+21.1.10 Comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+21.1.11 Praticar ato lesivo previsto no art. 5º da Lei nº 12.846/2013.
+21.2 Na ocorrência das infrações previstas no art. 155 da Lei nº 14.133/2021, poderão ser
+aplicadas, garantida a prévia defesa, as seguintes sanções (art. 156):
+21.2.1 Advertência, quando a Contratada der causa à inexecução parcial do Contrato,
+sempre que não se justificar a imposição de penalidade mais grave;
+21.2.2 Multa, moratória ou compensatória;
+21.2.3 Impedimento de licitar e contratar no âmbito da Administração Pública direta e
+indireta do Município de Santa Terezinha de Itaipu, pelo prazo máximo de 03 (três) anos;
+21.2.4 Declaração de inidoneidade para licitar ou contratar no âmbito da Administração
+Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 03 (três) anos
+e máximo de 06 (seis) anos.
+21.3 Na aplicação das sanções serão considerados a natureza e a gravidade da infração
+cometida, as peculiaridades do caso concreto, as circunstâncias agravantes ou atenuantes,
+os danos que dela provierem para a Administração e a implantação ou o aperfeiçoamento
+de programa de integridade, conforme normas e orientações dos órgãos de controle (art.
+156, § 1º, da Lei nº 14.133/2021).
+21.4 A sanção de multa poderá ser aplicada cumulativamente com as demais sanções
+previstas neste Edital (art. 156, § 7º, da Lei nº 14.133/2021).
+21.5 A multa compensatória pela inexecução total ou parcial observará o intervalo de 0,5%
+(cinco décimos por cento) a 30% (trinta por cento) do valor do Contrato ou da parcela
+inadimplida, nos termos do art. 156, § 3º, da Lei nº 14.133/2021, sem prejuízo da apuração
+de perdas e danos excedentes.
+21.6 Multa moratória: o atraso injustificado na entrega dos bens ou na regularização de não
+conformidades sujeitará a Contratada à multa diária de 0,5% (cinco décimos por cento)
+sobre o valor da parcela em atraso, limitada a 10% (dez por cento) do valor do Contrato/lote
+correspondente, podendo ser convertida em compensatória nos termos do art. 162,
+parágrafo único, da Lei nº 14.133/2021.
+21.6.1 A aplicação de multa moratória não obsta a extinção unilateral do Contrato nem a
+cumulação com as demais penalidades cabíveis.
+21.7 A aplicação de qualquer sanção será precedida de processo administrativo que
+assegure o contraditório e a ampla defesa, observando-se:
+21.7.1 Para a aplicação da sanção de multa, será facultada a defesa do interessado no
+prazo de 15 (quinze) dias úteis, contado da data de sua intimação (art. 157 da Lei nº
+14.133/2021);
+21.7.2 Para as sanções de impedimento de licitar e contratar e declaração de inidoneidade,
+instaurar-se-á processo de responsabilização a ser conduzido por comissão composta de 2
+(dois) ou mais servidores estáveis, assegurada a intimação e o prazo legal para defesa (art.
+158 da Lei nº 14.133/2021).
+21.8 A aplicação da sanção de declaração de inidoneidade é de competência exclusiva da
+autoridade máxima do órgão/entidade ou do Secretário Municipal competente (conforme
+regulamento municipal), nos termos do art. 156, § 6º, inciso II, da Lei nº 14.133/2021.
+
+20
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+22. DA ÉTICA, FRAUDE E DA CORRUPÇÃO
+22.1 Os licitantes e a futura Contratada deverão observar o mais alto padrão de ética,
+integridade e boa-fé, abstendo-se de praticar quaisquer atos lesivos à Administração Pública
+Municipal, nos termos da Lei Federal nº 12.846/2013 (Lei Anticorrupção) e da Lei Federal nº
+14.133/2021.
+22.2 A constatação ou apuração de práticas de fraude, corrupção, conluio/colusão, coerção,
+obstrução ou qualquer outro ato ilícito durante o certame ou na execução do Contrato
+sujeitará os responsáveis às sanções administrativas previstas neste Edital e nos arts. 155 e
+156 da Lei nº 14.133/2021, sem prejuízo das responsabilizações civil, penal e administrativa
+perante a Lei nº 12.846/2013, assegurados o contraditório e a ampla defesa.
+22.3 A Contratada obriga-se a permitir, facilitar e atender, nos prazos fixados, às diligências,
+fiscalizações e auditorias realizadas pela Administração Municipal, pelo Controle Interno,
+pelo TCE-PR, pelo TCU, pela CGU e, no que couber, pelos órgãos
+concedentes/repassadores vinculados ao Repasse ITAIPU/CAIXA nº 4124053/2025,
+disponibilizando documentos, registros contábeis e informações pertinentes ao certame e à
+execução contratual.
+23. DISPOSIÇÕES FINAIS
+23.1 Fica reservado ao Município de Santa Terezinha de Itaipu, Estado do Paraná, o direito
+de revogar ou anular a presente licitação, nos termos do art. 71 da Lei nº 14.133/2021, no
+todo ou em parte, sem que por esse fato caiba indenização ou compensação, observado o
+contraditório e a ampla defesa na forma da lei.
+23.2 É facultada à Pregoeira ou à Autoridade Superior, em qualquer fase da licitação, a
+promoção de diligência destinada a esclarecer ou complementar a instrução do processo,
+nos termos do art. 64 da Lei nº 14.133/2021, vedada a inclusão posterior de documento que
+devesse constar originariamente, ressalvadas as hipóteses legais de saneamento.
+23.3 As licitantes assumirão todos os custos de preparação e apresentação de suas
+propostas, não cabendo ao Município de Santa Terezinha de Itaipu qualquer
+responsabilidade por esses custos, independentemente da condução ou do resultado do
+certame.
+23.4 As licitantes são responsáveis pela fidelidade, veracidade e legitimidade das
+informações e dos documentos apresentados em qualquer fase da licitação e da execução
+contratual.
+23.5 Após a apresentação da proposta, não caberá desistência, salvo por motivo justo
+decorrente de fato superveniente e aceito pela Administração. A desistência injustificada
+sujeitará a licitante à abertura de processo administrativo sancionatório, nos termos da Lei nº
+14.133/2021 e deste Edital.
+23.6 Não havendo expediente ou ocorrendo fato superveniente que impeça a realização do
+certame na data marcada, a sessão será automaticamente transferida para o primeiro dia
+útil seguinte, no mesmo horário e endereço eletrônico, salvo comunicação diversa no
+sistema.
+23.7 Na contagem dos prazos estabelecidos neste Edital e seus anexos, excluir-se-á o dia
+do início e incluir-se-á o do vencimento, observando-se o art. 183 da Lei nº 14.133/2021. Os
+prazos só se iniciam e vencem em dias de expediente regular no Município de Santa
+Terezinha de Itaipu/PR.
+23.8 O desatendimento de exigências formais não essenciais não importará o afastamento
+da licitante, desde que seja possível o aproveitamento do ato e não haja comprometimento
+da isonomia, da vinculação ao instrumento convocatório ou do interesse público.
+23.9 Os casos omissos ou não previstos neste Edital serão decididos pela Autoridade
+Superior, mediante manifestação prévia da Pregoeira, da área técnica/requisitante (quando
+cabível) e da Assessoria Jurídica, com base na legislação vigente.
+
+21
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+23.10 A participação nesta licitação implica a plena aceitação de todos os termos deste
+Edital, do ETP, do Termo de Referência e dos demais anexos.
+23.11 Fica eleito o foro da Comarca de Foz do Iguaçu, Estado do Paraná, com renúncia
+expressa a qualquer outro, por mais privilegiado que seja, para dirimir quaisquer questões
+oriundas deste Edital e do Contrato dele decorrente.
+23.12 As normas disciplinadoras da licitação serão interpretadas em favor da ampliação da
+disputa entre os interessados, desde que não comprometam o interesse da Administração, o
+princípio da isonomia, a finalidade e a segurança da contratação.
+Santa Terezinha de Itaipu/PR, 28 de dezembro de 2026.
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+DIEGO LUCAS WELTER
+ORDENADOR DE DESPESAS
+DECRETO Nº. 012/2025
+(Assinado digitalmente)
+
+22
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO I – TERMO DE REFERÊNCIA
+
+Secretarias requisitantes: Secretaria Municipal de Agropecuária e Meio Ambiente.
+1.
+CÓD
+
+DOS QUANTITATIVOS E ESTIMATIVA DE VALOR:
+
+LOTE
+
+ITEM QTDE UN
+
+37584
+
+1
+
+1
+
+2
+
+37585
+
+2
+
+1
+
+1
+
+37586
+
+3
+
+1
+
+1
+
+DESCRIÇÃO DO PRODUTO/MATERIAL
+
+VALOR
+VALOR
+UNITÁRIO
+TOTAL (R$)
+(R$)
+
+Caminhão destinado à coleta seletiva: novo, zero
+quilômetro, capacidade de PBT de no mínimo 10.000 kg com
+sistema de ar-condicionado, Motor diesel de potência mínima
+160 cv com transmissão automática/automatizada ou
+manual. tipo furgão (baú), deverá possuir estrutura em perfil
+de aço com revestimento externo em alumínio frisado,
+assoalho metálico antiderrapante, duas portas traseiras,
+UN
+585.000,00 1.170.000,00
+para-choque móvel homologado, com plataforma para apoio
+dos coletores em estrutura metálica, com corrimão lateral e
+frontal na entrada do baú; iluminação interna do baú, câmera
+de ré acoplada e dois alçapões de ventilação no teto,
+medindo 500 x 600 mm cada. *As dimensões são:
+comprimento de 5.50 metros, altura livre de 2.30 metros e
+largura de 2,25 metros*
+CAMINHAO ¾ BASCULANTE: Caminhão basculante, novo,
+zero quilômetro, tração 4x2, com Peso Bruto Total (PBT)
+mínimo de 10.000 kg, equipado com motor diesel de no
+mínimo190 cv, 4 cilindros, câmbio manual sincronizado com,
+no mínimo, 6 marchas à frente e 1 à ré, direção hidráulica e
+freios pneumáticos. Cabine simples equipada com arUN
+636.666,66 636.666,66
+condicionado e vidros elétricos. Equipado com caçamba
+basculante metálica de, no mínimo, 6 m³, entre eixos
+compatíveis com o equipamento e pneus compatíveis com o
+PBT do veículo. Equipamento acompanhado de manual de
+operação e manutenção em português e garantia mínima
+conforme legislação vigente.
+AUTOMÓVEL DE PASSEIO, ELÉTRICO: Veículo zero km;
+Veículo de Passeio 100% Elétrico; Capacidade para 5
+pessoas (condutor + passageiros); Tipo de bateria: íon-lítio,
+LFP ou Similar; Autonomia mínima da bateria de 287 km
+(certificada pelo PBEV/INMETRO); Capacidade de 310 litros
+de porta-malas (sem expansão de bancos traseiros), Direção
+UN Elétrica; Retrovisores externos com regulagem elétrica; 157.593,33 157.593,33
+Carregador simples para tomada 127 ou 220 V padrão
+europeu (tipo 2, Imagem a seguir); Cabo de recarga de uso
+doméstico ou emergencial; Carregador portátil; Carregador
+tipo Wallbox, com potência mínima de 6 kw; Capacidade de
+recarga semirrápida em corrente alternada; Ar-condicionado;
+Airbags frontais e laterais; Cintos de segurança de três
+
+23
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+OBJETO: A presente licitação tem como objeto a seleção de propostas visando a
+AQUISIÇÃO DE VEÍCULOS E MAQUINÁRIO (02 CAMINHÕES BAÚ PARA COLETA
+SELETIVA, 01 VEÍCULO AUTOMOTOR 100% ELÉTRICO, 01 PÁ CARREGADEIRA, 01
+CAMINHÃO CAÇAMBA/BASCULANTE E 01 VEÍCULO UTILITÁRIO/PICAPE), NOVOS,
+ZERO QUILÔMETRO, COM PRIMEIRO EMPLACAMENTO/REGISTRO EM NOME DO
+MUNICÍPIO, QUANDO APLICÁVEL, EM ATENDIMENTO AO INSTRUMENTO DE
+REPASSE Nº 4124053/2025 (PROGRAMA ITAIPU MAIS QUE ENERGIA – CAIXA /
+ITAIPU BINACIONAL), conforme especificações e quantidades a seguir:
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+37587
+
+4
+
+1
+
+1
+
+37588
+
+5
+
+1
+
+1
+
+pontos para todos os passageiros; Freios ABS; Vidros
+elétricos nas 4 portas; Garantia da bateria de tração principal
+de no mínimo 3 anos ou 100.000km; Garantia geral do
+veículo de no mínimo 3 anos; Assistência técnica em um raio
+máximo de 200 km da sede do município de Santa Terezinha
+de Itaipu/PR e/ou de forma programada, garantir assistência
+(equipe técnica) para revisões periódicas dos veículos na
+região de atuação do município de Santa Terezinha de
+Itaipu/PR. Homologação pelo INMETRO para circulação em
+vias públicas no Brasil
+VEÍCULO TIPO PICAPE: Veículo automotor tipo picape,
+cabine dupla, novo, zero quilômetro, ano/modelo vigente ou
+superior, capacidade para 5 ocupantes, motor bicombustível
+(etanol/gasolina), cilindrada mínima de 1.300 cm³, potência
+mínima de 105 cv quando abastecido com etanol,
+transmissão automática do tipo CVT ou automática com, no
+mínimo, 6 velocidades, direção elétrica ou eletroassistida, arcondicionado, sistema de freios ABS com distribuição
+eletrônica de frenagem (EBD), controle eletrônico de
+estabilidade e tração, assistente de partida em rampa,
+mínimo de 4 airbags (frontais e laterais), rodas de no mínimo
+16 polegadas, vidros elétricos, travas elétricas, retrovisores
+UN externos com ajuste elétrico, volante com regulagem de 150.123,33 150.123,33
+altura, computador de bordo, central multimídia com tela
+sensível ao toque de, no mínimo, 7 polegadas, conectividade
+com Android Auto e Apple CarPlay ou tecnologia equivalente,
+sensor
+de
+estacionamento
+traseiro,
+sistema
+de
+monitoramento da pressão dos pneus, faróis em LED ou
+tecnologia superior, capacidade mínima de carga útil de 650
+kg, capacidade volumétrica mínima da caçamba de 840
+litros, tanque de combustível com capacidade mínima de 50
+litros, protetor de caçamba, capota marítima, ganchos para
+amarração de carga, protetor de cárter, garantia mínima de
+36 (trinta e seis) meses, conforme especificações do
+fabricante.
+PÁ CARREGADEIRA: Pá Carregadeira sobre rodas, nova,
+de fabricação nacional, equipada com motor diesel turbo de,
+no mínimo, 130 HP, 4 cilindros, tração 4x4, transmissão
+automática tipo Powershift ou equivalente, com no mínimo 4
+marchas à frente e 3 à ré. Peso operacional mínimo de
+12.000 kg. Cabine fechada certificada ROPS/FOPS,
+equipada com ar-condicionado, banco com suspensão e
+cinto de segurança. Sistema de direção hidráulica articulada.
+UN Freios de serviço hidráulicos nas quatro rodas e freio de 635.000,00 635.000,00
+estacionamento. Sistema
+hidráulico com vazão mínima de 170 L/min e pressão mínima
+de 245 bar. Caçamba frontal com capacidade mínima de 1,9
+m³, força de desagregação mínima de 10.000 kgf e altura de
+descarga mínima de 2.800 mm. Pneus 17,5/25 ou
+equivalente. Equipamento acompanhado de manual de
+operação e manutenção em português e garantia mínima
+conforme legislação vigente.
+VALOR TOTAL GLOBAL (R$): 2.749.383,32
+
+1.1 O fornecedor será inteiramente responsável pela adesivação dos veículos (caminhão
+Baú, caminhão basculante ¾, automóvel elétrico e veículo tipo picape) e do equipamento
+(Pá carregadeira). Os modelos dos adesivos serão disponibilizados para empresa
+vencedora do certame. A aplicação dos adesivos deverá ocorrer antes da entrega dos
+equipamentos. O não cumprimento desta exigência poderá acarretar a recusa do
+recebimento até a devida regularização, sem prejuízo das sanções administrativas cabíveis.
+
+24
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+1.2 Os veículos automotores objeto desta contratação (caminhões, automóvel elétrico e
+picape, conforme especificação de cada item/lote) deverão ser entregues zero quilômetro,
+registrados no RENAVE (quando aplicável ao fluxo do fabricante/concessionária) e com
+primeiro emplacamento e licenciamento em nome do Município de Santa Terezinha de Itaipu
+– PR, na condição de primeiro proprietário, sem ônus adicionais ao Município.
+1.2.1 A exigência de registro no RENAVE e primeiro emplacamento não se aplica à pá
+carregadeira (máquina/equipamento), cuja entrega deverá ser acompanhada de nota fiscal,
+manual técnico, certificado de garantia do fabricante e demais documentos de origem e
+conformidade previstos neste Termo de Referência.
+1.3 Para os itens/lotes de veículos automotores sujeitos a primeiro emplacamento, o
+fornecimento deverá observar as normas de trânsito e registro vigentes, admitindo-se
+fabricantes, concessionárias autorizadas ou fornecedores aptos a entregar o bem
+devidamente regularizado e emplacado em nome do Município, conforme as condições
+deste Termo de Referência e do Edital. Para a pá carregadeira, será exigida a comprovação
+de procedência lícita, especificações técnicas e garantia de fábrica, dispensado o
+emplacamento.
+1.4 O fornecedor deverá disponibilizar assistência técnica autorizada no território nacional,
+devidamente capacitada para realizar manutenções preventivas e corretivas nos
+equipamentos fornecidos. Os equipamentos deverão contar com garantia mínima de 12
+(doze) meses, a contar da data do recebimento definitivo, cobrindo defeitos de fabricação,
+materiais e funcionamento. Além disso, o fornecedor deverá assegurar a disponibilidade de
+peças de reposição pelo prazo mínimo de 5 (cinco) anos, contados a partir da entrega dos
+equipamentos, com o objetivo de garantir a plena manutenção e operação dos bens
+adquiridos.
+2. DO VALOR
+O valor máximo para a contratação de que trata o presente Edital é de R$ 2.749.383,32
+(Dois milhões, setecentos e quarenta e nove mil, trezentos e oitenta e três reais e
+trinta e dois centavos).
+3. DA COTAÇÃO DE PREÇOS:
+GRUPO 1. CAMINHÃO BAÚ PARA COLETA SELETIVA
+EMPRESA 1: VEGRANDE VEÍCULOS LTDA CNPJ: 45.526.079/0001-98
+EMPRESA 2: ICAVEL VEÍCULOS LTDA CNPJ: 84.938.430/0003-00
+EMPRESA 3: POSSOLI CAMINHÕES LTDA CNPJ: 04.640.295/0001-11
+A metodologia usada para formação de preços foi pesquisa junto a três empresas do
+ramo pertinente ao objeto, cujos orçamentos foram recolhidos pela Assessoria
+Especial para Captação de Recursos e Relações Institucionais e Secretaria de
+Administração.
+GRUPO 2. CAMINHÃO BASCULANTE 3/4
+EMPRESA 1: VEGRANDE VEÍCULOS LTDA CNPJ: 45.526.079/0001-98
+EMPRESA 2: ICAVEL VEÍCULOS LTDA CNPJ: 84.938.430/0003-00
+EMPRESA 3: POSSOLI CAMINHÕES LTDA CNPJ: 04.640.295/0001-11
+A metodologia usada para formação de preços foi pesquisa junto a três empresas do
+ramo pertinente ao objeto, cujos orçamentos foram recolhidos pela Assessoria
+Especial para Captação de Recursos e Relações Institucionais e Secretaria de
+Administração.
+GRUPO 3. AUTOMÓVEL DE PASSEIO ELÉTRICO
+
+25
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+EMPRESA 1: OPEN VEÍCULOS CNPJ: 04.675.147/0003-02
+
+GRUPO 4. VEÍCULO TIPO PICAPE
+EMPRESA 1: PARAGUAÇU CNPJ: 77.747.442/0001-20
+EMPRESA 2: DIVISA VEÍCULOS LTDA CNPJ: 03.866.211/0001-08
+EMPRESA 3: FIAT AUTO FOZ CNPJ: 77.307.650/0001-09
+A metodologia usada para formação de preços foi pesquisa junto a três empresas do
+ramo pertinente ao objeto, cujos orçamentos foram recolhidos pela Assessoria
+Especial para Captação de Recursos e Relações Institucionais e Secretaria de
+Administração.
+GRUPO 5. PÁ CARREGADEIRA
+EMPRESA 1: FORZA BR CNPJ: 13.305.170/0001-26
+EMPRESA 2: PESA CAT CNPJ 76.527.951/0005-09
+EMPRESA 3: JCB ENGEPEÇAS CNPJ: 05.063.653/0010-24
+A metodologia usada para formação de preços foi pesquisa junto a três empresas do
+ramo pertinente ao objeto, cujos orçamentos foram recolhidos pela Assessoria
+Especial para Captação de Recursos e Relações Institucionais e Secretaria de
+Administração.
+4. DOTAÇÕES ORÇAMENTÁRIAS
+17.07
+
+18.542.0014.1.630
+
+4.4.90.52
+
+11888
+
+17.07
+
+18.542.0014.1.630
+
+4.4.90.52
+
+11889
+
+Equipamentos e Material Permanente – Fonte
+2505 – Royalties Tratado de Itaipu SUPERAVIT
+Equipamentos e Material Permanente – Fonte
+988 – Itaipu – Inst. Repasse 4124053/2025 –
+Implantação U.V.R.O
+
+5. DA QUALIFICAÇÃO TÉCNICA:
+5.1 Conforme o Anexo II.
+6. JUSTIFICATIVA
+6.1 A aquisição de dois caminhões baú para coleta seletiva de resíduos orgânicos, um
+caminhão ¾ basculante, uma pá carregadeira, um automóvel de passeio 100% elétrico e um
+veículo tipo picape justifica-se pela necessidade de atender às demandas da Secretaria
+Municipal de Agricultura e Meio Ambiente, em consonância com os objetivos do Instrumento
+de Repasse nº 4124053/2025, celebrado no âmbito do Programa Itaipu Mais que Energia,
+entre a Caixa Econômica Federal, na qualidade de representante da Itaipu, e o Município de
+Santa Terezinha de Itaipu/PR. O investimento tem como finalidade fortalecer a estrutura
+operacional da Unidade de Valorização de Resíduos Orgânicos (UVRO), assegurando maior
+eficiência na coleta, no processamento e na destinação dos resíduos orgânicos. Atualmente,
+a UVRO dispõe de apenas um caminhão baú para atender às três rotas de coleta seletiva
+de resíduos orgânicos, o que limita a ampliação do serviço para outros bairros do município.
+A aquisição de mais dois caminhões permitirá ampliar a capacidade operacional, melhorar a
+
+26
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+EMPRESA 2: BYD DO GAMBATTO CNPJ: 58.914.686/0004-59
+EMPRESA 3: FANCAR WUHU LTDA CNPJ 64.899.118/0001-86
+A metodologia usada para formação de preços foi pesquisa junto a três empresas do
+ramo pertinente ao objeto, cujos orçamentos foram recolhidos pela Assessoria
+Especial para Captação de Recursos e Relações Institucionais e Secretaria de
+Administração.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+distribuição das rotas e expandir gradativamente o projeto de coleta seletiva. A aquisição de
+um caminhão ¾ basculante justifica-se pela ausência de veículo próprio da UVRO para o
+transporte e a entrega do composto orgânico aos agricultores familiares. A disponibilização
+desse veículo permitirá atender especialmente os produtores que fornecem alimentos à
+alimentação escolar e necessitam de maiores quantidades de composto para suas
+atividades, viabilizando a distribuição do material produzido pela unidade. Quanto à pá
+carregadeira, a UVRO conta atualmente com uma minicarregadeira, que já não atende
+plenamente à demanda operacional em razão do aumento do volume de resíduos
+processados. Um equipamento de maior porte e potência proporcionará melhores condições
+para a movimentação dos materiais, abastecimento e manejo das leiras de compostagem,
+otimizando as atividades realizadas no pátio. A aquisição do automóvel de passeio 100%
+elétrico justifica-se pela inexistência de veículo dessa categoria na frota municipal. Será o
+primeiro automóvel elétrico do Município, destinado aos deslocamentos da equipe para
+reuniões, eventos, atividades de educação ambiental, visitas técnicas e demais demandas
+administrativas e institucionais da Secretaria, contribuindo também para o incentivo à
+mobilidade sustentável e às energias renováveis. Por sua vez, a aquisição de uma picape é
+necessária para atender às atividades de campo da UVRO, considerando que o veículo
+anteriormente disponível foi cedido à Associação de Catadores. O novo veículo permitirá dar
+suporte às visitas técnicas, ao acompanhamento das rotas de coleta, às vistorias e ao
+transporte de servidores, ferramentas e materiais necessários à execução dos serviços.
+Dessa forma, a contratação representa um investimento necessário ao fortalecimento da
+infraestrutura e da capacidade operacional da Secretaria Municipal de Agricultura e Meio
+Ambiente, contribuindo para a ampliação da coleta seletiva, a melhoria do processamento
+dos resíduos orgânicos, a distribuição do composto aos agricultores familiares e o
+desenvolvimento das ações de sustentabilidade no município.
+7. FUNDAMENTAÇÃO DA CONTRATAÇÃO
+7.1 O presente processo licitatório tem como fundamentos legais a observância das
+seguintes legislações:
+a) Lei Federal nº 14.133/2021;
+b) Decreto Municipal nº 471/2023;
+c) Lei n.º 8.742/1993 e a Política Nacional de Assistência Social;
+d) Artigos 203, inc. II e VI e 227 da Constituição Federal;
+e) Artigo 179, da Lei Orgânica do Município de Santa Terezinha de Itaipu;
+f) Lei Complementar nº 123/2006, alterada pela Lei Complementar Federal nº 147/2014;
+g) Lei Municipal 2.068/2024 – ME e EPP;
+h) Lei Municipal 1.798/2019 – SUAS/STI.
+7.2 A aquisição de veículo automotor pode ser licitada por pregão, nos termos do art. 6º, inc.
+XIII e XLI e art. 28, inc. I, da Lei n.º 14.133/2021, pois se enquadra na descrição de bens
+comuns, aqueles cujos padrões de desempenho e qualidade podem ser objetivamente
+definidos por edital, por meio de especificações usuais do mercado.
+7.3 A contratação é necessária para garantir a continuidade e eficiência da coleta e gestão
+de resíduos orgânicos. A frota atual encontra-se desgastada, gerando altos custos de
+manutenção e comprometendo a regularidade do serviço. A aquisição permitirá reorganizar
+a frota, reduzir falhas operacionais e assegurar eficiência, sustentabilidade ambiental e
+melhor atendimento à população. As quantidades e especificações foram definidas com
+base em diagnóstico técnico, considerando as demandas reprimidas, o estado atual da frota
+e as metas de melhoria da infraestrutura municipal.
+8. DAS CONDIÇÕES DE ENTREGA
+
+27
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+8.1 O prazo de entrega será de até 30 (trinta) dias corridos, contados do recebimento da
+solicitação de despesa/ordem de fornecimento, observados os locais, dias e horários
+indicados pela secretaria requisitante conforme o respectivo lote e o Termo de Referência.
+8.2 A Contratada deverá entregar os bens de acordo com as quantidades, especificações
+técnicas, prazos e condições estabelecidos no Edital, no ETP, no Termo de Referência e na
+proposta final ajustada.
+8.3 Quando aplicável ao respectivo lote, os veículos e equipamentos deverão ser entregues
+em remessa única por solicitação de despesa, respeitando-se a divisão por adjudicatário.
+8.4 A Contratada será integralmente responsável pela adesivação/identificação visual dos
+veículos e equipamentos, conforme modelos fornecidos pela Administração (inclusive
+exigências de convênio/repasse, quando houver), devendo a aplicação ocorrer antes da
+entrega, sob pena de recusa do recebimento até a regularização, sem prejuízo das sanções
+cabíveis.
+8.5 Local e horário de referência para entrega (conforme destinação prevista no Termo de
+Referência): Secretaria Municipal de Agropecuária e Meio Ambiente, Rua Manoel Moreira
+Pena, nº 1510, Centro, Santa Terezinha de Itaipu/PR, nos horários de funcionamento (08h30
+às 11h30 e 13h30 às 16h00), ou outro endereço formalmente indicado pela secretaria
+requisitante.
+8.6 O descumprimento do prazo ou das condições de entrega ensejará notificação e
+abertura de processo sancionatório, nos termos da Lei nº 14.133/2021 e deste Edital,
+assegurados o contraditório e a ampla defesa.
+8.7 A inspeção e o acompanhamento da execução observarão as designações formais
+vigentes, conforme Portaria nº 797/2026:
+a) Gestor de Contratos: Rafael Garcia Neto (matrícula nº 5140/3);
+b) Fiscal Titular: Bruno Gustavo da Silva Barbosa (matrícula nº 3709/5);
+c) Fiscal Substituto: Luiz Carlos Formentini (matrícula nº 2822/3).
+8.8 O recebimento do objeto ocorrerá na forma do art. 140, inciso II, da Lei nº 14.133/2021:
+a) Provisório: no ato da entrega, mediante recibo, para conferência preliminar de
+quantidade e integridade;
+b) Definitivo: em até 05 (cinco) dias corridos após o recebimento provisório, mediante
+atesto de conformidade técnica com o Termo de Referência.
+8.9 Constatadas avarias, vícios ou desconformidades com as especificações técnicas ou
+com a adesivação exigida, o bem será recusado, devendo a Contratada providenciar a
+substituição ou regularização no prazo máximo de 10 (dez) dias corridos, sem ônus
+adicionais ao Município.
+8.10 Correrão por conta exclusiva da Contratada todas as despesas diretas e indiretas do
+fornecimento,
+incluindo
+frete,
+transporte,
+seguro,
+carga,
+descarga,
+emplacamento/documentação (quando aplicável), tributos, encargos trabalhistas,
+previdenciários e fiscais.
+8.11 O pagamento será efetuado após o recebimento definitivo e a apresentação do
+documento fiscal válido (acompanhado das certidões/comprovações exigidas no contrato e
+das regras de repasse aplicáveis), observadas as retenções tributárias legais na fonte e os
+prazos previstos no Termo de Referência e no instrumento contratual.
+9. DAS OBRIGAÇÕES
+Observam-se, no que couber, as diretrizes da Lei nº 14.133/2021 (especialmente os arts. 68
+a 70 quanto à manutenção das condições de habilitação previstas no Edital, e os arts. 92 e
+104 a 123 quanto à execução contratual).
+9.1 DAS OBRIGAÇÕES DO MUNICÍPIO
+
+28
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+a) Exigir o cumprimento de todas as obrigações assumidas pela Contratada, de acordo com
+as cláusulas contratuais, o Edital, o ETP, o Termo de Referência e os termos de sua
+proposta;
+b) Observar e fazer cumprir os prazos e condições estabelecidos no Termo de Referência e
+seus anexos;
+c) Rejeitar, no todo ou em parte, o objeto deste Termo de Referência executado ou entregue
+em desacordo com as especificações técnicas, com o ETP ou com o Contrato respectivo;
+d) Verificar, minuciosamente, nos prazos fixados, a conformidade do objeto com as
+especificações constantes do Termo de Referência e da proposta, para fins de aceitação,
+recebimento provisório e definitivo;
+e) Comunicar à Contratada, por escrito, sobre imperfeições, falhas, avarias ou
+irregularidades verificadas nos bens fornecidos, para que sejam substituídos ou
+regularizados, inclusive no âmbito da garantia técnica;
+f) Acompanhar e fiscalizar o cumprimento das obrigações da Contratada por meio dos
+gestores e fiscais designados nas portarias vigentes (Portaria nº 754/2025 para a Secretaria
+Municipal de Agropecuária e Meio Ambiente);
+g) Efetuar o pagamento à Contratada no valor correspondente ao fornecimento dos itens
+atestados, no prazo e forma estabelecidos no Termo de Referência, no Edital e nas regras
+do Repasse ITAIPU/CAIXA nº 4124053/2025;
+h) A Administração não responderá por quaisquer compromissos assumidos pela
+Contratada com terceiros, ainda que vinculados à execução do Contrato, bem como por
+qualquer dano causado a terceiros em decorrência de ato da Contratada, de seus
+empregados, prepostos ou subordinados.
+9.2 DAS OBRIGAÇÕES DA CONTRATADA
+a) Assumir os riscos e as despesas decorrentes da contratação, necessárias à boa e
+perfeita execução do Contrato;
+b) Possibilitar a fiscalização e auditoria pelo Contratante, pelo Controle Interno, pelos órgãos
+de controle (TCE-PR, TCU, CGU) e, no que
+couber, pelos órgãos
+concedentes/repassadores quanto à execução, controle e qualidade do objeto contratado;
+c) Comprovar e manter, durante toda a execução do Contrato, em compatibilidade com as
+obrigações assumidas, todas as condições de habilitação jurídica, fiscal, trabalhista,
+econômico-financeira e qualificação exigidas no Edital (incluindo declarações de
+regularidade e ausência de impedimentos legais);
+d) Emitir Nota Fiscal/Fatura em nome do Município de Santa Terezinha de Itaipu (CNPJ
+75.425.314/0001-35), contendo descrição do(s) item(ns) entregues, quantidades, valores,
+enquadramento tributário (quando aplicável) e a referência ao Repasse ITAIPU/CAIXA nº
+4124053/2025;
+e) Responsabilizar-se por todos os custos diretos e indiretos para o cumprimento da
+obrigação, incluindo mão de obra, seguros, encargos sociais, trabalhistas, previdenciários,
+fiscais, frete, carga, descarga, adesivação prévia e, exclusivamente para os veículos
+automotores aplicáveis, registro/emplacamento inicial;
+f) Manter, durante toda a execução do Contrato, em compatibilidade com as obrigações
+assumidas, todas as condições de habilitação e qualificação exigidas na licitação;
+g) Indicar preposto formal para representá-la durante a execução do Contrato;
+h) Executar diretamente o Contrato, sem transferência de responsabilidade ou
+subcontratações não autorizadas pelo Município;
+i) Prestar todos os esclarecimentos solicitados pelo Município de Santa Terezinha de Itaipu,
+atendendo de imediato às reclamações e exigências relativas à qualidade da execução;
+j) Comunicar por escrito ao Município de Santa Terezinha de Itaipu qualquer anormalidade
+de caráter urgente e prestar os esclarecimentos necessários;
+
+29
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+k) Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, de acordo
+com os arts. 12, 13 e 17 a 27 do Código de Defesa do Consumidor (Lei nº 8.078/1990) e
+com a garantia de fábrica;
+l) Garantir a qualidade e conformidade do objeto licitado (observando RENAVE e primeiro
+emplacamento apenas para os veículos automotores, sem exigência de emplacamento para
+a pá carregadeira), obrigando-se a substituir o bem entregue em desacordo com a proposta
+ou com o Termo de Referência;
+m) Atender prontamente a quaisquer exigências da Administração inerentes ao objeto da
+licitação e da execução contratual;
+n) Apresentar, juntamente com a Nota Fiscal/Fatura, os comprovantes de regularidade fiscal
+e trabalhista exigidos na contratação (fazendas federal, estadual e municipal, FGTS e
+débitos trabalhistas), observadas as retenções legais aplicáveis;
+o) Disponibilizar assistência técnica autorizada no território nacional, devidamente
+capacitada para manutenções preventivas e corretivas nos veículos e equipamentos
+fornecidos, assegurando garantia mínima de 12 (doze) meses, contados do recebimento
+definitivo, contra defeitos de fabricação, materiais e funcionamento, bem como
+disponibilidade de peças de reposição pelo prazo mínimo de 05 (cinco) anos, contados da
+entrega dos bens;
+p) Responsabilizar-se integralmente pela adesivação dos veículos (caminhão baú, caminhão
+basculante 3/4, automóvel elétrico e veículo tipo picape) e do equipamento (pá
+carregadeira), conforme modelos fornecidos pela Administração, realizando a aplicação
+antes da entrega, sob pena de recusa do recebimento até a devida regularização, sem
+prejuízo das sanções administrativas cabíveis.
+10. DA GARANTIA
+10.1 Considerando a natureza do objeto, o regime de fornecimento e as condições de
+pagamento previstas neste Termo de Referência, não será exigida garantia de proposta (art.
+58 da Lei nº 14.133/2021) para participação no certame, tampouco garantia de execução
+contratual (arts. 96 e 98 da Lei nº 14.133/2021) para a celebração do Contrato.
+10.2 A dispensa prevista no subitem anterior refere-se exclusivamente às garantias
+econômico-financeiras/contratuais e não afasta nem restringe a garantia técnica/de fábrica
+mínima de 12 (doze) meses (contados do recebimento definitivo), a disponibilidade de peças
+de reposição pelo prazo mínimo de 05 (cinco) anos, a rede de assistência técnica autorizada
+nem as responsabilidades legais pelos vícios do produto (Código de Defesa do Consumidor
+e Seção 9.2 deste Termo de Referência).
+11. DA AMOSTRA
+11.1 Em razão da natureza do objeto (aquisição de veículos automotores e
+equipamento/máquina), não serão exigidas amostras físicas durante a fase de julgamento
+das propostas deste Pregão Eletrônico, nos termos do art. 17, § 3º, e do art. 41, inciso II, da
+Lei nº 14.133/2021.
+11.2 A dispensa de amostra não afasta a obrigatoriedade de apresentação de catálogos,
+fichas técnicas, manuais ou documentos comprobatórios quando solicitados para aferição
+de conformidade, nem dispensa a inspeção técnica no ato da entrega e a observância dos
+modelos/padrões de adesivação definidos pela Administração.
+12. DO GESTOR E DO FISCAL CONTRATUAL
+12.1 Designar o servidor Rafael Garcia Neto, matrícula n°. 5140/3, como Gestor de
+Contratos, e os servidores Bruno Gustavo da Silva Barbosa, matrícula n°. 3709/5, como
+Fiscal Titular, e Luiz Carlos Formentini, matrícula 2822/3, como Fiscal Substituto na
+ausência daquele, para acompanhar e fiscalizar a execução do objeto dos contratos
+
+30
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+vinculados ao Secretaria Municipal de Agropecuária e Meio Ambiente, nos quais o
+Município de Santa Terezinha de Itaipu configure como Contratante.
+12.2 As responsabilidades e atribuições do Gestor e dos Fiscais de Contratos seguirão o
+disposto no Art. 117 da Lei Federal nº 14.133/2021, bem como nas regulamentações
+específicas do Município.
+12.3 A execução do objeto deverá ser acompanhada e fiscalizada pelo(s) fiscal(is) do
+contrato, ou pelos respectivos substitutos.
+12.4 O fiscal do contrato acompanhará a execução, para que sejam cumpridas todas as
+condições estabelecidas, de modo a assegurar os melhores resultados para a
+Administração.
+12.5 O fiscal do contrato anotará no histórico de gerenciamento, todas as ocorrências
+relacionadas à execução do objeto, com a descrição do que for necessário para a
+regularização das faltas ou dos defeitos observados.
+12.6 Identificada qualquer inexatidão ou irregularidade, o fiscal do contrato emitirá
+notificações para a correção da execução, determinando prazo para a correção.
+12.7 O fiscal do contrato informará ao gestor do contrato, em tempo hábil, a situação que
+demandar decisão ou adoção de medidas que ultrapassem sua competência, para que
+adote as medidas necessárias e saneadoras, se for o caso.
+12.8 No caso de ocorrências que possam inviabilizar a execução do objeto nas datas
+aprazadas, o fiscal do contrato comunicará o fato imediatamente ao gestor de contrato.
+12.9 O fiscal de contrato comunicará ao gestor do contrato, em tempo hábil, o término da
+vigência sobre sua responsabilidade, com vistas à tempestiva renovação ou à prorrogação,
+se for o caso.
+12.10 O fiscal do contrato verificará a manutenção das condições de habilitação da
+Detentora, acompanhará o empenho, o pagamento, as garantias, as glosas e a formalização
+de apostilamento e termos aditivos, quando for o caso, solicitando quaisquer documentos
+comprobatórios pertinentes, caso necessário.
+12.11 Caso ocorra descumprimento das obrigações, o fiscal do contrato atuará
+tempestivamente na solução do problema, reportando ao gestor do contrato para que tome
+as providências cabíveis, quando ultrapassar a sua competência.
+Santa Terezinha de Itaipu/PR, 28 de dezembro de 2026.
+
+DIEGO LUCAS WELTER
+ORDENADOR DE DESPESAS
+DECRETO Nº. 012/2025
+(Assinado digitalmente)
+
+31
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+1. PARA COMPROVAÇÃO DA HABILITAÇÃO JURÍDICA:
+1.1 Em se tratando de sociedade empresária: ato constitutivo, estatuto ou contrato social em
+vigor e suas alterações (ou contrato social consolidado), devidamente registrado na Junta
+Comercial competente;
+1.2 Em se tratando de sociedade por ações: os documentos referidos no item 1.1 deverão
+estar acompanhados da prova de eleição e posse de seus atuais administradores;
+1.3 Em se tratando de sociedade simples: inscrição do ato constitutivo no Registro Civil de
+Pessoas Jurídicas, acompanhada de prova da diretoria em exercício;
+1.4 No caso de Microempreendedor Individual (MEI): Certificado da Condição de
+Microempreendedor Individual (CCMEI), cuja aceitação fica condicionada à verificação da
+sua validade no portal oficial do Governo Federal;
+1.5 Em se tratando de empresa ou sociedade estrangeira em funcionamento no País:
+decreto de autorização;
+1.6 Declaração unificada para regular habilitação, na forma do Anexo V.
+Os documentos exigidos nas alíneas 1.1, 1.2 e 1.3 deste item poderão ser substituídos pela
+Certidão Simplificada da Junta Comercial, ou fotocópias dos extratos da Junta Comercial,
+devidamente publicados no Diário Oficial, indicando e relacionando os representantes
+legais e a composição acionária da empresa.
+1. 2. PARA COMPROVAÇÃO DA REGULARIDADE FISCAL E TRABALHISTA:
+2.1 Prova de inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ).
+2.2 Prova de inscrição no cadastro de contribuintes estadual ou municipal, relativo ao
+domicílio ou sede do licitante, pertinente ao seu ramo de atividade e compatível com o
+objeto contratual.
+2.3 Prova de regularidade para com a Fazenda Federal, mediante apresentação de Certidão
+de Quitação de Tributos e Contribuições Federais, expedida pela Secretaria da Receita
+Federal e Certidão Quanto à Dívida Ativa da União, expedida pela Procuradoria Geral da
+Fazenda Nacional, do domicílio ou sede da proponente ou outra equivalente na forma da lei.
+2.4 Prova de regularidade para com a Fazenda Estadual, mediante apresentação de
+Certidão Negativa de Tributos Estaduais, expedida pela Secretaria de Estado da Fazenda,
+do domicílio ou sede da proponente ou outra equivalente na forma da lei.
+2.5 Prova de regularidade para com a Fazenda Municipal, mediante a apresentação de
+Certidão Negativa de Débitos Municipais, expedida pela Secretaria Municipal da Fazenda,
+do domicílio ou sede da proponente ou outra equivalente na forma da lei.
+2.6 Prova de regularidade relativa ao Fundo de Garantia por Tempo de Serviço (FGTS),
+demonstrando situação regular no cumprimento dos encargos sociais instituídos por lei,
+consiste na apresentação de CRS (Certidão de Regularidade de Situação) do FGTS.
+2.7 Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a
+apresentação de certidão negativa, nos termos do Título VII – A da Consolidação das Leis
+do Trabalho, aprovada pelo Decreto – Lei nº 5.452/1943.
+Os documentos de regularidade fiscal das empresas, enquadradas com o benefício da Lei
+complementar 123/2006 e suas alterações, que estiverem com o prazo de vigência
+expirado, poderão ser diligenciados em sessão pelo pregoeiro.
+3. PARA COMPROVAÇÃO DA QUALIFICAÇÃO TÉCNICA:
+3.1 COMPROVAÇÃO DE APTIDÃO DA PROPONENTE: Apresentação de atestado(s)
+fornecido(s) por pessoas jurídicas de direito público ou privado, que comprovem o
+desempenho de atividades pertinentes e compatíveis com o objeto da presente licitação,
+devidamente assinados e identificados.
+
+32
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+ANEXO II – DOCUMENTOS EXIGIDOS PARA HABILITAÇÃO
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+3.2 CATÁLOGO E ESPECIFICAÇÕES TÉCNICAS: O licitante deverá apresentar,
+juntamente com a proposta readequada/documentação exigida no Edital (conforme o rito do
+sistema eletrônico), catálogo técnico do bem (folder, prospecto, manual ou memorial
+descritivo), contendo identificação de marca, modelo, imagens ilustrativas e especificações
+técnicas detalhadas do item ofertado.
+3.2.1 A apresentação do catálogo destina-se à comprovação objetiva do atendimento às
+especificações técnicas mínimas estabelecidas no Termo de Referência (Anexo I) e no ETP.
+3.2.2 Caso o catálogo esteja em língua estrangeira, deverá ser acompanhado de tradução
+livre/simples, respondendo o licitante pela fidelidade e exatidão das informações.
+3.2.3 A Administração poderá, durante a fase de julgamento, realizar diligências (art. 64 da
+Lei nº 14.133/2021) para confirmar as informações constantes do catálogo junto a fontes
+oficiais dos fabricantes, inclusive para saneamento de falhas formais ou complementação de
+dados preexistentes.
+3.2.4 A desconformidade técnica insanável constatada no catálogo (características inferiores
+às exigidas) ou a ausência injustificada após eventual diligência/convocação implicará a
+desclassificação da proposta para o respectivo item/lote, conforme o critério de julgamento
+do Edital.
+3.3 COMPROVAÇÃO DE PROCEDÊNCIA, RENAVE E EMPLACAMENTO (VEÍCULOS
+AUTOMOTORES): Para os itens/lotes de veículos automotores sujeitos a registro de
+trânsito, a licitante deverá comprovar condição de fabricante, concessionária autorizada ou
+fornecedor apto a entregar o bem zero quilômetro devidamente regularizado, observandose, quando aplicável ao fluxo legal do veículo, a comprovação de vínculo/autorização de
+comercialização.
+3.3.1 Os veículos automotores (caminhões, automóvel elétrico e picape, conforme
+especificação do lote) deverão ser entregues registrados no RENAVE (quando aplicável) e
+com primeiro emplacamento e licenciamento em nome do Município de Santa Terezinha de
+Itaipu – PR, como primeiro proprietário. A exigência de RENAVE e primeiro emplacamento
+não se aplica à pá carregadeira, cuja comprovação dar-se-á por nota fiscal, documentação
+de origem, manuais e garantia de fábrica.
+A administração reserva-se o direito de realizar diligências, a qualquer momento, com o
+objetivo de verificar se o(s) atestado(s) é (são) adequado(s) e atendem às exigências
+contidas neste Termo de Referência, podendo exigir apresentação de documentação
+complementar referente à aquisição do objeto relativo aos atestados apresentados.
+4. PARA COMPROVAÇÃO DA APTIDÃO ECONÔMICO-FINANCEIRA:
+4.1 Qualificação econômico-financeira dos 02 (dois) últimos exercícios sociais, mediante a
+apresentação dos seguintes documentos, na conformidade da Norma Brasileira de
+Contabilidade ITG 2.000, devidamente registrados na Junta Comercial:
+4.1.1 Balanço patrimonial;
+4.1.2 Demonstrações contábeis;
+4.1.3 Termo de abertura do livro diário;
+4.1.4 Termo de encerramento do livro diário.
+4.1.5 Escrituração Contábil Digital (ECD)
+4.2 Os documentos solicitados no disposto 4.1, serão isentos para os Microempreendedores
+Individuais, sendo que estes deverão apresentar declaração de MEI junto a documentação
+de habilitação.
+4.3 Balanço Patrimonial das Sociedades Anônimas ou por Ações deverá ser publicado
+conforme legislação vigente;
+4.4 A qualificação econômico-financeira das empresas recém-constituídas que não
+disponham do primeiro balanço patrimonial poderão apresentar o balanço de abertura e os
+balanços mensais para que sua situação financeira seja avaliada.
+4.4.1 As empresas qualificadas no subitem anterior deverão apresentar termo de abertura
+da empresa registrada em cartório ou na junta comercial.
+
+33
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+5. DOCUMENTOS COMPLEMENTARES EXIGIDOS EM RAZÃO DO OBJETO LICITADO:
+5.1 Poderão ser exigidos documentos complementares.
+5.2 Após a entrega dos documentos para habilitação, não será permitida a substituição ou a
+apresentação de novos documentos, salvo em sede de diligência, para:
+I- Complementação de informações acerca dos documentos já apresentados pelos licitantes
+e desde que necessária para apurar fatos existentes à época da abertura do certame;
+II- Atualização de documentos cuja validade tenha expirado após a data de recebimento das
+propostas.
+5.3 Na análise dos documentos de habilitação, o Pregoeiro poderá sanar erros ou falhas que
+não alterem a substância dos documentos e sua validade jurídica, mediante despacho
+fundamentado registrado e acessível a todos, atribuindo-lhes eficácia para fins de
+habilitação e classificação.
+
+34
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+4.5 No caso de a pessoa jurídica ter sido constituída há menos de 2 (dois) anos, os
+documentos solicitados no disposto 4.1, limitar-se-ão ao último exercício.
+4.6 Certidão negativa dos cartórios de registros de falências, expedida pelo cartório
+distribuidor do local da sede da proponente, há menos de 90 (noventa) dias da data de
+abertura da sessão.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO III – CONTRATO
+Contrato de [FORNECIMENTO] nº _____/2026
+Pregão Eletrônico nº xx/2026
+
+Aos ___ dias do mês de ______ de 2025, na sala de licitações do Município de Santa
+Terezinha de Itaipu, localizada na xxxxxxxxxx, de acordo com a Lei Federal nº 14.133/2021,
+xxxxxxx e em face da classificação das propostas apresentadas no PREGÃO
+ELETRÔNICO Nº «Número Licitação»/«Ano Licitação», com abertura em XX de XXXX de
+«Ano Licitação» e homologação em XX de XXXX de «Ano-Licitação».
+CONTRATANTE: O MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU, pessoa jurídica de
+direito público interno, inscrita no CNPJ nº. 75.425.314/00001-35, com sede na Rua João
+XXIII, 144, nesta cidade de Santa Terezinha de Itaipu - Paraná, neste ato representado por
+seu Ordenador de Despesas, XXXXXXX, portador da Cédula de Identidade RG no XXXXX
+SSP-PR, inscrito no CPF sob o n° XXXXXXXX, considerando o julgamento da licitação
+modalidade Pregão nº XX/2026, resolve celebrar o presente Termo de Contrato com a
+empresa indicada e qualificada neste CONTRATO, de acordo com a classificação por ela
+alcançada e nas quantidades cotadas, atendendo as condições previstas no edital,
+obedecendo ao que dispõe Lei Federal nº 14.133, de 01 de abril de 2021, da Lei
+Complementar nº 123, de 14 de dezembro de 2006, alterada pela Lei Complementar Federal
+nº 147, de 07 de agosto de 2014.
+CONTRATADA: A empresa XXX, pessoa jurídica de direito privado, inscrita no CNPJ sob o
+nº. XXX Inscrição Estadual nº. XXX e inscrição municipal nº XXX. com sede à XXX, Nº XXX,
+Fone: XXX, e-mail: XXX, bairro XXX, na cidade de XXX, estado do XXX, CEP. XXX,
+representada neste ato por Sr. XXX, Sócio Administrador, portador da Carteira de
+Identificação Nacional/CPF nº, residente e domiciliado a Rua XXX, nº XXX, bairro XXX, na
+cidade de XXX, estado do XXX.
+CLÁUSULA PRIMEIRA - DO OBJETO:
+1. Este Contrato tem por objetivo a INSERIR OBJETO.
+1.1 Fazem parte integrante deste Contrato como se nele estivesse transcrito, as condições e
+exigências de contratação estabelecidas no Termo de Referência, no Edital da modalidade
+Pregão nº XX/2026 seus anexos e a proposta apresentada pela empresa datada de
+____/____/____.
+CLÁUSULA SEGUNDA - DOS PREÇOS:
+2.1 O valor total da contratação é de R$ xxx,00 (VALOR POR EXTENSO).
+2.2 No valor acima estão incluídas todas as despesas ordinárias diretas e indiretas
+decorrentes da execução do objeto, inclusive tributos e/ou impostos, encargos sociais,
+trabalhistas, previdenciários, fiscais e comerciais incidentes, taxa de administração, frete,
+seguro e outros necessários ao cumprimento integral do objeto da contratação.
+CLÁUSULA TERCEIRA - DAS CONDIÇÕES DE PAGAMENTO:
+3.1 O pagamento será efetuado à empresa detentora EM ATÉ 30 (TRINTA) DIAS APÓS A
+ENTREGA DO OBJETO LICITADO, mediante apresentação da Nota Fiscal devidamente
+
+35
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Vigência será de XX (XXXX) meses
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+atestada pelo setor competente e fiscal de Contrato. Sendo efetuada a retenção de tributos
+e contribuições sobre o pagamento a ser realizado conforme determina a legislação vigente.
+As regras para recebimento definitivo seguem as condições mencionadas na cláusula 5°
+desse Contrato.
+3.2 Conforme determina a IN 1234/2012, alterada pela IN 2145/2023, a Administração
+municipal fará as retenções do IR de acordo com a legislação vigente e/ou exigirá a
+comprovação dos recolhimentos exigidos em lei.
+3.3 As empresas amparadas por isenção, não incidência ou alíquota zero devem informar
+essa condição no documento fiscal, inclusive o enquadramento legal, sob pena, de se não o
+fizerem, sujeitarem-se a retenção do IR, Instrução Normativa RFB nº 1234, de 11 de janeiro
+de 2012.
+3.4 Todos os tributos de qualquer espécie que venham a ser devidos em decorrência deste
+Contrato ocorrerão por conta da CONTRATADA.
+3.5 Em hipótese alguma será feito o pagamento antecipado.
+3.6 O MUNICÍPIO poderá descontar do pagamento, importâncias que, a qualquer título, lhes
+sejam devidas pela CONTRATADA.
+3.7 No caso de a execução do objeto desta licitação não estar de acordo com as
+especificações e demais exigências fixadas neste Contrato, o MUNICÍPIO fica desde já
+autorizada a reter o pagamento em sua integralidade, até que sejam processadas as
+alterações e retificações determinadas, aplicando-se à CONTRATADA as multas previstas.
+3.8 O faturamento do objeto, ou seja, as Notas Fiscais destinadas a Secretaria Municipal de
+Assistência Social deverão ser emitidas em nome de PREFEITURA MUNICIPAL DE
+SANTA TEREZINHA DE ITAIPU, constando o CNPJ sob nº 75.425.314/0001-35. O
+descumprimento desta exigência implicará na devolução das notas fiscais, devendo ser
+reemitidas, desonerando a Prefeitura em caso de atraso no pagamento.
+3.9 Sendo que referida nota fiscal deverá vir acompanhado dos seguintes documentos:
+a) Certificado de Regularidade do FGTS-CRF;
+b) Certidão negativa Federal;
+c) Certidão negativa Municipal;
+d) Certidão negativa Estadual.
+3.10 Os pagamentos serão realizados em moeda corrente nacional, a ser creditado em
+conta corrente da Detentora ou, por meio de ordem bancária, em favor de qualquer
+instituição bancária indicada na Nota Fiscal, devendo para isso ficar explícito o nome do
+banco, agência, localidade e número da conta corrente em que deverá ser efetivado o
+crédito.
+3.11 Caso a CONTRATADA seja optante pelo Sistema Integrado de Pagamento de
+Impostos e Contribuições das Microempresas e Empresas de Pequeno Porte – SIMPLES,
+deverá apresentar, juntamente com a Nota Fiscal, a devida comprovação, a fim de evitar a
+retenção na fonte dos tributos e contribuições, de acordo com a Lei Complementar nº. 123,
+de 14 de dezembro de 2006.
+3.12 Havendo erro na Nota Fiscal ou circunstância que impeça a liquidação da despesa,
+aquela será devolvida à CONTRATADA, e o pagamento ficará pendente até que a mesma
+providencie as medidas saneadoras. Nesta hipótese, o prazo para pagamento iniciar-se-á
+após a regularização da situação ou reapresentação do documento fiscal não acarretando
+qualquer ônus para o Município de Santa Terezinha de Itaipu, Paraná.
+3.13 As despesas decorrentes desta contratação correrão por conta da(s) dotação(ões)
+orçamentária(s) consignada(s) no orçamento vigente, vinculadas ao Repasse
+ITAIPU/CAIXA nº 4124053/2025:
+17.07
+
+18.542.0014.1.630
+
+4.4.90.52
+
+11888
+
+17.07
+
+18.542.0014.1.630
+
+4.4.90.52
+
+11889
+
+Equipamentos e Material Permanente – Fonte
+2505 – Royalties Tratado de Itaipu - SUPERAVIT
+Equipamentos e Material Permanente – Fonte 988
+– Itaipu – Inst. Repasse 4124053/2025 –
+Implantação U.V.R.O
+
+36
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+CLÁUSULA QUINTA - COMPROMISSO DO FORNECEDOR
+5.1 O prazo de entrega será de até 30 (trinta) dias corridos, contados do recebimento da
+solicitação de despesa/ordem de fornecimento, observados os locais, dias e horários
+indicados pela secretaria requisitante conforme o respectivo lote e o Termo de Referência.
+5.2 A Contratada deverá entregar os bens de acordo com as quantidades, especificações
+técnicas, prazos e condições estabelecidos no Edital, no ETP, no Termo de Referência e na
+proposta final ajustada.
+5.3 Quando aplicável ao respectivo lote, os veículos e equipamentos deverão ser entregues
+em remessa única por solicitação de despesa, respeitando-se a divisão por adjudicatário.
+5.4 A Contratada será integralmente responsável pela adesivação/identificação visual dos
+veículos e equipamentos, conforme modelos fornecidos pela Administração (inclusive
+exigências de convênio/repasse, quando houver), devendo a aplicação ocorrer antes da
+entrega, sob pena de recusa do recebimento até a regularização, sem prejuízo das sanções
+cabíveis.
+5.5 Local e horário de referência para entrega (conforme destinação prevista no Termo de
+Referência): Secretaria Municipal de Agropecuária e Meio Ambiente, Rua Manoel Moreira
+Pena, nº 1510, Centro, Santa Terezinha de Itaipu/PR, nos horários de funcionamento (08h30
+às 11h30 e 13h30 às 16h00), ou outro endereço formalmente indicado pela secretaria
+requisitante.
+5.6 O descumprimento do prazo ou das condições de entrega ensejará notificação e
+abertura de processo sancionatório, nos termos da Lei nº 14.133/2021 e deste Edital,
+assegurados o contraditório e a ampla defesa.
+5.7 A inspeção e o acompanhamento da execução observarão as designações formais
+vigentes, conforme Portaria nº 797/2026:
+a) Gestor de Contratos: Rafael Garcia Neto (matrícula nº 5140/3);
+b) Fiscal Titular: Bruno Gustavo da Silva Barbosa (matrícula nº 3709/5);
+c) Fiscal Substituto: Luiz Carlos Formentini (matrícula nº 2822/3).
+5.8 O recebimento do objeto ocorrerá na forma do art. 140, inciso II, da Lei nº 14.133/2021:
+a) Provisório: no ato da entrega, mediante recibo, para conferência preliminar de
+quantidade e integridade;
+b) Definitivo: em até 05 (cinco) dias corridos após o recebimento provisório, mediante
+atesto de conformidade técnica com o Termo de Referência.
+5.9 Constatadas avarias, vícios ou desconformidades com as especificações técnicas ou
+com a adesivação exigida, o bem será recusado, devendo a Contratada providenciar a
+substituição ou regularização no prazo máximo de 10 (dez) dias corridos, sem ônus
+adicionais ao Município.
+5.10 Correrão por conta exclusiva da Contratada todas as despesas diretas e indiretas do
+fornecimento,
+incluindo
+frete,
+transporte,
+seguro,
+carga,
+descarga,
+emplacamento/documentação (quando aplicável), tributos, encargos trabalhistas,
+previdenciários e fiscais.
+5.11 O pagamento será efetuado após o recebimento definitivo e a apresentação do
+documento fiscal válido (acompanhado das certidões/comprovações exigidas no contrato e
+das regras de repasse aplicáveis), observadas as retenções tributárias legais na fonte e os
+prazos previstos no Termo de Referência e no instrumento contratual.
+
+37
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+CLÁUSULA QUARTA - VIGÊNCIA
+4.1. Este Contrato, documento vinculante para o Contratado, terá a vigência de 06 (SEIS)
+MESES, contados a partir da sua publicação, podendo este prazo ser prorrogado uma vez,
+por igual período, desde que demonstrada a vantajosidade.
+4.2. No ato de prorrogação da vigência do Contrato poderá haver a renovação dos
+quantitativos registrados, até o limite do quantitativo original.
+4.3. O ato de prorrogação da vigência do Contrato deverá indicar expressamente o prazo de
+prorrogação e o quantitativo renovado.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+CLÁUSULA SEXTA - DA REVISÃO E ATUALIZAÇÃO DOS PREÇOS:
+6.1 Conforme Cláusula 18ª do Edital de Pregão XX/2026.
+
+CLÁUSULA OITAVA – OBRIGAÇÕES DO CONTRATANTE
+a) Exigir o cumprimento de todas as obrigações assumidas pela Contratada, de acordo com
+as cláusulas contratuais, o Edital, o ETP, o Termo de Referência e os termos de sua
+proposta;
+b) Observar e fazer cumprir os prazos e condições estabelecidos no Termo de Referência e
+seus anexos;
+c) Rejeitar, no todo ou em parte, o objeto deste Termo de Referência executado ou entregue
+em desacordo com as especificações técnicas, com o ETP ou com o Contrato respectivo;
+d) Verificar, minuciosamente, nos prazos fixados, a conformidade do objeto com as
+especificações constantes do Termo de Referência e da proposta, para fins de aceitação,
+recebimento provisório e definitivo;
+e) Comunicar à Contratada, por escrito, sobre imperfeições, falhas, avarias ou
+irregularidades verificadas nos bens fornecidos, para que sejam substituídos ou
+regularizados, inclusive no âmbito da garantia técnica;
+f) Acompanhar e fiscalizar o cumprimento das obrigações da Contratada por meio dos
+gestores e fiscais designados nas portarias vigentes (Portaria nº 754/2025 para a Secretaria
+Municipal de Agropecuária e Meio Ambiente);
+g) Efetuar o pagamento à Contratada no valor correspondente ao fornecimento dos itens
+atestados, no prazo e forma estabelecidos no Termo de Referência, no Edital e nas regras
+do Repasse ITAIPU/CAIXA nº 4124053/2025;
+h) A Administração não responderá por quaisquer compromissos assumidos pela
+Contratada com terceiros, ainda que vinculados à execução do Contrato, bem como por
+qualquer dano causado a terceiros em decorrência de ato da Contratada, de seus
+empregados, prepostos ou subordinados.
+CLÁUSULA NONA - OBRIGAÇÕES DO CONTRATADO
+a) Assumir os riscos e as despesas decorrentes da contratação, necessárias à boa e
+perfeita execução do Contrato;
+b) Possibilitar a fiscalização e auditoria pelo Contratante, pelo Controle Interno, pelos órgãos
+de controle (TCE-PR, TCU, CGU) e, no que
+couber, pelos órgãos
+concedentes/repassadores quanto à execução, controle e qualidade do objeto contratado;
+c) Comprovar e manter, durante toda a execução do Contrato, em compatibilidade com as
+obrigações assumidas, todas as condições de habilitação jurídica, fiscal, trabalhista,
+econômico-financeira e qualificação exigidas no Edital (incluindo declarações de
+regularidade e ausência de impedimentos legais);
+d) Emitir Nota Fiscal/Fatura em nome do Município de Santa Terezinha de Itaipu (CNPJ
+75.425.314/0001-35), contendo descrição do(s) item(ns) entregues, quantidades, valores,
+
+38
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+CLÁUSULA SÉTIMA - ADITIVOS
+7.1 As alterações contratuais serão processadas mediante Termo Aditivo, devidamente
+justificadas e autorizadas pelo Departamento Jurídico da Prefeitura Municipal de Santa
+Terezinha de Itaipu, Paraná.
+7.2 Serão permitidas a repactuação/reajuste/revisão do Contrato, conforme cláusula 18ª do
+Edital do Pregão XX/2026.
+7.3 Será permitido o reequilíbrio do Contrato, conforme cláusula 16ª do Edital do Pregão
+XX/2026.
+PARÁGRAFO ÚNICO - A CONTRATADA fica obrigada a aceitar, nas mesmas condições
+contratuais, os acréscimos ou supressões que se fizerem necessárias nas aquisições, até
+25% (vinte e cinco por cento) do valor inicial atualizado do Contrato.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+enquadramento tributário (quando aplicável) e a referência ao Repasse ITAIPU/CAIXA nº
+4124053/2025;
+e) Responsabilizar-se por todos os custos diretos e indiretos para o cumprimento da
+obrigação, incluindo mão de obra, seguros, encargos sociais, trabalhistas, previdenciários,
+fiscais, frete, carga, descarga, adesivação prévia e, exclusivamente para os veículos
+automotores aplicáveis, registro/emplacamento inicial;
+f) Manter, durante toda a execução do Contrato, em compatibilidade com as obrigações
+assumidas, todas as condições de habilitação e qualificação exigidas na licitação;
+g) Indicar preposto formal para representá-la durante a execução do Contrato;
+h) Executar diretamente o Contrato, sem transferência de responsabilidade ou
+subcontratações não autorizadas pelo Município;
+i) Prestar todos os esclarecimentos solicitados pelo Município de Santa Terezinha de Itaipu,
+atendendo de imediato às reclamações e exigências relativas à qualidade da execução;
+j) Comunicar por escrito ao Município de Santa Terezinha de Itaipu qualquer anormalidade
+de caráter urgente e prestar os esclarecimentos necessários;
+k) Responsabilizar-se pelos vícios e danos decorrentes da execução do objeto, de acordo
+com os arts. 12, 13 e 17 a 27 do Código de Defesa do Consumidor (Lei nº 8.078/1990) e
+com a garantia de fábrica;
+l) Garantir a qualidade e conformidade do objeto licitado (observando RENAVE e primeiro
+emplacamento apenas para os veículos automotores, sem exigência de emplacamento para
+a pá carregadeira), obrigando-se a substituir o bem entregue em desacordo com a proposta
+ou com o Termo de Referência;
+m) Atender prontamente a quaisquer exigências da Administração inerentes ao objeto da
+licitação e da execução contratual;
+n) Apresentar, juntamente com a Nota Fiscal/Fatura, os comprovantes de regularidade fiscal
+e trabalhista exigidos na contratação (fazendas federal, estadual e municipal, FGTS e
+débitos trabalhistas), observadas as retenções legais aplicáveis;
+o) Disponibilizar assistência técnica autorizada no território nacional, devidamente
+capacitada para manutenções preventivas e corretivas nos veículos e equipamentos
+fornecidos, assegurando garantia mínima de 12 (doze) meses, contados do recebimento
+definitivo, contra defeitos de fabricação, materiais e funcionamento, bem como
+disponibilidade de peças de reposição pelo prazo mínimo de 05 (cinco) anos, contados da
+entrega dos bens;
+p) Responsabilizar-se integralmente pela adesivação dos veículos (caminhão baú, caminhão
+basculante 3/4, automóvel elétrico e veículo tipo picape) e do equipamento (pá
+carregadeira), conforme modelos fornecidos pela Administração, realizando a aplicação
+antes da entrega, sob pena de recusa do recebimento até a devida regularização, sem
+prejuízo das sanções administrativas cabíveis.
+CLÁUSULA DÉCIMA - DAS INFRAÇÕES E DAS SANÇÕES ADMINISTRATIVAS
+10.1 Conforme condições estabelecidas na cláusula 20ª do edital.
+CLÁUSULA DÉCIMA PRIMEIRA - DA EXTINÇÃO CONTRATURAL
+11.1 Conforme condições estabelecidas na cláusula 17ª do edital.
+CLÁUSULA DÉCIMA SEGUNDA - DO ACOMPANHAMENTO E FISCALIZAÇÃO DO
+CONTRATO
+12.1 A administração do presente Contrato, decorrente deste processo caberá à Secretaria
+Requisitante, nomeados através da Portaria nº 797/2026 que visa regulamentar e formalizar
+as funções do Gestor de Contrato e do Fiscal de Contrato.
+12.2 A gestão do presente Contrato poderá ser modificada conforme necessidades da
+Secretaria Requisitante.
+CLÁUSULA DÉCIMA TERCEIRA - SUBCONTRATAÇÃO
+
+39
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+13.1 Não será admitida a subcontratação do objeto contratual.
+E
+
+DAS
+
+SANÇÕES
+
+CLÁUSULA DÉCIMA QUINTA- ALTERAÇÕES
+15.1 Eventuais alterações contratuais reger-se-ão pela disciplina dos Arts. 124 e
+seguintes da Lei nº 14.133, de 2021.
+15.2 O contratado é obrigado a aceitar, nas mesmas condições contratuais, os
+acréscimos ou supressões que se fizerem necessários, até o limite de 25% (vinte e cinco
+por cento) do valor inicial atualizado do Contrato.
+15.3 Registros que não caracterizam alteração do Contrato podem ser realizados por
+simples apostila, dispensada a celebração de termo aditivo, na forma do art. 136 da Lei nº
+14.133 de 2021, Incisos III e IV.
+15.4 Os casos omissos serão decididos pelo contratante, segundo as disposições contidas
+na Lei nº 14.133, de 2021, e demais normas federais aplicáveis e, subsidiariamente,
+segundo as disposições contidas na Lei nº 8.078, de 1990 – Código de Defesa do
+Consumidor – e normas e princípios gerais dos contraltos.
+15.5 Declaram as partes expresso CONSENTIMENTO que serão coletados, tratados e
+compartilhados os dados necessários ao cumprimento do Contrato, nos termos da Lei
+13.709/2018 e Art. 7º, incisos III e V da LGPD, seja os dados necessários para cumprimento
+de obrigações legais, nos termos do Art. 7º, inc. II da LGPD, bem como os dados, se
+necessários para proteção ao crédito, conforme autorizado pelo Art. 7º, inc. X da LGPD,
+sendo que outros dados poderão ser coletados, mediante termo de consentimento
+específico.
+CLÁUSULA DÉCIMA SEXTA - DA ASSINATURA E DEVOLUÇÃO DO CONTRATO
+16.1 A CONTRATADA terá o PRAZO DE 07 (SETE) DIAS, contados a partir da
+convocação, para assinar o Contrato, podendo este, ser assinado digitalmente,
+encaminhando a via assinada pelo e-mail: licitacao.pmsti@gmail.com, ou através de
+assinatura física, onde o responsável legal deverá comparecer no Departamento de
+Compras e Licitações, Rua João XXIII, nº 144, Centro, Santa Terezinha de Itaipu/PR, CEP:
+85875-000, sob pena de decair o direito ao ajuste, sem prejuízo das sanções previstas no
+Art. 90 da Lei 14.133/21. Este prazo poderá ser prorrogado uma vez, por igual período,
+quando solicitado pelo proponente vencedor durante o seu transcurso e desde que ocorra
+motivo justificado, aceito pelo município.
+16.1.1 A Recusa injustificada na assinatura do Contrato implica na abertura de Processo
+Administrativo contra a empresa, aplicando as sanções legais.
+16.2 As partes e as testemunhas envolvidas neste instrumento afirmam e declaram que o
+mesmo será assinado eletronicamente, com fundamento, sendo as assinaturas
+consideradas válidas, vinculantes e executáveis, desde que firmadas pelos representantes
+legais das partes, conforme estabelecido no preâmbulo. Consigna-se, ainda, no presente
+instrumento, que a assinatura com Certificado Digital/eletrônica tem a mesma validade
+jurídica de um registro e autenticação feita em Cartório, seja mediante utilização de
+certificados e-CPF, e- CNPJ e/ou NF-e. Assim, as partes renunciam à possibilidade de exigir
+a troca, envio ou entrega das vias originais (não-eletrônicas) assinadas do instrumento, bem
+como renunciam ao direito de recusar ou contestar a validade das assinaturas eletrônicas,
+na medida máxima permitida pela legislação aplicável.
+CLÁUSULA DÉCIMA SÉTIMA - DA POLÍTICA ANTIFRAUDE E ANTICORRUPÇÃO
+17.1 Os licitantes devem observar e o contratado deve observar e fazer observar, por seus
+fornecedores e subcontratados, se admitida subcontratação, o mais alto padrão de ética
+durante todo o processo de licitação, de contratação e de execução do objeto contratual.
+
+40
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+CLÁUSULA DÉCIMA QUARTA - DAS INFRAÇÕES
+ADMINISTRATIVAS
+14.1 Conforme condições estabelecidas na cláusula 20ª do edital.
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+
+Para os propósitos desta cláusula, definem-se as seguintes práticas:
+A) Prática corrupta: oferecer, dar, receber ou solicitar, direta ou indiretamente, qualquer
+vantagem com o objeto de influenciar a ação de servidor público no processo de licitação ou
+na execução do Contrato;
+B) Prática fraudulenta: a falsidade ou omissão dos fatos, com o objeto de influenciar o
+processo de licitação ou de execução de contrato;
+C) Prática colusiva: esquematizar ou estabelecer um acordo entre dois ou mais licitantes,
+com ou sem conhecimento de representantes ou prepostos do órgão licitador, visando
+estabelecer preços em níveis artificiais e não-competitivos;
+D) Prática coercitiva: causar dano ou ameaçar causar dano, direta ou indiretamente, às
+pessoas ou sua propriedade, visando influenciar sua participação em um processo licitatório
+ou afetar a execução do Contrato;
+E) Prática obstrutiva: destruir, falsificar, alterar ou ocultar provas em inspeções ou fazer
+declarações falsas aos representantes do organismo financeiro multilateral, com o objetivo
+de impedir materialmente a apuração de alegações de prática, atos cuja intenção seja
+impedir materialmente o exercício do direito de o organismo financeiro multilateral promover
+inspeção.
+17.2 Na hipótese de financiamento, parcial ou integral, por organismo financeiro multilateral,
+mediante adiantamento ou reembolso, este organismo imporá sanção sobre uma empresa
+ou pessoa física, inclusive declarando-a inelegível, indefinidamente ou por prazo
+determinado, para a outorga de contratos financiados pelo organismo se, em qualquer
+momento, constatar o envolvimento da empresa, diretamente ou por meio de um agente, em
+práticas corruptas, fraudulentas, colusivas, coercitivas ou obstrutivas ao participar da
+licitação ou da execução um contrato financeiro pelo organismo.
+17.3 Considerando os propósitos das cláusulas acima, o licitante vencedor, como condição
+para a contratação, deverá concordar e autorizar que, na hipótese do Contrato vir a ser
+financiado, em parte ou integralmente, por organismo financeiro multilateral, mediante
+adiantamento ou reembolso, permitirá que o organismo financeiro e/ou pessoas por ele
+formalmente indicadas possam inspecionar o local de execução do Contrato e todos os
+documentos, contas e registros relacionados à licitação e à execução do Contrato.
+CLÁUSULA DÉCIMA OITAVA - DA OBSERVÂNCIA DA LGPD
+18.1 Declaram as partes expresso CONSENTIMENTO que serão coletados, tratados e
+compartilhados os dados necessários ao cumprimento do Contrato, nos termos da Lei
+13.709/2018 e Art. 7º, incisos III e V da LGPD, seja os dados necessários para
+cumprimento de obrigações legais, nos termos do Art. 7º, inc. II da LGPD, bem como os
+dados, se necessários para proteção ao crédito, conforme autorizado pelo Art. 7º, inc. X da
+LGPD, sendo que outros dados poderão ser coletados, mediante termo de consentimento
+específico.
+CLÁUSULA DÉCIMA NONA - DO FORO
+19.1 Para dirimir eventuais conflitos oriundos deste Contrato é competente o foro da
+Comarca de Foz do Iguaçu, Estado do Paraná.
+CLÁUSULA VIGÉSIMA - DA PUBLICIDADE
+20.1 O presente Contrato será publicado no Diário Oficial do Município.
+20.2 O Contrato será divulgado no Portal Nacional de Contratações Públicas (PNCP) e no
+portal da internet https://www.stitaipu.pr.gov.br/ e no portal da transparência do município de
+Santa Terezinha de Itaipu, Estado do Paraná.
+CLÁUSULA VIGÉSIMA PRIMEIRA - DISPOSIÇÕES FINAIS
+21.1 O Pregão Eletrônico nº XX/2026 foi realizado pelo(a) Pregoeiro(a) XXXXXX, designado
+através do Decreto n°. XXX/2025, juntamente de sua equipe de apoio, nomeados pelo
+decreto nº 093/2025.
+
+41
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+Assim, justo e de acordo, as partes assinam o presente Contrato, que servirá de instrumento
+aos fins de contratação.
+XXXXXXX
+ORDENADOR DE DESPESAS
+DECRETO Nº. XXX/2025
+MUNICÍPIO
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+RAZÃO SOCIAL
+CNPJ
+NOME DO REPRESENTANTE LEGAL
+DETENTORA
+
+42
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO IV – DECLARAÇÃO UNIFICADA
+
+_____________________, inscrita no CNPJ n.º ________________, por intermédio de seu
+representante legal, o(a) Sr.(a) ______________, portador(a) da Carteira de Identidade n.º
+________________ e do CPF n.º _______________, DECLARA, para os devidos fins, que
+tem pleno conhecimento das regras contidas no edital de licitação e que possui as
+condições de habilitação previstas no edital, bem como:
+
+Que eventual contratação com o presente ente público se dará com intermediação
+do preposto a seguir, que, através de um dos contatos informados, receberá pedidos de
+fornecimento, notificações, dentre outras comunicações destinadas à pessoa jurídica acima
+indicada:
+Nome: ___________________________________________________
+Telefone com WhatsApp: ___________________________________
+E-mail da empresa: ________________________________________
+
+2. Declaração de reserva de cargos para pessoa com deficiência e para
+reabilitado da Previdência Social
+Na forma do Artigo 63, inciso IV da Lei Federal nº 14.133/2021, que cumpre as
+exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, conforme disposto no Artigo 93 da Lei Federal nº 8.213/91;
+3. Declaração de inexistência de empregados menores
+Que não possuímos, em nosso quadro de pessoal, empregados menores de 18
+(dezoito) anos em trabalho noturno, perigoso ou insalubre e em qualquer trabalho, menores
+de 16 (dezesseis) anos, salvo na condição de aprendiz, a partir de 14 (quatorze) anos, em
+observância ao Artigo 7º, inciso XXXIII, Constituição da República Federativa do Brasil.
+4. Declaração de ausência de Nepotismo
+Em observância ao disposto no Artigo 14 da Lei Federal nº 14.133/2021, DECLARA,
+expressamente, que não se enquadra em nenhuma das situações que importem na prática
+de nepotismo, não possuindo vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com Prefeito, Vice-Prefeito e Vereadores do Município de Santa
+Terezinha de Itaipu-PR e com servidores municipais ocupantes de cargo efetivo ou
+comissionado, que desempenhem função na licitação, ou seja membro da comissão de
+licitação, Pregoeiro(a) ou autoridade ligada à contratação, ou atue na fiscalização ou na
+gestão do contrato. No mais, dentre seus sócios, nenhum deles é cônjuge, companheiro,
+parente em linha reta ou colateral, consanguíneo ou por afinidade, até terceiro grau.
+5. Declaração de inexistência de fatos impeditivos
+
+43
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+1. Declaração de preposto:
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+Que até a presente data, inexistem fatos impeditivos para sua habilitação no
+presente processo, não tendo sido declarado inidôneo para licitar ou contratar com o Poder
+Público, estando ciente da obrigatoriedade de declarar ocorrências posteriores.
+No mais, declara também que seus sócios não se encontram, seja por força
+constitucional ou legal, impedidos de contratar com o Poder Público, não se enquadrando
+em nenhuma das vedações contidas no art. 14 da Lei Federal n.º 14.133/2021, em especial:
+5.1 Nos 5 (cinco) anos anteriores à divulgação do edital, não foi condenado(a)
+judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de
+trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos
+casos vedados pela legislação trabalhista.
+
+Declarar que atesta o atendimento à política pública ambiental de licitação
+sustentável, em especial que se responsabiliza integralmente com a logística reversa dos
+produtos, embalagens e serviços pós-consumo no limite da proporção que fornecerem ao
+poder público, assumindo a responsabilidade pela destinação final, ambientalmente
+adequada.
+Declaro ainda que todas as informações prestadas nesta declaração são verdadeiras e
+estão de acordo com a legislação vigente, assumindo total responsabilidade pela veracidade
+das informações aqui apresentadas, ciente das implicações legais decorrentes de falsas
+declarações.
+Local, _____ de _________________ de «Ano_Licitação»
+
+______________________________
+Representante Legal
+
+Esta declaração deverá ser emitida em papel timbrado da empresa proponente ou
+com carimbo com CNPJ
+
+44
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+6. Declaração De Atendimento À Política Ambiental De Licitação Sustentável
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO V – DECLARAÇÃO LGPD
+
+1. Como condição para participar desta licitação e ser contratado(a), o(a) interessado(a)
+deve fornecer para a Administração Pública diversos dados pessoais, entre eles:
+1.1. aqueles inerentes a documentos de identificação;
+1.2. referentes a participações societárias;
+1.3. informações inseridas em contratos sociais;
+1.4. endereços físicos e eletrônicos;
+1.5. estado civil;
+1.6. eventuais informações sobre cônjuges;
+1.7. relações de parentesco;
+1.8. número de telefone;
+1.9. sanções administrativas que esteja cumprindo perante a Administração Pública;
+1.10. informações sobre eventuais condenações no plano criminal ou por improbidade
+administrativa; dentre outros necessários à contratação.
+2. Essas informações constarão do processo administrativo e serão objeto de tratamento por
+parte da Administração Pública.
+3. O tratamento dos dados pessoais relacionados aos processos de contratação se presume
+válido, legítimo e, portanto, juridicamente adequado.
+
+Local, _____ de _________________ de 2026.
+
+______________________________
+Representante legal
+
+Esta declaração deverá ser emitida em papel timbrado da empresa proponente ou
+com carimbo com CNPJ.
+
+45
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+_______________________, inscrita no CNPJ n.º __________________, por intermédio de
+seu representante legal, o(a) Sr.(a) _____________________, portador(a) da Carteira de
+Identidade n.º _____________ e do CPF n.º ____________, DECLARA, para os devidos
+fins, que tem pleno conhecimento das regras contidas no edital de licitação e que possui as
+condições de habilitação previstas no edital, bem como tem ciência de que:
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO VI – DECLARAÇÃO DE MICROEMPRESA OU EMPRESA DE PEQUENO
+PORTE
+_____________________, inscrita no CNPJ n.º ________________, por intermédio de seu
+representante legal, o(a) Sr.(a) ______________, portador(a) da Carteira de Identidade n.º
+________________ e do CPF n.º _______________, DECLARA, sob as penas da Lei, que
+esta empresa, na presente data, é considerada:
+
+( ) EMPRESA DE PEQUENO PORTE, conforme Inciso II do artigo 3º da Lei Complementar
+nº 123, de 14/12/2006;
+( ) MICROEMPREENDEDOR INDIVIDUAL, conforme parágrafo 1º do artigo 18-A da Lei
+Complementar nº 123, de 14/12/2006, com redação dada pela Lei Complementar nº 188, de
+2021.
+(
+
+) COOPERATIVA, nos termos do Art. 34, da Lei Federal nº 11488/2007.
+
+DECLARA ainda:
+1.Que a empresa está excluída das vedações constantes no Artigo 3º, § 4º da Lei
+Complementar n.º 123/2006;
+2. Que não extrapolou a receita bruta máxima relativa ao enquadramento como empresa
+de pequeno porte, de que trata o Artigo 3º, inciso II da Lei Complementar nº 123/2006, em
+relação aos valores dos contratos celebrados com a Administração Pública no anocalendário de realização da licitação.
+Assim, ciente de que a apresentação de declaração falsa configura comportamento
+inidôneo e minha inabilitação do certame, indico que estou apta a usufruir dos direitos de
+que tratam os Artigos 42 a 49 da Lei Complementar nº 123/2006, não havendo fato
+superveniente impeditivo da participação no presente certame.
+
+Local, _____ de _________________ de 2026.
+______________________________
+Representante Legal
+Esta declaração deverá ser emitida em papel timbrado da empresa proponente ou
+com carimbo com CNPJ.
+
+46
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+( ) MICROEMPRESA, conforme Inciso I do artigo 3º da Lei Complementar nº 123, de
+14/12/2006;
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO VII – PROPOSTA DE PREÇOS
+A licitante abaixo qualificada apresenta proposta para fornecimento dos itens e/ou
+serviços abaixo discriminados, que integram o instrumento convocatório da licitação de
+Pregão Eletrônico nº «Número Licitação»/«Ano Licitação».
+1. IDENTIFICAÇÃO DO LICITANTE
+Fornecedor:
+CNPJ/CPF:
+Endereço:
+CEP:
+Telefone:
+E-mail:
+Telefone com WhatsApp:
+2. DADOS PARA PAGAMENTO:
+Banco:
+
+Agência:
+
+Conta Corrente:
+
+Titular:
+
+CNPJ/CPF:
+
+3. CONDIÇÕES GERAIS
+3.1 A proponente declara conhecer os termos do instrumento convocatório que rege a
+presente licitação.
+PREÇO (READEQUADO AO LANCE VENCEDOR)
+Deverá ser cotado, preço unitário e total do edital, de acordo com o Anexo 01 do Edital.
+A proposta terá validade mínima de 90 (noventa) dias, a partir da data de abertura do
+pregão.
+RELAÇÃO DOS ITENS
+Lote
+
+Item
+
+Descrição
+
+Unidade
+
+Quantidade
+
+Valor Unit.
+
+Valor Total
+
+A PROPOSTA: R$ (Algarismos) e (Por extenso)
+PRAZO DE ENTREGA: Deve constar o prazo para início da entrega dos produtos.
+MARCA DOS ITENS:
+
+3.2 O preço proposto acima contempla todas as despesas necessárias ao pleno
+fornecimento, tais como os encargos (obrigações sociais, impostos, taxas etc.),
+cotados separados e incidentes sobre o fornecimento.
+Local, _____ de _________________ de 2026.
+______________________________
+Representante Legal
+
+47
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Inscrição Estadual:
+Bairro:
+Cidade:
+Estado:
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO VIII – FORMULÁRIO PARA ASSINATURA DO CONTRATO
+Este formulário deve ser preenchido pela empresa e apresentado para fins de
+confecção do respectivo Contrato.
+
+Razão Social:
+Logradouro:
+Bairro:
+Cidade:
+Estado:
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+CNPJ nº:
+Inscrição Estadual nº:
+Inscrição Municipal (ISS ou Alvará) nº:
+Representante Legal:
+CPF:
+RG:
+Órgão Emissor:
+Endereço do Representante Legal:
+
+Dados do preposto, que receberá toda e qualquer comunicação legal destinada a
+pessoa jurídica, podendo inclusive ser o representante legal da empresa
+
+Preposto:
+CPF:
+RG:
+Órgão Emissor:
+Telefone com WhatsApp:
+E-mail:
+
+Local, _____ de _________________ de 2026.
+
+______________________________
+Representante Legal
+
+Este formulário deve ser emitido em papel timbrado ou com carimbo com CNPJ.
+
+48
+
+MUNICÍPIO DE SANTA TEREZINHA DE ITAIPU
+ESTADO DO PARANÁ
+Rua João XXIII, 144, Bairro: Centro, Santa Terezinha de Itaipu – PR – CEP: 85.875-000
+Fone: (45) 3541-1184, Site: https://stitaipu.pr.gov.br/
+
+ANEXO IX – MODELO DE ATESTADO DE QUALIFICAÇÃO TÉCNICA
+Atestamos a quem interessar possa, que a empresa ___________________, inscrita no
+CNPJ/MF nº ____________________, inscrição estadual nº ___________________, com
+sede à Rua ____________, neste Município e Comarca de _________________ estado
+do(e) ______________, forneceu, XXX, sendo compatível ou pertinente ao objeto, esta
+unidade, está sendo executado satisfatoriamente, não existindo em nossos registros, até o
+presente data, fatos que desabonem sua conduta e responsabilidade com as obrigações
+assumidas.
+
+Documento assinado digitalmente em 28/12/2026 11:44:13
+Acesse o endereço: https://sl.cidade360.cloud/wEKyR para
+verificar a autenticidade.
+
+Local, _____ de _______ de 2026.
+
+Nome da empresa que emitiu este atestado
+CNPJ:
+Inscrição Estadual:
+Nome do Representante da Empresa
+
+Este atestado deve ser emitido em papel timbrado ou com carimbo com CNPJ.
+
+49

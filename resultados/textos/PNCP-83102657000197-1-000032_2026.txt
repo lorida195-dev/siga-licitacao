@@ -1,0 +1,1760 @@
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+EDITAL DE LICITAÇÃO
+PROCESSO ADMINISTRATIVO Nº 99/2026
+PREGÃO ELETRÔNICO Nº 99/2026
+SISTEMA DE REGISTRO DE PREÇOS
+
+1. PREÂMBULO
+
+1.1. O Município de Laurentino, pessoa jurídica de direito público, pelas normas da
+Constituição
+
+da
+
+República
+
+Federativa
+
+do
+
+Brasil,
+
+inscrito no CNPJ sob o nº
+
+83.102.657/0001-97, com sede na Rua XV de Novembro, nº 408, Bairro Centro, CEP
+89.170-000, cidade de Laurentino, Estado de Santa Catarina, por meio da Secretaria
+Municipal de Educação, Cultura e Esportes, representado pelo seu Prefeito, Sr. Agenor Avi,
+torna público e faz saber que, com fulcro na Lei Federal nº 14.133/2021, Lei Federal nº
+11.947/2009 (com alterações da Lei Federal nº 15.226/2025), Resolução CD/FNDE nº 4, de
+26 de fevereiro de 2026, Lei Federal nº 12.846/2013, Lei Complementar nº 123/2006 (com
+alterações das Leis Complementares nº 147/2014 e nº 155/2016), Lei Federal nº
+13.709/2018 (LGPD), Decreto Federal nº 11.129/2022, Decreto Municipal nº 1.698/2024,
+Decreto Municipal nº 1.842/2025 e demais normas pertinentes e pelas condições
+estabelecidas por este Edital, fará realizar licitação na modalidade Pregão Eletrônico, na
+forma de Disputa Aberto, tendo por objeto o Registro de Preços para futura e eventual
+aquisição, de forma parcelada, de gêneros alimentícios destinados à alimentação escolar dos
+estudantes matriculados na Rede Municipal de Ensino de Laurentino/SC, para atendimento
+das demandas do exercício de 2027, conforme descrito no Termo de Referência, Anexo I
+deste Edital.
+1.2. O critério de julgamento desta licitação será o de menor preço por lote, conforme
+justificativa técnica e econômica constante no Termo de Referência (Anexo I) e no Estudo
+Técnico Preliminar (Anexo IV).
+1.3. Em cumprimento ao Decreto Municipal nº 1.842/2025, publicado no Diário Oficial do
+Município Edição nº 791 (Ordinária), de 12 de agosto de 2025, ao art. 4º da Lei Federal nº
+14.133/2021 e aos arts. 42 a 49 da Lei Complementar nº 123/2006, o tratamento
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+diferenciado, simplificado e favorecido às Microempresas (ME), Empresas de Pequeno Porte
+(EPP) e equiparados observará rigorosamente o enquadramento de cada lote:
+a) Lote 3 (Panifícios), cujo valor estimado é de R$ 60.958,60 (inferior a R$ 80.000,00):
+destinado exclusivamente à participação de Microempresas (ME), Empresas de Pequeno
+Porte (EPP) e equiparados, nos termos do art. 7º do Decreto Municipal nº 1.842/2025 e art.
+48, inciso I, da Lei Complementar nº 123/2006, concedendo-se ainda benefício e prioridade
+de contratação para as ME e EPP sediadas na Região Metropolitana do Alto Vale do Itajaí,
+conforme art. 10 do Decreto Municipal nº 1.842/2025;
+b) Lotes 1 (Carnes e Frios, R$ 586.951,50), 2 (Secos, R$ 352.744,13) e 4 (Hortifrúti, R$
+453.551,80), cujos valores estimados ultrapassam R$ 80.000,00 e são inferiores a R$
+4.800.000,00: destinados à ampla concorrência (sem exclusividade e sem cota reservada de
+25%, justificadamente afastada nos termos do art. 11 do Decreto Municipal nº 1.842/2025 e
+do art. 49, inciso III, da Lei Complementar nº 123/2006, para evitar prejuízo ao conjunto do
+objeto, duplicidade logística nas entregas escolares e preços distintos para o mesmo gênero
+alimentício na Rede Municipal de Ensino), assegurando-se integralmente às ME/EPP
+participantes os benefícios legais de empate ficto (art. 6º do Decreto nº 1.842/2025 e arts.
+44 e 45 da LC nº 123/2006) e de regularidade fiscal e trabalhista tardia (art. 5º do Decreto nº
+1.842/2025 e arts. 42 e 43 da LC nº 123/2006).
+1.4. O Edital, em sua íntegra, poderá ser encontrado no endereço eletrônico https://
+laurentino.atende.net/transparencia/item/licitacoes-gerais#conteudo, informando o número
+e ano do respectivo processo licitatório, no sítio oficial do Município (https://
+www.laurentino.sc.gov.br/licitacoes/), no Portal Nacional de Contratações Públicas (PNCP) e
+no Portal Eletrônico COMPRAS BR (https://comprasbr.com.br).
+1.5. O Pregão Eletrônico será realizado em sessão pública, por meio da internet, mediante
+condições de segurança, criptografia e autenticação em todas as suas fases.
+
+2. CADASTRO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+
+2.1. Início de recebimento das propostas: dia 28/12/2026, às 08h00min.
+2.2. Do cadastro da proposta e habilitação: até às 08h00min do dia 12/01/2027.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+2.3. Da abertura e julgamento das propostas: às 08h01min do dia 12/01/2027.
+2.4. Início da sessão e disputa de lances: imediatamente após a análise das propostas.
+2.5. O interessado em participar da presente licitação deverá observar as datas e os horários
+limites previstos para envio e abertura das propostas, atentando, também, para a data e
+horário do início da disputa, na plataforma COMPRAS BR.
+2.6. As propostas deverão ser cadastradas no sistema eletrônico, por meio de chave de
+acesso e senha própria da licitante, podendo ser enviadas, substituídas e excluídas até a data
+e hora previstas para o encerramento do cadastro.
+2.7. Todas as referências de tempo neste Edital e durante a sessão pública observarão
+obrigatoriamente o horário de Brasília/DF e, dessa forma, serão registradas no sistema
+eletrônico e na documentação relativa ao certame gerada pelo sistema.
+2.8. A análise das propostas poderá ser dividida por lote ou grupo de itens, para otimização
+dos trabalhos do(a) Pregoeiro(a), e a disputa de lances poderá se estender para outros dias,
+se necessário.
+
+3. DA ESPECIFICAÇÃO DO OBJETO E VALORES ESTIMADOS
+
+3.1. O objeto da presente licitação é o Registro de Preços para futura e eventual aquisição, de
+forma parcelada, de gêneros alimentícios destinados à alimentação escolar dos estudantes
+matriculados na Rede Municipal de Ensino de Laurentino/SC, para atendimento das
+demandas do exercício de 2027, conforme especificações técnicas, unidades, quantitativos
+máximos estimados e preços unitários máximos de referência constantes no Termo de
+Referência (Anexo I deste Edital) e na Requisição para Compras nº 751/2026.
+3.2. O valor total máximo estimado da contratação é de R$ 1.454.206,03 (um milhão,
+quatrocentos e cinquenta e quatro mil, duzentos e seis reais e três centavos), distribuído em
+04 (quatro) lotes, totalizando 52 (cinquenta e dois) itens, conforme síntese da tabela a
+seguir:
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+Lote
+
+Descrição do Lote
+
+Quant. Itens
+
+Valor Máximo
+Estimado
+
+Lote 1
+
+Carnes e Frios
+
+8 itens
+
+R$ 586.951,50
+
+Lote 2
+
+Secos
+
+32 itens
+
+R$ 352.744,13
+
+Lote 3
+
+Panifícios
+
+2 itens
+
+R$ 60.958,60
+
+Lote 4
+
+Hortifrúti
+
+10 itens
+
+R$ 453.551,80
+
+TOTAL
+GERAL
+
+Alimentação Escolar
+2027
+
+52 itens
+
+R$ 1.454.206,03
+
+Regime de Participação (ME/EPP)
+Ampla Concorrência com Benefícios
+ME/EPP (arts. 5º e 6º do Decreto nº
+1.842/2025)
+Ampla Concorrência com Benefícios
+ME/EPP (arts. 5º e 6º do Decreto nº
+1.842/2025)
+Exclusivo ME/EPP com Benefício
+Regional (arts. 7º e 10 do Decreto nº
+1.842/2025)
+Ampla Concorrência com Benefícios
+ME/EPP (arts. 5º e 6º do Decreto nº
+1.842/2025)
+Aplicação integral do Decreto
+Municipal nº 1.842/2025
+
+3.3. Os quantitativos constantes no Termo de Referência constituem estimativas máximas de
+consumo para atendimento da Rede Municipal de Ensino, não implicando obrigação de
+aquisição integral por parte do Município de Laurentino/SC.
+3.4. Todos os gêneros alimentícios deverão atender rigorosamente à legislação sanitária
+vigente, às normas da Agência Nacional de Vigilância Sanitária (ANVISA), do Ministério da
+Agricultura e Pecuária (MAPA), à Lei Federal nº 11.947/2009 (com redação dada pela Lei
+Federal nº 15.226/2025) e à Resolução CD/FNDE nº 4, de 26 de fevereiro de 2026 (Programa
+Nacional de Alimentação Escolar).
+
+4. DAS BOAS PRÁTICAS ADMINISTRATIVAS
+
+4.1. O licitante, ao participar do presente certame, declara ter ciência do dever de conduzir
+os seus negócios de maneira legal, ética e transparente, conforme os requisitos das Normas
+Anticorrupção, incluindo, mas não se limitando, à Lei Federal nº 12.846/2013, e de estender
+a todos os seus dirigentes, empregados, contratados, colaboradores e terceiros que a
+representem a obrigação de cumprir as diretrizes estabelecidas na legislação indicada.
+4.2. O Município não tolerará qualquer ato que infrinja ou possa infringir as Normas
+Anticorrupção, cabendo aos licitantes, em caráter irrevogável e irretratável:
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+a) tomar conhecimento das Normas Anticorrupção, especialmente as dispostas na Lei
+Federal nº 12.846/2013 e no Decreto Federal nº 11.129/2022, e divulgá-las a seus acionistas,
+sócios, administradores, diretores, empregados, contratados, representantes e terceiros;
+b) abster-se de praticar atos que atentem contra o patrimônio público nacional ou
+estrangeiro, contra os princípios da Administração Pública ou contra os compromissos
+internacionais assumidos pelo Brasil, conforme definidos no art. 5º da Lei Federal nº
+12.846/2013.
+
+5. PEDIDOS DE ESCLARECIMENTOS E IMPUGNAÇÕES
+
+5.1. Qualquer pessoa é parte legítima para impugnar este Edital de licitação por
+irregularidade na aplicação da Lei Federal nº 14.133/2021 ou para solicitar esclarecimento
+sobre os seus termos, devendo protocolar o pedido até 3 (três) dias úteis antes da data de
+abertura do certame.
+5.2. Os pedidos de esclarecimento e as impugnações deverão ser enviados exclusivamente
+por intermédio da plataforma eletrônica COMPRAS BR onde ocorrerá o certame.
+5.3. A resposta à impugnação ou ao pedido de esclarecimento será divulgada em sítio
+eletrônico oficial do Município, bem como na plataforma eletrônica onde ocorrerá a
+licitação, no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da
+abertura do certame.
+5.4. Não serão conhecidos os pedidos de esclarecimento ou impugnações apresentados fora
+do prazo estabelecido no item 5.1 ou que não observem a forma prescrita no item 5.2.
+5.5. As respostas aos pedidos de esclarecimentos e as decisões das impugnações aderem a
+este Edital tal como se dele fizessem parte, vinculando a Administração e os licitantes.
+5.6. A impugnação não possui efeito suspensivo, cabendo ao(à) Pregoeiro(a) concedê-lo
+excepcionalmente em decisão motivada.
+5.7. A não impugnação do Edital, na forma e tempo definidos, acarreta a decadência do
+direito de discutir, na esfera administrativa, as regras do certame.
+5.8. As dúvidas dirimidas por telefone ou e-mail serão somente aquelas de ordem
+estritamente informal e não poderão ser consideradas como condições editalícias.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+6. DA PARTICIPAÇÃO NO CERTAME
+
+6.1. Poderão participar deste certame os interessados cujo ramo de atividade seja
+compatível com o objeto da licitação e que atenderem a todas as exigências contidas neste
+Edital e seus anexos, observado o regime de participação estabelecido para cada lote no item
+1.3 e no item 3.2.
+6.2. Será integralmente respeitado o tratamento diferenciado, simplificado e favorecido
+previsto na Lei Complementar nº 123/2006 (com alterações das Leis Complementares nº
+147/2014 e nº 155/2016), no art. 4º da Lei Federal nº 14.133/2021 e no Decreto Municipal
+nº 1.842/2025 para Microempresas (ME), Empresas de Pequeno Porte (EPP) e equiparados.
+6.2.1. A obtenção dos benefícios a que se refere o item 6.2 fica limitada às microempresas e
+às empresas de pequeno porte que, no ano-calendário de realização da licitação, ainda não
+tenham celebrado contratos com a Administração Pública cujos valores somados extrapolem
+a receita bruta máxima admitida para fins de enquadramento como empresa de pequeno
+porte (R$ 4.800.000,00), devendo a licitante apresentar declaração formal de observância
+desse limite na Declaração Unificada (Anexo II), nos termos do art. 4º, § 2º, da Lei Federal nº
+14.133/2021 e arts. 1º a 3º do Decreto Municipal nº 1.842/2025.
+6.2.2. Em relação ao Lote 3 (Panifícios), de participação exclusiva para ME/EPP, caso não haja
+o comparecimento de interessados enquadrados ou não se configurem as condições
+previstas no art. 11 do Decreto Municipal nº 1.842/2025 e no art. 49 da Lei Complementar nº
+123/2006, a Administração poderá adotar as providências cabíveis para garantia da
+continuidade da alimentação escolar, mediante decisão motivada.
+6.3. É permitida a participação de empresas em forma de consórcio, observando
+rigorosamente o disposto no art. 15 da Lei Federal nº 14.133/2021.
+6.4. Não poderão participar deste Pregão:
+a) empresa suspensa de participar de licitação e impedida de contratar com o Município de
+Laurentino/SC, durante o prazo da sanção aplicada;
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+b) empresa declarada inidônea para licitar ou contratar com a Administração Pública,
+enquanto perdurarem os motivos determinantes da punição ou até que seja promovida sua
+reabilitação;
+c) quaisquer interessados enquadrados nas vedações previstas no art. 14 da Lei Federal nº
+14.133/2021;
+d) sociedade estrangeira não autorizada a funcionar no País;
+e) empresa cujo estatuto ou contrato social não seja pertinente e compatível com o objeto
+deste Pregão;
+f) empresa que se encontre em processo de dissolução, falência, fusão, cisão ou
+incorporação que impeça o cumprimento contratual, ressalvada a empresa em recuperação
+judicial ou extrajudicial que apresentar o respectivo plano aprovado e homologado pelo juízo
+competente, em plena vigência, ou certidão judicial que ateste sua aptidão econômica e
+financeira para participar do certame, conforme item 9.3.3;
+g) sociedades integrantes de um mesmo grupo econômico, assim entendidas aquelas que
+tenham diretores, sócios ou representantes legais comuns, ou que utilizem recursos
+materiais, tecnológicos ou humanos em comum, exceto se demonstrado que não agem
+representando interesse econômico em comum;
+h) no Lote 3 (Panifícios), exclusivamente, empresas que não se enquadrem como
+Microempresa (ME), Empresa de Pequeno Porte (EPP) ou equiparado, nos termos do art. 3º
+da Lei Complementar nº 123/2006 e do Decreto Municipal nº 1.842/2025.
+
+7. DO CREDENCIAMENTO NO SISTEMA ELETRÔNICO
+
+7.1. A participação no Pregão Eletrônico dar-se-á por meio de digitação da senha pessoal e
+intransferível do representante credenciado e subsequente cadastramento da proposta de
+preços, exclusivamente por meio do sistema eletrônico, observados data e horário limite
+estabelecidos no item 2 deste Edital.
+7.2. Para acesso ao sistema eletrônico, os interessados em participar do Pregão deverão
+dispor de chave de identificação e senha pessoal (intransferíveis), obtidas junto à plataforma
+COMPRAS BR.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+7.3. A chave de identificação e a senha poderão ser utilizadas em qualquer pregão eletrônico,
+salvo quando canceladas por solicitação do credenciado.
+7.4. É de exclusiva responsabilidade do usuário o sigilo da senha, bem como seu uso em
+qualquer transação efetuada diretamente ou por seu representante, não cabendo ao
+provedor do sistema ou ao Município responsabilidade por eventuais danos decorrentes do
+uso indevido da senha, ainda que por terceiros.
+7.5. O credenciamento do fornecedor e de seu representante legal junto ao sistema
+eletrônico implica a responsabilidade legal pelos atos praticados e a capacidade técnica para
+realização das transações inerentes ao pregão eletrônico.
+7.6. Caberá ao licitante acompanhar as operações no sistema eletrônico durante a sessão
+pública do pregão, ficando responsável pelo ônus decorrentes da perda de negócios diante
+da inobservância de quaisquer mensagens emitidas pelo sistema ou de sua desconexão.
+7.7. A participação do licitante nesta licitação implica a aceitação de todos os termos deste
+Edital e obrigará o proponente vencedor a entregar os gêneros alimentícios nas condições,
+locais, temperaturas, embalagens, validades e prazos definidos no Termo de Referência e no
+Estudo Técnico Preliminar.
+
+8. DA PROPOSTA
+
+8.1. O cadastramento da proposta exigida no Edital para o sistema eletrônico pressupõe o
+pleno conhecimento e atendimento às exigências previstas no Edital. O licitante será
+responsável por todas as transações que forem efetuadas em seu nome no sistema
+eletrônico, assumindo como firmes e verdadeiras suas propostas, lances e aceitação das
+regras de cumprimento de suas obrigações.
+8.2. Os licitantes interessados encaminharão, exclusivamente por meio do sistema
+eletrônico, proposta com o preço unitário e total de cada item que compõe o(s) lote(s)
+disputado(s), bem como, obrigatoriamente, a indicação da marca de cada produto ofertado,
+até a data e o horário estabelecidos para abertura da sessão pública.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+8.2.1. Em observância ao Termo de Referência (Anexo I), todos os itens componentes do lote
+disputado deverão conter cotação de preço e marca, sob pena de desclassificação da
+proposta para o respectivo lote.
+8.2.2. Para os itens in natura de hortifrúti ou produtos de fabricação própria em que não
+exista marca comercial industrializada, o licitante deverá informar o termo própria ou in
+natura (ou produtor rural), sendo vedada a inserção do nome ou razão social da licitante no
+campo de marca antes da fase de lances, sob pena de desclassificação por identificação
+indevida.
+8.2.3. Na proposta readequada, após a fase de lances, para o item Caldo de Peixe Pronto
+(Lote 1, item 1), deverão ser informadas a composição e a espécie de pescado utilizadas; e
+para o item Chá em Sachês (Lote 2, item 12), deverão ser informados sabor, ingredientes,
+marca e peso líquido, conforme exigido no Termo de Referência.
+8.3. O objeto descrito na proposta deverá estar totalmente e estritamente dentro das
+especificações técnicas, pesos líquidos, embalagens e prazos mínimos de validade contidos
+no Termo de Referência (Anexo I).
+8.4. A licitante deverá declarar, em campo próprio do sistema eletrônico, que cumpre
+plenamente os requisitos de habilitação e que sua proposta está em conformidade com as
+exigências do Edital.
+8.5. As propostas ficarão disponíveis no sistema eletrônico.
+8.6. Qualquer elemento que possa identificar a licitante antes da fase de abertura das
+propostas importa desclassificação da proposta, sem prejuízo das sanções previstas neste
+Edital.
+8.7. Até a data limite para o cadastramento da proposta, a licitante poderá retirar ou
+substituir a proposta anteriormente encaminhada.
+8.8. As propostas terão validade mínima de 60 (sessenta) dias, contados da data de abertura
+da sessão pública estabelecida no item 2 deste Edital.
+8.9. Decorrido o prazo de validade das propostas sem convocação para assinatura da Ata de
+Registro de Preços, ficam as licitantes liberadas dos compromissos assumidos.
+8.10. A declaração falsa relativa ao cumprimento dos requisitos de habilitação, à
+conformidade da proposta ou ao enquadramento como microempresa ou empresa de
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+pequeno porte sujeitará a licitante às sanções previstas neste Edital e na Lei Federal nº
+14.133/2021.
+8.11. Nos preços propostos deverão estar incluídos todos os custos diretos e indiretos
+necessários à perfeita execução do objeto, incluindo transporte (inclusive refrigerado para
+itens perecíveis e congelados), carga e descarga nas unidades escolares ou locais indicados
+nas Ordens de Compra, embalagens, encargos sociais, fretes, seguros em geral, encargos da
+legislação tributária, social, trabalhista e previdenciária, da infortunística do trabalho e
+responsabilidade civil por quaisquer danos causados a terceiros ou dispêndios resultantes de
+impostos, taxas, regulamentos e posturas municipais, estaduais e federais, enfim, tudo o que
+for necessário para o fornecimento total e completo do objeto desta licitação.
+8.12. Para composição do preço unitário e total de cada item e do lote, os participantes
+deverão considerar até 02 (dois) dígitos após a vírgula, não podendo os preços unitários ou o
+preço global do lote ultrapassar os valores máximos de referência fixados no Termo de
+Referência.
+8.13. A apresentação de proposta importa no compromisso, pelo licitante, com o
+cumprimento das normas sanitárias oficiais (ANVISA e MAPA), dos métodos de controle de
+qualidade, da cadeia de frio e da sistemática de inspeção oficial aplicável a cada item.
+8.14. No cadastramento da proposta inicial, o licitante declarará, em campo próprio do
+sistema, que:
+a) está ciente e concorda com as condições contidas no Edital e seus anexos, bem como de
+que a proposta apresentada compreende a integralidade dos custos para atendimento dos
+direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas
+infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta
+vigentes na data de sua entrega em definitivo e que cumpre plenamente os requisitos de
+habilitação definidos no instrumento convocatório;
+b) não emprega menor de 18 (dezoito) anos em trabalho noturno, perigoso ou insalubre e
+não emprega menor de 16 (dezesseis) anos, salvo menor, a partir de 14 (quatorze) anos, na
+condição de aprendiz, nos termos do art. 7º, inciso XXXIII, da Constituição Federal;
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+c) não possui, em sua cadeia produtiva, empregados executando trabalho degradante ou
+forçado, observando o disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da
+Constituição Federal;
+d) cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado
+da Previdência Social, previstas em lei e em outras normas específicas.
+
+9. DOCUMENTOS DE HABILITAÇÃO
+
+9.1. Os documentos exigidos para habilitação serão enviados exclusivamente por meio do
+sistema eletrônico, apenas pelo licitante vencedor, em formato digital, no prazo de 02 (duas)
+horas, contado da solicitação do(a) Pregoeiro(a), prorrogável por igual período mediante
+solicitação justificada aceita pelo(a) Pregoeiro(a).
+
+9.2. HABILITAÇÃO JURÍDICA
+a) registro comercial, no caso de empresário individual, ou certificado da condição de
+Microempreendedor Individual (CCMEI), quando aplicável;
+b) ato constitutivo, estatuto ou contrato social em vigor da empresa, devidamente
+registrado, em se tratando de sociedades comerciais, e, no caso de sociedade por ações,
+acompanhado de documentos de eleição de seus administradores atuais;
+c) inscrição do ato constitutivo, no caso de sociedade civil, acompanhada de prova de
+constituição da diretoria em exercício;
+d) decreto de autorização, em se tratando de empresa ou sociedade estrangeira em
+funcionamento no País, e ato de registro ou autorização para funcionamento, expedido pelo
+órgão competente, quando a atividade assim o exigir.
+
+9.3. HABILITAÇÃO ECONÔMICO-FINANCEIRA
+9.3.1. Certidão negativa de falência, recuperação judicial ou extrajudicial, expedida pelo
+distribuidor ou pelos cartórios de registro da falência, recuperação judicial ou recuperação
+extrajudicial da sede da pessoa jurídica.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+9.3.2. Caso na certidão conste qualquer ação judicial distribuída, deverão ser apresentados
+os comprovantes de quitação dos débitos ou certidão explicativa que aponte a situação da
+demanda judicial.
+9.3.3. Caso a licitante encontre-se em recuperação judicial, deverá ser apresentado, junto
+com a certidão positiva, o plano de recuperação judicial devidamente aprovado e
+homologado pelo juízo competente, em plena vigência, ou outro documento ou certidão
+emitido pela instância judicial competente, certificando a aptidão econômica e financeira
+para participar do certame.
+
+9.4. HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA
+a) prova de inscrição da empresa no Cadastro Nacional da Pessoa Jurídica (CNPJ);
+b) prova de inscrição no Cadastro de Contribuintes estadual ou municipal, se houver, relativo
+ao domicílio ou sede do licitante, pertinente ao seu ramo de atividade e compatível com o
+objeto contratual;
+c) prova de regularidade para com a Fazenda Federal, mediante apresentação da Certidão
+Conjunta de Débitos relativos a Tributos Federais e à Dívida Ativa da União expedida pela
+Secretaria da Receita Federal conjuntamente com a Procuradoria-Geral da Fazenda Nacional;
+d) prova de regularidade para com a Fazenda Estadual do domicílio ou sede da licitante,
+expedida pelo órgão competente;
+e) prova de regularidade para com a Fazenda Municipal do domicílio ou sede da licitante,
+expedida pelo órgão competente;
+f) prova de regularidade relativa ao Fundo de Garantia por Tempo de Serviço (FGTS),
+demonstrando situação regular no cumprimento dos encargos sociais instituídos por lei;
+g) prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante
+apresentação de Certidão Negativa de Débitos Trabalhistas (CNDT), nos termos do Título VIIA da Consolidação das Leis do Trabalho, instituída pela Lei Federal nº 12.440/2011.
+
+9.5. QUALIFICAÇÃO TÉCNICA
+9.5.1. Apresentação de, no mínimo, 01 (um) Atestado de Capacidade Técnica, fornecido por
+pessoa jurídica de direito público ou privado, em papel timbrado, contendo CNPJ, nome,
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+cargo, assinatura e identificação do responsável pela emissão, que comprove a aptidão da
+licitante para o fornecimento de gêneros alimentícios em características, quantidades e
+prazos compatíveis ou similares com o(s) lote(s) disputado(s), atestando o cumprimento
+satisfatório dos prazos e da qualidade dos produtos.
+9.5.2. Alvará Sanitário (ou Licença Sanitária) vigente do estabelecimento da licitante, emitido
+pela Vigilância Sanitária ou outro órgão competente para a comercialização de alimentos,
+com fundamento no art. 67, inciso IV, da Lei Federal nº 14.133/2021 e conforme previsto no
+item 10.2 do Termo de Referência.
+9.5.3. O Alvará de Licença e Funcionamento vigente do estabelecimento (ou documento
+equivalente que comprove a regularidade do funcionamento ou dispensa legal), bem como
+as licenças sanitárias e certificados de vistoria dos veículos destinados ao transporte de
+alimentos perecíveis, congelados ou refrigerados exigidos no Estudo Técnico Preliminar e no
+item 10.3 do Termo de Referência, constituem condições prévias à assinatura da Ata de
+Registro de Preços e requisitos contínuos de execução contratual, devendo ser comprovados
+pela adjudicatária antes da formalização da Ata e mantidos vigentes durante todas as
+entregas, sob pena de recusa do recebimento das mercadorias e aplicação das sanções
+cabíveis.
+
+9.6. DEMAIS DECLARAÇÕES
+9.6.1. Declaração Unificada devidamente preenchida e assinada pelo representante legal da
+licitante, conforme modelo disposto no Anexo II deste Edital, contemplando, quando se
+tratar de ME/EPP, a declaração expressa de enquadramento nos termos do art. 3º da Lei
+Complementar nº 123/2006 e de observância ao teto anual de R$ 4.800.000,00 em contratos
+celebrados com a Administração Pública no ano-calendário da licitação (art. 4º, § 2º, da Lei
+Federal nº 14.133/2021).
+
+9.7. OBSERVAÇÕES RELATIVAS À HABILITAÇÃO
+9.7.1. Na análise dos documentos de habilitação, o(a) Pregoeiro(a) poderá sanar erros ou
+falhas que não alterem a substância dos documentos e sua validade jurídica, mediante
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+despacho fundamentado registrado e acessível a todos, atribuindo-lhes eficácia para fins de
+habilitação e classificação.
+9.7.2. Em se tratando de microempresa, empresa de pequeno porte ou equiparado, havendo
+alguma restrição na comprovação da regularidade fiscal e trabalhista, será assegurado o
+prazo de 5 (cinco) dias úteis, cujo termo inicial corresponderá ao momento em que a
+proponente for declarada vencedora do certame, prorrogável por igual período, a critério da
+Administração, para a regularização da documentação, pagamento ou parcelamento do
+débito, e emissão de eventuais certidões negativas ou positivas com efeito de negativa, nos
+termos dos arts. 42 e 43 da Lei Complementar nº 123/2006 e do art. 5º do Decreto
+Municipal nº 1.842/2025.
+9.7.3. O benefício previsto no item 9.7.2 abrange exclusivamente a comprovação de
+regularidade fiscal e trabalhista, devendo a licitante ME/EPP apresentar toda documentação
+exigida mesmo que contenha restrição, não se aplicando tal prazo à habilitação jurídica,
+econômico-financeira ou qualificação técnica.
+9.7.4. Para os documentos de habilitação que não apresentarem prazo de validade expresso,
+considerar-se-á o prazo de 90 (noventa) dias a partir da data de emissão.
+9.7.5. A documentação de habilitação deverá ser apresentada em nome do licitante que será
+responsável pela execução da Ata de Registro de Preços e faturamento, com o mesmo
+número do CNPJ e endereço. Serão aceitos documentos com a mesma razão social, porém
+CNPJ e endereço diversos, quando tiverem validade legal para matriz e todas as filiais.
+9.7.6. A licitante que entender estar desobrigada de apresentar qualquer documento de
+habilitação deverá demonstrar essa situação, juntando o respectivo comprovante legal.
+9.7.7. Em cada fase do julgamento, é facultado ao(à) Pregoeiro(a) realizar diligências visando
+esclarecer ou complementar a instrução do processo, nos termos do art. 64 da Lei Federal nº
+14.133/2021.
+9.7.8. Serão consideradas inabilitadas as licitantes que deixarem de apresentar a
+documentação solicitada ou apresentarem-na com vícios insanáveis.
+9.7.9. Todos os documentos deverão ser apresentados em plena validade.
+9.7.10. Como condição prévia ao exame da documentação de habilitação e, novamente,
+antes da formalização da Ata de Registro de Preços (art. 91, § 4º, da Lei Federal nº
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+14.133/2021), será verificado eventual enquadramento nas vedações elencadas neste Edital
+mediante consulta ao Cadastro Nacional de Empresas Inidôneas e Suspensas (CEIS) e ao
+Cadastro Nacional de Empresas Punidas (CNEP), em nome da sociedade empresária licitante
+(matriz e eventual filial) e de seu sócio majoritário (art. 12 da Lei Federal nº 8.429/1992 e art.
+160 da Lei Federal nº 14.133/2021).
+9.7.10.1. A existência de apontamento no CEIS ou no CNEP não acarretará a inabilitação
+automática da licitante, devendo o(a) Pregoeiro(a) verificar previamente a vigência, a
+natureza jurídica, o ente federativo sancionador e a extensão subjetiva e territorial da
+penalidade registrada.
+9.7.10.2. A sanção de impedimento de licitar e contratar prevista no art. 156, inciso III e § 4º,
+da Lei Federal nº 14.133/2021 (bem como o impedimento do art. 7º da Lei nº 10.520/2002 e
+a suspensão temporária do art. 87, inciso III, da Lei nº 8.666/1993, se ainda vigentes)
+impedirá a participação e a contratação somente quando aplicada pela Administração
+Pública direta ou indireta do Município de Laurentino/SC.
+9.7.10.3. A sanção de declaração de inidoneidade para licitar ou contratar prevista no art.
+156, inciso IV e § 5º, da Lei Federal nº 14.133/2021 (ou no art. 87, inciso IV, da Lei nº
+8.666/1993, se ainda vigente) possui abrangência nacional e impedirá a participação e a
+contratação no Município de Laurentino/SC independentemente do órgão ou ente federativo
+sancionador.
+9.7.10.4. Quanto aos registros constantes no CNEP decorrentes da Lei Federal nº
+12.846/2013, a aplicação isolada de multa ou publicação extraordinária não impede a
+participação no certame, operando-se o impedimento somente quando a decisão
+administrativa ou judicial (inclusive por ato de improbidade administrativa) impuser
+proibição vigente de contratar com o Poder Público que alcance o Município de Laurentino/
+SC.
+9.7.10.5. Constatada a existência de registro no CEIS ou no CNEP cuja penalidade já esteja
+expirada ou não alcance o Município de Laurentino/SC, o(a) Pregoeiro(a) juntará os extratos
+das consultas aos autos e registrará nota fundamentada em ata, atestando expressamente a
+regularidade da participação da licitante.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+9.7.11. A documentação exigida para fins de habilitação jurídica, fiscal, social, trabalhista e
+econômico-financeira poderá ser substituída pelo registro cadastral regular no SICAF, nos
+documentos por ele abrangidos.
+
+10. ABERTURA DA SESSÃO PÚBLICA
+
+10.1. A abertura da sessão pública deste Pregão, conduzida pelo(a) Pregoeiro(a), ocorrerá na
+data e na hora indicadas no item 2 deste Edital, no portal eletrônico COMPRAS BR.
+10.2. Durante a sessão pública, a comunicação entre o(a) Pregoeiro(a) e as licitantes ocorrerá
+exclusivamente mediante troca de mensagens, em campo próprio do sistema eletrônico.
+10.3. Cabe à licitante acompanhar as operações no sistema eletrônico durante a sessão
+pública do Pregão, ficando responsável pelo ônus decorrente da perda de negócios diante da
+inobservância de qualquer mensagem emitida pelo sistema ou de sua desconexão.
+
+11. DA CLASSIFICAÇÃO DAS PROPOSTAS
+
+11.1.
+
+O(A)
+
+Pregoeiro(a)
+
+verificará
+
+as
+
+propostas
+
+apresentadas
+
+e desclassificará,
+
+motivadamente, aquelas que não estejam em conformidade com os requisitos estabelecidos
+neste Edital.
+11.2. Será desclassificada a proposta que identifique o licitante antes da fase competitiva.
+11.3. Somente as licitantes com propostas classificadas participarão da fase de lances.
+11.4. Todas as propostas classificadas serão consideradas lances na fase de disputas e
+ordenadas por valor.
+11.5. A desclassificação será sempre fundamentada e registrada no sistema.
+11.6. O sistema ordenará automaticamente as propostas classificadas, sendo que somente
+estas participarão da fase de lances.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+12. DA FORMULAÇÃO DE LANCES
+
+12.1. A partir do horário previsto no Edital e no portal eletrônico COMPRAS BR, terá início a
+sessão pública do pregão, na forma eletrônica, com a divulgação das propostas de preços
+recebidas e abertura da etapa de lances feita pelo(a) Pregoeiro(a).
+12.2. Aberta a etapa competitiva, os representantes das empresas participantes deverão
+estar conectados ao sistema para participar da sessão de lances. A cada lance ofertado, o
+participante será imediatamente informado de seu recebimento, respectivo horário de
+registro e valor, mantendo-se em sigilo a identificação de todos os demais ofertantes.
+12.3. Fica a critério do(a) Pregoeiro(a) a autorização para correção ou exclusão de lances com
+valores digitados errados ou situação semelhante, desde que o pedido ocorra por solicitação
+do representante exclusivamente por meio do portal eletrônico onde ocorre a sessão e
+enquanto estiver aberta a fase de lances.
+12.4. No caso de desconexão com o(a) Pregoeiro(a) no decorrer da etapa competitiva do
+Pregão, o sistema eletrônico poderá permanecer acessível às licitantes para a recepção dos
+lances, retornando o(a) Pregoeiro(a), assim que possível, sua atuação no certame, sem
+prejuízo dos atos realizados.
+12.5. Quando a desconexão persistir por tempo superior a 10 (dez) minutos, a sessão do
+Pregão será suspensa e terá reinício somente após comunicação expressa aos representantes
+das empresas participantes, por meio de mensagem eletrônica no chat do portal, divulgando
+data e hora de reabertura da sessão.
+
+13. MODO DE DISPUTA ABERTO
+
+13.1. Neste pregão, o modo de disputa adotado é o aberto, em que os licitantes
+apresentarão lances públicos e sucessivos, com prorrogações.
+13.2. A etapa de lances da sessão pública terá duração de 10 (dez) minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos 02
+(dois) minutos do período de duração da sessão pública.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+13.3. A prorrogação automática da etapa de lances, de que trata o item anterior, será de 02
+(dois) minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse período
+de prorrogação, inclusive no caso de lances intermediários.
+13.4. O intervalo mínimo de diferença de valores entre os lances, que incidirá tanto em
+relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta,
+deverá ser de R$ 0,01 (um centavo).
+13.5. Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão pública
+encerrar-se-á automaticamente.
+13.6. O sistema informará a proposta de menor preço imediatamente após o encerramento
+da etapa de lances ou, quando for o caso, após negociação e decisão pelo(a) Pregoeiro(a)
+acerca da aceitação do lance de menor valor.
+
+14. DO BENEFÍCIO ÀS MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE
+
+14.1. A licitante enquadrada como microempresa, empresa de pequeno porte ou equiparado
+deverá declarar, em campo próprio do sistema eletrônico e na Declaração Unificada (Anexo
+II), que atende aos requisitos do art. 3º da Lei Complementar nº 123/2006 (alterada pelas
+Leis Complementares nº 147/2014 e nº 155/2016) e que não extrapolou o limite previsto no
+art. 4º, § 2º, da Lei Federal nº 14.133/2021 para fazer jus aos benefícios previstos na
+legislação federal e no Decreto Municipal nº 1.842/2025.
+14.2. Nos lotes destinados à ampla concorrência (Lotes 1, 2 e 4), após a fase de lances, se a
+proposta mais bem classificada não tiver sido apresentada por microempresa ou empresa de
+pequeno porte, e houver proposta de microempresa ou empresa de pequeno porte que seja
+igual ou até 5% (cinco por cento) superior à proposta mais bem classificada, configura-se
+empate ficto e proceder-se-á da seguinte forma, conforme art. 6º do Decreto Municipal nº
+1.842/2025 e arts. 44 e 45 da Lei Complementar nº 123/2006:
+a) a microempresa ou a empresa de pequeno porte mais bem classificada poderá, no prazo
+máximo de 5 (cinco) minutos, contados do envio da mensagem automática pelo sistema,
+apresentar uma última oferta, obrigatoriamente inferior à proposta do primeiro colocado,
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+situação em que, atendidas as exigências habilitatórias e observado o valor máximo
+estimado para a contratação, será adjudicado em seu favor o respectivo lote;
+b) não sendo vencedora a microempresa ou a empresa de pequeno porte mais bem
+classificada na forma da alínea anterior, o sistema convocará automaticamente as licitantes
+remanescentes que porventura se enquadrem na situação de empate ficto, na ordem
+classificatória, para o exercício do mesmo direito;
+c) a convocada que não apresentar nova proposta dentro do prazo de 5 (cinco) minutos,
+controlados pelo sistema, decairá do direito previsto nos arts. 44 e 45 da Lei Complementar
+nº 123/2006;
+d) na hipótese de não contratação nos termos previstos nesta seção, o procedimento
+licitatório prosseguirá com as demais licitantes, retomando-se a classificação original.
+14.3. No Lote 3 (Panifícios), cujo valor estimado é de R$ 60.958,60 (inferior a R$ 80.000,00),
+a participação é exclusiva para ME, EPP e equiparados, nos termos do art. 7º do Decreto
+Municipal nº 1.842/2025 e art. 48, inciso I, da Lei Complementar nº 123/2006, aplicando-se
+ainda a prioridade de contratação para as ME e EPP sediadas na Região Metropolitana do
+Alto Vale do Itajaí, conforme art. 10 do Decreto Municipal nº 1.842/2025 e art. 48, § 3º, da
+Lei Complementar nº 123/2006.
+
+15. CRITÉRIOS DE DESEMPATE
+
+15.1. Nos lotes de ampla concorrência (Lotes 1, 2 e 4), quando constatado o empate ficto
+previsto nos arts. 44 e 45 da Lei Complementar nº 123/2006 e no art. 6º do Decreto
+Municipal nº 1.842/2025, o(a) Pregoeiro(a) aplicará o critério de preferência em favor da
+ME/EPP que tiver declarado tal condição no cadastramento junto ao portal eletrônico. Após
+o exercício do direito de preferência, o(a) Pregoeiro(a) poderá negociar melhor preço caso a
+oferta ainda não atinja o valor de referência definido pela Administração.
+15.2. No Lote 3 (Panifícios), cujo valor estimado não ultrapassa R$ 80.000,00 (oitenta mil
+reais), será concedido benefício e prioridade de contratação para as Microempresas (ME) e
+Empresas de Pequeno Porte (EPP) sediadas regionalmente na Região Metropolitana do Alto
+Vale do Itajaí sobre as demais, até o limite legal estabelecido no art. 10 do Decreto Municipal
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+nº 1.842/2025 (publicado no Diário Oficial do Município Edição nº 791, Ordinária, de 12 de
+agosto de 2025) e no art. 48, § 3º, da Lei Complementar nº 123/2006, com a redação dada
+pela Lei Complementar nº 147/2014.
+15.3. Persistindo empate real entre duas ou mais propostas, serão utilizados os critérios de
+desempate previstos no art. 60 da Lei Federal nº 14.133/2021.
+
+16. NEGOCIAÇÃO E JULGAMENTO
+
+16.1. Encerrada a etapa de envio de lances da sessão pública, inclusive com a realização do
+desempate ou exercício de preferência, se for o caso, o(a) Pregoeiro(a) deverá encaminhar
+contraproposta ao licitante que apresentou o melhor preço, pelo sistema eletrônico, para
+que seja obtida proposta mais vantajosa para a Administração.
+16.2. Encerrada a etapa de negociação, será examinada a proposta classificada em primeiro
+lugar quanto à adequação ao objeto e à compatibilidade dos preços unitários e global do lote
+em relação aos valores máximos de referência fixados no Termo de Referência.
+16.3. Não serão consideradas, para julgamento das propostas, vantagens não previstas neste
+Edital.
+
+17. DA ACEITABILIDADE DA PROPOSTA
+
+17.1. A empresa vencedora de cada lote deverá enviar ao(à) Pregoeiro(a), via sistema
+eletrônico, a Proposta de Preços readequada ao último lance ofertado após a negociação, no
+prazo de 02 (duas) horas, contendo a discriminação de todos os itens do lote, marcas,
+quantidades, valores unitários e totais (limitados aos valores máximos de referência do
+Termo de Referência, vedada a compensação de item acima do limite mediante desconto
+global) e, quando aplicável, as informações complementares exigidas no item 8.2.3.
+17.2. O prazo previsto para apresentação da proposta final readequada poderá ser dilatado,
+devidamente justificado e a critério do(a) Pregoeiro(a).
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+17.3. Considerar-se-á inexequível a proposta que não venha a ter demonstrada sua
+viabilidade por meio de documentação que comprove que os custos envolvidos na
+contratação são coerentes com os de mercado do objeto deste Pregão.
+
+18. VERIFICAÇÃO DA HABILITAÇÃO
+
+18.1. Os documentos de habilitação de que trata o item 9, enviados na plataforma eletrônica
+pela empresa vencedora, serão examinados pelo(a) Pregoeiro(a), que verificará a
+autenticidade das certidões junto aos sítios eletrônicos oficiais de órgãos e entidades
+emissoras.
+18.2. A beneficiária da Lei Complementar nº 123/2006 e do Decreto Municipal nº
+1.842/2025 que tenha apresentado a Declaração Unificada exigida no item 9.6.1 (Anexo II)
+com opção de enquadramento ME/EPP e que possua alguma restrição na comprovação de
+regularidade fiscal e/ou trabalhista terá sua habilitação condicionada ao envio de nova
+documentação que comprove a sua regularidade, no prazo de 5 (cinco) dias úteis a contar do
+momento em que for declarada vencedora, prazo que poderá ser prorrogado uma única vez,
+por igual período, a critério da Administração, desde que requerido pelo interessado, de
+forma motivada e durante o transcurso do respectivo prazo.
+18.3. Na hipótese de a proposta vencedora não ser aceitável ou o licitante não atender às
+exigências para habilitação, o(a) Pregoeiro(a) examinará a proposta subsequente e assim
+sucessivamente, na ordem de classificação, até a apuração de uma proposta que atenda ao
+Edital.
+18.4. Constatado o atendimento às exigências estabelecidas neste Edital, o licitante será
+declarado vencedor, oportunizando-se a manifestação da intenção de recurso.
+
+19. RECURSOS
+
+19.1. Declarado o vencedor, qualquer licitante poderá manifestar, de forma imediata e
+motivada, diretamente no sistema eletrônico, no prazo de 15 (quinze) minutos a partir da
+abertura informada no chat, a intenção de recorrer em fase recursal única contra decisões
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+do(a) Pregoeiro(a) relativas ao julgamento das propostas e/ou à habilitação ou inabilitação
+de licitantes (art. 165, § 1º, da Lei Federal nº 14.133/2021).
+19.2. A falta de manifestação imediata e motivada no prazo estabelecido importará a
+preclusão do direito de recurso.
+19.3. Admitida a intenção de recurso, o recorrente deverá apresentar as razões recursais
+exclusivamente pelo sistema eletrônico no prazo de 03 (três) dias úteis, contado da data de
+intimação ou de lavratura da ata, ficando os demais licitantes desde logo intimados para
+apresentar contrarrazões em igual prazo de 03 (três) dias úteis, que começará a correr do
+término do prazo do recorrente.
+19.4. Não serão conhecidos recursos apresentados fora do prazo legal ou subscritos por
+representante não habilitado legalmente ou não identificado no processo para responder
+pelo proponente.
+19.5. O acolhimento do recurso implicará invalidação apenas de ato insuscetível de
+aproveitamento.
+19.6. O pedido de reconsideração poderá ser feito no prazo de 03 (três) dias úteis, contado
+da data de intimação, relativamente a ato do qual não caiba recurso hierárquico.
+19.7. O recurso interposto e o pedido de reconsideração terão efeito suspensivo ao ato ou à
+decisão recorrida, até que sobrevenha decisão final da autoridade competente.
+19.8. O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão
+recorrida, que, se não reconsiderar o ato ou a decisão no prazo de 03 (três) dias úteis,
+encaminhará o recurso com a sua motivação à autoridade superior, a qual deverá proferir
+sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos.
+19.9. Será assegurado ao licitante vista dos elementos indispensáveis à defesa de seus
+interesses.
+
+20. ENCERRAMENTO DA LICITAÇÃO
+
+20.1. Encerradas as fases de julgamento e habilitação, e exauridos os recursos
+administrativos, o processo licitatório será encaminhado à autoridade superior, que poderá:
+a) determinar o retorno dos autos para saneamento de irregularidades;
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+b) revogar a licitação por motivo de conveniência e oportunidade;
+c) proceder à anulação da licitação, de ofício ou mediante provocação de terceiros, sempre
+que presente ilegalidade insanável;
+d) adjudicar o objeto e homologar a licitação.
+20.2. Ao pronunciar a nulidade, a autoridade indicará expressamente os atos com vícios
+insanáveis, tornando sem efeito todos os subsequentes que deles dependam, e dará ensejo à
+apuração de responsabilidade de quem lhes tenha dado causa.
+20.3. O motivo determinante para a revogação do processo licitatório deverá ser resultante
+de fato superveniente devidamente comprovado.
+20.4. Nos casos de anulação e revogação, deverá ser assegurada a prévia manifestação dos
+interessados.
+
+21. CONDIÇÕES DE CONTRATAÇÃO
+
+21.1. Homologado o processo licitatório, a empresa vencedora será convocada via e-mail a
+assinar a Ata de Registro de Preços, que obedecerá à minuta constante no Anexo III deste
+Edital, no prazo de 05 (cinco) dias úteis contados da convocação emitida pelo setor
+competente, sob pena de decair do direito à contratação.
+21.2. Como condição prévia à assinatura da Ata de Registro de Preços, a adjudicatária deverá
+comprovar a vigência do Alvará de Licença e Funcionamento do estabelecimento (ou
+comprovante de dispensa legal) e, para os lotes que envolvam alimentos perecíveis,
+congelados ou refrigerados (especialmente Lotes 1, 3 e 4), o atendimento às condições
+sanitárias de transporte previstas no Estudo Técnico Preliminar e no item 10.3 do Termo de
+Referência (licença sanitária e certificado de vistoria do veículo de transporte de alimentos e
+adequação para controle de temperatura, quando aplicável).
+21.3. O prazo de convocação poderá ser prorrogado 01 (uma) vez, por igual período,
+mediante solicitação da parte durante seu transcurso, devidamente justificada, e desde que
+o motivo apresentado seja aceito pela Administração.
+21.4. Será facultado à Administração, quando o convocado não assinar a Ata de Registro de
+Preços ou não aceitar ou não retirar o instrumento equivalente no prazo e nas condições
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+estabelecidas neste Edital, convocar os licitantes remanescentes do cadastro de reserva ou
+na ordem de classificação, para a celebração da Ata de Registro de Preços nas condições
+propostas pelo licitante vencedor.
+21.5. Decorrido o prazo de validade da proposta sem convocação para a contratação, ficarão
+os licitantes liberados dos compromissos assumidos.
+21.6. A recusa injustificada do adjudicatário em assinar a Ata de Registro de Preços ou em
+aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração
+caracteriza o descumprimento total da obrigação assumida e o sujeitará às penalidades
+legalmente estabelecidas na Lei Federal nº 14.133/2021.
+21.7. Os documentos serão emitidos preferencialmente sob a forma eletrônica, sendo que
+sua assinatura digital será verificada no serviço de validação de assinaturas eletrônicas do
+Governo Federal (https://validar.iti.gov.br/), devendo constar como válida.
+21.8. A vigência da Ata de Registro de Preços será de 01 (um) ano, contado a partir do
+primeiro dia útil subsequente à data de divulgação no Diário Oficial dos Municípios (DOM/
+SC) e no PNCP, podendo ser prorrogada por igual período, mediante anuência do fornecedor,
+desde que comprovado o preço vantajoso, nos termos do art. 84 da Lei Federal nº
+14.133/2021.
+
+22. DAS OBRIGAÇÕES DA CONTRATADA
+
+22.1. Além das obrigações legais, regulamentares e das demais constantes neste Edital, no
+Termo de Referência (Anexo I) e no Estudo Técnico Preliminar (Anexo IV), obriga-se ainda a
+empresa vencedora a:
+a) manter, durante todo o período de vigência da Ata de Registro de Preços, e-mail
+institucional e telefone oficiais atualizados, vigentes e operacionais, para recebimento de
+Ordens de Compra, notificações, ofícios, adendos, renovações e demais atos administrativos;
+b) assinar a Ata de Registro de Preços no prazo estabelecido no item 21.1;
+c) cumprir rigorosamente todas as especificações técnicas, prazos de validade remanescente,
+padrões de rotulagem, acondicionamento e condições de transporte estabelecidos no Termo
+de Referência e no Estudo Técnico Preliminar;
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+d) manter, durante toda a vigência da Ata de Registro de Preços, todas as condições de
+habilitação, regularidade sanitária e qualificação exigidas na licitação;
+e) fornecer os produtos perecíveis, congelados e refrigerados exclusivamente em veículos ou
+compartimentos refrigerados ou isotérmicos dotados de controle adequado de temperatura
+e devidamente licenciados pelo órgão sanitário competente, mantendo entregadores
+uniformizados, identificados e em conformidade com as boas práticas de higiene;
+f) enviar os arquivos eletrônicos XML e PDF das Notas Fiscais Eletrônicas (NF-e) para o
+endereço eletrônico nfe@laurentino.sc.gov.br;
+g) substituir, às suas expensas e sem ônus adicionais para o Município, quaisquer gêneros
+alimentícios entregues fora das especificações, com avarias nas embalagens, validade
+insuficiente ou em desacordo com a Ordem de Compra, de imediato sempre que possível e,
+em qualquer hipótese, no prazo máximo de até 24 (vinte e quatro) horas corridas contadas
+do recebimento da notificação para produtos perecíveis (inclusive refrigerados, congelados,
+hortifrutícolas frescos, ovos e pães) e em até 03 (três) dias úteis contados do recebimento da
+notificação para os demais gêneros, conforme itens 3.6.1 e 3.6.2 do Termo de Referência;
+h) responsabilizar-se pelos ônus resultantes de quaisquer ações, demandas, custos e
+despesas decorrentes de danos ocorridos por culpa sua ou de qualquer de seus empregados
+e prepostos, obrigando-se por quaisquer responsabilidades decorrentes de ações judiciais
+movidas por terceiros ligadas ao cumprimento do presente instrumento;
+i) responder exclusivamente pelos encargos trabalhistas, previdenciários, fiscais, comerciais e
+de transporte resultantes da execução da Ata de Registro de Preços;
+j) cumprir, ao longo de toda a execução, a reserva de cargos prevista em lei para pessoa com
+deficiência, para reabilitado da Previdência Social ou para aprendiz, bem como comprovar o
+seu cumprimento sempre que solicitado pela Administração, com a indicação dos
+empregados que preencherem as referidas vagas.
+
+23. DAS OBRIGAÇÕES DO CONTRATANTE
+
+23.1. O regime jurídico desta contratação confere ao Contratante as prerrogativas da Lei
+Federal nº 14.133/2021, obrigando-se o Município a:
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+a) acompanhar, fiscalizar e avaliar o fornecimento dos gêneros alimentícios sob os aspectos
+quantitativo, qualitativo e sanitário, anotando em registro próprio as ocorrências detectadas;
+b) emitir as Ordens de Compra à empresa detentora da Ata de acordo com as necessidades
+da Rede Municipal de Ensino e cronograma da nutricionista responsável, respeitando os
+prazos para atendimento;
+c) comunicar à contratada qualquer irregularidade verificada no fornecimento, podendo
+recusar o recebimento de produtos que estejam em desacordo com as especificações e
+condições do Termo de Referência;
+d) prestar as informações e os esclarecimentos que venham a ser solicitados pelo licitante
+vencedor;
+e) efetuar o pagamento na forma ajustada neste Edital, no Termo de Referência e na Ata de
+Registro de Preços;
+f) notificar previamente a contratada quando da instauração de procedimento para aplicação
+de penalidades.
+
+24. GESTÃO E FISCALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS
+
+24.1. A gestão e a fiscalização da Ata de Registro de Preços serão exercidas em observância
+às regras do Decreto Municipal nº 1.698/2024 e da Lei Federal nº 14.133/2021.
+24.2. A gestão da Ata de Registro de Preços ficará a cargo da gestora designada no
+Documento de Formalização de Demanda, Sra. Rubia da Silva Baldo, Secretária Municipal de
+Educação, Cultura e Esportes, ou servidor que vier a substituí-la formalmente.
+24.3. A execução e o recebimento do objeto deverão ser acompanhados e fiscalizados pelo
+fiscal indicado no Documento de Formalização de Demanda, Sr. Max Venturi, Nutricionista
+Responsável Técnico (CRN-10 nº 14216), ou servidor formalmente designado pela
+Administração.
+24.4. Dentre as responsabilidades do fiscal está a obrigação de anotar, em registro próprio,
+todas as ocorrências relacionadas à execução da Ata de Registro de Preços, inclusive quanto
+ao fiel cumprimento das condições sanitárias, de temperatura, rotulagem e validade,
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+determinando o que for necessário para a regularização de eventuais faltas ou defeitos
+observados.
+
+25. DOS RECURSOS ORÇAMENTÁRIOS
+
+25.1. Por se tratar de licitação processada pelo Sistema de Registro de Preços, não é
+obrigatória a indicação prévia da dotação orçamentária nesta fase editalícia, sendo exigida
+somente para a formalização do contrato, emissão de nota de empenho, Ordem de Compra
+ou outro instrumento hábil, nos termos do art. 17 do Decreto Federal nº 11.462/2023, do
+Decreto Municipal nº 1.698/2024 e do item 11 do Termo de Referência.
+25.2. As despesas decorrentes das futuras aquisições correrão à conta das dotações
+orçamentárias próprias da Secretaria Municipal de Educação, Cultura e Esportes e dos
+recursos transferidos no âmbito do Programa Nacional de Alimentação Escolar (PNAE),
+consignadas no orçamento vigente do exercício de 2027 e subsequentes, em caso de
+prorrogação.
+
+26. PRAZO, LOCAL E CONDIÇÕES DE ENTREGA E RECEBIMENTO
+
+26.1. Após a assinatura da Ata de Registro de Preços, a detentora da Ata terá o prazo de até
+05 (cinco) dias úteis para alinhamento operacional com a Secretaria Municipal de Educação,
+Cultura e Esportes e com o Nutricionista Responsável Técnico, caso convocado, para
+definição do cronograma logístico de entregas nas unidades escolares e Centros de Educação
+Infantil de Laurentino/SC.
+26.2. O fornecimento será parcelado, de acordo com a demanda efetiva da Secretaria
+Municipal de Educação, Cultura e Esportes e cronograma emitido pelo Nutricionista
+Responsável Técnico, inexistindo quantitativos ou valores mínimos pré-determinados por
+pedido.
+26.3. O prazo máximo para entrega dos gêneros alimentícios será de até 07 (sete) dias,
+contados a partir do recebimento da respectiva Ordem de Compra (OC), diretamente no
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+endereço indicado na OC e no horário de expediente do órgão requisitante, devendo a
+entrega corresponder integralmente às quantidades relacionadas na respectiva ordem.
+26.4. Caso a contratada se veja impossibilitada de cumprir o prazo de entrega, deverá
+apresentar pedido fundamentado de prorrogação ao Departamento de Licitações em até 03
+(três) dias antes da data de vencimento inicialmente fixada, ficando a critério da
+Administração o acolhimento ou indeferimento do pedido, conforme itens 3.2 e 3.3 do
+Termo de Referência.
+26.5. Os gêneros alimentícios embalados deverão ser entregues em embalagens originais de
+fábrica, íntegras e lacradas, observando rigorosamente o critério de prazo de validade
+remanescente estabelecido no item 2.6 do Termo de Referência: na data de cada entrega, os
+gêneros sujeitos à indicação obrigatória de prazo de validade deverão apresentar prazo
+remanescente igual ou superior à metade do período compreendido entre a data de
+fabricação e a data final de validade (art. 13, §§ 1º e 2º, da Lei Federal nº 11.947/2009, com
+redação dada pela Lei Federal nº 15.226/2025), devendo os produtos dispensados de
+indicação obrigatória apresentar frescor, integridade e grau de maturação compatíveis com o
+consumo e com as especificações do Termo de Referência.
+26.6. O recebimento do objeto observará o disposto no item 3.5 do Termo de Referência:
+a) provisoriamente, no ato da entrega, para efeito de posterior verificação da conformidade
+com as especificações técnicas e sanitárias;
+b) definitivamente, após verificação da conformidade dos gêneros alimentícios com as
+especificações exigidas, no prazo máximo de 10 (dez) dias, mediante aposição de assinatura
+e data no atesto da Nota Fiscal pelo fiscal designado.
+26.7. O recebimento provisório ou definitivo não exclui a responsabilidade civil e contratual
+da contratada quanto aos vícios ocultos ou defeitos de qualidade constatados
+posteriormente, nos termos do Código de Defesa do Consumidor e da Lei Federal nº
+14.133/2021.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+27. DO PAGAMENTO
+
+27.1. O pagamento será efetuado pelo Município em até 30 (trinta) dias após a manifestação
+favorável (atesto) do setor fiscalizante na Nota Fiscal Eletrônica (NF-e) apresentada,
+observado o prazo máximo de 10 (dez) dias para emissão do atesto previsto no item 26.6,
+alínea b, e no item 3.5.2 do Termo de Referência, respeitada a ordem cronológica de
+pagamentos, mediante crédito em conta corrente de titularidade da contratada.
+27.2. O recebimento definitivo implica a entrega total dos itens solicitados na respectiva
+Ordem de Compra, nos locais indicados e com resolução de todas as pendências, bem como
+o envio dos arquivos XML e PDF da NF-e para o e-mail nfe@laurentino.sc.gov.br.
+27.3. Havendo erro na NF-e ou descumprimento das condições pactuadas, a tramitação será
+suspensa até a devida regularização pela contratada, reiniciando-se a contagem do prazo de
+pagamento a partir da data do aceite da nota reapresentada.
+27.4. O Município, quando exigível por força da legislação tributária em vigor, efetuará as
+retenções dos impostos e contribuições devidos, devendo o fornecedor destacar o valor da
+retenção na Nota Fiscal e cumprir as determinações legais pertinentes.
+27.5. Em caso de atraso no pagamento não causado pela contratada, o valor devido será
+atualizado monetariamente pelo INPC/IBGE, calculado proporcionalmente aos dias de atraso,
+nos termos do art. 92, inciso V, da Lei Federal nº 14.133/2021 e do item 4.4 do Termo de
+Referência.
+
+28. SANÇÕES ADMINISTRATIVAS
+
+28.1. Comete infração administrativa, nos termos do art. 155 da Lei Federal nº 14.133/2021,
+o licitante ou o contratado que:
+a) der causa à inexecução parcial da Ata de Registro de Preços ou do contrato;
+b) der causa à inexecução parcial da Ata de Registro de Preços ou do contrato que cause
+grave dano à Administração, ao funcionamento dos serviços públicos ou ao interesse
+coletivo;
+c) der causa à inexecução total da Ata de Registro de Preços ou do contrato;
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+d) deixar de entregar a documentação exigida para o certame;
+e) não mantiver a proposta, salvo em decorrência de fato superveniente devidamente
+justificado;
+f) não celebrar a Ata de Registro de Preços ou o contrato, ou não entregar a documentação
+exigida para a contratação, quando convocado dentro do prazo de validade de sua proposta;
+g) ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo
+justificado;
+h) apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação ou a execução da Ata de Registro de Preços;
+i) fraudar a licitação ou praticar ato fraudulento na execução da Ata de Registro de Preços;
+j) comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+k) praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+l) praticar ato lesivo previsto no art. 5º da Lei Federal nº 12.846/2013.
+28.2. Serão aplicadas ao responsável pelas infrações administrativas previstas no item 28.1
+deste Edital as seguintes sanções, nos termos do art. 156 da Lei Federal nº 14.133/2021:
+a) advertência;
+b) multa de no mínimo 0,5% (cinco décimos por cento) e máximo de 30% (trinta por cento)
+do valor do objeto licitado ou contratado;
+c) impedimento de licitar e contratar, no âmbito da Administração Pública direta e indireta
+do Município de Laurentino/SC, pelo prazo máximo de 03 (três) anos;
+d) declaração de inidoneidade para licitar ou contratar no âmbito da Administração Pública
+direta e indireta de todos os entes federativos, pelo prazo mínimo de 03 (três) anos e
+máximo de 06 (seis) anos.
+28.3. As sanções previstas nas alíneas a, c e d do item 28.2 deste Edital poderão ser aplicadas
+cumulativamente com a multa prevista na alínea b do mesmo item.
+28.4. A aplicação de multa de mora não impedirá que a Administração a converta em
+compensatória e promova o cancelamento da Ata de Registro de Preços ou a extinção
+unilateral do contrato, com a aplicação cumulada de outras sanções.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+28.5. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento
+eventualmente devido pela Administração ao contratado, além da perda desse valor, a
+diferença será descontada da garantia prestada, se houver, ou cobrada judicialmente.
+28.6. A aplicação das sanções previstas no item 28.2 deste Edital não exclui, em hipótese
+alguma, a obrigação de reparação integral do dano causado à Administração Pública.
+28.7. Para aplicação das sanções previstas nas alíneas b, c e d do item 28.2 deste Edital, o
+licitante ou o contratado será intimado para, no prazo de 15 (quinze) dias úteis contado da
+data de intimação, apresentar defesa escrita e especificar as provas que pretenda produzir.
+28.8. Na hipótese de deferimento de pedido de produção de novas provas ou de juntada de
+provas julgadas indispensáveis pela comissão, o licitante ou o contratado poderá apresentar
+alegações finais no prazo de 15 (quinze) dias úteis, contado da data da intimação.
+28.9. Serão indeferidas pela comissão, mediante decisão fundamentada, provas ilícitas,
+impertinentes, desnecessárias, protelatórias ou intempestivas.
+28.10. A personalidade jurídica poderá ser desconsiderada sempre que utilizada com abuso
+do direito para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos na Lei
+Federal nº 14.133/2021 ou para provocar confusão patrimonial, estendendo-se os efeitos
+das sanções aplicadas à pessoa jurídica aos seus administradores e sócios com poderes de
+administração, à pessoa jurídica sucessora ou à empresa do mesmo ramo com relação de
+coligação ou controle, observados, em todos os casos, o contraditório, a ampla defesa e a
+obrigatoriedade de análise jurídica prévia.
+28.11. É admitida a reabilitação do licitante ou contratado perante a própria autoridade que
+aplicou a penalidade, exigidos cumulativamente:
+a) reparação integral do dano causado à Administração Pública;
+b) pagamento da multa;
+c) transcurso do prazo mínimo de 01 (um) ano da aplicação da penalidade, no caso de
+impedimento de licitar e contratar, ou de 03 (três) anos da aplicação da penalidade, no caso
+de declaração de inidoneidade;
+d) cumprimento das condições de reabilitação definidas no ato punitivo;
+e) análise jurídica prévia, com posicionamento conclusivo quanto ao cumprimento dos
+requisitos definidos neste item.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+28.12. A sanção pelas infrações previstas nas alíneas h e l do item 28.1 deste Edital exigirá,
+como condição de reabilitação do licitante ou contratado, a implantação ou aperfeiçoamento
+de programa de integridade pelo responsável.
+
+29. DA PROTEÇÃO DE DADOS
+
+29.1. Ao participar deste processo licitatório, o representante legal da participante, titular de
+dados pessoais, declara ciência de que, para a instrução do certame e execução do objeto da
+Ata de Registro de Preços, o Contratante terá acesso a dados pessoais (tais como números de
+documentos, endereço eletrônico e cópias de documentos de identificação), os quais serão
+tratados pela Administração conforme autorização legal prevista no art. 7º, inciso II, da Lei
+Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais, LGPD).
+29.2. Tanto o Município quanto o fornecedor declaram estar cientes do inteiro teor da Lei
+Federal nº 13.709/2018 e obrigam-se a observar e respeitar o dever de proteção de dados
+pessoais, inclusive nos meios digitais, comprometendo-se a cumprir todas as condições e
+obrigações dispostas na referida legislação.
+29.3. O fornecedor declara que:
+a) respeita o direito à privacidade dos titulares de dados pessoais no âmbito da execução do
+objeto;
+b) realiza o melhor uso da tecnologia da informação para a segurança e integridade dos
+dados tratados;
+c) compromete-se a comunicar ao Município eventual alteração de sua razão social, controle
+acionário, diretoria, contrato ou estatuto social, enviando a documentação comprobatória no
+prazo de 60 (sessenta) dias a partir do registro da alteração.
+29.4. Os dados obtidos somente poderão ser utilizados para as finalidades que justificaram
+seu acesso, de acordo com a boa-fé e os princípios da LGPD, vedado seu compartilhamento
+indevido com terceiros.
+29.5. Bancos de dados formados a partir de contratações administrativas que armazenem
+dados pessoais deverão ser mantidos em ambiente virtual controlado, com registro
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+individual rastreável de tratamentos realizados, vedada qualquer utilização de dados ou
+informações do Município sem expressa autorização.
+
+30. DAS DISPOSIÇÕES GERAIS
+
+30.1. Homologada a licitação e assinada a Ata de Registro de Preços, o fornecedor registrado
+receberá Ordem de Compra ou instrumento equivalente conforme demanda.
+30.2. O proponente é responsável pela fidelidade e legitimidade das informações prestadas e
+dos documentos apresentados em qualquer fase da licitação. A falsidade de qualquer
+documento apresentado ou a inverdade das informações nele contidas implicará a imediata
+desclassificação do proponente ou, caso tenha sido o vencedor, o cancelamento do registro e
+dos pedidos, sem prejuízo das demais sanções cabíveis.
+30.3. É facultado ao(à) Pregoeiro(a), ou à autoridade superior, em qualquer fase da licitação,
+promover diligências com vistas a esclarecer ou complementar a instrução do processo,
+vedada a inclusão posterior de documento ou informação que deveria constar
+originariamente da proposta ou da habilitação, ressalvadas as hipóteses do art. 64 da Lei
+Federal nº 14.133/2021.
+30.4. Os licitantes intimados para prestar esclarecimentos adicionais deverão fazê-lo no
+prazo determinado pelo(a) Pregoeiro(a), sob pena de desclassificação ou inabilitação,
+enviando a resposta via sistema eletrônico quando cabível.
+30.5. As normas que disciplinam este Pregão serão sempre interpretadas em favor da
+ampliação da disputa entre os proponentes, desde que não comprometam o interesse da
+Administração, a finalidade pública, a segurança alimentar e a segurança da contratação.
+30.6. As publicações legais do Município ocorrerão no Diário Oficial dos Municípios de Santa
+Catarina (DOM/SC) e no Portal Nacional de Contratações Públicas (PNCP), sendo todas as
+informações relativas ao procedimento disponibilizadas no endereço eletrônico https://
+www.laurentino.sc.gov.br/licitacoes/ e no Portal da Transparência.
+30.7. Os casos não previstos neste Edital serão decididos pelo(a) Pregoeiro(a) e observarão a
+Lei Federal nº 14.133/2021, o Decreto Municipal nº 1.698/2024, o Decreto Municipal nº
+1.842/2025 e demais normas aplicáveis.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+30.8. A participação do licitante nesta licitação implica aceitação integral de todos os termos
+deste Edital e fiel cumprimento das condições estabelecidas, sob pena de aplicação das
+penalidades cabíveis.
+30.9. São partes integrantes e inseparáveis deste Edital os seguintes anexos:
+a) ANEXO I: Termo de Referência e planilha de itens e lotes;
+b) ANEXO II: Declaração Unificada (incluindo declaração ME/EPP e LGPD);
+c) ANEXO III: Minuta da Ata de Registro de Preços e Anexo de Cadastro Reserva;
+d) ANEXO IV: Estudo Técnico Preliminar (ETP).
+
+Laurentino/SC, 23 de dezembro de 2026.
+
+________________________________________
+AGENOR AVI
+Prefeito Municipal
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+ANEXO I
+PROCESSO ADMINISTRATIVO Nº 99/2026 | PREGÃO ELETRÔNICO Nº 99/2026
+TERMO DE REFERÊNCIA
+
+1. O Termo de Referência completo, contendo as especificações técnicas detalhadas
+encontra-se disponível na íntegra no Portal da Transparência do Município de Laurentino/SC
+(https://laurentino.atende.net/transparencia/item/licitacoes-gerais#conteudo),
+
+no
+
+Portal
+
+Nacional de Contratações Públicas (PNCP) e na plataforma COMPRAS BR (https://
+comprasbr.com.br), integrando este Edital para todos os fins legais.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+ANEXO II
+PROCESSO ADMINISTRATIVO Nº 99/2026 | PREGÃO ELETRÔNICO Nº 99/2026
+DECLARAÇÃO UNIFICADA
+
+A empresa ________________________________________, inscrita no CNPJ sob o nº
+________________________,
+
+com
+
+sede
+
+na
+
+________________________________________, por intermédio de seu(sua) representante
+legal, Sr.(a) ________________________________________, portador(a) do CPF nº
+______________________, DECLARA, para todos os fins de direito, especificamente para
+participação no Processo Administrativo nº 99/2026, Pregão Eletrônico nº 99/2026, do
+Município de Laurentino/SC, sob as penas da Lei Federal nº 14.133/2021 e demais normas
+aplicáveis, que:
+1. Cumpre plenamente os requisitos de habilitação exigidos no Edital e seus anexos, bem
+como que até a presente data inexistem fatos impeditivos para sua habilitação no presente
+processo, estando ciente da obrigatoriedade de declarar ocorrências posteriores.
+2. Está ciente e concorda integralmente com as condições contidas no Edital e seus anexos,
+bem como que a proposta econômica apresentada compreende a integralidade dos custos
+para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis
+trabalhistas, nas normas infralegais, nas convenções coletivas de trabalho e nos termos de
+ajustamento de conduta vigentes na data de entrega das propostas, sob pena de
+desclassificação.
+3. Não foi declarada inidônea para licitar ou contratar com o Poder Público em qualquer de
+suas esferas e não está impedida ou suspensa de licitar e contratar com a Administração
+Pública do Município de Laurentino/SC.
+4. Cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado
+da Previdência Social, previstas em lei e em outras normas específicas.
+5. Não emprega menor de 18 (dezoito) anos em trabalho noturno, perigoso ou insalubre e
+não emprega menor de 16 (dezesseis) anos, salvo menor, a partir de 14 (quatorze) anos, na
+condição de aprendiz, nos termos do art. 7º, inciso XXXIII, da Constituição Federal e art. 68,
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+inciso VI, da Lei Federal nº 14.133/2021. (Ressalva: emprega menor a partir de 14 anos na
+condição de aprendiz? ( ) Sim ( ) Não).
+6. Não possui, em sua cadeia produtiva, empregados executando trabalho degradante ou
+forçado, observando o disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da
+Constituição Federal, bem como que, nos 05 (cinco) anos anteriores à divulgação do Edital,
+não foi condenada judicialmente, com trânsito em julgado, por exploração de trabalho
+infantil, por submissão de trabalhadores a condições análogas às de escravo ou por
+contratação de adolescentes nos casos vedados pela legislação trabalhista (art. 14, inciso VI,
+da Lei Federal nº 14.133/2021).
+7. Não mantém vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou
+civil com dirigente do órgão ou entidade contratante ou com agente público que
+desempenhe função na licitação ou atue na fiscalização ou na gestão da Ata de Registro de
+Preços, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por
+afinidade, até o terceiro grau (art. 14, inciso IV, da Lei Federal nº 14.133/2021), nem possui
+em seu quadro funcional servidor público ou dirigente do órgão contratante.
+8. Tomou conhecimento do Edital e de todas as condições de participação, entrega,
+armazenamento, transporte sanitário e validade dos gêneros alimentícios, comprometendose a fornecer produtos dentro dos padrões de qualidade, higiene, rotulagem e legislação da
+ANVISA, do MAPA e do PNAE, sob as penas da lei.
+9. Não se encontra sob processo de falência (ou, encontrando-se em recuperação judicial,
+apresenta o respectivo plano homologado e vigente nos termos do Edital) e que todas as
+cópias de documentos apresentadas são fiéis aos originais.
+10. Nos preços ofertados estão incluídas todas as despesas diretas e indiretas, fretes,
+transporte refrigerado quando exigido, carga e descarga, encargos sociais, seguros, taxas,
+tributos e contribuições de qualquer natureza necessários à perfeita execução do objeto, e
+que os preços registrados são justos e certos, podendo sofrer alteração somente nas
+hipóteses legais.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+11. DECLARAÇÃO DE ENQUADRAMENTO COMO ME/EPP E OBSERVÂNCIA DO TETO ANUAL
+(PREENCHER SOMENTE SE FOR ME, EPP OU EQUIPARADO)
+
+11.1. ( ) Declara que se enquadra na condição de Microempresa (ME), Empresa de Pequeno
+Porte (EPP) ou equiparado, atendendo plenamente aos requisitos do art. 3º da Lei
+Complementar nº 123/2006 (e não incidindo em nenhum dos impedimentos previstos no §
+4º do mesmo artigo), bem como que, no ano-calendário de realização desta licitação, ainda
+não celebrou contratos com a Administração Pública cujos valores somados extrapolem a
+receita bruta máxima admitida para fins de enquadramento como Empresa de Pequeno
+Porte (R$ 4.800.000,00), nos termos do art. 4º, § 2º, da Lei Federal nº 14.133/2021 e do
+Decreto Municipal nº 1.842/2025.
+11.2. ( ) Declara que possui sede no Município de ________________________/SC,
+integrante da Região Metropolitana do Alto Vale do Itajaí, para fins de aplicação do art. 10 do
+Decreto Municipal nº 1.842/2025 (quando aplicável ao Lote 3).
+11.3. ( ) Não se enquadra como ME, EPP ou equiparado (participação exclusiva nos lotes de
+ampla concorrência).
+
+12. DECLARAÇÃO DE CUMPRIMENTO DA LEI GERAL DE PROTEÇÃO DE DADOS PESSOAIS
+(LGPD, LEI Nº 13.709/2018)
+
+12.1. É vedada às partes a utilização de todo e qualquer dado pessoal repassado em
+decorrência da execução contratual para finalidade distinta daquela do objeto da
+contratação, sob pena de responsabilização administrativa, civil e criminal.
+12.2. As partes comprometem-se a manter sigilo e confidencialidade de todas as
+informações, em especial os dados pessoais e os dados pessoais sensíveis, repassadas em
+decorrência da execução contratual, em consonância com a Lei Federal nº 13.709/2018,
+sendo vedado o repasse a terceiros, salvo por obrigação legal ou para viabilizar o
+cumprimento do instrumento.
+12.3. Em atendimento à Lei Federal nº 13.709/2018, a licitante declara ciência de que o
+Município terá acesso aos dados pessoais de seus representantes legais (CPF, RG, endereço
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+eletrônico e residencial e cópia de documento de identificação) para instrução do processo e
+execução contratual.
+12.4. A licitante obriga-se a comunicar ao Município, em até 24 (vinte e quatro) horas,
+qualquer incidente de acesso não autorizado ou situação acidental ou ilícita que possa
+impactar dados pessoais relacionados à contratação, adotando as providências previstas no
+art. 48 da LGPD.
+
+Local e data: ________________________, ____ de ________________ de 202__.
+
+________________________________________
+NOME DO REPRESENTANTE LEGAL
+CPF / Cargo / Razão Social da Empresa
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+ANEXO III
+PROCESSO ADMINISTRATIVO Nº 99/2026 | PREGÃO ELETRÔNICO Nº 99/2026
+MINUTA DA ATA DE REGISTRO DE PREÇOS Nº ____/2027
+
+O MUNICÍPIO DE LAURENTINO, pessoa jurídica de direito público interno, inscrito no CNPJ
+sob o nº 83.102.657/0001-97, com sede na Rua XV de Novembro, nº 408, Centro, CEP
+89.170-000, Laurentino/SC, por meio da Secretaria Municipal de Educação, Cultura e
+Esportes, neste ato representado pelo Prefeito Municipal, Sr. Agenor Avi, considerando o
+julgamento da licitação na modalidade Pregão, na forma eletrônica, para Registro de Preços
+nº 99/2026, Processo Administrativo nº 99/2026, homologado em ___/___/202__, RESOLVE
+registrar os preços da(s) empresa(s) indicada(s) e qualificada(s) nesta Ata, de acordo com a
+classificação por ela(s) alcançada(s) e na(s) quantidade(s) cotada(s), atendendo às condições
+previstas no Edital de licitação e seus anexos, sujeitando-se as partes às normas constantes
+na Lei Federal nº 14.133/2021, na Lei Federal nº 11.947/2009 (com redação dada pela Lei
+Federal nº 15.226/2025), na Resolução CD/FNDE nº 4/2026, no Decreto Municipal nº
+1.698/2024, no Decreto Municipal nº 1.842/2025 e, no que couber, no Decreto Federal nº
+11.462/2023, em conformidade com as disposições a seguir:
+
+1. DO OBJETO
+
+1.1. A presente Ata tem por objeto o Registro de Preços para futura e eventual aquisição, de
+forma parcelada, de gêneros alimentícios destinados à alimentação escolar dos estudantes
+matriculados na Rede Municipal de Ensino de Laurentino/SC, para atendimento das
+demandas do exercício de 2027, especificados nos lotes e itens do Termo de Referência
+(Anexo I do Edital do Pregão Eletrônico nº 99/2026), assim como as propostas cujos preços
+tenham sido registrados, os quais integram esta Ata independentemente de transcrição.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+2. DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+
+2.1. O preço registrado, as especificações do objeto, as quantidades máximas de cada item,
+o(s) fornecedor(es), as marcas e as demais condições ofertadas na(s) proposta(s)
+vencedora(s) são as que seguem:
+Fornecedor: [Razão Social] | CNPJ: [00.000.000/0000-00] | Endereço: [...] | Contatos: [...] |
+Representante Legal: [...]
+Lote / Item
+
+Cód. IPM
+
+Especificaçã
+o
+
+Marca
+
+Unid.
+
+Quant.
+Máxima
+
+Valor Unit.
+
+Valor Total
+
+2.2. A listagem do cadastro de reserva referente ao presente registro de preços consta como
+anexo a esta Ata.
+
+3. ÓRGÃO GERENCIADOR, GESTÃO E FISCALIZAÇÃO
+
+3.1. O órgão gerenciador da presente Ata de Registro de Preços será o Município de
+Laurentino/SC, por intermédio da Secretaria Municipal de Educação, Cultura e Esportes.
+3.2. Além do órgão gerenciador, não há outros órgãos ou entidades públicas participantes
+neste registro de preços.
+3.3. A gestão desta Ata será exercida pela Sra. Rubia da Silva Baldo, Secretária Municipal de
+Educação, Cultura e Esportes, e a fiscalização técnica e sanitária será exercida pelo Sr. Max
+Venturi, Nutricionista Responsável Técnico (CRN-10 nº 14216), observadas as atribuições
+definidas no Decreto Municipal nº 1.698/2024.
+
+4. DA ADESÃO À ATA DE REGISTRO DE PREÇOS E VEDAÇÃO A ACRÉSCIMOS
+
+4.1. Para a presente contratação, não será admitida a adesão de órgãos ou entidades não
+participantes à Ata de Registro de Preços decorrente desta licitação, conforme diretrizes do
+planejamento da contratação.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+4.2. É vedado efetuar acréscimos nos quantitativos fixados na Ata de Registro de Preços,
+ressalvada a renovação de quantitativos na hipótese de prorrogação anual regularmente
+motivada e admitida nos termos da legislação e jurisprudência do TCE/SC.
+
+5. VALIDADE, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS E CADASTRO RESERVA
+
+5.1. A validade da Ata de Registro de Preços será de 01 (um) ano, contado a partir do
+primeiro dia útil subsequente à data de divulgação no Diário Oficial dos Municípios (DOM/
+SC) e no PNCP, podendo ser prorrogada por igual período, mediante a anuência do
+fornecedor, desde que comprovado que o preço registrado permanece vantajoso, nos termos
+do art. 84 da Lei Federal nº 14.133/2021.
+5.2. A contratação com os fornecedores registrados na Ata será formalizada pelo órgão
+gerenciador por intermédio de instrumento contratual, emissão de nota de empenho de
+despesa, Ordem de Compra ou outro instrumento hábil, conforme o art. 95 da Lei Federal nº
+14.133/2021, dentro do prazo de validade da Ata.
+5.3. Na formalização da contratação ou do instrumento substituto deverá haver a indicação
+da disponibilidade dos créditos orçamentários respectivos.
+5.4. Os contratos decorrentes do Sistema de Registro de Preços poderão ser alterados,
+observado o disposto no art. 124 da Lei Federal nº 14.133/2021.
+5.5. Será incluído na Ata, na forma de anexo, o registro dos licitantes que aceitarem cotar os
+bens com preços iguais aos do adjudicatário, observada a ordem de classificação, e dos
+licitantes que mantiverem sua proposta original, para formação do cadastro de reserva.
+5.6. Para fins da ordem de classificação no cadastro de reserva, os licitantes que aceitarem
+reduzir suas propostas para o preço do adjudicatário antecederão aqueles que mantiverem
+sua proposta original.
+5.7. A habilitação dos licitantes que comporão o cadastro de reserva somente será efetuada
+quando houver necessidade de contratação dos licitantes remanescentes, nas hipóteses de o
+licitante vencedor não assinar a Ata no prazo estabelecido ou de cancelamento do registro
+previsto no item 8.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+5.8. O preço registrado com indicação dos licitantes e fornecedores será divulgado no PNCP e
+ficará disponibilizado durante toda a vigência da Ata de Registro de Preços.
+5.9. A existência de preços registrados implicará compromisso de fornecimento nas
+condições estabelecidas, mas não obrigará a Administração a contratar, facultada a
+realização de licitação específica para a aquisição pretendida, desde que devidamente
+justificada.
+
+6. ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS
+
+6.1. Os preços registrados poderão ser alterados ou atualizados em decorrência de eventual
+redução dos preços praticados no mercado ou de fato superveniente que eleve o custo dos
+bens registrados, nas seguintes situações:
+a) em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução da
+Ata tal como pactuada, nos termos da alínea d do inciso II do caput do art. 124 da Lei Federal
+nº 14.133/2021;
+b) em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais ou
+superveniência de disposições legais, com comprovada repercussão sobre os preços
+registrados;
+c) na hipótese de reajustamento anual em caso de prorrogação da vigência da Ata,
+respeitada a contagem da anualidade a partir da data-base do orçamento estimado
+(dezembro de 2026), aplicando-se a variação acumulada do INPC/IBGE ou outro índice oficial
+que venha a substituí-lo.
+
+7. NEGOCIAÇÃO DE PREÇOS REGISTRADOS
+
+7.1. Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por
+motivo superveniente, o órgão gerenciador convocará o fornecedor para negociar a redução
+do preço registrado.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+7.2. Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o fornecedor
+será liberado do compromisso assumido quanto ao item registrado, sem aplicação de
+penalidades administrativas, convocando-se o cadastro de reserva na ordem de classificação.
+7.3. Se não obtiver êxito nas negociações, o órgão gerenciador procederá ao cancelamento
+da Ata de Registro de Preços, adotando as medidas cabíveis para obtenção de contratação
+mais vantajosa.
+7.4. Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o
+fornecedor não puder cumprir as obrigações estabelecidas na Ata, será facultado ao
+fornecedor requerer ao gerenciador a revisão do preço registrado, mediante comprovação
+documental ou planilha de custos que demonstre a inviabilidade econômica superveniente
+em relação às condições inicialmente pactuadas.
+7.5. Na hipótese de não comprovação da existência de fato superveniente que inviabilize o
+preço registrado, o pedido será indeferido pelo órgão gerenciador e o fornecedor deverá
+cumprir integralmente as obrigações estabelecidas na Ata, sob pena de cancelamento do seu
+registro nos termos do item 8.1, sem prejuízo das sanções previstas na Lei Federal nº
+14.133/2021.
+7.6. Comprovada a majoração superveniente do preço de mercado que inviabilize o preço
+registrado, o órgão gerenciador atualizará o preço registrado de acordo com a realidade dos
+valores de mercado, mediante decisão fundamentada.
+
+8. CANCELAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS REGISTRADOS
+
+8.1. O registro do fornecedor será cancelado pelo gerenciador quando o fornecedor:
+a) descumprir as condições da Ata de Registro de Preços, sem motivo justificado;
+b) não retirar a nota de empenho, Ordem de Compra ou instrumento equivalente no prazo
+estabelecido pela Administração, sem justificativa razoável;
+c) não aceitar manter seu preço registrado na hipótese de indeferimento de pedido de
+revisão sem comprovação de fato superveniente;
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+d) sofrer sanção prevista no inciso III do caput do art. 156 da Lei Federal nº 14.133/2021,
+quando aplicada pelo Município de Laurentino/SC, ou no inciso IV do caput do mesmo artigo,
+aplicada por qualquer ente federativo.
+8.2. Na hipótese de aplicação de sanção prevista no inciso III (pelo Município de Laurentino/
+SC) ou no inciso IV (por qualquer ente federativo) do caput do art. 156 da Lei Federal nº
+14.133/2021, caso a penalidade aplicada não ultrapasse o prazo de vigência da Ata, poderá o
+órgão gerenciador, mediante decisão fundamentada, decidir pela manutenção do registro de
+preços, vedadas novas contratações derivadas da Ata enquanto perdurarem os efeitos da
+sanção.
+8.3. O cancelamento de registros nas hipóteses previstas no item 8.1 será formalizado por
+despacho do órgão gerenciador, garantidos os princípios do contraditório e da ampla defesa.
+8.4. Na hipótese de cancelamento do registro do fornecedor, o órgão gerenciador poderá
+convocar os licitantes que compõem o cadastro de reserva, observada a ordem de
+classificação.
+8.5. O cancelamento dos preços registrados poderá ser realizado pelo gerenciador, total ou
+parcialmente, nas seguintes hipóteses, desde que devidamente comprovadas e justificadas:
+a) por razão de interesse público;
+b) a pedido do fornecedor, decorrente de caso fortuito ou força maior;
+c) se não houver êxito nas negociações nas hipóteses em que o preço de mercado tornar-se
+superior ou inferior ao preço registrado.
+
+9. DAS PENALIDADES
+
+9.1. O descumprimento da Ata de Registro de Preços ensejará aplicação das penalidades
+estabelecidas no item 28 do Edital de licitação e na Lei Federal nº 14.133/2021.
+9.2. As sanções também se aplicam aos integrantes do cadastro de reserva no registro de
+preços que, convocados, não honrarem o compromisso assumido injustificadamente após
+terem assinado a Ata.
+9.3. É de competência do órgão gerenciador a aplicação das penalidades decorrentes do
+descumprimento do pactuado nesta Ata de Registro de Preços.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+10. CONDIÇÕES GERAIS
+
+10.1. As condições gerais de execução do objeto, tais como os prazos, locais e condições
+sanitárias para entrega e recebimento, validade mínima remanescente dos alimentos, prazos
+de reposição, forma de pagamento, obrigações da Administração e do fornecedor registrado,
+penalidades e demais condições do ajuste encontram-se definidos no Edital, no Termo de
+Referência (Anexo I) e no Estudo Técnico Preliminar (Anexo IV).
+10.2. Fica eleito o foro da Comarca de Rio do Sul/SC para dirimir quaisquer controvérsias
+oriundas da presente Ata de Registro de Preços que não possam ser resolvidas
+administrativamente.
+10.3. Para firmeza e validade do pactuado, a presente Ata é lavrada e assinada
+eletronicamente pelas partes, produzindo todos os seus efeitos legais.
+
+Laurentino/SC, ____ de ________________ de 202__.
+
+________________________________________
+AGENOR AVI
+Prefeito Municipal | Órgão Gerenciador
+
+________________________________________
+FORNECEDOR REGISTRADO
+Representante Legal | CNPJ
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+ANEXO À ATA DE REGISTRO DE PREÇOS
+CADASTRO RESERVA
+
+1. Seguindo a ordem de classificação, relação de fornecedores que aceitaram cotar os lotes e
+itens com preços iguais ao adjudicatário:
+Lote / Item
+
+Fornecedor
+(Razão Social /
+CNPJ)
+
+Marca
+
+Unid.
+
+Quant. Máxima
+
+Valor Unit.
+
+2. Seguindo a ordem de classificação, relação de fornecedores que mantiveram sua proposta
+original:
+Lote / Item
+
+Fornecedor
+(Razão Social /
+CNPJ)
+
+Marca
+
+Unid.
+
+Quant. Máxima
+
+Valor Unit.
+
+ESTADO DE SANTA CATARINA
+MUNICÍPIO DE LAURENTINO
+CNPJ nº 83.102.657/0001-97 | Rua XV de Novembro, nº 408, Centro, CEP 89170-000
+Fone/Fax: (47) 3546-1530 | E-mail: licitacao@laurentino.sc.gov.br |
+www.laurentino.sc.gov.br
+
+ANEXO IV
+PROCESSO ADMINISTRATIVO Nº 99/2026 | PREGÃO ELETRÔNICO Nº 99/2026
+ESTUDO TÉCNICO PRELIMINAR (ETP)
+
+O Estudo Técnico Preliminar (ETP), acompanhado de seus Anexos I e II, encontra-se
+disponível na íntegra no Portal da Transparência do Município de Laurentino/SC (https://
+laurentino.atende.net/transparencia/item/licitacoes-gerais#conteudo), no Portal Nacional de
+Contratações Públicas (PNCP) e na plataforma COMPRAS BR (https://comprasbr.com.br),
+integrando este Edital para todos os fins legais.

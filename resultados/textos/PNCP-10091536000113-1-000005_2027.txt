@@ -1,0 +1,3070 @@
+DADOS GERAIS
+EDITAL DE LICITAÇÃO – UC/P
+CONTRATAÇÃO Nº
+PREGÃO ELETRÔNICO Nº 90382/2026 – UC/P
+003/2027
+SRP Nº 078/2026
+I. REGÊNCIA LEGAL
+Lei Federal nº 14.133/2021, Lei Complementar Federal nº 123/2006, Decreto nº 075, de 29 de setembro de
+2023, Decreto Municipal n° 080/2023, Decreto Municipal n° 009/2024, Decreto Municipal n° 034/2024, Decreto
+Municipal n° 080/2024, Decreto Municipal n° 112/2024, e Decreto Municipal nº 083/2025.1
+II. ÓRGÃO INTERESSADO / SETOR
+SECRETARIA DE SUSTENTABILIDADE E BEM-ESTAR ANIMAL.
+III. PROCESSO ADMINISTRATIVO
+IV. MODALIDADE
+PREGÃO ELETRÔNICO Nº 90382/2026
+Nº 382/2026
+REGISTRO DE PREÇOS Nº 078/2026
+V. OBJETO
+Constitui objeto do presente Pregão Eletrônico o Registro de Preços visando à eventual e futura aquisição
+parcelada de Equipamentos de Proteção Individual (EPIs), vestimentas profissionais, acessórios de
+proteção solar e equipamentos operacionais de segurança e combate a incêndios florestais, destinados
+aos servidores e colaboradores da Secretaria de Sustentabilidade e Bem-Estar Animal (SSB), atuantes no
+Canil Municipal, no Hospital Veterinário Mércia Pinheiro (HVMP), na Fiscalização e Recolhimento e nos
+setores ambientais e de apoio operacional, conforme as especificações, quantidades e condições
+estabelecidas no Termo de Referência, nos termos da Lei nº 14.133, de 1º de abril de 2021, do Decreto
+Municipal nº 035, de 14 de março de 2024, e do Decreto Municipal nº 009, de 17 de janeiro de 2024.
+VI. MODO DE DISPUTA
+A disputa dar-se-á pelo modo ABERTO e os lances deverão respeitar o INTERVALO MÍNIMO de R$ 0,01 (um
+centavo).
+VII. TIPO / CRITÉRIO DE
+VIII. PRAZOS DE VIGÊNCIA DA ARP
+JULGAMENTO
+O prazo de vigência da ARP será de 12 (doze) meses, contado
+MENOR PREÇO (PREÇO UNITÁRIO) a partir do primeiro dia útil subsequente à data de divulgação
+no Portal Nacional de Contratações Públicas (PNCP).
+IX. DOS LOCAIS, DATAS, HORÁRIOS E REFERÊNCIA DE TEMPO
+www.gov.br/compras/pt-br UASG:982381
+LOCAL DO PREGÃO
+DATA LIMITE para recebimento das
+18/01/2027 às 09h00 (horário de Brasília - DF)
+propostas
+INÍCIO DA SESSÃO DE DISPUTA DE
+18/01/2027 às 09h00
+PREÇOS
+REFERÊNCIA DE TEMPO
+HORÁRIO DE BRASÍLIA
+X. INTEGRAM ESTE EDITAL OS SEGUINTES ANEXOS:
+
+ANEXOS
+
+I
+II
+III
+IV
+V
+
+Termo de Referência;
+Modelo de Proposta de preços;
+Modelo de Declarações;
+Minuta da Ata de Registro de Preços;
+Minuta de Contrato.
+
+XI. SOLICITAÇÃO/ACESSO AO EDITAL
+Na sala da Unidade de Contratação, no endereço citado abaixo, no horário das 08h às 14h, ou por meio de
+solicitação através do e-mail: ucp.caruaru@gmail.com, na INTERNET, acessando o Portal Nacional de
+Compras Públicas – PNCP (https://pncp.gov.br/app/editais?pagina=1), o Portal da Transparência da PMC
+(https://caruaru.pe.gov.br/portal-da-transparencia/) ou ainda através da Plataforma de Compras do Governo
+Federal (https://www.gov.br/compras/pt-br).
+1
+
+Íntegra dos Decretos Municipais disponível em: https://caruaru.pe.gov.br/decretos/decretos
+Página 1 de 54
+
+XII. DADOS PARA CONTATO
+Agente de Contratações/Pregoeiro:
+E-mail: ucp.caruaru@gmail.com
+Walthérlia Khédma de Queiroz Alves
+Endereço: Centro Administrativo I, localizado na R.
+Professor Lourival Vilanova, nº 118 – Universitário,
+Fone: (81) 9.8384-6453
+Caruaru/PE, CEP: 55.016-745
+PROCESSO ADMINISTRATIVO Nº 382/2026 – UC/P
+PREGÃO ELETRÔNICO Nº 90382/2026 – UC/P
+REGISTRO DE PREÇOS Nº 078/2026
+SUMÁRIO
+ITEM ASSUNTO
+01.00
+
+PREÂMBULO
+
+02.00
+
+DO OBJETO DA LICITAÇÃO
+
+03.00
+
+DO VALOR ORÇADO (MÁXIMO ADMITIDO)
+
+04.00
+
+DA FONTE DE RECURSOS
+
+05.00
+
+DOS COMPONENTES DESTE EDITAL
+
+06.00
+
+DO REGULAMENTO OPERACIONAL DO CERTAME
+
+07.00
+
+DA PARTICIPAÇÃO NO PREGÃO
+
+08.00
+
+DA PARTICIPAÇÃO DE MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE (LEI
+COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006)
+
+09.00
+
+DO PREENCHIMENTO DA PROPOSTA NO SISTEMA ELETRÔNICO
+
+10.00
+
+DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+
+11.00
+
+DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE
+LANCES
+
+12.00
+
+DA NEGOCIAÇÃO
+
+13.00
+
+DA ACEITABILIDADE DA PROPOSTA
+
+14.00
+
+DA QUALIFICAÇÃO TÉCNICA
+
+15.00
+
+DA DOCUMENTAÇÃO DE HABILITAÇÃO
+
+16.00
+
+DO SANEAMENTO DA PROPOSTA DE HABILITAÇÃO
+
+17.00
+
+DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+
+18.00
+
+DOS RECURSOS ADMINISTRATIVOS
+
+19.00
+
+DA REABERTURA DA SESSÃO PÚBLICA
+Página 2 de 54
+
+20.00
+
+DA ADJUDICAÇÃO E HOMOLOGAÇÃO
+
+21.00
+
+DA ATA DE REGISTRO DE PREÇOS
+
+22.00
+
+DO CONTRATO
+
+23.00
+
+DO REAJUSTE E REEQUILÍBRIO ECONÔMICO-FINANCEIRO
+
+24.00
+
+DO PRAZO DE VIGÊNCIA E DE EXECUÇÃO
+
+25.00
+
+DO PRAZO, LOCAL, CONDIÇÕES DA ENTREGA E DA GARANTIA
+
+26.00
+
+DAS OBRIGAÇÕES DA CONTRATANTE E DA CONTRATADA
+
+27.00
+
+DA SUBCONTRATAÇÃO
+
+28.00
+
+DO VALOR REFERENCIAL DA CONTRATAÇÃO E FORMA DE PAGAMENTO
+
+29.00
+
+DAS SANÇÕES ADMINISTRATIVAS
+
+30.00
+
+DAS HIPÓTESES DE EXTINÇÃO DO CONTRATO
+
+31.00
+
+DAS DISPOSIÇÕES FINAIS
+
+Página 3 de 54
+
+EDITAL
+PREGÃO ELETRÔNICO Nº 90382/2026 – UC/P
+SRP Nº 078/2026
+1. PREÂMBULO
+
+1.1. O MUNICÍPIO DE CARUARU/PE, pessoa jurídica de direito público interno, inscrito no CNPJ nº
+10.091.536/0001-13, com sede na Praça Senador Teotônio Vilela, s/n – Nossa Senhora das Dores, Caruaru/PE,
+por ordem de sua Exma. Sra. Secretária de Administração, através de seu Agente de Contratação/Pregoeiro
+da UC/P, designado através da Portaria GP Nº 1671/2026, nos termos da Lei nº 14.133/2021 e demais normas
+legais pertinentes, a fim de atender à solicitação da Secretaria de Sustentabilidade e Bem-Estar Animal (SSB)
+torna público, para conhecimento dos interessados, que realizará a licitação na modalidade PREGÃO
+ELETRÔNICO, do tipo MENOR PREÇO POR ITEM, objetivando a contratação indicada no item 2 deste
+Edital, sendo realizada por meio da utilização de recursos de tecnologia da informação (internet).
+1.2. A licitação observará o local e horários a seguir:
+LOCAIS, DATAS, HORÁRIOS E REFERÊNCIA DE TEMPO
+LOCAL DO PREGÃO
+
+www.gov.br/compras/pt-br
+
+DATA LIMITE para recebimento das propostas
+
+18/01/2027 às 09h
+
+INÍCIO DA SESSÃO DE DISPUTA DE PREÇOS
+REFERÊNCIA DE TEMPO
+
+18/01/2027 às 09h
+HORÁRIO DE BRASÍLIA
+
+UASG:982381
+
+1
+OBSERVAÇÕES:
+▪ ESTA LICITAÇÃO É EXCLUSIVA PARA ME, EPP E MEI, CONFORME LEI COMPLEMENTAR Nº
+123/2006, REDAÇÃO DADA PELA LC Nº 147/2014.
+▪ A ADMINISTRAÇÃO MUNICIPAL PODERÁ, A QUALQUER TEMPO E A SEU CRITÉRIO
+EXCLUSIVO, REALIZAR VISITA IN LOCO, INSPEÇÃO OU MEDIDA EQUIVALENTE PERANTE A(S)
+LICITANTE(S) E/OU CONTRATADA(S), VISANDO COMPROVAR AS INSTALAÇÕES FÍSICAS,
+MAQUINÁRIOS/EQUIPAMENTOS OU SITUAÇÃO CONCRETA DA(S) LICITANTE(S) E/OU
+CONTRATADA(S).
+▪ OS DOCUMENTOS ORIGINAIS ELETRÔNICOS DEVEM SER ASSINADOS POR MEIO DE
+CERTIFICADO DIGITAL PERTENCENTE À CADEIA DE CHAVES PÚBLICAS ICP-BRASIL.
+
+1.3.
+O Pregão Eletrônico será realizado em sessão pública, por meio da INTERNET, mediante Condições de
+segurança - criptografia e autenticação – em todas as suas fases.
+1.4.
+Os trabalhos serão conduzidos por servidor, denominado Agente de Contratação/Pregoeiro,
+habilitado e designado por Portaria, mediante a inserção e monitoramento de dados gerados ou transferidos
+para a página eletrônica do Portal de Compras do Governo Federal – COMPRAS.GOV
+(www.gov.br/compras/pt-br).
+1.5.
+Sessões já iniciadas poderão ser suspensas, cabendo ao Agente de Contratação/Pregoeiro informar,
+através do Sistema, a data e horário para retomada do pregão com antecedência mínima de 24 (vinte e quatro)
+horas.
+1.6.
+
+As sessões serão processadas em dias úteis, no período das 8 (oito) às 18 (dezoito) horas.
+Página 4 de 54
+
+1.7.
+Todas as referências de tempo previstas no Edital, no Aviso e durante a sessão pública observarão
+obrigatoriamente o horário oficial de Brasília – DF e, dessa forma, serão registradas no sistema eletrônico e na
+documentação relativa ao certame.
+2. DO OBJETO DA LICITAÇÃO
+
+2.1.
+Constitui objeto do presente Pregão Eletrônico o Registro de Preços, visando à eventual e futura
+aquisição parcelada de Equipamentos de Proteção Individual (EPIs), vestimentas profissionais, acessórios de
+proteção solar e equipamentos operacionais de segurança e combate a incêndios florestais, destinados aos
+servidores e colaboradores da Secretaria de Sustentabilidade e Bem-Estar Animal (SSB), atuantes no Canil
+Municipal, no Hospital Veterinário Mércia Pinheiro (HVMP), na Fiscalização e Recolhimento e nos setores
+ambientais e de apoio operacional, conforme as especificações, quantidades e condições estabelecidas no
+Termo de Referência, nos termos da Lei nº 14.133, de 1º de abril de 2021, do Decreto Municipal nº 035, de 14
+de março de 2024, e do Decreto Municipal nº 009, de 17 de janeiro de 2024.
+2.2.
+As propostas deverão ser elaboradas considerando as descrições, quantitativos e valores máximos
+aceitáveis, observando-se o MENOR PREÇO POR ITEM, conforme disposto na tabela abaixo
+ITEM
+
+1
+
+2
+
+3
+
+4
+
+DESCRIÇÃO
+Abafador manual para combate a incêndios
+florestais, com lâmina de borracha de
+aproximadamente 5 mm de espessura, dotada
+de 12 furos, e cabo de madeira. CA: não
+exigido.
+Bota de segurança impermeável, tipo galocha,
+confeccionada em PVC ou material polimérico
+equivalente, na cor preta, cano médio, com
+solado antiderrapante, resistente à umidade e à
+ação de agentes de limpeza, destinada à
+proteção dos pés contra riscos de natureza
+leve, umidade proveniente de operações com
+uso de água e escorregamentos, conforme
+proteção certificada. Deverá apresentar
+Certificado de Aprovação (CA) válido, expedido
+pelo órgão competente. Numeração conforme
+demanda da Administração. CA: obrigatório.
+Botina de segurança de uso profissional,
+confeccionada em couro, com biqueira de
+proteção não metálica (composite ou polímero)
+resistente a impacto, palmilha de montagem,
+solado em borracha ou poliuretano
+antiderrapante e resistente à abrasão, e
+fechamento por cadarço ou elástico lateral.
+Numeração
+conforme
+demanda
+da
+Administração. CA: obrigatório.
+Bota ou botina de segurança para combate a
+incêndios florestais, confeccionada em couro,
+cano alto, solado em borracha antiderrapante e
+resistente ao calor de contato, com Certificado
+de Aprovação que indique proteção dos pés
+contra agentes térmicos. Numeração conforme
+demanda da Administração. CA: obrigatório.
+
+UNID
+
+QTD
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+UND
+
+28
+
+R$ 155,96
+
+R$ 4.366,88
+
+PAR
+
+50
+
+R$ 47,84
+
+R$ 2.392,00
+
+PAR
+
+190
+
+R$ 93,51
+
+R$ 17.766,90
+
+PAR
+
+25
+
+R$ 129,58
+
+R$ 3.239,50
+
+Página 5 de 54
+
+ITEM
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+14
+
+DESCRIÇÃO
+Calça de segurança com proteção anticorte
+para operadores de motosserra, confeccionada
+em material resistente, com camadas de
+proteção apropriadas e cobertura das regiões
+expostas ao risco de corte. CA: obrigatório.
+Calça profissional confeccionada em tecido de
+brim, 100% algodão ou misto, com gramatura
+mínima de 240 g/m², cós com passadores e
+regulagem,
+bolsos,
+e
+duas
+faixas
+retrorrefletivas horizontais de no mínimo 5 cm
+de largura em cada perna. Tamanhos conforme
+demanda da Administração. CA: não exigido.
+Camisa de manga longa, confeccionada em
+tecido leve, respirável e de secagem rápida
+(poliéster, poliamida ou misto), com fator de
+proteção ultravioleta (FPU) mínimo de 50+,
+comprovado por ficha técnica ou relatório de
+ensaio conforme norma técnica de proteção
+ultravioleta para têxteis (AS/NZS 4399 ou
+equivalente). Tamanhos conforme demanda da
+Administração. CA: não exigido.
+Capa de chuva impermeável, confeccionada
+em PVC com forro interno, na cor amarela,
+com mangas compridas, capuz e fechamento
+frontal. CA: obrigatório.
+Capacete de segurança tipo aba frontal, classe
+A ou B, com casco em polietileno ou material
+equivalente, suspensão interna tipo carneira
+com ajuste, acompanhado de jugular, na cor
+amarela. CA: obrigatório.
+Capuz de proteção tipo balaclava,
+confeccionado em tecido de aramida ou outro
+tecido inerentemente resistente à chama, com
+abertura facial, destinado à proteção da cabeça
+e do pescoço contra agentes térmicos (calor e
+chamas). CA: obrigatório.
+Chapéu de proteção solar, com aba larga e
+proteção para nuca e pescoço, confeccionado
+em tecido leve e resistente, adequado a
+atividades externas.
+Luva de segurança confeccionada em malha
+de algodão ou fio misto, tricotada sem costura,
+com pigmentação antiderrapante em PVC na
+palma e nos dedos e punho em malha elástica.
+Tamanhos
+conforme
+demanda
+da
+Administração. CA: obrigatório.
+Luva de segurança confeccionada em couro
+tipo vaqueta e raspa, com punho de
+aproximadamente 7 cm, adequada à proteção
+contra riscos mecânicos. CA: obrigatório.
+Luva de segurança para operador de
+motosserra, com proteção anticorte no dorso
+
+UNID
+
+QTD
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+UND
+
+20
+
+R$ 197,05
+
+R$ 3.941,00
+
+UND
+
+389
+
+R$ 72,68
+
+R$ 28.272,52
+
+UND
+
+389
+
+R$ 43,13
+
+R$ 16.777,57
+
+UND
+
+250
+
+R$ 20,33
+
+R$ 5.082,50
+
+UND
+
+13
+
+R$ 85,17
+
+R$ 1.107,21
+
+UND
+
+46
+
+R$ 87,67
+
+R$ 4.032,82
+
+UND
+
+304
+
+R$ 21,90
+
+R$ 6.657,60
+
+PAR
+
+228
+
+R$ 14,47
+
+R$ 3.299,16
+
+PAR
+
+32
+
+R$ 25,90
+
+R$ 828,80
+
+PAR
+
+30
+
+R$ 40,87
+
+R$ 1.226,10
+Página 6 de 54
+
+ITEM
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+DESCRIÇÃO
+da mão esquerda, de no mínimo classe 1
+(velocidade da corrente de 20 m/s), conforme a
+norma técnica aplicável (série ABNT NBR ISO
+11393 ou equivalente), com palma em couro ou
+material de resistência equivalente. Tamanhos
+conforme demanda da Administração. CA:
+obrigatório.
+Macacão de proteção para combate a
+incêndios florestais, confeccionado em tecido
+resistente à chama de forma permanente, por
+fibra inerentemente resistente ou por
+tratamento retardante que mantenha a
+proteção após as lavagens indicadas pelo
+fabricante, com fechamento frontal, na cor
+amarela. Tamanhos conforme demanda da
+Administração. CA: obrigatório.
+Respirador reutilizável do tipo peça semifacial,
+em elastômero ou silicone, com tirantes
+ajustáveis e duas conexões para filtros
+substituíveis, fornecido com 1 (um) par de
+filtros para partículas classe P2, adequados à
+proteção contra poeiras e fumos. Tamanhos
+conforme demanda da Administração. CA:
+obrigatório.
+Óculos de segurança de ampla visão, com
+lentes incolores, vedação periférica e sistema
+de ajuste, destinados à proteção contra
+respingos de líquidos e partículas, conforme
+certificação aplicável. CA: obrigatório.
+Óculos de segurança com lentes incolores
+resistentes a impactos, proteção lateral,
+armação resistente e hastes ajustáveis ou
+sistema equivalente. CA: obrigatório.
+Perneira de segurança tipo caneleira,
+confeccionada em material sintético resistente
+(lona ou náilon), com três talas de proteção
+rígidas, cobertura do joelho ao peito do pé e
+fechamento ajustável por velcro, destinada à
+proteção das pernas contra riscos de origem
+mecânica, conforme indicado no CA. CA:
+obrigatório.
+Protetor auditivo do tipo inserção (plug),
+confeccionado em material flexível, com
+sistema de fixação apropriado e atenuação de
+ruído compatível com os níveis de exposição
+ocupacional.
+Conjunto composto por capacete de segurança
+com suspensão ajustável e protetor facial em
+tela metálica ou de náilon acoplado ao
+capacete, destinado à proteção da cabeça e da
+face na operação de motosserra e roçadeira.
+CA: obrigatório.
+
+UNID
+
+QTD
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+UND
+
+28
+
+R$ 334,36
+
+R$ 9.362,08
+
+UND
+
+28
+
+R$ 48,00
+
+R$ 1.344,00
+
+UND
+
+70
+
+R$ 12,89
+
+R$ 902,30
+
+UND
+
+216
+
+R$ 5,67
+
+R$ 1.224,72
+
+PAR
+
+28
+
+R$ 40,29
+
+R$ 1.128,12
+
+PAR
+
+192
+
+R$ 2,85
+
+R$ 547,20
+
+CJ
+
+20
+
+R$ 67,66
+
+R$ 1.353,20
+
+Página 7 de 54
+
+ITEM
+
+22
+
+23
+
+24
+
+25
+
+26
+
+DESCRIÇÃO
+Bota de segurança impermeável, tipo galocha,
+confeccionada em PVC ou material polimérico
+equivalente, na cor branca, cano médio, com
+solado antiderrapante, superfície de fácil
+higienização, resistente à umidade e a agentes
+de limpeza compatíveis com o material.
+Indicada para atividades de limpeza,
+higienização e rotinas em ambientes
+veterinários. Deverá possuir Certificado de
+Aprovação (CA) válido, compatível com os
+riscos contra os quais se destina a proteger.
+Numeração
+conforme
+demanda
+da
+Administração. CA: obrigatório.
+Avental de proteção confeccionado em couro
+tipo raspa ou material de resistência
+equivalente, destinado à proteção da região
+frontal do tronco e das pernas contra abrasões
+e impactos superficiais decorrentes das
+atividades de roçagem, conforme proteção
+certificada. Deverá possuir sistema de fixação
+ajustável, proporcionando segurança, conforto
+e liberdade de movimentos durante a
+utilização. Dimensões compatíveis com a
+cobertura da região protegida. Certificado de
+Aprovação (CA) válido. CA: obrigatório.
+Cinto de sustentação tipo arnês, destinado à
+utilização com roçadeiras motorizadas,
+confeccionado em material sintético de alta
+resistência, com quatro pontos de apoio ou
+sustentação, alças ajustáveis, sistema de
+distribuição ergonômica do peso entre ombros
+e região lombar, acolchoamento nas áreas de
+contato e sistema de engate e desengate
+rápido. Deverá ser compatível com os
+equipamentos utilizados pela Administração,
+proporcionando estabilidade, conforto e
+segurança durante a operação.
+Luva de segurança confeccionada em couro
+bovino tipo raspa, com reforço nas regiões
+sujeitas a maior desgaste, costuras resistentes
+e punho longo, com comprimento mínimo de 15
+cm, destinado à proteção adicional dos punhos
+e antebraços. Indicada para proteção das mãos
+contra agentes mecânicos, tais como abrasão,
+escoriações e atritos, conforme níveis de
+desempenho certificados. Deverá apresentar
+Certificado de Aprovação (CA) válido,
+compatível com os riscos da atividade.
+Tamanhos
+conforme
+demanda
+da
+Administração. CA: obrigatório.
+Mochila costal flexível para combate a
+incêndios florestais, capacidade mínima de 20
+
+UNID
+
+QTD
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+PAR
+
+35
+
+R$ 47,03
+
+R$ 1.646,05
+
+UND
+
+14
+
+R$ 39,36
+
+R$ 551,04
+
+UND
+
+14
+
+R$ 77,67
+
+R$ 1.087,38
+
+PAR
+
+28
+
+R$ 19,14
+
+R$ 535,92
+
+UND
+
+10
+
+R$ 1.414,32
+
+R$ 14.143,20
+Página 8 de 54
+
+ITEM
+
+27
+
+DESCRIÇÃO
+
+UNID
+
+QTD
+
+VALOR
+UNITÁRIO
+
+litros, confeccionada em material flexível,
+impermeável e resistente à abrasão, com alças
+ajustáveis para transporte e utilização nas
+costas do operador. Equipada com bomba
+manual de acionamento por pistão, mangueira
+flexível e bico regulável para aplicação de água
+em jato direcionado ou pulverizado. Deve
+possuir abertura para abastecimento com
+tampa de vedação, sistema que minimize
+vazamentos e estrutura que permita facilidade
+de manuseio, abastecimento, higienização e
+transporte. Indicada para operações de
+prevenção e combate a incêndios florestais e
+em áreas de vegetação. CA: não exigido.
+Manga de proteção solar para braços, modelo
+unissex, com fator de proteção ultravioleta
+PAR
+6
+R$ 16,94
+mínimo de 50+. Fornecimento em par,
+composto por duas mangas. CA: não exigido.
+VALOR MÁXIMO ADMITIDO PARA OS ITENS
+
+VALOR
+TOTAL
+
+R$ 101,64
+R$ 132.917,41
+
+2.3. O critério de julgamento adotado será o MENOR PREÇO UNITÁRIO POR ITEM, observadas as
+exigências contidas neste Edital e seus anexos quanto às especificações do objeto.
+2.4. Não será admitida a apresentação de propostas com quantitativo inferior ao total máximo previsto neste
+Edital e no Termo de Referência, obrigando-se a licitante à realização do fornecimento nos respectivos limites.
+2.5. Os quantitativos indicados são estimativos podendo a PMC executá-los no todo ou em parte conforme
+necessidade de consumo e capacidade de armazenamento gerenciada pela respectiva Secretaria, respeitados
+os limites legais de redução e acréscimo.
+3. DO VALOR ORÇADO (MÁXIMO ADMITIDO)
+
+3.1. O Valor Total Orçado (máximo admitido) para a Contratação, objeto deste certame, inclusos os custos
+diretos e indiretos, é de R$ 132.917,41 (cento e trinta e dois mil, novecentos e dezessete reais e quarenta e
+um centavos).
+3.2. Os preços finais unitários e totais propostos pelos licitantes não poderão ultrapassar os preços unitários e
+totais apurados pela Administração, sob pena de desclassificação da proposta.
+3.3. No preço total do objeto deverão estar inclusos todos os tributos (impostos, taxas e contribuições), sejam
+federais, estaduais e municipais, bem como frete, comissões, pessoal, embalagem, seguros, encargos sociais e
+trabalhistas, assim como demais insumos inerentes que incidam ou venham a incidir sobre o objeto, sejam de
+que naturezas forem.
+4. DA FONTE DE RECURSOS
+
+4.1. Os recursos financeiros para fazer face às despesas decorrentes da contratação correrão por conta das
+dotações orçamentárias, cuja indicação ocorrerá por ocasião da formalização do Contrato ou de outro
+instrumento hábil, conforme prevê o art. 19 do Decreto Municipal nº 035/2024.
+5.
+
+DOS COMPONENTES DESTE EDITAL
+Página 9 de 54
+
+5.1. Constituem anexos deste Edital, e dele fazem parte integrante, os seguintes anexos:
+5.1.1. Termo de Referência; (ANEXO I).
+5.1.2. Modelo de Proposta de preços (ANEXO II).
+5.1.3. Modelo de Declarações; (ANEXO III).
+5.1.4. Minuta da Ata de Registro de Preços (ANEXO IV).
+5.1.5. Minuta de Contrato. (ANEXO V).
+6. DO REGULAMENTO OPERACIONAL DO CERTAME
+
+6.1. O certame será conduzido pelo AGENTE DE CONTRATAÇÃO/PREGOEIRO que terá, em especial, as
+seguintes atribuições:
+6.1.1. Acompanhar os trabalhos da equipe de planejamento e contratação;
+6.1.2. Responder as questões formuladas pelos interessados, relativas ao certame;
+6.1.3. Abrir as propostas de preços;
+6.1.4. Analisar a aceitabilidade das propostas;
+6.1.5. Desclassificar propostas indicando os motivos;
+6.1.6. Conduzir os procedimentos relativos aos lances e à escolha da proposta do lance de menor
+preço;
+6.1.7. Verificar a habilitação da licitante classificada em primeiro lugar;
+6.1.8. Declarar a vencedora;
+6.1.9. Receber, examinar e decidir sobre a pertinência dos recursos;
+6.1.10. Elaborar a ata da sessão;
+6.1.11. Encaminhar o processo à autoridade superior para adjudicar e homologar a licitação.
+6.2. Do Credenciamento:
+6.2.1. O Pregão Eletrônico será realizado em sessão pública, por meio da internet, mediante
+condições de segurança (criptografia e autenticação) em todas as suas fases.
+6.2.2. Para acesso ao sistema eletrônico, os interessados na participação da Concorrência Eletrônica
+deverão dispor de chave de identificação e senha pessoal (intransferíveis), obtidas através do
+Portal de Compras do Governo Federal, no sítio www.gov.br/compras/pt-br, por meio de
+certificado digital conferido pela Infraestrutura de Chaves Públicas Brasileira – ICP – Brasil.
+6.2.3. É de exclusiva responsabilidade do usuário o sigilo da senha, bem como, seu uso em qualquer
+transação efetuada diretamente ou por seu representante, não cabendo ao Município de
+Caruaru/PE, ao provedor do sistema ou ao órgão promotor da licitação, a responsabilidade por
+eventuais danos decorrentes do uso indevido do acesso.
+6.2.4. O credenciamento do licitante e de seu representante legal junto ao sistema eletrônico implica
+a responsabilidade legal pelos atos praticados e a presunção de capacidade técnica para a
+realização das transações inerentes ao Pregão Eletrônico. A participação no Pregão Eletrônico
+se dará por meio da digitação da senha pessoal do credenciado e subsequente
+encaminhamento da proposta de preços e documentos de habilitação, exclusivamente por
+meio do sistema eletrônico, observando data e horário limite estabelecido.
+6.2.5. O encaminhamento de proposta pressupõe o pleno conhecimento e atendimento às exigências
+de habilitação previstas neste Edital.
+6.2.6. É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais no Sistema
+da PLATAFORMA DA LICITAÇÃO e mantê-los atualizados junto aos órgãos responsáveis pela
+informação, devendo proceder, imediatamente, à correção ou à alteração dos registros tão logo
+identifique incorreção ou aqueles se tornem desatualizados.
+7. DA PARTICIPAÇÃO NO PREGÃO
+
+7.1. Poderão participar deste Certame:
+Página 10 de 54
+
+7.1.1. Poderão participar deste Pregão Eletrônico interessados cujo ramo de atividade seja
+7.1.2.
+7.1.3.
+
+7.1.4.
+
+7.1.5.
+
+compatível com o objeto desta licitação, e que estejam com Credenciamento regular no
+Sistema de processamento deste certame.
+Os licitantes deverão utilizar o certificado digital para acesso ao Sistema, se for exigido.
+A participação no Pregão Eletrônico se dará por meio da digitação da senha pessoal e
+intransferível do representante credenciado e subsequente encaminhamento da proposta de
+preços, exclusivamente por meio do sistema eletrônico, observados data e horário limite
+estabelecidos.
+O encaminhamento de proposta pressupõe o pleno conhecimento e atendimento às exigências
+de habilitação previstas neste Edital. O fornecedor será responsável por todas as transações
+que forem efetuadas em seu nome no sistema eletrônico, assumindo como firmes e
+verdadeiras suas propostas e lances.
+Caberá ao fornecedor acompanhar as operações no sistema eletrônico durante a sessão
+pública, ficando responsável pelo ônus decorrente da perda de negócios diante da
+inobservância de quaisquer mensagens emitidas pelo sistema ou de sua desconexão.
+
+7.2. Não poderão participar desta licitação:
+7.2.1. Empresa suspensa ou impedida de participar de licitação e impedida de contratar com o
+Município de Caruaru-PE, durante o prazo da sanção aplicada;
+7.2.2. Empresa declarada inidônea para licitar ou contratar com a Administração Pública, enquanto
+perdurarem os motivos determinantes da punição ou até que seja promovida sua reabilitação;
+7.2.3. Empresa proibida de contratar com o Poder Público, em razão do disposto no art. 72, § 8º, V,
+da Lei n.º 9.605/1998;
+7.2.4. Empresa proibida de contratar com o Poder Público, nos termos do art. 12 da Lei n.º
+8.429/1992;
+7.2.5. Quaisquer interessados enquadrados nas vedações previstas no art. 9º, §1º, da Lei n.º
+14.133/2021;
+7.2.6. Entende-se por “participação indireta” a que alude o art. 9º §1º, da Lei n.º 14.133/2021 a
+participação no certame de empresa em que uma das pessoas listadas no mencionado
+dispositivo legal figure como sócia, pouco importando o seu conhecimento técnico acerca do
+objeto da licitação ou mesmo a atuação no processo licitatório;
+7.2.7. Empresa que não atendam às condições deste Edital e seu(s) anexo(s);
+7.2.8. Estrangeiros que não tenham representação legal no Brasil com poderes expressos para
+receber citação e responder administrativa ou judicialmente;
+7.2.9. Interessados que se enquadrem nas vedações previstas no artigo 14 da Lei nº 14.133/2021;
+7.2.10. Interessados que tenham em seu quadro empregados menores de 18 (dezoito) anos efetuando
+trabalho noturno, perigoso ou insalubre ou, ainda, empregados com idade inferior a 16
+(dezesseis) anos efetuando qualquer trabalho, salvo na condição de aprendiz, a partir de 14
+(quatorze) anos;
+7.2.11. Empresas que estejam sob falência, concurso de credores ou insolvência, em processo de
+dissolução ou liquidação;
+7.2.11.1. Empresas que estejam sob falência, concurso de credores, concordata ou insolvência,
+em processo de dissolução ou liquidação. As licitantes que estiverem em recuperação
+judicial devem, na fase de habilitação, apresentar o plano de recuperação já homologado
+em juízo, devendo este ser comprovado por certidão emitida pela instância judicial
+competente que certifique que a empresa está apta econômica e financeiramente a
+cumprir com as obrigações a serem assumidas;
+7.2.12. Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição
+(Acórdão nº 746/2014-TCU-Plenário);
+7.2.13. Sociedades integrantes de um mesmo grupo econômico, assim entendidas aquelas que
+tenham diretores, sócios ou representantes legais comuns, ou que utilizem recursos materiais,
+tecnológicos ou humanos em comum, exceto se demonstrado que não agem representando
+interesse econômico em comum;
+Página 11 de 54
+
+7.2.14. Não poderá participar desta licitação consórcio de empresa, qualquer que seja sua forma de
+constituição, visto que não se faz necessária a conjugação de esforços para a prestação do
+presente fornecimento;
+7.2.15. Demais vedações previstas no Termo de Referência.
+
+7.3. Como condição para participação neste Pregão Eletrônico, o licitante assinalará “sim” ou “não” em campo
+próprio do sistema eletrônico, relativo às seguintes declarações:
+a) Que não incorro nas condições do art. 14 da Lei Federal nº 14.133/2021;
+b) Que atendo aos requisitos de habilitação, conforme disposto no art. 63, inciso I, da Lei Federal nº.
+14.133/2021;
+c) Que cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, previstas em lei e em outras normas especificas, conforme art. 63, inciso IV, da Lei
+Federal nº. 14.133/2021;
+d) Que a proposta apresentada para essa licitação está em conformidade com as exigências do
+instrumento convocatório e me responsabilizo pela veracidade e autenticidade dos documentos
+apresentados;
+e) Que minha proposta econômica compreendem a integralidade dos custos para atendimento dos
+direitos e nos termos de ajustamento de conduta vigentes na data de entrega da proposta, conforme art.
+63, §1º, da Lei Federal nº.14.133/2021;
+f) Que estou ciente do edital e concordo com as condições locais para o cumprimento das obrigações
+objeto da licitação, conforme o art. 67, inciso VI, da Lei Federal nº. 14.133/2021;
+g) para fins do disposto no inciso VI do art. 68 da Lei nº. 14.133/2021, que não emprego menor de 18
+(dezoito) anos, salvo menor, a partir de 14 (quatorze) anos, na condição de aprendiz, nos termos do
+inciso XXXIII, do art. 7º. Da Constituição Federal/88;
+h) Que não possuo, em minha cadeia produtiva, empregados executando trabalho degradante ou forçado,
+observando o disposto nos incisos III e IV do art. 11º e no inciso III do art. 5º da Constituição
+Federal/88;
+I) Declaro para os devidos fins legais, sem prejuízo das sanções e multas previstas neste ato
+convocatório, estar enquadrado como ME/EPP/COOPERATIVA, conforme a Lei Complementar
+nº.123/2006, cujos termos declaro conhecer na íntegra, estando apto, portanto, a exercer o direito de
+preferência. (__) sim, ME; (__) sim, EPP; (__) não, outros enquadramentos;
+II) O fornecedor enquadrado como microempresa, empresa de pequeno porte ou sociedade cooperativa
+deverá declarar, ainda, em campo próprio do sistema eletrônico, que cumpre os requisitos
+estabelecidos no art. 3° da Lei Complementar n° 123/2006, estando apto a usufruir do tratamento
+favorecido estabelecido em seus arts. 42 a 49, observado o disposto nos §§1° ao 3° do art. 4°, da Lei
+n° 14.133/2021.
+
+7.4. Em havendo dúvidas sobre o enquadramento da(s) licitante(s) na condição de Microempresa(s) - ME ou
+Empresa(s) de Pequeno Porte - EPP, poderá a Administração Municipal, a critério exclusivo do Agente de
+Contratação/Pregoeiro, realizar pesquisas pertinentes nos sistemas de pagamentos da Administração Pública,
+e/ou solicitar da(s) participante(s) a apresentação de documentos contábeis aptos a demonstrar a correção e
+veracidade de sua declaração para qualificação como ME ou EPP, para fins de usufruir dos benefícios da LC
+123/2006.
+
+7.4.1. A mera participação de licitante como microempresa ou empresa de pequeno porte,
+amparada em declaração falsa, configurará fraude à presente licitação e ensejará a aplicação das
+penalidades previstas na lei, não sendo necessário, para a configuração do ilícito, que a
+empresa obtenha a vantagem esperada.
+7.5. A declaração falsa relativa ao cumprimento de qualquer condição sujeitará o licitante às sanções
+previstas em lei e neste Edital.
+8.
+
+DA PARTICIPAÇÃO DE MICROEMPRESAS E EMPRESAS DE PEQUENO PORTE (LEI
+Página 12 de 54
+
+COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006)
+
+8.1. Uma vez encerrada a etapa de lances, o sistema identificará as microempresas e empresas de pequeno
+porte participantes, procedendo à comparação com os valores da primeira colocada, se esta for empresa de
+maior porte, assim como das demais classificadas, para o fim de aplicar-se o disposto nos artigos 44 e 45 da LC
+nº 123, de 2006, regulamentada pelo Decreto nº 8.538, de 2015.
+8.2. Nessas condições, as propostas de microempresas e empresas de pequeno porte que se encontrarem na
+faixa de até 5% (cinco por cento) acima da melhor proposta ou melhor lance serão consideradas empatadas com
+a primeira colocada.
+8.3. A mais bem classificada nos termos do item anterior terá o direito de encaminhar uma última oferta para
+desempate, obrigatoriamente em valor inferior ao da primeira colocada, no prazo de 3 (três) minutos controlados
+pelo sistema, contados após a comunicação automática para tanto.
+8.4. Caso a microempresa ou a empresa de pequeno porte melhor classificada desista ou não se manifeste no
+prazo estabelecido, serão convocadas as demais licitantes microempresas e empresas de pequeno porte que se
+encontrem naquele intervalo de 5% (cinco por cento), na ordem de classificação, para o exercício do mesmo
+direito, no prazo estabelecido no subitem anterior.
+8.5. No caso de equivalência dos valores apresentados pelas microempresas e empresas de pequeno porte
+que se encontrem nos intervalos estabelecidos nos subitens anteriores, será realizado sorteio entre elas para
+que se identifique aquela que primeiro poderá apresentar melhor oferta.
+9.
+
+DO PREENCHIMENTO DA PROPOSTA NO SISTEMA ELETRÔNICO
+
+9.1. O licitante deverá enviar sua proposta mediante o preenchimento até a data e horário marcados para
+abertura da sessão pública, no sistema eletrônico, dos seguintes campos:
+9.1.1. Valor UNITÁRIO do item, com no máximo 2 (duas) casas decimais após a vírgula; já
+considerados e inclusos todos os tributos, fretes, tarifas e demais despesas decorrentes da
+execução do objeto.
+9.1.2. INDICAÇÃO DO FABRICANTE/MARCA dos produtos ofertados, à qual ficará vinculado, e
+deverá observar as exigências expressas no Termo de Referência para apresentação da
+proposta;
+9.1.3. Todas as especificações do objeto contidas na proposta vinculam a Contratada.
+9.2. Ao preencher as especificações, será desclassificada a proposta que identifique o licitante.
+9.3. A licitante deverá, em campo próprio do sistema eletrônico, sob pena de inabilitação ou desclassificação,
+declarar que:
+
+9.3.1. Cumpre plenamente os requisitos de habilitação e que sua proposta está em conformidade
+com as exigências do Edital;
+9.3.2. Não emprega menores de dezoito anos em trabalho noturno, perigoso ou insalubre, nem
+menores de dezesseis anos em qualquer trabalho, salvo na condição de aprendiz, a partir dos
+quatorze anos;
+9.3.3. Cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, previstas em lei e em outras normas específicas;
+9.3.4. Sua proposta compreende a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na
+data da sessão de abertura deste Pregão.
+
+Página 13 de 54
+
+9.4. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na prestação dos
+serviços ou sobre fornecimento de bens.
+9.5. A licitante enquadrada como microempresa ou empresa de pequeno porte deverá declarar, em campo
+próprio do Sistema, que:
+
+9.5.1. Atende aos requisitos do art. 3º da LC n. 123/2006, para fazer jus aos benefícios previstos
+nessa lei;
+
+9.5.2. No ano-calendário de realização deste Pregão, ainda não celebrou contratos com a
+Administração Pública cujos valores somados extrapolem a receita bruta máxima admitida para
+fins de enquadramento como empresa de pequeno porte.
+
+9.6. Os encargos trabalhistas acima declarados como inclusos na proposta compreendem a integralidade dos
+custos para atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas
+normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na
+data de entrega das propostas.
+9.7. A declaração falsa relativa ao cumprimento dos requisitos de habilitação, à conformidade da proposta ou ao
+enquadramento como microempresa ou empresa de pequeno porte sujeitará a licitante às sanções previstas
+neste Edital.
+9.8. As propostas ficarão disponíveis no sistema eletrônico.
+
+9.8.1. Qualquer elemento que possa identificar a licitante importa desclassificação da proposta, sem
+prejuízo das sanções previstas nesse Edital.
+
+9.8.2. Até a abertura da sessão pública, a licitante poderá retirar ou substituir a proposta cadastrada.
+9.9. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob alegação de erro,
+omissão ou qualquer outro pretexto.
+9.10.A licitante beneficiária da isenção de ICMS de que trata o art. 9º da Lei nº 15.730/2016 c/c o art. 63 do
+Anexo 7 do Decreto Estadual nº 44.650/17 (Convênio ICMS 73/04) deverá apresentar sua proposta desonerada
+do tributo, discriminando, expressa e obrigatoriamente, o percentual de dedução da isenção fiscal.
+9.11.O prazo de validade da proposta não será inferior a 90 (noventa) dias, contados da data de abertura da
+sessão pública a ser estabelecida no preâmbulo deste Edital, independente de declaração da licitante.
+
+9.11.1. Decorrido o prazo de validade das propostas, sem convocação para assinatura da Ata de
+Registro de Preços, ficam as licitantes liberadas dos compromissos assumidos.
+
+9.12.Os licitantes devem respeitar os preços máximos estabelecidos nas normas de regência de contratações
+públicas, quando participarem de licitações públicas.
+9.13.No caso de alguma inconsistência no descritivo dos itens entre o Edital e o constante na plataforma deste
+Pregão Eletrônico, deverá ser considerado o descritivo do Edital.
+10. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+
+10.1. Os licitantes encaminharão, exclusivamente por meio do sistema, a proposta com o preço, conforme o
+critério de julgamento adotado neste Edital, até a data e o horário estabelecidos para abertura da sessão pública,
+quando, então, encerrar-se-á automaticamente a etapa de envio da proposta de preços.
+Página 14 de 54
+
+10.2. O envio da proposta, dos documentos de habilitação exigidos neste Edital, ocorrerá por meio de chave de
+acesso e senha, intransferíveis.
+10.3. Incumbirá ao licitante acompanhar as operações no sistema eletrônico durante a sessão pública deste
+Pregão Eletrônico, ficando responsável pelo ônus decorrente da perda de negócios, diante da inobservância de
+quaisquer mensagens emitidas pelo sistema ou de sua desconexão.
+10.4. Não será estabelecida, nessa etapa do certame, ordem de classificação entre as propostas apresentadas,
+o que somente ocorrerá após a realização dos procedimentos de negociação e julgamento da proposta.
+10.5. Os documentos que compõem a proposta do licitante melhor classificado somente serão disponibilizados
+para avaliação do Agente de Contratação/Pregoeiro e para acesso público após o encerramento do envio de
+lances.
+10.6. Os documentos de habilitação serão solicitados do licitante previamente classificado.
+10.7. O valor unitário e valor total dos itens deverão estar dispostos com apenas duas casas decimais após a
+vírgula;
+10.8. Até a abertura da sessão pública, os licitantes poderão retirar ou substituir a proposta
+anteriormente inserida no sistema.
+10.9. A critério da secretaria demandante, a empresa vencedora ficará obrigada a apresentar amostra do
+produto, com a finalidade de dirimir dúvidas, e, instruir as decisões relativas ao julgamento, de acordo com as
+propostas de preços apresentadas, no prazo de 5 (cinco) dias úteis, contados da data do recebimento da
+solicitação.
+
+10.9.1. As demais informações relativas à apresentação de amostra do produto estão contidas no item
+17 do Termo de Referência, Anexo I deste Edital.
+
+11. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES
+
+11.1. A abertura da presente licitação dar-se-á em sessão pública, conduzida pelo Agente de
+Contratação/Pregoeiro, na data e horário local indicados no preâmbulo deste Edital, no sistema eletrônico
+www.gov.br/compras/pt-br.
+11.2. O Agente de Contratação/Pregoeiro verificará as propostas apresentadas, desclassificando desde logo
+aquelas que não estejam em conformidade com os requisitos estabelecidos neste Edital, contenham vícios
+insanáveis, ilegalidades, ou não apresentem as especificações exigidas no Termo de Referência.
+11.3. A desclassificação será sempre fundamentada e registrada no sistema, com acompanhamento em tempo
+real por todos os participantes.
+11.4. A não desclassificação da proposta não impede o seu julgamento definitivo em sentido contrário, levado a
+efeito na fase de aceitação.
+11.5. O sistema ordenará automaticamente as propostas classificadas, sendo que somente estas participarão da
+fase de lances.
+11.6. O sistema disponibilizará campo próprio para troca de mensagens entre o Agente de
+Contratação/Pregoeiro e os licitantes.
+Página 15 de 54
+
+11.7. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente por meio de sistema
+eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado no registro.
+11.7.1 O lance deverá ser ofertado pelo MENOR VALOR UNITÁRIO DO ITEM.
+
+11.8. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para abertura da sessão e
+as regras estabelecidas no Edital.
+11.9. A licitante somente poderá oferecer lance de valor inferior ou percentual de desconto superior ao último
+por ele ofertado e registrado pelo sistema.
+
+11.9.1. A licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de 15 (quinze)
+segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível
+
+11.10. Durante o transcurso da sessão, as licitantes serão informadas, em tempo real, do valor do menor lance
+registrado, mantendo-se em sigilo a identificação da ofertante.
+11.11. Caso a licitante não apresente lances, concorrerá com o valor de sua proposta.
+11.12. Em caso de empate entre duas ou mais propostas, serão utilizados os critérios de desempate previstos
+no art. 60 da Lei n. 14.133/2021.
+
+11.12.1. Caso a situação de empate real não tenha sido dirimida por nenhum dos critérios do art. 60
+
+da Lei nº 14.133/2021, antes da fase de julgamento, o sistema irá realizar o sorteio de forma
+automática.
+
+11.13. Os lances apresentados e levados em consideração para efeito de julgamento serão de exclusiva e
+total responsabilidade da licitante, não lhe cabendo o direito de pleitear qualquer alteração.
+11.14. Durante a fase de lances, o Agente de Contratação/Pregoeiro poderá excluir, justificadamente,
+proposta ou lance cujo valor seja manifestamente inexequível.
+11.15. Se ocorrer a desconexão do Agente de Contratação/Pregoeiro no decorrer da etapa de lances, e o
+sistema eletrônico permanecer acessível às licitantes, os lances continuarão sendo recebidos, sem prejuízo dos
+atos realizados.
+11.16. No caso de a desconexão do Agente de Contratação/Pregoeiro persistir por tempo superior a 10 (dez)
+minutos, a sessão pública do Pregão será suspensa e reiniciada somente decorridas 24 (vinte e quatro) horas
+após a comunicação expressa do fato aos participantes no sítio www.gov.br/compras/pt-br.
+11.17. Será adotado para o envio de lances o modo de disputa “ABERTO”, em que as licitantes apresentarão
+lances públicos e sucessivos, com prorrogações.
+11.18. Do modo de disputa aberto seguirá a seguinte ordem de etapas:
+
+11.18.1. A etapa de lances na sessão pública durará 10 (dez) minutos, e após isso, será prorrogada
+
+automaticamente pelo sistema eletrônico quando houver lance ofertado nos últimos 2 (dois)
+minutos do período de duração da sessão pública;
+
+11.18.2. O intervalo de diferença entre os lances deverá ser de, no mínimo, R$ 0,01 (um centavo),
+tanto em relação aos lances intermediários, quanto em relação do lance que cobrir a melhor
+oferta;
+
+Página 16 de 54
+
+11.18.3. Definida a melhor proposta, se a diferença em relação à proposta classificada em segundo
+
+lugar for de pelo menos 5% (cinco por cento), o Agente de Contratação/Pregoeiro poderá
+admitir, por uma única vez, o reinício da disputa aberta para a definição das demais
+colocações.
+
+11.18.3.1. Preenchido o requisito definido nesta subcondição, caso o Agente de
+Contratação/Pregoeiro decida não reiniciar a disputa aberta, deverá apresentar as
+justificativas que fundamentaram essa decisão.
+11.18.3.2. Ocorrendo o reinício previsto nesta subcondição, as licitantes serão convocadas para
+apresentar lances intermediários, podendo optar por manter o seu último lance, ou por ofertar
+lance de valor inferior.
+11.18.3.3. Encerrada a etapa de que trata o subitem 11.18.3.2, o sistema ordenará e divulgará os
+lances em ordem crescente, de vantajosidade, que se dará, conforme o critério de julgamento
+adotado de vantajosidade, que se dará, conforme o critério de julgamento de MENOR PREÇO
+POR ITEM.
+
+11.19. Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+11.20. Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento da proposta.
+12. DA NEGOCIAÇÃO
+
+12.1. Após o encerramento da fase de disputa, o Agente de Contratação/Pregoeiro poderá negociar os preços
+apresentados pelas licitantes, podendo encaminhar contraproposta diretamente àquela que tenha apresentado o
+lance mais vantajoso, observado o critério de julgamento e o valor máximo fixado para a contratação.
+
+12.1.1. A negociação poderá ocorrer, entre outras hipóteses, quando a proposta da primeira colocada
+não atender ao critério de aceitabilidade relacionado ao preço.
+
+12.1.2. Quando a primeira colocada, mesmo após a negociação, for desclassificada em razão de sua
+
+proposta permanecer acima do preço máximo estimativo da contratação, a negociação poderá
+ser feita com as demais licitantes, respeitada a ordem de classificação estabelecida.
+12.2. A negociação será realizada por meio do sistema eletrônico, podendo ser acompanhada pelas demais
+licitantes.
+
+12.3. O resultado da negociação será registrado na ata da sessão pública e divulgado a todos os licitantes.
+12.4. Se, após a negociação, a licitante classificada provisoriamente em primeiro lugar não oferecer proposta
+compatível com o valor máximo fixado para a contratação, será desclassificada da licitação.
+12.5. Os preços finais, unitários e totais, propostos pelos licitantes não poderão ultrapassar o preço unitário e
+global estimado pela Administração, sob pena de desclassificação da proposta.
+12.6. No critério de julgamento pelo maior desconto, o preço já decorrente da aplicação do desconto ofertado
+deverá respeitar o valor máximo do orçamento estimado.
+12.7. No caso previsto no item 12.4, o Agente de Contratação/Pregoeiro buscará negociar com as licitantes
+subsequentes, na ordem de classificação, buscando obter proposta com valor, no mínimo, igual ao previsto no
+orçamento estimado.
+
+Página 17 de 54
+
+12.8. O sistema eletrônico informará a proposta de menor preço ou maior desconto imediatamente após o
+encerramento da etapa de lances ou, quando for o caso, após negociação promovida pelo Agente de
+Contratação/Pregoeiro.
+13. DA ACEITABILIDADE DA PROPOSTA
+
+13.1. A licitante mais bem classificada deverá encaminhar a proposta de preço adequada ao último lance,
+devidamente preenchida na forma do ANEXO II – Modelo de Proposta de Preços, em arquivo único, no prazo
+de 2 (duas) horas, contado da convocação efetuada pelo Agente de Contratação/Pregoeiro por meio da
+opção “Enviar Anexo” no sistema www.gov.br/compras/pt-br.
+
+13.1.1. A prorrogação de prazo de envio da proposta somente poderá ocorrer por solicitação da
+licitante, mediante justificativa aceita pelo Pregoeiro; ou de ofício, a critério do Pregoeiro,
+quando constatado que o prazo estabelecido não é suficiente para o envio dos documentos
+exigidos no Edital para a verificação de conformidade.
+
+13.2. Recomenda-se que as licitantes iniciem a sessão de abertura da licitação com todos os
+documentos necessários à classificação previamente digitalizados.
+13.3. O Agente de Contratação/Pregoeiro verificará no Portal da Transparência do Governo Federal, no
+endereço eletrônico http://www.portaldatransparencia.gov.br, e no Portal da Transparência do Poder Judiciário,
+no endereço eletrônico www.portaltransparencia.jus.br, se o somatório de ordens bancárias recebidas pela
+licitante mais bem classificada, relativas ao último exercício e ao exercício corrente, até o mês anterior ao da
+data da licitação, fixada no preâmbulo deste Edital, já seria suficiente para extrapolar o faturamento máximo
+permitido, conforme art. 3º da Lei Complementar n. 123/2006.
+13.4. O Agente de Contratação/Pregoeiro examinará a proposta mais bem classificada quanto à
+compatibilidade do preço ofertado com o valor estimado e à compatibilidade da proposta com as especificações
+técnicas do objeto.
+13.5. O Agente de Contratação/Pregoeiro poderá solicitar parecer de técnicos pertencentes ao quadro de
+pessoal do Município de Caruaru ou, ainda, de pessoas físicas ou jurídicas estranhas a ele, para orientar sua
+decisão.
+
+13.5.1. Não se considerará qualquer oferta de vantagem não prevista neste Edital, inclusive
+
+financiamentos subsidiados ou a fundo perdido.
+13.5.2. Não se admitirá proposta que apresente valores simbólicos, irrisórios ou de valor zero,
+incompatíveis com os preços de mercado, exceto quando se referirem a materiais e
+instalações de propriedade da licitante, para os quais ela renuncie à parcela ou à totalidade de
+remuneração.
+13.5.3. Não serão aceitas propostas com valor unitário ou total superior ao estimado.
+13.5.4. Os critérios de aceitabilidade são cumulativos, verificando-se tanto o valor total quanto os
+valores unitários estimativos da contratação.
+
+13.6. Será desclassificada a propostas que:
+
+13.6.1. Contiver vícios insanáveis;
+13.6.2. Não obedecer às especificações técnicas pormenorizadas neste Edital;
+13.6.3. Apresentar preços inexequíveis ou permanecer acima do orçamento estimado para a
+contratação;
+
+13.6.4. Não tiver sua exequibilidade demonstrada, quando exigido pelo Agente da Contratação;
+
+Página 18 de 54
+
+13.6.4.1. Considerar-se-á inexequível a proposta que não venha a ter demonstrada sua
+viabilidade por meio de documentação que comprove que os custos envolvidos na
+contratação são coerentes com os de mercado do objeto deste Pregão.
+13.6.5. Apresentar desconformidade com quaisquer outras exigências deste Edital, desde que
+insanável;
+
+13.6.6. Apresentem valores simbólicos, irrisórios ou de valor zero, incompatíveis com os preços de
+
+mercado, exceto quando se referirem a materiais e instalações de propriedade da licitante,
+para os quais ela renuncie à parcela ou à totalidade de remuneração;
+13.6.7. Não corrigir ou não justificar eventuais falhas apontadas pelo Agente de
+Contratação/Pregoeiro.
+
+13.7. Não se admitirá proposta que não observe a desoneração do ICMS quando se tratar de hipótese
+enquadrada na isenção prevista no Decreto Estadual nº 44.650/2017 (Convênio ICMS 73/04).
+13.8. A licitante que abandonar o certame, deixando de enviar a documentação indicada neste Edital,
+será desclassificada e sujeitar-se-á às sanções previstas neste instrumento convocatório.
+13.9. Se a proposta não for aceitável, se a licitante não atender às exigências de habilitação, ou, ainda, se a
+amostra for rejeitada, o Agente de Contratação/Pregoeiro examinará a proposta subsequente e assim
+sucessivamente, na ordem de classificação, até a seleção da proposta que melhor atenda a este Edital.
+13.10. Classificada a proposta, o Agente de Contratação/Pregoeiro dará início à fase de habilitação da licitante
+classificada em primeiro lugar, mediante a verificação da documentação exigida neste Edital.
+14. DA QUALIFICAÇÃO TÉCNICA.
+14.1. Considerando o objeto da presente demanda, não serão exigidos documentos de comprovação de
+qualificação técnica, justificado ao fato desse objeto não está dentro das exigências elencadas no art. 67 da Lei
+14.133/2021
+15. DA DOCUMENTAÇÃO DE HABILITAÇÃO
+
+15.1. Será exigida a apresentação dos documentos de habilitação apenas da licitante cuja proposta tenha sido
+aceita na fase de julgamento.
+15.2. Os documentos deverão ser incluídos no Sistema no prazo de 02 (duas) horas corridas, prorrogável por
+igual período, contado a partir da convocação do Agente de Contratação.
+
+15.2.1. A prorrogação de prazo de envio da proposta somente poderá ocorrer por solicitação da
+licitante, mediante justificativa aceita pelo Pregoeiro; ou de ofício, a critério do Pregoeiro,
+quando constatado que o prazo estabelecido não é suficiente para o envio dos documentos
+exigidos no Edital para a verificação de conformidade.
+
+15.3. Como condição prévia ao exame da documentação de habilitação do licitante, o Agente de
+Contratação/Pregoeiro verificará o eventual descumprimento das condições de participação, especialmente
+quanto à existência de sanção que impeça a participação no certame ou a futura contratação, mediante a
+consulta aos seguintes cadastros:
+15.3.1. Sistema de Cadastramento de Fornecedores;
+15.3.2. Consulta Consolidada de Pessoa Jurídica do Tribunal de Contas da União
+(https://certidoesapf.apps.tcu.gov.br/).
+15.4. Constatada a existência de sanção que impeça a participação ou contratação, o Agente de
+Contratação/Pregoeiro reputará o licitante inabilitado, por falta de condição de participação.
+Página 19 de 54
+
+15.5. Os documentos declaratórios, incluindo a proposta, serão aceitos após o encaminhamento em campo do
+sistema ou por e-mail, a partir de endereço de correio eletrônico cadastrado no sistema e próprio do licitante.
+Havendo dúvida em relação à integridade do documento digital, poderá ser solicitada pelo Agente de
+Contratação/Pregoeiro a apresentação do original.
+15.6. A licitante classificada provisoriamente em primeiro lugar deverá apresentar os seguintes documentos,
+nos termos e prazo previstos neste Edital:
+15.7. HABILITAÇÃO JURÍDICA:
+
+15.7.1. Empresário individual: inscrição no Registro Público de Empresas Mercantis, a cargo da
+Junta Comercial da respectiva sede.
+15.7.2. Microempreendedor Individual - MEI: Certificado da Condição de Microempreendedor
+Individual - CCMEI, cuja aceitação ficará condicionada à verificação da autenticidade no sítio
+https://www.gov.br/empresas-e-negocios/pt-br/empreendedor.
+15.7.3. Sociedade empresária, sociedade limitada unipessoal – SLU ou sociedade identificada como
+empresa individual de responsabilidade limitada - EIRELI: inscrição do ato constitutivo, estatuto ou
+contrato social no Registro Público de Empresas Mercantis, a cargo da Junta Comercial da respectiva
+sede, acompanhada de documento comprobatório de seus administradores.
+15.7.4. Sociedade empresária estrangeira: portaria de autorização de funcionamento no Brasil,
+publicada no Diário Oficial da União e arquivada na Junta Comercial da unidade federativa onde se
+localizar a filial, agência, sucursal ou estabelecimento, a qual será considerada como sua sede,
+conforme Instrução Normativa DREI/ME n.º 77, de 18 de março de 2020.
+15.7.5. Sociedades estrangeiras que não funcionem no País devem apresentar documentos de
+habilitação equivalentes, na forma de regulamento emitido pelo Poder Executivo Federal, inicialmente
+em tradução livre.
+15.7.6. Sociedade simples: inscrição do ato constitutivo no Registro Civil de Pessoas Jurídicas do
+local de sua sede, acompanhada de documento comprobatório de seus administradores.
+15.7.7. Filial, sucursal ou agência de sociedade simples ou empresária: inscrição do ato constitutivo
+da filial, sucursal ou agência da sociedade simples ou empresária, respectivamente, no Registro Civil
+das Pessoas Jurídicas ou no Registro Público de Empresas Mercantis onde opera, com averbação no
+Registro onde tem sede a matriz.
+15.7.8. Os documentos apresentados deverão estar acompanhados de todas as alterações ou
+da consolidação respectiva.
+15.8. HABILITAÇÃO FISCAL, SOCIAL E TRABALHISTA: Os documentos relativos as documentações fiscais
+só serão exigidas do licitante vencedor após o julgamento da proposta, sendo:
+
+15.8.1. Prova de inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ/MF);
+15.8.2. Prova de regularidade fiscal perante a Fazenda Nacional, mediante apresentação de certidão
+
+expedida conjuntamente pela Secretaria da Receita Federal do Brasil (RFB) e pela Procuradoria-Geral
+da Fazenda Nacional (PGFN), referente a todos os créditos tributários federais e à Dívida Ativa da
+União (DAU) por elas administrados, inclusive aqueles relativos à Seguridade Social, nos termos da
+Portaria Conjunta nº 1.751, de 02/10/2014, do Secretário da Receita Federal do Brasil e da
+Procuradora-Geral da Fazenda Nacional;
+15.8.3. Prova de regularidade com o Fundo de Garantia do Tempo de Serviço (FGTS);
+15.8.4. Prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho, mediante a
+apresentação de certidão negativa ou positiva com efeito de negativa, nos termos do Título VII-A da
+Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+15.8.5. Prova de regularidade com a Fazenda Estadual do domicílio ou sede do licitante, relativa à
+atividade em cujo exercício contrata ou concorre;
+Página 20 de 54
+
+15.8.6. Prova de regularidade com a Fazenda Municipal do domicílio ou sede do licitante, relativa à
+atividade em cujo exercício contrata ou concorre;
+15.8.6.1. Caso o licitante seja considerado isento dos tributos municipais relacionados ao objeto
+licitatório, deverá comprovar tal condição mediante a apresentação de declaração da Fazenda
+Municipal do seu domicílio ou sede, ou outra equivalente, na forma da lei.
+15.9. HABILITAÇÃO ECONÔMICO-FINANCEIRA:
+
+15.9.1. Certidão negativa de feitos sobre falência expedida pelo distribuidor da sede do licitante;
+15.9.1.1 Nos casos em que a Certidão de Falência apresentada no certame não abranger os
+processos distribuídos de forma eletrônica, a exemplo do Estado de Pernambuco, a
+empresa deverá apresentar, na forma do 64 da Lei Federal nº 14.133/2021, a Certidão
+Negativa também referente aos Processos Eletrônicos.
+15.9.1.2 A certidão expedida pelo distribuidor (subitem 15.9.1) não será exigível caso a(s)
+certidão(ões) referente(s) ao PJ-e (subitem 15.19.1.1) contenha(m) ressalva de que
+abrange(m) os processos físicos (exigência do subitem 15.9.1).
+
+15.9.2. Caso o licitante não logre comprovar o atendimento cumulativo dos requisitos de qualificação
+técnica e econômico-financeira para todos os itens/lotes em que seja classificado provisoriamente em
+primeiro lugar, caberá a Administração definir, considerando a maior economia obtida em valores
+absolutos de cada item/lote, os respectivos itens/lotes para os quais o licitante será habilitado;
+15.9.3. Caso a proposta mais vantajosa seja ofertada por microempresa, empresa de pequeno porte,
+e uma vez constatada a existência de alguma restrição no que tange à regularidade fiscal e trabalhista,
+a mesma será convocada para, no prazo de 05 (cinco) dias úteis, após a declaração do vencedor, ou,
+na hipótese de inversão de fases, da classificação final dos licitantes, para a regularização da
+documentação, pagamento ou parcelamento do débito, e emissão de eventuais certidões negativas ou
+positivas com efeito de certidão negativa. O prazo poderá ser prorrogado por igual período, a critério da
+administração pública, quando requerida pelo licitante, mediante apresentação de justificativa;
+15.9.4. A não-regularização fiscal e trabalhista no prazo previsto no subitem anterior acarretará a
+
+inabilitação do licitante, sem prejuízo das sanções previstas neste Edital, sendo facultada a convocação
+dos licitantes remanescentes, na ordem de classificação. Se, na ordem de classificação, seguir-se outra
+microempresa, empresa de pequeno porte ou sociedade cooperativa com alguma restrição na
+documentação fiscal e trabalhista, será concedido o mesmo prazo para regularização.
+
+15.9.5. Será inabilitada a licitante que deixar de apresentar quaisquer documentos exigidos ou
+apresentá-los em desacordo com as exigências deste Edital, ressalvadas as restrições relativas à
+regularidade fiscal das microempresas e empresas de pequeno porte, nos termos da Lei Complementar
+n° 123, de 14 de dezembro de 2006;
+15.9.6. Em se tratando de filial, os documentos de habilitação jurídica e regularidade fiscal deverão
+estar em nome da filial, exceto aqueles que, pela própria natureza, são emitidos somente em nome da
+matriz;
+15.9.7. Para fins de habilitação, a verificação pelo Agente de Contratação/Pregoeiro nos sítios
+oficiais de órgãos e entidades emissores de certidões, constitui meio legal de prova.
+15.9.8. Inexistindo preceito legal ou prazo de validade fixado no próprio instrumento, os
+documentos/certidões serão considerados válidos por um período de 90 (noventa) dias contados da
+sua emissão, exceto quando se tratar de Certidão Negativa de Falência, que terá validade de 180
+(cento e oitenta) dias da sua expedição;
+Página 21 de 54
+
+15.9.9. Verificado o atendimento de todas as exigências contidas neste Edital e nos seus Anexos, a
+licitante será DECLARADA VENCEDORA do certame;
+15.9.10. O Sistema lavrará ata circunstanciada da reunião, na qual serão registrados todos os atos do
+
+procedimento e as ocorrências relevantes e que, ao final, será assinada pelo Agente de
+Contratação/Pregoeiro;
+
+15.9.11. A habilitação poderá ser verificada por meio do SICAF, nos documentos por ele abrangidos.
+15.10. Os documentos necessários para comprovar a habilitação jurídica, fiscal, social e trabalhista, previstos
+nos incisos I a VI do caput e nos §§ 1º e 2º do artigo 68 da Lei n. 14.133/2021, caso não estejam contemplados
+no SICAF, e a documentação comprobatória das exigências de qualificação econômico-financeira e técnica da
+licitante, além de condições adicionais, eventualmente detalhadas nos itens a seguir, deverão ser enviados por
+meio da opção “Enviar Anexo” do sistema www.gov.br/compras/pt-br, quando solicitados pelo Agente de
+Contratação/Pregoeiro.
+15.11. O Agente de Contratação/Pregoeiro poderá consultar sítios oficiais de órgãos e entidades emissores
+de certidões, para verificar as condições de habilitação das licitantes.
+
+15.11.1. Os documentos remetidos por meio da opção “Enviar Anexo” do sistema
+www.gov.br/compras/pt-br poderão ser solicitados em original ou por cópia autenticada a
+qualquer momento, em prazo a ser estabelecido pelo Agente de Contratação/Pregoeiro.
+
+15.11.2. Os originais ou cópias autenticadas, caso sejam solicitados, deverão ser encaminhados à
+
+Unidade de Contratação – UC/P, situada no Centro Administrativo I, localizado na Rua
+Professor Lourival Vilanova, nº 118 – Universitário, Caruaru/PE.
+
+15.12. Os documentos originais eletrônicos devem ser assinados por meio de certificado digital
+pertencente à cadeia de chaves públicas ICP-Brasil e apresentados conforme item anterior.
+15.13. Não serão aceitos documentos de habilitação com indicação de CNPJ/CPF diferentes, salvo aqueles
+legalmente permitidos.
+15.14. Se o licitante for a matriz, todos os documentos deverão estar em nome da matriz, e se o licitante for a
+filial, todos os documentos deverão estar em nome da filial, exceto aqueles documentos que, pela própria
+natureza, comprovadamente, forem emitidos somente em nome da matriz.
+15.15. Serão aceitos registros de CNPJ de licitante matriz e filial com diferenças de números de documentos
+pertinentes ao CND e ao CRF/FGTS, quando for comprovada a centralização do recolhimento dessas
+contribuições.
+16. DO SANEAMENTO DA PROPOSTA DE HABILITAÇÃO
+
+16.1. Durante as fases de julgamento e de habilitação, o Agente de Contratação/Pregoeiro, mediante decisão
+fundamentada, poderá realizar diligências para sanear erros ou falhas que não alterem a substância das
+propostas e a validade jurídica dos documentos de habilitação, devendo registrá-las em ata acessível aos
+licitantes.
+16.2. Fica vedada a substituição ou a apresentação de novos documentos, salvo em sede de diligência, para:
+a) complementação de informações ou esclarecimentos adicionais acerca dos documentos já apresentados
+pelos licitantes;
+b) atualização de documentos cuja validade tenha expirado;
+Página 22 de 54
+
+c) comprovação de situação fática preexistente à época da abertura do certame.
+
+16.3. Para os fins do disposto na alínea “c”, é lícita a juntada de certidão ou atestado ou qualquer outro
+documento ou informação exigida não anexados à documentação originalmente apresentada, desde que se
+refiram inequivocamente a condição adquirida pelo licitante antes da abertura do certame.
+16.4. Na falta de documentos de habilitação que consistam em mera declaração da licitante sobre fato
+preexistente ou em simples compromisso por ela firmado, poderá ser concedido prazo para saneamento da
+falha.
+16.5. A realização de diligências não confere à licitante novo prazo ou oportunidade de obter condição ou
+requisito que antes não detinha, nem autoriza o Agente de Contratação/Pregoeiro a fazer exigências novas
+não previstas no edital.
+16.6. Na hipótese de necessidade de envio de documentos complementares à proposta e à habilitação, os
+documentos deverão ser apresentados em formato digital, via plataforma do Portal de Compras do Governo
+Federal (www.gov.br/compras/pt-br), ou para o e-mail indicado no Preâmbulo deste Edital no caso de
+funcionalidade técnicas não permitam a anexação no referido sistema, no prazo de 01 (um) dia útil, se outro
+prazo não for fixado pelo Agente de Contratação/Pregoeiro, observado em todos os casos os princípios da
+celeridade processual e o interesse público.
+16.7. Sendo necessária a suspensão da sessão pública para a realização de diligências, o reinício se dará
+mediante aviso prévio no Portal de Compras do Governo Federal (www.gov.br/compras/pt-br), com, no
+mínimo, 24 (vinte e quatro) horas de antecedência, e a ocorrência será registrada em ata.
+17. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+
+17.1. Os esclarecimentos de dúvidas quanto a este Edital e seus anexos poderão ser solicitados por qualquer
+pessoa até 03 (três) dias úteis antes da data fixada para recebimento das propostas. Os pedidos de
+esclarecimentos e impugnações deverão ser feitos exclusivamente através do e-mail: ucp.caruaru@gmail.com.
+17.2. As respostas às impugnações e aos esclarecimentos solicitados vincularão os participantes e a
+Administração e serão disponibilizadas no sistema eletrônico para os interessados, no prazo de até 3 (três) dias
+úteis, limitado ao último dia útil anterior à data da abertura do certame.
+17.3. Acolhida a impugnação contra este Edital, será designada nova data para a realização do certame, exceto
+quando, inquestionavelmente, a alteração não afetar a formulação das propostas.
+17.4. Não serão conhecidas impugnações apresentadas intempestivamente ou em desacordo com as regras
+estabelecidas neste Edital.
+17.5. O Agente de Contratação/Pregoeiro poderá requisitar subsídios formais aos responsáveis pela
+elaboração do Edital e dos anexos.
+18. DOS RECURSOS ADMINISTRATIVOS
+
+18.1. Qualquer licitante poderá, no prazo de 10 (dez) minutos, registrar sua intenção de recorrer em campo
+próprio do sistema, ao final da fase de julgamento e do ato de habilitação ou inabilitação.
+18.2. As razões do recurso deverão ser apresentadas em momento único, em campo próprio no sistema, no
+prazo de 03 (três) dias úteis, contados a partir do momento da declaração do(s) vencedor(es).
+Página 23 de 54
+
+18.3. As razões do recurso e das contrarrazões deverão ser anexadas em campo próprio do sistema eletrônico.
+18.4. A falta de manifestação imediata da intenção recursal importará preclusão e a adjudicação do objeto à
+licitante vencedora.
+18.5. Os demais interessados ficam, desde logo, intimados a apresentar contrarrazões no prazo de 03 (três) dias
+úteis, que começarão a correr após o término do prazo do recorrente, sendo-lhes assegurada vista imediata dos
+autos.
+18.6. O recurso terá efeito suspensivo até a decisão final da autoridade competente e o seu acolhimento
+importará a invalidação apenas dos atos insuscetíveis de aproveitamento.
+18.7. As decisões dos recursos da fase de habilitação serão divulgadas no sistema do Portal de Compras do
+Governo Federal (www.gov.br/compras/pt-br).
+18.8. Não serão conhecidos recursos apresentados em desacordo com as regras estabelecidas neste item ou
+fora do prazo e horário legal ou, ainda, subscritos por representante não habilitado legalmente ou não
+identificado no processo para responder pelo proponente.
+18.9. Decididos os recursos, a autoridade competente fará a adjudicação do objeto da licitação à licitante
+vencedora.
+18.10. Verificada a regularidade dos procedimentos, o Agente de Contratação/Pregoeiro encaminhará o
+processo à autoridade competente para a homologação.
+18.11. Os autos do processo permanecerão com vista franqueada aos interessados, no endereço constante
+neste Edital.
+18.12. Após a fase recursal, o Agente de Contratação/Pregoeiro poderá negociar diretamente com a
+LICITANTE VENCEDORA, no sentido de se obter o melhor preço para a Administração.
+19. DA REABERTURA DA SESSÃO PÚBLICA
+
+19.1. A sessão pública poderá ser reaberta:
+
+19.1.1. Nas hipóteses de provimento de recurso que leve à anulação de atos anteriores à realização
+
+da sessão pública precedente ou em que seja anulada a própria sessão pública, situação em
+que serão repetidos os atos anulados e os que dele dependam.
+19.1.2. Quando houver erro na aceitação do preço melhor classificado ou quando o licitante declarado
+vencedor não assinar o contrato, não retirar o instrumento equivalente ou não comprovar a
+regularização fiscal e trabalhista, nos termos do art. 43, §1º da LC nº 123/2006, serão adotados
+os procedimentos imediatamente posteriores ao encerramento da etapa de lances.
+
+19.2. Todos os licitantes remanescentes deverão ser convocados para acompanhar a sessão reaberta.
+19.3. A convocação se dará por meio do sistema eletrônico (chat), e-mail ou publicação em diário oficial do
+município, de acordo com a fase do procedimento licitatório.
+19.4. A convocação feita por e-mail dar-se-á de acordo com os dados contidos no Portal de Compras do
+Governo Federal (www.gov.br/compras/pt-br) na proposta/documentação de habilitação apresentada nos autos
+pela licitante, sendo responsabilidade do licitante manter seus dados cadastrais atualizados.
+20. DA ADJUDICAÇÃO E HOMOLOGAÇÃO
+Página 24 de 54
+
+20.1. O objeto da licitação será adjudicado ao licitante declarado vencedor, por ato da Autoridade competente,
+caso não haja interposição de recurso, ou pela autoridade competente, após a regular decisão dos recursos
+apresentados.
+20.2. Após a fase recursal, constatada a regularidade dos atos praticados, a autoridade competente homologará
+o procedimento licitatório.
+21. DA ATA DE REGISTRO DE PREÇOS
+
+21.1. O município de Caruaru-PE, através da Secretaria de Sustentabilidade e Bem-Estar Animal, que é o órgão
+gerenciador, ficará responsável pela condução do conjunto de procedimentos para registro de preços e
+gerenciamento da Ata de Registro de Preços.
+21.2. Será permitida a adesão de órgãos ou entidades não participantes à Ata de Registro de Preços.
+21.3. A licitante não poderá oferecer proposta em quantitativo inferior ao máximo previsto neste Edital.
+21.4. Por ocasião da homologação da licitação, com o objetivo de formação de cadastro de reserva, para o caso
+de impossibilidade de atendimento pelo signatário da Ata de Registro de Preços, será nela incluído, na forma de
+anexo, o registro:
+
+21.4.1. Das licitantes não desclassificadas que aceitarem cotar os bens ou serviços com preços
+iguais aos da adjudicatária, observada a classificação na licitação; e
+21.4.2. Das licitantes não desclassificadas que mantiverem sua proposta original.
+
+21.5. Homologado o resultado deste Pregão, a licitante mais bem classificada será convocada para assinar a
+Ata de Registro de Preços, no prazo de até 5 (cinco) dias úteis, contado da data do recebimento do documento
+oficial de convocação.
+
+21.5.1. O prazo de convocação poderá ser prorrogado, uma única vez, por igual período, mediante
+
+solicitação da licitante mais bem classificada, desde que ocorra motivação apresentada
+dentro do prazo e a justificativa seja aceita pelo Município de Caruaru-PE.
+21.5.2. Na hipótese de a convocada não assinar a Ata de Registro de Preços no prazo e condições
+estabelecidos, fica facultado ao Município de Caruaru-PE convocar as licitantes
+remanescentes do cadastro de reserva para fazê-lo em igual prazo e nas condições propostas
+pela primeira classificada.
+21.5.3. Caso as licitantes remanescentes não aceitem a contratação no mesmo prazo de
+convocação e nas condições propostas pela primeira classificada, o Município de Caruaru-PE
+poderá negociar preço melhor, ainda que acima do ofertado pela adjudicatária.
+21.5.4. Quando frustrada a negociação, o Município de Caruaru-PE poderá adjudicar e contratar nas
+condições ofertadas pelas licitantes remanescentes.
+
+21.6. A existência de preços registrados implicará compromisso de fornecimento nas condições estabelecidas,
+mas não obrigará a Administração a contratar, facultada a realização de licitação específica para a aquisição
+pretendida, desde que devidamente justificada.
+21.7. O prazo de vigência da Ata de Registro de Preços será de 1 (um) ano, contado do primeiro dia útil
+subsequente à data de divulgação no Plano Nacional de Contratações Públicas - PNCP, e poderá ser
+prorrogado por igual período, desde que comprovado que o preço é vantajoso.
+21.8. É vedado efetuar acréscimos nos quantitativos estabelecidos na Ata de Registro de Preços.
+Página 25 de 54
+
+21.9. Durante a vigência da Ata, os preços registrados serão fixos e irreajustáveis, exceto nas hipóteses
+decorrentes e devidamente comprovadas das situações previstas no art. 36 do Decreto Municipal n° 035/2024.
+
+21.9.1. Nessa hipótese, a Administração, por razão de interesse público, poderá optar por cancelar a
+Ata, facultando-se à Administração, independentemente do cancelamento da Ata e a qualquer
+tempo, iniciar outro processo licitatório.
+
+21.10. Quando o preço registrado se tornar superior ao preço praticado no mercado, por motivo superveniente,
+o órgão gerenciador convocará o fornecedor para negociar a redução do preço registrado.
+
+21.10.1.
+
+Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o fornecedor
+será liberado do compromisso assumido quanto ao item registrado, sem aplicação de
+penalidades administrativas.
+21.10.2.
+Na hipótese prevista na subcondição anterior, o órgão gerenciador convocará as
+licitantes remanescentes do cadastro de reserva, para verificar se aceitam reduzir seus
+preços aos valores de mercado.
+
+21.11. Quando o preço de mercado se tornar superior ao preço registrado e o compromisso firmado não puder
+ser cumprido, o fornecedor poderá requerer ao órgão gerenciador a alteração do preço registrado.
+
+21.11.1.
+
+O fornecedor encaminhará, juntamente ao pedido de alteração, a documentação
+comprobatória ou à planilha de custos que demonstre a inviabilidade do preço registrado em
+relação às condições inicialmente pactuadas.
+21.11.2.
+Caso o pedido seja deferido, o órgão gerenciador atualizará o preço registrado, de acordo
+com a realidade dos valores praticados no mercado.
+21.11.3.
+Na hipótese de não comprovação da existência de fato superveniente que inviabilize o
+preço registrado, o pedido será indeferido pelo órgão gerenciador e o fornecedor deverá
+cumprir o compromisso assumido, sob pena de cancelamento do seu registro, sem prejuízo da
+aplicação das sanções previstas na Lei n. 14.133/2021.
+21.11.4.
+Se houver o cancelamento do registro do fornecedor, o órgão gerenciador convocará as
+licitantes remanescentes do cadastro de reserva, para verificar se aceitam manter seus
+preços registrados.
+
+21.12. Não havendo êxito nas negociações relativas aos ajustes aos valores praticados no mercado, o órgão
+gerenciador procederá ao cancelamento da Ata de Registro de Preços, adotando as medidas cabíveis para
+obtenção da contratação mais vantajosa.
+21.13. O registro do fornecedor será cancelado e formalizado por despacho do órgão gerenciador,
+assegurados o contraditório e a ampla defesa, quando este:
+
+21.13.1. Descumprir as condições da Ata de Registro de Preços sem motivo justificado;
+21.13.2. Não retirar a nota de empenho ou instrumento equivalente, no prazo estabelecido pela
+Administração sem justificativa razoável;
+
+21.13.3. Não aceitar manter o seu preço registrado, na hipótese de indeferimento do pedido de
+
+alteração pelo órgão gerenciador, não comprovando a existência de fato superveniente que
+inviabilize o preço registrado em relação ao praticado no mercado;
+21.13.4. Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei n. 14.133/2021.
+21.13.5. Caso a sanção aplicada ao fornecedor não ultrapasse o prazo de vigência da Ata de
+Registro de Preços, o órgão gerenciador poderá, mediante decisão fundamentada, manter o
+registro de preços, vedadas novas contratações derivadas da Ata enquanto perdurarem os
+efeitos da sanção.
+
+Página 26 de 54
+
+21.14. Qualquer convocação de licitantes remanescentes do cadastro de reserva deverá observar a ordem
+de classificação, a compatibilidade dos preços registrados com o valor estimativo da contratação e as exigências
+de habilitação e de aceitabilidade da proposta previstas no Edital.
+21.15. O cancelamento dos preços registrados poderá ser realizado pelo órgão gerenciador, na Ata de
+Registro de Preços, total ou parcialmente, nas seguintes hipóteses, desde que devidamente comprovadas e
+justificadas:
+
+21.15.1.
+21.15.2.
+21.15.3.
+
+Por razão de interesse público;
+A pedido do fornecedor, decorrente de caso fortuito ou força maior; ou
+Se não houver êxito nas negociações para alteração dos preços registrados aos praticados
+no mercado.
+
+21.16. Em qualquer das hipóteses anteriores que impliquem a alteração da Ata de Registro de Preços,
+concluídos os procedimentos de ajuste, o Município de Caruaru-PE fará o devido apostilamento na Ata e
+informará às licitantes a nova ordem de classificação.
+21.17. A Ata de Registro de Preços decorrente desta licitação será encerrada, automaticamente, por decurso
+do prazo de sua vigência ou pela contratação da totalidade do objeto nela registrado.
+22. DO CONTRATO
+
+22.1.O município de Caruaru-PE, através da Secretaria de Sustentabilidade e Bem-Estar Animal (SSB), é o
+órgão gerenciador responsável pela condução do conjunto de procedimentos para registro de preços e
+gerenciamento da Ata de Registro de Preços.
+22.2.Depois de assinada a Ata de Registro de Preços, o fornecedor registrado poderá ser convocado, a
+qualquer tempo durante a vigência da Ata, para retirar a nota de empenho, dentro do prazo de 5 (cinco) dias
+úteis, contado da data do recebimento do documento oficial de convocação, sob pena de decair o direito à
+contratação, sem prejuízo das sanções previstas neste Edital.
+22.3.Poderá ser acrescentada ao contrato a ser assinado qualquer vantagem apresentada pelo fornecedor
+registrado em sua proposta, desde que seja pertinente e compatível com os termos deste Edital.
+22.4. Os encargos das partes bem como as normas relativas a recebimento do objeto, liquidação, pagamento,
+garantia contratual, sanções contratuais, alteração e rescisão contratual constam do termo de referência em
+anexo a este Edital.
+22.5. O prazo para retirada da nota de empenho poderá ser prorrogado uma única vez, por igual período,
+quando solicitado pelo fornecedor registrado durante o seu transcurso, desde que ocorra motivo justificado e
+aceito pelo Município de Caruaru-PE.
+22.6. Por ocasião da emissão da nota de empenho, verificar-se-á por meio do SICAF e de outros meios se a
+licitante vencedora mantém as condições de habilitação.
+22.7. Quando a licitante convocada não retirar a nota de empenho, no prazo e nas condições estabelecidas,
+outra licitante poderá ser convocada, respeitada a ordem de classificação, para celebrar a contratação, nas
+condições propostas pela licitante vencedora.
+
+22.7.1. Caso nenhuma das licitantes aceite a contratação nos termos descritos na condição acima, a
+Administração, observados o valor estimado e sua eventual atualização nos termos do edital
+de licitação, poderá:
+
+Página 27 de 54
+
+22.7.2. Convocar as licitantes remanescentes para negociação, na ordem de classificação, com vistas
+à obtenção de preço melhor, mesmo que acima do preço do adjudicatário;
+
+22.7.3. Adjudicar e celebrar o contrato nas condições ofertadas pelas licitantes remanescentes,
+atendida a ordem classificatória, quando frustrada a negociação de melhor condição.
+
+22.8. Previamente à contratação a Administração realizará consulta ao SICAF para identificar possível
+suspensão temporária de participação em licitação, no âmbito do órgão ou entidade, proibição de contratar com
+o Poder Público, bem como ocorrências impeditivas indiretas.
+22.9. Na assinatura do contrato, será exigida a comprovação das condições de habilitação consignadas no
+edital.
+22.10.
+
+O controle da execução do contrato será realizado conforme o item 8 do TR, Anexo I deste Edital.
+
+22.11. Para contratação do objeto desta licitação será emitido Boleto Bancário – DAM pela Secretaria da
+Fazenda Municipal/SEFAZ para pagamento da taxa de serviços administrativos, instituída pelo Código
+Tributário Municipal, nos moldes da tabela abaixo:
+Valor do contrato
+Quantidade de UFM Valor da taxa – 2027
+Até R$ 2.000,00
+UFM s 20
+R$ 83,40
+De R$ 2.000,01 até 5.000,00
+UFM s 30
+R$ 125,10
+De R$ 5.000,01 até 10.000,00
+UFM s 50
+R$ 208,50
+De R$ 10.000,01 até 20.000,00
+UFM s 100
+R$ 417,00
+De R$ 20.000,01 até 50.000,00
+UFM s 200
+R$ 834,00
+De R$ 50.000,01 até 100.000,00
+UFM s 250
+R$ 1.042,50
+De R$ 100.000,00
+UFM s 350
+R$ 1.459,50
+Prorrogação de prazo de contrato com o Município
+UFM s 30
+R$ 125,10
+sem acréscimo de valor
+*Cada UFM tem o valor atual de R$ 4,17 (quatro reais e dezessete centavos).
+23. DO REAJUSTE E REEQUILÍBRIO ECONÔMICO-FINANCEIRO
+
+23.1. As regras acerca do reajuste do valor contratual e reequilíbrio econômico-financeiro estão estabelecidas
+no tópico 7.3 e 7.4 do Termo de Referência, anexo a este edital.
+24. DO PRAZO DE VIGÊNCIA E DE EXECUÇÃO
+
+24.1. Os prazos relativos à vigência e execução da(s) Ata(s) de Registro de Preços oriundo(s) deste certame,
+estão estabelecidos no item 8.1. do Termo de Referência, anexo a este edital.
+25. DO PRAZO, LOCAL, CONDIÇÕES DA ENTREGA E DA GARANTIA
+
+25.1. Os critérios de aceitação do objeto e de fiscalização estão previstos no item 6 do Termo de Referência,
+anexo a este edital.
+26. DAS OBRIGAÇÕES DA CONTRATADA E DA CONTRATANTE
+
+26.1. As obrigações da Contratada e da Contratante estão estabelecidas nos itens 9 e 10, respectivamente, do
+Termo de Referência, anexo a este edital.
+27. DA SUBCONTRATAÇÃO
+
+Página 28 de 54
+
+27.1. Não será admitida a subcontratação, de acordo com o item 13 do Termo de Referência, anexo I deste
+edital.
+28. DO VALOR REFERENCIAL DA CONTRATAÇÃO E FORMA DE PAGAMENTO
+
+28.1. As condições acerca da realização dos pagamentos decorrentes da execução do contrato deste certame
+estão estabelecidas no item 7 do Termo de Referência, anexo a este edital.
+29. DAS SANÇÕES ADMINISTRATIVAS
+29.1. As regras acerca das penalidades são as estabelecidas no tópico 11 do Termo de Referência, anexo a
+este edital.
+29.2. Na hipótese de abertura de processo administrativo destinado à apuração dos fatos e, se for o caso,
+aplicação de sanção à licitante, em decorrência de conduta vedada neste Pregão, as comunicações à
+licitante serão efetuadas por meio do endereço de correio eletrônico (e-mail) cadastrado no credenciamento
+da empresa junto ao Sicaf.
+29.3. A licitante deverá manter atualizado o endereço de correio eletrônico (e-mail) cadastrado junto ao Sicaf
+e confirmar o recebimento de mensagens provenientes do Município de Caruaru-PE, não podendo alegar o
+desconhecimento do recebimento das comunicações por este meio como justificativa para se eximir das
+responsabilidades assumidas ou eventuais sanções aplicadas.
+30. DAS HIPÓTESES DE EXTINÇÃO DO CONTRATO
+30.1. As hipóteses relacionadas à extinção do contrato são aquelas previstas no Art. 137 da Lei 14.133/2021.
+31. DAS DISPOSIÇÕES FINAIS
+31.1. A participação da licitante neste certame implica a aceitação de todos os termos deste Edital.
+31.2. A presente licitação não importa necessariamente em contratação, podendo a Administração revogá-la,
+por razões de interesse público, decorrente de fato superveniente devidamente comprovado, pertinente e
+suficiente para justificar tal conduta, devendo anulá-la por ilegalidade, de ofício ou por provocação de terceiros,
+mediante ato escrito e devidamente fundamentado, nos termos do art. 71 e da Lei nº 14.133/2021.
+31.3. A anulação do Pregão Eletrônico induz à do contrato.
+31.4. As licitantes não terão direito à indenização em decorrência da anulação do procedimento licitatório,
+ressalvado o direito da contratada de boa-fé de ser ressarcido pelos encargos que tiver suportado no
+cumprimento do contrato.
+31.5. A licitante é responsável pela fidelidade e legitimidade das informações prestadas e dos documentos
+apresentados em qualquer fase da licitação. A falsidade de qualquer documento apresentado ou a inverdade das
+informações nele contidas implicará a imediata desclassificação da proponente que o tiver apresentado, ou, caso
+tenha sido a vencedora, a rescisão do contrato, sem prejuízo das demais sanções cabíveis.
+31.6. Em caso de divergência entre disposições deste Edital, Minuta de Contrato, Termo de Referência ou
+demais peças que compõem este processo, prevalecerá o Termo de Referência, exceto se houver
+manifestação em contrário do Agente de Contratação/Pregoeiro, devidamente formalizada.
+31.7. Em caso de divergência entre o Sistema e o Edital, prevalece o Edital.
+31.8. Em caso de comprovação de que o fornecimento realizado/serviço prestado difere em qualquer aspecto do
+contratado, a Contratante poderá exigir a correção, sem qualquer ônus para si, e ainda deverá ser ressarcida de
+Página 29 de 54
+
+quaisquer prejuízos que a má prestação do serviço/fornecimento tenha lhe causado.
+31.9. A contratada fica obrigada a manter durante a execução deste instrumento, todas as condições de
+habilitação e qualificação estipuladas para participação na licitação.
+31.10. O Agente de Contratação/Pregoeiro não se responsabilizará por informações que não lhe forem
+entregues ou que forem apresentadas em desacordo com o edital.
+31.11. O Agente de Contratação/Pregoeiro poderá, em qualquer fase desta licitação, solicitar parecer(es)
+técnico(s) ao quadro de pessoal do Município de Caruaru/PE, ou ainda, de pessoas físicas ou jurídicas
+estranhas ao Órgão, visando subsidiar a tomada de decisão no âmbito deste certame.
+31.12. A Administração Municipal poderá, a qualquer tempo e a seu critério exclusivo, realizar visita in
+loco, inspeção ou medida equivalente perante a(s) licitante(s) e/ou contratada(s), visando comprovar as
+instalações físicas, maquinários/equipamentos ou situação concreta da(s) licitante(s) e/ou Contratada(s).
+31.13. Os casos omissos neste Edital serão decididos com base na Lei nº 14.133/2021 e demais normas que
+regem a matéria.
+31.14. A data de abertura da sessão pública poderá ser adiada por conveniência da Administração Pública
+Municipal, sem prejuízo do disposto no art. 55, II, “a” e “b”, da Lei n.º 14.133, de 2021.
+31.15. O foro para dirimir questões relativas ao presente Edital será o da Comarca de Caruaru/PE, com
+exclusão de qualquer outro.
+31.16. O edital completo será disponibilizado para consulta e cópia na internet no endereço
+www.gov.br/compras/pt-br, no Portal da Transparência deste Município (https://caruaru.pe.gov.br/portal-datransparencia/), no Portal Nacional de Compras Públicas – PNCP (https://pncp.gov.br/app/editais?pagina=1),
+podendo ser requisitado através do e-mail: ucp.caruaru@gmail.com, e, ainda, poderá ser consultado e/ou
+retirado no Departamento de Licitações e Contratações de Caruaru/PE, localizado na Rua Professor Lourival
+Vilanova, nº 118 – Universitário, Caruaru/PE, CEP: 55.016-745, no horário das 08h às 14h.
+Caruaru-PE, na data da assinatura eletrônica.
+
+WALTHÉRLIA KHÉDMA DE QUEIROZ ALVES
+Agente de Contratação da Unidade de Contratação – UC/P
+
+Página 30 de 54
+
+ANEXO I
+TERMO DE REFERÊNCIA E ANEXOS DO TERMO DE REFERÊNCIA
+
+A íntegra do Termo de Referência, bem como os anexos que integram constam na internet na Plataforma
+de Compras do Governo Federal (https://www.gov.br/compras/pt-br ), bem como encontra-se disponibilizado
+junto ao download do edital no site do Município de Caruaru (https://avisosdelicitacoes.caruaru.pe.gov.br/), no
+Portal da Transparência deste Município (https://caruaru.pe.gov.br/portal-da-transparencia/), e ainda no Portal
+Nacional de Compras Públicas – PNCP (https://www.gov.br/pncp/pt-br), podendo ser requisitado através do email: ucp.caruaru@gmail.com, e, ainda, poderá ser consultado e/ou retirado no Departamento de Licitações e
+Contratações de Caruaru/PE, localizado na Rua Professor Lourival Vilanova, nº 118 – Universitário, Caruaru/PE,
+CEP: 55.016-745, no horário das 08h00min às 14h00min.
+
+Alternativamente, caso não seja possível o acesso pelos meios indicados acima, basta solicitar cópia
+por mensagens de correio eletrônico, através do endereço indicado na capa deste edital.
+
+Página 31 de 54
+
+ANEXO II
+MODELO DE PROPOSTA DE PREÇOS
+AO
+MUNICÍPIO DE CARUARU-PE
+REF.: PREGÃO ELETRÔNICO Nº 90382/2026 - UC/P
+OBJETO: XXXXXXXXXXXXXXXXXXXXXX
+DATA DE ABERTURA: __/__/2027, ÀS __H:__MIN.
+A Empresa .........................................., inscrita no CNPJ (MF) n.º .................................., estabelecida no(a)
+........................................vem, perante este Pregoeiro, apresentar a seguinte proposta de preços para o
+fornecimento do objeto supramencionado, conforme descrição abaixo:
+ITEM
+
+PRODUTO /
+ESPECIFICAÇÃO
+
+APRESENTAÇÃO
+/UNIDADE
+
+QUANTIDADE
+
+MARCA
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+1
+2
+3
+Valor total da proposta: R$ ............................................(valor por extenso)
+Validade da proposta: 90 (noventa) dias, conforme Edital;
+Prazo de execução/vigência: 12 (doze) meses, conforme Edital;
+Prazo de entrega do objeto: Conforme Termo de Referência.
+Declaramos, para os devidos fins, que nos preços cotados estão incluídas todas as despesas diretas e indiretas,
+inclusive os tributos, taxas, custos com embalagens, encargos sociais, trabalhistas e previdenciários, fretes, e
+quaisquer outros custos e despesas incidentes sobre o fornecimento.
+Declaramos que concordamos com todos os termos do edital.
+DADOS PARA PAGAMENTO:
+Banco:
+Agência:
+Conta:
+Local, .....................de .............................de 2027.
+____________________________________
+Assinatura do representante legal da empresa
+(identificação/nome/carimbo/etc)
+
+Página 32 de 54
+
+ANEXO III
+MODELOS DE DECLARAÇÕES COMPLEMENTARES
+AO
+MUNICÍPIO DE CARUARU-PE
+REF.: PREGÃO ELETRÔNICO Nº 90382/2026 - UC/P
+OBJETO: XXXXXXXXXXXXXXXX
+DATA DE ABERTURA: __/__/2027, ÀS __H:__MIN.
+A empresa _____________________, inscrita no CNPJ sob o nº ______________, sediada
+__________, por intermédio do seu representante legal o(a) Sr(a) ____________, portador(a) da Carteira de
+Identidade nº _______________ SDS/_________ e CPF nº_________, sob as penais da lei e para os fins
+dispostos neste Edital:
+DECLARA que cumpriu o disposto no inciso XXXIII do art. 7º da Constituição Federal;
+DECLARA que cumpriu as exigências de reserva de cargos para pessoa com deficiência e para reabilitado da
+Previdência Social, previstas em lei e em outras normas específica;
+DECLARA que não possui, em sua cadeia produtiva, empregados executando trabalho degradante ou forçado,
+observando o disposto nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal, bem como
+no art. 14, inciso VI da Lei nº 14.133/2021.
+DECLARA que não há sanções vigentes que legalmente proíbam a participante de licitar e/ou contratar com o
+contratante.
+LOCAL E DATA
+ASSINATURA
+
+_______________________, ____ de _______________ de 2027.
+___________________________________________
+Nome, Ass. e CNPJ.
+Obs: Este documento deverá ser emitido em papel que identifique a licitante.
+
+Página 33 de 54
+
+ANEXO IV
+MINUTA DE ATA DE REGISTRO DE PREÇOS
+Pregão Eletrônico nº 90382/2026 – UC/P.
+SRP 078/2026 – UC/P.
+ARP Nº ____/2027 – UC/P.
+ATA DE REGISTRO DE PREÇOS, QUE ENTRE SI
+CELEBRAM O MUNICÍPIO DE CARUARU, POR
+INTERMÉDIO
+DA
+SECRETARIA
+DE
+SUSTENTABILIDADE E BEM-ESTAR ANIMAL, E A
+EMPRESA_________NOS TERMOS DAS CLÁUSULAS
+E CONDIÇÕES ABAIXO ESTIPULADAS:
+O MUNICÍPIO DE CARUARU pessoa jurídica de direito público interno, inscrito no CNPJ/MF sob nº
+10.091.536/0001-13, por intermédio da SECRETARIA DE SUSTENTABILIDADE E BEM-ESTAR ANIMAL,
+representada por seu secretário o Sr. José Fagner de Bezerra Fernandes, residente e domiciliada na cidade de
+Caruaru-PE, doravante denominado simplesmente ÓRGÃO GERENCIADOR considerando o julgamento do
+PREGÃO ELETRÔNICO Nº 90382/2026 – UC/P para REGISTRO DE PREÇOS Nº 078/2026 – UC/P, conforme
+PROCESSO DE LICITAÇÃO Nº 382/2026 – UC/P; RESOLVE Registrar os Preços ofertados pela
+empresa______, pessoa jurídica de direito privado, com sede na______, inscrita no CNPJ sob o nº_____ , aqui
+representada por seu representante legal ________ (qualificação) doravante denominado simplesmente de
+FORNECEDOR REGISTRADO; atendendo as condições previstas no instrumento convocatório e as constantes
+desta Ata de Registro de Preços, sujeitando-se as partes as normas constantes da Lei Federal nº 14.133/2021,
+pelo Decreto Municipal nº 035/2024; pela LC nº 123 de 14 de dezembro de 2006 e suas alterações, o de 2017, e
+mediante as condições a seguir expostas:
+1. CLÁUSULA PRIMEIRA – DO OBJETO
+
+1.1. A presente Ata tem por objeto o Registro de Preços, visando à eventual e futura aquisição parcelada de
+Equipamentos de Proteção Individual (EPIs), vestimentas profissionais, acessórios de proteção solar e
+equipamentos operacionais de segurança e combate a incêndios florestais, destinados aos servidores e
+colaboradores da Secretaria de Sustentabilidade e Bem-Estar Animal (SSB), atuantes no Canil Municipal, no
+Hospital Veterinário Mércia Pinheiro (HVMP), na Fiscalização e Recolhimento e nos setores ambientais e de
+apoio operacional, conforme as especificações, quantidades e condições estabelecidas no Termo de Referência,
+nos termos da Lei nº 14.133, de 1º de abril de 2021, do Decreto Municipal nº 035, de 14 de março de 2024, e do
+Decreto Municipal nº 009, de 17 de janeiro de 2024.
+§ 1º. Compete ao ÓRGÃO GERENCIADOR a prática de todos os atos de controle e de administração referentes
+às cláusulas estabelecidas nesta Ata.
+§ 2º. A contratação com o FORNECEDOR registrado será formalizada por meio de instrumento contratual,
+emissão de nota de empenho, autorização de compra ou outro instrumento hábil.
+§ 3º. A existência de preços registrados nesta Ata de Registro de Preços implicará compromisso de
+fornecimento nas condições estabelecidas, mas não obrigará a Administração a contratar, facultada a
+realização de licitação específica para a aquisição pretendida, desde que devidamente justificada.
+2. CLÁUSULA SEGUNDA – DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+
+2.1. O preço registrado, as especificações do objeto, a quantidade, e as demais condições ofertadas na
+proposta de preços são as que seguem:
+Página 34 de 54
+
+ITEM
+
+DESCRIÇÃO/ESPECIFICAÇÃO
+DO EQUIPAMENTO
+2.1.1.
+2.1.2.
+
+2.1.3.
+2.1.4.
+2.1.5.
+2.1.6.
+
+UNIDADE
+
+QUANTIDADE
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+Os quantitativos especificados são mero dimensionamento da demanda, não obrigando a
+contratação mínima ou total para nenhum dos itens;
+Os produtos deverão possuir garantia contra defeitos de fabricação pelo prazo oferecido pelo
+fabricante ou pelo prazo legal previsto na Lei nº 8.078/1990 (Código de Defesa do
+Consumidor), o que for maior, contado do recebimento definitivo. Para os itens 01, 09, 16, 21,
+24 e 26, de natureza durável, o prazo mínimo de garantia será de 12 (doze) meses;
+Os equipamentos deverão ser novos e entregues com especificações de bem sem qualquer
+defeito ou uso anterior comprovadamente, estarem em fase normal de produção/fabricação,
+não sendo aceitos equipamentos descontinuados ou fora de linha de produção do fabricante.
+O produto ofertado deverá ser acondicionado conforme praxe do fabricante, garantindo sua
+total integridade até o uso. Rotulado conforme legislação vigente;
+São de responsabilidade do fornecedor os padrões adequados de segurança e qualidade,
+cabendo-lhe sanar quaisquer irregularidades detectadas quando da utilização dos produtos;
+Todos os itens deverão ter garantia mínima de fábrica, não podendo ser inferior ao da Lei
+8.078 de 11/09/1990 (Código de Defesa do Consumidor) e às demais legislações vigentes;
+
+§ 1º. No valor registrado estão incluídas todas as despesas ordinárias diretas e indiretas decorrentes da
+execução do objeto, inclusive tributos e/ou impostos, encargos sociais, trabalhistas, previdenciários, fiscais e
+comerciais incidentes, taxa de administração, frete, seguro e outros necessários ao cumprimento do objeto da
+presente Ata.
+§ 2º. Poderá ser concedido o reequilíbrio econômico-financeiro quanto aos preços registrados, nos termos na
+alínea “d” do inciso II do artigo 124 da Lei nº 14.133, desde que os valores continuem mais vantajosos que os
+preços praticados no mercado e seja observado o disposto nos parágrafos 3º e 4º da Cláusula Sexta desta Ata.
+§ 3º. É vedado efetuar acréscimos nos quantitativos ou no valor máximo das despesas estabelecidas nesta Ata.
+3. CLÁUSULA TERCEIRA – DA ADESÃO À ATA DE REGISTRO DE PREÇOS
+
+3.1.
+Nos termos do art. 86, § 2º da Lei Federal nº 14.133/2021, poderá haver adesão à presente Ata de
+Registro de Preços por órgão não participante do procedimento de registro de preços, observados os requisitos
+estabelecidos no Processo de Contratação em epígrafe.
+3.2.
+Desde que devidamente justificada a vantajosidade econômica, a faculdade de aderir à ata de registro
+de preços na condição de não participante poderá ser exercida por órgãos e entidades da Administração Pública
+federal, estadual, distrital e municipal, relativamente a ata de registro de preços de órgão ou entidade
+gerenciadora federal, estadual ou distrital; ou por órgãos e entidades da Administração Pública municipal,
+relativamente a ata de registro de preços de órgão ou entidade gerenciadora municipal, desde que o sistema de
+registro de preços tenha sido formalizado mediante licitação.
+3.3.
+Os órgãos e entidades não participantes, quando desejarem fazer uso da Ata de Registro de Preços,
+devem consultar o Órgão Gerenciador, que se manifestará sobre a possibilidade de adesão, considerando se
+conveniente e oportuno, para indicar os possíveis fornecedores compromissados da Ata e respectivos preços a
+serem praticados, obedecida a ordem de classificação;
+3.4.
+Cabe ao adjudicatário registrar os preços em Ata e ainda, observadas as condições nela estabelecidas,
+inclusive quanto às negociações promovidas pelo Órgão Gerenciador, optar pela aceitação ou não a prestação
+dos serviços decorrentes de adesão de um Órgão ou Entidade, desde que não prejudique as obrigações
+presentes e futuras decorrentes da Ata, assumidas com o Órgão Gerenciador e Órgãos Participantes;
+Página 35 de 54
+
+3.5.
+Os Órgãos e Entidades Não Participantes devem, antes de solicitar adesão à Ata de Registro de
+Preços, realizar pesquisa de mercado a fim de comprovar a vantajosidade dos preços registrados;
+3.6.
+A adesão de cada órgão não poderá exceder a 50% (cinquenta por cento) dos quantitativos
+registrados na Ata de Registro de Preços;
+3.7.
+As possíveis solicitações de adesão deverão ser encaminhadas à gerenciadora da ata de registro de
+preços, por meio do e-mail: juridico.ssb.pref@gmail.com, para avaliação e autorização.
+3.8.
+A soma de todas as adesões à Ata de Registro de Preços, não poderá exceder o dobro do
+quantitativo registrado.
+4. CLÁUSULA QUARTA – DO ÓRGÃO(S) GERENCIADOR E PARTICIPANTE(S)
+4.1. O(s) órgão(s) gerenciador(es) será(ão): Secretaria de Sustentabilidade e Bem-Estar Animal.
+4.2. A(s) empresa(s) Detentora(s) da Ata de Registro de Preço oriunda deste certame deverá (ão) manter as
+condições de qualidade no Fornecimento/Prestação dos serviços, bem como a observância de todas as suas
+obrigações previstas neste documento, indiscriminadamente, a todos os órgãos participantes deste registro de
+preços.
+5. CLÁUSULA QUINTA – DA VIGÊNCIA
+5.1.
+A presente Ata de Registro de Preços tem vigência de 01 (um) ano, contado a partir do primeiro dia
+útil subsequente à data de divulgação no Portal Nacional de Contratações Públicas (PNCP).
+§ 1º. O prazo de vigência da Ata de Registro de Preços poderá ser prorrogado, por igual período, desde que
+comprovada a vantajosidade econômica dos valores registrados e atestado o bom desempenho das detentoras
+da Ata quanto às obrigações assumidas, conforme art. 84, caput, da Lei 14.133/21 e art. 29 do Decreto Municipal
+nº 035/2024.
+§ 2º. A prorrogação da Ata de Registro de Preços poderá importar na renovação dos quantitativos iniciais, nos
+termos do art. 29, § 3º do Decreto Municipal 035/2024.
+§ 3º. O contrato derivado desta Ata de Registro de Preços, terá vigência de 12 (doze) meses, a contar da
+data de sua assinatura, podendo ser prorrogado na forma dos artigos 106 e 107 da Lei Federal 14.133/21.
+6.CLÁUSULA SEXTA – DO REEQUILÍBRIO ECONÔMICO-FINANCEIRO E REAJUSTE
+6.1. Os preços registrados poderão ser revistos em decorrência de eventual redução dos preços praticados no
+mercado ou de fato que eleve o custo dos materiais/serviços registrados, cabendo ao ÓRGÃO GERENCIADOR
+promover as negociações junto aos fornecedores, desde que configurada e cabalmente demonstrada qualquer
+das hipóteses do artigo 124, inciso II, alínea “d”, do artigo 134 da Lei Federal nº 14.133/2021 e do art. 36 do
+Decreto Municipal nº 035/2024.
+§ 1º. Quando o preço registrado se tornar superior ao preço praticado no mercado por motivo superveniente,
+o órgão ou entidade gerenciadora deverá convocar o fornecedor para negociar a redução dos preços e sua
+adequação aos praticados pelo mercado, respeitados os seguintes termos:
+I - os fornecedores que não aceitarem reduzir seus preços aos valores praticados pelo mercado serão liberados
+do compromisso assumido, sem aplicação de penalidade;
+II - a ordem de classificação dos fornecedores que aceitarem reduzir seus preços aos valores de mercado
+observará a classificação original;
+III - a redução do preço registrado será comunicada pelo ÓRGÃO GERENCIADOR aos órgãos cujos contratos
+Página 36 de 54
+
+tenham sido formalizados com fundamento no respectivo registro, para avaliarem a necessidade de efetuar a
+revisão dos preços contratados.
+§ 2º. Na hipótese de o preço de mercado superar os preços registrados nesta Ata e o FORNECEDOR não
+puder cumprir com as obrigações nela contidas, ser-lhe-á facultado requerer a revisão dos preços registrados ao
+ÓRGÃO GERENCIADOR, que poderá:
+I - negociar a elevação do(s) preço(s) dos serviços registrado(s), quanto aos itens cujos custos sofreram
+majoração, desde que comprovada a ocorrência de força maior, caso fortuito, fato do príncipe ou de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem o cumprimento dos preços
+primitivamente registrados;
+II - liberar o FORNECEDOR do compromisso assumido, caso a solicitação de negociação ocorra antes do
+pedido de fornecimento. O FORNECEDOR será liberado sem aplicação de penalidades se confirmada a
+veracidade dos motivos e comprovantes apresentados;
+III - na hipótese do inciso anterior, convocar os demais fornecedores, obedecendo a ordem de classificação no
+certame que resultou nesta Ata, assegurando igual oportunidade de negociação;
+IV - quando não houver comprovação efetiva do desequilíbrio econômico-financeiro e da existência de fato
+superveniente, indeferir o pedido de revisão, integral ou parcialmente, hipótese na qual o FORNECEDOR
+continuará obrigado a cumprir os compromissos pelo valor registrado na Ata quanto aos itens cuja revisão de
+preços foi negada, sob pena de cancelamento dos preços e de aplicação das penalidades administrativas.
+§ 3º. Ainda que comprovado o desequilíbrio econômico-financeiro decorrente de fato superveniente que
+prejudique o cumprimento das obrigações contidas na Ata, o ÓRGÃO GERENCIADOR convocará os
+fornecedores integrantes do cadastro de reserva, respeitada a ordem de classificação, para manifestarem se têm
+interesse em assumir a execução dos serviços, pelo preço registrado na Ata.
+§ 4º. A revisão dos preços registrados só será efetuada pelo ÓRGÃO GERENCIADOR se, cumulativamente,
+houver deferimento quanto ao pedido de reequilíbrio econômico-financeiro e não houver manifestação por
+integrantes do cadastro de reserva em assumir a execução dos serviços, pelo preço registrado na Ata.
+§ 5º. Na hipótese de cancelamento do registro de preços por solicitação de revisão frustrada, o ÓRGÃO
+GERENCIADOR poderá convocar os demais fornecedores integrantes do cadastro de reserva para
+manifestarem se têm interesse em assumir a execução dos serviços, pelo preço registrado na Ata.
+§ 6º. A solicitação de reequilíbrio econômico-financeiro deverá ser formulada durante a vigência da Ata de
+Registro de Preços e antes de eventual prorrogação, sob pena de preclusão do direito à revisão dos preços
+registrados.
+§ 7º. O ÓRGÃO GERENCIADOR terá o prazo de 60 (sessenta) dias, a contar da data do protocolo da solicitação
+de reequilíbrio econômico-financeiro, para decidir sobre o pedido, admitida a prorrogação motivada, por igual
+período. Durante o período de análise, o ÓRGÃO GERENCIADOR, mediante solicitação do FORNECEDOR,
+poderá suspender novas autorizações de consumo ou de adesão à Ata.
+§ 8º. Qualquer revisão nos preços registrados deve ser formalizada mediante termo aditivo e requer a
+apresentação de nova planilha de custos e formação de preço, quando for o caso.
+§ 9º. Fica estabelecido como critério de reajustamento dos preços registrados nessa Ata o Índice Nacional de
+Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, nos
+termos do artigo 1º, III, do Decreto Estadual nº 52.153/2022, e da Lei Estadual nº 17.555/2021, respeitado o
+interregno mínimo de um ano contado da data do orçamento estimado constante do ato convocatório da
+licitação.
+§ 10. Em situações excepcionais de flutuação atípica dos preços de mercado, quando a variação do índice
+adotado implicar reajuste desproporcional, poderá ser negociada entre as partes a adoção de preço compatível.
+Página 37 de 54
+
+§ 11. O reajustamento será precedido de requerimento formal do FORNECEDOR, protocolado durante a
+vigência da Ata de Registro de Preços e respeitada a anualidade. O pedido de reajustamento deverá ser
+analisado e respondido pelo ÓRGÃO GERENCIADOR no prazo máximo de 60 (sessenta) dias, contados a partir
+da instrução completa do requerimento pelo FORNECEDOR, podendo ser formalizado mediante apostilamento.
+§ 12. O direito ao reajustamento poderá ser objeto de renúncia expressa, parcial ou integral, bem como de
+negociação entre as partes.
+7. CLÁUSULA SÉTIMA – DAS DOTAÇÕES ORÇAMENTÁRIAS
+7.1. Os recursos financeiros para fazer face às despesas decorrentes da contratação correrão por conta das
+dotações orçamentárias, cuja indicação ocorrerá por ocasião da formalização do Contrato ou de outro
+instrumento hábil, conforme prevê o art. 19 do Decreto Municipal nº 035/2024.
+8. CLÁUSULA OITAVA – DAS OBRIGAÇÕES DO FORNECEDOR
+8.1. São obrigações do FORNECEDOR:
+8.1.1.
+Assinar a Ata de Registro de Preços e os instrumentos contratuais dela decorrentes nos prazos
+estabelecidos no edital, e atender a todas as Ordens de Fornecimento emitidas durante a vigência da Ata,
+até o limite dos quantitativos registrados, mantendo os preços e as condições de sua proposta.
+8.1.2.
+Fornecer o objeto no prazo, no local e na forma estabelecidos no Termo de Referência, nas
+quantidades indicadas em cada Ordem de Fornecimento, observando rigorosamente as marcas, os modelos
+e as especificações técnicas constantes da proposta.
+8.1.3.
+Manter válido, durante toda a vigência da Ata e dos contratos dela decorrentes, o Certificado de
+Aprovação (CA) dos itens indicados no Anexo I, e comunicar imediatamente à SSB a ocorrência de
+vencimento, suspensão ou cancelamento do CA. Nesse caso, a substituição do produto observará as
+condições do subitem 6.11.
+8.1.4.
+Substituir, às suas expensas no prazo previsto, os produtos recusados por desconformidade com
+as especificações, por divergência de tamanho ou numeração, por defeito ou vício, ou por apresentarem CA
+vencido ou irregular.
+8.1.5.
+Responsabilizar-se pelo transporte, carga e descarga dos produtos até o local de entrega,
+observando as normas de segurança aplicáveis, e assumir integral responsabilidade por extravios, avarias ou
+danos ocorridos no transporte, qualquer que seja a sua causa.
+8.1.6.
+Responsabilizar-se pelos vícios e danos decorrentes dos produtos fornecidos, nos termos dos
+arts. 12, 13, 18 e 26 da Lei nº 8.078/1990 (Código de Defesa do Consumidor).
+8.1.7.
+Responder integralmente pelos danos causados ao Município ou a terceiros em decorrência do
+fornecimento, sem que a fiscalização exercida pela Administração exclua ou atenue essa responsabilidade,
+nos termos do art. 120 da Lei nº 14.133/2021.
+8.1.8.
+Assumir com exclusividade todos os tributos, encargos fiscais, comerciais, previdenciários,
+sociais e trabalhistas decorrentes da contratação, não mantendo seus empregados qualquer vínculo
+empregatício com o Município de Caruaru.
+8.1.9.
+Manter, durante toda a vigência da Ata e dos contratos, todas as condições de habilitação e
+qualificação exigidas na licitação, nos termos do art. 92, inciso XVI, da Lei nº 14.133/2021.
+Página 38 de 54
+
+8.1.10.
+Cumprir as exigências de reserva de cargos previstas em lei para pessoas com deficiência,
+reabilitados da Previdência Social e aprendizes, nos termos do art. 92, inciso XVII, da Lei nº 14.133/2021,
+apresentando comprovação sempre que solicitado.
+8.1.11.
+Permitir que o gestor e o fiscal designados verifiquem os produtos entregues ou em processo de
+entrega, podendo recusar ou exigir a substituição de qualquer item que não esteja em conformidade com as
+especificações, com as normas técnicas ou que coloque em risco a segurança dos trabalhadores da SSB.
+8.1.12.
+Comunicar por escrito à SSB qualquer fato extraordinário ou anormal que possa afetar o
+fornecimento e prestar todos os esclarecimentos solicitados sobre a entrega e os bens fornecidos.
+8.1.13.
+Manter atualizados o número de telefone, o endereço de e-mail e os dados do representante
+responsável pelo atendimento das Ordens de Fornecimento.
+8.1.14.
+Aceitar, nos contratos decorrentes da Ata, os acréscimos ou supressões de até 25% (vinte e
+cinco por cento) do valor inicial atualizado do contrato, nas mesmas condições da proposta, nos termos do
+art. 125 da Lei nº 14.133/2021, sendo vedado o acréscimo dos quantitativos registrados na Ata.
+8.1.15.
+Não subcontratar, total ou parcialmente, o objeto, conforme o tópico de vedação à
+subcontratação do Termo de Referência.
+8.1.16.
+Observar, no que couber, a Lei nº 13.709/2018 (LGPD) e o Decreto Municipal nº 058, de 9 de
+maio de 2024, quanto ao tratamento de dados pessoais eventualmente acessados em razão da execução
+contratual.
+9. CLÁUSULA NONA – DAS OBRIGAÇÕES DO ÓRGÃO GERENCIADOR
+9.1. São obrigações do ÓRGÃO GERENCIADOR:
+9.1.1. Gerenciar a Ata de Registro de Preços durante toda a sua vigência, promovendo o controle dos
+quantitativos registrados, dos quantitativos contratados e dos respectivos saldos disponíveis;
+9.1.2. Formalizar as contratações decorrentes da Ata de Registro de Preços, mediante contrato, nota de
+empenho, Ordem de fornecimento ou outro instrumento admitido pela legislação, conforme o caso;
+9.1.3. Emitir as respectivas Ordens de Fornecimento e encaminhá-las ao fornecedor registrado,
+observados os quantitativos, preços, condições e limites estabelecidos na Ata de Registro de Preços;
+9.1.4. Designar gestor e fiscal para o acompanhamento e a fiscalização das contratações decorrentes da
+Ata de Registro de Preços, nos termos da legislação aplicável;
+9.1.5. Acompanhar e fiscalizar a execução das contratações decorrentes da Ata de Registro de Preços,
+verificando o cumprimento das condições estabelecidas no respectivo instrumento de contratação, na
+Ordem de Fornecimento e nas especificações do Termo de Referência;
+9.1.6. Receber e verificar a conformidade, especificações, quantitativos, dimensões, características técnicas,
+padrões de qualidade, condições de acondicionamento, integridade dos produtos, identificação e demais
+informações pertinentes, documentação e requisitos de regularidade, prazos e condições de entrega, bem
+como aos demais requisitos estabelecidos no Termo de Referência, na Ata de Registro de Preços, na
+proposta do fornecedor e no respectivo instrumento de contratação.
+9.1.7. Comunicar formalmente ao fornecedor registrado as irregularidades verificadas na execução das
+contratações, adotando as providências necessárias à sua regularização;
+Página 39 de 54
+
+9.1.8. Efetuar os pagamentos relativos às contratações decorrentes da Ata de Registro de Preços,
+observadas as condições estabelecidas nos respectivos instrumentos e o efetivo cumprimento e atesto dos
+fornecimentos realizados;
+9.1.9. Adotar as providências necessárias à apuração de eventuais descumprimentos das obrigações
+decorrentes das contratações e à aplicação das sanções cabíveis, observadas as competências e os
+procedimentos previstos na legislação aplicável;
+9.1.10. Conduzir os procedimentos relativos à revisão dos preços registrados, à negociação, ao
+cancelamento do registro de preços ou do fornecedor e às demais alterações da Ata de Registro de
+Preços, quando cabíveis, observadas as disposições legais e regulamentares aplicáveis;
+9.1.11. Acompanhar os quantitativos registrados, contratados e utilizados, mantendo o controle dos saldos
+disponíveis durante a vigência da Ata de Registro de Preços;
+9.1.12. Adotar as providências de sua competência diante de ocorrências que possam repercutir na
+execução, gestão ou manutenção da Ata de Registro de Preços;
+9.1.13. Praticar os demais atos de gestão, controle e administração da Ata de Registro de Preços
+compreendidos em sua esfera de competência.
+10. CLÁUSULA DÉCIMA – DAS PENALIDADES
+10.1. Para apuração de infrações e de aplicação de sanções administrativas a licitantes e contratados, de que
+trata o art. 155 e seguintes da Lei Federal nº 14.133, de 1º de abril de 2021, no âmbito do Administração Pública
+direta e indireta do Município de Caruaru, deverão ser observadas as disposições regulamentadas pelo Decreto
+Municipal nº 080, de 30 de julho de 2024.
+10.2. Nas contratações realizadas no âmbito da Administração Pública Municipal de Caruaru, é obrigatória a
+instauração de procedimento administrativo para aplicação das sanções cabíveis quando constatada a prática
+injustificada das seguintes condutas previstas nos termos do art. 155 da Lei nº 14.133, de 1º de abril de 2021:
+I - dar causa à inexecução parcial do contrato;
+II - dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos
+serviços públicos ou ao interesse coletivo;
+III - dar causa à inexecução total do contrato;
+IV - deixar de entregar a documentação exigida para o certame;
+V - não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+VI - não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado
+dentro do prazo de validade de sua proposta;
+VII - ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+VIII - apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a
+licitação ou a execução do contrato;
+IX - fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+X - comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+XI - praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+XII - praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 2013.
+10.3. Serão aplicadas ao responsável pelas infrações administrativas citadas as seguintes sanções:
+I - advertência;
+II - multa;
+III - impedimento de licitar e contratar;
+IV - declaração de inidoneidade para licitar ou contratar.
+Página 40 de 54
+
+10.3.1. As sanções previstas nos incisos I, III e IV do subitem anterior poderão ser aplicadas
+cumulativamente com a prevista no inciso II.
+10.3.2. O cometimento de mais de uma infração em uma mesma licitação ou relação contratual, sujeitará
+o infrator às sanções cabíveis cumulativamente em que haja incorrido, observadas as disposições dos
+§1º e §2º do art. 12 do Decreto nº 080, de 30 de julho de 2024.
+10.4. A sanção de advertência será aplicada nas hipóteses elencadas no art. 13 do Decreto nº 080, de 30 de
+julho de 2024.
+10.5. A sanção de multa será aplicada ao infrator por qualquer das infrações administrativas previstas no art. 155
+da Lei Federal nº 14.133, de 1º de abril de 2021, calculada na forma prevista no instrumento convocatório, no
+contrato ou em outro instrumento obrigacional, devendo observar os parâmetros estabelecidos no Decreto nº
+080, de 30 de julho de 2024.
+10.6. As sanções de impedimento de licitar e contratar, quando não se justificar a imposição de outra mais grave,
+serão aplicadas de acordo com as disposições contidas no artigo 16 do Decreto nº 080, de 30 de julho de 2024.
+10.7. A sanção de declaração de inidoneidade para licitar ou contratar será aplicada ao responsável pelas
+infrações administrativas dispostas no art. 17 do Decreto nº 080, de 30 de julho de 2024.
+10.8. Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento eventualmente
+devido pela Administração ao contratado, além da perda desse valor, a diferença será descontada da garantia
+prestada ou será cobrada judicialmente.
+10.9. A aplicação das sanções, em hipótese alguma, exime a obrigação de reparação integral do dano causado
+à Administração Pública.
+10.10. Havendo indícios de prática de infração administrativa tipificada pela Lei nº 12.846, de 1º de agosto de
+2013 (Lei Anticorrupção) como ato lesivo à administração pública nacional ou estrangeira, cópias do processo
+administrativo necessárias à apuração da responsabilidade da empresa deverão ser remetidas à autoridade
+competente para apuração da conduta típica em questão.
+10.11. Nenhuma penalidade será aplicada sem o devido Processo Administrativo de Penalidade, que assegurará
+o contraditório e a ampla defesa ao fornecedor/prestador, observando-se o procedimento previsto na Lei nº
+14.133/2021.
+11. CLÁUSULA DÉCIMA PRIMEIRA – DO CANCELAMENTO DO REGISTRO DO FORNECEDOR
+11.1. O registro do FORNECEDOR será cancelado quando ele:
+I - descumprir de forma injustificada às condições da Ata de Registro de Preços ou do instrumento de
+contratação dela decorrente;
+II - não aceitar reduzir o seu preço registrado, na hipótese deste se tornar superior àqueles praticados no
+mercado;
+III - sofrer as sanções de impedimento de licitar e contratar, quando aplicada pelo Município de Caruaru-PE, e de
+declaração de inidoneidade para licitar ou contratar, nos termos dos incisos III e IV do artigo 156 da Lei nº
+14.133, de 1º de abril de 2021;
+IV - não aceitar o preço revisado pelo ÓRGÃO GERENCIADOR;
+V - passar por alteração social ou modificação da finalidade ou da estrutura que restrinja sua capacidade de
+cumprir as condições da Ata de Registro de Preços;
+VI - decretar falência ou insolvência civil, bem como se houver dissolução da sociedade ou falecimento do
+fornecedor.
+§ 1º. O cancelamento de registros nas hipóteses previstas nos incisos I e III será formalizado por despacho do
+Página 41 de 54
+
+Secretário do ÓRGÃO GERENCIADOR, assegurados o contraditório e a ampla defesa, consoante disposto no
+art. 39 do Decreto Municipal nº 035/2024.
+§ 2. A extinção do registro do FORNECEDOR não afeta os registros dos demais fornecedores registrados na
+Ata.
+12. CLÁUSULA DÉCIMA SEGUNDA – DA ATA DE REGISTRO DE PREÇOS
+12.1. A Ata de Registro de Preços poderá ser cancelada, desde que formalmente explicitadas nos autos do
+processo e assegurados o contraditório e a ampla defesa, diante das seguintes situações:
+I - caso fortuito ou força maior, regularmente comprovados, impeditivos da execução dos serviços;
+II - razões de interesse público, justificadas pelo Secretário do ÓRGÃO GERENCIADOR.
+§ 1º. O FORNECEDOR será notificado para apresentar defesa no prazo de 5 (cinco) dias úteis, a contar do
+recebimento da comunicação acerca do cancelamento.
+§ 2º. A notificação a que se refere o parágrafo anterior poderá ser promovida por meio eletrônico ou outro meio
+hábil, nos termos do art. 39, § 1º, do Decreto Municipal nº 035/2024.
+13. CLÁUSULA DÉCIMA TERCEIRA – DO ACOMPANHAMENTO E FISCALIZAÇÃO
+13.1. A gestão e fiscalização da Ata de Registro de Preços será realizada pelos servidores abaixo designados:
+Gestor Titular:
+
+SECRETARIA DE SUSTENTABILIDADE E BEM-ESTAR ANIMAL
+Marília Lizia Veloso Santana Di Lascio, matrícula - 56.263-8
+
+Gestor Suplente:
+
+Letícia Ferreira Brasileiro, matrícula - 56.331-7
+
+Fiscal Titular:
+
+Matheus Santos Cândido da Silva, matrícula - 56.156-5
+
+Fiscal Suplente:
+
+Diógenes Braga Lira, matrícula - 56.820-9
+
+§1º O Gestor e o Fiscal, inclusive os suplentes, assinarão o Termo de Ciência e Responsabilidade do Servidor
+Designado, conforme estabelecido no Anexo III e no Anexo IV do Decreto nº 075, de 29 de setembro de 2023. A
+fiscalização de que trata este item não exclui, nem reduz a responsabilidade da contratada, inclusive perante
+terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios, e, na
+ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e prepostos, de
+conformidade com o Art. 117, da Lei nº 14.133 de 2021.
+§2º As atribuições e responsabilidades dos Gestores e Fiscais dos Contratos se encontram pormenorizadas,
+respectivamente, no disposto nos arts. 16 e 17 da Instrução Normativa nº 002, que institui procedimentos de
+fiscalização e acompanhamento quanto à execução dos contratos administrativos perante os Órgãos da
+Administração Direta e Indireta do Município de Caruaru, aprovada por meio do Decreto nº 50, ambos de 14 de
+julho de 2023, e são de pleno conhecimento dos profissionais designados.
+§3º Para acompanhar e fiscalizar a entrega dos produtos, anotando em registro próprio todas as ocorrências
+relacionadas à execução e determinação, tudo o que for necessário à regularização de falhas ou defeitos
+observados.
+§ 4º A fiscalização de que trata este item não exclui, nem reduz a responsabilidade da Adjudicatária, inclusive
+perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios
+redibitórios, e, na ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e
+prepostos, de conformidade com o Art. 120 da Lei nº 14.133, de 2021.
+14. CLÁUSULA DÉCIMA QUARTA – DAS COMUNICAÇÕES
+Página 42 de 54
+
+14.1. Todas as comunicações entre as partes serão efetuadas por escrito e só assim produzirão seus efeitos.
+Parágrafo único. O FORNECEDOR, por meio de endereço de e-mail válido, fornecido na etapa de contratação,
+compromete-se a receber todo e qualquer tipo de notificação, inclusive para efeitos de sanções ou penalidades,
+iniciando o prazo para o destinatário a partir da remessa válida pelo ÓRGÃO GERENCIADOR.
+15. CLÁUSULA DÉCIMA QUINTA – DA PUBLICIDADE DOS ATOS
+15.1. Conforme dispõe o art. 28, § 4º, do Decreto Municipal nº 035/2024, os preços registrados na presente Ata,
+como condição de sua eficácia, serão divulgados no Portal Nacional de Contratações Públicas (PNCP) e ficarão
+disponíveis durante toda a vigência da Ata de Registro de Preços.
+16. CLÁUSULA DÉCIMA SEXTA – DAS TOLERÂNCIAS
+16.1. Quaisquer tolerâncias entre as partes, observando-se a razoabilidade e o interesse público, não importarão
+em novação de qualquer uma das cláusulas ou condições estatuídas nesta Ata de Registro de Preços, as quais
+permanecerão íntegras.
+17. CLÁUSULA DÉCIMA SÉTIMA – DAS RESOLUÇÃO DE CONTROVÉRSIAS E FORO
+17.1. É eleito o Foro da Comarca de Caruaru, Estado de Pernambuco, com expressa renúncia a qualquer outro,
+por mais privilegiado que seja, para dirimir os litígios que decorrerem da execução desta Ata de Registro de
+Preços que não possam ser compostos pela conciliação, conforme art. 92, § 1º, da Lei nº 14.133/2021.
+E, por estarem justos, e acordados, firmam o presente Contrato em uma única via, disponível para acesso
+através da plataforma caruaru.1doc.com.br
+Caruaru (PE), data da assinatura eletrônica.
+
+SECRETARIA DE SUSTENTABILIDADE E BEM-ESTAR ANIMAL
+José Fagner de Bezerra Fernandes – Secretário
+Órgão Gerenciador
+
+(inserir razão social da empresa)
+(inserir representante legal da empresa)
+Fornecedor
+
+Página 43 de 54
+
+ANEXO V
+MINUTA DE CONTRATO
+Processo Licitatório nº 382/2026 – UC/P.
+Pregão Eletrônico nº 90382/2026 – UC/P.
+Contrato nº ____/2027.
+TERMO DE CONTRATO DE FORNECIMENTO QUE
+ENTRE SI CELEBRAM O MUNICÍPIO DE CARUARU,
+POR
+INTERMÉDIO
+DA
+SECRETARIA
+DE
+SUSTENTABILIDADE E BEM-ESTAR ANIMAL, E A
+EMPRESA_________NOS TERMOS DAS CLÁUSULAS
+E CONDIÇÕES ABAIXO ESTIPULADAS:
+Pelo presente instrumento, que entre si firmam, o MUNICÍPIO DE CARUARU pessoa jurídica de direito público
+interno, inscrito no CNPJ/MF sob nº 10.091.536/0001-13, por intermédio da SECRETARIA DE
+SUSTENTABILIDADE E BEM-ESTAR ANIMAL, representada pelo Sr. José Fagner de Bezerra Fernandes, e
+de outro lado, na qualidade de CONTRATADA, a Empresa ________, inscrita no CNPJ (MF) sob o Nº ___, com
+sede______, nesta ato representada por Sr. ___, (qualificação), no final subscrito, têm entre si justo e avençado
+o presente instrumento contratual, de acordo como Processo Licitatório realizado sob a modalidade PREGÃO
+ELETRÔNICO Nº 90382/2026 – UC/P e, ainda, de acordo com a proposta de preços da CONTRATADA,
+mediante as seguintes cláusulas e condições que mutuamente outorgam, aceitam e se obrigam a fielmente
+cumprir, por si e seus sucessores, com observância das disposições contidas na Lei Federal n.º 14.133/2021 e
+demais normas aplicáveis, sujeitando-se às normas dos supramencionados diplomas legais, aplicando-se os
+preceitos de direito público e, supletivamente, os princípios da teoria geral dos contratos e as disposições de
+direito privado.
+1.
+
+CLÁUSULA PRIMEIRA – DO OBJETO
+
+1.1. Constitui objeto do presente Contrato o fornecimento parcelado de Equipamentos de Proteção Individual
+(EPIs), vestimentas profissionais, acessórios de proteção solar e equipamentos operacionais de segurança e
+combate a incêndios florestais, destinados aos servidores e colaboradores da Secretaria de Sustentabilidade e
+Bem-Estar Animal (SSB), atuantes no Canil Municipal, no Hospital Veterinário Mércia Pinheiro (HVMP), na
+Fiscalização e Recolhimento e nos setores ambientais e de apoio operacional, conforme as especificações,
+quantidades e condições estabelecidas no Termo de Referência, nos termos da Lei nº 14.133, de 1º de abril de
+2021, do Decreto Municipal nº 035, de 14 de março de 2024, e do Decreto Municipal nº 009, de 17 de janeiro de
+2024.
+1.4. Os produtos ofertados deverão apresentar garantia contra defeitos de fabricação, a fim de manter os
+padrões adequados de qualidade, segurança, durabilidade e desempenho do objeto contratado, conforme
+estabelecido na Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor).
+2. CLÁUSULA SEGUNDA – DOS PRAZOS
+2.1. O prazo de vigência do contrato será de 12 (doze) meses, contados a partir da sua assinatura.
+§ 1º - O presente contrato poderá ser prorrogado, mediante termo aditivo, nos casos legalmente previstos nos
+artigos 106 e 107, da Lei n°14.133/21.
+§ 2º - Nos termos do art. 105 da Lei n. 14.133/2021, deverão ser observadas, no momento da contratação e a
+cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual,
+quando ultrapassar 1 (um) exercício financeiro.
+Página 44 de 54
+
+§ 3º - A Administração terá a opção de extinguir o contrato na próxima data de aniversário do contrato, sem
+ônus, quando não dispuser de créditos orçamentários para sua continuidade ou quando entender que o contrato
+não mais lhe oferece vantagem.
+3. CLÁUSULA TERCEIRA – DO VALOR DO CONTRATO E DAS CONDIÇÕES DE PAGAMENTO
+3.1. Como contraprestação ao fornecimento do objeto deste acordo, o Contratante pagará à Contratada o
+VALOR TOTAL de R$ ___ (___). Destarte a CONTRATADA foi vencedora do Processo Licitatório, devendo
+ater-se as especificações sintéticas, aos quantitativos e preços, conforme disposto na proposta da
+CONTRATADA, sintetizada na tabela abaixo, posto que são os constantes do Certame.
+ITEM
+
+DESCRIÇÃO/ESPECIFICAÇÃO
+DO EQUIPAMENTO
+
+UNIDADE
+
+QUANTIDADE
+
+VALOR
+UNITÁRIO
+
+VALOR
+TOTAL
+
+3.2. Os pagamentos serão efetuados mediante crédito em conta corrente da fornecedora, por ordem bancária,
+em até 30 (trinta) dias consecutivos, a partir da liquidação da despesa no sistema contábil, atendendo ao
+disposto no art. 16 do Decreto Municipal nº 112, de 26 de dezembro de 2024, desde que mantidas as condições
+iniciais de habilitação e não haja fato impeditivo para o qual tenha concorrido à adjudicatária.
+3.3. A nota fiscal (devidamente atestada) deverá ser apresentada no setor de contabilidade da Secretaria de
+Sustentabilidade e Bem-Estar Animal, localizado na Avenida José Marques Fontes, nº 489, Bairro Indianópolis,
+Caruaru – PE, CEP 55.026-530.
+3.4. Os pagamentos serão realizados em correspondência com os produtos efetivamente entregues no mês
+anterior ao do pagamento.
+3.5. Por ocasião do pagamento a contratada deverá apresentar:
+a) Certificado de Regularidade do FGTS – CRF, comprovando regularidade com o FGTS;
+b) Certidão Conjunta Negativa de Débitos Relativos a Tributos Federais e à Dívida Ativa da União,
+expedida pela Secretaria da Receita Federal;
+c) Certidão Negativa de Débitos Trabalhistas – CNDT, expedida pela Justiça do Trabalho, comprovando
+a inexistência de débitos inadimplidos perante a Justiça do Trabalho;
+d) Prova de regularidade com as Fazendas Estadual e Municipal do domicílio ou sede da adjudicatária.
+3.6. O pagamento será realizado, após a apresentação pela Contratada da nota fiscal devidamente preenchida
+e indicação do banco, agência e conta bancária da empresa que receberá o valor do objeto.
+3.7. Nenhum pagamento será efetuado à adjudicatária enquanto pendente de liquidação qualquer obrigação.
+Esse fato não será gerador de direito a reajustamento de preços ou à atualização monetária.
+3.8. Não haverá, sob hipótese alguma, pagamento antecipado.
+3.9. A nota fiscal que for apresentada com erro, ou observada qualquer circunstância que desaconselhe o
+pagamento, será devolvida à contratada, para correção e nesse caso o prazo previsto no subitem 3.2. A
+contagem do prazo previsto para pagamento será iniciada a partir da respectiva regularização.
+3.10. Ocorrendo atraso no pagamento, e desde que para tanto, a contratada não tenha concorrido de alguma
+forma; haverá incidência de atualização monetária sobre o valor devido, pela variação acumulada do IPCA/IBGE
+ocorrida entre a data final prevista para o pagamento e a data de sua efetiva realização.
+3.11.
+
+Eventuais atrasos nos pagamentos imputáveis à contratada não gerarão direito a qualquer atualização.
+
+3.12. A adjudicatária não poderá apresentar nota fiscal/fatura com CNPJ/MF diverso do registrado no Contrato.
+Página 45 de 54
+
+3.13. Os preços registrados ou contratados permanecerão fixos e irreajustáveis durante o período inicial de 12
+(doze) meses, contado da data do orçamento estimado. Excepcionalmente, caso haja prorrogação da
+vigência da Ata de Registro de Preços ou do contrato dela decorrente após o transcurso desse período,
+os preços poderão ser reajustados, mediante aplicação da variação acumulada do Índice Nacional de Preços
+ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, desde a data
+do orçamento estimado até a data do reajuste, observados os requisitos e as condições estabelecidos na
+legislação aplicável, em consonância com o art. 92, § 3º, da Lei nº 14.133/2021.
+3.14. Em caso de prorrogação do prazo contratual sem a concessão do reajuste, a Contratada deverá expressar
+por escrito sua renúncia ao reajuste previsto no item anterior.
+3.15. Fica assegurado o restabelecimento do equilíbrio econômico-financeiro inicial da contratação, na hipótese
+de ocorrência de força maior, caso fortuito, fato do príncipe ou em decorrência de fatos imprevisíveis, ou
+previsíveis de consequências incalculáveis, que inviabilizem a execução da avença tal como pactuada,
+respeitada, em qualquer caso, a repartição objetiva de riscos estabelecida no instrumento convocatório, na Ata
+de Registro de Preços, no contrato ou instrumento equivalente, conforme o caso, nos termos do art. 124, inciso
+II, alínea “d”, da Lei Federal nº 14.133/2021.
+3.16. Deverão estar inclusos nos preços apresentados todos os gastos do frete, embalagem e todos e quaisquer
+tributos, sejam eles sociais, trabalhistas, previdenciários, fiscais, comerciais ou de qualquer outra natureza
+resultantes da execução do contrato.
+4. CLÁUSULA QUARTA – DA CLASSIFICAÇÃO ORÇAMENTÁRIA
+4.1. Os recursos financeiros para fazer face às despesas decorrentes da contratação correrão por conta das
+dotações orçamentárias, cuja indicação ocorrerá por ocasião da formalização do Contrato ou de outro
+instrumento hábil, conforme prevê o art. 19 do Decreto Municipal nº 035/2024.
+5. CLÁUSULA QUINTA – DO RECEBIMENTO/ACEITAÇÃO DOS ITENS
+5.1.
+O objeto desta contratação deverá ser entregue PARCELADAMENTE, pela empresa licitante
+vencedora, por sua conta, risco e expensas, em conformidade com a Ordem de Fornecimento emitida pela
+Secretaria de Sustentabilidade e Bem-Estar Animal, conforme abaixo:
+5.2.
+Os materiais objeto da contratação deverão ser entregues na sede da Secretaria de Sustentabilidade
+e Bem-Estar Animal (SSB), situada na Avenida José Marques Fontes, nº 489, Bairro Indianópolis, Caruaru – PE,
+CEP 55.026-530, no horário das 08h às 14h, de segunda a sexta-feira.
+5.3.
+O prazo de entrega será de até 15 (quinze) dias úteis, contados do recebimento da Ordem de
+Fornecimento. Esse prazo poderá ser prorrogado por até 5 (cinco) dias úteis, a critério da SSB, mediante
+solicitação formal e justificada da contratada, apresentada antes do término do prazo original e fundamentada
+em fato alheio à sua vontade.
+5.4.
+A contratada deverá comunicar formalmente à SSB, de imediato, qualquer fato que prejudique ou possa
+prejudicar o cumprimento do prazo de entrega.
+5.5. As ordens de fornecimento serão expedidas preferencialmente por meio eletrônico.
+5.6. Os produtos deverão ser novos, de primeiro uso, originais e livres de defeitos ou vícios. Deverão vir
+acondicionados em embalagens originais e lacradas do fabricante, adequadas à proteção contra danos no
+transporte e no armazenamento, com indicação do produto, tamanho ou numeração, fabricante, procedência,
+lote e, quando aplicável, data de fabricação e validade.
+Página 46 de 54
+
+5.7. Os itens para os quais se exige Certificado de Aprovação (CA), indicados no subitem 15.3.4, deverão
+apresentar a marcação indelével, legível e visível do nome do fabricante ou importador, do lote de fabricação e
+do número do CA, nos termos da Norma Regulamentadora nº 6 (NR-6) e do art. 20 da Portaria MTP nº
+672/2021, ou norma que venha a substituí-la. O CA deverá estar válido na data da entrega e corresponder à
+marca e ao modelo indicados na proposta.
+5.8. Os itens para os quais não se exige CA deverão ser entregues com a seguinte identificação:
+a) vestimentas e acessórios têxteis (itens 6, 7, 11 e 27): etiqueta com identificação do fabricante, composição do
+tecido, tamanho e instruções de conservação, conforme a regulamentação aplicável à etiquetagem de produtos
+têxteis;
+b) itens com proteção ultravioleta (itens 7, 11 e 27): indicação do fator de proteção ultravioleta (FPU) na etiqueta
+ou na embalagem, comprovado por ficha técnica ou relatório de ensaio do fabricante, apresentado com a
+proposta;
+c) equipamentos operacionais (itens 1, 24 e 26): identificação do fabricante e do modelo e manual de instruções
+de uso, montagem e conservação em língua portuguesa.
+5.9. O transporte, a carga e a descarga correrão exclusivamente por conta da contratada, sem qualquer custo
+adicional para o Município.
+5.10. Deverão ser fornecidos exatamente os itens adjudicados, nas marcas, modelos, tamanhos, numerações e
+características técnicas constantes do Termo de Referência e da proposta vencedora.
+5.11. Excepcionalmente, poderá ser admitida a substituição da marca ou do modelo ofertado, mediante
+solicitação formal e justificada da contratada, em razão de fato superveniente, como a descontinuidade de
+fabricação. A substituição exige que o novo produto tenha qualidade e características técnicas iguais ou
+superiores, CA válido quando exigível, e seja mantido o preço registrado. Deve ser precedida de análise técnica
+e autorização da SSB.
+5.12. O objeto será recebido:
+a) provisoriamente, no ato da entrega, por servidor designado pela SSB, que fará a conferência quantitativa e a
+verificação preliminar das embalagens, lacres, marcações e da validade do CA, quando exigível, emitindo o
+termo ou comprovante de recebimento provisório;
+b) definitivamente, em até 5 (cinco) dias úteis após o recebimento provisório, mediante atesto na nota fiscal,
+depois de verificada a conformidade integral com as especificações, a proposta, a Ata de Registro de Preços e a
+NR-6, quando aplicável.
+5.13. Os produtos entregues em desacordo com as especificações, as quantidades ou as exigências do Termo
+de Referência e da proposta, ou com CA vencido ou irregular, serão recusados, no todo ou em parte. A
+contratada deverá substituí-los, às suas expensas, no prazo de até 10 (dez) dias úteis contados da
+notificação, sem prejuízo das sanções cabíveis. Nesse caso, o prazo do recebimento definitivo será contado a
+partir da nova entrega.
+5.14. O recebimento provisório ou definitivo não exclui a responsabilidade civil da contratada pela qualidade e
+segurança dos produtos, nem pelos vícios ocultos ou de fabricação constatados posteriormente, nos termos da
+Lei nº 8.078/1990 (Código de Defesa do Consumidor).
+
+Página 47 de 54
+
+6. CLÁUSULA SEXTA – DAS OBRIGAÇÕES DO MUNICÍPIO/CONTRATANTE
+6.1. As obrigações do CONTRATANTE são:
+6.1.1.
+6.1.2.
+6.1.3.
+6.1.4.
+6.1.5.
+6.1.6.
+
+6.1.7.
+6.1.8.
+6.1.9.
+6.1.10.
+6.1.11.
+6.1.12.
+6.1.13.
+
+Gerenciar a Ata de Registro de Preços durante toda a sua vigência, promovendo o controle dos
+quantitativos registrados, dos quantitativos contratados e dos respectivos saldos disponíveis;
+Formalizar as contratações decorrentes da Ata de Registro de Preços, mediante contrato, nota de
+empenho, Ordem de fornecimento ou outro instrumento admitido pela legislação, conforme o caso;
+Emitir as respectivas Ordens de Fornecimento e encaminhá-las ao fornecedor registrado, observados
+os quantitativos, preços, condições e limites estabelecidos na Ata de Registro de Preços;
+Designar gestor e fiscal para o acompanhamento e a fiscalização das contratações decorrentes da Ata
+de Registro de Preços, nos termos da legislação aplicável;
+Acompanhar e fiscalizar a execução das contratações decorrentes da Ata de Registro de Preços,
+verificando o cumprimento das condições estabelecidas no respectivo instrumento de contratação, na
+Ordem de Fornecimento e nas especificações do Termo de Referência;
+Receber e verificar a conformidade, especificações, quantitativos, dimensões, características técnicas,
+padrões de qualidade, condições de acondicionamento, integridade dos produtos, identificação e
+demais informações pertinentes, documentação e requisitos de regularidade, prazos e condições de
+entrega, bem como aos demais requisitos estabelecidos no Termo de Referência, na Ata de Registro de
+Preços, na proposta do fornecedor e no respectivo instrumento de contratação.
+Comunicar formalmente ao fornecedor registrado as irregularidades verificadas na execução das
+contratações, adotando as providências necessárias à sua regularização;
+Efetuar os pagamentos relativos às contratações decorrentes da Ata de Registro de Preços,
+observadas as condições estabelecidas nos respectivos instrumentos e o efetivo cumprimento e atesto
+dos fornecimentos realizados;
+Adotar as providências necessárias à apuração de eventuais descumprimentos das obrigações
+decorrentes das contratações e à aplicação das sanções cabíveis, observadas as competências e os
+procedimentos previstos na legislação aplicável;
+Conduzir os procedimentos relativos à revisão dos preços registrados, à negociação, ao cancelamento
+do registro de preços ou do fornecedor e às demais alterações da Ata de Registro de Preços, quando
+cabíveis, observadas as disposições legais e regulamentares aplicáveis;
+Acompanhar os quantitativos registrados, contratados e utilizados, mantendo o controle dos saldos
+disponíveis durante a vigência da Ata de Registro de Preços;
+Adotar as providências de sua competência diante de ocorrências que possam repercutir na execução,
+gestão ou manutenção da Ata de Registro de Preços;
+Praticar os demais atos de gestão, controle e administração da Ata de Registro de Preços
+compreendidos em sua esfera de competência.
+
+7. CLÁUSULA SÉTIMA – DAS OBRIGAÇÕES DA CONTRATADA
+7.1. As obrigações da CONTRATADA são:
+7.1.1.
+7.1.2.
+7.1.3.
+
+Assinar a Ata de Registro de Preços e os instrumentos contratuais dela decorrentes nos prazos
+estabelecidos no edital, e atender a todas as Ordens de Fornecimento emitidas durante a vigência da
+Ata, até o limite dos quantitativos registrados, mantendo os preços e as condições de sua proposta.
+Fornecer o objeto no prazo, no local e na forma estabelecidos no Termo de Referência, nas
+quantidades indicadas em cada Ordem de Fornecimento, observando rigorosamente as marcas, os
+modelos e as especificações técnicas constantes da proposta.
+Manter válido, durante toda a vigência da Ata e dos contratos dela decorrentes, o Certificado de
+Aprovação (CA) dos itens indicados no Anexo I, e comunicar imediatamente à SSB a ocorrência de
+vencimento, suspensão ou cancelamento do CA. Nesse caso, a substituição do produto observará as
+condições do subitem 6.11. do Termo de Referência.
+Página 48 de 54
+
+7.1.4.
+7.1.5.
+7.1.6.
+7.1.7.
+7.1.8.
+7.1.9.
+7.1.10.
+7.1.11.
+
+7.1.12.
+7.1.13.
+7.1.14.
+7.1.15.
+7.1.16.
+
+Substituir, às suas expensas no prazo previsto, os produtos recusados por desconformidade com as
+especificações, por divergência de tamanho ou numeração, por defeito ou vício, ou por apresentarem
+CA vencido ou irregular.
+Responsabilizar-se pelo transporte, carga e descarga dos produtos até o local de entrega, observando
+as normas de segurança aplicáveis, e assumir integral responsabilidade por extravios, avarias ou danos
+ocorridos no transporte, qualquer que seja a sua causa.
+Responsabilizar-se pelos vícios e danos decorrentes dos produtos fornecidos, nos termos dos arts. 12,
+13, 18 e 26 da Lei nº 8.078/1990 (Código de Defesa do Consumidor).
+Responder integralmente pelos danos causados ao Município ou a terceiros em decorrência do
+fornecimento, sem que a fiscalização exercida pela Administração exclua ou atenue essa
+responsabilidade, nos termos do art. 120 da Lei nº 14.133/2021.
+Assumir com exclusividade todos os tributos, encargos fiscais, comerciais, previdenciários, sociais e
+trabalhistas decorrentes da contratação, não mantendo seus empregados qualquer vínculo
+empregatício com o Município de Caruaru.
+Manter, durante toda a vigência da Ata e dos contratos, todas as condições de habilitação e
+qualificação exigidas na licitação, nos termos do art. 92, inciso XVI, da Lei nº 14.133/2021.
+Cumprir as exigências de reserva de cargos previstas em lei para pessoas com deficiência, reabilitados
+da Previdência Social e aprendizes, nos termos do art. 92, inciso XVII, da Lei nº 14.133/2021,
+apresentando comprovação sempre que solicitado.
+Permitir que o gestor e o fiscal designados verifiquem os produtos entregues ou em processo de
+entrega, podendo recusar ou exigir a substituição de qualquer item que não esteja em conformidade
+com as especificações, com as normas técnicas ou que coloque em risco a segurança dos
+trabalhadores da SSB.
+Comunicar por escrito à SSB qualquer fato extraordinário ou anormal que possa afetar o fornecimento e
+prestar todos os esclarecimentos solicitados sobre a entrega e os bens fornecidos.
+Manter atualizados o número de telefone, o endereço de e-mail e os dados do representante
+responsável pelo atendimento das Ordens de Fornecimento.
+Aceitar, nos contratos decorrentes da Ata, os acréscimos ou supressões de até 25% (vinte e cinco por
+cento) do valor inicial atualizado do contrato, nas mesmas condições da proposta, nos termos do art.
+125 da Lei nº 14.133/2021, sendo vedado o acréscimo dos quantitativos registrados na Ata.
+Não subcontratar, total ou parcialmente, o objeto, conforme o tópico de vedação à subcontratação do
+Termo de Referência.
+Observar, no que couber, a Lei nº 13.709/2018 (LGPD) e o Decreto Municipal nº 058, de 9 de maio de
+2024, quanto ao tratamento de dados pessoais eventualmente acessados em razão da execução
+contratual.
+
+8. CLÁUSULA OITAVA – DA SUBCONTATAÇÃO
+8.1. Não será permitida a subcontratação de qualquer parcela do objeto da presente licitação, uma vez que, em
+pesquisa ao mercado, foi constatado que o serviço pretendido no certame pode ser prestado na sua
+integralidade por qualquer empresa do ramo, sem que se demande especialização, concentração de mercado ou
+racionalização de atividades que inviabilizam tal execução. Ademais, neste caso, a subcontratação não se
+mostra vantajosa técnica e economicamente para a Administração Pública.
+9. CLÁUSULA NONA – DAS SANÇÕES ADMINISTRATIVAS
+9.1. Para apuração de infrações e de aplicação de sanções administrativas a licitantes e contratados, de que
+trata o art. 155 e seguintes da Lei Federal nº 14.133, de 1º de abril de 2021, no âmbito do Administração Pública
+direta e indireta do Município de Caruaru, deverão ser observadas as disposições regulamentadas pelo Decreto
+Municipal nº 080, de 30 de julho de 2024.
+9.2. Nas contratações realizadas no âmbito da Administração Pública Municipal de Caruaru, é obrigatória a
+instauração de procedimento administrativo para aplicação das sanções cabíveis quando constatada a prática
+injustificada das seguintes condutas previstas nos termos do art. 155 da Lei nº 14.133, de 1º de abril de 2021:
+Página 49 de 54
+
+I - dar causa à inexecução parcial do contrato;
+II - dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos
+serviços públicos ou ao interesse coletivo;
+III - dar causa à inexecução total do contrato;
+IV - deixar de entregar a documentação exigida para o certame;
+V - não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado;
+VI - não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado
+dentro do prazo de validade de sua proposta;
+VII - ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado;
+VIII - apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a
+licitação ou a execução do contrato;
+IX - fraudar a licitação ou praticar ato fraudulento na execução do contrato;
+X - comportar-se de modo inidôneo ou cometer fraude de qualquer natureza;
+XI - praticar atos ilícitos com vistas a frustrar os objetivos da licitação;
+XII - praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 2013.
+9.3. Serão aplicadas ao responsável pelas infrações administrativas citadas as seguintes sanções:
+I - advertência;
+II - multa;
+III - impedimento de licitar e contratar;
+IV - declaração de inidoneidade para licitar ou contratar.
+9.3.1 As sanções previstas nos incisos I, III e IV do subitem anterior poderão ser aplicadas cumulativamente com
+a prevista no inciso II.
+9.4.
+O cometimento de mais de uma infração em uma mesma licitação ou relação contratual, sujeitará o
+infrator às sanções cabíveis cumulativamente em que haja incorrido, observadas as disposições dos §1º e §2º
+do art. 12 do Decreto nº 080, de 30 de julho de 2024.
+9.5.
+A sanção de advertência será aplicada nas hipóteses elencadas no art. 13 do Decreto nº 080, de 30 de
+julho de 2024.
+9.6.
+A sanção de multa será aplicada ao infrator por qualquer das infrações administrativas previstas no art.
+155 da Lei Federal n º 14.133, de 1º de abril de 2021, calculada na forma prevista no instrumento convocatório,
+no contrato ou em outro instrumento obrigacional, devendo observar os parâmetros estabelecidos no Decreto nº
+080, de 30 de julho de 2024.
+9.7.
+As sanções de impedimento de licitar e contratar, quando não se justificar a imposição de outra mais
+grave, serão aplicadas de acordo com as disposições contidas no artigo 16 do Decreto nº 080, de 30 d e julho de
+2024.
+9.8.
+A sanção de declaração de inidoneidade para licitar ou contratar será aplicada ao responsável pelas
+infrações administrativas dispostas no art. 17 do Decreto nº 080, de 30 de julho de 2024.
+9.9.
+Se a multa aplicada e as indenizações cabíveis forem superiores ao valor de pagamento eventualmente
+devido pela Administração ao contratado, além da perda desse valor, a diferença será descontada da garantia
+prestada ou será cobrada judicialmente.
+9.10. A aplicação das sanções, em hipótese alguma, exime a obrigação de reparação integral do dano
+causado à Administração Pública.
+9.11. Havendo indícios de prática de infração administrativa tipificada pela Lei nº 12.846, de 1º de agosto de
+2013 (Lei Anticorrupção) como ato lesivo à administração pública nacional ou estrangeira, cópias do processo
+administrativo necessárias à apuração da responsabilidade da empresa deverão ser remetidas à autoridade
+Página 50 de 54
+
+competente para apuração da conduta típica em questão.
+9.12. Nenhuma penalidade será aplicada sem o devido Processo Administrativo de Penalidade, que
+assegurará o contraditório e a ampla defesa ao fornecedor/prestador, observando-se o procedimento previsto na
+Lei nº 14.133/2021.
+10. CLÁUSULA DÉCIMA – DAS HIPÓTESES DE EXTINÇÃO DO CONTRATO
+10.1. As hipóteses relacionadas à extinção do contrato são aquelas previstas no Art. 137 da Lei 14.133/2021.
+11. CLÁUSULA DÉCIMA PRIMEIRA – DAS ALTERAÇÕES CONTRATUAIS
+11.1. Eventuais alterações contratuais reger-se-ão pela disciplina do art. 124 da Lei nº 14.133, de 2021.
+11.2. A CONTRATADA é obrigada a aceitar, nas mesmas condições contratuais, os acréscimos ou supressões
+que se fizerem necessários, até o limite de 25% (vinte e cinco por cento) do valor inicial atualizado do contrato,
+nos termos do art. 125 da Lei nº 14.133, de 2021.
+11.3. As supressões resultantes de acordo celebrado entre as partes contratantes poderão exceder o limite de
+25% (vinte e cinco por cento) do valor inicial atualizado do termo de contrato.
+11.4. Registros que não caracterizam alteração do contrato podem ser realizados por simples apostila,
+dispensada a celebração de termo aditivo, na forma do art. 136 da Lei nº 14.133, de 2021.
+12.CLÁUSULA DÉCIMA SEGUNDA – DO REEQUILÍBRIO ECONÔMICO-FINANCEIRO E REAJUSTE
+12.1. Os preços registrados poderão ser revistos em decorrência de eventual redução dos preços praticados no
+mercado ou de fato que eleve o custo dos materiais/serviços registrados, cabendo ao ÓRGÃO GERENCIADOR
+promover as negociações junto aos fornecedores, desde que configurada e cabalmente demonstrada qualquer
+das hipóteses do artigo 124, inciso II, alínea “d”, do artigo 134 da Lei Federal nº 14.133/2021 e do art. 36 do
+Decreto Municipal nº 035/2024.
+§ 1º. Quando o preço registrado se tornar superior ao preço praticado no mercado por motivo superveniente,
+o órgão ou entidade gerenciadora deverá convocar o fornecedor para negociar a redução dos preços e sua
+adequação aos praticados pelo mercado, respeitados os seguintes termos:
+I - os fornecedores que não aceitarem reduzir seus preços aos valores praticados pelo mercado serão liberados
+do compromisso assumido, sem aplicação de penalidade;
+II - a ordem de classificação dos fornecedores que aceitarem reduzir seus preços aos valores de mercado
+observará a classificação original;
+III - a redução do preço registrado será comunicada pelo ÓRGÃO GERENCIADOR aos órgãos cujos contratos
+tenham sido formalizados com fundamento no respectivo registro, para avaliarem a necessidade de efetuar a
+revisão dos preços contratados.
+§ 2º. Na hipótese de o preço de mercado superar os preços registrados nesta Ata e o FORNECEDOR não
+puder cumprir com as obrigações nela contidas, ser-lhe-á facultado requerer a revisão dos preços registrados ao
+ÓRGÃO GERENCIADOR, que poderá:
+I - negociar a elevação do(s) preço(s) dos serviços registrado(s), quanto aos itens cujos custos sofreram
+majoração, desde que comprovada a ocorrência de força maior, caso fortuito, fato do príncipe ou de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem o cumprimento dos preços
+primitivamente registrados;
+II - liberar o FORNECEDOR do compromisso assumido, caso a solicitação de negociação ocorra antes do
+pedido de fornecimento. O FORNECEDOR será liberado sem aplicação de penalidades se confirmada a
+veracidade dos motivos e comprovantes apresentados;
+III - na hipótese do inciso anterior, convocar os demais fornecedores, obedecendo a ordem de classificação no
+Página 51 de 54
+
+certame que resultou nesta Ata, assegurando igual oportunidade de negociação;
+IV - quando não houver comprovação efetiva do desequilíbrio econômico-financeiro e da existência de fato
+superveniente, indeferir o pedido de revisão, integral ou parcialmente, hipótese na qual o FORNECEDOR
+continuará obrigado a cumprir os compromissos pelo valor registrado na Ata quanto aos itens cuja revisão de
+preços foi negada, sob pena de cancelamento dos preços e de aplicação das penalidades administrativas.
+§ 3º. Ainda que comprovado o desequilíbrio econômico-financeiro decorrente de fato superveniente que
+prejudique o cumprimento das obrigações contidas na Ata, o ÓRGÃO GERENCIADOR convocará os
+fornecedores integrantes do cadastro de reserva, respeitada a ordem de classificação, para manifestarem se têm
+interesse em assumir a execução dos serviços, pelo preço registrado na Ata.
+§ 4º. A revisão dos preços registrados só será efetuada pelo ÓRGÃO GERENCIADOR se, cumulativamente,
+houver deferimento quanto ao pedido de reequilíbrio econômico-financeiro e não houver manifestação por
+integrantes do cadastro de reserva em assumir a execução dos serviços, pelo preço registrado na Ata.
+§ 5º. Na hipótese de cancelamento do registro de preços por solicitação de revisão frustrada, o ÓRGÃO
+GERENCIADOR poderá convocar os demais fornecedores integrantes do cadastro de reserva para
+manifestarem se têm interesse em assumir a execução dos serviços, pelo preço registrado na Ata.
+§ 6º. A solicitação de reequilíbrio econômico-financeiro deverá ser formulada durante a vigência da Ata de
+Registro de Preços e antes de eventual prorrogação, sob pena de preclusão do direito à revisão dos preços
+registrados.
+§ 7º. O ÓRGÃO GERENCIADOR terá o prazo de 60 (sessenta) dias, a contar da data do protocolo da solicitação
+de reequilíbrio econômico-financeiro, para decidir sobre o pedido, admitida a prorrogação motivada, por igual
+período. Durante o período de análise, o ÓRGÃO GERENCIADOR, mediante solicitação do FORNECEDOR,
+poderá suspender novas autorizações de consumo ou de adesão à Ata.
+§ 8º. Qualquer revisão nos preços registrados deve ser formalizada mediante termo aditivo e requer a
+apresentação de nova planilha de custos e formação de preço, quando for o caso.
+§ 9º. Fica estabelecido como critério de reajustamento dos preços registrados nessa Ata o Índice Nacional de
+Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, nos
+termos do artigo 1º, III, do Decreto Estadual nº 52.153/2022, e da Lei Estadual nº 17.555/2021, respeitado o
+interregno mínimo de um ano contado da data do orçamento estimado constante do ato convocatório da
+licitação.
+§ 10. Em situações excepcionais de flutuação atípica dos preços de mercado, quando a variação do índice
+adotado implicar reajuste desproporcional, poderá ser negociada entre as partes a adoção de preço compatível.
+§ 11. O reajustamento será precedido de requerimento formal do FORNECEDOR, protocolado durante a
+vigência da Ata de Registro de Preços e respeitada a anualidade. O pedido de reajustamento deverá ser
+analisado e respondido pelo ÓRGÃO GERENCIADOR no prazo máximo de 60 (sessenta) dias, contados a partir
+da instrução completa do requerimento pelo FORNECEDOR, podendo ser formalizado mediante apostilamento.
+§ 12. O direito ao reajustamento poderá ser objeto de renúncia expressa, parcial ou integral, bem como de
+negociação entre as partes.
+13.CLÁUSULA DÉCIMA TERCEIRA – DOS AGENTES DA GESTÃO E FISCALIZAÇÃO
+13.1. Durante a vigência do Contrato, o controle da execução será acompanhado pelos seguintes servidores:
+SECRETARIA DE SUSTENTABILIDADE E BEM-ESTAR ANIMAL
+Página 52 de 54
+
+Gestor Titular:
+Gestor Suplente:
+
+Marília Lizia Veloso Santana Di Lascio, matrícula - 56.263-8
+Letícia Ferreira Brasileiro, matrícula - 56.331-7
+
+Fiscal Titular:
+Fiscal Suplente:
+
+Matheus Santos Cândido da Silva, matrícula - 56.156-5
+Diógenes Braga Lira, matrícula - 56.820-9
+
+§1º O Gestor e o Fiscal, inclusive os suplentes, assinarão o Termo de Ciência e Responsabilidade do Servidor
+Designado, conforme estabelecido no Anexo III e no Anexo IV do Decreto nº 075, de 29 de setembro de 2023. A
+fiscalização de que trata este item não exclui, nem reduz a responsabilidade da contratada, inclusive perante
+terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios redibitórios, e, na
+ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e prepostos, de
+conformidade com o Art. 117, da Lei nº 14.133 de 2021.
+§2º As atribuições e responsabilidades dos Gestores e Fiscais dos Contratos se encontram pormenorizadas,
+respectivamente, no disposto nos arts. 16 e 17 da Instrução Normativa nº 002, que institui procedimentos de
+fiscalização e acompanhamento quanto à execução dos contratos administrativos perante os Órgãos da
+Administração Direta e Indireta do Município de Caruaru, aprovada por meio do Decreto nº 50, ambos de 14 de
+julho de 2023, e são de pleno conhecimento dos profissionais designados.
+§ 3º Para acompanhar e fiscalizar a entrega dos produtos, anotando em registro próprio todas as ocorrências
+relacionadas à execução e determinação, tudo o que for necessário à regularização de falhas ou defeitos
+observados.
+§ 4º A fiscalização de que trata este item não exclui, nem reduz a responsabilidade da Adjudicatária, inclusive
+perante terceiros, por qualquer irregularidade, ainda que resultante de imperfeições técnicas ou vícios
+redibitórios, e, na ocorrência desta, não implica em corresponsabilidade da Administração ou de seus agentes e
+prepostos, de conformidade com o Art. 120 da Lei nº 14.133, de 2021.
+14. CLÁUSULA DÉCIMA QUARTA – DA TAXA DE SERVIÇOS ADMINISTRATIVOS
+14.1. Para assinatura deste contrato, a contratada deverá efetuar o pagamento da taxa de serviços
+administrativos, instituída pelo Código Tributário Municipal, no valor de R$ 4,17 (quatro reais e dezessete
+centavos), nos moldes da tabela a seguir:
+Valor do contrato
+Até R$ 2.000,00
+De R$ 2.000,01 até 5.000,00
+De R$ 5.000,01 até 10.000,00
+De R$ 10.000,01 até 20.000,00
+De R$ 20.000,01 até 50.000,00
+De R$ 50.000,01 até 100.000,00
+De R$ 100.000,00
+Prorrogação de prazo de contrato com o Município
+sem acréscimo de valor
+
+Quantidade de UFM
+UFM s 20
+UFM s 30
+UFM s 50
+UFM s 100
+UFM s 200
+UFM s 250
+UFM s 350
+
+Valor da taxa – 2027
+R$ 83,40
+R$ 125,10
+R$ 208,50
+R$ 417,00
+R$ 834,00
+R$ 1.042,50
+R$ 1.459,50
+
+UFM s 30
+
+R$ 125,10
+
+15. CLÁUSULA DÉCIMA QUINTA – DAS DESPESAS DO CONTRATO
+15.1. Constituirá encargo exclusivo da contratada o pagamento de tributos, tarifas e despesas decorrentes da
+execução do objeto deste Contrato.
+Parágrafo Único: Serão da contratada todas as despesas decorrentes de encargos trabalhistas, previdenciários,
+fiscais e comerciais, decorrentes da execução do Contrato, conforme preconizado no art. 121, da Lei Federal nº
+14.133/2021.
+Página 53 de 54
+
+16. CLÁUSULA DÉCIMA SEXTA – DOS CASOS OMISSOS
+16.1. Os casos omissos serão decididos pela CONTRATANTE, segundo as disposições contidas na Lei nº
+14.133/2021 e demais normas aplicáveis e, subsidiariamente, segundo as disposições contidas na Lei nº 8.078,
+de 1990 – Código de Defesa do Consumidor – e normas e princípios gerais dos contratos.
+17. CLÁUSULA DÉCIMA SÉTIMA – DAS TOLERÂNCIAS
+17.1. Quaisquer tolerâncias entre as partes, observando-se a razoabilidade e o interesse público, não
+importarão em novação de qualquer uma das cláusulas ou condições estatuídas neste contrato, as quais
+permanecerão íntegras.
+18. CLÁUSULA DÉCIMA OITAVA – DA PUBLICIDADE
+18.1. Incumbirá à CONTRATANTE providenciar a publicação do extrato deste instrumento.
+19. CLÁUSULA DÉCIMA NONA – DAS DISPOSIÇÕES GERAIS
+19.1. A documentação exigida para fins contratuais deverá ser entregue pela CONTRATADA na sede da
+CONTRATANTE.
+20. CLÁUSULA VIGÉSIMA – DAS RESOLUÇÃO DE CONTROVÉRSIAS E FORO
+20.1. É eleito o Foro da Comarca de Caruaru, Estado de Pernambuco, com expressa renúncia a qualquer
+outro, por mais privilegiado que seja, para dirimir os litígios que decorrerem da execução deste Termo de
+Contrato que não possam ser compostos pela conciliação, conforme art. 92, § 1º, da Lei nº 14.133/2021.
+E, por estarem justos, e acordados, firmam o presente Contrato em uma única via, disponível para acesso
+através da plataforma caruaru.1doc.com.br
+Caruaru (PE), data da assinatura eletrônica.
+
+SECRETARIA DE SUSTENTABILIDADE E BEM-ESTAR ANIMAL
+José Fagner de Bezerra Fernandes – Secretário
+Contratante
+(inserir razão social da empresa)
+(inserir representante legal da empresa)
+Contratada
+
+Página 54 de 54
