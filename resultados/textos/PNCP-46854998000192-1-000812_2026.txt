@@ -1,0 +1,6134 @@
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+HOSPITAL DO SERVIDOR PÚBLICO MUNICIPAL
+Divisão de Engenharia Clínica
+Rua Castro Alves,60, - Bairro Liberdade - São Paulo/SP - CEP 01532-000
+Telefone:
+Termo de Referência
+PROCESSO Nº 6210.2026/0011973-1
+1.
+
+OBJETO DA CONTRATAÇÃO
+
+1.1.
+Contratação Emergencial de empresa especializada para execução de serviços de manutenção preventiva e corretiva, dos equipamentos
+de refrigeração/exaustão/Climatização e seus periféricos do Hospital do Servidor Público Municipal, nos termos da tabela abaixo, conforme condições
+e exigências estabelecidas neste instrumento:
+
+Item
+
+Descrição
+
+Qtd.
+
+1
+
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo ACJ e seus periféricos
+
+40
+
+2
+
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo Split /Piso Teto e seus
+periféricos
+
+95
+
+3
+
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo Chiller e seus periféricos
+
+1
+
+4
+
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo Fancolete e seus periféricos
+
+24
+
+5
+
+6
+
+7
+
+2.
+
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo Exaustor (Ventokit) e seus
+periféricos
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo Cortina de Vento e seus
+periféricos
+Manutenção Preventiva e Corretiva em
+Equipamentos tipo Câmara Mortuária e seus
+periféricos
+
+Periodicidade
+
+CATSERV
+
+Até 180 (cento e
+oitenta) dias
+
+22454
+
+11
+
+8
+
+2
+
+JUSTIFICATIVA DA CONTRATAÇÃO
+
+2.1.
+Atualmente está vigente o Termo de Contrato n° 441/2020, o qual teve seu vencimento legal de 60 (sessenta) meses em
+Dezembro/2025 e atualmente está em sua segunda renovação por excepcionalidade, até a data de 18/12/2026, não podendo mais ser renovado.
+2.2.
+O processo SEI n° 6210.2024/0009980-0, foi autuado visando a substituição do referido contrato, onde as tramitações deram início a
+oito meses anteriores ao vencimento do TC n° 441/2020, contudo, no curso da fase preparatória, o processo sofreu sucessivas intercorrências,
+incluindo a necessidade de revisão do Termo de Referência decorrente de acolhimento de impugnações ou aprimoramento da redação de algumas
+cláusulas com base em apontamentos Jurídicos. Houve uma nova tentativa de abertura de licitação na data de 03/12/2026 onde houveram novos
+pedidos de esclarecimentos que gerou novo adiamento que, em contato com a pregoeira, informou não haver previsão de nova abertura neste
+exercício;
+2.3.
+Sendo assim, visando a continuidade dos serviços, se faz necessário a contratação de empresa para a manutenção dos equipamentos
+contemplados no TC n° 441/2020.
+3.
+
+DESCRIÇÃO DA SOLUÇÃO
+
+3.1.
+Diante das alternativas analisadas, conclui-se que a contratação de empresa especializada para execução dos serviços de manutenção
+preventiva e corretiva dos sistemas de climatização constitui a solução mais adequada sob os aspectos técnico, operacional e econômico, por
+assegurar a continuidade do funcionamento dos equipamentos, maior disponibilidade dos sistemas de climatização, redução da ocorrência de falhas,
+preservação da vida útil dos ativos e garantia das condições necessárias ao adequado funcionamento das áreas assistenciais e administrativas do
+Hospital.
+3.2.
+Considerando que o contrato atualmente vigente está próximo de seu vencimento e; Considerando que o processo regular não sairá em
+tempo hábil; A solução proposta é a de Contratação de empresa através da Dispensa de Licitação nos moldes do previsto no Art. 75, inciso VIII, da Lei
+n° 14.133/21;
+4.
+
+ESPECIFICAÇÃO TÉCNICA
+
+4.1.
+
+Condições Gerais
+
+4.1.1.
+
+Os serviços objeto desta contratação são caracterizados como comuns.
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+1/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+4.1.2.
+O prazo inicial de vigência da contratação é de até 180 (cento e oitenta) dias, contados a partir da data de assinatura do Termo de
+Contrato pela Autoridade Competente;
+4.1.2.1.
+
+Uma vez que se trata de uma contratação emergencial, não há hipótese para prorrogação;
+
+4.1.3.
+
+O início dos serviços se dará a partir do envio da Ordem de Início por parte da área responsável;
+
+4.2.
+
+Regime de Contratação
+
+4.2.1.
+
+A execução do objeto dar-se-á de forma indireta, sob o regime de empreitada por preço global.
+
+4.3.
+
+Sustentabilidade
+
+4.3.1.
+
+Além dos impactos ambientais pormenorizados no Estudo Técnico Preliminar, a empresa deverá atender os seguintes requisitos:
+
+4.3.2.
+As partes, peças ou componentes a serem fornecido após aprovação de orçamento, devem ser, preferencialmente, acondicionadas em
+embalagens individuais adequadas, feito em material reciclável, de forma a garantir a máxima proteção durante o transporte e armazenamento;
+4.3.3.
+Os bens e itens utilizados devem ser constituídos, no todo ou em parte, por material reciclado, atóxico, biodegradável, conforme ABNT
+NBR 15448-1 e 15448-2;
+4.4.
+
+Garantia da Contratação
+
+4.5.
+
+Não será exigido garantia de contratação.
+
+4.6.
+
+Garantia de Serviços
+
+4.6.1.
+Os serviços prestados terão garantia mínima de 180 (cento e oitenta) dias, a partir da data de emissão do relatório de serviços
+executados, mesmo após o encerramento do contrato de prestação de serviços;
+4.6.2.
+A garantia deverá ser prestada no local onde o equipamento estiver alocado. Caso haja a necessidade de remoção do equipamentos,
+todos os custos de transportes, instalação e remoção, são de inteira responsabilidade da CONTRATADA, bem como o zelo pelo equipamento.
+4.6.3.
+
+O detalhamento das especificações dos itens encontram-se anexados ao presente Termo de Referência.
+
+4.7.
+
+Vistoria Técnica
+
+4.7.4.
+A avaliação prévia dos equipamentos é recomendável para o conhecimento pleno das condições e peculiaridades do objeto a ser
+contratado, sendo assegurando ao interessado o direito de realização de vistoria prévia, acompanhado por servidor designado para esse fim.
+4.7.5.
+
+A vistoria prévia é facultativa, sendo realizada de 2ª a 6ª feira, no horário das 08hs às 15hs.
+
+4.7.6.
+Serão disponibilizados data e horário diferentes aos interessados em realizar a vistoria prévia, até 01 (um) dia útil anterior a abertura da
+dispensa. Os agendamentos poderão ser feitos através do e-mail dem@hspm.sp.gov.br e lucasribeiro@hspm.sp.gov.br.
+4.7.7.
+Para a vistoria, o representante legal da empresa e/ou responsável técnico deverá estar devidamente identificado, apresentando
+documento de identidade civil.
+4.7.8.
+A ausência de vistoria não justificará alegações posteriores de desconhecimento das condições disponibilizadas para avaliação. Essa
+disposição não afasta a necessidade de análise técnica de defeitos internos que não pudessem ser identificados na inspeção permitida;
+4.8.
+
+Dos equipamentos
+
+4.8.9.
+
+Tempo de Vida
+
+4.8.9.1.
+Os equipamentos tipo ACJ, Split, Piso Teto, Cortina de Vento, Chiller Trane, Câmara Mortuária possuem vida superior a 10 (dez) anos,
+porém todos estão operantes;
+4.8.10.
+
+Das condições
+
+4.8.10.2.
+
+Atualmente os equipamentos estão operantes, e sob cobertura contratual, não havendo equipamento aguardando corretiva;
+
+5.
+
+DEVERES E RESPONSABILIDADES DA CONTRATANTE
+
+5.1.
+A CONTRATANTE deverá assegurar à CONTRATADA, condições para o regular cumprimento das obrigações desta última, inclusive
+realizando o pagamento pelos serviços prestados na forma do ajustado entre as partes;
+5.2.
+A CONTRATANTE deverá permitir o acesso dos prepostos da CONTRATADA ao local de instalação dos equipamentos e para a realização
+dos serviços de manutenção, objeto deste contrato, prestando-lhes os esclarecimentos necessários para o perfeito diagnóstico da falha e colocando à
+disposição deles documentação e dados técnicos pertinentes;
+5.3.
+
+Efetuar o pagamento, em até 30 (trinta) dias, após o ateste dos serviços e envio da NF do referido período;
+
+5.4.
+A CONTRATANTE deverá disponibilizar de local para guarda de material da equipe alocada no Hospital, com chave, onde uma cópia da
+sala ficará a disposição da empresa e a outra a disposição do Departamento de Engenharia e Manutenção;
+6.
+
+DEVERES E RESPONSABILIDADES DA CONTRATADA
+
+6.1.
+A CONTRATADA deverá atender integralmente ao presente Termo de Referência, obrigando-se a executar os serviços nele especificados,
+através de funcionários devidamente treinados e qualificados atendendo aos melhores procedimentos e Normas Técnicas aplicáveis, sujeitando-se,
+em caso de inadimplemento, às multas nele estabelecidas e às demais sanções previstas na Lei Federal n° 14.133/21;
+6.2.
+A CONTRATADA, sempre que necessário ou quando solicitado pela CONTRATANTE, deverá proceder aos reparos ou consertos que se
+fizerem necessários na rede e nos equipamentos listados neste Termo de Referência, ou demais equipamentos que adentrarem o Termo de Contrato
+através de Aditivos;
+6.3.
+A CONTRATADA deverá prestar os serviços de preventiva durante o expediente normal nos dias úteis, dentro do horário contido no Item
+7.3 deste documento, salvo outros períodos previamente acordados com a CONTRATANTE;
+6.4.
+A CONTRATADA deverá fornecer toda mão de obra necessária e indispensável à completa e perfeita execução dos serviços. A
+CONTRATADA deverá possuir pessoal técnico especializado para apoio a todas as situações de manutenção;
+6.5.
+Os técnicos da CONTRATADA deverão estar devidamente uniformizados e com identificação durante todo o período de permanência no
+Hospital. Caso seja necessário a entrada de veículo nas dependências do Hospital, a CONTRATADA deverá notificar a CONTRATANTE com 02 (dois) dias
+de antecedência, informando os dados do veículo (modelo, cor e placa) e dos técnicos que irão realizar os serviços;
+6.6.
+A CONTRATADA deverá arcar com todos os encargos fixados pelas Leis Trabalhistas e Previdenciárias, bem como aquelas referentes a
+acidentes de trabalho, FGTS, PIS, com respeito a seus empregados/técnicos envolvidos na prestação do serviço;
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+2/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+6.7.
+
+A CONTRATADA deverá indicar o Responsável Técnico pela execução dos serviços;
+
+6.8.
+
+A CONTRATADA poderá subcontratar, os serviços de análise de água e ar, bem como os respectivos tratamentos;
+
+6.9.
+
+A CONTRATADA irá assumir inteira responsabilidade pela execução dos serviços elencados neste documento;
+
+6.10.
+A responsabilidade técnica e cível no que concerne à segurança patrimonial e do pessoal envolvido nos serviços a cargo da
+CONTRATADA, inclusive em casos de acidentes, é, exclusivamente, da CONTRATADA, independentemente da supervisão dos serviços pela
+CONTRATANTE;
+6.11.
+serviços;
+
+A CONTRATADA deverá responder por quaisquer acidentes que possam ser vítimas os seus empregados, quando em cumprimento dos
+
+6.12.
+A CONTRATADA deverá fornecer telefones/e-mails, atualizando-os sempre que necessário, para contato de abertura de chamados e
+para emergências;
+6.13.
+A CONTRATADA deverá atender prontamente em até 03 (três) horas após a abertura do chamado que receba da CONTRATANTE,
+executando os serviços necessários, por ela informado;
+6.14.
+A CONTRATADA deverá substituir, sempre que exigido pela CONTRATANTE e independente de qualquer justificativa, qualquer
+empregado cuja atuação, permanência e/ou comportamento sejam julgados prejudiciais, inconvenientes ou insatisfatórios;
+6.15.
+A CONTRATADA deverá fornecer todo equipamento, ferramenta de trabalho, EPI’s (luvas, capacetes, máscaras N95, óculos, etc...) e
+EPC's (escadas expansivas, andaimes, plataforma elevatória, etc.), demais instrumentos, e qualquer material / equipamento necessário para seus
+funcionários executarem os serviços elencados neste documento;
+6.15.1.
+
+Considerar a existência de equipamentos em alturas consideráveis e oturos fixados externamente a janelas;
+
+6.16.
+
+Zelar pela fiel execução dos serviços contratados;
+
+6.17.
+A CONTRATADA deverá elaborar um relatório técnico após cada atendimento, relatando as atividades desenvolvidas, troca de peças (se
+houver), status do equipamento e necessidade de peças (em caso de haver necessidade de troca futura de peças). O relatório deverá ser entregue no
+Departamento de Engenharia e Manutenção;
+6.18.
+normativas:
+
+A CONTRATADA deverá efetuar a manutenção nos equipamentos de acordo com as normas ABNT, manuais do fabricante e as seguintes
+NBR – 7256 – Tratamento de ar em estabelecimentos assistenciais de saúde (EAS) – Requisitos para projeto e execução das
+instalações;
+Resolução RDC n° 50 de 21 de fevereiro de 2002 – Dispões sobre o regulamento técnico para planejamento, programação,
+elaboração e avaliação de projetos físicos de Estabelecimentos Assistenciais de Saúde;
+NBR – 16401-1 – Instalações de ar-condicionado – Sistemas Centrais e Unitários Parte 1: Projetos das instalações;
+NBR - 16401-2 – Instalações de ar-condicionado – Sistemas Centrais e Unitários. Parte 2: Parâmetros de conforto térmico;
+NBR – 16401-3 – Instalações de ar-condicionado – Sistemas Centrais e Unitários. Parte 3: Qualidade do ar interior;
+NBR – 15848 – Sistema de ar-condicionado e ventilação – Procedimentos e requisitos relativos às atividades de construção,
+reformas, operação e manutenção das instalações que afetam a qualidade do ar (QAI);
+NBR – 14679 – Sistemas de condicionamento de ar e ventilação – Execução de serviços de higienização;
+NBR – 13971 – Sistema de refrigeração, condicionamento de ar, ventilação e aquecimento – Manutenção programada;
+NBR – 6401 – Instalações Centrais de Ar condicionado para conforto – Parâmetros Básicos de Projeto;
+RENABRAVA I – Recomendação Normativa ABRAVA para Execução de Serviços de Limpeza e Higienização de Sistemas de
+Distribuição de Ar;
+RENABRAVA II – Recomendação Normativa ABRAVA para Conforto e Qualidade do Ar Interior;
+Portaria GM/MS n° 3.523 de 28 de agosto de 1998;
+RESOLUÇÃO n° 09 de 16 de janeiro de 2003 – ANVISA;
+
+6.19.
+A CONTRATADA deverá preparar e manter atualizado o Plano de Manutenção, Operação e Controle – PMOC, conforme Lei Federal n°
+13.589/2018 de 04/01/2018, a NR 09 da ANVISA e a NBR 13.971 e encaminhar ao Departamento de Engenharia e Manutenção em até 30 (trinta) dias
+após a Ordem de Início;
+6.20.
+A CONTRATADA deverá emitir ART – Anotação de Responsabilidade Técnica através do Conselho Regional de Engenharia e Agronomia –
+CREA, a qual deverá ser emitida e encaminhada ao Departamento de Engenharia e Manutenção em até 30 (trinta) dias após a Ordem de Início;
+6.20.1.
+A Anotação de Responsabilidade Técnica (ART) deverá ser renovada concomitantemente à renovação Contratual, devendo esta ser
+encaminhada em até 30 (trinta) dias após a renovação contratual;
+6.21.
+existente;
+
+Sempre que necessário, a CONTRATADA deverá fornecer subsídio técnico para melhoria ou atualização do sistema de ar-condicionado
+
+6.22.
+A CONTRATADA será responsável pelo fornecimento de materiais normais de consumo, conforme item 09 deste Termo de Referência.
+Entende-se como materiais de consumo, os materiais normalmente empregados em manutenções de sistemas de ar-condicionado. Esses materiais
+estão incluídos no escopo dos serviços a serem realizados;
+6.23.
+A CONTRATADA se obriga a disponibilizar toda mão de obra necessária à adequada execução dos serviços contratados, devendo
+assegurar, no mínimo,a seguinte composição técnica para atendimento às demandas do Hospital:
+a) Disponibilidade Técnica presencial nas dependências do Hospital, de segunda a sexta-feira, no período das 08h00 às 17h00:
+01 (um) Técnico Mecânico de refrigeração;
+02 (dois) Auxiliares Técnico Mecânico;
+Nota: Tais exigências de profissional específico foram realizadas em conformidade com o disposto no Art. 12 da Resolução n° 218, de 29 de junho de
+1973 do CONFEA.
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+3/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+Nota 2: Não se trata de serviço com regime de dedicação exclusiva de mão de obra (art. 6º, XVI, da Lei Federal nº 14.133/2021). Cabe à CONTRATADA
+a gestão, distribuição e substituição de sua equipe, que poderá atender a outros contratos fora do período de atendimento presencial, desde que
+mantidos os prazos e o quantitativo mínimo;
+6.23.1.
+Na hipótese de indisponibilidade de um dos profissionais escalados, a CONTRATADA deverá providenciar sua substituição, de forma a
+assegurar a continuidade do serviço, no prazo máximo de até 03 (três) horas após a notificação;
+6.23.2.
+O descumprimento das obrigações contratuais, sem justificativa aceita pela fiscalização, sujeitará a CONTRATADA à aplicação das
+penalidades previstas;
+6.24.
+A CONTRATADA deverá manter controle próprio de frequência de seus profissionais que estiverem a serviço nas dependências do
+Hospital, registrando os horários de entrada e saída, conforme organização interna e legislação trabalhista aplicável.
+6.25.
+A CONTRATADA deverá manter arquivo técnico, contendo todas as informações do sistema, tais como projetos, descrições técnicas,
+memoriais, desenhos, plantas, cadastro de equipamentos, catálogos, etc. O arquivo técnico será propriedade da CONTRATANTE e poderá ser solicitada
+sua apresentação a qualquer momento;
+6.26.
+O Engenheiro ou Tecnólogo deverá assinar todos os documentos técnicos emitidos pela CONTRATADA, inclusive os relatórios de
+manutenção;
+7.
+
+MODELO DE EXECUÇÃO DO CONTRATO
+
+7.1.
+
+Descrição dos serviços
+
+7.1.1.
+A CONTRATADA compromete-se a prestar os serviços de manutenção preventiva, corretiva, nos equipamentos relacionados neste
+Termo de Referência, com o fornecimento de peças (dentro dos limites estipulados) necessárias ao perfeito funcionamento das mesmas.
+7.1.1.1.
+Para tal, fica sob responsabilidade da Contratada a realização de quaisquer serviços necessários visando a execução do Contrato,
+inclusive serviços de abertura/recomposição de revestimentos (forro), vidros, esquadrias, etc.;
+7.1.2.
+
+Fica certo e ajustado que os serviços prestados pela CONTRATADA consistirão em:
+
+7.2.
+
+Plano de trabalho
+
+7.2.1.
+A CONTRATADA deverá apresentar em até 20 (vinte) dias após o envio da Ordem de Início, um Plano de Trabalho detalhado que envolva
+todos os serviços a serem executados e sua periodicidade;
+7.2.2.
+
+O Plano de Trabalho deverá conter, no mínimo, os serviços elencados no Item 08, do presente descritivo;
+
+7.2.3.
+Os serviços serão executados de forma técnica e periódica, de forma a atender toda demanda da CONTRATANTE, em horários e datas
+estabelecidos no PMOC, elaborado pela CONTRATADA;
+7.2.4.
+As programações e horários de execução dos serviços de manutenção poderão ser revistos em função das necessidades ou de eventos
+não previstos, se ônus a CONTRATANTE;
+7.2.5.
+Caso algumas das atividades possam vir a causa transtornos ao andamento dos serviços assistenciais no Hospital, a CONTRATADA
+deverá mediante prévia anuência da fiscalização da CONTRATANTE, reprogramá-lo para o período livre mais próximo a data original, sem qualquer
+ônus a CONTRATANTE;
+7.2.6.
+Caso seja necessário paralisar o funcionamento de algum setor ou equipamento específico, para a execução das atividades de
+manutenção, a CONTRATADA deverá notificar a CONTRATANTE o respectivo setor ou equipamento, para que as devidas providências possam ser
+tomadas. Em caso de equipamentos, a guarda e zelo dos equipamentos é de total responsabilidade da CONTRATADA;
+7.3.
+
+Manutenção Preventiva
+
+7.3.1.
+A realização dos serviços de preventiva, principalmente lavagem de filtros, deverão ocorrer ao longo do período mensal, com rondas
+diárias que deverão ocorrer no horário das 08:00 às 17:00 de segunda a sexta, de forma contínua;
+7.3.1.1.
+
+FANCOLETE
+Verificar e corrigir a existência de agentes que possam prejudicar a troca térmica;
+Limpeza de filtros;
+Verificação e correção de ruídos anormais e/ou vibrações;
+Verificação e correção de vazamentos de ar internos e/ou externos;
+Verificação de sujeiras externas e/ou internas, danos ou corrosão, com a devida correção;
+Verificação de rolamentos do motor ventilador;
+Verificação da integridade dos dutos flexíveis, com correção de danos;
+
+7.3.1.2.
+
+Unidades de Resfriamento (Chiller)
+Verificação e correção:
+Limpeza geral do sistema;
+Regulagens dos Sensores de Temperatura;
+Tensão e Corrente de Alimentação entre Fases do(s) Motor(es) dos Compressores e do(s) Motor(ES) dos Ventiladores do
+Condensador;
+Estado das Serpentinas;
+Vibração dos Compressores;
+Válvulas de Serviço;
+Válvulas Solenoides;
+Válvulas de Expansão;
+Intertravamento;
+Filtros Secadores;
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+4/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+Pressostatos;
+Termostatos;
+Manômetros;
+Termômetros;
+Pressão de Secção dos Compressores;
+Ajustes nas Conexões de Alimentação;
+Ajustes dos Relés de Proteção;
+Pontos de Ferrugem;
+Botoeiras de Comando;
+Sequência de Partida;
+Pressostato do Óleo;
+Vazamento de Gás Refrigerante;
+Verificar Situação do Gás Refrigerante, com reposição se necessário;
+Nível e Vazamento de Óleo dos Compressores;
+Vibrações nas Linhas de Refrigerante;
+Ruídos ou Vibrações Anormais;
+Pressão da Bomba de Óleo;
+Análise Química da Água do Sistema (Mensalmente), com devido tratamento se necessário;
+Avaliação do Quadro Elétrico, relés, contatoras, chaves e botoeiras;
+Testes e Ajustes dos Pressostatos de Alta e Baixa;
+Aperto do Suporte do Motor do Ventilador;
+Operação da Válvula de Expansão e Bulbo do Capilar;
+Operação das Chaves Magnéticas;
+Lubrificação dos Mancais do Motor do Ventilador;
+Reaperto em Geral de todos os Conectores e Terminais de Ligações;
+Retirar Amostra do Óleo para Análise;
+Eliminação de Focos de Ferrugem;
+Isolamentos em geral;
+Registro das Informações Contidas nos Equipamentos/Instrumentos de Medição;
+Histórico mensal de erros do equipamento (contendo data, hora, código e descrição do erro apresentado, causa e providência
+adotada);
+Estanqueidade e estado de conservação dos registros;
+Fixação e Isolamento do bulbo da válvula de expansão;
+Tubulação em geral;
+Avaliação dos Compressores;
+7.3.1.3.
+
+Rede Tubulação de Água Gelada
+Deverá ser realizado inspeção e reparo se necessário de:
+Instalações hidráulicas e demais tubulações do sistema como um todo;
+Vazamentos;
+Funcionamento das válvulas, incluso válvulas Y;
+Elementos Filtrantes;
+Isolação Térmica, com recomposição do isolamento quando necessário;
+Análise da água química da água do sistema, realizando o tratamento d'água sempre que houver alteração;
+Nota: A CONTRATADA deverá fornecer o equipamento e os insumos necessários para a análise e tratamento da água.
+
+7.3.1.4.
+
+Painel Elétrico das Bombas e das Unidades Resfriadoras
+Deverá ser realizado inspeção e reparo se necessário de:
+Tensão e Corrente de Alimentação e Saída;
+Ajuste nas Conexões de Alimentação;
+Ajuste dos Relés de Proteção;
+Ajuste dos Contatores, com troca quando necessário;
+Verificação de Existência de Pontos de Ferrugem, eliminação se houver;
+Verificação do Funcionamento das Botoeiras de Comando;
+Teste da Sequência de Partida;
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+5/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+Limpeza das Conexões e Equipamentos;
+7.3.1.5.
+
+Grelhas e Difusores
+Limpeza de Grelhas e Difusores de Ar;
+Limpeza Externa de dutos aparentes;
+Verificação de presença de água/umidade no interior e exterior dos dutos e acessórios, bem como correção da causa;
+Danos e Corrosão, corrigir se necessário;
+
+7.3.1.6.
+
+ACJ
+Verificar e eliminar sujidades, danos e corrosão no gabinete, na moldura da
+serpentina e na bandeja;
+Verificar a operação de drenagem de água da bandeja;
+Verificar o estado de conservação do isolamento termo acústico (se está
+conservado e se não contém bolor);
+Verificar a vedação dos painéis de fechamento dos gabinetes;
+Higienizar a bandeja e serpentina com remoção de biofilmes, sem o uso de
+produtos desengraxantes e corrosivos;
+Limpar o gabinete do condicionador de ar;
+Testar chave seletora do aparelho;
+Testar acionamento da refrigeração pelo termostato;
+Testar acionamento do ciclo reverso;
+Verificar condições dos botões de controle;
+Medir temperatura de insuflamento;
+Medir temperatura de retorno;
+Medir tensão do equipamento (198V – 242V)
+Medir corrente do equipamento (A Placa)
+Verificar e eliminar sujidades, danos e corrosão dos filtros de ar;
+Verificar e eliminar as frestas dos filtros de ar (troca caso necessário);
+Limpeza rigorosa do elemento filtrante;
+Verificação e eliminação de sujeira, danos e corrosão dos ventiladores;
+Verificação da fixação dos ventiladores
+Verificação da operação dos amortecedores de vibração;
+
+7.3.1.7.
+
+Split / Piso Teto
+Inspeção geral da instalação.
+Verificação e correção existência de ruídos e vibrações anormais.
+Limpar Condensadora (s) e Evaporadora (s).
+Verificação da integridade das serpentinas da condensadora e evaporadora;
+Limpar Gabinete do Condicionador e Ventiladores (carcaça e rotor).
+Lubrificação dos mancais.
+Lavar e trocar filtros de ar.
+Verificação e correção das grades de ventilação e exaustão.
+Verificação e correção da atuação dos pressostatos, térmicos, termostatos e
+chaves seletoras.
+Verificação e correção das correias, rolamentos, fixação das polias e
+alinhamento dos ventiladores.
+Verificação e correção da operação dos amortecedores de vibração.
+Verificação e correção do circuito refrigerante quanto à carga de gás, eventuais vazamento, visor de líquido, filtro secador,
+superaquecimento e sub resfriamento.
+Verificação e correção do protetor térmico do compressor.
+Verificação e correção do isolamento interno.
+Verificação e correção de tubulações frigorígenas.
+Verificação e correção dos isolamentos das tubulações e fixações das mesmas.
+Verificação e correção de pressões de alta e baixa.
+Verificação e correção de amperagem de compressor e motor ventilador.
+Verificação e correção da atuação das baterias de aquecimento e umidostatos
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+6/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+(se houver).
+Verificação e correção da corrente e tensão dos motores e compressores.
+Verificação e correção da tensão e corrente de operação e comparação com a nominal.
+Verificação e correção dos quadros elétricos, com eventuais ajustes dos contatos das chaves magnéticas e relês com posterior
+relacração.
+Verificação e correção dos quadros elétricos, referente ao superaquecimento, aterramento das partes e reaperto dos terminais.
+Verificação e correção do (s) acoplamento (s), se existir (em).
+Verificação e correção dos encaixes dos painéis de acesso ao gabinete.
+Verificação e correção da posição dos drenos em relação ao ralos.
+Lavar bandejas e serpentinas com remoção do biofilme (iodo), sem o uso de
+produtos desengraxantes.
+Verificar e corrigir o estado e fiação elétrica e contatores.
+Verificar e corrigir o protetor térmico do (s) compressor (es).
+Verificar e corrigir o estado das superfícies dos contatos das contatoras.
+Verificar e corrigir o isolamento interno do (s) gabinete (s), com correção da
+proteção termo-acústico, se necessário.
+Lavar serpentinas da (s) Condensadora (s) e evaporadoras (s).
+Verificar e corrigir a pintura do (s) gabinete (s) com eventuais retoques de conservação.
+Limpar bandeja de condensação de dreno.
+Limpeza, correção e desentupimento dos drenos.
+Verificação e conserto do controle remoto.
+7.3.1.8.
+
+Quadros Elétricos
+Verificação e correção se necessário de:
+Bobinas;
+Resistores;
+Isolamentos de fios;
+Contatoras;
+Fusíveis (se houver);
+Fechamento mecânico das contatoras;
+Instrumentos medidores;
+Estado e conservação das bases;
+Relés e sensores;
+Relé de Proteção;
+Limpeza dos quadros com ar seco;
+Reaperto de Terminais;
+Limpeza e lixamento das chaves seccionadoras,bem como terminais de conexão dos condutores;
+Limpeza dos contatos de chaves magnéticas;
+Ajuste dos elementos de proteção e controle;
+
+7.3.1.9.
+
+Exaustores
+Limpeza e troca de filtros (se houver);
+Lubrificação;
+Limpeza Geral e revisão;
+Verificação dos dutos flexíveis e reparo se necessário;
+
+7.3.1.10.
+
+Cortinas de Ar
+Lavagem e desinfecção do equipamento;
+Limpeza Geral;
+Reparos mecânicos e elétricos;
+
+7.3.1.11.
+
+Câmaras Mortuárias
+Funcionamento de interruptores e circuitos;
+Condições de fusíveis, com a troca se necessário;
+Avaliação e reparo/troca, se necessário, do Termostatos;
+Avaliação e reparo/troca, se necessário, do interruptor de alimentação;
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+7/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+Avaliação e reparo/troca, se necessário do filtro de sucção do compressor, quanto a entupimentos;
+Funcionamento do controle de alta pressão e se necessário ajustes conforme especificações do fabricante;
+Avaliação e reparo/troca, se necessário, do funcionamento da válvula de serviço de descarga do compressor;
+Avaliação e reparo/troca, se necessário, do ventilador;
+Avaliação e reparo/troca, se necessário, contatos dos controles;
+Avaliação da carga térmica, quanto a possíveis alterações;
+Avaliação e reparo/troca, se necessário, do compressor;
+Avaliação e reparo/troca, se necessário, das tubulações;
+Avaliação e reparo/troca, se necessário, das conexões;
+Avaliação e reparo/troca, se necessário, dos pressostatos;
+Verificação da presença de Ar no sistema, com reparo se identificado;
+Drenagem periódica do sistema
+7.4.
+
+Manutenção Corretiva
+
+7.4.1.
+Os chamados de Manutenção Corretiva serão passados pelo fiscal, após ter recebido a Ordem de Serviço aberto pelo setor junto a
+Manutenção da Contratante;
+7.4.2.
+Referência;
+
+Todos os chamados de corretivas, deverão ser atendidos dentro do horário de serviços estipulados no item 6.23 deste Termo de
+
+7.4.3.
+Para cada intervenção, deverá ser emitido relatório ou Ordem de Serviço, contendo no mínimo, o horário de abertura do chamado, o
+horário de atendimento do técnico, descrição dos problemas, descrição das atividades realizadas, nome e assinatura do técnico responsável e data;
+7.4.4.
+Dada à necessidade de condenação componente no qual o custo ultrapasse os 25% do valor contratual mensal, a mesma deverá ser
+atestada por meio de laudo técnico especíﬁco, assinado pelo engenheiro responsável da CONTRATADA, o qual deverá conter a discriminação do
+defeito e atestar a inviabilidade do reparo de tal peça, do sistema e/ou componente.
+7.5.
+
+Análise de Qualidade
+
+7.5.1.
+
+Qualidade da Água
+
+7.5.1.1.
+A CONTRATADA será responsável pela análise química da água que circula nas Centrais de Ar Condicionado tipo chiller, realizando o
+tratamento químico e manutenção do sistema caso necessário;
+7.5.1.2.
+A análise da qualidade da água deverá ser realizada com periodicidade mensal, e os relatórios deverão ser emitidos e enviados
+juntamente com o relatório de manutenção mensal;
+7.5.1.3.
+No relatório deverá constar minimamente as informações coletadas nas amostras, comparativo com o limite preconizado em
+normativas, a situação se está de acordo ou não e comparativo com os valores dos meses anteriores, dentro do período contratual;
+7.5.1.4.
+Em caso de desacordo, a empresa CONTRATADA deverá seguir com o tratamento da água visando a correção da divergência apontada
+no relatório. Após o tratamento químico, deverá ser refeito a análise da água;
+7.5.1.5.
+Do início do contrato, a CONTRATADA deverá fornecer e instalar no chiller, uma bomba dosadora para dosagem automática e contínua
+de produtos químicos (anticorrosivos, antifúngicos, antiespumantes, antiincrustrante e controlador de pH), controlados por sistema de dosagem e
+monitoramento. Os produtos químicos devem ser compatíveis entre sí e sua mistura não podendo gerar reações exotérmicas ou explosivas e nem
+gerar subprodutos tóxicos ou corrosivos;
+7.5.1.6.
+A CONTRATADA será responsável pelo fornecimento de todos os produtos químicos que se fizerem necessários, bem como guarda em
+local apropriado e seguro e aplicação dos produtos;
+7.6.
+
+FORNECIMENTO DE PEÇAS
+
+7.6.1.
+A CONTRATADA será responsável pelo fornecimento dos materiais de consumo, necessários para manutenção preventiva de sistemas
+de ar-condicionado, sem ônus a Contratante, tais como:
+Material Isolante (fita auto fusão, fita isolante, fita veda rosca, fita crepe, isolamento térmico, etc...);
+Fita de Alumínio;
+Graxa;
+WD 40;
+Spray limpa contato;
+Spray protetor anticorrosivo;
+Sabão desengraxante;
+Andersil ou similar;
+Material de Pintura (tintas, solventes, estopa, zarcão, pincéis, lixas, rolinho, fita crepe, água raz, etc.), para pintura de equipamentos
+e tubulações;
+Cola;
+Fluido Refrigerante;
+Silicone para Vedação;
+Espuma em fita para Vedação;
+Óleos Lubrificante;
+Spray antibactericida;
+Filtros e elementos filtrantes;
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+8/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+Produtos para tratamento de água;
+Lâminas para serra;
+Material de limpeza em geral (sabão, soda cáustica, pano, estopa, detergente, desinfetante, etc.);
+Divoplac ou similar;
+Vaselina;
+Estearina ou similar;
+Serviços de torno e solda (vareta de solda, equipamento, etc.), que forem necessários;
+Ferramentas em geral (chaves, furadeiras, serras, parafusos, pregos, porcas, arruelas, etc.);
+Pilhas, baterias, fontes de energia;
+Acessórios em geral que forem necessários para pleno funcionamento do equipamento;
+Componentes elétricos em geral (contatoras, relés em geral, etc.);
+Termostatos e Pressostatos;
+Válvulas de fluxo e solenoides;
+Equipamento e Insumos para análise e tratamento da água;
+7.6.2.
+A CONTRATADA será responsável pelo fornecimento dos instrumentais, necessários para manutenção preventiva de sistemas de arcondicionado,, sem ônus a Contratante tais como:
+Escadas, plataformas elevatório, etc.;
+Multímetros;
+Manifold;
+Máquinas de Solda;
+Maçaricos de oxiacetileno;
+Termômetros;
+Higrômetros;
+Bombas de Vácuo;
+Anemômetros;
+Rosqueadeiras;
+Chaves em Geral (Fenda, Philips, Allen, boca, combinada, etc.);
+Saca polia;
+EPI's e EPC's;
+Rebitadeiras;
+Chaves de fluxo;
+Válvulas de expansão;
+Rolamentos;
+Mancais;
+Acoplamentos;
+Correias;
+Chaves seletoras e seccionadoras;
+Disjuntores;
+Botões;
+7.6.3.
+
+FORNECIMENTO ESPECÍFICO DE PEÇAS
+
+7.6.3.1.
+Caso seja constatado a necessidade de peças/partes/componentes, além das que são obrigação da Contratada fornecer (itens 7.8.1 e
+7.8.2), fica a CONTRATADA responsável pelo fornecimento de partes/peças até o limite de 25% do valor global mensal do contrato, peças deverão ser
+novas de 1ª linha, não serão aceito uso de peças recondicionadas sem prévia autorização da fiscalização do Contrato. Quando houver necessidade de
+substituição de peças que ultrapassem este valor, a CONTRATADA deverá elaborar e enviar a CONTRANTE, no prazo máximo de 05 (cinco) dias úteis, o
+relatório técnico contendo a relação e especificação técnica das partes/peças que ultrapassaram o valor fixado neste item, e localização do
+equipamento;
+7.6.3.2.
+A aquisição das partes/peças que ultrapassarem o limite de 25%, serão providos pela CONTRATANTE, mediante processo administrativo
+apartado do Termo de Contrato, onde a mão de obra para substituição será de responsabilidade da CONTRATADA;
+7.6.3.3.
+Estão inclusos neste contrato a mão de obra para a aplicação de qualquer peça, parte ou componente, independente do fornecimento
+pela Contratada ou Contratante;
+7.7.
+
+INSTALAÇÃO E DESINSTALAÇÃO DE EQUIPAMENTOS
+
+7.7.1.
+A CONTRATADA deverá efetuar o remanejamento, quando solicitado pela CONTRATANTE, de equipamentos realizando a desinstalação,
+e reinstalação em outro local, bem como a desmontagem e montagem das partes para a devida higienização/limpeza;
+7.7.2.
+Estão inclusos neste Termo de Contrato a Mão de Obra para instalação de equipamentos que forem adquiridos futuramente pela
+CONTRATANTE, sendo estes incorporados futuramente via Aditamento, dentro dos limites legais previstos;
+7.7.2.1.
+Os materiais necessários para a instalação de novos equipamentos serão fornecidos pela CONTRATANTE, onde a CONTRATADA deverá
+efetuar o levantamento do material necessário e enviar a CONTRATANTE para tal;
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=procedi…
+
+9/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+8.
+
+MODELO DE GESTÃO DO CONTRATO
+
+8.1.
+
+Rotinas de fiscalização contratual
+
+8.1.1.
+O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as normas da Lei vigente, e cada parte
+responderá pelas consequências de sua inexecução total ou parcial.
+8.1.2.
+Em caso de impedimento, ordem de paralisação ou suspensão do contrato, o cronograma de execução será prorrogado
+automaticamente pelo tempo correspondente, anotadas tais circunstâncias mediante simples apostila.
+8.1.3.
+
+A execução do contrato será acompanhada e fiscalizada pelo(s) fiscal(is) do contrato;
+
+8.1.4.
+O fiscal do contrato anotará em registro próprio todas as ocorrências relacionadas à execução do contrato, determinando o que for
+necessário para a regularização das faltas ou dos defeitos observados.
+8.1.5.
+O fiscal do contrato informará a seus superiores, em tempo hábil para a adoção das medidas convenientes, a situação que demandar
+decisão ou providência que ultrapasse sua competência.
+8.1.6.
+
+Chamados fora do Horário comercial não haverá remuneração adicional;
+
+8.1.7.
+
+Para os itens das linhas 182 a 186, da tabela de precificação, correspondem ao Item 03 " Manutenção Prevetiva e Corretiva em
+
+Equipamentos tipo Chiller e seus periféricos", devendo os valores estarem contemplados no custo de tal item;
+
+8.1.8.
+Para os itens das linhas 187 e 188, da tabela de precificação, correspondem a todos os itens, devendo os valores estarem contemplados e
+diluídos entre todos eles;
+8.1.8.1.
+Os valores das linhas 182 a 188 da tabela de precificação são apenas demonstrativos, já estão contemplados nos itens indicados nos
+itens 8.1.7 a 8.1.9 e não integram a soma do Valor Global Mensal, que corresponde ao somatório das linhas 1 a 181;
+8.1.9.
+Para serviços excepcionais/extraordinários, sua execução somente poderá ocorrer, mediante autorização expressa da CONTRATANTE,
+devendo a CONTRATADA apresentar:
+a) Relatório técnico detalhado do serviço a ser realizado;
+b) Orçamento para realização de tal serviço;
+8.1.9.1.
+Consideram-se serviços extraordinários ou excepcionais aqueles que extrapolam o escopo da manutenção preventiva e corretiva
+rotineira, por sua natureza imprevisível, complexidade técnica ou necessidade de intervenção estrutural;
+8.2.
+
+Medições
+
+8.2.1.
+As medições serão realizadas mensalmente, através de emissão de atestado pelo Departamento de Engenharia e Manutenção,
+podendo ser os serviços avaliados A CONTENTO ou NÃO A CONTENTO;
+8.2.2.
+· Avaliação “A CONTENTO”: Deve ser apontada quando os serviços realizados estiverem satisfatórios e atendendo ao descrito neste
+Termo de Referência;
+8.2.3.
+· Avaliação “NÃO A CONTENTO”: Deve ser apontada quando os serviços realizados não estiverem satisfatórios, não atender ao descrito
+neste Termo de Referência e as cláusulas contratuais;
+8.2.4.
+Nota: Na condição de “NÃO A CONTENTO”, o Departamento de Engenharia e Manutenção, ou quem ela designar, deverá apontar em
+sua medição mensal as situações e/ou serviços realizados pela CONTRATADA insatisfatoriamente, ou em desacordo com este Termo de Referência
+identificando se é pertinente à manutenção corretiva ou preventiva para ser deduzido do valor a ser pago pela prestação dos serviços, cujo valor
+correspondente a manutenção preventiva/corretiva, conforme seu(s) referido(s) valor(es) unitário(s) citado(s) na tabela de custos apresentada pela
+CONTRATADA.
+8.2.5.
+Fica compreendido que enquadrada nas condições anteriores, serão deduzidos os respectivos valores, bem como enquadramento de
+multas conforme cláusulas contratuais.
+8.3.
+
+Fiscalização
+
+8.3.1.
+A CONTRATANTE indica como responsável técnico pela fiscalização dos serviços o Departamento de Engenharia e Manutenção ou a
+quem ela designar para manter todos os contratos com a CONTRATADA, determinando as providências que se fizerem necessárias, podendo ainda,
+rejeitar os serviços se não estiverem de acordo com as especificações constantes deste instrumento de ajuste e também do Edital e do CONTRATO,
+que o integram;
+8.3.2.
+Os funcionários da CONTRATADA deverão sujeitar-se às determinações do Departamento de Engenharia e Manutenção do HSPM,
+referentes aos serviços objetivados, as quais serão transmitidas pelo responsável pela fiscalização;
+8.3.3.
+Quando for observada divergência entre o solicitado e o executado, fica assegurado a CONTRATANTE o direito de suspender os
+serviços, sem prejuízo das penalidades a que ficar sujeita a CONTRATADA e sem que tenha direito a indenização, ficando, a CONTRATADA, obrigada a
+executar os serviços de acordo com a orientação da CONTRATANTE e desde que, de acordo com o presente Termo de Contrato;
+8.4.
+
+Da Liquidação
+
+8.4.1.
+Para fins de liquidação, o setor competente verificará se a nota fiscal ou instrumento de cobrança equivalente apresentado expressa os
+elementos necessários e essenciais do documento, tais como:
+a) Data da emissão;
+b) Os dados do contrato e do órgão contratante;
+c) Descrição do objeto
+d) Valor unitário e total, conforme consta no Termo de Contrato e/ou da Nota de Empenho;
+e) Eventual destaque do valor de retenções tributárias cabíveis.
+f) Número do processo, número da Nota de Empenho, número do Termo de Contrato;
+g) Relação atualizada dos empregados vinculados à execução do contrato, no mês anterior ao mês da prestação do serviço que se refere
+o pedido de pagamento;
+
+h) Folha de frequência dos empregados vinculados à execução do contrato, no mês anterior ao mês da prestação do serviço que se
+refere o pedido de pagamento;
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+10/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+i) Folha de pagamento dos empregados vinculados à execução do contrato, do mês anterior ao mês da prestação do serviço que se
+refere o pedido de pagamento;
+
+j) Guia do FGTS Digital - GFD com seu respectivo comprovante de pagamento, correspondente ao mês anterior ao mês da prestação do
+serviço a que se refere o pedido de pagamento;
+
+k) Relatório de conferência “Detalhe da guia emitida” do FGTS Digital, com a relação de empegados correspondentes a GFD
+apresentada, do mês anterior ao mês da prestação do serviço a que se refere o pedido de pagamento;
+
+l) Protocolo da DCTF WEB que demonstre os valores a recolher da Contribuição Previdenciária correspondente ao mês anterior ao mês
+da prestação do serviço a que se refere o pedido de pagamento
+
+m) DARF gerado na DCTF WEB, com seu respectivo comprovante de pagamento, referente à contribuição previdenciária (INSS)
+correspondente ao mês anterior ao mês da prestação do serviço a que se refere o pedido de pagamento;
+
+n) Ccomprovante de pagamento de salários, adicionais, horas extras, repouso semanal remunerado e décimo terceiro salário, relativos ao
+mês anterior ao mês da prestação do serviço a que se refere o pedido de pagamento;
+
+o) Comprovante do pagamento de vale transporte e vale alimentação nos termos da convenção coletiva, relativos ao mês anterior ao mês
+da prestação do serviço a que se refere o pedido de pagamento;
+
+p) Recibo de concessão e pagamento de férias e do respectivo adicional, quando houver, ocorridos no mês anterior ao mês da prestação
+do serviço a que se refere o pedido de pagamento;
+
+q) Comprovante de que todos os empregados vinculados ao contrato recebem seus pagamentos em agência bancária localizada no
+Município ou na região Metropolitana onde serão prestados os serviços;
+
+8.4.2.
+Havendo erro na apresentação da nota fiscal ou instrumento de cobrança equivalente, ou circunstância que impeça a liquidação da
+despesa, esta ficará sobrestada até que o contratado providencie as medidas saneadoras, reiniciando-se o prazo após a comprovação da regularização
+da situação, sem ônus ao contratante;
+8.4.3.
+A liquidação se dará de forma mensal, com base nas medições dos serviços realizados sendo eles manutenções preventivas e corretivas
+(havendo ou não), no referido período. Caso hajam medições não a contento a referida parcela será deduzida do pagamento;
+8.5.
+
+Do prazo de pagamento
+
+8.5.1.
+O prazo de pagamento será de 30 (trinta) dias, contados da data do adimplemento do objeto, mediante a realização do serviço e a
+entrega dos documentos discriminados no edital e o atestado de recebimento e aprovação pela Unidade Requisitante.
+8.6.
+
+Da forma de pagamento
+
+8.6.1.
+O pagamento será efetuado exclusivamente por crédito em conta corrente no Banco do Brasil S/A, em nome do Credor, conforme
+estabelecido no Decreto nº 51.197 publicado no D.O.C. 23 de Janeiro de 2010.
+8.7.
+
+Comunicação entre as partes
+
+8.7.1.
+Caberá ao Departamento de Engenharia e Manutenção, comunicar sempre que necessário ou quando de ocorrências adversas
+pertinentes aos serviços prestados;
+8.7.2.
+
+Quaisquer comunicações entre a CONTRATADA e a CONTRATANTE poderão ser feitas comprovadamente através de telefone ou e-mail;
+
+8.8.
+
+Equipes
+
+8.8.1.
+A CONTRATADA fica responsável pela idoneidade moral e técnica dos seus funcionários, sendo de sua inteira responsabilidade todo e
+qualquer dano de ordem moral, físico e/ou material provocado por seus funcionários, ao patrimônio deste Hospital e a terceiros, devendo responder
+civil e/ou criminalmente por eles;
+8.8.2.
+A CONTRATADA deverá substituir imediatamente, quando solicitado pela CONTRATANTE, qualquer empregado que, a critério desta,
+venha demonstrar conduta nociva, incapacidade técnica ou mantiver atitude hostil para com os prepostos da CONTRATANTE, sendo necessária
+declaração por escrito dos motivos da solicitação;
+8.9.
+
+Uniforme/EPI
+
+8.9.1.
+Todos os funcionários da CONTRATADA em serviço no HSPM deverão, obrigatoriamente, utilizar uniforme apropriado, bem como
+utilizar crachá de identificação com foto e função, em local de fácil visualização;
+8.9.2.
+A empresa CONTRATADA deverá fornecer aos seus profissionais em serviço de manutenção no HSPM todo equipamento de proteção
+individual necessário e exigir seu uso, conforme NR6, inclusive para a limpeza e higiene local;
+8.9.3.
+Quando do início do contrato de prestação de serviço a CONTRATADA deverá apresentar-se ao Serviço de Medicina e Segurança do
+Trabalho do HSPM para as devidas orientações pertinentes;
+8.9.4.
+Quando da realização da manutenção preventiva ou corretiva, o técnico da CONTRATADA deverá comparecer ao Departamento de
+Engenharia e Manutenção, anotando em livro próprio, nome e os horários de chegada e saída;
+9.
+
+ESTIMATIVA DE PREÇO
+
+9.1.
+O custo estimado será obtido através de pesquisa de preço elaborada pelo Serviço Técnico de Compras, que constará do processo
+administrativo.
+10.
+
+ADEQUAÇÃO ORÇAMENTÁRIA
+
+10.1.
+Os recursos orçamentários, destinados à cobertura das despesas decorrentes da contratação, constarão da reserva orçamentária, que
+será juntada ao processo administrativo.
+11.
+
+DAS PENALIDADES
+
+11.1.
+
+O descumprimento do contrato ensejará a aplicação das penalidades previstas nesta cláusula.
+
+11.2.
+Multa 1% (um por cento) sobre o valor do contrato, por dia de atraso injustificado no início da prestação dos serviços, até o máximo de
+15% (quinze por cento).
+11.2.1.
+No caso de atraso injustificado por período superior a 15 (quinze) dias, poderá ser promovida, a critério exclusivo da CONTRATANTE, a
+rescisão contratual, por culpa da contratada, aplicando-se a multa prevista na cláusula
+11.3.
+Multa pela execução do objeto em desacordo com as especificações técnicas: até 10% (dez por cento) sobre o valor do objeto
+executado incorretamente, a ser fixada nos termos da cláusula 11.9, sem prejuízo da obrigação de refazimento.
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proced…
+
+11/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+11.3.1.
+Na hipótese desta cláusula 11.3, poderá, ainda, ser proposta pelo gestor ou fiscal do contrato, de maneira fundamentada, a aplicação
+da pena de ADVERTÊNCIA em vez da multa, quando não se justificar a imposição de penalidade pecuniária.
+11.4.
+
+Multa por inexecução parcial do contrato: 20% (vinte por cento), sobre o valor da parcela não executada.
+
+11.5.
+
+Multa por inexecução total do contrato: 20% (vinte por cento) sobre o valor total do contrato.
+
+11.5.1.
+
+Na mesma multa incorrerá a CONTRATADA quando, por qualquer outra razão, der causa à rescisão do contrato pela CONTRATANTE.
+
+11.6.
+
+Multa por violação à cláusula 10ª (LGPD): até 20% (vinte por cento) do valor do contrato, a ser fixada nos termos da cláusula 11.11.
+
+11.7.
+Multa por descumprimento de quaisquer das obrigações decorrentes deste ajuste, não capitulada em cláusula específica: 2% (dois por
+cento) do valor total do contrato, podendo ser reduzida pela metade por manifestação da fiscalização ou da gestão do contrato quando demonstrada
+a baixa lesividade do descumprimento, observados os critérios da cláusula 11.9.
+11.7.1.
+Na hipótese desta cláusula 11.7, poderá, ainda, ser proposta pelo gestor ou fiscal do contrato, de maneira fundamentada, a aplicação
+da pena de ADVERTÊNCIA em vez da multa, quando não se justificar a imposição de penalidade pecuniária.
+11.8.
+
+Nas hipóteses das cláusulas 11.4, 11.5 e 11.6, ficará a critério da Administração a aplicação concomitante, em decisão fundamentada:
+a) da pena de impedimento de licitar e contratar pelo prazo de até 3 (três) anos com a Administração, observado o disposto no art.
+156, § 4º, da Lei Federal nº 14.133/2021.
+b) da pena de inidoneidade por até 6 (seis) anos, observado o disposto no art. 156, § 5º, da Lei Federal nº 14.133/2021.
+
+11.9.
+Na aplicação das sanções serão considerados a natureza e a gravidade da infração cometida, as peculiaridades do caso concreto, as
+circunstâncias agravantes ou atenuantes, os danos que dela provierem para a Administração Pública e a implantação ou o aperfeiçoamento de
+programa de integridade, conforme normas e orientações dos órgãos de controle.
+11.10.
+
+As sanções são independentes e a aplicação da penalidade de multa não exclui a aplicação concomitante das demais penalidades.
+
+11.11.
+
+O prazo para pagamento das multas será de 30 dias a partir da intimação da CONTRATADA.
+
+11.11.1.
+
+A multa será devida após a aplicação da penalidade tornar-se definitiva, esgotados eventuais recursos interpostos pela CONTRATADA.
+
+11.11.2.
+
+O valor das multas poderá ser descontado das faturas devidas à CONTRATADA.
+
+11.11.3.
+Esgotados os meios administrativos para cobrança do valor devido pela CONTRATADA à CONTRATANTE, este será encaminhado para
+inscrição em dívida ativa.
+11.12.
+Para a dispensa da aplicação de penalidade é imprescindível expressa manifestação da Unidade Requisitante, esclarecendo os fatos ou
+problemas que motivaram o inadimplemento, ou, na hipótese de caso fortuito ou força maior, que a CONTRATADA comprove a ocorrência do evento
+que a impediu de cumprir a obrigação, não bastando, em qualquer dos casos, a mera alegação da inexistência de prejuízo ao andamento dos serviços
+ou ao erário, conforme previsto no art. 146 do Decreto nº 62.100/2022.
+11.13.
+A CONTRATANTE, por conveniência e oportunidade, poderá converter a multa pecuniária, não superior a R$ 50,00 (cinqüenta) reais, em
+advertência, observados os critérios da cláusula 11.9.
+11.14.
+
+O procedimento para aplicação de penalidade observará o disposto nos artigos 145 a 148 do Decreto Municipal nº 62.100/2022.
+
+11.15.
+Das decisões de aplicação de penalidade, caberá recurso, nos termos dos artigos 166 e 167 da Lei Federal nº 14.133/2021, observados
+os prazos neles fixados.
+12.
+
+CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+
+12.1.
+O fornecedor será selecionado por meio da realização de procedimento de DISPENÇA DE LICITAÇÃO, sob a forma ELETRÔNICA, com
+adoção do critério de julgamento pelo MENOR VALOR GLOBAL.
+12.2.
+
+Para fins de Habilitação Técnica, a empresa deverá apresentar:
+
+12.2.1.
+Registro no conselho profissional: Certidão de Registro de Pessoa Jurídica, atualizada, expedida pelo CREA ou outro conselho
+profissional competente, na qual constem os responsáveis técnicos da licitante (art. 67, V, da Lei Federal nº 14.133/2021).
+12.2.2.
+Parcela de maior relevância: para fins dos itens 12.2.3 e 12.2.4, considera-se parcela de maior relevância técnica e de valor significativo
+a manutenção preventiva e corretiva de sistema de água gelada com chiller e seus periféricos (compressores, bombas e válvulas).
+12.2.2.1.
+A parcela foi assim definida por compreender os equipamentos de maior complexidade. A parcela representa 27,08% do valor total
+estimado da contratação, acima do mínimo de 4% previsto no art. 67, § 1º, da Lei Federal nº 14.133/2021.
+12.2.3.
+Capacidade técnico-profissional: indicação de profissional de nível superior, Engenheiro Mecânico ou outro profissional legalmente
+habilitado com atribuição para manutenção de sistemas de climatização, devidamente registrado no conselho profissional competente. O profissional
+deve ser detentor de atestado de responsabilidade técnica, acompanhado da respectiva Certidão de Acervo Técnico (CAT) ou documento equivalente,
+que comprove a execução da parcela de maior relevância definida no item 12.2.2 (art. 67, I, da Lei Federal nº 14.133/2021).
+12.2.3.1.
+O profissional indicado no item 12.2.3 deverá ser o responsável técnico pela execução dos serviços, com emissão da respectiva ART e
+assinatura dos documentos técnicos previstos neste Termo, não sendo exigida sua atuação direta na execução das atividades, que poderão ser
+realizadas pela equipe técnica da CONTRATADA. Admite-se sua substituição por profissional de experiência equivalente ou superior, mediante
+aprovação prévia da CONTRATANTE (art. 67, § 6º, da Lei Federal nº 14.133/2021);
+12.2.4.
+Capacidade técnico-operacional: atestado(s) fornecido(s) por pessoa jurídica de direito público ou privado, em que conste a licitante
+como contratada, que demonstre(m) a execução de serviços similares à parcela de maior relevância definida no item 11.2.2, de complexidade
+tecnológica e operacional equivalente ou superior (art. 67, II, da Lei Federal nº 14.133/2021).
+12.2.4.1.
+Será admitida a apresentação de mais de um atestado. Não serão exigidos quantitativos mínimos, prazo mínimo de execução, época ou
+local específico dos serviços.
+12.2.5.
+As certidões e os atestados deverão ser cópia fiel dos originais. Em caso de dúvida, poderá ser requisitada a via original ou realizada
+diligência junto ao emitente;
+12.2.6.
+Declaração de que a licitante tomou conhecimento de todas as informações e das condições locais para o cumprimento das obrigações
+objeto da licitação, conforme modelo anexo a este Termo de Referência, facultada a vistoria prévia nos termos do item 4.7 deste Termo (art. 67, VI, e
+art. 63, §§ 2º e 3º, da Lei Federal nº 14.133/2021).
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+12/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+Lucas Serra Ribeiro
+Diretor(a) de Divisão Técnica
+Em 17/12/2026, às 15:01.
+
+A autenticidade deste documento pode ser conferida no site http://processos.prefeitura.sp.gov.br, informando o código verificador 171164832 e o código CRC
+CFA72DCD.
+
+ANEXO - LOCALIZAÇÃO DOS EQUIPAMENTOS
+Item
+
+Equipamento
+
+Marca
+
+Capacidade
+Térmica
+(BTU)
+
+Gás refrigerante
+
+Patrimônio
+HSPM
+
+Local
+
+1
+
+ACJ
+
+ELGIN
+
+8.000
+
+R-22
+
+39214
+
+Psiquiatria - 3° pavimento
+
+2
+
+ACJ
+
+ELGIN
+
+8.000
+
+R-22
+
+39209
+
+Psiquiatria - 3° pavimento
+
+3
+
+ACJ
+
+ELGIN
+
+8.000
+
+R-22
+
+39211
+
+Psiquiatria - 3° pavimento
+
+4
+
+ACJ
+
+ELGIN
+
+8.000
+
+R-22
+
+39210
+
+Psiquiatria - 3° pavimento
+
+5
+
+ACJ
+
+ELGIN
+
+8.000
+
+R-22
+
+39208
+
+Psiquiatria - 3° pavimento
+
+6
+
+ACJ
+
+ELGIN
+
+8.000
+
+R-22
+
+39204
+
+Psiquiatria - 3° pavimento
+
+7
+
+ACJ
+
+ELGIN
+
+9.000
+
+R-22
+
+39205
+
+Psiquiatria - 3° pavimento
+
+8
+
+ACJ
+
+ELGIN
+
+9.000
+
+R-22
+
+39207
+
+Psiquiatria - 3° pavimento
+
+9
+
+ACJ
+
+ELGIN
+
+9.000
+
+R-22
+
+39206
+
+Psiquiatria - 3° pavimento
+
+10
+
+ACJ
+
+ELGIN
+
+9.000
+
+R-22
+
+39215
+
+Psiquiatria - 3° pavimento
+
+11
+
+ACJ
+
+ELGIN
+
+9.000
+
+R-22
+
+39216
+
+Psiquiatria - 3° pavimento
+
+12
+
+ACJ
+
+CARRIER
+
+9.000
+
+R-22
+
+-
+
+Psiquiatria - 3° pavimento
+
+13
+
+PISO TETO
+
+ELGIN
+
+30.000
+
+R-22
+
+-
+
+Departamento de Engenharia
+e Manutenção - Térreo
+
+14
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+-
+
+Departamento de Engenharia
+e Manutenção - Térreo
+
+15
+
+SPLIT
+
+BRITANIA
+
+12.000
+
+R-410a
+
+-
+
+Classificação de Risco 01 - PS Térreo
+
+16
+
+SPLIT
+
+BRITANIA
+
+12.000
+
+R-410a
+
+-
+
+Classificação de Risco 02 - PS Térreo
+
+17
+
+SPLIT
+
+PHILCO
+
+30.000
+
+R-32
+
+-
+
+Sala de Medicação - PS Térreo
+
+18
+
+SPLIT
+
+CONSUL
+
+22.000
+
+R-410a
+
+-
+
+Sala de Emergência - PS Térreo
+
+19
+
+SPLIT
+
+CONSUL
+
+22.000
+
+R-410a
+
+-
+
+Sala de Emergência - PS Térreo
+
+20
+
+SPLIT
+
+FUJITSU
+
+22.000
+
+R-410a
+
+-
+
+Ortopedia - PS - Térreo
+
+21
+
+SPLIT
+
+CARRIER
+
+12.000
+
+R-410a
+
+-
+
+Sala de Eletrocardiograma - PS
+- Térreo
+
+22
+
+SPLIT
+
+LG
+
+12.000
+
+R-410a
+
+-
+
+Sala de Descanso Médico - PS Térreo
+
+23
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49249
+
+Sala de Coleta - PS - Térreo
+
+24
+
+PISO TETO
+
+CARRIER
+
+30.000
+
+R-22
+
+-
+
+Internação e Matrícula Térreo
+
+25
+
+PISO TETO
+
+CARRIER
+
+30.000
+
+R-22
+
+-
+
+Internação e Matrícula Térreo
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+13/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+26
+
+PISO TETO
+
+ELGIN
+
+4TR
+
+R-410a
+
+-
+
+Internação e Matrícula Térreo
+
+27
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+-
+
+Internação e Matrícula Térreo
+
+28
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+39979
+
+Informática - Térreo
+
+29
+
+ACJ
+
+SILENTIA
+
+30.000
+
+R-22
+
+46748
+
+Informática - Térreo
+
+30
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47426
+
+Informática - Térreo
+
+31
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47426
+
+Informática - Térreo
+
+32
+
+SPLIT
+
+LG
+
+12.000
+
+R-410a
+
+45450
+
+Informática - Térreo
+
+33
+
+ACJ
+
+CARRIER
+
+30.000
+
+R-22
+
+-
+
+Informática - Térreo
+
+34
+
+SPLIT
+
+SPRINGER
+
+12.000
+
+R-410a
+
+-
+
+Farmácia - Térreo
+
+35
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+46683
+
+Farmácia - Térreo
+
+36
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47468
+
+Farmácia - Térreo
+
+37
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47476
+
+Farmácia - Térreo
+
+38
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47479
+
+Farmácia - Térreo
+
+39
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47477
+
+Farmácia - Térreo
+
+40
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47475
+
+Farmácia - Térreo
+
+41
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47474
+
+Farmácia - Térreo
+
+42
+
+CÂMARA
+MORTUÁRIA
+
+-
+
+-
+
+R-22
+
+-
+
+Corredor Anatomia Patológica
+- Térreo
+
+43
+
+CÂMARA
+MORTUÁRIA
+
+-
+
+-
+
+R-22
+
+-
+
+Corredor Anatomia Patológica
+- Térreo
+
+44
+
+CORTINA DE
+VENTO
+
+Tataline
+
+-
+
+-
+
+-
+
+Lactário - Térreo
+
+45
+
+SPLIT
+
+Comfee
+
+22.000
+
+R-410a
+
+-
+
+Lactário - Térreo
+
+46
+
+SPLIT
+
+Comfee
+
+22.000
+
+R-410a
+
+-
+
+Lactário - Térreo
+
+47
+
+SPLIT
+
+Comfee
+
+22.000
+
+R-410a
+
+-
+
+Lactário - Térreo
+
+48
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47430
+
+Eletrocardiograma - 2°
+Pavimento
+
+49
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47431
+
+Eletrocardiograma - 2°
+Pavimento
+
+50
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Secretaria Cardiologia - 2°
+Pavimento
+
+51
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 01 2° Pavimento
+
+52
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 02 2° Pavimento
+
+53
+
+SPLIT
+
+LG
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 03 2° Pavimento
+
+54
+
+SPLIT
+
+ELETROLUX
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 04 2° Pavimento
+
+55
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 05 2° Pavimento
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+14/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+56
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 10 2° Pavimento
+
+57
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Cardiologia - Consultorio 11 2° Pavimento
+
+58
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Gastro - Consultorio 08 - 2°
+Pavimento
+
+59
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Consulta Eletroneuromiografia
+- 2° Pavimento
+
+60
+
+ACJ
+
+LG
+
+9.000
+
+R-22
+
+-
+
+Sala 35 - 2° Pavimento
+
+61
+
+SPLIT
+
+ELGIN
+
+12.000
+
+R-22
+
+43817
+
+Rouparia - 2° Pavimento
+
+62
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-22
+
+43816
+
+Rouparia - 2° Pavimento
+
+63
+
+SPLIT
+
+ELGIN
+
+30.000
+
+R-22
+
+43818
+
+Rouparia - 2° Pavimento
+
+64
+
+SPLIT
+
+AGRATTO
+
+18.000
+
+R-410a
+
+-
+
+SND - 2° Pavimento
+
+65
+
+SPLIT
+
+AGRATTO
+
+18.000
+
+R-410a
+
+-
+
+SND - 2° Pavimento
+
+66
+
+SPLIT
+
+AGRATTO
+
+18.000
+
+R-410a
+
+-
+
+SND - 2° Pavimento
+
+67
+
+SPLIT
+
+AGRATTO
+
+18.000
+
+R-410a
+
+-
+
+SND - 2° Pavimento
+
+68
+
+SPLIT
+
+AGRATTO
+
+18.000
+
+R-410a
+
+-
+
+SND - 2° Pavimento
+
+69
+
+SPLIT
+
+HITACHI
+
+12.000
+
+R-22
+
+-
+
+Sala de Reunião Geriatria - 2°
+Pavimento
+
+70
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47467
+
+Enfermaria 4 - PS - 2°
+Pavimento
+
+71
+
+SPLIT
+
+-
+
+9.000
+
+R-410a
+
+-
+
+Fonoaudiometria - 3°
+Pavimento
+
+72
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47432
+
+Raio-X - Odontologia - 3°
+Pavimento
+
+73
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47428
+
+Bucomaxilo - 3° Pavimento
+
+74
+
+SPLIT
+
+York
+
+22.000
+
+R-410a
+
+43815
+
+Bucomaxilo - 3° Pavimento
+
+75
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Gerência Técnica de
+Internação - 3° Pavimento
+
+76
+
+ACJ
+
+CARRIER
+
+30.000
+
+R-22
+
+46751
+
+Telefonia - 3° Pavimento
+
+77
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+78
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+79
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+80
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+81
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+82
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+83
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+84
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+85
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+15/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+86
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+87
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+88
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+89
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+90
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+91
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+92
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+93
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+94
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+95
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+96
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+97
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+98
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+99
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+100
+
+Fancolete
+
+TRANE
+
+-
+
+-
+
+-
+
+Consultórios - Centro
+Diagnóstico - 3° Pavimento
+
+101
+
+ACJ
+
+CARRIER
+
+30.000
+
+R-22
+
+-
+
+Consultório 21 - 3° Pavimento
+
+102
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Consultório 20 - 3° Pavimento
+
+103
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Consultório 19 - 3° Pavimento
+
+104
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Consultório 18 - 3° Pavimento
+
+105
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiros Colonoscopia - 3°
+Pavimento
+
+106
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiros Colonoscopia - 3°
+Pavimento
+
+107
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro sala de Observação 3° Pavimento
+
+108
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro de Funcionários - 3°
+Pavimento
+
+109
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro de Funcionários - 3°
+Pavimento
+
+110
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro - 3° Pavimento
+
+111
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro - 3° Pavimento
+
+112
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro Deficiente - 3°
+Pavimento
+
+113
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro Deficiente - 3°
+Pavimento
+
+114
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro Hemodinâmica - 3°
+Pavimento
+
+115
+
+EXAUSTOR
+
+MULTIVAC
+
+-
+
+-
+
+-
+
+Banheiro Hemodinâmica - 3°
+Pavimento
+
+116
+
+PISO TETO
+
+CARRIER
+
+30.000
+
+R-22
+
+-
+
+Pós Consulta - 3° Pavimento
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+16/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+117
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49257
+
+Fisioterapia - 3° Pavimento
+
+118
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49256
+
+Fisioterapia - 3° Pavimento
+
+119
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49255
+
+Fisioterapia - 3° Pavimento
+
+120
+
+SPLIT
+
+SAMSUMG
+
+22.000
+
+R-410a
+
+47967
+
+Espaço da Mulher - Ultrassom
+- 4° Pavimento
+
+121
+
+ACJ
+
+LG
+
+12.000
+
+R-22
+
+47434
+
+Sala de Reunião - 4°
+Pavimento
+
+122
+
+ACJ
+
+LG
+
+12.000
+
+R-22
+
+47433
+
+Sala de Reunião - 4°
+Pavimento
+
+123
+
+ACJ
+
+LG
+
+18.000
+
+R-22
+
+39581
+
+Sala de Curativos - 4°
+Pavimento
+
+124
+
+PISO TETO
+
+ELGIN
+
+30.000
+
+R-22
+
+46687
+
+Coleta de Sangue - 4°
+Pavimento
+
+125
+
+PISO TETO
+
+ELGIN
+
+30.000
+
+R-22
+
+46686
+
+Coleta de Sangue - 4°
+Pavimento
+
+126
+
+PISO TETO
+
+ELGIN
+
+30.000
+
+R-22
+
+46689
+
+Coleta de Sangue - 4°
+Pavimento
+
+127
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+-
+
+Coleta de Sangue - 4°
+Pavimento
+
+128
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+-
+
+Coleta de Sangue - 4°
+Pavimento
+
+129
+
+SPLIT
+
+PHILCO
+
+30.000
+
+R-32
+
+-
+
+Sala de Infusão - Oncologia - 4°
+Pavimento
+
+130
+
+SPLIT
+
+PHILCO
+
+30.000
+
+R-32
+
+-
+
+Sala de Infusão - Oncologia - 4°
+Pavimento
+
+131
+
+ACJ
+
+CARRIER
+
+30.000
+
+R-22
+
+-
+
+Sala 17 - Endocrinologia - 5°
+Pavimento
+
+132
+
+ACJ
+
+SPRINGER
+
+30.000
+
+R-22
+
+47330
+
+Consultório - 5° Pavimento
+
+133
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+-
+
+Consultório - 5° Pavimento
+
+134
+
+SPLIT
+
+SPRINGER
+
+7.000
+
+R-22
+
+43679
+
+Consultório - 5° Pavimento
+
+135
+
+SPLIT
+
+SPRINGER
+
+22.000
+
+R-410a
+
+47429
+
+Sala de Reunião - 5°
+Pavimento
+
+136
+
+ACJ
+
+SPRINGER
+
+30.000
+
+R-22
+
+-
+
+Sala de Cirurgia (C. Plástica) 5° Pavimento
+
+137
+
+ACJ
+
+SPRINGER
+
+9.000
+
+R-22
+
+-
+
+Consultório P.P.I.A. - 5°
+Pavimento
+
+138
+
+ACJ
+
+SPRINGER
+
+30.000
+
+R-22
+
+-
+
+Consultório Curativos - 5°
+Pavimento
+
+139
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49251
+
+Laboratório - Urinálise - 5°
+Pavimento
+
+140
+
+SPLIT
+
+CARRIER
+
+22.000
+
+R-410a
+
+47800
+
+Laboratório - Urinálise - 5°
+Pavimento
+
+141
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49250
+
+Laboratório - Análise - 5°
+Pavimento
+
+142
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+49252
+
+Laboratório - Microbactéria 5° Pavimento
+
+143
+
+SPLIT
+
+PHILCO
+
+18.000
+
+R-410a
+
+50408
+
+Laboratório - Análise - 5°
+Pavimento
+
+144
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Laboratório - Análise - 5°
+Pavimento
+
+145
+
+SPLIT
+
+DUAL
+
+30.000
+
+R-410a
+
+-
+
+Laboratório - Hematologia - 5°
+Pavimento
+
+146
+
+SPLIT
+
+SPRINGER
+
+18.000
+
+R-410a
+
+47299
+
+Laboratório - Triagem - 5°
+Pavimento
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+17/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+147
+
+ACJ
+
+SPRINGER
+
+30.000
+
+R-22
+
+46741
+
+Hemodiálise - 5° Pavimento
+
+148
+
+ACJ
+
+SPRINGER
+
+30.000
+
+R-22
+
+36955
+
+Oftalmologia - Sala 34 - 6°
+Pavimento
+
+149
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-22
+
+47415
+
+Oftalmologia - Sala 31 - 6°
+Pavimento
+
+150
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Coordenação - 6° Pavimento
+
+151
+
+ACJ
+
+SPRINGER
+
+30.000
+
+R-22
+
+-
+
+ORL - Sala 38 - 6° Pavimento
+
+152
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+ORL - Sala 39 - 6° Pavimento
+
+153
+
+SPLIT
+
+SPRINGER
+
+12.000
+
+R-22
+
+47331
+
+Gastrologia - Sala 03
+
+154
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Centro Cirúrgico - Anatomia
+Patológica - 7° Pavimento
+
+155
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47422
+
+Centro Cirúrgico - RPA - 7°
+Pavimento
+
+156
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47403
+
+Centro Cirúrgico - RPA - 7°
+Pavimento
+
+157
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47421
+
+Centro Cirúrgico - Sala 01 - 7°
+Pavimento
+
+158
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47422
+
+Centro Cirúrgico - Sala 02 - 7°
+Pavimento
+
+159
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47472
+
+Centro Cirúrgico - Sala 03 - 7°
+Pavimento
+
+160
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+47427
+
+Centro Cirúrgico - Sala 04 - 7°
+Pavimento
+
+161
+
+SPLIT
+
+TCL
+
+18.000
+
+R-410a
+
+49254
+
+Centro Cirúrgico - Sala 06 - 7°
+Pavimento
+
+162
+
+SPLIT
+
+TCL
+
+22.000
+
+R-410a
+
+-
+
+Centro Cirúrgico - Sala 08 - 7°
+Pavimento
+
+163
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+-
+
+Centro Cirúrgico - Sala 09 - 7°
+Pavimento
+
+164
+
+SPLIT
+
+ELGIN
+
+22.000
+
+R-410a
+
+-
+
+Centro Cirúrgico - Sala 10 - 7°
+Pavimento
+
+165
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47470
+
+CME - 7° Pavimento
+
+166
+
+SPLIT
+
+FUJITSU
+
+18.000
+
+R-410a
+
+-
+
+CME - 7° Pavimento
+
+167
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+42022
+
+CME - 7° Pavimento
+
+168
+
+CORTINA DE
+VENTO
+
+COMECO
+
+-
+
+-
+
+46683
+
+CME - 7° Pavimento
+
+169
+
+ACJ
+
+CARRIER
+
+-
+
+R-22
+
+-
+
+Obstetrícia - Sala USG - 8°
+Pavimento
+
+170
+
+SPLIT
+
+ELGIN
+
+-
+
+R-410a
+
+47424
+
+Obstetrícia - Sala de Parto - 8°
+Pavimento
+
+171
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47472
+
+UTI - Neonatal - 8° Pavimento
+
+172
+
+SPLIT
+
+AGRATTO
+
+22.000
+
+R-410a
+
+47478
+
+UTI - Neonatal - 8° Pavimento
+
+173
+
+PISO TETO
+
+ELGIN
+
+30.000
+
+R-410a
+
+46690
+
+UTI -Pediatrica - 8° Pavimento
+
+174
+
+PISO TETO
+
+ELGIN
+
+48.000
+
+R-410a
+
+-
+
+Anfiteatro - 9° Pavimento
+
+175
+
+PISO TETO
+
+ELGIN
+
+48.000
+
+R-410a
+
+-
+
+Anfiteatro - 9° Pavimento
+
+176
+
+PISO TETO
+
+TRANE
+
+30.000
+
+R-22
+
+46700
+
+Anfiteatro - 9° Pavimento
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+18/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+177
+
+ACJ
+
+LG
+
+30.000
+
+R-22
+
+-
+
+Dormitório dos Residentes - 9°
+Pavimento
+
+178
+
+SPLIT
+
+TCL
+
+28.000
+
+R-410a
+
+-
+
+Gerência de Ensino e Pesquisa
+- 10° Pavimento
+
+179
+
+SPLIT
+
+TCL
+
+28.000
+
+R-410a
+
+-
+
+Gerência de Ensino e Pesquisa
+- 10° Pavimento
+
+180
+
+SPLIT
+
+TCL
+
+28.000
+
+R-410a
+
+-
+
+Gerência de Ensino e Pesquisa
+- 10° Pavimento
+
+181
+
+Chiller
+
+TRANE
+
+-
+
+R410-a
+
+-
+
+Área Externa - 1° Pavimento
+
+182
+
+Compressor 1A
+
+Danfoss
+
+-
+
+R410-a
+
+-
+
+Área Externa - 1° Pavimento
+
+183
+
+Compressor 1B
+
+Danfoss
+
+-
+
+R410-a
+
+-
+
+Área Externa - 1° Pavimento
+
+184
+
+Bomba 01
+
+WEG
+
+-
+
+-
+
+-
+
+Área Externa - 1° Pavimento
+
+185
+
+Bomba 02
+
+WEG
+
+-
+
+-
+
+-
+
+Área Externa - 1° Pavimento
+
+ANEXO - MODELO DE PROPOSTA COMERCIAL
+
+A
+
+empresa___________________________estabelecida
+
+na____________________inscrita
+
+no
+
+CNPJ
+
+sob
+
+nº_________________________________telefone:________________________,e-mail_________________propõe fornecer à esta Administração, em estrito cumprimento ao previsto
+neste Termo de Referência em epígrafe, CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E
+
+CORRETIVA, DAS INSTALAÇÕES, DOS EQUIPAMENTOS DE REFRIGERAÇÃO/EXAUSTÃO/CLIMATIZAÇÃO E SEUS PERIFÉRICOS DO HOSPITAL DO SERVIDOR
+PÚBLICO MUNICIPAL, conforme abaixo discriminado:
+Grupo
+
+1
+
+Item
+
+Descrição
+
+Qtd.
+
+Valor Unit. Mensal Preventiva
+
+Valor Unit. Corretiva Mensal
+
+Valor Mensal Total
+
+1
+
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo ACJ e seus periféricos
+
+40
+
+R$ -
+
+R$ -
+
+R$ -
+
+2
+
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo Split /Piso Teto e seus
+periféricos
+
+95
+
+R$ -
+
+R$ -
+
+R$ -
+
+3
+
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo Chiller e seus periféricos
+
+1
+
+R$ -
+
+R$ -
+
+R$ -
+
+4
+
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo Fancolete e seus periféricos
+
+24
+
+R$ -
+
+R$ -
+
+R$ -
+
+11
+
+R$ -
+
+R$ -
+
+R$ -
+
+8
+
+R$ -
+
+R$ -
+
+R$ -
+
+2
+
+R$ -
+
+R$ -
+
+R$ -
+
+Valor Total Mensal
+
+R$ -
+
+Valor Total 180 dias
+
+R$ -
+
+5
+
+6
+
+7
+
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo Exaustor (Ventokit) e seus
+periféricos
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo Cortina de Vento e seus
+periféricos
+Manutenção Prevetiva e Corretiva em
+Equipamentos tipo Câmara Mortuária e seus
+periféricos
+
+Informamos que nesta proposta estão computados todos os custos (diretos e indiretos) inerentes a execução de todos os serviços exigidos no Termo de Referência, não cabendo
+posteriormente ao certame onerar essa administração com custos para o cumprimento dessas obrigações.
+A validade desta proposta é de 90 (Noventa) dias corridos, contados da data da abertura da sessão pública de pregão.
+Declara, ainda, especificamente, que por ocasião da assinatura do Termo de Contrato, disporá dos elementos necessários para cumprimento do contrato. O serviço obedecerá às
+exigências preestabelecidas no Edital de Licitação.
+Declara, outrossim, que por ser de seu conhecimento, se submete a todas as cláusulas e condições do Edital relativas a licitação supra, bem como, às disposições das legislações
+vigentes.
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+19/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+AGÊNCIA BANCO DO BRASIL Nº
+
+CONTA CORRENTE Nº
+
+São Paulo, ____ de __________de 202____
+____________________________________
+(Nome e assinatura do representante legal)
+RG:
+Cargo:
+
+ANEXO - TABELA PARA PRECIFICAÇÃO
+
+Valor Unitário Mensal Manut. Preventiva
+
+Valor Unitário Mensal Manut. Corretiva
+
+Valor Unitário Mensal Total
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+2
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+3
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+4
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+5
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+6
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+7
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+8
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+9
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+10
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+11
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+12
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+13
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+14
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+15
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+16
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+17
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+18
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+19
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+20
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+21
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+Item
+
+Equipamento
+
+1
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+20/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+22
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+23
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+24
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+25
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+26
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+27
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+28
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+29
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+30
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+31
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+32
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+33
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+34
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+35
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+36
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+37
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+38
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+39
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+40
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+41
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+42
+
+CÂMARA MORTUÁRIA R$ -
+
+R$ -
+
+R$ -
+
+43
+
+CÂMARA MORTUÁRIA R$ -
+
+R$ -
+
+R$ -
+
+44
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+45
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+46
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+47
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+48
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+49
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+50
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+51
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+21/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+52
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+53
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+54
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+55
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+56
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+57
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+58
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+59
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+60
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+61
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+62
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+63
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+64
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+65
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+66
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+67
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+68
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+69
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+70
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+71
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+72
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+73
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+74
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+75
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+76
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+77
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+78
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+79
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+80
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+81
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+82
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+22/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+83
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+84
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+85
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+86
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+87
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+88
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+89
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+90
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+91
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+92
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+93
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+94
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+95
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+96
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+97
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+98
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+99
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+100
+
+Fancolete
+
+R$ -
+
+R$ -
+
+R$ -
+
+101
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+102
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+103
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+104
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+105
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+106
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+107
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+108
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+109
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+110
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+111
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+112
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+23/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+113
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+114
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+115
+
+EXAUSTOR
+
+R$ -
+
+R$ -
+
+R$ -
+
+116
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+117
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+118
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+119
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+120
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+121
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+122
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+123
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+124
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+125
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+126
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+127
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+128
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+129
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+130
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+131
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+132
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+133
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+134
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+135
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+136
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+137
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+138
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+139
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+140
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+141
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+142
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+143
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+24/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+144
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+145
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+146
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+147
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+148
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+149
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+150
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+151
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+152
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+153
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+154
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+155
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+156
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+157
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+158
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+159
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+160
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+161
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+162
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+163
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+164
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+165
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+166
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+167
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+168
+
+CORTINA DE VENTO
+
+R$ -
+
+R$ -
+
+R$ -
+
+169
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+170
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+171
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+172
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+173
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+25/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+174
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+175
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+176
+
+PISO TETO
+
+R$ -
+
+R$ -
+
+R$ -
+
+177
+
+ACJ
+
+R$ -
+
+R$ -
+
+R$ -
+
+178
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+179
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+180
+
+SPLIT
+
+R$ -
+
+R$ -
+
+R$ -
+
+181
+
+Chiller
+
+R$ -
+
+R$ -
+
+R$ -
+
+182
+
+Compressor 1A
+
+R$ -
+
+R$ -
+
+R$ -
+
+183
+
+Compressor 1B
+
+R$ -
+
+R$ -
+
+R$ -
+
+184
+
+Bomba 01
+
+R$ -
+
+R$ -
+
+R$ -
+
+185
+
+Bomba 02
+
+R$ -
+
+R$ -
+
+R$ -
+
+Análise da Qualidade
+R$ da Água + Tratamento
+
+R$ -
+
+R$ -
+
+186
+
+Mão de Obra
+
+Valor Mensal
+
+187
+
+Técnico Mecânico de Refrigeração
+
+R$ -
+
+188
+
+Auxiliar Técnico Mecânico
+
+R$ -
+
+Valor Global Mensal
+
+R$ -
+
+ANEXO - DECLARAÇÃO DE CONHECIMENTO DAS CONDIÇÕES E PECULIARIDADES DO OBJETO
+
+Licitação/Dispensa nº: ____________________
+Processo nº: ____________________
+Objeto:_______________________________________________
+A empresa _____________________________, inscrita no CNPJ sob nº _____________, com sede em _________________________, por intermédio
+de seu representante legal e/ou responsável técnico abaixo identificados, DECLARA, para fins de habilitação, que:
+1. Tomou conhecimento do edital, do Termo de Referência, dos respectivos anexos e dos esclarecimentos disponibilizados pela Administração,
+compreendendo o escopo, as exigências técnicas, as condições de execução e as responsabilidades inerentes à contratação.
+2. Possui conhecimento das características dos equipamentos abrangidos pelo objeto, das condições locais informadas pela Administração e das
+peculiaridades técnicas e operacionais necessárias à execução dos serviços, inclusive das condições de acesso, dos procedimentos de segurança e
+das restrições decorrentes do funcionamento hospitalar descritas no Edital e seus Anexos.
+3. Considerou, na elaboração de sua proposta, os recursos e procedimentos necessários ao cumprimento integral do objeto, incluindo pessoal
+qualificado e em quantitativo suficiente à execução do Contrato, supervisão técnica, ferramentas, instrumentos de medição, testes, relatórios,
+deslocamentos, transporte, tributos, encargos e demais custos sob sua responsabilidade, bem como peças, materiais e insumos cujo fornecimento
+esteja atribuído à contratada nos documentos da licitação.
+4. Sua proposta contempla a integralidade dos custos necessários à execução das obrigações estabelecidas no edital, no Termo de Referência e nos
+respectivos anexos.
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+26/27
+
+29/12/2026, 09:57
+
+SEI/PMSP - 171164832 - Termo de Referência
+
+5. Está ciente de que a visita técnica é facultativa e de que sua realização ou não realização não afasta a responsabilidade pela análise das
+informações disponibilizadas e pela adequada elaboração da proposta.
+6. Não alegará, durante a execução contratual, desconhecimento ou falta de análise das informações, exigências e condições disponibilizadas pela
+Administração para justificar falhas de execução, descumprimento de obrigações, pedidos de pagamento adicional ou prorrogação de prazo.
+7. A presente declaração refere-se ao objeto e às condições disponibilizadas na licitação, preservadas as hipóteses legais de alteração contratual e de
+recomposição do equilíbrio econômico-financeiro.
+Por ser verdade, firmamos a presente declaração.
+
+[Cidade], [dia] de [mês], 20___.
+
+______________________________________
+Representante Legal
+Nome:
+Cargo:
+
+_________________________________________
+Responsável Técnico
+Nome:
+Formação
+N° Conselho Profissional/Registro
+Referência: Processo nº 6210.2026/0011973-1
+
+SEI nº 171164832
+
+https://sei.prefeitura.sp.gov.br/sei/controlador.php?acao=procedimento_trabalhar&acao_origem=procedimento_controlar&acao_retorno=proce…
+
+27/27
