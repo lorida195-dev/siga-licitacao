@@ -180,6 +180,7 @@ def buscar_pncp(perfil, hoje):
                     "uf": uni.get("ufSigla") or "",
                     "municipio": uni.get("municipioNome") or "",
                     "uasg": str(uni.get("codigoUnidade") or ""),
+                    "unidade": (uni.get("nomeUnidade") or "").strip(),
                     "modalidade": it.get("modalidadeNome") or MODALIDADES_PNCP.get(mod, str(mod)),
                     "numero": f'{it.get("numeroCompra") or ""}/{ano or ""}',
                     "valor": float(it.get("valorTotalEstimado") or 0),
@@ -821,7 +822,7 @@ def main(argv):
         anteriores = json.loads(abertos_p.read_text(encoding="utf-8")).get("itens", [])
     except Exception:
         anteriores = []
-    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "uasg", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa", "publicado", "pdf"]
+    campos = ["id", "fonte", "objeto", "orgao", "uf", "municipio", "uasg", "unidade", "modalidade", "numero", "valor", "abertura", "encerramento", "link", "compat", "grupos", "tipo", "faixa", "publicado", "pdf"]
     junt = {}
     for a in anteriores:  # reclassifica com o perfil atual (palavras e exclusões podem ter mudado)
         c = cls.classificar(a.get("objeto", ""))
