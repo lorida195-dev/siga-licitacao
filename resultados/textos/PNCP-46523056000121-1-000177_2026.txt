@@ -1,0 +1,5494 @@
+ESTADO DE SÃO PAULO
+SECRETARIA MUNICIPAL DE PLANEJAMENTO E GESTÃO ORÇAMENTÁRIA
+DEPARTAMENTO DE COMPRAS E LICITAÇÕES
+
+PREGÃO ELETRÔNICO
+098/2026
+Processo Administrativo
+14.269/2026
+CONTRATANTE
+PREFEITURA MUNICIPAL DE SUZANO
+OBJETO
+Aquisição de Uniformes Escolares
+VALOR TOTAL DA CONTRATAÇÃO
+R$ 17.795.400,00 (Dezessete milhões, setecentos e noventa e cinco mil e
+quatrocentos)
+LOCAL DE DISPUTA DA FASE DE LANCES
+Portal Bolsa de Licitações e Leilões do Brasil – BLL (www.bll.org.br)
+DATA DA SESSÃO PÚBLICA
+Dia 14/01/2027 às 09:00h (horário de Brasília)
+CRITÉRIO DE JULGAMENTO:
+Menor preço Global
+MODO DE DISPUTA:
+Aberto e Fechado
+PREFERÊNCIA ME/EPP/EQUIPARADAS
+NÃO
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+Sumário
+1.
+
+DO OBJETO .............................................................................................................................................. 3
+
+2.
+
+DO REGISTRO DE PREÇOS.................................................................................................................... 3
+
+3.
+
+DA PARTICIPAÇÃO NA LICITAÇÃO ........................................................................................................ 3
+
+4.
+
+DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO .............................. 5
+
+5.
+
+DO PREENCHIMENTO DA PROPOSTA .................................................................................................. 7
+
+6.
+
+DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E FORMULAÇÃO DE LANCES . 8
+
+7.
+
+DA FASE DE JULGAMENTO .................................................................................................................. 11
+
+8.
+
+DA FASE DE HABILITAÇÃO ................................................................................................................... 15
+
+9.
+
+DA ATA DE REGISTRO DE PREÇOS .................................................................................................... 19
+
+10. DOS RECURSOS .................................................................................................................................... 19
+11. DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES ............................................................................ 20
+12. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO ............................................. 22
+13. DAS DISPOSIÇÕES GERAIS ................................................................................................................. 23
+ANEXO I - TERMO DE REFERÊNCIA............................................................................................................ 24
+ANEXO II – ESPECIFICAÇÕES TÉCNICAS DOS ITENS E ENDEREÇOS .................................................. 37
+ANEXO III – MINUTA DE ATA DE REGISTRO DE PREÇOS ........................................................................ 57
+1.
+
+DO OBJETO ............................................................................................................................................ 57
+
+2.
+
+DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS ...................................................................... 57
+
+3.
+
+DA SECRETARIA GERENCIADORA E PARTICIPANTES .................................................................... 58
+
+4.
+
+DA ADESÃO À ATA DE REGISTRO DE PREÇOS ................................................................................ 58
+
+5.
+
+VALIDADE, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS .................................................. 59
+
+6.
+
+ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS ...................................................... 60
+
+7.
+
+NEGOCIAÇÃO DE PREÇOS REGISTRADOS ....................................................................................... 60
+
+8.
+
+REMANEJAMENTO DAS QUANTIDADES REGISTRADAS NA ATA DE REGISTRO DE PREÇOS ... 61
+
+9.
+
+CANCELAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS REGISTRADOS . 62
+
+10. DO PAGAMENTO .................................................................................................................................... 62
+11. OBRIGAÇÕES PERTINENTES À LGPD ................................................................................................ 63
+12. DAS PENALIDADES ............................................................................................................................... 64
+13. DOTAÇÃO ORÇAMENTÁRIA (art. 92, VIII) ............................................................................................ 64
+14. PUBLICAÇÃO .......................................................................................................................................... 64
+15. CONDIÇÕES GERAIS............................................................................................................................. 65
+16. FORO (art. 92, §1º) .................................................................................................................................. 65
+ANEXO IV – ENDEREÇOS DE ENTREGA .................................................................................................... 66
+
+P á g i n a 2 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+EDITAL
+PREFEITURA MUNICIPAL DE SUZANO
+PREGÃO ELETRÔNICO Nº 098/2026
+(Processo Administrativo n° 14.269/2026)
+Torna-se público que o(a) PREFEITURA MUNICIPAL DE SUZANO, localizada na Rua Baruel,
+nº 501, Centro, CEP 08675-902, telefone (11) 4745-2191, realizará licitação, na modalidade PREGÃO, na
+forma ELETRÔNICA, nos termos da Lei nº 14.133, de 1º de abril de 2021, nos Decretos Municipais nº
+9.126/2017 (Decreto de delegação de poderes aos Secretários), 10.010/2024 (Decreto de regulamentação
+da NLL), nº 10.354/2026 (Decreto de comissão, pregoeiro, agente de contratação, membros e equipe de
+apoio) e demais legislação aplicável e, ainda, de acordo com as condições estabelecidas neste Edital.
+
+1. DO OBJETO
+1.1. O objeto da presente licitação é a Aquisição de Uniformes Escolares conforme condições,
+quantidades e exigências estabelecidas neste Edital e seus anexos.
+1.2. A licitação será realizada em grupo único, formados por 7 itens, conforme tabela constante no
+Termo de Referência, devendo o licitante oferecer proposta para todos os itens que o compõem.
+
+2. DO REGISTRO DE PREÇOS
+2.1. As regras referentes aos órgãos gerenciador e participantes, bem como a eventuais adesões são
+as que constam da minuta de Ata de Registro de Preços.
+
+3. DA PARTICIPAÇÃO NA LICITAÇÃO
+3.1. Poderão participar deste Pregão os interessados que estiverem previamente credenciados no
+Portal Bolsa de Licitações do Brasil – BLL (www.bll.org.br).
+3.2. A apresentação das propostas dar-se-á, via Internet, no endereço eletrônico: www.bll.org.br,
+sendo criptografadas, automaticamente, pelo sistema e mantidas em sigilo até a respectiva
+abertura.
+3.3. Ao acessar o Sistema Eletrônico utilizando-se da senha que lhe permitirá participar desta licitação,
+o licitante, deverá assinalar a declaração, sob as penalidades da lei, de que:
+3.3.1. Está ciente e concorda com as condições contidas no edital e seus anexos, bem como de
+que a proposta apresentada compreende todas as despesas que incidirem sobre o objeto licitado,
+tais como: encargos diretos e indiretos, impostos e taxas, frete e a integralidade dos custos para
+atendimento dos direitos trabalhistas assegurados na Constituição Federal, nas leis trabalhistas,
+nas normas infralegais, nas convenções coletivas de trabalho e nos termos de ajustamento de
+conduta vigentes na data de sua entrega em definitivo e que cumpre plenamente os requisitos de
+habilitação definidos no instrumento convocatório;
+3.3.2. Não possui empregados executando trabalho degradante ou forçado, observando o disposto
+nos incisos III e IV do art. 1º e no inciso III do art. 5º da Constituição Federal;
+
+P á g i n a 3 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+3.3.3. Cumpre as exigências de reserva de cargos para pessoa com deficiência e para reabilitado
+da Previdência Social, previstas em lei e em outras normas específicas;
+3.3.4. Responsabiliza-se pela origem e procedência dos bens e qualidade dos serviços que cotar;
+3.3.5. Atende as exigências, principalmente, quanto às condições de pagamento indicadas pelo
+Município;
+3.3.6. Cumpre as Normas de Trabalho Decente da Organização Internacional do Trabalho e do
+Ministério do Trabalho e Emprego e por fim que;
+3.3.7. Cumpre as condições estabelecidas no artigo 63 da Lei 14.133/2021.
+3.3.8. A falsidade da declaração de que trata o item 3.3 sujeitará o licitante às sanções previstas na
+Lei nº 14.133 de 2021, e neste Edital.
+3.4. O licitante responsabiliza-se exclusiva e formalmente pelas transações efetuadas em seu nome,
+assume como firmes e verdadeiras suas propostas e seus lances, inclusive os atos praticados
+diretamente ou por seu representante, excluída a responsabilidade do provedor do sistema ou do
+órgão ou entidade promotora da licitação por eventuais danos decorrentes de uso indevido das
+credenciais de acesso, ainda que por terceiros.
+3.5. É de responsabilidade do cadastrado conferir a exatidão dos seus dados cadastrais nos Sistemas
+relacionados no item anterior e mantê-los atualizados junto aos órgãos responsáveis pela
+informação, devendo proceder, imediatamente, à correção ou à alteração dos registros tão logo
+identifique incorreção ou aqueles se tornem desatualizados.
+3.6. A não observância do disposto no item anterior poderá ensejar desclassificação no momento da
+habilitação.
+3.7. Será concedido tratamento favorecido para as microempresas e empresas de pequeno porte, para
+as sociedades cooperativas mencionadas no artigo 16 da Lei nº 14.133, de 2021, para o agricultor
+familiar, o produtor rural pessoa física e para o microempreendedor individual - MEI, nos limites
+previstos da Lei Complementar nº 123, de 2006 e do Decreto n.º 8.538, de 2015.
+3.8. Não poderão disputar esta licitação:
+3.8.1.aquele que não atenda às condições deste Edital e seu(s) anexo(s);
+3.8.2.autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica,
+quando a licitação versar sobre serviços ou fornecimento de bens a ele relacionados;
+3.8.3.empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico
+ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente,
+controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a
+voto, responsável técnico ou subcontratado, quando a licitação versar sobre serviços ou
+fornecimento de bens a ela necessários;
+3.8.4.pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de
+participar da licitação em decorrência de sanção que lhe foi imposta;
+3.8.5.aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira,
+trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público
+que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou
+que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade,
+até o terceiro grau;
+3.8.6.empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de
+dezembro de 1976, concorrendo entre si;
+P á g i n a 4 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+3.8.7.pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha
+sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil,
+por submissão de trabalhadores a condições análogas às de escravo ou por contratação
+de adolescentes nos casos vedados pela legislação trabalhista;
+3.8.8.agente público do órgão ou entidade licitante;
+3.8.9.Organizações da Sociedade Civil de Interesse Público - OSCIP, atuando nessa condição;
+3.8.10.
+Não poderá participar, direta ou indiretamente, da licitação ou da execução do
+contrato agente público do órgão ou entidade contratante, devendo ser observadas as
+situações que possam configurar conflito de interesses no exercício ou após o exercício do
+cargo ou emprego, nos termos da legislação que disciplina a matéria, conforme § 1º do art.
+9º da Lei nº 14.133, de 2021.
+3.9. O impedimento de que trata o item 3.8.4 será também aplicado ao licitante que atue em
+substituição a outra pessoa, física ou jurídica, com o intuito de burlar a efetividade da sanção a ela
+aplicada, inclusive a sua controladora, controlada ou coligada, desde que devidamente
+comprovado o ilícito ou a utilização fraudulenta da personalidade jurídica do licitante.
+3.10.
+A critério da Administração e exclusivamente a seu serviço, o autor dos projetos e a empresa
+a que se referem os itens 3.8.2 e 3.8.3 poderão participar no apoio das atividades de planejamento
+da contratação, de execução da licitação ou de gestão do contrato, desde que sob supervisão
+exclusiva de agentes públicos do órgão ou entidade.
+3.11.
+
+Equiparam-se aos autores do projeto as empresas integrantes do mesmo grupo econômico.
+
+3.12.
+O disposto nos itens 3.8.2 e 3.8.3 não impede a licitação ou a contratação de serviço que
+inclua como encargo do contratado a elaboração do projeto básico e do projeto executivo, nas
+contratações integradas, e do projeto executivo, nos demais regimes de execução.
+3.13.
+Em licitações e contratações realizadas no âmbito de projetos e programas parcialmente
+financiados por agência oficial de cooperação estrangeira ou por organismo financeiro
+internacional com recursos do financiamento ou da contrapartida nacional, não poderá participar
+pessoa física ou jurídica que integre o rol de pessoas sancionadas por essas entidades ou que
+seja declarada inidônea nos termos da Lei nº 14.133/2021.
+3.14.
+A vedação de que trata o item 3.8.8 estende-se a terceiro que auxilie a condução da
+contratação na qualidade de integrante de equipe de apoio, profissional especializado ou
+funcionário ou representante de empresa que preste assessoria técnica.
+
+4. DA APRESENTAÇÃO DA PROPOSTA E DOS DOCUMENTOS DE HABILITAÇÃO
+4.1. Na presente licitação, a fase de habilitação sucederá as fases de apresentação de propostas e
+lances e de julgamento.
+4.2. Os licitantes encaminharão, exclusivamente por meio do sistema eletrônico, a proposta com o
+preço ou o percentual de desconto, conforme o critério de julgamento adotado neste Edital, até a
+data e o horário estabelecidos para abertura da sessão pública.
+4.3. Caso a fase de habilitação anteceda as fases de apresentação de propostas e lances, os licitantes
+encaminharão, na forma e no prazo estabelecidos no item anterior, simultaneamente os
+documentos de habilitação e a proposta com o preço ou o percentual de desconto, observado o
+disposto no item 8 deste Edital.
+4.4. O licitante organizado em cooperativa deverá declarar, ainda, em campo próprio do sistema
+eletrônico, que cumpre os requisitos estabelecidos no artigo 16 da Lei nº 14.133, de 2021.
+P á g i n a 5 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+4.5. O fornecedor enquadrado como microempresa, empresa de pequeno porte ou sociedade
+cooperativa deverá declarar, ainda, em campo próprio do sistema eletrônico, que cumpre os
+requisitos estabelecidos no artigo 3° da Lei Complementar nº 123, de 2006, estando apto a usufruir
+do tratamento favorecido estabelecido em seus arts. 42 a 49, observado o disposto nos §§ 1º ao
+3º do art. 4º, da Lei n.º 14.133, de 2021.
+4.5.1.no item exclusivo para participação de microempresas e empresas de pequeno porte, a
+assinalação do campo “não” impedirá o prosseguimento no certame, para aquele item;
+4.5.2.nos itens em que a participação não for exclusiva para microempresas e empresas de
+pequeno porte, a assinalação do campo “não” apenas produzirá o efeito de o licitante não
+ter direito ao tratamento favorecido previsto na Lei Complementar nº 123, de 2006, mesmo
+que microempresa, empresa de pequeno porte ou sociedade cooperativa.
+4.6. A falsidade da declaração de que trata o item 4.5 sujeitará o licitante às sanções previstas na Lei
+nº 14.133, de 2021, e neste Edital.
+4.7. Os licitantes poderão retirar ou substituir a proposta ou, na hipótese de a fase de habilitação
+anteceder as fases de apresentação de propostas e lances e de julgamento, os documentos de
+habilitação anteriormente inseridos no sistema, até a abertura da sessão pública.
+4.8. Não haverá ordem de classificação na etapa de apresentação da proposta e dos documentos de
+habilitação pelo licitante, o que ocorrerá somente após os procedimentos de abertura da sessão
+pública e da fase de envio de lances.
+4.9. Serão disponibilizados para acesso público os documentos que compõem a proposta dos licitantes
+convocados para apresentação de propostas, após a fase de envio de lances.
+4.10.
+Desde que disponibilizada a funcionalidade no sistema, o licitante poderá parametrizar o seu
+valor final mínimo ou o seu percentual de desconto máximo quando do cadastramento da proposta
+e obedecerá às seguintes regras:
+4.10.1.
+a aplicação do intervalo mínimo de diferença de valores ou de percentuais entre os
+lances, que incidirá tanto em relação aos lances intermediários quanto em relação ao lance
+que cobrir a melhor oferta; e
+4.10.2.
+os lances serão de envio automático pelo sistema, respeitado o valor final mínimo,
+caso estabelecido, e o intervalo de que trata o subitem acima.
+4.11.
+O valor final mínimo ou o percentual de desconto final máximo parametrizado no sistema
+poderá ser alterado pelo fornecedor durante a fase de disputa, sendo vedado:
+4.11.1.
+valor superior a lance já registrado pelo fornecedor no sistema, quando adotado o
+critério de julgamento por menor preço; e
+4.11.2.
+percentual de desconto inferior a lance já registrado pelo fornecedor no sistema,
+quando adotado o critério de julgamento por maior desconto.
+4.12.
+O valor final mínimo ou o percentual de desconto final máximo parametrizado na forma do
+item 4.10 possuirá caráter sigiloso para os demais fornecedores e para o órgão ou entidade
+promotora da licitação, podendo ser disponibilizado estrita e permanentemente aos órgãos de
+controle externo e interno.
+4.13.
+Caberá ao licitante interessado em participar da licitação acompanhar as operações no
+sistema eletrônico durante o processo licitatório e se responsabilizar pelo ônus decorrente da
+perda de negócios diante da inobservância de mensagens emitidas pela Administração ou de sua
+desconexão.
+4.14.
+O licitante deverá comunicar imediatamente ao provedor do sistema qualquer acontecimento
+que possa comprometer o sigilo ou a segurança, para imediato bloqueio de acesso.
+P á g i n a 6 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+5. DO PREENCHIMENTO DA PROPOSTA
+5.1. O licitante deverá enviar sua proposta mediante o preenchimento, no sistema eletrônico, dos
+seguintes campos:
+5.1.1.valor unitário e total do item;
+5.1.2.Marca;
+5.1.3.Fabricante;
+5.2. Todas as especificações do objeto contidas na proposta vinculam o licitante.
+5.2.1.O licitante NÃO poderá oferecer proposta em quantitativo inferior ao máximo previsto para
+contratação.
+5.3. Nos valores propostos estarão inclusos todos os custos operacionais, encargos previdenciários,
+trabalhistas, tributários, comerciais e quaisquer outros que incidam direta ou indiretamente na
+execução do objeto.
+5.4. Os preços ofertados, tanto na proposta inicial, quanto na etapa de lances, serão de exclusiva
+responsabilidade do licitante, não lhe assistindo o direito de pleitear qualquer alteração, sob
+alegação de erro, omissão ou qualquer outro pretexto.
+5.5. Se o regime tributário da empresa implicar o recolhimento de tributos em percentuais variáveis, a
+cotação adequada será a que corresponde à média dos efetivos recolhimentos da empresa nos
+últimos doze meses.
+5.6. Independentemente do percentual de tributo inserido na planilha, no pagamento serão retidos na
+fonte os percentuais estabelecidos na legislação vigente.
+5.7. Na presente licitação, a Microempresa e a Empresa de Pequeno Porte poderão se beneficiar do
+regime de tributação pelo Simples Nacional.
+5.8. A apresentação das propostas implica obrigatoriedade do cumprimento das disposições nelas
+contidas, em conformidade com o que dispõe o Termo de Referência, assumindo o proponente o
+compromisso de executar o objeto licitado nos seus termos, bem como de fornecer os materiais,
+equipamentos, ferramentas e utensílios necessários, em quantidades e qualidades adequadas à
+perfeita execução contratual, promovendo, quando requerido, sua substituição.
+5.8.1.O prazo de validade da proposta não será inferior a 60 (sessenta) dias, a contar da data
+de sua apresentação.
+5.8.2.Os licitantes devem respeitar os preços máximos estabelecidos nas normas de regência
+de contratações públicas federais, quando participarem de licitações públicas;
+5.8.3.Caso o critério de julgamento seja o de maior desconto, o preço já decorrente da aplicação
+do desconto ofertado deverá respeitar os preços máximos previstos no Anexo I deste edital.
+5.9. O descumprimento das regras supramencionadas pela Administração por parte dos contratados
+pode ensejar a responsabilização pelo Tribunal de Contas do Estado de São Paulo e, após o
+devido processo legal, gerar as seguintes consequências: assinatura de prazo para a adoção das
+medidas necessárias ao exato cumprimento da lei, nos termos do art. 71, inciso IX, da
+Constituição; ou condenação dos agentes públicos responsáveis e da empresa contratada ao
+pagamento dos prejuízos ao erário, caso verificada a ocorrência de superfaturamento por
+sobrepreço na execução do contrato.
+5.10.
+Em se tratando de serviços com fornecimento de mão de obra em regime de dedicação
+exclusiva, o licitante deverá indicar os sindicatos, acordos coletivos, convenções coletivas ou
+P á g i n a 7 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+sentenças normativas que regem as categorias profissionais que executarão o serviço e as
+respectivas datas bases e vigências, com base na Classificação Brasileira de Ocupações – CBO.
+5.11.
+Em todo caso, deverá ser garantido o pagamento do salário normativo previsto no instrumento
+coletivo aplicável ou do salário-mínimo vigente, o que for maior.
+
+6. DA ABERTURA DA SESSÃO, CLASSIFICAÇÃO DAS PROPOSTAS E
+FORMULAÇÃO DE LANCES
+6.1. A abertura da presente licitação dar-se-á automaticamente em sessão pública, por meio de
+sistema eletrônico, na data, horário e local indicados neste Edital.
+6.2. Os licitantes poderão retirar ou substituir a proposta ou os documentos de habilitação, quando for
+o caso, anteriormente inseridos no sistema, até a abertura da sessão pública.
+6.3. O sistema disponibilizará campo próprio para troca de mensagens entre o Pregoeiro e os licitantes.
+6.4. Iniciada a etapa competitiva, os licitantes deverão encaminhar lances exclusivamente por meio de
+sistema eletrônico, sendo imediatamente informados do seu recebimento e do valor consignado
+no registro.
+6.5. O lance deverá ser ofertado pelo valor unitário do item
+6.6. Os licitantes poderão oferecer lances sucessivos, observando o horário fixado para abertura da
+sessão e as regras estabelecidas no Edital.
+6.7. O licitante somente poderá oferecer lance de valor inferior ou percentual de desconto superior ao
+último por ele ofertado e registrado pelo sistema.
+6.8. O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em
+relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá
+ser de 0,1% (zero virgula um por cento).
+6.9. O licitante poderá, uma única vez, excluir seu último lance ofertado, no intervalo de quinze
+segundos após o registro no sistema, na hipótese de lance inconsistente ou inexequível.
+6.10.
+
+O procedimento seguirá de acordo com o modo de disputa adotado.
+
+6.11.
+Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa “aberto”,
+os licitantes apresentarão lances públicos e sucessivos, com prorrogações.
+6.11.1.
+A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois
+minutos do período de duração da sessão pública.
+6.11.2.
+A prorrogação automática da etapa de lances, de que trata o subitem anterior, será
+de dois minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse
+período de prorrogação, inclusive no caso de lances intermediários.
+6.11.3.
+Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os lances
+conforme a ordem final de classificação.
+6.11.4.
+Definida a melhor proposta, se a diferença em relação à proposta classificada em
+segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado pela equipe
+de apoio, poderá admitir o reinício da disputa aberta, para a definição das demais
+colocações.
+6.11.5.
+Após o reinício previsto no item supra, os licitantes serão convocados para apresentar
+lances intermediários.
+P á g i n a 8 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+6.12.
+Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa “aberto e
+fechado”, os licitantes apresentarão lances públicos e sucessivos, com lance final e fechado.
+6.12.1.
+A etapa de lances da sessão pública terá duração inicial de quinze minutos. Após
+esse prazo, o sistema encaminhará aviso de fechamento iminente dos lances, após o que
+transcorrerá o período de até dez minutos, aleatoriamente determinado, findo o qual será
+automaticamente encerrada a recepção de lances.
+6.12.2.
+Encerrado o prazo previsto no subitem anterior, o sistema abrirá oportunidade para
+que o autor da oferta de valor mais baixo e os das ofertas com preços até 10% (dez por
+cento) superiores àquela possam ofertar um lance final e fechado em até cinco minutos, o
+qual será sigiloso até o encerramento deste prazo.
+6.12.3.
+No procedimento de que trata o subitem supra, o licitante poderá optar por manter o
+seu último lance da etapa aberta, ou por ofertar melhor lance.
+6.12.4.
+Não havendo pelo menos três ofertas nas condições definidas neste item, poderão
+os autores dos melhores lances subsequentes, na ordem de classificação, até o máximo
+de três, oferecer um lance final e fechado em até cinco minutos, o qual será sigiloso até o
+encerramento deste prazo.
+6.12.5.
+Após o término dos prazos estabelecidos nos itens anteriores, o sistema ordenará e
+divulgará os lances segundo a ordem crescente de valores.
+6.13.
+Caso seja adotado para o envio de lances no pregão eletrônico o modo de disputa “fechado
+e aberto”, poderão participar da etapa aberta somente os licitantes que apresentarem a proposta
+de menor preço/ maior percentual de desconto e os das propostas até 10% (dez por cento)
+superiores/inferiores àquela, em que os licitantes apresentarão lances públicos e sucessivos, até
+o encerramento da sessão e eventuais prorrogações.
+6.13.1.
+Não havendo pelo menos 3 (três) propostas nas condições definidas no item 6.13,
+poderão os licitantes que apresentaram as três melhores propostas, consideradas as
+empatadas, oferecer novos lances sucessivos.
+6.13.2.
+A etapa de lances da sessão pública terá duração de dez minutos e, após isso, será
+prorrogada automaticamente pelo sistema quando houver lance ofertado nos últimos dois
+minutos do período de duração da sessão pública.
+6.13.3.
+A prorrogação automática da etapa de lances, de que trata o subitem anterior, será
+de dois minutos e ocorrerá sucessivamente sempre que houver lances enviados nesse
+período de prorrogação, inclusive no caso de lances intermediários.
+6.13.4.
+Não havendo novos lances na forma estabelecida nos itens anteriores, a sessão
+pública encerrar-se-á automaticamente, e o sistema ordenará e divulgará os lances
+conforme a ordem final de classificação.
+6.13.5.
+Definida a melhor proposta, se a diferença em relação à proposta classificada em
+segundo lugar for de pelo menos 5% (cinco por cento), o pregoeiro, auxiliado pela equipe
+de apoio, poderá admitir o reinício da disputa aberta, para a definição das demais
+colocações.
+6.13.6.
+Após o reinício previsto no subitem supra, os licitantes serão convocados para
+apresentar lances intermediários.
+6.14.
+Após o término dos prazos estabelecidos nos subitens anteriores, o sistema ordenará e
+divulgará os lances segundo a ordem crescente de valores.
+6.15.
+Não serão aceitos dois ou mais lances de mesmo valor, prevalecendo aquele que for recebido
+e registrado em primeiro lugar.
+P á g i n a 9 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+6.16.
+Durante o transcurso da sessão pública, os licitantes serão informados, em tempo real, do
+valor do menor lance registrado, vedada a identificação do licitante.
+6.17.
+No caso de desconexão com o Pregoeiro, no decorrer da etapa competitiva do Pregão, o
+sistema eletrônico poderá permanecer acessível aos licitantes para a recepção dos lances.
+6.18.
+Quando a desconexão do sistema eletrônico para o pregoeiro persistir por tempo superior a
+dez minutos, a sessão pública será suspensa e reiniciada somente após decorridas vinte e quatro
+horas da comunicação do fato pelo Pregoeiro aos participantes, no sítio eletrônico utilizado para
+divulgação.
+6.19.
+
+Caso o licitante não apresente lances, concorrerá com o valor de sua proposta.
+
+6.20.
+Em relação a itens não exclusivos para participação de microempresas e empresas de
+pequeno porte, uma vez encerrada a etapa de lances, será efetivada a verificação automática,
+junto à Receita Federal, do porte da entidade empresarial. O sistema identificará em coluna própria
+as microempresas e empresas de pequeno porte participantes, procedendo à comparação com
+os valores da primeira colocada, se esta for empresa de maior porte, assim como das demais
+classificadas, para o fim de aplicar-se o disposto nos arts. 44 e 45 da Lei Complementar nº 123,
+de 2006, regulamentada pelo Decreto nº 8.538, de 2015.
+6.20.1.
+Nessas condições, as propostas de microempresas e empresas de pequeno porte
+que se encontrarem na faixa de até 5% (cinco por cento) acima da melhor proposta ou
+melhor lance serão consideradas empatadas com a primeira colocada.
+6.20.2.
+A melhor classificada nos termos do subitem anterior terá o direito de encaminhar
+uma última oferta para desempate, obrigatoriamente em valor inferior ao da primeira
+colocada, no prazo de 5 (cinco) minutos controlados pelo sistema, contados após a
+comunicação automática para tanto.
+6.20.3.
+Caso a microempresa ou a empresa de pequeno porte melhor classificada desista ou
+não se manifeste no prazo estabelecido, serão convocadas as demais licitantes
+microempresa e empresa de pequeno porte que se encontrem naquele intervalo de 5%
+(cinco por cento), na ordem de classificação, para o exercício do mesmo direito, no prazo
+estabelecido no subitem anterior.
+6.20.4.
+No caso de equivalência dos valores apresentados pelas microempresas e empresas
+de pequeno porte que se encontrem nos intervalos estabelecidos nos subitens anteriores,
+será realizado sorteio entre elas para que se identifique aquela que primeiro poderá
+apresentar melhor oferta.
+6.21.
+Só poderá haver empate entre propostas iguais (não seguidas de lances), ou entre lances
+finais da fase fechada do modo de disputa aberto e fechado.
+6.21.1.
+Havendo eventual empate entre propostas ou lances, o critério de desempate será
+aquele previsto no art. 60 da Lei nº 14.133, de 2021, nesta ordem:
+6.21.1.1. disputa final, hipótese em que os licitantes empatados poderão apresentar
+nova proposta em ato contínuo à classificação;
+6.21.1.2. avaliação do desempenho contratual prévio dos licitantes, para a qual
+deverão preferencialmente ser utilizados registros cadastrais para efeito de atesto
+de cumprimento de obrigações previstos nesta Lei;
+6.21.1.3. desenvolvimento pelo licitante de ações de equidade entre homens e
+mulheres no ambiente de trabalho, conforme regulamento;
+6.21.1.4. desenvolvimento pelo licitante de programa de integridade, conforme
+orientações dos órgãos de controle.
+P á g i n a 10 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+6.21.2.
+Persistindo o empate, será assegurada preferência, sucessivamente, aos bens e
+serviços produzidos ou prestados por:
+6.21.2.1. empresas estabelecidas no território do Estado ou do Distrito Federal do
+órgão ou entidade da Administração Pública estadual ou distrital licitante ou, no
+caso de licitação realizada por órgão ou entidade de Município, no território do
+Estado em que este se localize;
+6.21.2.2.
+
+empresas brasileiras;
+
+6.21.2.3. empresas que invistam em pesquisa e no desenvolvimento de tecnologia no
+País;
+6.21.2.4. empresas que comprovem a prática de mitigação, nos termos da Lei nº
+12.187, de 29 de dezembro de 2009.
+6.22.
+Encerrada a etapa de envio de lances da sessão pública, na hipótese da proposta do primeiro
+colocado permanecer acima do preço máximo ou inferior ao desconto definido para a contratação,
+o pregoeiro poderá negociar condições mais vantajosas, após definido o resultado do julgamento.
+6.22.1.
+A negociação poderá ser feita com os demais licitantes, segundo a ordem de
+classificação inicialmente estabelecida, quando o primeiro colocado, mesmo após a
+negociação, for desclassificado em razão de sua proposta permanecer acima do preço
+máximo definido pela Administração.
+6.22.2.
+A negociação será realizada por meio do sistema, podendo ser acompanhada pelos
+demais licitantes.
+6.22.3.
+O resultado da negociação será divulgado a todos os licitantes e anexado aos autos
+do processo licitatório.
+6.22.4.
+O pregoeiro solicitará ao licitante mais bem classificado que, no prazo de 2 (duas)
+horas, envie a proposta adequada ao último lance ofertado após a negociação realizada,
+acompanhada, se for o caso, dos documentos complementares, quando necessários à
+confirmação daqueles exigidos neste Edital e já apresentados.
+6.22.5.
+É facultado ao pregoeiro prorrogar o prazo estabelecido, a partir de solicitação
+fundamentada feita no chat pelo licitante, antes de findo o prazo.
+6.23.
+Após a negociação do preço, o Pregoeiro iniciará a fase de aceitação e julgamento da
+proposta.
+
+7. DA FASE DE JULGAMENTO
+7.1. Encerrada a etapa de negociação, o pregoeiro verificará se o licitante provisoriamente classificado
+em primeiro lugar atende às condições de participação no certame, conforme previsto no art. 14
+da Lei nº 14.133/2021, legislação correlata e no item 3.8 do edital, especialmente quanto à
+existência de sanção que impeça a participação no certame ou a futura contratação, mediante a
+consulta aos seguintes cadastros:
+7.1.1.SICAF;
+7.1.2.Cadastro Nacional de Empresas Inidôneas e Suspensas - CEIS, mantido pela
+Controladoria-Geral da União (https://www.portaltransparencia.gov.br/sancoes/ceis); e
+7.1.3.Cadastro Nacional de Empresas Punidas – CNEP, mantido pela Controladoria-Geral da
+União (https://www.portaltransparencia.gov.br/sancoes/cnep).
+
+P á g i n a 11 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+7.1.4.Certidão de apenados de impedimentos de contrato/licitação fornecido pelo TCESP com o
+objetivo de informar a existência ou a inexistência de registros de penalidades no sistema
+(https://www.tce.sp.gov.br/pesquisa-relacaoapenados?destination=publicas/certificado/add).
+7.2. A consulta aos cadastros será realizada em nome da empresa licitante e também de seu sócio
+majoritário, por força da vedação de que trata o artigo 12 da Lei n° 8.429, de 1992.
+7.3. Caso conste na Consulta de Situação do licitante a existência de Ocorrências Impeditivas
+Indiretas, o Pregoeiro diligenciará para verificar se houve fraude por parte das empresas
+apontadas no Relatório de Ocorrências Impeditivas Indiretas. (IN nº 3/2018, art. 29, caput)
+7.3.1.A tentativa de burla será verificada por meio dos vínculos societários, linhas de
+fornecimento similares, dentre outros. (IN nº 3/2018, art. 29, §1º).
+7.3.2.O licitante será convocado para manifestação
+desclassificação. (IN nº 3/2018, art. 29, §2º).
+
+previamente
+
+a
+
+uma
+
+eventual
+
+7.3.3.Constatada a existência de sanção, o licitante será reputado inabilitado, por falta de
+condição de participação.
+7.4. Na hipótese de inversão das fases de habilitação e julgamento, caso atendidas as condições de
+participação, será iniciado o procedimento de habilitação.
+7.5. Caso o licitante provisoriamente classificado em primeiro lugar tenha se utilizado de algum
+tratamento favorecido às ME/EPPs, o pregoeiro verificará se faz jus ao benefício, em conformidade
+com os itens 3.7 e 4.5 deste edital.
+7.6. Verificadas as condições de participação e de utilização do tratamento favorecido, o pregoeiro
+examinará a proposta classificada em primeiro lugar quanto à adequação ao objeto e à
+compatibilidade do preço em relação ao máximo estipulado para contratação neste Edital e em
+seus anexos, observado o disposto no artigo 29 a 35 da IN SEGES nº 73, de 30 de setembro de
+2022.
+7.7. Em se tratando de serviços com fornecimento de mão de obra em regime de dedicação exclusiva,
+a fim de assegurar o tratamento isonômico entre as licitantes, informa-se que foram utilizados os
+seguintes acordos, dissídios ou convenções coletivas de trabalho no cálculo do valor estimado
+pela Administração:
+7.7.1. indicar os acordos, dissídios ou convenções coletivas;
+7.7.2. O(s) sindicato(s) indicado(s) no subitem acima não é (são) de utilização obrigatória pelos
+licitantes, mas, ao longo da execução contratual, sempre se exigirá o cumprimento dos
+acordos, dissídios ou convenções coletivas adotados por cada licitante/contratado.
+7.8. Previamente a abertura da sessão pública, as licitantes deverão recolher a importância de R$
+177.954,00 (Cento e setenta e sete mil, novecentos e cinquenta e quatro reais), a título de garantia
+de proposta, equivalente a 1% do valor estimado do objeto.
+7.8.1.A garantia de proposta poderá ser prestada, à escolha exclusiva da licitante, em qualquer
+uma das modalidades previstas no § 1º do art. 96 da Lei nº 14.133/2021:
+I - Caução em dinheiro ou em títulos da dívida pública federal;
+II - Seguro-garantia;
+III - Fiança bancária.
+IV - Título de capitalização
+7.8.2.Caso a licitante opte pela modalidade caução em dinheiro, o depósito ou a transferência
+bancária eletrônica (TED/PIX) deverá ser efetuado na conta corrente da Prefeitura
+P á g i n a 12 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Municipal de Suzano descrita abaixo, devendo o respectivo comprovante respeitar o
+mesmo prazo limite estabelecido no subitem anterior:
+Banco: Banco do Brasil - 001
+Agência: 718-8
+Conta Corrente: 73004-1
+CNPJ da Prefeitura: 46.523.056/0001-21
+7.9. Será desclassificada a proposta vencedora que:
+7.9.1.contiver vícios insanáveis;
+7.9.2.não obedecer às especificações técnicas contidas no Termo de Referência;
+7.9.3.apresentar preços inexequíveis ou permanecerem acima do preço máximo definido para a
+contratação;
+7.9.4.não tiverem sua exequibilidade demonstrada, quando exigido pela Administração;
+7.9.5.apresentar desconformidade com quaisquer outras exigências deste Edital ou seus
+anexos, desde que insanável.
+7.10.
+No caso de bens e serviços em geral, é indício de inexequibilidade das propostas valores
+inferiores a 50% (cinquenta por cento) do valor orçado pela Administração.
+7.10.1.
+A inexequibilidade, na hipótese de que trata o caput, só será considerada após
+diligência do pregoeiro, que comprove:
+7.10.1.1.
+
+que o custo do licitante ultrapassa o valor da proposta; e
+
+7.10.1.2.
+
+inexistirem custos de oportunidade capazes de justificar o vulto da oferta.
+
+7.11.
+Em contratação de serviços de engenharia, além das disposições acima, a análise de
+exequibilidade e sobrepreço considerará o seguinte:
+7.11.1.
+Nos regimes de execução por tarefa, empreitada por preço global ou empreitada
+integral, semi-integrada ou integrada, a caracterização do sobrepreço se dará pela
+superação do valor global estimado;
+7.11.2.
+No regime de empreitada por preço unitário, a caracterização do sobrepreço se dará
+pela superação do valor global estimado e pela superação de custo unitário tido como
+relevante, conforme planilha anexa ao edital;
+7.11.3.
+No caso de serviços de engenharia, serão consideradas inexequíveis as propostas
+cujos valores forem inferiores a 75% (setenta e cinco por cento) do valor orçado pela
+Administração, independentemente do regime de execução.
+7.11.4.
+Será exigida garantia adicional do licitante vencedor cuja proposta for inferior a 85%
+(oitenta e cinco por cento) do valor orçado pela Administração, equivalente à diferença
+entre este último e o valor da proposta, sem prejuízo das demais garantias exigíveis de
+acordo com a Lei.
+7.12.
+Se houver indícios de inexequibilidade da proposta de preço, ou em caso da necessidade de
+esclarecimentos complementares, poderão ser efetuadas diligências, para que a empresa
+comprove a exequibilidade da proposta.
+7.13.
+Caso o custo global estimado do objeto licitado tenha sido decomposto em seus respectivos
+custos unitários por meio de Planilha de Custos e Formação de Preços elaborada pela
+Administração, o licitante classificado em primeiro lugar será convocado para apresentar Planilha
+por ele elaborada, com os respectivos valores adequados ao valor final da sua proposta, sob pena
+de não aceitação da proposta.
+P á g i n a 13 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+7.13.1.
+Em se tratando de serviços de engenharia, o licitante vencedor será convocado a
+apresentar à Administração, por meio eletrônico, as planilhas com indicação dos
+quantitativos e dos custos unitários, seguindo o modelo elaborado pela Administração, bem
+como com detalhamento das Bonificações e Despesas Indiretas (BDI) e dos Encargos
+Sociais (ES), com os respectivos valores adequados ao valor final da proposta vencedora,
+admitida a utilização dos preços unitários, no caso de empreitada por preço global,
+empreitada integral, contratação semi-integrada e contratação integrada, exclusivamente
+para eventuais adequações indispensáveis no cronograma físico-financeiro e para balizar
+excepcional aditamento posterior do contrato.
+7.13.2.
+Em se tratando de serviços com fornecimento de mão de obra em regime de
+dedicação exclusiva cuja produtividade seja mensurável e indicada pela Administração, o
+licitante deverá indicar a produtividade adotada e a quantidade de pessoal que será
+alocado na execução contratual.
+7.13.3.
+Caso a produtividade for diferente daquela utilizada pela Administração como
+referência, ou não estiver contida na faixa referencial de produtividade, mas admitida pelo
+ato convocatório, o licitante deverá apresentar a respectiva comprovação de
+exequibilidade;
+7.13.4.
+Os licitantes poderão apresentar produtividades diferenciadas daquela estabelecida
+pela Administração como referência, desde que não alterem o objeto da contratação, não
+contrariem dispositivos legais vigentes e, caso não estejam contidas nas faixas referenciais
+de produtividade, comprovem a exequibilidade da proposta.
+7.13.5.
+Para efeito do subitem anterior, admite-se a adequação técnica da metodologia
+empregada pela contratada, visando assegurar a execução do objeto, desde que mantidas
+as condições para a justa remuneração do serviço.
+7.14.
+Erros no preenchimento da planilha não constituem motivo para a desclassificação da
+proposta. A planilha poderá́ ser ajustada pelo fornecedor, no prazo indicado pelo sistema, desde
+que não haja majoração do preço e que se comprove que este é o bastante para arcar com todos
+os custos da contratação;
+7.14.1.
+O ajuste de que trata este dispositivo se limita a sanar erros ou falhas que não alterem
+a substância das propostas;
+7.14.2.
+Considera-se erro no preenchimento da planilha passível de correção a indicação de
+recolhimento de impostos e contribuições na forma do Simples Nacional, quando não
+cabível esse regime.
+7.15.
+Para fins de análise da proposta quanto ao cumprimento das especificações do objeto, poderá
+ser colhida a manifestação escrita do setor requisitante do serviço ou da área especializada no
+objeto.
+7.16.
+Caso o Termo de Referência exija a apresentação de amostra, o licitante classificado em
+primeiro lugar deverá apresentá-la, conforme disciplinado no Termo de Referência, sob pena de
+não aceitação da proposta.
+7.17.
+Por meio de mensagem no sistema, será divulgado o local e horário de realização do
+procedimento para a avaliação das amostras, cuja presença será facultada a todos os
+interessados, incluindo os demais licitantes.
+7.18.
+
+Os resultados das avaliações serão divulgados por meio de mensagem no sistema.
+
+7.19.
+No caso de não haver entrega da amostra ou ocorrer atraso na entrega, sem justificativa
+aceita pelo Pregoeiro, ou havendo entrega de amostra fora das especificações previstas neste
+Edital, a proposta do licitante será recusada.
+P á g i n a 14 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+7.20.
+Se a(s) amostra(s) apresentada(s) pelo primeiro classificado não for(em) aceita(s), o
+Pregoeiro analisará a aceitabilidade da proposta ou lance ofertado pelo segundo classificado.
+Seguir-se-á com a verificação da(s) amostra(s) e, assim, sucessivamente, até a verificação de
+uma que atenda às especificações constantes no Termo de Referência.
+
+8. DA FASE DE HABILITAÇÃO
+8.1. Os documentos previstos no item 8, necessários e suficientes para demonstrar a capacidade do
+licitante de realizar o objeto da licitação, serão exigidos para fins de habilitação, nos termos dos
+arts. 62 a 70 da Lei nº 14.133, de 2021.
+8.2.
+
+Habilitação Jurídica:
+8.2.1.registro comercial, no caso de empresa individual; ou
+8.2.2.ato constitutivo, estatuto ou contrato social em vigor, devidamente registrado, em se
+tratando de sociedades comerciais, e, no caso de sociedades por ações, acompanhado de
+documentos de eleição de seus administradores; ou
+8.2.3.inscrição do ato constitutivo, e modificações subsequentes, no caso de sociedades civis,
+acompanhada de prova da diretoria em exercício; ou
+8.2.4.decreto de autorização e ato de registro ou autorização para funcionamento expedido pelo
+órgão competente, quando se tratar de firma estrangeira em funcionamento no país e a
+atividade assim o exigir.
+
+8.3. Qualificação Técnica: a documentação relativa à qualificação técnico-profissional e técnicooperacional será restrita a:
+8.3.1. Apresentação de atestado(s) de comprovação de aptidão para desempenho de atividade
+pertinente e compatível em características, quantidades e prazos, com o objeto desta
+licitação, fornecido(s) por pessoas jurídicas de direito público ou privado.
+8.3.1.1.
+o(s) atestado(s) deverá(ão) ser apresentado(s) em papel timbrado do
+emitente, conter identificação do signatário, nome, endereço, telefone e, se for o
+caso, correio eletrônico para contato, a fim de possibilitar possíveis diligências.
+8.3.1.2.
+A apresentação de atestado(s) com conteúdo falso caracterizará o crime de
+que trata o art. 299 do Código Penal, sem prejuízo do enquadramento em outras
+figuras penais e da sanção prevista de impedimento de licitar e contratar com a
+Administração Pública.
+8.4. Qualificação Econômico-financeira:
+8.4.1.certidão negativa de falência expedida pelo distribuidor cível da sede da pessoa jurídica,
+com prazo de validade não superior a sessenta (60) dias e não vencida na data da abertura
+da licitação, salvo se outro prazo de validade estiver assinalado no próprio documento.
+8.4.2.As empresas com sede no Estado de São Paulo deverão apresentar também as certidões
+complementares necessárias à abrangência integral da pesquisa de falências e
+recuperações judiciais nos sistemas do Tribunal de Justiça do Estado de São Paulo (TJSP).
+8.4.3. prova de capital social/patrimônio líquido correspondente a 10% (dez por cento) do valor
+estimado para o lote.
+8.4.4.Balanço patrimonial, demonstração de resultado de exercício e demais demonstrações
+contábeis dos 2 (dois) últimos exercícios sociais, comprovando;
+
+P á g i n a 15 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+8.4.4.1.
+índices de Liquidez Geral (LG), Liquidez Corrente (LC), e Solvência Geral
+(SG) superiores a 1 (um);
+8.4.4.2.
+As empresas criadas no exercício financeiro da licitação deverão atender a
+todas as exigências da habilitação e poderão substituir os demonstrativos
+contábeis pelo balanço de abertura.
+8.4.4.3.
+Os documentos referidos acima limitar-se-ão ao último exercício no caso de
+a pessoa jurídica ter sido constituída há menos de 2 (dois) anos;
+8.4.5.Os documentos referidos acima deverão ser exigidos com base no limite definido pela
+Receita Federal do Brasil para transmissão da Escrituração Contábil Digital - ECD ao Sped.
+8.5. Regularidade fiscal, social e trabalhista:
+8.5.1.inscrição no Cadastro Nacional de Pessoas Jurídicas (CNPJ);
+8.5.2.inscrição no cadastro de contribuintes estadual e/ou Municipal, se houver, relativo à sede
+da licitante, pertinente ao seu ramo de atividade e compatível com o objeto deste Edital;
+8.5.3.certidão de regularidade relativa ao Fundo de Garantia do Tempo de Serviço (FGTS);
+8.5.4.prova de regularidade para com as Fazendas: Federal, Estadual e Municipal (Tributos
+Mobiliários), do domicílio ou sede da licitante, ou outra equivalente na forma da lei,
+mediante a apresentação das seguintes certidões:
+8.5.4.1. Certidão Conjunta Negativa de Débitos ou Certidão Conjunta Positiva com Efeitos de
+Negativa, relativos a Tributos Federais e à Dívida Ativa da União, bem como a prova de
+regularidade perante o Sistema de Seguridade Social, expedida pela Secretaria da Receita
+Federal;
+8.5.4.2. Certidão Negativa ou Certidão Positiva com Efeitos de Negativa de Débitos
+Tributários Inscritos e/ou não Inscritos na Dívida Ativa do Estado do domicílio ou sede da
+licitante;
+8.5.4.3. Certidão Negativa ou Positiva com Efeitos de Negativa de Tributos Mobiliários,
+expedida pelo Município do domicílio ou sede da licitante.
+8.5.5.prova de inexistência de débitos inadimplidos perante a Justiça do Trabalho (CNDT),
+mediante a apresentação de certidão de regularidade por meio de Certidão Negativa ou
+Positiva com Efeitos de Negativa, nos termos do Título VII-A da Consolidação das Leis do
+Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943;
+8.5.6.as microempresas (ME) e empresas de pequeno porte (EPP), por ocasião da participação
+neste certame, deverão apresentar toda a documentação exigida para fins de comprovação
+de regularidade fiscal, mesmo que esta apresente alguma restrição:
+8.5.6.1. havendo alguma restrição na comprovação da regularidade fiscal, será assegurado o
+prazo de cinco (5) dias úteis, a contar da declaração do vencedor do certame, prorrogáveis
+por igual período, a critério desta Prefeitura Municipal de Suzano, para a regularização da
+documentação, pagamento ou parcelamento do débito e emissão de eventuais certidões
+negativas ou positivas com efeito de certidão negativa;
+8.5.6.2. a não regularização da documentação, no prazo previsto no subitem 8.5.6.1, acima,
+implicará na decadência do direito à contratação, sem prejuízo das sanções previstas na
+legislação vigente e neste edital, procedendo-se à convocação dos licitantes autor do
+segundo menor lance e, se necessário, observada a ordem crescente de preço, os autores
+dos demais lances, desde que atendam às exigências deste edital e seus anexos.
+
+P á g i n a 16 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+8.5.6.3. a falsidade quanto ao atendimento dos requisitos para os benefícios da Lei
+Complementar nº 123/06, caracterizará o crime de que trata o art. 299 do Código Penal, sem
+prejuízo do enquadramento em outras figuras penais e da sanção prevista de impedimento
+de licitar e contratar com a Administração Pública.
+8.6. Declarações:
+8.6.1.declaração de que atende aos requisitos de habilitação previstos em lei e no instrumento
+convocatório.
+8.6.2.declaração de que se compromete, sob as penas da Lei, que, até a presente data,
+inexistem fatos impeditivos para a sua habilitação no presente processo licitatório, estando
+ciente da obrigatoriedade de declarar ocorrências posteriores.
+8.6.3.declaração de que cumpre as exigências de reserva de cargos para pessoa com deficiência
+e para reabilitado da Previdência Social, previstas em lei e em outras normas específicas,
+quando cabíveis.
+8.6.4.declaração de que se compromete, sob as penas da Lei, a atender a toda a legislação
+vigente (no âmbito federal, estadual e municipal) durante a vigência da Ata de Registro de
+Preços e dos Pedidos de Compra dela oriundos, no que tange ao objeto licitado.
+8.6.5.declaração de cumprimento do disposto no inciso XXXIII do art. 7º da Constituição Federal
+de 1988, que proíbe o trabalho noturno, perigoso ou insalubre a menores de dezoito e de
+qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de
+quatorze anos.
+8.7. Quando permitida a participação de empresas estrangeiras que não funcionem no País, as
+exigências de habilitação serão atendidas mediante documentos equivalentes, inicialmente
+apresentados em tradução livre.
+8.8. Na hipótese de o licitante vencedor ser empresa estrangeira que não funcione no País, para ﬁns
+de assinatura do contrato ou da ata de registro de preços, os documentos exigidos para a
+habilitação serão traduzidos por tradutor juramentado no País e apostilados nos termos do
+disposto no Decreto nº 8.660, de 29 de janeiro de 2016, ou de outro que venha a substituí-lo, ou
+consularizados pelos respectivos consulados ou embaixadas.
+8.9. Quando permitida a participação de consórcio de empresas, a habilitação técnica, quando exigida,
+será feita por meio do somatório dos quantitativos de cada consorciado e, para efeito de habilitação
+econômico-financeira, quando exigida, será observado o somatório dos valores de cada
+consorciado.
+8.9.1.Se o consórcio não for formado integralmente por microempresas ou empresas de pequeno
+porte e o termo de referência exigir requisitos de habilitação econômico-financeira, haverá
+um acréscimo de 30 % para o consórcio em relação ao valor exigido para os licitantes
+individuais.
+8.10.
+Os documentos exigidos para fins de habilitação poderão ser apresentados em original, por
+cópia autenticada, por meio de Cartório competente, ou autenticação por meio digital, devidamente
+acompanhados dos certificados de autenticidade digital, constando a chave para possível
+verificação de sua veracidade.
+8.11.
+Os documentos exigidos para fins de habilitação poderão ser substituídos por registro
+cadastral emitido por órgão ou entidade pública, desde que o registro tenha sido feito em
+obediência ao disposto na Lei nº 14.133/2021.
+8.12.
+O licitante deverá apresentar, sob pena de desclassificação, declaração de que suas
+propostas econômicas compreendem a integralidade dos custos para atendimento dos direitos
+trabalhistas assegurados na Constituição Federal, nas leis trabalhistas, nas normas infralegais,
+P á g i n a 17 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+nas convenções coletivas de trabalho e nos termos de ajustamento de conduta vigentes na data
+de entrega das propostas.
+8.13.
+
+A habilitação será verificada por meio do Sicaf, nos documentos por ele abrangidos.
+8.13.1.
+Somente haverá a necessidade de comprovação do preenchimento de requisitos
+mediante apresentação dos documentos originais não-digitais quando houver dúvida em
+relação à integridade do documento digital ou quando a lei expressamente o exigir. (IN nº
+3/2018, art. 4º, §1º, e art. 6º, §4º).
+
+8.14.
+É de responsabilidade do licitante conferir a exatidão dos seus dados cadastrais no Sicaf e
+mantê-los atualizados junto aos órgãos responsáveis pela informação, devendo proceder,
+imediatamente, à correção ou à alteração dos registros tão logo identifique incorreção ou aqueles
+se tornem desatualizados. (IN nº 3/2018, art. 7º, caput).
+8.14.1.
+A não observância do disposto no item anterior poderá ensejar desclassificação no
+momento da habilitação. (IN nº 3/2018, art. 7º, parágrafo único).
+8.15.
+A verificação pelo pregoeiro, em sítios eletrônicos oficiais de órgãos e entidades emissores
+de certidões constitui meio legal de prova, para fins de habilitação.
+8.15.1.
+Os documentos exigidos para habilitação que não estejam contemplados no Sicaf
+serão enviados por meio do sistema, em formato digital, no prazo de 02 (duas) horas,
+prorrogável por igual período, contado da solicitação do pregoeiro.
+8.15.2.
+Na hipótese de a fase de habilitação anteceder a fase de apresentação de propostas
+e lances, os licitantes encaminharão, por meio do sistema, simultaneamente os
+documentos de habilitação e a proposta com o preço ou o percentual de desconto,
+observado o disposto no § 1º do art. 36 e no § 1º do art. 39 da Instrução Normativa SEGES
+nº 73, de 30 de setembro de 2022.
+8.16.
+A verificação no Sicaf ou a exigência dos documentos nele não contidos somente será feita
+em relação ao licitante vencedor.
+8.16.1.
+Os documentos relativos à regularidade fiscal que constem do Termo de Referência
+somente serão exigidos, em qualquer caso, em momento posterior ao julgamento das
+propostas, e apenas do licitante mais bem classificado.
+8.16.2.
+Respeitada a exceção do subitem anterior, relativa à regularidade fiscal, quando a
+fase de habilitação anteceder as fases de apresentação de propostas e lances e de
+julgamento, a verificação ou exigência do presente subitem ocorrerá em relação a todos os
+licitantes.
+8.17.
+Após a entrega dos documentos para habilitação, não será permitida a substituição ou a
+apresentação de novos documentos, salvo em sede de diligência, para (Lei 14.133/21, art. 64, e
+IN 73/2022, art. 39, §4º):
+8.17.1.
+complementação de informações acerca dos documentos já apresentados pelos
+licitantes e desde que necessária para apurar fatos existentes à época da abertura do
+certame; e
+8.17.2.
+atualização de documentos cuja validade tenha expirado após a data de recebimento
+das propostas;
+8.18.
+Na análise dos documentos de habilitação, a comissão de contratação poderá sanar erros ou
+falhas, que não alterem a substância dos documentos e sua validade jurídica, mediante decisão
+fundamentada, registrada em ata e acessível a todos, atribuindo-lhes eﬁcácia para fins de
+habilitação e classificação.
+P á g i n a 18 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+8.19.
+Na hipótese de o licitante não atender às exigências para habilitação, o pregoeiro examinará
+a proposta subsequente e assim sucessivamente, na ordem de classificação, até a apuração de
+uma proposta que atenda ao presente edital, observado o prazo disposto no subitem 8.15.1.
+8.20.
+Somente serão disponibilizados para acesso público os documentos de habilitação do licitante
+cuja proposta atenda ao edital de licitação, após concluídos os procedimentos de que trata o
+subitem anterior.
+8.21.
+A comprovação de regularidade fiscal e trabalhista das microempresas e das empresas de
+pequeno porte somente será exigida para efeito de contratação, e não como condição para
+participação na licitação (art. 4º do Decreto nº 8.538/2015).
+8.22.
+Quando a fase de habilitação anteceder a de julgamento e já tiver sido encerrada, não caberá
+exclusão de licitante por motivo relacionado à habilitação, salvo em razão de fatos supervenientes
+ou só conhecidos após o julgamento.
+
+9. DA ATA DE REGISTRO DE PREÇOS
+9.1. Homologado o resultado da licitação, o licitante mais bem classificado terá o prazo de 05 (cinco) dias
+úteis, contados a partir da data de sua convocação, para assinar a Ata de Registro de Preços, cujo
+prazo de validade encontra-se nela fixado, sob pena de decadência do direito à contratação, sem
+prejuízo das sanções previstas na Lei nº 14.133, de 2021.
+9.2. O prazo de convocação poderá ser prorrogado uma vez, por igual período, mediante solicitação do
+licitante mais bem classificado ou do fornecedor convocado, desde que:
+(a) a solicitação seja devidamente justificada e apresentada dentro do prazo; e
+(b) a justificativa apresentada seja aceita pela Administração.
+9.3. A ata de registro de preços será assinada e disponibilizada no sistema de registro de preços.
+9.4. Serão formalizadas tantas Atas de Registro de Preços quantas forem necessárias para o registro de
+todos os itens constantes no Termo de Referência, com a indicação do licitante vencedor, a descrição
+do(s) item(ns), as respectivas quantidades, preços registrados e demais condições.
+9.5. O preço registrado, com a indicação dos fornecedores, será divulgado no PNCP e disponibilizado
+durante a vigência da ata de registro de preços.
+9.6. A existência de preços registrados implicará compromisso de fornecimento nas condições
+estabelecidas, mas não obrigará a Administração a contratar, facultada a realização de licitação
+específica para a aquisição pretendida, desde que devidamente justificada.
+9.7. Na hipótese de o convocado não assinar a ata de registro de preços no prazo e nas condições
+estabelecidas, fica facultado à Administração convocar os licitantes remanescentes na ordem de
+classificação, para fazê-lo em igual prazo e nas condições propostas pelo primeiro classificado.
+
+10. DOS RECURSOS
+10.1.
+A interposição de recurso referente ao julgamento das propostas, à habilitação ou inabilitação
+de licitantes, à anulação ou revogação da licitação, observará o disposto no art. 165 da Lei nº
+14.133, de 2021.
+10.2.
+O prazo recursal é de 3 (três) dias úteis, contados da data de intimação ou de lavratura da
+ata.
+10.3.
+Quando o recurso apresentado impugnar o julgamento das propostas ou o ato de habilitação
+ou inabilitação do licitante:
+P á g i n a 19 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+10.3.1.
+
+a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão;
+
+10.3.2.
+o prazo para a manifestação da intenção de recorrer não será inferior a 10 (dez)
+minutos.
+10.3.3.
+o prazo para apresentação das razões recursais será iniciado na data de intimação
+ou de lavratura da ata de habilitação ou inabilitação;
+10.3.4.
+na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 da Lei nº
+14.133, de 2021, o prazo para apresentação das razões recursais será iniciado na data de
+intimação da ata de julgamento.
+10.4.
+
+Os recursos deverão ser encaminhados em campo próprio do sistema.
+
+10.5.
+O recurso será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida,
+a qual poderá reconsiderar sua decisão no prazo de 3 (três) dias úteis, ou, nesse mesmo prazo,
+encaminhar recurso para a autoridade superior, a qual deverá proferir sua decisão no prazo de 10
+(dez) dias úteis, contado do recebimento dos autos.
+10.6.
+
+Os recursos interpostos fora do prazo não serão conhecidos.
+
+10.7.
+O prazo para apresentação de contrarrazões ao recurso pelos demais licitantes será de 3
+(três) dias úteis, contados da data da intimação pessoal ou da divulgação da interposição do
+recurso, assegurada a vista imediata dos elementos indispensáveis à defesa de seus interesses.
+10.8.
+O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+recorrida até que sobrevenha decisão final da autoridade competente.
+10.9.
+
+O acolhimento do recurso invalida tão somente os atos insuscetíveis de aproveitamento.
+
+10.10. Os autos do processo permanecerão com vista franqueada aos interessados no
+departamento de compras e licitações da Prefeitura Municipal de Suzano.
+
+11. DAS INFRAÇÕES ADMINISTRATIVAS E SANÇÕES
+11.1.
+
+Comete infração administrativa, nos termos da lei, o licitante que, com dolo ou culpa:
+11.1.1.
+deixar de entregar a documentação exigida para o certame ou não entregar qualquer
+documento que tenha sido solicitado pelo/a pregoeiro/a durante o certame;
+11.1.2.
+Salvo em decorrência de fato superveniente devidamente justificado, não mantiver a
+proposta em especial quando:
+11.1.2.1. não enviar a proposta adequada ao último lance ofertado ou após a
+negociação;
+11.1.2.2.
+
+recusar-se a enviar o detalhamento da proposta quando exigível;
+
+11.1.2.3.
+
+pedir para ser desclassificado quando encerrada a etapa competitiva; ou
+
+11.1.2.4.
+
+deixar de apresentar amostra;
+
+11.1.2.5. apresentar proposta ou amostra em desacordo com as especificações do
+edital;
+11.1.3.
+não celebrar o contrato ou não entregar a documentação exigida para a contratação,
+quando convocado dentro do prazo de validade de sua proposta;
+11.1.3.1. recusar-se, sem justificativa, a assinar o contrato ou a ata de registro de
+preço, ou a aceitar ou retirar o instrumento equivalente no prazo estabelecido
+pela Administração;
+P á g i n a 20 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+11.1.4.
+apresentar declaração ou documentação falsa exigida para o certame ou prestar
+declaração falsa durante a licitação
+11.1.5.
+
+fraudar a licitação
+
+11.1.6.
+comportar-se de modo inidôneo ou cometer fraude de qualquer natureza, em especial
+quando:
+11.1.6.1.
+
+agir em conluio ou em desconformidade com a lei;
+
+11.1.6.2.
+
+induzir deliberadamente a erro no julgamento;
+
+11.1.6.3.
+
+apresentar amostra falsificada ou deteriorada;
+
+11.1.7.
+
+praticar atos ilícitos com vistas a frustrar os objetivos da licitação
+
+11.1.8.
+
+praticar ato lesivo previsto no art. 5º da Lei n.º 12.846, de 2013.
+
+11.2.
+Com fulcro na Lei nº 14.133, de 2021, a Administração poderá, garantida a prévia defesa,
+aplicar aos licitantes e/ou adjudicatários as seguintes sanções, sem prejuízo das
+responsabilidades civil e criminal:
+11.2.1.
+
+advertência;
+
+11.2.2.
+
+multa;
+
+11.2.3.
+
+impedimento de licitar e contratar e
+
+11.2.4.
+declaração de inidoneidade para licitar ou contratar, enquanto perdurarem os motivos
+determinantes da punição ou até que seja promovida sua reabilitação perante a própria
+autoridade que aplicou a penalidade.
+11.3.
+
+Na aplicação das sanções serão considerados:
+11.3.1.
+
+a natureza e a gravidade da infração cometida.
+
+11.3.2.
+
+as peculiaridades do caso concreto
+
+11.3.3.
+
+as circunstâncias agravantes ou atenuantes
+
+11.3.4.
+
+os danos que dela provierem para a Administração Pública
+
+11.3.5.
+a implantação ou o aperfeiçoamento de programa de integridade, conforme normas
+e orientações dos órgãos de controle.
+11.4.
+A multa será recolhida em percentual de 0,5% a 30% incidente sobre o valor do contrato
+licitado, recolhida no prazo máximo de 30 (trinta) dias úteis, a contar da comunicação oficial.
+11.4.1.
+Para as infrações previstas nos itens 11.1.1, 11.1.2 e 11.1.3, a multa será de 0,5% a
+15% do valor do contrato licitado.
+11.4.2.
+Para as infrações previstas nos itens 11.1.4, 11.1.5, 11.1.6, 11.1.7 e 11.1.8, a multa
+será de 15% a 30% do valor do contrato licitado.
+11.5.
+As sanções de advertência, impedimento de licitar e contratar e declaração de inidoneidade
+para licitar ou contratar poderão ser aplicadas, cumulativamente ou não, à penalidade de multa.
+11.6.
+Na aplicação da sanção de multa será facultada a defesa do interessado no prazo de 15
+(quinze) dias úteis, contado da data de sua intimação.
+11.7.
+A sanção de impedimento de licitar e contratar será aplicada ao responsável em decorrência
+das infrações administrativas relacionadas nos itens 11.1.1, 11.1.2 e 11.1.3, quando não se
+justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar e contratar no
+âmbito da Administração Pública direta e indireta do ente federativo a qual pertencer o órgão ou
+entidade, pelo prazo máximo de 3 (três) anos.
+P á g i n a 21 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+11.8.
+Poderá ser aplicada ao responsável a sanção de declaração de inidoneidade para licitar ou
+contratar, em decorrência da prática das infrações dispostas nos itens 11.1.4, 11.1.5, 11.1.6,
+11.1.7 e 11.1.8, bem como pelas infrações administrativas previstas nos itens 11.1.1, 11.1.2 e
+11.1.3 que justifiquem a imposição de penalidade mais grave que a sanção de impedimento de
+licitar e contratar, cuja duração observará o prazo previsto no art. 156, §5º, da Lei n.º 14.133/2021.
+11.9.
+A recusa injustificada do adjudicatário em assinar o contrato ou a ata de registro de preço, ou
+em aceitar ou retirar o instrumento equivalente no prazo estabelecido pela Administração, descrita
+no item 11.1.3, caracterizará o descumprimento total da obrigação assumida e o sujeitará às
+penalidades e à imediata perda da garantia de proposta em favor do órgão ou entidade promotora
+da licitação, nos termos do art. 45, §4º da IN SEGES/ME n.º 73, de 2022.
+11.10. A apuração de responsabilidade relacionadas às sanções de impedimento de licitar e
+contratar e de declaração de inidoneidade para licitar ou contratar demandará a instauração de
+processo de responsabilização a ser conduzido por comissão composta por 2 (dois) ou mais
+servidores estáveis, que avaliará fatos e circunstâncias conhecidos e intimará o licitante ou o
+adjudicatário para, no prazo de 15 (quinze) dias úteis, contado da data de sua intimação,
+apresentar defesa escrita e especificar as provas que pretenda produzir.
+11.11. Caberá recurso no prazo de 15 (quinze) dias úteis da aplicação das sanções de advertência,
+multa e impedimento de licitar e contratar, contado da data da intimação, o qual será dirigido à
+autoridade que tiver proferido a decisão recorrida, que, se não a reconsiderar no prazo de 5 (cinco)
+dias úteis, encaminhará o recurso com sua motivação à autoridade superior, que deverá proferir
+sua decisão no prazo máximo de 20 (vinte) dias úteis, contado do recebimento dos autos.
+11.12. Caberá a apresentação de pedido de reconsideração da aplicação da sanção de declaração
+de inidoneidade para licitar ou contratar no prazo de 15 (quinze) dias úteis, contado da data da
+intimação, e decidido no prazo máximo de 20 (vinte) dias úteis, contado do seu recebimento.
+11.13. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão
+recorrida até que sobrevenha decisão final da autoridade competente.
+11.14. A aplicação das sanções previstas neste edital não exclui, em hipótese alguma, a obrigação
+de reparação integral dos danos causados a Prefeitura Municipal de Suzano.
+
+12. DA IMPUGNAÇÃO AO EDITAL E DO PEDIDO DE ESCLARECIMENTO
+12.1.
+Qualquer pessoa é parte legítima para impugnar este Edital por irregularidade na aplicação
+da Lei nº 14.133, de 2021, devendo protocolar o pedido até 3 (três) dias úteis antes da data da
+abertura do certame.
+12.2.
+A resposta à impugnação ou ao pedido de esclarecimento será divulgado em sítio eletrônico
+oficial no prazo de até 3 (três) dias úteis, limitado ao último dia útil anterior à data da abertura do
+certame.
+12.3.
+A impugnação e o pedido de esclarecimento poderão ser realizados por forma eletrônica,
+pelos seguintes meios:
+12.3.1.
+
+Através do e-mail: licitacoes@pref.suzano.sp.gov.br; ou
+
+12.3.2.
+
+Pelo sistema do Portal Bolsa de Licitações do Brasil – BLL (www.bll.org.br); ou
+
+12.4.
+As impugnações e pedidos de esclarecimentos não suspendem os prazos previstos no
+certame.
+12.4.1.
+A concessão de efeito suspensivo à impugnação é medida excepcional e deverá ser
+motivada pelo agente de contratação, nos autos do processo de licitação.
+P á g i n a 22 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+12.5.
+
+Acolhida a impugnação, será definida e publicada nova data para a realização do certame.
+
+13. DAS DISPOSIÇÕES GERAIS
+13.1.
+
+Será divulgada ata da sessão pública no sistema eletrônico.
+
+13.2.
+Não havendo expediente ou ocorrendo qualquer fato superveniente que impeça a realização
+do certame na data marcada, a sessão será automaticamente transferida para o primeiro dia útil
+subsequente, no mesmo horário anteriormente estabelecido, desde que não haja comunicação
+em contrário, pelo Pregoeiro.
+13.3.
+Todas as referências de tempo no Edital, no aviso e durante a sessão pública observarão o
+horário de Brasília - DF.
+13.4.
+
+A homologação do resultado desta licitação não implicará direito à contratação.
+
+13.5.
+As normas disciplinadoras da licitação serão sempre interpretadas em favor da ampliação da
+disputa entre os interessados, desde que não comprometam o interesse da Administração, o
+princípio da isonomia, a finalidade e a segurança da contratação.
+13.6.
+Os licitantes assumem todos os custos de preparação e apresentação de suas propostas e a
+Administração não será, em nenhum caso, responsável por esses custos, independentemente da
+condução ou do resultado do processo licitatório.
+13.7.
+Na contagem dos prazos estabelecidos neste Edital e seus Anexos, excluir-se-á o dia do início
+e incluir-se-á o do vencimento. Só se iniciam e vencem os prazos em dias de expediente na
+Administração.
+13.8.
+O desatendimento de exigências formais não essenciais não importará o afastamento do
+licitante, desde que seja possível o aproveitamento do ato, observados os princípios da isonomia
+e do interesse público.
+13.9.
+Em caso de divergência entre disposições deste Edital e de seus anexos ou demais peças
+que compõem o processo, prevalecerá as deste Edital.
+13.9.1.
+Registra-se que para as especificações dos itens prevalecerá, obrigatoriamente, a
+deste edital ou seus Anexos, sobre as especificações do portal, em razão do catálogo de
+materiais – CATMAT não possuir as especificações completas dos itens conforme
+necessidade do Município.
+13.10. O Edital e seus anexos estão disponíveis, na íntegra, no Portal Nacional de Contratações
+Públicas (PNCP) e endereço eletrônico https://suzano.sp.gov.br/.
+13.11.
+
+Integram este Edital, para todos os fins e efeitos, os seguintes anexos:
+13.11.1.
+
+ANEXO I – Termo de Referência
+
+13.11.2.
+
+ANEXO II – Especificações Técnicas dos itens e endereços
+
+13.11.3.
+
+ANEXO III – Minuta de Ata de Registro de Preços
+
+13.11.4.
+
+ANEXO IV – Endereços de entrega
+
+Suzano, 30 de dezembro de 2026.
+
+RENATA PRISCILA VALENCIO MAGALHÃES
+Secretária Municipal de Educação
+P á g i n a 23 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+ANEXO I - TERMO DE REFERÊNCIA
+1. DEFINIÇÃO DO OBJETO
+1.1 O presente Termo de Referência tem por objeto o Registro de Preços para futura e eventual contratação
+de empresa especializada para fornecimento de kits de uniforme escolar, contemplando todas as etapas
+necessárias à sua produção e entrega, conforme especificações constantes deste Termo de Referência.
+1.2 A solução compreende todas as etapas necessárias à execução do objeto, incluindo o fornecimento das
+matérias-primas, confecção das peças, personalização, controle de qualidade, separação por tamanhos,
+montagem individual dos kits, conferência quantitativa e qualitativa, acondicionamento, identificação,
+transporte e entrega diretamente nas unidades escolares indicadas pela Secretaria Municipal de Educação.
+1.3 Os quantitativos estimados possuem caráter meramente referencial, não constituindo obrigação de
+aquisição integral pela Administração, em razão da adoção do Sistema de Registro de Preços, sendo as
+contratações realizadas de acordo com as necessidades da Secretaria Municipal de Educação durante a
+vigência da Ata.
+1.4 As especificações técnicas dos produtos, composição dos kits, características dos materiais, padrões de
+qualidade, critérios de personalização e demais exigências encontram-se detalhadas neste Anexo –
+Especificações Técnicas, integrante deste Termo de Referência.
+Os locais de entrega constam neste anexo – Relação das Unidades Escolares, observadas as Ordens de
+Fornecimento emitidas pela Administração.
+1.5 Descrição e composição itens/kits:
+Item
+
+Descrição
+
+Unidade
+
+Quant.
+
+Valor unit.
+
+1
+
+CAMISETA MANGA CURTA
+
+unid
+
+70000
+
+R$ 33,00
+
+2
+
+CAMISETA MANGA LONGA
+
+unid
+
+35000
+
+R$ 36,70
+
+3
+
+BERMUDA ESCOLAR
+
+unid.
+
+35000
+
+R$ 47,18
+
+4
+
+AGASALHO COM ZÍPER ESCOLAR
+
+unid
+
+35000
+
+R$ 94,30
+
+5
+
+CALÇA ESCOLAR
+
+unid.
+
+35000
+
+R$ 70,36
+
+6
+
+JAQUETÃO DE INVERNO
+
+unid
+
+35000
+
+R$ 115,90
+
+7
+
+CALÇA INVERNO
+
+unid
+
+35000
+
+R$ 78,00
+
+Composição do kit
+2 CAMISETA MANGA CURTA
+1 CAMISETA MANGA LONGA
+
+P á g i n a 24 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+1 BERMUDA ESCOLAR
+1 AGASALHO COM ZÍPER ESCOLAR
+1 CALÇA ESCOLAR
+1 JAQUETÃO DE INVERNO
+1 CALÇA INVERNO
+
+2. CONDIÇÕES GERAIS DA CONTRATAÇÃO
+2.1 A contratação será realizada mediante licitação na modalidade Pregão Eletrônico, adotando-se o Sistema
+de Registro de Preços, nos termos da Lei Federal nº 14.133/2021 e da regulamentação municipal vigente.
+2.2 A Ata de Registro de Preços terá vigência de 12 (doze) meses, contados da data de sua assinatura,
+podendo ser utilizada durante todo esse período para atendimento das necessidades da Secretaria Municipal
+de Educação, observada a legislação aplicável.
+2.3 A execução ocorrerá de forma parcelada, mediante emissão de Ordens de Fornecimento, de acordo com
+as necessidades da Administração, não havendo obrigação de contratação da totalidade dos quantitativos
+estimados.
+2.4 O objeto caracteriza-se como fornecimento continuado de bens, cuja demanda apresenta variações
+decorrentes do ingresso de novos estudantes, transferências entre unidades escolares, adequações de
+tamanhos, reposições autorizadas e demais necessidades verificadas ao longo do período letivo.
+2.5 A futura contratação observará os princípios da legalidade, impessoalidade, moralidade, publicidade,
+eficiência, planejamento, economicidade, competitividade, sustentabilidade e interesse público, buscando
+assegurar a obtenção da proposta mais vantajosa para a Administração.
+3. FUNDAMENTAÇÃO DA CONTRATAÇÃO
+3.1 A presente contratação decorre da necessidade da Secretaria Municipal de Educação de assegurar a
+continuidade da política pública de distribuição de uniformes escolares aos estudantes da Rede Municipal de
+Ensino, garantindo condições adequadas de identificação, segurança, padronização e permanência dos
+alunos no ambiente escolar.
+3.2 A necessidade da contratação foi devidamente caracterizada e demonstrada no Estudo Técnico Preliminar
+– ETP, elaborado em conformidade com o art. 18 da Lei Federal nº 14.133/2021, no qual foram analisadas
+as alternativas disponíveis no mercado, a estimativa da demanda, a viabilidade técnica e econômica da
+contratação e a solução considerada mais adequada para atendimento do interesse público.
+3.3 O Estudo Técnico Preliminar concluiu que a contratação de solução integrada para confecção,
+personalização, organização, acondicionamento e entrega dos kits de uniforme escolar representa a
+alternativa mais eficiente sob os aspectos técnico, operacional e econômico, reduzindo a necessidade de
+intervenção logística da Administração, simplificando a gestão contratual e proporcionando maior controle da
+qualidade dos produtos fornecidos.
+P á g i n a 25 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+3.4 Este Termo de Referência foi elaborado em consonância com as conclusões constantes do Estudo
+Técnico Preliminar, mantendo compatibilidade entre a necessidade identificada, a solução escolhida e a forma
+de execução da futura contratação.
+4. DESCRIÇÃO DA SOLUÇÃO
+4.1 A solução consiste na contratação de empresa especializada para execução integrada de todas as etapas
+necessárias ao fornecimento dos kits de uniforme escolar destinados aos estudantes da Rede Municipal de
+Ensino de Suzano.
+4.2 A execução compreenderá, no mínimo:
+●
+
+aquisição e fornecimento das matérias-primas;
+
+●
+
+confecção das peças de vestuário;
+
+●
+
+personalização das peças, quando prevista;
+
+●
+
+controle de qualidade durante o processo produtivo;
+
+●
+
+separação das peças conforme os tamanhos definidos pela Administração;
+
+●
+
+montagem individual dos kits;
+
+●
+
+conferência quantitativa e qualitativa;
+
+●
+
+acondicionamento e identificação das embalagens;
+
+●
+
+transporte;
+
+●
+
+entrega diretamente nas unidades escolares constantes do Anexo II.
+
+4.3 Todos os serviços deverão ser executados de forma integrada, sob responsabilidade exclusiva da
+contratada, observando rigorosamente as especificações técnicas estabelecidas no Anexo I e os prazos
+definidos pela Administração.
+4.4 A solução adotada objetiva reduzir etapas intermediárias de armazenamento, separação e redistribuição
+pela Administração, proporcionando maior eficiência logística, padronização dos produtos, controle de
+qualidade e maior agilidade na disponibilização dos uniformes às unidades escolares.
+5. REQUISITOS DA CONTRATAÇÃO
+5.1 Requisitos Gerais
+A contratada deverá possuir capacidade técnica, operacional e logística compatível com os quantitativos
+estimados, assegurando o fornecimento dos kits durante toda a vigência da Ata de Registro de Preços.
+5.2 Requisitos Técnicos
+Todos os produtos deverão ser novos, de primeiro uso, fabricados em conformidade com as especificações
+técnicas constantes do Anexo I deste Termo de Referência.
+Os materiais empregados deverão apresentar qualidade compatível com sua finalidade, garantindo conforto,
+resistência, durabilidade, segurança e adequado acabamento.
+5.3 Requisitos de Produção
+Durante a fabricação deverão ser observados procedimentos que assegurem uniformidade das peças,
+padronização das costuras, regularidade das medidas, correta aplicação das personalizações e controle
+permanente da qualidade dos produtos.
+5.4 Requisitos de Montagem dos Kits
+P á g i n a 26 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Os kits deverão ser montados exatamente conforme a composição estabelecida pela Secretaria Municipal de
+Educação, respeitando os quantitativos de cada peça, os tamanhos informados e a correta identificação de
+cada embalagem.
+Não será admitida substituição de peças, tecidos ou características técnicas sem autorização formal da
+Administração.
+5.5 Requisitos de Embalagem
+Cada kit deverá ser acondicionado individualmente em embalagem resistente, devidamente fechada e
+identificada de forma legível.
+A identificação mínima deverá conter:
+●
+
+nome da unidade escolar;
+
+●
+
+tamanho;
+
+●
+
+composição do kit;
+
+●
+
+outras informações eventualmente definidas pela Administração.
+
+5.6 Requisitos Logísticos
+A contratada será integralmente responsável pelo transporte, carga, descarga e entrega dos kits nas unidades
+escolares indicadas pela Administração, assumindo todos os custos decorrentes dessas atividades.
+5.7 Requisitos de Qualidade
+Antes da entrega, todos os kits deverão passar por conferência quantitativa e qualitativa, de forma a garantir:
+●
+
+composição correta;
+
+●
+
+tamanhos corretos;
+
+●
+
+ausência de defeitos de fabricação;
+
+●
+
+correta personalização;
+
+●
+
+integridade da embalagem;
+
+●
+
+conformidade com o Anexo I.
+
+5.8 Requisitos Legais
+A contratada deverá cumprir toda a legislação aplicável à execução do objeto, especialmente:
+Lei Federal nº 14.133/2021;
+●
+
+legislação trabalhista;
+
+●
+
+legislação previdenciária;
+
+●
+
+normas ambientais aplicáveis;
+
+●
+
+normas técnicas incidentes sobre produtos têxteis;
+
+●
+
+demais normas aplicáveis ao objeto.
+
+6. MODELO DE EXECUÇÃO DO OBJETO
+6.1 Diretrizes Gerais da Execução
+A execução do objeto será realizada de forma parcelada, conforme a necessidade da Secretaria Municipal de
+Educação, mediante emissão de Ordem de Fornecimento, observados os quantitativos, prazos, cronogramas,
+locais de entrega e demais condições estabelecidas neste Termo de Referência.
+
+P á g i n a 27 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+A contratação compreende a execução integral de todas as etapas necessárias ao fornecimento dos kits de
+uniforme escolar, não se limitando à fabricação das peças, mas abrangendo toda a cadeia operacional
+indispensável à entrega do produto final em condições de uso.
+A contratada será responsável por todos os custos diretos e indiretos necessários ao cumprimento do objeto,
+incluindo aquisição de matérias-primas, mão de obra, equipamentos, transporte, tributos, seguros,
+embalagens, identificação dos kits, carga, descarga e demais despesas inerentes à execução contratual.
+6.2 Ordem de Fornecimento
+A execução terá início somente após a emissão da respectiva Ordem de Fornecimento pela Secretaria
+Municipal de Educação.
+Cada Ordem de Fornecimento conterá, no mínimo:
+●
+
+quantitativos;
+
+●
+
+composição dos kits;
+
+●
+
+distribuição por tamanhos;
+
+●
+
+unidades escolares contempladas;
+
+●
+
+cronograma de entrega;
+
+●
+
+demais orientações necessárias à execução.
+
+A emissão da Ordem de Fornecimento constitui autorização formal para início da produção correspondente,
+vedada a fabricação de quantitativos diversos daqueles expressamente autorizados pela Administração.
+6.3 Produção
+Recebida a Ordem de Fornecimento, a contratada deverá iniciar o processo produtivo, observando
+rigorosamente todas as especificações constantes do Anexo I.
+Durante essa etapa deverão ser observados, no mínimo:
+●
+
+conferência das especificações técnicas;
+
+●
+
+seleção dos materiais;
+
+●
+
+controle dimensional das peças;
+
+●
+
+controle das costuras;
+
+●
+
+controle da personalização;
+
+●
+
+controle da qualidade dos tecidos;
+
+●
+
+verificação dos acabamentos;
+
+●
+
+inspeção final das peças produzidas.
+
+Todas as peças deverão apresentar perfeita uniformidade de fabricação, acabamento e qualidade.
+Não serão admitidas diferenças de tonalidade, deformações, falhas de costura, personalizações incorretas,
+tecidos com defeitos ou quaisquer inconformidades que comprometam a utilização dos produtos.
+6.4 Montagem dos Kits
+Após a conclusão da fabricação, a contratada deverá proceder à montagem individual dos kits, observando
+rigorosamente a composição estabelecida pela Secretaria Municipal de Educação.
+Cada kit deverá conter exclusivamente as peças correspondentes ao respectivo tamanho, sendo vedada
+qualquer substituição sem autorização formal da Administração.
+Concluída a montagem, deverá ser realizada conferência individual de cada kit, verificando:
+●
+
+composição;
+P á g i n a 28 | 68
+
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+●
+
+tamanho;
+
+●
+
+personalização;
+
+●
+
+acabamento;
+
+●
+
+integridade das peças;
+
+●
+
+integridade da embalagem.
+
+Essa conferência deverá anteceder obrigatoriamente o envio dos produtos.
+6.5 Embalagem e Identificação
+Cada kit deverá ser acondicionado individualmente em embalagem resistente, compatível com o transporte e
+armazenamento.
+A embalagem deverá preservar integralmente as características dos produtos até o recebimento definitivo.
+Cada volume deverá conter identificação legível contendo, no mínimo:
+Secretaria Municipal de Educação;
+●
+
+unidade escolar;
+
+●
+
+tamanho;
+
+●
+
+identificação do kit;
+
+●
+
+quantitativo;
+
+●
+
+outras informações eventualmente definidas pela Administração.
+
+6.6 Transporte
+O transporte será de inteira responsabilidade da contratada.
+Todos os produtos deverão ser transportados em veículos compatíveis com o volume transportado e em
+condições que preservem a integridade física dos uniformes durante todo o percurso.
+Quaisquer danos ocorridos durante transporte, armazenamento temporário ou descarga serão de inteira
+responsabilidade da contratada.
+6.7 Entrega
+As entregas deverão ocorrer no prazo máximo de 60 (sessenta) dias corridos, contados do recebimento da
+Ordem de Compra, diretamente nas unidades escolares constantes do Anexo II – Locais de Entrega,
+observando os prazos estabelecidos nas respectivas Ordens de Fornecimento.
+Os produtos deverão ser entregues devidamente organizados, identificados e acompanhados da
+documentação necessária para conferência do recebimento.
+A entrega será realizada exclusivamente em dias úteis, durante o horário de funcionamento das unidades
+escolares, salvo orientação diversa da Administração.
+6.8 Recebimento Provisório
+O recebimento provisório ocorrerá no ato da entrega, mediante conferência preliminar dos volumes recebidos
+e verificação das condições aparentes das embalagens.
+O recebimento provisório não implica aceitação definitiva dos produtos nem exonera a contratada da
+responsabilidade por defeitos, vícios ocultos ou inconformidades posteriormente identificadas.
+6.9 Recebimento Definitivo
+O recebimento definitivo ocorrerá após a realização da conferência quantitativa e qualitativa dos produtos
+pela equipe designada pela Administração.
+Serão verificados, dentre outros aspectos:
+P á g i n a 29 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+●
+
+conformidade com a Ordem de Fornecimento;
+
+●
+
+conformidade com o Anexo I;
+
+●
+
+composição dos kits;
+
+●
+
+tamanhos;
+
+●
+
+qualidade dos materiais;
+
+●
+
+acabamento;
+
+●
+
+personalização;
+
+●
+
+quantidade entregue.
+
+Constatada qualquer irregularidade, a Administração notificará formalmente a contratada para promover a
+substituição dos produtos ou a correção das inconformidades no prazo estabelecido neste Termo de
+Referência, sem prejuízo da aplicação das sanções cabíveis.
+7. CRITÉRIOS DA MEDIÇÃO E DE PAGAMENTO
+7.1 Diretrizes Gerais
+A gestão da Ata de Registro de Preços e dos instrumentos dela decorrentes será realizada pela Secretaria
+Municipal de Educação, observando os princípios da legalidade, eficiência, planejamento, economicidade,
+transparência e interesse público.
+O acompanhamento da execução contratual terá caráter preventivo, corretivo e orientador, visando assegurar
+o cumprimento integral das obrigações assumidas pela contratada.
+7.2 Instrumentos de Gestão
+A Administração adotará mecanismos de controle que permitam acompanhar toda a execução contratual,
+incluindo:
+•
+
+emissão de Ordens de Fornecimento;
+
+•
+
+controle dos quantitativos registrados;
+
+•
+
+acompanhamento dos prazos de entrega;
+
+•
+
+verificação da conformidade dos produtos;
+
+•
+
+registro de ocorrências;
+
+•
+
+controle das substituições eventualmente necessárias;
+
+•
+
+acompanhamento das medições e dos pagamentos.
+
+Todos os registros relacionados à execução contratual deverão integrar o processo administrativo
+correspondente, garantindo a rastreabilidade das decisões e a transparência da gestão.
+7.3 Comunicação entre as Partes
+Toda comunicação entre a Administração e a contratada deverá ocorrer, preferencialmente, por meio de
+documentos formais, admitindo-se a utilização de correio eletrônico institucional para tratativas operacionais,
+desde que posteriormente incorporadas aos autos quando produzirem efeitos sobre a execução contratual.
+As solicitações, notificações, orientações técnicas e demais comunicações relevantes deverão ser registradas
+de forma a assegurar a adequada instrução do processo administrativo.
+7.4 Gestão de Ocorrências
+
+P á g i n a 30 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Qualquer irregularidade identificada durante a execução do objeto será registrada e comunicada à contratada,
+que deverá adotar as providências necessárias para sua correção no prazo estabelecido pela Administração,
+sem prejuízo da aplicação das medidas administrativas e sanções previstas na legislação e no contrato.
+8. CRITÉRIOS DE MEDIÇÃO E DE PAGAMENTO
+8.1 Da Medição
+A medição terá por finalidade verificar o efetivo cumprimento das obrigações assumidas pela contratada,
+constituindo requisito indispensável para o processamento do pagamento.
+A aferição da execução será realizada com base nos quantitativos efetivamente entregues e definitivamente
+recebidos pela Administração, observando as Ordens de Fornecimento emitidas, as especificações técnicas
+constantes deste Termo de Referência e as demais condições estabelecidas na contratação.
+8.2 Critérios de Medição
+Para fins de medição serão observados, cumulativamente, os seguintes requisitos:
+I – atendimento integral da Ordem de Fornecimento;
+II – conformidade dos produtos com as especificações técnicas estabelecidas no Anexo I;
+III – correta composição dos kits;
+IV – conformidade dos tamanhos solicitados;
+V – qualidade dos materiais empregados;
+VI – conformidade da personalização;
+VII – integridade das embalagens;
+VIII – entrega nos locais e prazos estabelecidos.
+A existência de qualquer irregularidade poderá implicar a suspensão da medição correspondente até sua
+regularização.
+8.3 Produtos Rejeitados
+Os produtos que apresentarem defeitos de fabricação, divergências de quantitativos, desconformidade com
+as especificações técnicas ou qualquer outra irregularidade não serão considerados para fins de medição,
+devendo ser substituídos pela contratada no prazo estabelecido pela Administração, sem qualquer ônus
+adicional.
+8.4 Aceite da Medição
+Concluída a conferência e constatada a conformidade da execução, será emitido o documento de recebimento
+definitivo, que servirá de fundamento para a liquidação da despesa e posterior pagamento.
+9. CRITÉRIOS DE SELEÇÃO DO FORNECEDOR
+9.1 Modalidade de Licitação
+A seleção do fornecedor será realizada mediante Pregão Eletrônico, pelo Sistema de Registro de Preços, nos
+termos da Lei Federal nº 14.133/2021, do Decreto Municipal nº 10.010/2024 e das demais normas aplicáveis
+à matéria.
+
+P á g i n a 31 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+A modalidade adotada mostra-se adequada em razão da natureza do objeto, caracterizado como
+fornecimento de bens comuns, cujos padrões de desempenho e qualidade podem ser objetivamente definidos
+neste Termo de Referência.
+9.2 Critério de Julgamento
+O julgamento das propostas será realizado pelo critério de menor preço por lote único, observadas as
+especificações técnicas, requisitos de habilitação e demais condições estabelecidas no Edital e seus anexos.
+9.3 Justificativa da Adoção de Lote Único
+A adoção do critério de julgamento por lote único decorre da natureza integrada da solução pretendida pela
+Administração.
+O objeto da contratação compreende um conjunto de atividades interdependentes, que engloba desde a
+aquisição das matérias-primas até a confecção, personalização, separação por tamanhos, montagem dos
+kits, conferência, acondicionamento, identificação, transporte e entrega nas unidades escolares.
+A eventual divisão da contratação entre diferentes fornecedores poderia comprometer a padronização dos
+produtos, dificultar a coordenação das etapas de execução, aumentar os custos administrativos e logísticos,
+gerar conflitos na definição de responsabilidades e ampliar os riscos de atrasos, inconsistências na montagem
+dos kits e falhas na entrega.
+Além disso, a execução por um único fornecedor proporciona maior eficiência operacional, simplifica a gestão
+contratual, facilita o acompanhamento da execução, reduz o número de interfaces administrativas e assegura
+maior uniformidade na qualidade dos produtos fornecidos.
+Dessa forma, conclui-se que a adoção de lote único representa a alternativa mais vantajosa para a
+Administração, em consonância com os princípios da eficiência, economicidade, planejamento e interesse
+público, bem como com as conclusões apresentadas no Estudo Técnico Preliminar.
+9.4 Habilitação Jurídica
+A licitante deverá atender às exigências de habilitação jurídica previstas na Lei Federal nº 14.133/2021 e no
+instrumento convocatório.
+9.5 Regularidade Fiscal, Social e Trabalhista
+A licitante deverá comprovar sua regularidade fiscal, social e trabalhista, mediante apresentação da
+documentação exigida pela legislação vigente e pelo Edital.
+9.6 Qualificação Econômico-Financeira
+A qualificação econômico-financeira será exigida na forma da legislação vigente e do Edital, de modo a
+demonstrar a capacidade da licitante para executar satisfatoriamente as obrigações decorrentes da futura
+contratação.
+9.7 Qualificação Técnica
+Apresentação de atestado(s) de comprovação de aptidão para desempenho de atividade pertinente e
+compatível em características, quantidades e prazos, com o objeto desta licitação, fornecido(s) por pessoas
+jurídicas de direito público ou privado.
+A Administração poderá exigir, conforme previsto no Edital, documentos complementares destinados à
+comprovação da capacidade técnica, tais como amostras, laudos, catálogos ou certificados, quando
+necessários à adequada avaliação da conformidade dos produtos ofertados.
+P á g i n a 32 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+10. ESTIMATIVA DO VALOR DA CONTRATAÇÃO
+10.1 O valor estimado da contratação foi apurado mediante pesquisa de preços realizada em conformidade
+com a legislação vigente, considerando parâmetros que refletem os preços praticados no mercado para
+objetos de natureza semelhante.
+10.2 A pesquisa de preços integra os autos do processo administrativo e serviu de referência para definição
+do valor estimado da contratação, observando metodologia compatível com as características do objeto.
+10.3 Os valores unitários e totais estimados encontram-se demonstrados na planilha de formação de preços
+que integra o processo administrativo, constituindo referência para análise da vantajosidade das propostas
+apresentadas.
+11. ADEQUAÇÃO ORÇAMENTÁRIA
+11.1 A presente contratação será realizada mediante Sistema de Registro de Preços, razão pela qual a
+indicação da disponibilidade orçamentária será exigida apenas por ocasião da formalização das contratações
+decorrentes da Ata de Registro de Preços, observadas as disposições da Lei Federal nº 14.133/2021.
+11.2 As despesas decorrentes das futuras contratações correrão por conta das dotações orçamentárias
+próprias da Secretaria Municipal de Educação, consignadas no orçamento vigente à época da emissão da
+respectiva Nota de Empenho.
+12. ESPECIFICAÇÃO DOS ITENS
+12.1 As especificações técnicas dos produtos objeto da contratação encontram-se integralmente descritas no
+Anexo I – Especificações Técnicas, parte integrante deste Termo de Referência.
+12.2 O Anexo I estabelece, dentre outros aspectos:
+●
+
+composição dos kits;
+
+●
+
+especificação individual das peças;
+
+●
+
+características dos tecidos;
+
+●
+
+gramaturas;
+
+●
+
+aviamentos;
+
+●
+
+modelagem;
+
+●
+
+acabamentos;
+
+●
+
+personalização;
+
+●
+
+embalagens;
+
+●
+
+identificação;
+
+●
+
+tolerâncias dimensionais;
+
+●
+
+padrões mínimos de qualidade.
+
+12.3 Todos os produtos fornecidos deverão observar rigorosamente as especificações constantes do referido
+Anexo, não sendo admitidas substituições de materiais ou alterações das características técnicas sem prévia
+autorização formal da Administração.
+13. LOCAL DE ENTREGA
+P á g i n a 33 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+13.1 As entregas deverão ser realizadas diretamente nas unidades escolares da Rede Municipal de Ensino
+de Suzano, conforme relação constante do Anexo II – Locais de Entrega.
+13.2 Os quantitativos destinados a cada unidade serão definidos pela Secretaria Municipal de Educação por
+meio das respectivas Ordens de Fornecimento.
+13.3 A contratada deverá observar os horários de funcionamento das unidades escolares, adotando todas as
+providências necessárias para realização das entregas sem prejuízo das atividades escolares.
+13.4 Eventuais alterações de endereço, inclusão de novas unidades escolares ou ajustes na logística de
+distribuição poderão ser determinados pela Administração durante a vigência da Ata de Registro de Preços,
+desde que não impliquem alteração do objeto contratado.
+14. LOGÍSTICA REVERSA
+14.1 Em razão da natureza do objeto, não se aplica sistema obrigatório de logística reversa nos termos da
+Lei Federal nº 12.305/2010.
+14.2 Sem prejuízo do disposto no item anterior, a contratada deverá adotar boas práticas ambientais durante
+a execução contratual, promovendo a destinação ambientalmente adequada dos resíduos gerados em seu
+processo produtivo, especialmente retalhos de tecido, embalagens, resíduos têxteis e demais materiais
+utilizados na fabricação dos produtos.
+14.3 Sempre que tecnicamente possível, deverão ser priorizadas embalagens que reduzam a geração de
+resíduos, sem comprometer a proteção e integridade dos produtos durante transporte e armazenamento.
+15. GARANTIA
+15.1 A Contratada responderá pela qualidade dos produtos fornecidos durante todo o prazo legal de garantia
+previsto no Código de Defesa do Consumidor e na legislação aplicável.
+Independentemente da garantia legal, a Contratada permanecerá responsável pela substituição de quaisquer
+peças que apresentem defeitos de fabricação, vícios de qualidade, falhas de acabamento, divergências de
+tamanho, personalização inadequada ou qualquer desconformidade em relação às especificações técnicas
+estabelecidas neste Termo de Referência.
+A substituição deverá ocorrer sem qualquer ônus para a Administração, inclusive quanto às despesas de
+transporte.
+16. PAGAMENTOS
+16.1 O pagamento será efetuado via remessa eletrônica, através da Tesouraria da PREFEITURA MUNICIPAL
+DE SUZANO, até o vigésimo (20º) dia após a dezena da entrega do material ou da conclusão dos serviços.
+A data da atestação deverá ser aquela em que efetivamente ocorreu a entrega do material ou a conclusão
+dos serviços contratados, a qual servirá como data-base para a contagem do prazo de pagamento. Os
+pagamentos serão liberados desde que os bens fornecidos tenham sido aceitos de forma definitiva, pelo setor
+competente da PREFEITURA MUNICIPAL DE SUZANO.
+16.2 A liquidação da despesa ficará condicionada à verificação da regularidade da execução contratual e da
+manutenção das condições de habilitação da contratada, especialmente quanto à regularidade fiscal,
+trabalhista e previdenciária.
+P á g i n a 34 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+16.3 Constatada qualquer irregularidade na documentação apresentada ou na execução do objeto, o
+pagamento permanecerá suspenso até sua regularização, sem prejuízo das demais medidas administrativas
+cabíveis.
+16.4 O pagamento será realizado conforme prazo estabelecido pela legislação municipal e pelas normas
+financeiras da Administração, contado da liquidação regular da despesa.
+16.5 Somente serão pagos os quantitativos efetivamente fornecidos, recebidos definitivamente e aceitos pela
+Administração.
+16.6 A existência de produtos rejeitados, pendências na substituição de materiais ou quaisquer irregularidades
+na execução contratual poderá ensejar a suspensão da liquidação da despesa e do respectivo pagamento,
+até a completa regularização das inconformidades apontadas pela Administração.
+16.7 Os preços poderão ser reajustados com base no índice INPC-IBGE, mediante requerimento expresso
+da Contratada, após transcorridos 12 meses contados da data da assinatura da Ata de Registro de Preços,
+em Processo Administrativo próprio, que será apreciado pela secretaria gestora.
+17. ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS
+17.1. Os preços registrados poderão ser alterados ou atualizados em decorrência de redução dos preços
+praticados no mercado ou de fatos que comprovadamente elevem os custos do fornecimento, observadas as
+disposições da Lei Federal nº 14.133/2021 e da regulamentação municipal aplicável.
+17.2. O reajustamento dos preços, quando cabível, observará a periodicidade mínima de 12 (doze) meses,
+contados da data-base do orçamento estimado da contratação, mediante aplicação do índice INPC/IBGE.
+17.3. O restabelecimento do equilíbrio econômico-financeiro poderá ser solicitado mediante requerimento
+fundamentado, acompanhado de documentação comprobatória, nas hipóteses previstas no art. 124, inciso II,
+alínea “d”, da Lei Federal nº 14.133/2021.
+17.4. Os pedidos de alteração ou atualização dos preços deverão ser formalizados em processo
+administrativo próprio, para análise e manifestação da Administração, observadas as condições estabelecidas
+no edital, na Ata de Registro de Preços e na legislação aplicável.
+18. GESTÃO E FISCALIZAÇÃO
+18.1 Diretrizes Gerais
+A execução da Ata de Registro de Preços e dos instrumentos dela decorrentes será acompanhada e
+fiscalizada por servidores formalmente designados pela autoridade competente, observadas as disposições
+da Lei Federal nº 14.133/2021 e da regulamentação municipal aplicável.
+A atuação da equipe de gestão contratual terá caráter preventivo, orientador e fiscalizador, visando assegurar
+o cumprimento integral das obrigações assumidas pela contratada.
+18.2 Do Gestor do Contrato
+Compete ao Gestor do Contrato, dentre outras atribuições previstas na legislação e nos normativos internos:
+I – acompanhar a execução global da contratação;
+II – controlar a vigência da Ata de Registro de Preços e dos instrumentos dela decorrentes;
+III – acompanhar a execução financeira e administrativa da contratação;
+P á g i n a 35 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+IV – adotar providências para manutenção do equilíbrio contratual, quando cabíveis;
+V – solicitar aplicação de sanções, quando constatado descumprimento contratual;
+VI – promover a comunicação entre a Administração e a contratada em questões relacionadas à gestão
+contratual.
+18.3 Do Fiscal do Contrato
+Compete ao Fiscal do Contrato:
+I – acompanhar diretamente a execução do objeto;
+II – verificar a conformidade dos produtos fornecidos;
+III – conferir quantitativos, especificações e qualidade dos materiais;
+IV – registrar ocorrências verificadas durante a execução;
+V – comunicar imediatamente ao Gestor do Contrato quaisquer irregularidades identificadas;
+VI – atestar o recebimento definitivo dos produtos, quando constatada sua conformidade.
+18.4 Das Ocorrências
+Toda ocorrência relacionada à execução contratual deverá ser registrada em documento próprio, permitindo
+a adequada instrução do processo administrativo.
+Quando identificadas irregularidades, a contratada será formalmente notificada para promover as correções
+necessárias no prazo estabelecido pela Administração.
+Persistindo o descumprimento das obrigações contratuais, poderão ser aplicadas as sanções administrativas
+previstas na Lei Federal nº 14.133/2021, assegurados o contraditório e a ampla defesa.
+18.5 Das Reuniões de Acompanhamento
+Sempre que necessário, a Administração poderá convocar reuniões técnicas com representantes da
+contratada para acompanhamento da execução contratual, alinhamento de cronogramas, esclarecimento de
+dúvidas operacionais e definição de medidas destinadas ao aperfeiçoamento da execução do objeto.
+As deliberações decorrentes dessas reuniões deverão ser registradas nos autos do processo administrativo,
+quando produzirem efeitos sobre a execução contratual.
+Gestor: Regiane de Fátima Ribeiro Rodrigues, matrícula 15645
+Fiscal: Ryan Vieira Campos, matrícula 21821
+
+P á g i n a 36 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+ANEXO II – ESPECIFICAÇÕES TÉCNICAS DOS ITENS E ENDEREÇOS
+1. CAMISETA ESCOLAR MANGA CURTA
+
+DESCRIÇÃO DO PRODUTO:
+Confeccionada em meia malha PA (50% Poliéster e 50% Algodão) com sua gramatura de 165 g/m², na cor
+Branca Pantone 11-4800 TPX. Suas mangas e detalhes laterais deverão ser confeccionados em tecido PA
+(50% Poliéster e 50% Algodão) com sua gramatura de 165 g/m², na cor azul marinho Pantone 19-3921 TPX.
+Entre o corpo principal e o detalhe lateral na parte frontal da camiseta, deverá conter um friso medindo este
+na peça pronta 3mm, confeccionado em tecido PA (50% Poliéster e 50% Algodão) com sua gramatura de 165
+g/m², na cor Vermelho Pantone 19-1664 TPX. A camiseta escolar manga curta deverá possuir uma gola
+retilínea.
+Os ombros, laterais e mangas deverão ser costurados em máquina overloque. A barra da camiseta deverá
+ser costurada em máquina galoneira 2 agulhas largas com 2,0 cm pronta. Para confecção desta peça deverá
+ser utilizada a linha em 100% poliéster, n°120, na cor do tecido. A peça deve estar limpa e íntegra, isenta de
+qualquer defeito que comprometa a sua apresentação.
+Na lateral do lado esquerdo da peça na parte interna da camiseta deve ser costurada uma etiqueta de
+Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter permanente e
+indelével.
+Etiqueta de Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter
+permanente e indelével. Os caracteres tipográficos dos indicativos na cor preta devendo ser uniformes e
+informar a razão social, CNPJ, marca, composição do tecido, símbolos/instruções de lavagem, tamanho. As
+etiquetas devem cumprir as obrigações descritas no Regulamento Técnico Mercosul sobre Etiquetagem de
+Produtos Têxteis, determinadas pela Portaria Inmetro nº 118/2021.
+FIGURA 1:
+A camiseta escolar manga curta deverá possuir uma gola retilínea dupla, em formato tipo “V” transpassada
+para o lado esquerdo, bico feito na reta, pregada na overlock, composta de material 100% Acrílica. Essa gola
+deverá ser nas cores: azul marinho Pantone 19-3921 TPX, Vermelho Pantone 19-1664 TPX e Branco Pantone
+11-4800 TPX. Observe a ilustração:
+P á g i n a 37 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+Imagem Ilustrativa
+2,8 cm com fio tinto 100% acrílico na cor Azul Marinho na sua parte interna. Pantone 19-3921 TPX
+0,7 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921 TPX
+
+0,2 cm com fio tinto 100% acrílico na cor Vermelho
+
+Pantone 19-1664 TPX
+
+0,4 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921 TPX
+
+0,2 cm com fio tinto 100% acrílico na cor Branco
+
+Pantone 11-4800 TPX
+
+1,3 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921 TPX
+
+FIGURA 2:
+Na camiseta do lado esquerdo de quem veste, deverá conter um silkscreen do Brasão da Prefeitura em suas
+cores oficiais, com medidas de 4,7cm x 5,5cm para grades de tamanho do 2 ao 8, e 6,5cm x 7,5cm, para
+grades de tamanho do 10 ao GG conforme layout abaixo, e que não comprometa sua qualidade.
+
+FIGURA 3:
+Na frente da camiseta, do lado direito de quem veste, deverá conter um silkscreen de duas cores,
+respectivamente de cima para baixo: azul marinho Pantone 19-3921 TPX e Vermelho Pantone 19-1664
+TPX, sendo que na parte do silkscreen Azul Marinho deverá conter o nome da cidade “PREFEITURA DE
+SUZANO” em letra Arial vazado.
+Altura da faixa Azul Marinho 1,5 cm e da faixa Vermelha de 1 cm, com aproximadamente 5mm de distância
+entre elas.
+P á g i n a 38 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+FIGURA 4:
+Nas costas da camiseta, centralizado, deverá conter um silkscreen com o escrito “EDUCAÇÃO” em fonte de
+letra Arial, na cor Azul Marinho Pantone 19- 3921 TPX, e a escrita “SUZANO”, logo abaixo da palavra
+Educação, posicionado para o lado direito, em fonte ARIAL, na cor Vermelho Pantone 19-1664 TPX, conforme
+anexo abaixo.
+
+TABELA DE MEDIDAS:
+Medidas em
+centímetros
+
+TAMANHOS
+
+TAMANHOS
+➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Comprimento
+do corpo
+
+40
+
+43
+
+47,5
+
+52
+
+56
+
+59
+
+63
+
+66,5
+
+68
+
+69
+
+72,5
+
+76
+
+Largura do
+corpo
+
+32
+
+36
+
+37,5
+
+38
+
+42
+
+44,5
+
+47,5
+
+50
+
+54
+
+56
+
+59
+
+63
+
+Comprimento
+da manga
+
+11
+
+12
+
+13,5
+
+16,5
+
+16,5
+
+18
+
+20
+
+21
+
+23
+
+25
+
+25,5
+
+27
+
+Abertura da
+Cava
+
+14
+
+15,5
+
+17
+
+18,5
+
+19
+
+20
+
+21,5
+
+23
+
+24,5
+
+25
+
+26
+
+26,5
+
+Abertura da
+Manga Total
+
+23
+
+25
+
+26
+
+27
+
+29
+
+31
+
+32
+
+34
+
+35
+
+38
+
+40
+
+42
+
+P á g i n a 39 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+Comprimento
+do Ombro
+
+8
+
+8,5
+
+9
+
+9,5
+
+10,5
+
+11
+
+11,5
+
+12
+
+13
+
+13,5
+
+15
+
+16
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR 12.071/02
+
+EMBALAGEM:
+O produto deve ser devidamente dobrado e embalado individualmente em uma embalagem de plástico
+transparente no tamanho adequado ao produto. Posteriormente o produto deve ser encaixotado em caixas
+de papelão resistentes e padronizado devidamente identificado com o nome do fornecedor, produtos,
+tamanhos, quantidades constantes na caixa, condições de empilhamento e demais informações necessárias
+quando do recebimento, conferência e estocagem.
+2. CAMISETA ESCOLAR MANGA LONGA
+
+DESCRIÇÃO DO PRODUTO:
+Confeccionada em meia malha PA (50% Poliéster e 50% Algodão) com sua gramatura de 165 g/m², na cor
+Branca Pantone 11-4800 TPX. Suas mangas e detalhes laterais deverão ser confeccionados em tecido PA
+(50% Poliéster e 50% Algodão) com sua gramatura de 165 g/m², na cor azul marinho Pantone 19-3921 TPX.
+Entre o corpo principal e o detalhe lateral na parte frontal da camiseta, deverá conter um friso medindo este
+na peça pronta 3mm, confeccionado em tecido PA (50% Poliéster e 50% Algodão) com sua gramatura de 165
+g/m², na cor Vermelho Pantone 19-1664 TPX. A camiseta escolar manga longa deverá possuir uma gola
+retilínea.
+Os ombros, laterais e mangas deverão ser costurados em máquina overloque. A barra da camiseta deverá
+ser costurada em máquina galoneira 2 agulhas largas com 2,0 cm pronta. Os punhos deverão ser
+confeccionados em Ribana 1x1 composta de 98% Algodão e 2 % Elastano gramatura de 180g/m² malha
+sanfonada, dupla, com largura de 5cm na peça acabada, cor Azul Marinho Pantone 19-3921 TPX.
+P á g i n a 40 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Para confecção desta peça deverá ser utilizada a linha em 100% poliéster, nº120, na cor do tecido. A peça
+deve estar limpa e integra, isenta de qualquer defeito que comprometa a sua apresentação.
+Na lateral do lado esquerdo da peça na parte interna da camiseta deve ser costurada uma etiqueta de
+Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter permanente e
+indelével.
+Etiqueta de Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter
+permanente e indelével. Os caracteres tipográficos dos indicativos na cor preta devendo ser uniformes e
+informar a razão social, CNPJ, marca, composição do tecido, símbolos/instruções de lavagem, tamanho. As
+etiquetas devem cumprir as obrigações descritas no Regulamento Técnico MERCOSUL sobre Etiquetagem
+de Produtos Têxteis, determinadas pela Portaria Inmetro nº 118/2021.
+FIGURA 1:
+A camiseta escolar manga longa deverá possuir uma gola retilínea dupla, em formato tipo “V” transpassada
+para o lado esquerdo, bico feito na reta, pregada na overlock, composta de material 100% Acrílico. Essa gola
+deverá ser nas cores: Azul Marinho Pantone 19-3921 TPX, Vermelho Pantone 19-1664 TPX e Branco Pantone
+11-4800 TPX. Observe a ilustração:
+
+Imagem Ilustrativa
+2,8 cm com fio tinto 100% acrílico na cor Azul Marinho na sua parte interna. Pantone 19-3921 TPX
+0,7 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921 TPX
+
+0,2 cm com fio tinto 100% acrílico na cor Vermelho
+
+Pantone 19-1664 TPX
+
+0,4 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921 TPX
+
+0,2 cm com fio tinto 100% acrílico na cor Branco
+
+Pantone 11-4800 TPX
+
+1,3 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921 TPX
+
+FIGURA 2:
+
+P á g i n a 41 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Na camiseta do lado esquerdo de quem veste, deverá conter um silkscreen do Brasão da Prefeitura em suas
+cores oficiais, com medidas de 4,7cm x 5,5cm para grades de tamanho do 2 ao 8, e 6,5cm x 7,5cm, para
+grades de tamanho do 10 ao GG conforme layout abaixo, e que não comprometa sua qualidade.
+FIGURA 3:
+
+Na frente da camiseta, do lado direito de quem veste, deverá conter um silkscreen de duas cores,
+respectivamente de cima para baixo: Azul marinho Pantone 19-3921 TPX e Vermelho Pantone 19-1664 TPX,
+sendo que na parte do silkscreen Azul Marinho deverá conter o nome da cidade “PREFEITURA DE SUZANO”
+em letra Arial vazado.
+Altura da faixa azul Marinho 1,5 cm e da faixa Vermelho de 1 cm, com aproximadamente 5mm de distância
+entre elas.
+
+FIGURA 4:
+Nas costas da camiseta, centralizado, deverá conter um silkscreen com o escrito “EDUCAÇÃO” em fonte de
+letra Arial, na cor Azul Marinho Pantone 19-3921 TPX, e a escrita “SUZANO”, logo abaixo da palavra
+Educação, posicionado para o lado direito, em fonte ARIAL, na cor Vermelho Pantone 19-1664 TPX, conforme
+anexo abaixo.
+
+P á g i n a 42 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+TABELA DE MEDIDAS:
+Medidas
+em
+centímetro
+s
+
+TAMANHOS
+
+TAMANHO
+S ➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Comprime
+nto do
+corpo
+
+40
+
+43
+
+47,5
+
+52
+
+56
+
+59
+
+63
+
+66,5
+
+68
+
+69
+
+72,5
+
+76
+
+Largura do 32
+corpo
+
+36
+
+37,5
+
+38
+
+42
+
+44,5
+
+47,5
+
+50
+
+54
+
+56
+
+59
+
+63
+
+Comprime
+nto da
+manga
+sem
+punho
+
+31
+
+35
+
+38,5
+
+42,5
+
+45,5
+
+48,5
+
+50,5
+
+52
+
+54
+
+56
+
+57
+
+61
+
+Abertura
+da Cava
+Reta
+
+14
+
+15,5
+
+17
+
+18,5
+
+19
+
+20
+
+21,5
+
+23
+
+24,5
+
+25
+
+26
+
+26,5
+
+Comprime
+nto do
+Ombro
+
+8
+
+8,5
+
+9
+
+9,5
+
+10,5
+
+11
+
+11,5
+
+12
+
+13
+
+13,5
+
+15
+
+16
+
+Comprime
+nto do
+punho
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+5
+
+Largura do 16
+punho
+Total
+
+16
+
+16
+
+17
+
+17
+
+18
+
+18
+
+19
+
+19
+
+20
+
+21
+
+22
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR
+12.071/02
+EMBALAGEM:
+O produto deve ser devidamente dobrado e embalado individualmente em uma embalagem de plástico
+transparente no tamanho adequado ao produto. Posteriormente o produto deve ser encaixotado em caixas
+de papelão resistentes e padronizadas devidamente identificada com o nome do fornecedor, produtos,
+tamanhos, quantidades constantes na caixa, condições de empilhamento e demais informações necessárias
+quando do recebimento, conferência, estocagem.
+3. BERMUDA ESCOLAR:
+
+P á g i n a 43 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+DESCRIÇÃO DO PRODUTO:
+Confeccionada em malha 78% Poliéster, 22% Poliamida, tipo de malha em malharia Urdume com gramatura
+de 175 g/m², na cor Azul marinho Pantone 19-3921 TPX, com bolsos tipo faca nas laterais no mesmo tecido,
+rebatido em máquina reta 1 agulha, a 0,6 cm de distância da lateral no próprio tecido na cor do corpo.
+Na bermuda do lado esquerdo de quem veste, deverá conter um silkscreen do Brasão da Prefeitura em suas
+cores oficiais, com medidas de 4,7cm x 5,5cm para grades de tamanho do 2 ao 8, e 6,5cm x 7,5cm, para
+grades de tamanho do 10 ao GG conforme layout abaixo, e que não comprometa sua qualidade.
+
+Costurado nas laterais externas das pernas uma faixa de 20 mm de largura do mesmo tecido do corpo
+principal, na cor Vermelho Pantone 19-1664 TPX conforme layout acima. Na cintura deverá ser costurado
+elástico de 4,0 cm de largura pregado em máquina overloque e rebatido em máquina catraca quatro agulhas
+ponto corrente para todos os tamanhos.
+As bainhas da barra deverão ser costuradas com 2,0 cm pronto costurado em máquina galoneira duas
+agulhas largas. As costuras do entre pernas, laterais e ganchos da peça devem ser costuradas em máquina
+overlock. Para confecção desta peça deverá ser utilizada a linha em 100% poliéster, n°120, na cor do tecido.
+A peça deve estar limpa e integra, isenta de qualquer defeito que comprometa a sua apresentação.
+No meio do gancho das costas na parte interna da bermuda deve ser costurada uma etiqueta de Identificação:
+A etiqueta de identificação deve ser de tecido branco, afixada em caráter permanente e indelével.
+Etiqueta de Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter
+permanente e indelével na parte interna de cada peça, no centro do gancho traseiro. Os caracteres
+tipográficos dos indicativos na cor preta devendo ser uniformes e informar a razão social, CNPJ, marca,
+P á g i n a 44 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+composição do tecido, símbolos/instruções de lavagem, tamanho. As etiquetas devem cumprir as obrigações
+descritas no Regulamento Técnico Mercosul sobre Etiquetagem de Produtos Têxteis, determinadas pela
+Portaria Inmetro nº 118/2021.
+TABELA DE MEDIDAS:
+Medidas em
+centímetros
+
+TAMANHOS
+
+TAMANHOS
+➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Gancho
+frente sem
+cós
+
+19
+
+20
+
+21,5
+
+22,5
+
+24
+
+25
+
+26
+
+27,5
+
+29,5
+
+31
+
+32,5
+
+34
+
+Gancho
+costas sem
+cós
+
+22
+
+23
+
+24,5
+
+25,5
+
+27
+
+28
+
+29,5
+
+30,5
+
+33,5
+
+35
+
+36,5
+
+38
+
+Cintura com
+elástico
+
+48
+
+50
+
+52
+
+54
+
+56
+
+60
+
+64
+
+68
+
+74
+
+78
+
+82
+
+86
+
+Coxa total
+
+44
+
+46
+
+50
+
+52
+
+54
+
+56
+
+58
+
+60
+
+64
+
+68
+
+72
+
+76
+
+Entre pernas
+
+20
+
+23
+
+24
+
+25
+
+27
+
+28
+
+29
+
+30
+
+32
+
+34
+
+34,5
+
+35,5
+
+Abertura do
+bolso
+
+11
+
+11
+
+11
+
+11
+
+14
+
+14
+
+14
+
+14
+
+15
+
+15
+
+15
+
+15
+
+Compriment
+o total com
+cós
+
+41
+
+43
+
+45
+
+47
+
+50
+
+52
+
+54
+
+56
+
+60
+
+63
+
+65
+
+68
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR
+12.071/02
+
+P á g i n a 45 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+4. AGASALHO COM ZIPER ESCOLAR TRADICIONAL:
+
+DESCRIÇÃO DO PRODUTO:
+Agasalho com zíper na cor Azul Marinho Pantone 19-3921 TPX em Malha 78% Poliéster e 22% Poliamida
+tipo de malha em malharia Urdume, acabamento final prefixação, felpado, fixado, felpa alta, com gramatura
+de 175 g/m². Punhos, barra e gola em retilínea dupla. Nas laterais deverão conter bolsos tipo faca a 0,6 cm
+de distância da lateral no próprio tecido na cor do corpo.
+O Agasalho com zíper, deverá ter na frente do lado esquerdo de quem veste um silkscreen do Brasão da
+Prefeitura em suas cores oficiais, com medidas de 4,7cm x 5,5cm para grades de tamanho do 2 ao 8, e 6,5cm
+x 7,5cm, para grades de tamanho do 10 ao GG conforme layout abaixo, e que não comprometa sua qualidade.
+Na parte inferior das mangas, deverá ter um recorte de 5,0cm de largura para cada lado do mesmo tecido do
+
+corpo principal na cor Vermelho Pantone 19-1664 TPX.
+No centro das mangas deverá ter uma faixa de 20 mm do mesmo tecido do corpo principal na cor Vermelho
+Pantone 19-1664 TPX. O agasalho com zíper deverá ter gola, barra e punhos em retilínea conformes anexo
+abaixo.
+O Agasalho com zíper deverá ter abertura frontal com zíper destacável de nylon, na cor Azul marinho Pantone
+19-3921 TPX, de acordo com a cor do tecido do corpo, com fechamento da barra até o final da gola
+pespontado em máquina reta de 1 agulha com aproximadamente 5 mm.
+P á g i n a 46 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Na lateral do lado esquerdo da peça na parte interna da jaqueta deve ser costurada uma etiqueta de
+Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em carácter permanente e
+indelével.
+Etiqueta de Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter
+permanente e indelével na parte interna de cada peça. Os caracteres tipográficos dos indicativos na cor preta
+devendo ser uniformes e informar a razão social, CNPJ, marca, composição do tecido, símbolos/instruções
+de lavagem, tamanho. As etiquetas devem cumprir as obrigações descritas no Regulamento Técnico Mercosul
+sobre Etiquetagem de Produtos Têxteis, determinadas pela Portaria Inmetro nº 118/2021.
+FIGURA 1:
+Nas costas do Agasalho com zíper, centralizado na parte superior, deverá conter um silkscreen com o escrito
+“EDUCAÇÃO” em fonte de letra Arial, na cor Branco Pantone 11-4800 TPX, e a escrita “SUZANO”, logo abaixo
+da palavra Educação, posicionado para o lado direito, em fonte Arial, na cor Vermelho Pantone 19-1664 TPX,
+conforme anexo abaixo:
+
+FIGURA 2:
+O Agasalho com zíper escolar deverá possuir BARRA, PUNHOS E GOLA em retilínea dupla composta de
+material 100% Acrílica. Essa gola deverá ser nas cores: Azul Marinho Pantone 19-3921 TPX, Vermelho
+Pantone 19-1664 TPX e Branco Pantone 11-4800 TPX. Observe a ilustração.
+4,4 cm com fio tinto 100% acrílico na cor Azul Marinho na sua parte Pantone 19-3921TPX
+interna.
+1,0 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921TPX
+
+0,4 cm com fio tinto 100% acrílico na cor Vermelho
+
+Pantone 19-1664 TPX
+
+1,3 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921TPX
+
+0,4 cm com fio tinto 100% acrílico na cor Branco
+
+Pantone 11-4800 TPX
+
+1,3 cm com fio tinto 100% acrílico na cor Azul Marinho
+
+Pantone 19-3921TPX
+
+TABELA DE MEDIDAS:
+
+P á g i n a 47 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+Medidas em
+centímetros
+
+TAMANHOS
+
+TAMANHOS ➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Comprimento
+Total Sem Barra
+
+42
+
+45
+
+48
+
+51
+
+54
+
+57
+
+60
+
+63
+
+66
+
+69
+
+72
+
+75
+
+Torax
+
+42
+
+44
+
+46
+
+48
+
+50
+
+52
+
+54
+
+56
+
+58
+
+60
+
+62
+
+64
+
+Cava reta
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+27
+
+28
+
+Altura da barra
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+Altura da gola
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+Comprimento da
+manga a partir
+da gol sem
+punho
+
+37,5
+
+41,5
+
+46
+
+49,5
+
+53,5
+
+57,5
+
+61,5
+
+65
+
+68
+
+71,5
+
+74,5
+
+75,5
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR 12.071/02
+
+5. CALÇA ESCOLAR TRADICIONAL:
+
+DESCRIÇÃO DO PRODUTO:
+P á g i n a 48 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+A calça escolar na cor Azul Marinho Pantone 19-3921 TPX em Malha 78% Poliéster e 22% Poliamida tipo de
+malha em malharia Urdume, acabamento final prefixação, felpado, fixado, felpa alta, com gramatura de 175
+g/m², a calça deverá conter bolsos tipo faca nas laterais a 0,6 cm de distância da lateral no próprio tecido na
+cor do corpo.
+Costurado nas laterais externas das pernas uma faixa de 20 mm de largura na cor Vermelho Pantone 191664 TPX, do mesmo tecido do corpo principal. Na cintura deverá ser costurado elástico de 4,0 cm de largura
+pregado em máquina overloque e rebatido em máquina catraca quatro agulhas ponto corrente para todos os
+tamanhos.
+Barras com acabamento em máquina galoneira duas agulhas bitola larga, medindo 2 cm acabada. No meio
+do gancho das costas na parte interna da calça deve ser costurada uma etiqueta de Identificação: A etiqueta
+de identificação deve ser de tecido branco, afixada em caráter permanente e indelével na parte interna de
+cada peça.
+Os caracteres tipográficos dos indicativos na cor preta devendo ser uniformes e informar a razão social, CNPJ,
+marca, composição do tecido, símbolos/instruções de lavagem, tamanho. As etiquetas devem cumprir as
+obrigações descritas no Regulamento Técnico Mercosul sobre Etiquetagem de Produtos Têxteis,
+determinadas pela Portaria Inmetro nº 118/2021.
+TABELA DE MEDIDAS:
+Medidas em
+centímetros
+
+TAMANHOS
+
+TAMANHOS
+➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Gancho
+frente com
+cós
+
+21
+
+22
+
+23
+
+24
+
+25
+
+27
+
+28
+
+29
+
+32
+
+33
+
+34
+
+34
+
+Gancho
+costas com
+cós
+
+27
+
+28
+
+30
+
+31
+
+32
+
+33
+
+34
+
+36
+
+38
+
+39
+
+40
+
+40
+
+Cintura com
+Elástico
+
+48
+
+50
+
+52
+
+54
+
+56
+
+60
+
+64
+
+68
+
+74
+
+78
+
+82
+
+86
+
+Coxa Total
+
+50
+
+53
+
+56
+
+58
+
+60
+
+62
+
+64
+
+66
+
+68
+
+70
+
+72
+
+74
+
+Entre pernas
+
+42
+
+47
+
+52
+
+58
+
+62
+
+67
+
+68
+
+73
+
+77
+
+78
+
+79
+
+80
+
+Abertura Do
+Bolso
+
+11
+
+11
+
+11
+
+11
+
+14
+
+14
+
+14
+
+14
+
+15
+
+15
+
+15
+
+15
+
+Compriment
+o Total com
+cós
+
+62
+
+68
+
+74
+
+82
+
+87
+
+93
+
+95
+
+102
+
+109
+
+111
+
+112
+
+113
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR
+12.071/02
+
+P á g i n a 49 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+6. JAQUETA ESCOLAR INVERNO:
+
+DESCRIÇÃO DO PRODUTO:
+Jaqueta com capuz, modelo tradicional, confeccionada em tactel 100% Poliéster com gramatura de 65 g/m²
+com tolerância de +/- 5%, na cor Azul marinho Pantone 19-3921 TPX. Zíper destacável de nylon, na cor Azul
+marinho Pantone 19-3921 TPX e um friso pregado em cada lado do zíper com 3mm pronto confeccionado em
+tecido Helanca Light 100% poliéster, com gramatura de 115 g/m² (+/-5%), na cor vermelho Pantone 18-1660
+TPX, conforme layout.
+A jaqueta deverá possuir bolsos laterais tipo faca, feito do mesmo tecido do corpo principal.
+Com forro em matelassê revestido na sua parte interna, manta acrílica 100% Poliéster, com gramatura de 120
+g/m² e 10 mm de espessura colocado na extensão do corpo principal, capuz e mangas, com desenhos
+aparentes de 5 cm de largura em linhas paralelas na horizontal.
+A jaqueta deverá conter um forro no corpo principal e na touca confeccionado em tecido Helanca Light 100%
+poliéster, com gramatura de 115 g/m² (+/-5%), na cor vermelho Pantone 18- 1660 TPX, pregado por cima do
+matelassê interno para que cubra a manta acrílica e dê melhor acabamento visual e confortável para a peça.
+Do lado esquerdo de quem veste, na frente da jaqueta deverá uma etiqueta termocolante do Brasão do
+município de SUZANO, que deverá ser fixado em prensa térmica a 180º em 15 segundos e bordada em seu
+contorno com linha na cor branca, com costura tipo máquina reta, para que ocorra a fixação da etiqueta e não
+comprometa sua qualidade, com as medidas representadas abaixo, somente aplicável aos tamanhos de
+jaqueta escolar inverno.
+
+P á g i n a 50 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+A jaqueta deverá ter punho com largura de 4 cm, feita em tactel liso no mesmo tecido do corpo principal, com
+elástico interno, pespontados em máquina pespontadeira 4 (quatro) agulhas com 4 pesponto.
+Na lateral do lado esquerdo da peça na parte interna da jaqueta deve ser costurada uma etiqueta de
+Identificação: A etiqueta de identificação deve ser de tecido branco, afixada em caráter permanente e
+indelével.
+Os caracteres tipográficos dos indicativos na cor preta devendo ser uniformes e informar a razão social, CNPJ,
+marca, composição do tecido, símbolos/instruções de lavagem, tamanho. As etiquetas devem cumprir as
+obrigações descritas no Regulamento Técnico Mercosul sobre Etiquetagem de Produtos Têxteis,
+determinadas pela Portaria Inmetro nº 118/2021.
+TABELA DE MEDIDAS:
+Medidas em
+centímetros
+
+TAMANHOS
+
+TAMANHOS
+➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Compriment
+o total
+
+46
+
+50
+
+53
+
+56
+
+59
+
+63
+
+66
+
+69
+
+72
+
+75
+
+78
+
+81
+
+Largura tórax
+
+44
+
+46
+
+48
+
+50
+
+52
+
+54
+
+56
+
+58
+
+60
+
+62
+
+64
+
+66
+
+Compriment
+o da manga
+a partir do
+ombro
+
+36
+
+38
+
+41
+
+45
+
+48
+
+51
+
+54
+
+57
+
+58
+
+60
+
+61
+
+63
+
+Cava
+(medida reta)
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+Ombro
+
+8,5
+
+9,5
+
+10,5
+
+11,5
+
+12,5
+
+13,5
+
+14,5
+
+15,5
+
+16,5
+
+17,5
+
+18,5
+
+19,5
+
+Punho da
+manga
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+4
+
+P á g i n a 51 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR
+12.071/02
+7. CALÇA ESCOLAR INVERNO:
+
+DESCRIÇÃO DO PRODUTO:
+Calça escolar, modelo de inverno, confeccionada em tactel 100% Poliéster com gramatura de 65 g/m² (com
+tolerância de +/- 5%) na cor Azul marinho Pantone 19-3921 TPX, com bolsos laterais tipo faca, costurados
+com máquina reta 1 (uma) agulha, a 0,6 cm de distância da lateral e forro no próprio tecido na cor do corpo.
+A calça deverá ter internamente um forro confeccionado em helanca Light 100% Poliéster, 115g/m² (+ ou 5%), na cor Azul Marinho Pantone 19-3921 TPX.
+Sua produção deverá ser: a cintura deverá possuir elástico com largura de 40 mm embutido e rebatido em
+pespontadeira com quatro agulhas ponto corrente.
+A calça deverá ser toda costurada com máquina interloque na sua parte interna. As barras das pernas devem
+ser rebatidas com largura de 20 mm e costuradas em máquina reta de 1 agulha.
+A tolerância de variação na gramatura do tecido é de 5%. A linha utilizada para a confecção da calça é 100%
+poliéster, nº 120, na cor da peça. A barra da calça após o forro ser unido com o corpo, deverá ser feita em
+máquina reta 1 agulha com 2cm de largura.
+No meio do gancho das costas na parte interna da calça deve ser costurada uma etiqueta de Identificação: A
+etiqueta de identificação deve ser de tecido branco, afixada em caráter per- manente e indelével na parte
+interna de cada peça.
+P á g i n a 52 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+Os caracteres tipográficos dos indicativos na cor preta devendo ser uniformes e informar a razão social, CNPJ,
+marca, composição do tecido, símbolos/instruções de lavagem, tamanho. As etiquetas devem cumprir as
+obrigações descritas no Regulamento Técnico Mercosul sobre Etiquetagem de Produtos Têxteis,
+determinadas pela Portaria Inmetro nº 118/2021.
+TABELA DE MEDIDAS:
+Medidas em
+centímetros
+
+TAMANHOS
+
+TAMANHOS
+➤
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+P
+
+M
+
+G
+
+GG
+
+Gancho
+frente com
+cós
+
+21
+
+22
+
+23
+
+24
+
+25
+
+27
+
+28
+
+29
+
+32
+
+33
+
+34
+
+34
+
+Gancho
+costas com
+cós
+
+27
+
+28
+
+30
+
+31
+
+32
+
+33
+
+34
+
+36
+
+38
+
+39
+
+40
+
+40
+
+Cintura com
+Elástico
+
+48
+
+50
+
+52
+
+54
+
+56
+
+60
+
+64
+
+68
+
+74
+
+78
+
+82
+
+86
+
+Coxa Total
+
+50
+
+53
+
+56
+
+58
+
+60
+
+62
+
+64
+
+66
+
+68
+
+70
+
+72
+
+74
+
+Entre Pernas
+
+42
+
+47
+
+52
+
+58
+
+62
+
+67
+
+68
+
+73
+
+77
+
+78
+
+79
+
+80
+
+Abertura Do
+Bolso
+
+11
+
+11
+
+11
+
+11
+
+14
+
+14
+
+14
+
+14
+
+15
+
+15
+
+15
+
+15
+
+Compriment
+o Total com
+cós
+
+62
+
+68
+
+74
+
+82
+
+87
+
+93
+
+95
+
+102
+
+109
+
+111
+
+112
+
+113
+
+Tolerância nas medidas de 1 cm para mais ou 1 cm para menos ou conforme norma ABNT NBR
+12.071/02
+LAUDOS DOS ITENS
+LAUDOS DA CAMISETA MANGA CURTA E CAMISETA MANGA LONGA:
+ENSAIO TECIDO
+METODOLOGIA
+VARIAVEL
+RESULTADO TOLERÂNCIAS
+GRAMATURA DE TECIDOS
+NBR 10591/08
+GRAMATURA
+165 g/m²
++/-5%
+ESPESSURA EM TECIDOS
+ISO 5084/96
+ESPESSURA
+0,60 MM
++/-5%
+20,00
+TÍTULO FIOS NBR 13216/94
+TÍTULO
++/-5%
+COMPRIMENTO REDUZIDO
+30,00
+ANÁLISE QUALITATIVA E NBR13538/1995
+FIBRA 1
+50% POLIESTER
+QUANTITATIVA DO
++/-5%
+NBR 11914/1992
+FIBRA 2
+50% ALGODÃO
+CONTEUDO FRIBOSO
+TRAMA/
+-2,00%
+TRANSVERSAL
+ALTERAÇÃO DIMENSIONAL ISO 5077/2007
++/-5%
+URDUME
+-2,00%
+LONGITUDINAL
+DETERMINAÇÃO DE
+TEOR DE
+NBR ISO 14184-1
+<LD
+NÃO SE APLICA
+FORMALDEIDO
+FORMALDEIDO
+P á g i n a 53 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+LIGAMENTO DE MALHA DE NBR 13462/95 E
+TRAMA
+NBR 13460/95
+
+LIGAMENTO
+
+MEIA MALHA NÃO SE APLICA
+
+LAUDOS DA BERMUDA, AGASALHO COM ZÍPER E CALÇA:
+ENSAIO TECIDO
+METODOLOGIA
+VARIAVEL
+RESULTADO TOLERÂNCIAS
+GRAMATURA DE TECIDOS.
+NBR 10591/08
+GRAMATURA
+175 g/m².
++/-5%
+ESPESSURA EM TECIDOS.
+ISO 5084/96
+ESPESSURA
+0,65 mm.
++/-5%
+TÍTULO DE FIOS MALHA
+COMPRIMENTO
+NBR 13216/94
+TÍTULO
+NÃO SE APLICA
+INDESMALHÁVEL
+REDUZIDO.
+NBR13538/1995
+FIBRA 1
+78% POLIÉSTER.
+ANÁLISE QUALITATIVA E
+QUANTITATIVA DO
++/-5%
+22%
+NBR 11914/1992
+FIBRA 2
+CONTEUDO FRIBOSO.
+POLIAMIDA.
+TRAMA/
+-3,30%
+TRANSVERSAL:
+ALTERAÇÃO DIMENSIONAL.
+ISO 5077/2007
++/-5%
+URDUME
+-0,30%
+LONGITUDINAL:
+LIGAMENTO DE MALHA DE NBR 13462/95 E
+MALHARIA POR
+LIGAMENTO:
+NÃO SE APLICA
+TRAMA.
+NBR 13460/95
+URDUME
+
+LAUDOS DA JAQUETA E CALÇA INVERNO
+ENSAIO TECIDO METODOLOGIA
+VARIAVEL
+RESULTADO TOLERÂNCIAS
+GRAMATURA DE
+NBR 10591/08
+GRAMATURA
+65 g/m²
++/-5%
+TECIDOS
+ESPESSURA EM
+ISO 5084:96
+ESPESSURA
+0,15 MM
++/-5%
+TECIDOS
+TÍTULO FIOSTÍTULO URDUME
+5,20 TEX
+MPRIMENTO
+NBR 13216/94
++/-5%
+TRAMA
+55,00 DTEX
+REDUZIDO
+ANÁLISE
+NBR13538/1995
+QUALITATIVA E
+QUANTITATIVA DO
+FIBRA 1
+100 % POLIESTER
++/-5%
+NBR 11914/1992
+CONTEUDO
+FRIBOSO
+TRAMA/TRANSVERSAL
+-0,1
+ALTERAÇÃO
++/-5%
+URDUME
+DIMENSIONAL
+ISO 5077:2007
+-1,5
+LONGITUDINAL
+DETERMINAÇÃO DE
+NBR ISO 14184-1 TEOR DE FORMALDEIDO
+<LD
+NÃO SE APLICA
+FORMALDEIDO
+
+AMOSTRAS E LAUDOS - AVALIAÇÃO
+A empresa vencedora deverá apresentar amostras dos produtos vencedores conforme tabela abaixo, no
+prazo de 15 (quinze) dias corridos, após etapa de lances.
+
+Item
+
+Descrição
+
+unidade
+
+Tamanho
+
+1
+
+CAMISETA MANGA CURTA
+
+unid
+
+10
+
+2
+
+CAMISETA MANGA LONGA
+
+unid
+
+10
+P á g i n a 54 | 68
+
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+3
+
+BERMUDA ESCOLAR
+
+unid.
+
+10
+
+4
+
+AGASALHO COM ZÍPER ESCOLAR
+
+unid
+
+10
+
+5
+
+CALÇA ESCOLAR
+
+unid.
+
+10
+
+6
+
+JAQUETÃO DE INVERNO
+
+unid
+
+10
+
+7
+
+CALÇA INVERNO
+
+unid
+
+10
+
+Para evitar transtorno e fraudes, pedimos que além dos laudos laboratoriais acreditados pelo INMETRO, os
+laudos sejam emitidos em uma única folha ou folhas contínuas numeradas referentes a cada tecido, com o
+resumo de todos os laudos referentes a cada item solicitado em sequencial (o não encaminhamento no
+formato solicitado não implica em desclassificação), no prazo de 15 (quinze) dias corridos.
+Para a avaliação das amostras e laudos, serão consideradas as especificações técnicas previstas no ato
+convocatório, aplicadas em relação ao produto e seus respectivos laudos.
+A análise é estritamente objetiva, isto é, verificar-se-á a conformidade entre descritivo editalício, o produto
+entregue e os laudos que o acompanham, incluindo as informações constantes do próprio edital, como o
+ensaio técnico, a metodologia, a variável, os resultados e as tolerâncias.
+Quanto às medidas, o padrão considerado é relativo ao tamanho 10.
+Na entrega das amostras, os kits deverão ser entregues de modo que seja possível a identificação do licitante,
+oportunidade em que lhe será fornecido recibo de entrega.
+A análise, por ser meramente objetiva, será realizada pelo próprio pregoeiro e sua equipe de apoio.
+O resultado da análise será disponibilizado na plataforma em que se processa a licitação, restando
+desclassificada as licitantes que apresentarem amostras em desconformidade.
+DEMAIS DOCUMENTOS
+1 - QUALIFICAÇÃO TÉCNICA
+1.1 Apresentação de atestado(s) de comprovação de aptidão para desempenho de atividade pertinente e
+compatível em características, quantidades e prazos, com o objeto desta licitação, fornecido(s) por pessoas
+jurídicas de direito público ou privado.
+1.2 - Será aceito o somatório de atestados para comprovar a capacidade técnica do respectivo item.
+1.2 - Será aceito o somatório de atestados para comprovar a capacidade técnica do respectivo item.
+1.3 - Não haverá limitação de tempo e de locais específicos relativos ao(s) atestado(s).
+
+P á g i n a 55 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+1.4 - Não será(ão) aceito(s) atestado(s) genérico(s), com menção apenas de fornecimento de insumo(s), sem
+especificação precisa de quantidade e descrição do item fornecido.
+1.5 - Não serão aceitas, para efeito de comprovação de capacidade técnica, apenas notas fiscais ou ordens
+de fornecimento sem o acompanhamento do atestado de capacidade técnica.
+1.6 - No caso de pessoa jurídica de direito público, o(s) atestado(s) deverá(ão) ser assinado(s) pelo titular da
+pasta ou pelo responsável do setor competente do órgão.
+1.7 - Para pessoa jurídica de direito privado, o(s) atestado(s) deverá(ão) ser assinado(s) pelo seu
+representante legal.
+1.8 - As licitantes, quando solicitadas, deverão disponibilizar todas as informações necessárias para
+comprovação da legitimidade do(s) atestado(s) apresentado(s).
+1.9 - A apresentação de atestado(s) com conteúdo falso(s) caracterizará o crime de que trata o artigo 299 do
+Código Penal, sem prejuízo do enquadramento em outras figuras penais e da sanção prevista de impedimento
+de licitar e contratar com a Administração Pública.
+2 - BALANÇO
+- Comprovação de aptidão econômica do licitante para cumprir as obrigações decorrentes do futuro contrato,
+através da apresentação dos índices econômicos a seguir, calculados a partir dos Balanços Patrimoniais
+apresentados:
+- Balanço patrimonial, demonstração de resultado de exercício e demais demonstrações contábeis dos 2
+(dois) últimos exercícios sociais, comprovando.
+- índices de Liquidez Geral (LG), Liquidez Corrente (LC), e Solvência Geral (SG) superiores a 1 (um);
+- As empresas criadas no exercício financeiro da licitação deverão atender a todas as exigências da
+habilitação e poderão substituir os demonstrativos contábeis pelo balanço de abertura.
+- Os documentos referidos acima limitar-se-ão ao último exercício no caso de a pessoa jurídica ter sido
+constituída há menos de 2 (dois) anos;
+- Os documentos referidos acima deverão ser exigidos com base no limite definido pela Receita Federal do
+Brasil para transmissão da Escrituração Contábil Digital - ECD ao Sped.
+3 - GARANTIA DE PROPOSTA
+Nos termos do art. 58 da Lei Federal nº 14.133/2021, previamente a abertura da sessão pública, as licitantes
+deverão recolher a importância de R$ 177.954,00 (cento e setenta e sete mil, novecentos e cinquenta e quatro
+reais), a título de garantia de proposta, equivalente a 1% do valor estimado do objeto, em qualquer uma das
+modalidades de que trata o § 1º do art. 96 Lei supracitada.
+Caso a garantia a seja prestada em dinheiro, deverá o licitante realizar o depósito ou transferência bancária
+diretamente na conta da Prefeitura Municipal de Suzano:
+Banco do Brasil - 001
+Agência: 718-8
+Conta Corrente: 73004-1.
+
+P á g i n a 56 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+ANEXO III – MINUTA DE ATA DE REGISTRO DE PREÇOS
+
+PREFEITURA MUNICIPAL DE SUZANO
+ATA DE REGISTRO DE PREÇOS
+N.º 000/2026
+
+A PREFEITURA MUNICIPAL DE SUZANO, pessoa jurídica de direito público, devidamente
+inscrita no CNPJ/MF sob o n. 46.523.056/0001-21, com sede nesta cidade e Comarca de Suzano, Estado de
+São Paulo, situada na Rua Baruel, n. 501, Centro, neste ato representado(a) pelo(a) por seu Secretário
+Municipal de Educação, RENATA PRISCILA VALENCIO MAGALHÃES, considerando o julgamento da
+licitação na modalidade de pregão, na forma eletrônica, para REGISTRO DE PREÇOS nº 0000/2026,
+publicada no ...... de ...../...../202....., processo administrativo n.º 14.269/2026, RESOLVE registrar os preços
+da(s) empresa(s) indicada(s) e qualificada(s) nesta ATA, de acordo com a classificação por ela(s)
+alcançada(s) e na(s) quantidade(s) cotada(s), atendendo as condições previstas no Edital de licitação,
+sujeitando-se as partes às normas constantes na Lei nº 14.133, de 1º de abril de 2021, no Decreto n.º 11.462,
+de 31 de março de 2023, e em conformidade com as disposições a seguir:
+1. DO OBJETO
+1.1.
+A presente Ata tem por objeto o registro de preços para a eventual Aquisição de Uniformes Escolares,
+especificado(s) no(s) item(ns).......... do .......... Termo de Referência, anexo I do edital de Licitação PREGÃO
+ELETRÔNICO Nº 098/2026, que é parte integrante desta Ata, assim como as propostas cujos preços tenham
+sido registrados, independentemente de transcrição.
+
+2. DOS PREÇOS, ESPECIFICAÇÕES E QUANTITATIVOS
+2.1.
+O preço registrado, as especificações do objeto, as quantidades máximas de cada item,
+fornecedor(es) e as demais condições ofertadas na(s) proposta(s) são as que seguem:
+Item
+
+Fornecedor (razão social, CNPJ/MF, endereço, contatos, representante)
+
+do
+TR
+Especificação
+X
+
+Marca
+
+Modelo
+
+Unidade
+
+(se exigida no (se exigido no
+edital)
+
+edital)
+
+Quantidade Quantida Valor Un Prazo
+Máxima
+
+de
+
+garantia
+
+Mínima
+
+ou
+validade
+
+P á g i n a 57 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+3. DA SECRETARIA GERENCIADORA E PARTICIPANTES
+3.1.
+A Ata de Registro de Preços decorrente do presente certame poderá ser utilizada por todas as
+Secretarias da Prefeitura Municipal de Suzano, mediante requisições de serviços e justificativa da
+necessidade da contratação solicitada, encaminhadas à SECRETARIA MUNICIPAL DE EDUCAÇÃO.
+
+3.2.
+A Gestora da presente Ata de Registro de Preços será a SECRETARIA MUNICIPAL DE
+EDUCAÇÃO.
+
+3.3.
+As quantidades estimadas na presente Ata de Registro de Preços servem apenas como informação
+aos interessados, já que, nos termos do art. 83 da Lei Federal nº 14.133/2021, com suas posteriores
+alterações e pelo próprio Sistema de Registro de Preços, a Administração não se obrigará a contratar as
+quantidades mínimas, nem a contratar exclusivamente pelo Registro de Preços, podendo revoga-lo, ou
+promover licitação específica, quando julgar conveniente, nos termos da legislação pertinente, sem que caiba
+recurso por parte da empresa detentora.
+
+4. DA ADESÃO À ATA DE REGISTRO DE PREÇOS
+4.1.
+Durante a vigência da ata, os órgãos e as entidades da Administração Pública que não participaram
+do procedimento poderão aderir à ata de registro de preços na condição de não participantes, observados os
+seguintes requisitos:
+4.1.1.apresentação de justificativa da vantagem da adesão, inclusive em situações de provável
+desabastecimento ou descontinuidade de serviço público;
+4.1.2. demonstração de que os valores registrados estão compatíveis com os valores praticados
+pelo mercado na forma do art. 23 da Lei nº 14.133, de 2021; e
+4.1.3. consulta e aceitação prévias do órgão ou da entidade gerenciadora e do fornecedor.
+4.2.
+A autorização do órgão ou entidade gerenciadora apenas será realizada após a aceitação da adesão
+pelo fornecedor.
+4.2.1.O órgão ou entidade gerenciadora poderá rejeitar adesões caso elas possam acarretar
+prejuízo à execução de seus próprios contratos ou à sua capacidade de gerenciamento.
+4.3.
+Após a autorização do órgão ou da entidade gerenciadora, o órgão ou entidade não participante
+deverá efetivar a aquisição ou a contratação solicitada em até noventa dias, observado o prazo de vigência
+da ata.
+4.4.
+O prazo de que trata o subitem anterior, relativo à efetivação da contratação, poderá ser prorrogado
+excepcionalmente, mediante solicitação do órgão ou da entidade não participante aceita pelo órgão ou pela
+entidade gerenciadora, desde que respeitado o limite temporal de vigência da ata de registro de preços.
+4.5.
+O órgão ou a entidade poderá aderir a item da ata de registro de preços da qual seja integrante, na
+qualidade de não participante, para aqueles itens para os quais não tenha quantitativo registrado, observados
+os requisitos do item 4.1.
+Dos limites para as adesões
+4.6.
+As aquisições ou contratações adicionais não poderão exceder, por órgão ou entidade, a cinquenta
+por cento dos quantitativos dos itens do instrumento convocatório registrados na ata de registro de preços
+para o gerenciador e para os participantes.
+P á g i n a 58 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+4.7.
+O quantitativo decorrente das adesões não poderá exceder, na totalidade, ao dobro do quantitativo
+de cada item registrado na ata de registro de preços para o gerenciador e os participantes,
+independentemente do número de órgãos ou entidades não participantes que aderirem à ata de registro de
+preços.
+4.8.
+Para aquisição emergencial de medicamentos e material de consumo médico-hospitalar por órgãos
+e entidades da Administração Pública federal, estadual, distrital e municipal, a adesão à ata de registro de
+preços gerenciada pelo Ministério da Saúde não estará sujeita ao limite previsto no item 4.7.
+4.9.
+A adesão à ata de registro de preços por órgãos e entidades da Administração Pública poderá ser
+exigida para fins de transferências voluntárias, não ficando sujeita ao limite de que trata o item 4.7, desde que
+seja destinada à execução descentralizada de programa ou projeto federal e comprovada a compatibilidade
+dos preços registrados com os valores praticados no mercado na forma do art. 23 da Lei nº 14.133, de 2021.
+4.10. Fica vedada aos órgãos e entidades da Administração Pública federal a adesão à ata de registro de
+preços decorrente desta licitação.
+Vedação a acréscimo de quantitativos
+4.11.
+
+É vedado efetuar acréscimos nos quantitativos fixados na ata de registro de preços.
+
+5. VALIDADE, FORMALIZAÇÃO DA ATA DE REGISTRO DE PREÇOS
+5.1.
+A validade da Ata de Registro de Preços será de 1 (um) ano, contado a partir da sua assinatura,
+podendo ser prorrogada por igual período, mediante a anuência do fornecedor, desde que comprovado o
+preço vantajoso.
+5.1.1.O contrato decorrente da ata de registro de preços terá sua vigência estabelecida no
+próprio instrumento contratual e observará no momento da contratação e a cada exercício
+financeiro a disponibilidade de créditos orçamentários, bem como a previsão no plano
+plurianual, quando ultrapassar 1 (um) exercício financeiro.
+5.1.2.Na formalização do contrato ou do instrumento substituto deverá haver a indicação da
+disponibilidade dos créditos orçamentários respectivos.
+5.2.
+A contratação com os fornecedores registrados na ata será formalizada pelo órgão ou pela entidade
+interessada por intermédio de instrumento contratual, emissão de nota de empenho de despesa, autorização
+de compra ou outro instrumento hábil, conforme o art. 95 da Lei nº 14.133, de 2021.
+5.2.1. O instrumento contratual de que trata o item 5.2. deverá ser assinado no prazo de validade
+da ata de registro de preços.
+5.3.
+Os contratos decorrentes do sistema de registro de preços poderão ser alterados, observado o art.
+124 da Lei nº 14.133, de 2021.
+5.4.
+Após a homologação da licitação, deverão ser observadas as seguintes condições para formalização
+da ata de registro de preços:
+5.4.1.Serão registrados na ata os preços e os quantitativos do adjudicatário, devendo ser
+observada a possibilidade de o licitante oferecer ou não proposta em quantitativo inferior
+ao máximo previsto no edital e se obrigar nos limites dela;
+5.5.
+O preço registrado com indicação dos licitantes e fornecedores será divulgado no PNCP e ficará
+disponibilizado durante a vigência da ata de registro de preços.
+5.6.
+Após a homologação da licitação, o licitante mais bem classificado, será convocado para assinar a
+ata de registro de preços, no prazo e nas condições estabelecidos no edital de licitação, sob pena de decair
+o direito, sem prejuízo das sanções previstas na Lei nº 14.133, de 2021.
+P á g i n a 59 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+5.6.1.O prazo de convocação poderá ser prorrogado 1 (uma) vez, por igual período, mediante
+solicitação do licitante, desde que apresentada dentro do prazo, devidamente justificada, e
+que a justificativa seja aceita pela Administração.
+5.6.2. Por ocasião da prorrogação, podem ser renovados os quantitativos iniciais, desde que
+demonstrada a manutenção da vantajosidade e economicidade.
+5.7.
+A ata de registro de preços será assinada por meio de assinatura digital e disponibilizada no Sistema
+de Registro de Preços.
+5.8.
+A existência de preços registrados implicará compromisso de fornecimento nas condições
+estabelecidas, mas não obrigará a Administração a contratar, facultada a realização de licitação específica
+para a aquisição pretendida, desde que devidamente justificada.
+
+6. ALTERAÇÃO OU ATUALIZAÇÃO DOS PREÇOS REGISTRADOS
+6.1.
+Os preços poderão ser reajustados ou atualizados em decorrência de eventual redução/elevação dos
+preços praticados no mercado, com base no índice INPC - IBGE, mediante requerimento expresso da
+Contratada em Processo Administrativo próprio, que será apreciado pela secretaria gestora, nas
+seguintes situações:
+6.1.1.Em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos
+imprevisíveis ou previsíveis de consequências incalculáveis, que inviabilizem a execução
+da ata tal como pactuada, nos termos da alínea “d” do inciso II do caput do art. 124 da Lei
+nº 14.133, de 2021;
+6.1.2.Em caso de criação, alteração ou extinção de quaisquer tributos ou encargos legais ou a
+superveniência de disposições legais, com comprovada repercussão sobre os preços
+registrados;
+6.1.3.Na hipótese de previsão no edital de cláusula de reajustamento, restabelecimento do
+equilíbrio econômico-financeiro ou repactuação sobre os preços registrados, nos termos
+da Lei nº 14.133, de 2021.
+6.1.3.1. No caso do reajustamento, deverá ser observada a contagem da anualidade, considerandose, para fins de apuração, o período contado a partir da data da pesquisa de preço da contratação, e a
+utilização do índice INPC - IBGE, caso não haja a indicação de outro;
+6.1.3.2. No caso da repactuação, poderá ser a pedido do interessado, conforme critérios definidos
+para a contratação, o prazo para resposta é de até 60 dias.
+6.1.3.3. No caso do pedido de restabelecimento do equilíbrio econômico-financeiro, o prazo para
+resposta é de até 60 dias.
+
+7. NEGOCIAÇÃO DE PREÇOS REGISTRADOS
+7.1.
+Na hipótese de o preço registrado tornar-se superior ao preço praticado no mercado por motivo
+superveniente, o órgão ou entidade gerenciadora convocará o fornecedor para negociar a redução do preço
+registrado.
+7.1.1.Caso não aceite reduzir seu preço aos valores praticados pelo mercado, o fornecedor será
+liberado do compromisso assumido quanto ao item registrado, sem aplicação de
+penalidades administrativas.
+7.1.2.Se não obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá ao
+cancelamento da ata de registro de preços, adotando as medidas cabíveis para obtenção
+de contratação mais vantajosa.
+P á g i n a 60 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+7.1.3.Na hipótese de redução do preço registrado, o gerenciador comunicará aos órgãos e às
+entidades que tiverem firmado contratos decorrentes da ata de registro de preços para que
+avaliem a conveniência e a oportunidade de diligenciarem negociação com vistas à
+alteração contratual, observado o disposto no art. 124 da Lei nº 14.133, de 2021.
+7.2.
+Na hipótese de o preço de mercado tornar-se superior ao preço registrado e o fornecedor não poder
+cumprir as obrigações estabelecidas na ata, será facultado ao fornecedor requerer ao gerenciador a alteração
+do preço registrado, mediante comprovação de fato superveniente que supostamente o impossibilite de
+cumprir o compromisso.
+7.2.1.Neste caso, o fornecedor encaminhará, juntamente com o pedido de alteração, a
+documentação comprobatória ou a planilha de custos que demonstre a inviabilidade do
+preço registrado em relação às condições inicialmente pactuadas.
+7.2.2.Na hipótese de não comprovação da existência de fato superveniente que inviabilize o
+preço registrado, o pedido será indeferido pelo órgão ou entidade gerenciadora e o
+fornecedor deverá cumprir as obrigações estabelecidas na ata, sob pena de cancelamento
+do seu registro, nos termos do item 9.1, sem prejuízo das sanções previstas na Lei nº
+14.133, de 2021, e na legislação aplicável.
+7.2.3.Se não obtiver êxito nas negociações, o órgão ou entidade gerenciadora procederá ao
+cancelamento da ata de registro de preços, nos termos do item 9.3, e adotará as medidas
+cabíveis para a obtenção da contratação mais vantajosa.
+7.2.4.Na hipótese de comprovação da majoração do preço de mercado que inviabilize o preço
+registrado, conforme previsto no item 7.2 e no item 7.2.1, o órgão ou entidade gerenciadora
+atualizará o preço registrado, de acordo com a realidade dos valores praticados pelo
+mercado.
+7.2.5. O órgão ou entidade gerenciadora comunicará aos órgãos e às entidades que tiverem
+firmado contratos decorrentes da ata de registro de preços sobre a efetiva alteração do
+preço registrado, para que avaliem a necessidade de alteração contratual, observado o
+disposto no art. 124 da Lei nº 14.133, de 2021.
+
+8. REMANEJAMENTO DAS
+REGISTRO DE PREÇOS
+
+QUANTIDADES
+
+REGISTRADAS
+
+NA
+
+ATA
+
+DE
+
+8.1.
+As quantidades previstas para os itens com preços registrados nas atas de registro de preços
+poderão ser remanejadas pelo órgão ou entidade gerenciadora entre os órgãos ou as entidades participantes
+e não participantes do registro de preços.
+8.2.
+
+O remanejamento somente poderá ser feito:
+8.2.1.De órgão ou entidade participante para órgão ou entidade participante; ou
+8.2.2.De órgão ou entidade participante para órgão ou entidade não participante.
+
+8.3.
+O órgão ou entidade gerenciadora que tiver estimado as quantidades que pretende contratar será
+considerado participante para efeito do remanejamento.
+8.4.
+Na hipótese de remanejamento de órgão ou entidade participante para órgão ou entidade não
+participante, serão observados os limites previstos no art. 32 do Decreto nº 11.462, de 2023.
+8.5.
+Competirá ao órgão ou à entidade gerenciadora autorizar o remanejamento solicitado, com a redução
+do quantitativo inicialmente informado pelo órgão ou pela entidade participante, desde que haja prévia
+anuência do órgão ou da entidade que sofrer redução dos quantitativos informados.
+P á g i n a 61 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+8.6.
+Caso o remanejamento seja feito entre órgãos ou entidades dos Estados, do Distrito Federal ou de
+Municípios distintos, caberá ao fornecedor beneficiário da ata de registro de preços, observadas as condições
+nela estabelecidas, optar pela aceitação ou não do fornecimento decorrente do remanejamento dos itens.
+8.7.
+Na hipótese da compra centralizada, não havendo indicação pelo órgão ou pela entidade
+gerenciadora, dos quantitativos dos participantes da compra centralizada, nos termos do item 8.3, a
+distribuição das quantidades para a execução descentralizada será por meio do remanejamento.
+
+9. CANCELAMENTO DO REGISTRO DO LICITANTE VENCEDOR E DOS PREÇOS
+REGISTRADOS
+9.1.
+
+O registro do fornecedor será cancelado pelo gerenciador, quando o fornecedor:
+9.1.1.Descumprir as condições da ata de registro de preços, sem motivo justificado;
+9.1.2.Não retirar a nota de empenho, ou instrumento equivalente, no prazo estabelecido pela
+Administração sem justificativa razoável;
+9.1.3.Não aceitar manter seu preço registrado, na hipótese prevista no artigo 27, § 2º, do Decreto
+nº 11.462, de 2023; ou
+9.1.4. Sofrer sanção prevista nos incisos III ou IV do caput do art. 156 da Lei nº 14.133, de 2021.
+9.1.4.1. Na hipótese de aplicação de sanção prevista nos incisos III ou IV do caput do art. 156 da Lei
+nº 14.133, de 2021, caso a penalidade aplicada ao fornecedor não ultrapasse o prazo de vigência da
+ata de registro de preços, poderá o órgão ou a entidade gerenciadora poderá, mediante decisão
+fundamentada, decidir pela manutenção do registro de preços, vedadas contratações derivadas da ata
+enquanto perdurarem os efeitos da sanção.
+
+9.2.
+O cancelamento de registros nas hipóteses previstas no item 9.1 será formalizado por despacho do
+órgão ou da entidade gerenciadora, garantidos os princípios do contraditório e da ampla defesa.
+9.3.
+O cancelamento dos preços registrados poderá ser realizado pelo gerenciador, em determinada ata
+de registro de preços, total ou parcialmente, nas seguintes hipóteses, desde que devidamente comprovadas
+e justificadas:
+9.3.1.Por razão de interesse público;
+9.3.2.A pedido do fornecedor, decorrente de caso fortuito ou força maior; ou
+9.3.3.Se não houver êxito nas negociações, nas hipóteses em que o preço de mercado tornarse superior ou inferior ao preço registrado, nos termos do artigos 26, § 3º e 27, § 4º, ambos
+do Decreto nº 11.462, de 2023.
+
+10. DO PAGAMENTO
+10.1. A ADJUDICATÁRIA executará o fornecimento do objeto com observância rigorosa das Especificações
+Técnicas constantes do Anexo I, das condições do Edital e de sua proposta, bem como desta Ata de Registro
+de Preços, emitindo Nota Fiscal ou documento equivalente para as entregas do objeto efetivamente
+realizadas.
+10.2. O pagamento será efetuado por meio de ordem bancária (remessa eletrônica), com crédito em conta
+corrente de titularidade da Contratada, através da Tesouraria da Prefeitura Municipal de Suzano.
+10.2.1.
+O prazo para pagamento será de até 20 (vinte) dias contados a partir do decêndio
+subsequente à data do atesto definitivo da Nota Fiscal/Fatura da entrega do material, da
+
+P á g i n a 62 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+medição ou da conclusão dos serviços, condicionado à apresentação e regularidade da
+respectiva Nota Fiscal/Fatura.
+10.2.2.
+A data-base para o início da contagem do prazo de pagamento será a data do atesto
+definitivo da Nota Fiscal/Fatura pelo fiscal do contrato ou setor competente, o qual deverá
+atestar que a entrega do material, a medição ou da prestação dos serviços ocorreu de
+acordo com as especificações exigidas, configurando-se, neste ato, a liquidação da
+despesa.
+10.3. No caso de atraso no pagamento, além do prazo estipulado no item 10.2, acima, fica estipulada a
+correção monetária pelo índice do INPC (IBGE) entre a data do adimplemento das obrigações e a do efetivo
+pagamento, desde que o atraso não tenha sido causado pela ADJUDICATÁRIA.
+10.4. Para fins de recebimento de seu crédito, a ADJUDICATÁRIA deverá apresentar, no ato do
+recebimento, Certidão de regularidade para com a Seguridade Social (FGTS e INSS), em face do disposto
+no § 3º, do artigo 195, da Constituição Federal.
+10.5. Os pagamentos serão liberados desde que as entregas tenham sido aceitas de forma definitiva, pelo
+setor competente da PREFEITURA MUNICIPAL DE SUZANO.
+10.6. Havendo falhas ou irregularidades no objeto executado, todo e qualquer pagamento devido à
+ADJUDICATÁRIA permanecerá sustado, até o integral cumprimento da obrigação, sem prejuízo das demais
+sanções previstas no Edital, nesta Ata de Registro de Preços, no Pedido de Compra e na legislação vigente.
+10.7. O não cumprimento do disposto no Edital, nesta Ata de Registro de Preços e no Pedido de Compra,
+em casos fortuitos, devido à força maior, na forma estabelecida no Artigo 393 do Código Civil, não implicará
+na incidência e aplicação de multas, mediante apresentação de justificativa, por escrito, devidamente
+aprovada pelo setor técnico da PREFEITURA MUNICIPAL DE SUZANO.
+10.8. O preço proposto será, a qualquer título, a única e completa remuneração devida à ADJUDICATÁRIA,
+achando-se compreendidos e diluídos no valor proposto, os tributos, que incidirem sobre a execução e
+entrega do objeto, conforme Pedidos de Compra expedidos, despesas decorrentes de mão-de-obra,
+transporte, encargos sociais, inclusive de natureza tributária, trabalhista e previdenciária, equipamentos,
+materiais, e tudo o que for necessário ao perfeito e adequado fornecimento do objeto deste instrumento.
+10.9. As condições contratuais relativas à forma de pagamento dos preços poderão ser alteradas, em face
+da superveniência de normas federais sobre a matéria.
+
+11. OBRIGAÇÕES PERTINENTES À LGPD
+11.1. As partes comprometem-se a observar integralmente as disposições da Lei Federal nº 13.709, de 14
+de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais – LGPD), bem como demais normas aplicáveis
+à proteção de dados pessoais, no âmbito da execução do presente contrato.
+11.2. A CONTRATADA obriga-se a utilizar os dados pessoais eventualmente acessados, coletados,
+recebidos, armazenados ou tratados exclusivamente para a execução do objeto contratual, vedada sua
+utilização para finalidade diversa daquela expressamente prevista neste instrumento.
+11.3. A CONTRATADA deverá adotar medidas técnicas, administrativas e organizacionais aptas a proteger
+os dados pessoais contra acessos não autorizados, destruição, perda, alteração, comunicação, divulgação
+ou qualquer forma de tratamento inadequado ou ilícito.
+11.4. Os empregados, colaboradores, prepostos e terceiros eventualmente envolvidos na execução
+contratual deverão observar dever de sigilo sobre todas as informações e documentos aos quais tiverem
+acesso em razão do contrato, permanecendo tal obrigação mesmo após seu encerramento.
+
+P á g i n a 63 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+11.5. A CONTRATADA não poderá compartilhar, transferir, divulgar ou disponibilizar a terceiros quaisquer
+dados, informações, documentos, cadastros ou registros obtidos em decorrência da execução contratual,
+salvo mediante autorização expressa da CONTRATANTE ou por determinação legal ou judicial.
+11.6. Na hipótese de incidente de segurança envolvendo dados pessoais ou informações sigilosas
+relacionadas ao objeto contratual, a CONTRATADA deverá comunicar formalmente a CONTRATANTE em
+prazo não superior a 24 (vinte e quatro) horas contadas da ciência do evento, fornecendo todas as
+informações necessárias à avaliação dos riscos e à adoção das medidas cabíveis.
+11.7. Encerrada a execução contratual, a CONTRATADA deverá, conforme orientação da
+CONTRATANTE, devolver, eliminar ou anonimizar os dados pessoais e informações obtidos em razão deste
+contrato, ressalvadas as hipóteses legais de guarda obrigatória.
+11.8. A CONTRATADA responderá integralmente pelos danos patrimoniais, morais, individuais ou coletivos
+decorrentes do tratamento inadequado de dados pessoais ou da violação do dever de confidencialidade por
+seus empregados, prepostos ou subcontratados, sem prejuízo das sanções administrativas, civis e penais
+cabíveis.
+11.9. As obrigações de confidencialidade previstas nesta cláusula permanecerão vigentes mesmo após a
+extinção, rescisão ou término do contrato, pelo prazo necessário à proteção das informações e dados tratados
+durante sua execução.
+
+12. DAS PENALIDADES
+12.1. O descumprimento da Ata de Registro de Preços ensejará aplicação das penalidades estabelecidas
+no edital.
+12.2. É da competência do gerenciador a aplicação das penalidades decorrentes do descumprimento do
+pactuado nesta ata de registro de preço (art. 7º, inc. XIV, do Decreto nº 11.462, de 2023), exceto nas hipóteses
+em que o descumprimento disser respeito às contratações dos órgãos ou entidade participante, caso no qual
+caberá ao respectivo órgão participante a aplicação da penalidade (art. 8º, inc. IX, do Decreto nº 11.462, de
+2023).
+12.3. O órgão ou entidade participante deverá comunicar ao órgão gerenciador qualquer das ocorrências
+previstas no item 9.1, dada a necessidade de instauração de procedimento para cancelamento do registro do
+fornecedor.
+
+13. DOTAÇÃO ORÇAMENTÁRIA (art. 92, VIII)
+13.1. As despesas decorrentes da execução do presente contrato serão suportadas com recursos
+constantes das dotações orçamentária da seguinte Natureza de Despesa: 3390 3200 do orçamento da
+CONTRATANTE, que será regularmente empenhado, em nome da ADJUDICATÁRIA, para atender a tal
+finalidade.
+
+14. PUBLICAÇÃO
+14.1. Incumbirá ao contratante divulgar o presente instrumento no Portal Nacional de Contratações Públicas
+(PNCP), na forma prevista no art. 94 da Lei 14.133, de 2021, bem como no respectivo sítio oficial na Internet,
+em atenção ao art. 91, caput, da Lei n.º 14.133, de 2021, e ao art. 8º, §2º, da Lei n. 12.527, de 2011, c/c art.
+7º, §3º, inciso V, do Decreto n. 7.724, de 2012.
+
+P á g i n a 64 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+15. CONDIÇÕES GERAIS
+15.1. As condições gerais de execução do objeto, tais como os prazos para entrega e recebimento, as
+obrigações da Administração e do fornecedor registrado, penalidades e demais condições do ajuste,
+encontram-se definidos no EDITAL e seus anexos.
+15.2. Durante o prazo de validade da presente Ata de Registro de Preços a empresa Detentora deverá
+manter, em compatibilidade com as obrigações por ela assumidas, todas as condições de habilitação e
+qualificação exigidas no Edital.
+15.3. Os bens fornecidos deverão estar garantidos contra quaisquer defeitos de transporte e descarga,
+montagem e desmontagem, pelo prazo indicado na proposta e nas condições estabelecidas no Anexo I do
+Edital, devendo a ADJUDICATÁRIA substituir no prazo de cinco (05) dias, por sua conta os produtos que
+forem considerados inadequados às especificações, bem como os que forem recusados por defeitos ou
+apresentarem avarias que comprometam o seu uso regular e adequado, sem prejuízo da aplicação das
+penalidades correspondentes.
+15.4. Todos os encargos devidos em razão da execução do objeto desta Ata de Registro de Preços,
+inclusive de natureza tributária, trabalhista e previdenciária, correrão por conta exclusiva da Detentora,
+ADJUDICATÁRIA.
+15.5. A PREFEITURA MUNICIPAL DE SUZANO exercerá fiscalização do fornecimento do objeto, através
+de servidores designados, fiscalização essa que, em nenhuma hipótese, eximirá, nem reduzirá as
+responsabilidades da ADJUDICATÁRIA, mediante termo circunstanciado, observando o objeto contratado.
+15.6. Eventuais danos, diretos ou indiretos, decorrentes do fornecimento do objeto, serão de
+responsabilidade exclusiva da ADJUDICATÁRIA.
+15.7. Os casos omissos serão decididos pelo contratante, segundo as disposições contidas na Lei nº
+14.133, de 2021, e demais normas federais aplicáveis e, subsidiariamente, segundo as disposições contidas
+na Lei nº 8.078, de 1990 – Código de Defesa do Consumidor – e normas e princípios gerais dos contratos
+
+16. FORO (art. 92, §1º)
+16.1. Fica eleito o foro desta cidade e Comarca de Suzano, Estado de São Paulo, para dirimir, na esfera
+judicial, as questões decorrentes do presente contrato que não puderem ser compostos pela conciliação,
+conforme art. 92, §1º, da Lei nº 14.133/21.
+
+E, pois, assim se achando as partes combinadas, firmam o presente instrumento, impresso somente no
+anverso, em duas (2) vias de igual teor, conteúdo e forma, na presença das testemunhas abaixo.
+Suzano, ___ de ____________ de 2026.
+PREFEITURA MUNICIPAL DE SUZANO
+________________________________________
+RENATA PRISCILA VALENCIO MAGALHÃES
+Secretária Municipal de Educação
+CONTRATANTE
+________________________
+ADJUDICATÁRIA
+TESTEMUNHAS:
+01._____________________________
+RG:
+
+02. _______________________________
+RG
+P á g i n a 65 | 68
+
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+ANEXO IV – ENDEREÇOS DE ENTREGA
+UNIDADE ESCOLAR
+1
+
+EM ABRÃO SALOMÃO DOMINGUES
+
+2
+
+EM ADÉLIA DE LIMA FRANCO
+
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+
+ENDEREÇO
+RUA: MARIA JOSÉ DE CAMPOS, 291- JD. TABAMARAJOARA
+- CEP 08655-362
+RUA: BENEDITO DE LIMA FRANCO, 305 – JD. AMAZONAS - CEP 08625390
+AV: JAGUARI, 121 – CID. BOA VISTA - CEP 08693-010
+
+EM ALBANO COSTA
+EM ALICE SETUKO HONDA MIYAKE,
+RUA: ANTONIO AUGUSTO CLARO, 684-VL FIGUEIRA - CEP 08676-190
+PROFª
+EM AMÁLIA MARIA DE JESUS
+RUA: GUARANI, 428 – JD. REVISTA - CEP 08694-030
+EM ANA MARIA BARBOSA GARCIA, PROFª RUA: FERNANDO FIAMINI, 120 – PQ. MARIA HELENA - CEP 08683-160
+RUA: MAURO BONIFÁCIO DE SOUZA, 169 – JD MARGARETH - CEP 08696EM ANA RITA GOMES, PROF.ª
+455
+EM ANGELA MARTINS DE OLIVEIRA
+RUA: HORTÊNCIO RIBEIRO CRUZ, 95 – JD. DORA - CEP 08620-545
+EM ÂNGELO GARCIA
+RUA: ALCIDES PIZZOLITO S/Nº - CASA BRANCA - CEP 08663-060
+RUA: PEDRO FELIPE REIS NASCIMENTO, 135 – JD. MAITÊ - CEP 08620EM ANTONIO CARLOS MAYER
+545
+EM ANTONIO MARQUES FIGUEIRA
+RUA: SARAH COOPER, 27 – JD SANTA HELENA - CEP 08674-240
+RUA: HORÁCIO NELSON RONDINELLI, 574 – CIDADE EDSON - CEP
+EM ANTONIO MARTINS, VER.
+08665-380
+EM ANTONIO MASCHIETTO, PROF.
+RUA: VICENTE SCALICE, 453 – JD SANTA INES - CEP 08695-025
+EM ANTONIO TEIXEIRA, VER.
+RUA: DO OURO, 20 – JD. MONTE CRISTO - CEP 08670-150
+EM AUGUSTINHA RAPHAELA MAIDA
+RUA: CONDE DOMINGOS PAPAIZ, 103 – JD. NATAL - CEP 08613-010
+MOLTENI
+EM AVELINO DE LIMA FRANCO
+RUA: MARIO BOCHETTI, 644-CID. MIGUEL BADRA - CEP 08690-265
+EM BRASILIO RIBEIRO
+RUA: NHONHO DE LIMA, 275 – VL SÃO PEDRO - CEP 08635-165
+EM CARLOS FERREIRA DE AGUIAR
+RUA: ESMERALDO JOSÉ DE OLIVEIRA, 616-VL AMORIM - CEP 08610-050
+EM CÉLIA PEREIRA DE LIMA, PROFª
+RUA: RIO GRANDE DO NORTE, N° 90, JD CACIQUE - CEP 08616-744
+EM CELINA ROSA DE SOUZA
+RUA: JOÃO AMÉRICO GALETTIN, 375 LEBLON - CEP 08655-148
+EM CHÁCARA DUCHEN
+ESTRADA DAS VARINHAS, 15 – VL IPELANDIA - CEP 08620-050
+EM CLÁUDIO JOSÉ RODRIGUES, PROF.º RUA: CONDE DOMINGOS PAPAIZ, 103 - JD NATAL - CEP 08613-010
+RUA: MARIA EDIVAN DE OLIVEIRA IGNÁCIO, 175 – VL SOL NASCENTE EM DAMÁSIO FERREIRA DOS SANTOS
+CEP 08676-310
+EM DARCY CORRÊA GONÇALVES
+RUA: ANTONIO MARIN, 70 – VL MAZZA - CEP 08610-200
+RUA: PEDRO FELIPE REIS DO NASCIMENTO, 185 JD. MAITÊ
+EM DIONES PITA RIBEIRO
+- CEP 08600-000
+EM DJALMA DOS SANTOS PAIVA, VER. RUA: CACHOEIRA, 95 – JD. MONTE CRISTO - CEP 08670-080
+EM EDNA LEITE LIMA, PROFª
+AV: PRESBITERO ELIESER MARINS, 71 – JD VARAN - CEP 08696-100
+EM ELIANA PEREIRA FIGUEIRA, PROFª AV: SEN. ROBERTO SIMONSEN, 704 JD. IMPERADOR - CEP 08673-270
+EM ELISABETH UBEDA LOPES
+RUA: MARIA DE LOURDES MOLINA VIEIRA, 195 - PQ. MARIA HELENA RODRIGUES
+CEP 08683-220
+EM ESTHER HIDALGO LEITE RONDINELLI RUA: TERUO NISHIKAWA, 441 – JD. GARDENIA AZUL - CEP 08696-370
+EM GUISKE TADANO
+RUA: DR. MURILO MATTOS FARIA, 513 – CID. BOA VISTA - CEP 08693-060
+EM HELENO JOSÉ DOS SANTOS
+RUA: MARIO BOCHETTI, 170 – CID. MIGUEL BADRA - CEP 08690-265
+EM IGNEZ DE CASTRO ALMEIDA MAYER,
+RUA: FORMOSA, 200 – CID. BOA VISTA - CEP 08693-150
+PROFª
+EM ISAIAS MARTINELLI GAMA, ENG.
+RUA: MARIA DE SOUZA ASSIS, 36 – JD. NOVA AMÉRICA - CEP 08655-765
+EM JARDIM COLORADO
+RUA: JOSÉ CARDOSO XAVIER, 80 – JD. COLORADO - CEP 08616-020
+EM JOSÉ ADELINO MOREIRA DE AZEVEDO RUA: JOSÉ RENZI, 390 – JD REALCE - CEP 08664-230
+RUA: EUNICE CERQUEIRA INOCENCIO, 380 – QUARESMEIRA - CEP
+EM JOSÉ BRAZ NETO
+08671-330
+EM JOSÉ CARDOSO DOS SANTOS, PROF. RUA: JEFERSON BARBOSA, 03 – JD. SÃO BERNARDINO - CEP 08695-600
+EM JOSÉ CELESTINO SANCHES
+AV: PAULO SAMPAIO, 50 – JD VARAN - CEP 08696-130
+RUA: SEBASTIAN ROSEL GARCIA, 54 – JD. TABAMARAJOARA - CEP
+EM JOSÉ FRANCISCO ALVES
+08655-365
+RUA: MARIA APARECIDA DA SILVA BEZERRA, 6230 – JD. PLANALTO EM LÍDIA LIMA DA SILVA
+CEP 08640-115
+EM LIUBA PIZZOLITTO
+RUA: OITO, 100 – JD DAS LAVRAS MIRIM - CEP 08640-485
+EM LUIZ ROMANATO
+RUA: ABEL DE MATTOS, 96 – VL MALUF - CEP 08685-130
+RUA: MANOEL HONORATO DOS SANTOS, Nº 225 JD. ALTEROPÓLIS EM LUIZA RODRIGUES DE OLIVEIRA
+CEP 08696-330
+EM MANOEL VICENTE FERREIRA FILHO,
+RUA: DA LIBERDADE, 232 – VL HELENA - CEP 08655-435
+PROF.
+EM MARIA DE LOURDES PENA DA SILVA Estr. Takashi Kobata, 2225 - Boa Vista Paulista
+EM MARIA ODETE CARA GOUVÊA, PROFª RUA: GUENTER KORALEWISK, 575 – JARDIM DO LAGO - CEP 08635-600
+EM MARISA BARBOZA FARIA, PROFª
+RUA: TAKASHI KOBATA, 1600 – JD. EUROPA - CEP 08696-040
+EM MÉRCIA AMARAL ANDRADE DE BRITO, RUA: ISABEL CASTANHEDA MAYER, 198 – PQ RES. CASA BRANCA - CEP
+PROFª
+08663-360
+EM MÔNICA SONIA FRANCO PINHEIRO ESTRADA DOS MOREIRAS, 2540 – BAIRRO DOS MOREIRAS
+
+P á g i n a 66 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+
+MAIDA, PROF.ª
+- CEP 08645-010
+EM NEREIDE DO CARMO PERONTI SASSO
+RUA: CACHOEIRA, 33 – JD MONTE CRISTO - CEP 08670-080
+(CAIC)
+RUA: NICÁCIO DA SILVA BASTOS, 503 – PQ. BUENOS AIRES - CEP 08640EM NEYDE PIÃO VIDAL, PROFª
+690
+ESTRADA FAZENDA VIADUTO, 6086 – ESTRADA FAZENDA AYA - CEP
+EM NIZILDA ALVES DE GODOY, PROF.ª
+08650-245
+EM NOÊMIA SANTOS COSTA
+RUA: DOS CRAVOS, 15 – JD. IKEDA - CEP 08640-020
+EM ODÁRIO FERREIRA DA SILVA
+RUA: VALDIR DICIERI, 305 – JD. BELEM - CEP 08625-310
+RUA: BENEDITO SALOMÉ ANUNCIAÇÃO, 609 – CID. MIGUEL BADRA EM ORLANDO DIGÊNOVA
+CEP 08690-070
+EM OSCAR DE ALMEIDA REDONDO, PROF. RUA: MADAME POMERY, 590 – VILA URUPÊS - CEP 08615-090
+EM PAULO HENRIQUE BARREIROS, PROF. AV: UM, 40 – PQ. RES. SAMAMBAIA - CEP 08653-400
+RUA: ANTÔNIO CELSO BORGES, 25 – JD. SÃO BERNARDINO - CEP
+EM RUY FERREIRA GUIMARÃES, PROF.
+08695-680
+EM SAMIRA ANTOUN BOU ASSI
+Rua: Nelson Siqueira, nº 100 – Chácara Nova Suzano - Próximo a Panco
+EM SANTINA MAROTO IÓRIO
+Rua Norberto da Silveira ,200 Jardim Gardênia .
+EM SÉRGIO SIMÃO
+RUA: ROBERTO FERREIRA RIBAS, 101 – JD EUROPA - CEP 08696-065
+EM SONIA REGINA ALONSO
+RUA: NHONHÔ DE LIMA, 295 - RECANTO SÃO JOSÉ - CEP 08635-165
+OSTERMAYER, PROFª
+EM THEREZINHA PEREIRA LIMA MUZZEL,
+RUA: TURQUIA, 555 – JD SÃO JOSÉ - CEP 08695-175
+PROFª
+EM TOMI ASHIUCHI
+RUA: LHUBINKO RAYKOV, 90 – JD DA SAÚDE - CEP 08660-203
+EM TOSHIO UTIYAMA
+RUA: ELIZIEL ALVES COSTA, 371 – CENTRO - CEP 08674-185
+EM VERA LUCIA MARÇAL MORETTI
+RUA: TERUO NISHIKAWA, 441 – JD. GARDÊNIA AZUL - CEP 08696-370
+RUA: EUNICE CERQUEIRA INOCÊNCIO, 410 – JD. QUARESMEIRA - CEP
+EM VERA LÚCIA MIRANDA
+08671-330
+EM VERA LÚCIA PEREIRA VIEIRA
+RUA: OLAVO BILAC, 105 – CIDADE BOA VISTA - CEP 08693-140
+EM VICTOR SALVIANO
+RUA: MARIO BOCHETTI, 385 – CID. MIGUEL BADRA - CEP 08690-265
+RUA: VITÓRIA MORENA DA SILVA, 127 – JD. CASA BRANCA - CEP 08693EM VIRGINIA FERREIRA RAFFUL, PROFª
+280
+EM WALDEMAR CALIL, VER.
+AV: KATSUTOSHI NAITO, 955 - CID. BOA VISTA - CEP 08693-280
+ESTRADA FAZENDA VIADUTO, 6086 – ESTRADA FAZENDA AYA - CEP
+EM WALTER PASSAGLI
+08695-175
+RUA: CLAUDIONOR ROSA DE LIMA, S/Nº – JD. NOVA AMÉRICA - CEP
+EM ZAIRA ASSEN TORRANO
+08655-731
+CRECHE COMUNITÁRIA AAMAE BOA
+RUA JAIME LEME, 67 – BOA VISTA - CEP 08693-575
+VISTA
+CRECHE COMUNITÁRIA AAMAE JD. CASA RUA TERESA HAGUIARA CARDOSO, 905 – JD CASA BRANCA - CEP
+BRANCA
+08663-080
+CRECHE COMUNITÁRIA AAMAE MIGUEL
+AV. MIGUEL BADRA, 751 – MIGUEL BADRA ALTO - CEP 08690-005
+BADRA
+CRECHE COMUNITÁRIA AAMAE MIGUEL AV. ULISSES ISAIAS DE ALMEIDA, 163, MIGUEL BADRA BAIXO - CEP
+BADRA BAIXO
+08692-040
+CRECHE COMUNITÁRIA AAMAE VILA
+RUA MADAME POMMERY, 874 – VILA URUPÊS - CEP 08615-090
+URUPÊS
+CRECHE COMUNITÁRIA CENTRO
+RUA CAMPOS SALLES, 151 – CENTRO - CEP 08674-020
+RUA EPHIGÊNIA MARIA RODRIGUES ARENA, 72, JD. BRASIL - CEP 08633CRECHE COMUNITÁRIA JD. BRASIL
+135
+CRECHE COMUNITÁRIA JD. IMPERADOR I RUA ROBERTO BIANCHI, 67, JARDIM IMPERADOR - CEP 08673-030
+CRECHE COMUNITÁRIA JD. REVISTA
+RUA CUMBICA, 630 – JD. REVISTA - CEP 08694-040
+CRECHE COMUNITÁRIA JD. SÃO JOSÉ –
+RUA JAMAICA, 156 – JD. SÃO JOSÉ - CEP 08695-125
+NÚCLEO I
+CRECHE COMUNITÁRIA JD. SUZANO
+RUA JOÃO AUGUSTO, 209 – JD. SUZANO - CEP 08665-160
+CRECHE COMUNITÁRIA KOLPING BADRA RUA IGREJA EVANGÉLICA UNIFICADO POR CRISTO, 561, BADRA ALTO ALTO N.3
+CEP 08690-030
+CRECHE COMUNITÁRIA KOLPING BADRA
+RUA JOSÉ FERREIRA NEVES, 241, BADRA BAIXO - CEP 08690-205
+BAIXO N.4
+CRECHE COMUNITÁRIA MIGUEL BADRA RUA SEBASTIÃO PINTO DE AGUIAR, 161 – MIGUEL BADRA ALTO - CEP:
+ALTO
+08669-025
+CRECHE COMUNITÁRIA NICOLE JEANDOT RUA MONTEIRO LOBATO, 261, JARDIM NAZARETH - CEP 08613-191
+CRECHE COMUNITÁRIA PARQUE BUENOS RUA DOM JORGE MARCOS DE OLIVEIRA, 526, PARQUE BUENOS AIRES AIRES
+CEP 08640-725
+CRECHE COMUNITÁRIA PARQUE BUENOS RUA PAULO AFONSO XAVIER, 41, PARQUE BUENOS AIRES
+AIRES II
+- CEP 08640-705
+CRECHE COMUNITÁRIA PARQUE MARIA RUA THIMÓTEO UBRIACO, 303, PARQUE MARIA HELENA - CEP 08683HELENA
+130
+CRECHE COMUNITÁRIA PARQUE
+RUA SÃO PAULO, 90, JD. SÃO PAULO - CEP 08630-575
+PALMEIRAS
+CRECHE COMUNITÁRIA RAINHA DA PAZ ESTRADA TAKASHI KOBATA, 735 – JD. EUROPA - CEP 08696-040
+CRECHE COMUNITÁRIA RECREIO DAS RUA ANTONIO BINOTTI, 260 JD. AMAZONAS - CEP 08625-005
+
+P á g i n a 67 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
+
+EDITAL - PREGÃO ELETRÔNICO Nº 098/2026
+
+96
+97
+98
+99
+100
+101
+102
+103
+
+PALMAS
+CRECHE COMUNITÁRIA RINCÃO DAS
+RUA DOS PARDAIS, 330 – RINCÃO DAS LENDAS - CEP 08630-010
+LENDAS
+CRECHE COMUNITÁRIA SÃO FRANCISCO AV. PAULO SAMPAIO, 365 – JARDIM VARAN - CEP 08696-130
+CRECHE COMUNITÁRIA SÃO JOSÉ
+RUA JOSÉ RAMADA DA SILVA, 490 - CHÁCARA MEA - CEP 08696-490
+CÁRITAS
+CRECHE COMUNITÁRIA SESC – NÚCLEO II RUA AGNALDO CURSINO, 89 – SESC - CEP 08693-455
+CRECHE COMUNITÁRIA VILA URUPÊS RUA TOKUZO TERAZAKI, 98 – JD. URUPÊS - CEP 08615-120
+CRECHE COMUNITÁRIA VILA AMORIM RUA GATO CINZENTO, 244, VILA AMORIM - CEP 08615-070
+RUA GENERAL FRANCISCO GLICÉRIO, 3048, LAR DAS FLORES - CEP
+NUDI LAR DAS FLORES
+08665-000
+ALMOXARIFADO DA EDUCAÇÃO
+AVENIDA TAIAÇUPEBA, 51 - VILA AMORIM - SUZANO
+
+P á g i n a 68 | 68
+PREFEITURA MUNICIPAL DE SUZANO
+Secretaria Municipal de Planejamento e Gestão Orçamentária
+Departamento de Compras e Licitações
+www.suzano.sp.gov.br
+Rua Baruel, 501, 1º andar, sala 106 - Centro, CEP: 08675-902 – Suzano – SP
